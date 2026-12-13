@@ -1,0 +1,876 @@
+{
+ "name": "home-organization-pack",
+ "title_zh": "家居收纳与墙面挂件 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "drawer-divider-box",
+   "name_zh": "抽屉分隔收纳盒（T 形隔板）",
+   "name_en": "Drawer Divider Box",
+   "category": "抽屉收纳",
+   "default_material": "pp_slate",
+   "highlights": "壁厚 2.2、底厚 2.4；内置 T 形隔板，隔板顶部 Ø18 指扣缺口；外圆角 R6",
+   "dimensions_mm": {
+    "x": 118.0,
+    "y": 78.0,
+    "z": 45.0
+   },
+   "volume_mm3": 65843.0,
+   "surface_area_mm2": 58524.8,
+   "triangles": 228,
+   "vertices": 116,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.16,
+    "design_min_wall_mm": 1.6,
+    "samples": 39617,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放，开口朝上；0.2 mm 层高；2 圈壁、15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9170.2,
+    "filament_est_g_pla_100pct": 81.6
+   },
+   "files": {
+    "glb": "models/drawer-divider-box/drawer-divider-box.glb",
+    "step": "models/drawer-divider-box/drawer-divider-box.step",
+    "stl": "models/drawer-divider-box/drawer-divider-box.stl",
+    "png": "models/drawer-divider-box/drawer-divider-box.png"
+   },
+   "file_bytes": {
+    "glb": 8512,
+    "step": 43921,
+    "stl": 11484,
+    "png": 60459
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/drawer-divider-box.forma",
+   "pass": true
+  },
+  {
+   "id": "cable-clip-trio",
+   "name_zh": "三孔线缆收纳夹",
+   "name_en": "Cable Clip (3 Cable)",
+   "category": "线缆收纳",
+   "default_material": "tpu_orange",
+   "highlights": "Ø5.4/Ø6.4/Ø7.4 三个线孔 + 收窄上开口卡线；底面平整可贴双面胶或 3M 胶",
+   "dimensions_mm": {
+    "x": 54.0,
+    "y": 20.0,
+    "z": 16.0
+   },
+   "volume_mm3": 13994.8,
+   "surface_area_mm2": 5479.5,
+   "triangles": 556,
+   "vertices": 280,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.3,
+    "design_min_wall_mm": 1.6,
+    "samples": 27646,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；孔轴水平，孔顶桥接 ≤7.4 mm；建议 TPU 或 PETG（开口需轻微弹性）",
+    "recommended_material": "TPU/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 44.3,
+    "bed_contact_area_mm2": 1071.0,
+    "filament_est_g_pla_100pct": 17.4
+   },
+   "files": {
+    "glb": "models/cable-clip-trio/cable-clip-trio.glb",
+    "step": "models/cable-clip-trio/cable-clip-trio.step",
+    "stl": "models/cable-clip-trio/cable-clip-trio.stl",
+    "png": "models/cable-clip-trio/cable-clip-trio.png"
+   },
+   "file_bytes": {
+    "glb": 18104,
+    "step": 27678,
+    "stl": 27884,
+    "png": 89071
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cable-clip-trio.forma",
+   "pass": true
+  },
+  {
+   "id": "wall-hook-heavy",
+   "name_zh": "承重墙面挂钩",
+   "name_en": "Heavy-duty Wall Hook",
+   "category": "墙面挂件",
+   "default_material": "pla_white",
+   "highlights": "6 mm 背板 + 8~10 mm 钩臂 + 上翘钩尖；双 Ø4.2 螺丝孔（Ø8 沉头台阶）",
+   "dimensions_mm": {
+    "x": 46.0,
+    "y": 70.0,
+    "z": 16.0
+   },
+   "volume_mm3": 15282.5,
+   "surface_area_mm2": 6486.6,
+   "triangles": 558,
+   "vertices": 277,
+   "components": 1,
+   "genus": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.8,
+    "design_min_wall_mm": 1.6,
+    "samples": 34589,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：钩子侧影轮廓贴热床，沿厚度方向（16 mm）堆叠，层线与受力方向垂直更牢；4 圈壁、40% 填充",
+    "recommended_material": "PETG/ABS",
+    "support_free": true,
+    "overhang_over45_area_mm2": 60.6,
+    "bed_contact_area_mm2": 982.0,
+    "filament_est_g_pla_100pct": 19.0
+   },
+   "files": {
+    "glb": "models/wall-hook-heavy/wall-hook-heavy.glb",
+    "step": "models/wall-hook-heavy/wall-hook-heavy.step",
+    "stl": "models/wall-hook-heavy/wall-hook-heavy.stl",
+    "png": "models/wall-hook-heavy/wall-hook-heavy.png"
+   },
+   "file_bytes": {
+    "glb": 17848,
+    "step": 20188,
+    "stl": 27984,
+    "png": 72605
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/wall-hook-heavy.forma",
+   "pass": true
+  },
+  {
+   "id": "headphone-stand-tall",
+   "name_zh": "圆弧托架耳机支架",
+   "name_en": "Headphone Stand",
+   "category": "桌面收纳",
+   "default_material": "pla_black",
+   "highlights": "110x100 底座 + 16x24 立柱 + 50° 斜撑 + R60 圆弧托头（232 mm 高）",
+   "dimensions_mm": {
+    "x": 110.0,
+    "y": 100.0,
+    "z": 231.57
+   },
+   "volume_mm3": 222108.9,
+   "surface_area_mm2": 48461.6,
+   "triangles": 152,
+   "vertices": 78,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 8.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 36375,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底座朝下直立打印；立柱高 232 mm，需机型 Z 行程 ≥240 mm；4 圈壁、20% 填充；建议加 Brim",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 10906.1,
+    "filament_est_g_pla_100pct": 275.4
+   },
+   "files": {
+    "glb": "models/headphone-stand-tall/headphone-stand-tall.glb",
+    "step": "models/headphone-stand-tall/headphone-stand-tall.step",
+    "stl": "models/headphone-stand-tall/headphone-stand-tall.stl",
+    "png": "models/headphone-stand-tall/headphone-stand-tall.png"
+   },
+   "file_bytes": {
+    "glb": 5816,
+    "step": 36466,
+    "stl": 7684,
+    "png": 49426
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/headphone-stand-tall.forma",
+   "pass": true
+  },
+  {
+   "id": "key-tray-pegs",
+   "name_zh": "钥匙托盘（挂钥匙柱 + 零钱格）",
+   "name_en": "Key Tray with Pegs",
+   "category": "玄关收纳",
+   "default_material": "walnut",
+   "highlights": "壁厚 2.4、底厚 3；3 根 Ø7 圆顶挂钥匙柱；右后零钱格（壁 2.4）",
+   "dimensions_mm": {
+    "x": 140.0,
+    "y": 95.0,
+    "z": 32.5
+   },
+   "volume_mm3": 63532.0,
+   "surface_area_mm2": 44887.1,
+   "triangles": 1922,
+   "vertices": 963,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.35,
+    "design_min_wall_mm": 1.6,
+    "samples": 39545,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放；柱顶为半球形，朝上无需支撑；0.2 mm 层高；2~3 圈壁",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 13206.1,
+    "filament_est_g_pla_100pct": 78.8
+   },
+   "files": {
+    "glb": "models/key-tray-pegs/key-tray-pegs.glb",
+    "step": "models/key-tray-pegs/key-tray-pegs.step",
+    "stl": "models/key-tray-pegs/key-tray-pegs.stl",
+    "png": "models/key-tray-pegs/key-tray-pegs.png"
+   },
+   "file_bytes": {
+    "glb": 40424,
+    "step": 40223,
+    "stl": 96184,
+    "png": 77544
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/key-tray-pegs.forma",
+   "pass": true
+  },
+  {
+   "id": "pegboard-shelf-hook",
+   "name_zh": "洞洞板托架挂件",
+   "name_en": "Pegboard Shelf Hook",
+   "category": "洞洞板挂件",
+   "default_material": "pla_teal",
+   "highlights": "两根 8 角形插销（对边 5.6 mm，间距 25.4 mm，适配 Ø6 孔洞洞板）+ 前挡托板 + 45° 斜撑",
+   "dimensions_mm": {
+    "x": 69.0,
+    "y": 45.0,
+    "z": 18.0
+   },
+   "volume_mm3": 13459.2,
+   "surface_area_mm2": 5753.6,
+   "triangles": 96,
+   "vertices": 50,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 30797,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印（背板立起，插销平躺，8 角形平面朝下可免支撑）；4 圈壁、50% 填充；插销必须侧向层线以免折断",
+    "recommended_material": "PETG/ABS",
+    "support_free": true,
+    "overhang_over45_area_mm2": 51.0,
+    "bed_contact_area_mm2": 716.0,
+    "filament_est_g_pla_100pct": 16.7
+   },
+   "files": {
+    "glb": "models/pegboard-shelf-hook/pegboard-shelf-hook.glb",
+    "step": "models/pegboard-shelf-hook/pegboard-shelf-hook.step",
+    "stl": "models/pegboard-shelf-hook/pegboard-shelf-hook.stl",
+    "png": "models/pegboard-shelf-hook/pegboard-shelf-hook.png"
+   },
+   "file_bytes": {
+    "glb": 4948,
+    "step": 32262,
+    "stl": 4884,
+    "png": 45955
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/pegboard-shelf-hook.forma",
+   "pass": true
+  },
+  {
+   "id": "stackable-bin-100",
+   "name_zh": "可堆叠收纳盒 100",
+   "name_en": "Stackable Storage Bin 100",
+   "category": "模块收纳",
+   "default_material": "pp_grey",
+   "highlights": "壁厚 2.6、底厚 2.6；底脚 95.8 方脚 ↔ 顶口 96.4 方凹口，单边间隙 0.3，可无限层叠；前壁指扣缺口",
+   "dimensions_mm": {
+    "x": 100.0,
+    "y": 100.0,
+    "z": 50.0
+   },
+   "volume_mm3": 90070.0,
+   "surface_area_mm2": 54968.6,
+   "triangles": 340,
+   "vertices": 172,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 1.77,
+    "design_min_wall_mm": 1.6,
+    "samples": 39483,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底脚朝下；2.4 mm 厚的脚与盒身之间有 2 mm 短台阶（自然桥接）；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 795.0,
+    "bed_contact_area_mm2": 9145.0,
+    "filament_est_g_pla_100pct": 111.7
+   },
+   "files": {
+    "glb": "models/stackable-bin-100/stackable-bin-100.glb",
+    "step": "models/stackable-bin-100/stackable-bin-100.step",
+    "stl": "models/stackable-bin-100/stackable-bin-100.stl",
+    "png": "models/stackable-bin-100/stackable-bin-100.png"
+   },
+   "file_bytes": {
+    "glb": 11356,
+    "step": 53973,
+    "stl": 17084,
+    "png": 70289
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/stackable-bin-100.forma",
+   "pass": true
+  },
+  {
+   "id": "phone-stand-hollow",
+   "name_zh": "手机/小平板斜背支架（空心三角）",
+   "name_en": "Phone & Mini-tablet Stand",
+   "category": "桌面收纳",
+   "default_material": "petg_clear",
+   "highlights": "62° 靠背 + 空心三角骨架（壁 5 mm）+ 前挡唇 + 14 mm 充电线槽",
+   "dimensions_mm": {
+    "x": 95.0,
+    "y": 75.0,
+    "z": 93.76
+   },
+   "volume_mm3": 137717.0,
+   "surface_area_mm2": 44906.7,
+   "triangles": 76,
+   "vertices": 36,
+   "components": 1,
+   "genus": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 35820,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印（底座朝下）；靠背与垂直成 28°，无需支撑；线槽顶桥接 14 mm；3 圈壁",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 95.7,
+    "bed_contact_area_mm2": 7125.0,
+    "filament_est_g_pla_100pct": 170.8
+   },
+   "files": {
+    "glb": "models/phone-stand-hollow/phone-stand-hollow.glb",
+    "step": "models/phone-stand-hollow/phone-stand-hollow.step",
+    "stl": "models/phone-stand-hollow/phone-stand-hollow.stl",
+    "png": "models/phone-stand-hollow/phone-stand-hollow.png"
+   },
+   "file_bytes": {
+    "glb": 3844,
+    "step": 22880,
+    "stl": 3884,
+    "png": 53576
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/phone-stand-hollow.forma",
+   "pass": true
+  },
+  {
+   "id": "spice-jar-tray",
+   "name_zh": "调料瓶托盘（6 瓶位 + 后挡板）",
+   "name_en": "Spice Jar Tray",
+   "category": "厨房收纳",
+   "default_material": "bamboo",
+   "highlights": "6 个 Ø52 瓶位（深 8.5，底厚 3）、瓶位间壁 ≥4；后挡板 28 mm 高",
+   "dimensions_mm": {
+    "x": 176.0,
+    "y": 124.0,
+    "z": 28.0
+   },
+   "volume_mm3": 174475.5,
+   "surface_area_mm2": 67629.2,
+   "triangles": 2486,
+   "vertices": 1245,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 32645,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放，托盘面朝上；0.2~0.28 mm 层高；2 圈壁，底面建议加 Brim 防翘边",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 21765.4,
+    "filament_est_g_pla_100pct": 216.3
+   },
+   "files": {
+    "glb": "models/spice-jar-tray/spice-jar-tray.glb",
+    "step": "models/spice-jar-tray/spice-jar-tray.step",
+    "stl": "models/spice-jar-tray/spice-jar-tray.stl",
+    "png": "models/spice-jar-tray/spice-jar-tray.png"
+   },
+   "file_bytes": {
+    "glb": 74980,
+    "step": 32866,
+    "stl": 124384,
+    "png": 76026
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/spice-jar-tray.forma",
+   "pass": true
+  },
+  {
+   "id": "door-stop-wedge",
+   "name_zh": "防滑门挡楔块",
+   "name_en": "Door Stop Wedge",
+   "category": "家居杂件",
+   "default_material": "rubber_gray",
+   "highlights": "21° 楔面 + 5 道防滑齿 + Ø8 挂绳孔；尖端厚 3 mm",
+   "dimensions_mm": {
+    "x": 80.0,
+    "y": 36.0,
+    "z": 34.0
+   },
+   "volume_mm3": 51237.3,
+   "surface_area_mm2": 11027.3,
+   "triangles": 204,
+   "vertices": 102,
+   "components": 1,
+   "genus": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 10556,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平底朝下；0.2 mm 层高；3 圈壁、30% 填充；表面可涂防滑胶或贴橡胶片",
+    "recommended_material": "TPU/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 2830.1,
+    "filament_est_g_pla_100pct": 63.5
+   },
+   "files": {
+    "glb": "models/door-stop-wedge/door-stop-wedge.glb",
+    "step": "models/door-stop-wedge/door-stop-wedge.step",
+    "stl": "models/door-stop-wedge/door-stop-wedge.stl",
+    "png": "models/door-stop-wedge/door-stop-wedge.png"
+   },
+   "file_bytes": {
+    "glb": 7564,
+    "step": 25209,
+    "stl": 10284,
+    "png": 156785
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/door-stop-wedge.forma",
+   "pass": true
+  },
+  {
+   "id": "cable-winder-spool",
+   "name_zh": "线缆绕线轴（耳机/数据线）",
+   "name_en": "Cable Winder Spool",
+   "category": "线缆收纳",
+   "default_material": "pla_lime",
+   "highlights": "Ø30x32；Ø14 轴芯（绕线高 18 mm）+ 45° 锥形上法兰 + 两道线头卡槽",
+   "dimensions_mm": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 32.0
+   },
+   "volume_mm3": 9961.3,
+   "surface_area_mm2": 4179.3,
+   "triangles": 1302,
+   "vertices": 653,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 48,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 25720,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立；上法兰靠 45° 圆锥过渡，无需支撑；2~3 圈壁、15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 3.1,
+    "bed_contact_area_mm2": 677.7,
+    "filament_est_g_pla_100pct": 12.4
+   },
+   "files": {
+    "glb": "models/cable-winder-spool/cable-winder-spool.glb",
+    "step": "models/cable-winder-spool/cable-winder-spool.step",
+    "stl": "models/cable-winder-spool/cable-winder-spool.stl",
+    "png": "models/cable-winder-spool/cable-winder-spool.png"
+   },
+   "file_bytes": {
+    "glb": 42772,
+    "step": 94407,
+    "stl": 65184,
+    "png": 59321
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cable-winder-spool.forma",
+   "pass": true
+  },
+  {
+   "id": "desk-edge-hook",
+   "name_zh": "桌边挂包钩",
+   "name_en": "Desk Edge Bag Hook",
+   "category": "桌面收纳",
+   "default_material": "pla_red",
+   "highlights": "C 形夹口 28 mm（适 18~27 mm 桌板，用 M6 螺丝顶紧）+ 下臂 M6 六角螺母位 + J 形挂钩",
+   "dimensions_mm": {
+    "x": 82.0,
+    "y": 46.0,
+    "z": 30.0
+   },
+   "volume_mm3": 43963.3,
+   "surface_area_mm2": 14174.9,
+   "triangles": 216,
+   "vertices": 108,
+   "components": 1,
+   "genus": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.2,
+    "design_min_wall_mm": 1.6,
+    "samples": 36478,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印（C 形轮廓贴热床）；4 圈壁、40% 填充；M6 螺母位在打印到 5 mm 层时暂停放螺母，或事后热入",
+    "recommended_material": "PETG/ABS",
+    "support_free": true,
+    "overhang_over45_area_mm2": 55.9,
+    "bed_contact_area_mm2": 1488.0,
+    "filament_est_g_pla_100pct": 54.5
+   },
+   "files": {
+    "glb": "models/desk-edge-hook/desk-edge-hook.glb",
+    "step": "models/desk-edge-hook/desk-edge-hook.step",
+    "stl": "models/desk-edge-hook/desk-edge-hook.stl",
+    "png": "models/desk-edge-hook/desk-edge-hook.png"
+   },
+   "file_bytes": {
+    "glb": 8332,
+    "step": 29930,
+    "stl": 10884,
+    "png": 49730
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/desk-edge-hook.forma",
+   "pass": true
+  }
+ ]
+}

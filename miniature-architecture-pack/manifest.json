@@ -1,0 +1,981 @@
+{
+  "name": "建筑微缩与景观模型 3D 库",
+  "pack": "miniature-architecture-pack",
+  "version": "1.0.0",
+  "generated": "2026-12-13",
+  "tool": "forma 0.4.6（仅离线调用 eval --scene / inspect，未打包 forma 本体）",
+  "units": "mm（GLB 按 glTF 规范为米、Y-up）",
+  "count": 10,
+  "total_triangles": 71296,
+  "watertight_pass": 10,
+  "models": [
+    {
+      "id": 1,
+      "slug": "chinese-octagonal-pavilion",
+      "name": "中式重檐八角亭",
+      "category": "东方古建",
+      "description": "八角台基 + 8 柱柱网 + 重檐翘角屋顶 + 鎏金宝顶",
+      "files": {
+        "glb": "exports/chinese-octagonal-pavilion.glb",
+        "step": "exports/chinese-octagonal-pavilion.step",
+        "stl": "exports/chinese-octagonal-pavilion.stl"
+      },
+      "file_bytes": {
+        "glb": 217444,
+        "step": 3436061,
+        "stl": 388984
+      },
+      "iso_png": "renders/chinese-octagonal-pavilion_iso.png",
+      "forma_src": "forma-src/chinese-octagonal-pavilion.forma",
+      "dimensions_mm": {
+        "x": 208.9,
+        "y": 208.9,
+        "z": 209.0
+      },
+      "volume_mm3": 1275308.0,
+      "triangles": 7778,
+      "parts": [
+        "base",
+        "beams",
+        "columns",
+        "drum",
+        "finial",
+        "ridges",
+        "roofs"
+      ],
+      "eval_parts": {
+        "base": {
+          "tris": 128,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 286687.6
+        },
+        "beams": {
+          "tris": 332,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 5,
+          "volume_mm3": 81003.0
+        },
+        "columns": {
+          "tris": 2304,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 16,
+          "volume_mm3": 38688.4
+        },
+        "drum": {
+          "tris": 28,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 166102.9
+        },
+        "finial": {
+          "tris": 478,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3208.5
+        },
+        "ridges": {
+          "tris": 3892,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 16,
+          "volume_mm3": 23351.4
+        },
+        "roofs": {
+          "tris": 616,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 676266.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 155.367393,
+          "ok": true,
+          "part": "chinese-octagonal-pavilion",
+          "text": "OK [155.37ms]\n- chinese-octagonal-pavilion: V=3965 F=7778 WT=ok NM=0 B=0 g=4 vol=1275308.015 bbox=[-104.46,-104.46,-0.00]..[104.46,104.46,209.00] size=[208.93,208.93,209.00]\n  tags: imported(7778)\nfeatures(chinese-octagonal-pavilion): size=[208.925,208.925,209.000] center=[0.000,0.000,104.500] sym=XY wall_min=0.072 wall_p01=0.072 wall_med=5.023 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=92.000 area=28284.200 center=[0.000,0.000,92.000] span=[184.776,184.776,0.000]\n    -z @ z=140.000 area=20919.248 center=[0.000,0.000,140.000] span=[158.908,158.908,0.000]\n    -z @ z=0.000 area=20453.121 center=[0.000,-2.031,0.000] span=[155.212,167.606,0.000]\n    +z @ z=15.000 area=17208.262 center=[0.000,0.000,15.000] span=[144.126,144.126,0.000]\n    +z @ z=112.000 area=8247.555 center=[0.000,0.000,112.000] span=[99.778,99.778,0.000]\n    +z @ z=137.000 area=5727.688 center=[0.000,0.000,137.000] span=[83.150,83.150,0.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+z r=60.000 d=120.000 h=3.000 center=[0.000,0.000,79.500] arc=360deg\n    bore axis=+z r=58.723 d=117.445 h=12.400 center=[0.000,0.515,20.800] arc=360deg\n    bore axis=+z r=56.000 d=111.999 h=8.000 center=[0.000,0.000,89.000] arc=360deg\n    bore axis=+z r=44.000 d=88.001 h=2.400 center=[0.000,0.000,111.800] arc=360deg\n    bore axis=+z r=42.000 d=84.000 h=5.000 center=[0.000,0.000,138.500] arc=360deg\n    boss axis=+z r=83.306 d=166.611 h=9.000 center=[0.000,1.296,4.500] arc=360deg\n    boss axis=+z r=78.000 d=156.001 h=6.000 center=[0.000,0.000,12.000] arc=360deg\n    boss axis=+z r=67.000 d=134.000 h=8.000 center=[0.000,0.000,89.000] arc=360deg\n    boss axis=+z r=65.609 d=131.217 h=12.400 center=[0.000,0.728,20.800] arc=360deg\n    boss axis=+z r=65.000 d=129.999 h=3.000 center=[0.000,0.000,79.500] arc=360deg\n    boss axis=+z r=52.000 d=104.001 h=5.000 center=[0.000,0.000,138.500] arc=360deg\n    boss axis=+z r=50.000 d=100.000 h=2.400 center=[0.000,0.000,111.800] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 150.352833,
+          "ok": true,
+          "part": "chinese-octagonal-pavilion",
+          "text": "OK [150.35ms]\n- chinese-octagonal-pavilion: V=3965 F=7778 WT=ok NM=0 B=0 g=4 vol=0.00128 bbox=[-0.10,-0.10,-0.00]..[0.10,0.10,0.21] size=[0.21,0.21,0.21]\n  tags: imported(7778)\nfeatures(chinese-octagonal-pavilion): size=[0.209,0.209,0.209] center=[0.000,0.000,0.105] sym=XY wall_min=0.000 wall_p01=0.000 wall_med=0.005\n  planes(16) (top 6 of 16):\n    -z @ z=0.092 area=0.028 center=[0.000,0.000,0.092] span=[0.185,0.185,0.000]\n    -z @ z=0.140 area=0.021 center=[0.000,0.000,0.140] span=[0.159,0.159,0.000]\n    -z @ z=0.000 area=0.020 center=[0.000,-0.002,0.000] span=[0.155,0.168,0.000]\n    +z @ z=0.015 area=0.017 center=[0.000,0.000,0.015] span=[0.144,0.144,0.000]\n    +z @ z=0.112 area=0.008 center=[0.000,0.000,0.112] span=[0.100,0.100,0.000]\n    +z @ z=0.137 area=0.006 center=[0.000,0.000,0.137] span=[0.083,0.083,0.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+z r=0.060 d=0.120 h=0.003 center=[0.000,0.000,0.080] arc=360deg\n    bore axis=+z r=0.059 d=0.117 h=0.012 center=[0.000,0.001,0.021] arc=360deg\n    bore axis=+z r=0.056 d=0.112 h=0.008 center=[0.000,0.000,0.089] arc=360deg\n    bore axis=+z r=0.044 d=0.088 h=0.002 center=[0.000,0.000,0.112] arc=360deg\n    bore axis=+z r=0.042 d=0.084 h=0.005 center=[0.000,0.000,0.139] arc=360deg\n    boss axis=+z r=0.083 d=0.167 h=0.009 center=[0.000,0.001,0.005] arc=360deg\n    boss axis=+z r=0.078 d=0.156 h=0.006 center=[0.000,0.000,0.012] arc=360deg\n    boss axis=+z r=0.067 d=0.134 h=0.008 center=[0.000,0.000,0.089] arc=360deg\n    boss axis=+z r=0.066 d=0.131 h=0.012 center=[0.000,0.001,0.021] arc=360deg\n    boss axis=+z r=0.065 d=0.130 h=0.003 center=[0.000,0.000,0.080] arc=360deg\n    boss axis=+z r=0.052 d=0.104 h=0.005 center=[0.000,0.000,0.139] arc=360deg\n    boss axis=+z r=0.050 d=0.100 h=0.002 center=[0.000,0.000,0.112] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 2,
+      "slug": "dougong-bracket-set",
+      "name": "斗拱榫卯结构件",
+      "category": "东方古建",
+      "description": "栌斗 + 华拱/泥道拱 + 散斗/齐心斗 + 昂与耍头层叠",
+      "files": {
+        "glb": "exports/dougong-bracket-set.glb",
+        "step": "exports/dougong-bracket-set.step",
+        "stl": "exports/dougong-bracket-set.stl"
+      },
+      "file_bytes": {
+        "glb": 28396,
+        "step": 306250,
+        "stl": 31584
+      },
+      "iso_png": "renders/dougong-bracket-set_iso.png",
+      "forma_src": "forma-src/dougong-bracket-set.forma",
+      "dimensions_mm": {
+        "x": 176.0,
+        "y": 172.0,
+        "z": 130.0
+      },
+      "volume_mm3": 306412.3,
+      "triangles": 630,
+      "parts": [
+        "ang",
+        "dou",
+        "fang",
+        "gong"
+      ],
+      "eval_parts": {
+        "ang": {
+          "tris": 50,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 51899.3
+        },
+        "dou": {
+          "tris": 240,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 12,
+          "volume_mm3": 80597.1
+        },
+        "fang": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 56096.0
+        },
+        "gong": {
+          "tris": 316,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 117819.9
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 3.49815,
+          "ok": true,
+          "part": "dougong-bracket-set",
+          "text": "OK [3.50ms]\n- dougong-bracket-set: V=351 F=630 WT=ok NM=0 B=0 g=0 vol=306412.286 bbox=[-88.00,-112.00,0.00]..[88.00,60.00,130.00] size=[176.00,172.00,130.00]\n  tags: imported(630)\nfeatures(dougong-bracket-set): size=[176.000,172.000,130.000] center=[0.000,-26.000,65.000] sym=X wall_min=0.630 wall_p01=0.869 wall_med=13.623 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=66.000 area=3624.000 center=[0.000,-7.450,66.000] span=[164.000,150.000,0.000]\n    +y @ y=7.000 area=2464.000 center=[0.000,7.000,123.000] span=[176.000,0.000,14.000]\n    +z @ z=130.000 area=2464.000 center=[0.000,0.000,130.000] span=[176.000,14.000,0.000]\n    -y @ y=-7.000 area=2464.000 center=[0.000,-7.000,123.000] span=[176.000,0.000,14.000]\n    -z @ z=116.000 area=2464.000 center=[0.000,0.000,116.000] span=[176.000,14.000,0.000]\n    +z @ z=38.000 area=2448.000 center=[0.000,0.000,38.000] span=[116.000,100.000,0.000]",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 9.442746,
+          "ok": true,
+          "part": "dougong-bracket-set",
+          "text": "OK [9.44ms]\n- dougong-bracket-set: V=351 F=630 WT=ok NM=0 B=0 g=0 vol=3.06e-4 bbox=[-0.09,-0.11,0.00]..[0.09,0.06,0.13] size=[0.18,0.17,0.13]\n  tags: imported(630)\nfeatures(dougong-bracket-set): size=[0.176,0.172,0.130] center=[0.000,-0.026,0.065] sym=X wall_min=0.001 wall_p01=0.001 wall_med=0.014\n  planes(16) (top 6 of 16):\n    +z @ z=0.066 area=0.004 center=[0.000,-0.007,0.066] span=[0.164,0.150,0.000]\n    +z @ z=0.130 area=0.002 center=[0.000,0.000,0.130] span=[0.176,0.014,0.000]\n    -z @ z=0.116 area=0.002 center=[0.000,0.000,0.116] span=[0.176,0.014,0.000]\n    +y @ y=0.007 area=0.002 center=[0.000,0.007,0.123] span=[0.176,0.000,0.014]\n    -y @ y=-0.007 area=0.002 center=[0.000,-0.007,0.123] span=[0.176,0.000,0.014]\n    +z @ z=0.038 area=0.002 center=[0.000,0.000,0.038] span=[0.116,0.100,0.000]",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 3,
+      "slug": "cantilever-modern-villa",
+      "name": "现代悬挑别墅",
+      "category": "现代建筑",
+      "description": "基座泳池/露台 + 错层悬挑体量 + 柱廊 + 檐口窗框",
+      "files": {
+        "glb": "exports/cantilever-modern-villa.glb",
+        "step": "exports/cantilever-modern-villa.step",
+        "stl": "exports/cantilever-modern-villa.stl"
+      },
+      "file_bytes": {
+        "glb": 47816,
+        "step": 255809,
+        "stl": 54984
+      },
+      "iso_png": "renders/cantilever-modern-villa_iso.png",
+      "forma_src": "forma-src/cantilever-modern-villa.forma",
+      "dimensions_mm": {
+        "x": 240.0,
+        "y": 170.0,
+        "z": 97.5
+      },
+      "volume_mm3": 1041360.1,
+      "triangles": 1098,
+      "parts": [
+        "frames",
+        "glass",
+        "mass",
+        "plinth",
+        "slabs",
+        "water"
+      ],
+      "eval_parts": {
+        "frames": {
+          "tris": 874,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 17,
+          "volume_mm3": 7921.9
+        },
+        "glass": {
+          "tris": 36,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 13615.2
+        },
+        "mass": {
+          "tris": 96,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 603186.0
+        },
+        "plinth": {
+          "tris": 44,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 336240.0
+        },
+        "slabs": {
+          "tris": 36,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 69282.0
+        },
+        "water": {
+          "tris": 12,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 11115.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 18.281954,
+          "ok": true,
+          "part": "cantilever-modern-villa",
+          "text": "OK [18.28ms]\n- cantilever-modern-villa: V=603 F=1098 WT=ok NM=0 B=0 g=0 vol=1041360.129 bbox=[-120.00,-85.00,0.00]..[120.00,85.00,97.50] size=[240.00,170.00,97.50]\n  tags: imported(1098)\nfeatures(cantilever-modern-villa): size=[240.000,170.000,97.500] center=[0.000,0.000,48.750] sym=none wall_min=0.300 wall_p01=0.300 wall_med=3.531 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=40800.000 center=[0.000,0.000,0.000] span=[240.000,170.000,0.000]\n    +z @ z=8.000 area=29760.000 center=[-9.435,-0.161,8.000] span=[240.000,170.000,0.000]\n    +z @ z=73.500 area=12096.000 center=[30.000,20.000,73.500] span=[168.000,72.000,0.000]\n    -z @ z=70.500 area=12096.000 center=[30.000,20.000,70.500] span=[168.000,72.000,0.000]\n    +z @ z=71.000 area=10240.000 center=[30.000,20.000,71.000] span=[160.000,64.000,0.000]\n    +z @ z=42.000 area=9204.000 center=[-30.000,30.000,42.000] span=[118.000,78.000,0.000]\n  cylinders(6):\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[78.000,50.000,23.000] arc=360deg\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[92.000,50.000,23.000] arc=360deg\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[106.000,50.000,23.000] arc=360deg\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[64.000,50.000,23.000] arc=360deg\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[36.000,50.000,23.000] arc=360deg\n    boss axis=+z r=1.800 d=3.600 h=30.000 center=[50.000,50.000,23.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 11.700698000000001,
+          "ok": true,
+          "part": "cantilever-modern-villa",
+          "text": "OK [11.70ms]\n- cantilever-modern-villa: V=603 F=1098 WT=ok NM=0 B=0 g=0 vol=0.00104 bbox=[-0.12,-0.09,0.00]..[0.12,0.09,0.10] size=[0.24,0.17,0.10]\n  tags: imported(1098)\nfeatures(cantilever-modern-villa): size=[0.240,0.170,0.097] center=[0.000,0.000,0.049] sym=none wall_min=0.000 wall_p01=0.000 wall_med=0.004\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.041 center=[0.000,0.000,0.000] span=[0.240,0.170,0.000]\n    +z @ z=0.008 area=0.030 center=[-0.009,0.000,0.008] span=[0.240,0.170,0.000]\n    +z @ z=0.073 area=0.012 center=[0.030,0.020,0.073] span=[0.168,0.072,0.000]\n    -z @ z=0.071 area=0.012 center=[0.030,0.020,0.071] span=[0.168,0.072,0.000]\n    +z @ z=0.071 area=0.010 center=[0.030,0.020,0.071] span=[0.160,0.064,0.000]\n    +z @ z=0.042 area=0.009 center=[-0.030,0.030,0.042] span=[0.118,0.078,0.000]\n  cylinders(6):\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.064,0.050,0.023] arc=360deg\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.050,0.050,0.023] arc=360deg\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.078,0.050,0.023] arc=360deg\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.092,0.050,0.023] arc=360deg\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.106,0.050,0.023] arc=360deg\n    boss axis=+z r=0.002 d=0.004 h=0.030 center=[0.036,0.050,0.023] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 4,
+      "slug": "spiral-staircase-module",
+      "name": "旋转螺旋楼梯",
+      "category": "构件模块",
+      "description": "中柱 + 20 级扇形踏步 + 顶部平台 + 螺旋扶手护栏",
+      "files": {
+        "glb": "exports/spiral-staircase-module.glb",
+        "step": "exports/spiral-staircase-module.step",
+        "stl": "exports/spiral-staircase-module.stl"
+      },
+      "file_bytes": {
+        "glb": 195904,
+        "step": 1003949,
+        "stl": 360784
+      },
+      "iso_png": "renders/spiral-staircase-module_iso.png",
+      "forma_src": "forma-src/spiral-staircase-module.forma",
+      "dimensions_mm": {
+        "x": 180.0,
+        "y": 180.0,
+        "z": 300.4
+      },
+      "volume_mm3": 323502.6,
+      "triangles": 7214,
+      "parts": [
+        "metal",
+        "treads"
+      ],
+      "eval_parts": {
+        "metal": {
+          "tris": 6530,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 181059.5
+        },
+        "treads": {
+          "tris": 684,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 21,
+          "volume_mm3": 142443.2
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 193.357461,
+          "ok": true,
+          "part": "spiral-staircase-module",
+          "text": "OK [193.36ms]\n- spiral-staircase-module: V=3653 F=7214 WT=ok NM=0 B=0 g=0 vol=323502.641 bbox=[-90.00,-90.00,0.00]..[90.00,90.00,300.40] size=[180.00,180.00,300.40]\n  tags: imported(7214)\nfeatures(spiral-staircase-module): size=[180.000,180.000,300.400] center=[0.000,0.000,150.200] sym=none wall_min=1.000 wall_p01=1.000 wall_med=4.250 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=25406.043 center=[0.000,0.000,0.000] span=[180.000,180.000,0.000]\n    +z @ z=2.500 area=22586.677 center=[0.000,0.000,2.500] span=[180.000,180.000,0.000]\n    +z @ z=243.000 area=5838.060 center=[-36.667,30.768,243.000] span=[82.000,96.239,0.000]\n    -z @ z=238.000 area=5838.060 center=[-36.667,30.768,238.000] span=[82.000,96.239,0.000]\n    +z @ z=4.000 area=2441.671 center=[0.000,0.000,4.000] span=[60.000,60.000,0.000]\n    +z @ z=46.500 area=1415.667 center=[9.774,54.050,46.500] span=[34.242,72.711,0.000]\n  cylinders(26) (top 12 of 26):\n    boss axis=+z r=90.000 d=180.000 h=2.500 center=[0.000,0.000,1.250] arc=360deg\n    boss axis=+z r=30.000 d=60.000 h=1.500 center=[0.000,0.000,3.250] arc=360deg\n    boss axis=+z r=14.000 d=28.000 h=5.000 center=[0.000,0.000,258.500] arc=360deg\n    boss axis=+z r=11.000 d=22.000 h=252.000 center=[0.000,0.000,130.000] arc=360deg\n    boss axis=+z r=1.292 d=2.583 h=54.281 center=[64.852,-43.334,199.141] arc=360deg\n    boss axis=+z r=1.291 d=2.582 h=54.314 center=[64.858,43.334,49.657] arc=360deg\n    boss axis=+z r=1.289 d=2.579 h=54.256 center=[-15.219,-76.503,164.628] arc=360deg\n    boss axis=+z r=1.289 d=2.578 h=54.294 center=[76.505,15.215,222.147] arc=360deg\n    boss axis=+z r=1.289 d=2.578 h=54.311 center=[43.332,-64.857,187.655] arc=360deg\n    boss axis=+z r=1.289 d=2.577 h=54.259 center=[15.217,76.498,256.630] arc=360deg\n    boss axis=+z r=1.288 d=2.576 h=54.268 center=[-76.497,15.222,118.634] arc=360deg\n    boss axis=+z r=1.288 d=2.576 h=0.300 center=[43.334,-64.851,218.350] arc=202deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 220.169724,
+          "ok": true,
+          "part": "spiral-staircase-module",
+          "text": "OK [220.17ms]\n- spiral-staircase-module: V=3646 F=7200 WT=ok NM=0 B=0 g=0 vol=3.24e-4 bbox=[-0.09,-0.09,0.00]..[0.09,0.09,0.30] size=[0.18,0.18,0.30]\n  tags: imported(7200)\nfeatures(spiral-staircase-module): size=[0.180,0.180,0.300] center=[0.000,0.000,0.150] sym=none wall_min=0.001 wall_p01=0.001 wall_med=0.004\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.025 center=[0.000,0.000,0.000] span=[0.180,0.180,0.000]\n    +z @ z=0.002 area=0.023 center=[0.000,0.000,0.002] span=[0.180,0.180,0.000]\n    +z @ z=0.243 area=0.006 center=[-0.037,0.031,0.243] span=[0.082,0.096,0.000]\n    -z @ z=0.238 area=0.006 center=[-0.037,0.031,0.238] span=[0.082,0.096,0.000]\n    +z @ z=0.004 area=0.002 center=[0.000,0.000,0.004] span=[0.060,0.060,0.000]\n    +z @ z=0.047 area=0.001 center=[0.010,0.054,0.047] span=[0.034,0.073,0.000]\n  cylinders(26) (top 12 of 26):\n    boss axis=+z r=0.090 d=0.180 h=0.002 center=[0.000,0.000,0.001] arc=360deg\n    boss axis=+z r=0.030 d=0.060 h=0.002 center=[0.000,0.000,0.003] arc=360deg\n    boss axis=+z r=0.014 d=0.028 h=0.005 center=[0.000,0.000,0.259] arc=360deg\n    boss axis=+z r=0.011 d=0.022 h=0.252 center=[0.000,0.000,0.130] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.065,-0.043,0.199] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.065,0.043,0.050] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[-0.015,-0.077,0.165] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.077,0.015,0.222] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.043,-0.065,0.188] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.015,0.076,0.257] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[-0.076,0.015,0.119] arc=360deg\n    boss axis=+z r=0.001 d=0.003 h=0.054 center=[0.077,-0.015,0.211] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 5,
+      "slug": "stone-arch-bridge",
+      "name": "古典石拱桥",
+      "category": "景观小品",
+      "description": "主拱洞 + 双侧小拱桥墩 + 分水尖 + 阶梯桥面 + 栏板望柱",
+      "files": {
+        "glb": "exports/stone-arch-bridge.glb",
+        "step": "exports/stone-arch-bridge.step",
+        "stl": "exports/stone-arch-bridge.stl"
+      },
+      "file_bytes": {
+        "glb": 544512,
+        "step": 903884,
+        "stl": 1251684
+      },
+      "iso_png": "renders/stone-arch-bridge_iso.png",
+      "forma_src": "forma-src/stone-arch-bridge.forma",
+      "dimensions_mm": {
+        "x": 290.0,
+        "y": 80.0,
+        "z": 95.3
+      },
+      "volume_mm3": 659944.0,
+      "triangles": 25032,
+      "parts": [
+        "rails",
+        "rings",
+        "stone"
+      ],
+      "eval_parts": {
+        "rails": {
+          "tris": 23414,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 37275.3
+        },
+        "rings": {
+          "tris": 1112,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 22000.2
+        },
+        "stone": {
+          "tris": 506,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 600668.5
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 342.160093,
+          "ok": true,
+          "part": "stone-arch-bridge",
+          "text": "OK [342.16ms]\n- stone-arch-bridge: V=12526 F=25032 WT=ok NM=0 B=0 g=0 vol=659943.975 bbox=[-150.00,-40.00,-0.00]..[140.00,40.00,95.33] size=[290.00,80.00,95.33]\n  tags: imported(25032)\nfeatures(stone-arch-bridge): size=[290.000,80.000,95.327] center=[-5.000,0.000,47.664] sym=Y wall_min=0.200 wall_p01=0.200 wall_med=7.145 unit=mm\n  planes(16) (top 6 of 16):\n    +y @ y=28.000 area=10726.224 center=[-2.105,28.000,34.853] span=[290.000,0.000,73.500]\n    -y @ y=-28.000 area=10726.224 center=[-2.105,-28.000,34.853] span=[290.000,0.000,73.500]\n    -z @ z=0.000 area=2307.200 center=[-119.400,0.000,0.000] span=[41.200,56.000,0.000]\n    -z @ z=0.000 area=2307.200 center=[119.400,0.000,0.000] span=[41.200,56.000,0.000]\n    +z @ z=73.500 area=2240.000 center=[0.000,0.000,73.500] span=[40.000,56.000,0.000]\n    oblique @ n=[-0.95,0.00,-0.30] d=133.437 area=1850.756 center=[-145.000,0.000,15.750] span=[10.000,56.000,31.500]\n  cylinders(7):\n    bore axis=+y r=46.000 d=92.000 h=3.200 center=[0.000,29.200,0.000] arc=180deg\n    bore axis=+y r=46.000 d=92.000 h=3.200 center=[0.000,-29.200,0.000] arc=180deg\n    bore axis=+y r=46.000 d=92.000 h=56.000 center=[0.000,0.000,0.000] arc=180deg\n    bore axis=+y r=17.000 d=34.000 h=2.800 center=[-82.000,-29.200,8.000] arc=180deg\n    bore axis=+y r=17.000 d=34.000 h=2.800 center=[-82.000,29.200,8.000] arc=180deg\n    bore axis=+y r=17.000 d=34.000 h=2.800 center=[82.000,-29.200,8.000] arc=180deg\n    bore axis=+y r=17.000 d=34.000 h=2.800 center=[82.000,29.200,8.000] arc=180deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 271.920429,
+          "ok": true,
+          "part": "stone-arch-bridge",
+          "text": "OK [271.92ms]\n- stone-arch-bridge: V=12526 F=25032 WT=ok NM=0 B=0 g=0 vol=6.60e-4 bbox=[-0.15,-0.04,-0.00]..[0.14,0.04,0.10] size=[0.29,0.08,0.10]\n  tags: imported(25032)\nfeatures(stone-arch-bridge): size=[0.290,0.080,0.095] center=[-0.005,0.000,0.048] sym=Y wall_min=0.000 wall_p01=0.000 wall_med=0.007\n  planes(16) (top 6 of 16):\n    +y @ y=0.028 area=0.011 center=[-0.002,0.028,0.035] span=[0.290,0.000,0.073]\n    -y @ y=-0.028 area=0.011 center=[-0.002,-0.028,0.035] span=[0.290,0.000,0.073]\n    -z @ z=0.000 area=0.002 center=[-0.119,0.000,0.000] span=[0.041,0.056,0.000]\n    -z @ z=0.000 area=0.002 center=[0.119,0.000,0.000] span=[0.041,0.056,0.000]\n    +z @ z=0.073 area=0.002 center=[0.000,0.000,0.073] span=[0.040,0.056,0.000]\n    oblique @ n=[-0.95,0.00,-0.30] d=0.133 area=0.002 center=[-0.145,0.000,0.016] span=[0.010,0.056,0.032]\n  cylinders(7):\n    bore axis=+y r=0.046 d=0.092 h=0.003 center=[0.000,0.029,0.000] arc=180deg\n    bore axis=+y r=0.046 d=0.092 h=0.003 center=[0.000,-0.029,0.000] arc=180deg\n    bore axis=+y r=0.046 d=0.092 h=0.056 center=[0.000,0.000,0.000] arc=180deg\n    bore axis=+y r=0.017 d=0.034 h=0.003 center=[-0.082,-0.029,0.008] arc=180deg\n    bore axis=+y r=0.017 d=0.034 h=0.003 center=[-0.082,0.029,0.008] arc=180deg\n    bore axis=+y r=0.017 d=0.034 h=0.003 center=[0.082,-0.029,0.008] arc=180deg\n    bore axis=+y r=0.017 d=0.034 h=0.003 center=[0.082,0.029,0.008] arc=180deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 6,
+      "slug": "japanese-stone-lantern",
+      "name": "日式石灯笼",
+      "category": "景观小品",
+      "description": "基台 + 竿柱 + 中台 + 镂空火袋 + 笠顶翘角 + 宝珠",
+      "files": {
+        "glb": "exports/japanese-stone-lantern.glb",
+        "step": "exports/japanese-stone-lantern.step",
+        "stl": "exports/japanese-stone-lantern.stl"
+      },
+      "file_bytes": {
+        "glb": 179392,
+        "step": 5494196,
+        "stl": 382084
+      },
+      "iso_png": "renders/japanese-stone-lantern_iso.png",
+      "forma_src": "forma-src/japanese-stone-lantern.forma",
+      "dimensions_mm": {
+        "x": 140.0,
+        "y": 140.0,
+        "z": 176.5
+      },
+      "volume_mm3": 212886.3,
+      "triangles": 7640,
+      "parts": [
+        "glow",
+        "gravel",
+        "stone"
+      ],
+      "eval_parts": {
+        "glow": {
+          "tris": 92,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 4770.6
+        },
+        "gravel": {
+          "tris": 252,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 30738.2
+        },
+        "stone": {
+          "tris": 7296,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 177377.5
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 248.24356699999998,
+          "ok": true,
+          "part": "japanese-stone-lantern",
+          "text": "OK [248.24ms]\n- japanese-stone-lantern: V=3816 F=7640 WT=ok NM=0 B=0 g=5 vol=212886.252 bbox=[-70.00,-70.00,-1.50]..[70.00,70.00,175.00] size=[140.00,140.00,176.50]\n  tags: imported(7640)\nfeatures(japanese-stone-lantern): size=[140.000,140.000,176.500] center=[0.000,0.000,86.750] sym=XY wall_min=0.500 wall_p01=0.500 wall_med=6.345 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=-1.500 area=15369.088 center=[0.000,0.000,-1.500] span=[140.000,140.000,0.000]\n    +z @ z=0.500 area=15369.088 center=[0.000,0.000,0.500] span=[140.000,140.000,0.000]\n    -z @ z=0.000 area=4156.920 center=[0.000,0.000,0.000] span=[80.000,69.282,0.000]\n    -z @ z=126.000 area=3655.446 center=[0.000,0.000,126.000] span=[88.000,76.210,0.000]\n    +z @ z=94.000 area=1286.036 center=[0.000,0.000,94.000] span=[64.000,55.426,0.000]\n    +z @ z=8.000 area=789.804 center=[0.000,0.000,8.000] span=[80.000,69.282,0.000]\n  cylinders(9):\n    bore axis=+z r=8.992 d=17.983 h=7.000 center=[0.000,0.000,99.500] arc=360deg\n    bore axis=+z r=8.992 d=17.983 h=5.000 center=[0.000,0.000,123.500] arc=360deg\n    boss axis=+z r=70.000 d=140.000 h=2.000 center=[0.000,0.000,-0.500] arc=360deg\n    boss axis=+z r=11.000 d=22.000 h=3.000 center=[0.000,0.000,47.500] arc=360deg\n    boss axis=+z r=11.000 d=22.000 h=3.000 center=[0.000,0.000,53.500] arc=360deg\n    boss axis=+z r=9.000 d=18.000 h=3.000 center=[0.000,0.000,50.500] arc=360deg\n    boss axis=+z r=9.000 d=18.000 h=27.000 center=[0.000,0.000,68.500] arc=360deg\n    boss axis=+z r=9.000 d=18.000 h=24.000 center=[0.000,0.000,34.000] arc=360deg\n    boss axis=+z r=8.000 d=16.000 h=24.000 center=[0.000,0.000,111.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 146.644711,
+          "ok": true,
+          "part": "japanese-stone-lantern",
+          "text": "OK [146.64ms]\n- japanese-stone-lantern: V=3816 F=7640 WT=ok NM=0 B=0 g=5 vol=2.13e-4 bbox=[-0.07,-0.07,-0.00]..[0.07,0.07,0.17] size=[0.14,0.14,0.18]\n  tags: imported(7640)\nfeatures(japanese-stone-lantern): size=[0.140,0.140,0.176] center=[0.000,0.000,0.087] sym=XY wall_min=0.001 wall_p01=0.001 wall_med=0.006\n  planes(16) (top 6 of 16):\n    +z @ z=0.001 area=0.015 center=[0.000,0.000,0.001] span=[0.140,0.140,0.000]\n    -z @ z=-0.002 area=0.015 center=[0.000,0.000,-0.002] span=[0.140,0.140,0.000]\n    -z @ z=0.000 area=0.004 center=[0.000,0.000,0.000] span=[0.080,0.069,0.000]\n    -z @ z=0.126 area=0.004 center=[0.000,0.000,0.126] span=[0.088,0.076,0.000]\n    +z @ z=0.094 area=0.001 center=[0.000,0.000,0.094] span=[0.064,0.055,0.000]\n    +z @ z=0.008 area=0.001 center=[0.000,0.000,0.008] span=[0.080,0.069,0.000]\n  cylinders(9):\n    bore axis=+z r=0.009 d=0.018 h=0.007 center=[0.000,0.000,0.100] arc=360deg\n    bore axis=+z r=0.009 d=0.018 h=0.005 center=[0.000,0.000,0.124] arc=360deg\n    boss axis=+z r=0.070 d=0.140 h=0.002 center=[0.000,0.000,0.000] arc=360deg\n    boss axis=+z r=0.011 d=0.022 h=0.003 center=[0.000,0.000,0.047] arc=360deg\n    boss axis=+z r=0.011 d=0.022 h=0.003 center=[0.000,0.000,0.054] arc=360deg\n    boss axis=+z r=0.009 d=0.018 h=0.003 center=[0.000,0.000,0.050] arc=360deg\n    boss axis=+z r=0.009 d=0.018 h=0.024 center=[0.000,0.000,0.034] arc=360deg\n    boss axis=+z r=0.009 d=0.018 h=0.027 center=[0.000,0.000,0.069] arc=360deg\n    boss axis=+z r=0.008 d=0.016 h=0.024 center=[0.000,0.000,0.111] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 7,
+      "slug": "glass-skyscraper-tower",
+      "name": "阶梯式摩天楼",
+      "category": "现代建筑",
+      "description": "裙房底座 + 4 级退台塔身 + 幕墙肋条/楼层带 + 冠顶天线",
+      "files": {
+        "glb": "exports/glass-skyscraper-tower.glb",
+        "step": "exports/glass-skyscraper-tower.step",
+        "stl": "exports/glass-skyscraper-tower.stl"
+      },
+      "file_bytes": {
+        "glb": 142856,
+        "step": 1041963,
+        "stl": 178984
+      },
+      "iso_png": "renders/glass-skyscraper-tower_iso.png",
+      "forma_src": "forma-src/glass-skyscraper-tower.forma",
+      "dimensions_mm": {
+        "x": 124.0,
+        "y": 102.0,
+        "z": 361.1
+      },
+      "volume_mm3": 1321107.3,
+      "triangles": 3578,
+      "parts": [
+        "bands",
+        "crown",
+        "fins",
+        "glass"
+      ],
+      "eval_parts": {
+        "bands": {
+          "tris": 668,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 24,
+          "volume_mm3": 147056.7
+        },
+        "crown": {
+          "tris": 1170,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 6483.2
+        },
+        "fins": {
+          "tris": 1664,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 104,
+          "volume_mm3": 21903.4
+        },
+        "glass": {
+          "tris": 76,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 1145664.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 15.471372,
+          "ok": true,
+          "part": "glass-skyscraper-tower",
+          "text": "OK [15.47ms]\n- glass-skyscraper-tower: V=2013 F=3578 WT=ok NM=0 B=0 g=18 vol=1321107.278 bbox=[-62.00,-52.00,0.00]..[62.00,50.00,361.10] size=[124.00,102.00,361.10]\n  tags: imported(3578)\nfeatures(glass-skyscraper-tower): size=[124.000,102.000,361.100] center=[0.000,-1.000,180.550] sym=X wall_min=0.100 wall_p01=0.100 wall_med=2.500 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=26.000 area=12400.000 center=[0.000,0.000,26.000] span=[124.000,100.000,0.000]\n    -z @ z=23.000 area=12400.000 center=[0.000,0.000,23.000] span=[124.000,100.000,0.000]\n    -z @ z=0.000 area=11649.960 center=[0.000,0.000,0.000] span=[120.600,96.600,0.000]\n    +z @ z=6.000 area=11580.960 center=[0.000,0.281,6.000] span=[120.600,96.600,0.000]\n    -z @ z=0.000 area=11520.000 center=[0.000,0.000,0.000] span=[120.000,96.000,0.000]\n    +x @ x=33.000 area=8184.000 center=[33.000,0.000,88.000] span=[0.000,66.000,124.000]\n  cylinders(2):\n    boss axis=+z r=6.000 d=12.000 h=8.000 center=[0.000,0.000,304.000] arc=360deg\n    boss axis=+z r=0.783 d=1.567 h=20.124 center=[0.000,0.000,348.062] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 18.704577999999998,
+          "ok": true,
+          "part": "glass-skyscraper-tower",
+          "text": "OK [18.70ms]\n- glass-skyscraper-tower: V=2013 F=3578 WT=ok NM=0 B=0 g=18 vol=0.00132 bbox=[-0.06,-0.05,0.00]..[0.06,0.05,0.36] size=[0.12,0.10,0.36]\n  tags: imported(3578)\nfeatures(glass-skyscraper-tower): size=[0.124,0.102,0.361] center=[0.000,-0.001,0.181] sym=X wall_min=0.000 wall_p01=0.000 wall_med=0.003\n  planes(16) (top 6 of 16):\n    +z @ z=0.026 area=0.012 center=[0.000,0.000,0.026] span=[0.124,0.100,0.000]\n    -z @ z=0.023 area=0.012 center=[0.000,0.000,0.023] span=[0.124,0.100,0.000]\n    -z @ z=0.000 area=0.012 center=[0.000,0.000,0.000] span=[0.121,0.097,0.000]\n    +z @ z=0.006 area=0.012 center=[0.000,0.000,0.006] span=[0.121,0.097,0.000]\n    -z @ z=0.000 area=0.012 center=[0.000,0.000,0.000] span=[0.120,0.096,0.000]\n    +x @ x=0.033 area=0.008 center=[0.033,0.000,0.088] span=[0.000,0.066,0.124]\n  cylinders(2):\n    boss axis=+z r=0.006 d=0.012 h=0.008 center=[0.000,0.000,0.304] arc=360deg\n    boss axis=+z r=0.001 d=0.002 h=0.020 center=[0.000,0.000,0.348] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 8,
+      "slug": "garden-moon-gate-wall",
+      "name": "园林月洞门影壁",
+      "category": "东方古建",
+      "description": "墙基 + 圆形洞门 + 门洞线脚 + 菱格漏窗 + 翘檐瓦顶",
+      "files": {
+        "glb": "exports/garden-moon-gate-wall.glb",
+        "step": "exports/garden-moon-gate-wall.step",
+        "stl": "exports/garden-moon-gate-wall.stl"
+      },
+      "file_bytes": {
+        "glb": 219188,
+        "step": 1567422,
+        "stl": 297484
+      },
+      "iso_png": "renders/garden-moon-gate-wall_iso.png",
+      "forma_src": "forma-src/garden-moon-gate-wall.forma",
+      "dimensions_mm": {
+        "x": 279.5,
+        "y": 50.0,
+        "z": 148.3
+      },
+      "volume_mm3": 681356.5,
+      "triangles": 5948,
+      "parts": [
+        "base",
+        "ridge",
+        "roof",
+        "trim",
+        "wall"
+      ],
+      "eval_parts": {
+        "base": {
+          "tris": 28,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 106200.0
+        },
+        "ridge": {
+          "tris": 532,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 5,
+          "volume_mm3": 13529.1
+        },
+        "roof": {
+          "tris": 3376,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 35306.6
+        },
+        "trim": {
+          "tris": 1666,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 9,
+          "volume_mm3": 96325.1
+        },
+        "wall": {
+          "tris": 346,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 429995.8
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 110.93384400000001,
+          "ok": true,
+          "part": "garden-moon-gate-wall",
+          "text": "OK [110.93ms]\n- garden-moon-gate-wall: V=2932 F=5948 WT=ok NM=0 B=0 g=38 vol=681356.570 bbox=[-139.76,-25.01,0.00]..[139.76,25.01,148.34] size=[279.52,50.01,148.34]\n  tags: imported(5948)\nfeatures(garden-moon-gate-wall): size=[279.518,50.013,148.343] center=[0.000,0.000,74.171] sym=XY wall_min=0.100 wall_p01=0.100 wall_med=4.000 unit=mm\n  planes(16) (top 6 of 16):\n    -y @ y=-11.000 area=19545.262 center=[0.000,-11.000,70.049] span=[240.000,0.000,112.000]\n    +y @ y=11.000 area=19545.262 center=[0.000,11.000,70.049] span=[240.000,0.000,112.000]\n    -z @ z=0.000 area=9144.000 center=[0.000,0.000,0.000] span=[254.000,36.000,0.000]\n    +z @ z=12.900 area=7440.000 center=[0.000,0.000,12.900] span=[248.000,30.000,0.000]\n    +z @ z=117.000 area=5550.000 center=[0.000,0.000,117.000] span=[222.000,25.000,0.000]\n    -z @ z=113.000 area=5550.000 center=[0.000,0.000,113.000] span=[222.000,25.000,0.000]\n  cylinders(5):\n    bore axis=+y r=42.000 d=84.000 h=22.000 center=[0.000,0.000,64.000] arc=360deg\n    bore axis=+y r=42.000 d=84.000 h=3.000 center=[0.000,-12.000,64.000] arc=360deg\n    bore axis=+y r=42.000 d=84.000 h=3.000 center=[0.000,12.000,64.000] arc=360deg\n    boss axis=+y r=48.000 d=96.000 h=3.000 center=[0.000,-12.000,64.000] arc=360deg\n    boss axis=+y r=48.000 d=96.000 h=3.000 center=[0.000,12.000,64.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 75.03194400000001,
+          "ok": true,
+          "part": "garden-moon-gate-wall",
+          "text": "OK [75.03ms]\n- garden-moon-gate-wall: V=2623 F=5330 WT=ok NM=0 B=0 g=38 vol=6.81e-4 bbox=[-0.14,-0.03,0.00]..[0.14,0.03,0.15] size=[0.28,0.05,0.15]\n  tags: imported(5330)\nfeatures(garden-moon-gate-wall): size=[0.280,0.050,0.148] center=[0.000,0.000,0.074] sym=XY wall_min=0.000 wall_p01=0.000 wall_med=0.004\n  planes(16) (top 6 of 16):\n    -y @ y=-0.011 area=0.020 center=[0.000,-0.011,0.070] span=[0.240,0.000,0.112]\n    +y @ y=0.011 area=0.020 center=[0.000,0.011,0.070] span=[0.240,0.000,0.112]\n    -z @ z=0.000 area=0.009 center=[0.000,0.000,0.000] span=[0.254,0.036,0.000]\n    +z @ z=0.013 area=0.007 center=[0.000,0.000,0.013] span=[0.248,0.030,0.000]\n    +z @ z=0.117 area=0.006 center=[0.000,0.000,0.117] span=[0.222,0.025,0.000]\n    -z @ z=0.113 area=0.006 center=[0.000,0.000,0.113] span=[0.222,0.025,0.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+y r=0.042 d=0.084 h=0.022 center=[0.000,0.000,0.064] arc=360deg\n    bore axis=+y r=0.042 d=0.084 h=0.003 center=[0.000,-0.012,0.064] arc=360deg\n    bore axis=+y r=0.042 d=0.084 h=0.003 center=[0.000,0.012,0.064] arc=360deg\n    boss axis=+y r=0.048 d=0.096 h=0.003 center=[0.000,-0.012,0.064] arc=360deg\n    boss axis=+y r=0.048 d=0.096 h=0.003 center=[0.000,0.012,0.064] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[0.129,-0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,-0.50] r=0.001 d=0.003 h=0.019 center=[0.129,0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[-0.083,-0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[0.083,-0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[0.055,-0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[0.037,-0.008,0.125] arc=360deg\n    boss axis=[0.00,0.87,0.50] r=0.001 d=0.003 h=0.019 center=[-0.129,-0.008,0.125] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 9,
+      "slug": "classical-fluted-column",
+      "name": "古典凹槽石柱",
+      "category": "构件模块",
+      "description": "方形柱础 + 圆环线脚 + 20 道凹槽柱身 + 涡卷柱头/顶板",
+      "files": {
+        "glb": "exports/classical-fluted-column.glb",
+        "step": "exports/classical-fluted-column.step",
+        "stl": "exports/classical-fluted-column.stl"
+      },
+      "file_bytes": {
+        "glb": 230368,
+        "step": 7920824,
+        "stl": 519984
+      },
+      "iso_png": "renders/classical-fluted-column_iso.png",
+      "forma_src": "forma-src/classical-fluted-column.forma",
+      "dimensions_mm": {
+        "x": 74.0,
+        "y": 66.0,
+        "z": 223.0
+      },
+      "volume_mm3": 343418.6,
+      "triangles": 10398,
+      "parts": [
+        "marble"
+      ],
+      "eval_parts": {
+        "marble": {
+          "tris": 10398,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 343418.6
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 159.354709,
+          "ok": true,
+          "part": "classical-fluted-column",
+          "text": "OK [159.35ms]\n- classical-fluted-column: V=5207 F=10398 WT=ok NM=0 B=0 g=0 vol=343418.611 bbox=[-37.00,-33.00,-0.00]..[37.00,33.00,223.00] size=[74.00,66.00,223.00]\n  tags: imported(10398)\nfeatures(classical-fluted-column): size=[74.000,66.000,223.000] center=[0.000,0.000,111.500] sym=XY wall_min=3.124 wall_p01=3.124 wall_med=14.874 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=217.000 area=1456.000 center=[0.000,0.000,217.000] span=[66.000,66.000,0.000]\n    -z @ z=17.000 area=1252.107 center=[0.000,0.000,17.000] span=[40.056,40.056,0.000]\n    -z @ z=25.000 area=1182.494 center=[0.000,0.000,25.000] span=[38.927,38.927,0.000]\n    +z @ z=23.000 area=1138.670 center=[0.000,0.000,23.000] span=[38.199,38.199,0.000]\n    -z @ z=202.000 area=1019.579 center=[0.000,0.000,202.000] span=[36.146,36.146,0.000]\n    +z @ z=201.000 area=988.999 center=[0.000,0.000,201.000] span=[35.600,35.600,0.000]\n  cylinders(6):\n    boss axis=+y r=33.082 d=66.165 h=66.000 center=[0.000,0.000,216.169] arc=247deg\n    boss axis=+y r=32.149 d=64.299 h=64.000 center=[0.000,0.000,2.416] arc=250deg\n    boss axis=+z r=20.989 d=41.978 h=2.434 center=[0.000,0.000,19.491] arc=360deg\n    boss axis=+z r=19.496 d=38.991 h=173.845 center=[0.000,0.000,111.977] arc=360deg\n    boss axis=+y r=8.997 d=17.994 h=52.000 center=[-28.003,0.000,207.402] arc=360deg\n    boss axis=+y r=8.997 d=17.994 h=52.000 center=[28.003,0.000,207.402] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 94.769399,
+          "ok": true,
+          "part": "classical-fluted-column",
+          "text": "OK [94.77ms]\n- classical-fluted-column: V=5190 F=10364 WT=ok NM=0 B=0 g=0 vol=3.43e-4 bbox=[-0.04,-0.03,-0.00]..[0.04,0.03,0.22] size=[0.07,0.07,0.22]\n  tags: imported(10364)\nfeatures(classical-fluted-column): size=[0.074,0.066,0.223] center=[0.000,0.000,0.112] sym=XY wall_min=0.003 wall_p01=0.003 wall_med=0.018\n  planes(16) (top 6 of 16):\n    -z @ z=0.217 area=0.001 center=[0.000,0.000,0.217] span=[0.066,0.066,0.000]\n    -z @ z=0.017 area=0.001 center=[0.000,0.000,0.017] span=[0.040,0.040,0.000]\n    -z @ z=0.025 area=0.001 center=[0.000,0.000,0.025] span=[0.039,0.039,0.000]\n    +z @ z=0.023 area=0.001 center=[0.000,0.000,0.023] span=[0.038,0.038,0.000]\n    -z @ z=0.202 area=0.001 center=[0.000,0.000,0.202] span=[0.036,0.036,0.000]\n    +z @ z=0.201 area=0.001 center=[0.000,0.000,0.201] span=[0.036,0.036,0.000]\n  cylinders(6):\n    boss axis=+y r=0.033 d=0.066 h=0.066 center=[0.000,0.000,0.216] arc=247deg\n    boss axis=+y r=0.032 d=0.064 h=0.064 center=[0.000,0.000,0.002] arc=250deg\n    boss axis=+z r=0.021 d=0.042 h=0.002 center=[0.000,0.000,0.019] arc=360deg\n    boss axis=+z r=0.019 d=0.039 h=0.174 center=[0.000,0.000,0.112] arc=360deg\n    boss axis=+y r=0.009 d=0.018 h=0.052 center=[-0.028,0.000,0.207] arc=360deg\n    boss axis=+y r=0.009 d=0.018 h=0.052 center=[0.028,0.000,0.207] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 10,
+      "slug": "corner-cafe-block",
+      "name": "转角咖啡馆",
+      "category": "现代建筑",
+      "description": "L 形转角体块 + 店面门窗 + 条纹雨棚 + 女儿墙与屋顶设备",
+      "files": {
+        "glb": "exports/corner-cafe-block.glb",
+        "step": "exports/corner-cafe-block.step",
+        "stl": "exports/corner-cafe-block.stl"
+      },
+      "file_bytes": {
+        "glb": 95820,
+        "step": 697637,
+        "stl": 99084
+      },
+      "iso_png": "renders/corner-cafe-block_iso.png",
+      "forma_src": "forma-src/corner-cafe-block.forma",
+      "dimensions_mm": {
+        "x": 190.0,
+        "y": 190.0,
+        "z": 97.9
+      },
+      "volume_mm3": 1542974.1,
+      "triangles": 1980,
+      "parts": [
+        "awning_cream",
+        "awning_red",
+        "building",
+        "equipment",
+        "glass",
+        "sidewalk",
+        "trim"
+      ],
+      "eval_parts": {
+        "awning_cream": {
+          "tris": 252,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 21,
+          "volume_mm3": 1490.0
+        },
+        "awning_red": {
+          "tris": 252,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 21,
+          "volume_mm3": 1490.0
+        },
+        "building": {
+          "tris": 344,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 1218554.2
+        },
+        "equipment": {
+          "tris": 632,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 8057.2
+        },
+        "glass": {
+          "tris": 240,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 20,
+          "volume_mm3": 10886.0
+        },
+        "sidewalk": {
+          "tris": 12,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 144400.0
+        },
+        "trim": {
+          "tris": 248,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 14,
+          "volume_mm3": 158096.7
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 10.519616000000001,
+          "ok": true,
+          "part": "corner-cafe-block",
+          "text": "OK [10.52ms]\n- corner-cafe-block: V=1160 F=1980 WT=ok NM=0 B=0 g=0 vol=1542974.108 bbox=[-95.00,-95.00,0.00]..[95.00,95.00,97.90] size=[190.00,190.00,97.90]\n  tags: imported(1980)\nfeatures(corner-cafe-block): size=[190.000,190.000,97.900] center=[0.000,0.000,48.950] sym=none wall_min=0.100 wall_p01=0.100 wall_med=4.000 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=4.000 area=36100.000 center=[0.000,0.000,4.000] span=[190.000,190.000,0.000]\n    -z @ z=0.000 area=36100.000 center=[0.000,0.000,0.000] span=[190.000,190.000,0.000]\n    -z @ z=82.000 area=16783.500 center=[18.550,18.550,82.000] span=[164.000,164.000,0.000]\n    +z @ z=44.000 area=16137.420 center=[18.707,18.707,44.000] span=[162.000,162.000,0.000]\n    -z @ z=40.000 area=16137.420 center=[18.707,18.707,40.000] span=[162.000,162.000,0.000]\n    +z @ z=84.000 area=15502.000 center=[18.876,18.876,84.000] span=[160.000,160.000,0.000]\n  cylinders(9):\n    boss axis=+z r=8.000 d=16.000 h=14.000 center=[50.000,0.000,90.900] arc=360deg\n    boss axis=+z r=5.000 d=10.000 h=1.200 center=[40.000,88.000,13.600] arc=360deg\n    boss axis=+z r=5.000 d=10.000 h=1.200 center=[88.000,40.000,13.600] arc=360deg\n    boss axis=+z r=5.000 d=10.000 h=1.200 center=[0.000,88.000,13.600] arc=360deg\n    boss axis=+z r=5.000 d=10.000 h=1.200 center=[88.000,0.000,13.600] arc=360deg\n    boss axis=+z r=0.900 d=1.800 h=9.200 center=[88.000,0.000,8.400] arc=360deg\n    boss axis=+z r=0.900 d=1.800 h=9.200 center=[88.000,40.000,8.400] arc=360deg\n    boss axis=+z r=0.900 d=1.800 h=9.200 center=[40.000,88.000,8.400] arc=360deg\n    boss axis=+z r=0.900 d=1.800 h=9.200 center=[0.000,88.000,8.400] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 19.562906,
+          "ok": true,
+          "part": "corner-cafe-block",
+          "text": "OK [19.56ms]\n- corner-cafe-block: V=1160 F=1980 WT=ok NM=0 B=0 g=0 vol=0.00154 bbox=[-0.09,-0.09,0.00]..[0.09,0.09,0.10] size=[0.19,0.19,0.10]\n  tags: imported(1980)\nfeatures(corner-cafe-block): size=[0.190,0.190,0.098] center=[0.000,0.000,0.049] sym=none wall_min=0.000 wall_p01=0.000 wall_med=0.004\n  planes(16) (top 6 of 16):\n    +z @ z=0.004 area=0.036 center=[0.000,0.000,0.004] span=[0.190,0.190,0.000]\n    -z @ z=0.000 area=0.036 center=[0.000,0.000,0.000] span=[0.190,0.190,0.000]\n    -z @ z=0.082 area=0.017 center=[0.019,0.019,0.082] span=[0.164,0.164,0.000]\n    +z @ z=0.044 area=0.016 center=[0.019,0.019,0.044] span=[0.162,0.162,0.000]\n    -z @ z=0.040 area=0.016 center=[0.019,0.019,0.040] span=[0.162,0.162,0.000]\n    +z @ z=0.084 area=0.016 center=[0.019,0.019,0.084] span=[0.160,0.160,0.000]\n  cylinders(9):\n    boss axis=+z r=0.008 d=0.016 h=0.014 center=[0.050,0.000,0.091] arc=360deg\n    boss axis=+z r=0.005 d=0.010 h=0.001 center=[0.000,0.088,0.014] arc=360deg\n    boss axis=+z r=0.005 d=0.010 h=0.001 center=[0.088,0.000,0.014] arc=360deg\n    boss axis=+z r=0.005 d=0.010 h=0.001 center=[0.040,0.088,0.014] arc=360deg\n    boss axis=+z r=0.005 d=0.010 h=0.001 center=[0.088,0.040,0.014] arc=360deg\n    boss axis=+z r=0.001 d=0.002 h=0.009 center=[0.040,0.088,0.008] arc=360deg\n    boss axis=+z r=0.001 d=0.002 h=0.009 center=[0.000,0.088,0.008] arc=360deg\n    boss axis=+z r=0.001 d=0.002 h=0.009 center=[0.088,0.000,0.008] arc=360deg\n    boss axis=+z r=0.001 d=0.002 h=0.009 center=[0.088,0.040,0.008] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    }
+  ]
+}

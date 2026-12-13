@@ -1,0 +1,723 @@
+{
+  "pack": "audio-acoustics-pack",
+  "title_zh": "音频与声学 3D 零件库",
+  "title_en": "Audio & Acoustics 3D Parts Library",
+  "version": "1.0.0",
+  "created": "2026-12-13",
+  "generator": "forma 0.4.6 (headless CSG, Z-up, millimetres)",
+  "preview_render": "forma render --view iso --size 1024",
+  "license_note": "Models are offline exports of forma (GPL-3.0 tool); no forma source or WASM bundled.",
+  "count": 10,
+  "parts": [
+    {
+      "slug": "bookshelf-speaker-cabinet",
+      "name_zh": "书架音箱箱体（含低音/高音开孔与倒相管）",
+      "name_en": "Bookshelf Speaker Cabinet (2-way bass-reflex)",
+      "category": "enclosure",
+      "material": "Walnut-veneer MDF",
+      "unit": "mm",
+      "specs": {
+        "envelope_mm": "200 W × 250 D × 340 H",
+        "wall_thickness_mm": 18,
+        "internal_volume_L": 10.6,
+        "woofer_cutout": "Ø140 through, Ø164 × 6 recess (6.5\" driver), 4× Ø4.4 on PCD 152",
+        "tweeter_cutout": "Ø26 through, Ø100 × 4 recess, 4× Ø3.2 on PCD 76",
+        "bass_reflex_port": "Ø42 ID × 150 long, Ø62→Ø42 front flare",
+        "port_tuning_est": "≈ 46 Hz (Helmholtz est., 10.6 L net, end-corrected)",
+        "rear_terminal": "80 × 100 × 6 cup, 2× Ø10 binding-post holes"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 12,
+        "triangles": 3034,
+        "vertices": 1495,
+        "volume_mm3": 5995163.91,
+        "surface_area_mm2": 721676.29,
+        "bbox_min_mm": [
+          -100,
+          -125,
+          0
+        ],
+        "bbox_max_mm": [
+          100,
+          125,
+          340
+        ],
+        "size_mm": [
+          200,
+          250,
+          340
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 3034,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/bookshelf-speaker-cabinet.glb",
+        "step": "models/bookshelf-speaker-cabinet.step",
+        "stl": "models/bookshelf-speaker-cabinet.stl",
+        "png": "previews/bookshelf-speaker-cabinet.png",
+        "forma": "forma-src/bookshelf-speaker-cabinet.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 90660,
+        "step": 73058,
+        "stl": 151784
+      }
+    },
+    {
+      "slug": "waveguide-tweeter-horn",
+      "name_zh": "波导高音号角面板",
+      "name_en": "Waveguide Tweeter Horn Faceplate",
+      "category": "acoustic",
+      "material": "Black anodized aluminium",
+      "unit": "mm",
+      "specs": {
+        "flange_mm": "120 × 120 × 6, R10 corners",
+        "waveguide_body": "Ø108 × 24",
+        "throat_diameter_mm": 26,
+        "mouth_diameter_mm": 96,
+        "waveguide_depth_mm": 24,
+        "profile": "oblate-spheroid-like flare, 11 control points, 128 segs",
+        "mounting": "4× M4 countersunk (Ø4.5 / Ø9.2 × 90°) at 100 × 100",
+        "tweeter_mount": "Ø52 × 4 rear recess, 3× M3 on PCD 40"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 8,
+        "triangles": 5670,
+        "vertices": 2821,
+        "volume_mm3": 190870.03,
+        "surface_area_mm2": 37925.73,
+        "bbox_min_mm": [
+          -60,
+          -60,
+          0
+        ],
+        "bbox_max_mm": [
+          60,
+          60,
+          24
+        ],
+        "size_mm": [
+          120,
+          120,
+          24
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 5670,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/waveguide-tweeter-horn.glb",
+        "step": "models/waveguide-tweeter-horn.step",
+        "stl": "models/waveguide-tweeter-horn.stl",
+        "png": "previews/waveguide-tweeter-horn.png",
+        "forma": "forma-src/waveguide-tweeter-horn.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 137516,
+        "step": 646537,
+        "stl": 283584
+      }
+    },
+    {
+      "slug": "knurled-volume-knob",
+      "name_zh": "滚花金属音量旋钮（D 型轴孔）",
+      "name_en": "Knurled Metal Volume Knob (6 mm D-shaft)",
+      "category": "control",
+      "material": "Brushed aluminium",
+      "unit": "mm",
+      "specs": {
+        "outer_diameter_mm": 36,
+        "height_mm": 24,
+        "knurl": "40 flutes, Ø1.8 cutters on R18.4",
+        "top": "chamfer 1.2 → R15, Ø25 × 0.7 dish",
+        "indicator": "1.6 × 4.5 × 1 notch",
+        "shaft_bore": "6 mm D-shaft, flat at 4.5 mm, 15 deep",
+        "set_screw": "M2.5 radial grub hole (Ø2.5) at z=8",
+        "skirt": "Ø31 × 3 underside recess, Ø12 hub"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 1,
+        "triangles": 3048,
+        "vertices": 1524,
+        "volume_mm3": 20983.69,
+        "surface_area_mm2": 5676.49,
+        "bbox_min_mm": [
+          -18,
+          -18,
+          0
+        ],
+        "bbox_max_mm": [
+          18,
+          18,
+          24
+        ],
+        "size_mm": [
+          36,
+          36,
+          24
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 3056,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/knurled-volume-knob.glb",
+        "step": "models/knurled-volume-knob.step",
+        "stl": "models/knurled-volume-knob.stl",
+        "png": "previews/knurled-volume-knob.png",
+        "forma": "forma-src/knurled-volume-knob.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 90856,
+        "step": 474885,
+        "stl": 152884
+      }
+    },
+    {
+      "slug": "xlr-panel-flange",
+      "name_zh": "XLR 卡农插座面板法兰",
+      "name_en": "XLR D-Series Panel Mount Flange",
+      "category": "connector",
+      "material": "Nickel-plated zinc die-cast",
+      "unit": "mm",
+      "specs": {
+        "flange_mm": "26 × 31 × 3, R2.5 corners, 0.6 chamfer",
+        "body": "Ø24 × 22 (fits Ø24 D-series panel cutout)",
+        "mounting_holes": "2× M3 (Ø3.2) countersunk, diagonal 19 × 24",
+        "connector_bore": "Ø19 × 12 deep, 2.6 × 3 key slot",
+        "latch": "7 × 3.6 × 1.5 top push-latch recess + 3.2 × 3.2 latch slot",
+        "insert": "3-pin XLR, Ø3.2 pin holes"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 6,
+        "triangles": 1536,
+        "vertices": 758,
+        "volume_mm3": 8431.13,
+        "surface_area_mm2": 4670.9,
+        "bbox_min_mm": [
+          -13,
+          -15.5,
+          -22
+        ],
+        "bbox_max_mm": [
+          13,
+          15.5,
+          3
+        ],
+        "size_mm": [
+          26,
+          31,
+          25
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 1536,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/xlr-panel-flange.glb",
+        "step": "models/xlr-panel-flange.step",
+        "stl": "models/xlr-panel-flange.stl",
+        "png": "previews/xlr-panel-flange.png",
+        "forma": "forma-src/xlr-panel-flange.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 47400,
+        "step": 95414,
+        "stl": 76884
+      }
+    },
+    {
+      "slug": "monitor-isolation-stand",
+      "name_zh": "桌面监听音箱 15° 仰角减震支架",
+      "name_en": "Desktop Monitor Isolation Stand (15° tilt)",
+      "category": "stand",
+      "material": "Powder-coated steel",
+      "unit": "mm",
+      "specs": {
+        "footprint_mm": "180 W × 200 D",
+        "tilt_angle_deg": 15,
+        "front_height_mm": 40,
+        "rear_height_mm": 93.6,
+        "plate_thickness_mm": 8,
+        "front_lip_stop_mm": "8 deep × 10 high",
+        "lightening_cutouts": "4× Ø32 through both plates + 110 × 22 front window",
+        "ribs": "2 top (inclined) + 2 bottom, 6 mm",
+        "isolation_feet": "4× Ø20 × 4 decoupling pads"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 9,
+        "triangles": 2394,
+        "vertices": 1181,
+        "volume_mm3": 601322.31,
+        "surface_area_mm2": 170433.26,
+        "bbox_min_mm": [
+          -90,
+          -100,
+          -4
+        ],
+        "bbox_max_mm": [
+          90,
+          100,
+          93.59
+        ],
+        "size_mm": [
+          180,
+          200,
+          97.59
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 2394,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/monitor-isolation-stand.glb",
+        "step": "models/monitor-isolation-stand.step",
+        "stl": "models/monitor-isolation-stand.stl",
+        "png": "previews/monitor-isolation-stand.png",
+        "forma": "forma-src/monitor-isolation-stand.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 73388,
+        "step": 59685,
+        "stl": 119784
+      }
+    },
+    {
+      "slug": "mic-shockmount-frame",
+      "name_zh": "电容麦克风防震架主体环",
+      "name_en": "Condenser Mic Shockmount Frame",
+      "category": "mount",
+      "material": "Glass-filled nylon",
+      "unit": "mm",
+      "specs": {
+        "outer_ring_mm": "Ø110 / Ø98 × 12",
+        "inner_cradle_mm": "Ø64 / Ø54 × 12 (fits Ø48–54 mics)",
+        "anchor_posts": "4 outer + 4 inner, Ø6 with Ø8.4 retaining caps",
+        "elastic_cords": "8× Ø2.2 cat's-cradle cords (modelled solid)",
+        "stand_thread": "5/8\"-27 UNS boss Ø26 × 26, tap drill Ø14.3",
+        "pivot": "Ø16 × 20 pivot boss, Ø6 bolt hole"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 11,
+        "triangles": 4820,
+        "vertices": 2390,
+        "volume_mm3": 53445.89,
+        "surface_area_mm2": 27322.68,
+        "bbox_min_mm": [
+          -105,
+          -55,
+          -7
+        ],
+        "bbox_max_mm": [
+          55,
+          55,
+          19
+        ],
+        "size_mm": [
+          160,
+          110,
+          26
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 4822,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/mic-shockmount-frame.glb",
+        "step": "models/mic-shockmount-frame.step",
+        "stl": "models/mic-shockmount-frame.stl",
+        "png": "previews/mic-shockmount-frame.png",
+        "forma": "forma-src/mic-shockmount-frame.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 144816,
+        "step": 784103,
+        "stl": 241184
+      }
+    },
+    {
+      "slug": "headphone-desk-clamp",
+      "name_zh": "夹桌式耳机挂架",
+      "name_en": "Desk-Clamp Headphone Hanger",
+      "category": "accessory",
+      "material": "Matte aluminium",
+      "unit": "mm",
+      "specs": {
+        "desk_thickness_range_mm": "0 – 45 (with M8 screw)",
+        "clamp_width_mm": 40,
+        "jaw_thickness_mm": 10,
+        "jaw_depth_mm": 75,
+        "clamp_screw": "M8 boss Ø18, tap drill Ø6.8",
+        "anti_slip": "4 jaw ridges 2 × 1.2",
+        "saddle": "R30 convex × 70 wide headband saddle",
+        "front_lip_mm": "5 × 70, 10 above saddle"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 1,
+        "triangles": 866,
+        "vertices": 433,
+        "volume_mm3": 178666.95,
+        "surface_area_mm2": 42666.35,
+        "bbox_min_mm": [
+          -108.28,
+          -35,
+          -62
+        ],
+        "bbox_max_mm": [
+          60,
+          35,
+          55
+        ],
+        "size_mm": [
+          168.28,
+          70,
+          117
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 866,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/headphone-desk-clamp.glb",
+        "step": "models/headphone-desk-clamp.step",
+        "stl": "models/headphone-desk-clamp.stl",
+        "png": "previews/headphone-desk-clamp.png",
+        "forma": "forma-src/headphone-desk-clamp.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 28452,
+        "step": 56933,
+        "stl": 43384
+      }
+    },
+    {
+      "slug": "qrd-diffuser-panel",
+      "name_zh": "QRD 7 阶二次余数声学扩散板",
+      "name_en": "QRD N=7 Quadratic Residue Diffuser",
+      "category": "acoustic",
+      "material": "Ash plywood",
+      "unit": "mm",
+      "specs": {
+        "panel_mm": "360 × 600 × 110",
+        "prime_N": 7,
+        "sequence": "n² mod 7 = [0, 1, 4, 2, 2, 4, 1]",
+        "design_frequency_hz": 1000,
+        "unit_depth_mm": 24.5,
+        "well_depths_mm": "[0, 24.5, 98, 49, 49, 98, 24.5]",
+        "well_width_mm": 48,
+        "fin_thickness_mm": 3,
+        "upper_freq_limit_hz": "≈ 3570 (c/2w)",
+        "backing_frame": "12 mm back + 12 mm end rails, 4× Ø6 hanging holes"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 0,
+        "triangles": 538,
+        "vertices": 271,
+        "volume_mm3": 14273566.69,
+        "surface_area_mm2": 1072529.35,
+        "bbox_min_mm": [
+          -180,
+          -300,
+          0
+        ],
+        "bbox_max_mm": [
+          180,
+          300,
+          110
+        ],
+        "size_mm": [
+          360,
+          600,
+          110
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 538,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/qrd-diffuser-panel.glb",
+        "step": "models/qrd-diffuser-panel.step",
+        "stl": "models/qrd-diffuser-panel.stl",
+        "png": "previews/qrd-diffuser-panel.png",
+        "forma": "forma-src/qrd-diffuser-panel.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 18696,
+        "step": 47260,
+        "stl": 26984
+      }
+    },
+    {
+      "slug": "dac-amp-enclosure",
+      "name_zh": "便携耳放 CNC 铝合金外壳",
+      "name_en": "Portable DAC/Amp CNC Aluminium Enclosure",
+      "category": "enclosure",
+      "material": "Anodized 6061 aluminium",
+      "unit": "mm",
+      "specs": {
+        "envelope_mm": "70 × 120 × 22",
+        "corner_radius_mm": 6,
+        "wall_thickness_mm": 3,
+        "front_io": "3.5 mm jack Ø6, 4.4 mm Pentaconn Ø8, volume Ø16 × 1.5 recess + Ø7 shaft, LED Ø3",
+        "rear_io": "USB-C 9.2 × 3.4 slot, 8 × 2.4 switch slot",
+        "grip_flutes": "10× Ø1.8 side flutes",
+        "cooling_grooves": "8× 2 × 1 top grooves",
+        "screws": "4× M2 bottom (Ø2.2)",
+        "note": "top edge 1.5 mm round; bottom edge left sharp (forma bevel limit)"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 9,
+        "triangles": 1932,
+        "vertices": 950,
+        "volume_mm3": 65857.98,
+        "surface_area_mm2": 46929.22,
+        "bbox_min_mm": [
+          -35,
+          -60,
+          0
+        ],
+        "bbox_max_mm": [
+          35,
+          60,
+          22
+        ],
+        "size_mm": [
+          70,
+          120,
+          22
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 1932,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/dac-amp-enclosure.glb",
+        "step": "models/dac-amp-enclosure.step",
+        "stl": "models/dac-amp-enclosure.stl",
+        "png": "previews/dac-amp-enclosure.png",
+        "forma": "forma-src/dac-amp-enclosure.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 60132,
+        "step": 192466,
+        "stl": 96684
+      }
+    },
+    {
+      "slug": "cable-comb-organizer",
+      "name_zh": "音频线束理线梳",
+      "name_en": "Audio Cable Comb Organizer (8-ch)",
+      "category": "accessory",
+      "material": "ABS / PA12",
+      "unit": "mm",
+      "specs": {
+        "body_mm": "200 × 24 × 30",
+        "flange_mm": "240 × 24 × 5",
+        "channels": 8,
+        "pitch_mm": 22,
+        "cable_bore": "Ø8.4 (fits Ø6–8 audio/XLR cable)",
+        "snap_neck_mm": 5.5,
+        "entry_chamfer": "45°, 5 mm",
+        "mounting": "2× M5 countersunk at 224 c/c"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "open_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 2,
+        "triangles": 1958,
+        "vertices": 977,
+        "volume_mm3": 126609.31,
+        "surface_area_mm2": 30198.44,
+        "bbox_min_mm": [
+          -120,
+          -12,
+          0
+        ],
+        "bbox_max_mm": [
+          120,
+          12,
+          30
+        ],
+        "size_mm": [
+          240,
+          24,
+          30
+        ],
+        "stl": {
+          "watertight": true,
+          "triangles": 1958,
+          "non_manifold_edges": 0,
+          "boundary_edges": 0
+        }
+      },
+      "files": {
+        "glb": "models/cable-comb-organizer.glb",
+        "step": "models/cable-comb-organizer.step",
+        "stl": "models/cable-comb-organizer.stl",
+        "png": "previews/cable-comb-organizer.png",
+        "forma": "forma-src/cable-comb-organizer.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 62864,
+        "step": 153153,
+        "stl": 97984
+      }
+    }
+  ]
+}

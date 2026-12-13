@@ -1,0 +1,490 @@
+{
+  "pack": "aerospace-vehicle-pack",
+  "title": "航空航天与载具机械部件 3D 库",
+  "version": "1.0.0",
+  "generated": "2026-12-13T18:05:58+09:00",
+  "tool": "Sculta forma 0.4.6 CLI (GPL-3.0) - used offline only to export glb/stl/step + 768px quad PNG; forma source/WASM NOT included",
+  "units": "mm (GLB stored in metres per glTF spec)",
+  "up_axis": "Z (forma source / STL / STEP) · Y (glTF)",
+  "license_note": "Models: original parametric designs in forma-src/. Viewer vendors three.js r170 (MIT, preview/vendor/LICENSE-three.txt).",
+  "summary": {
+    "models": 10,
+    "watertight": 10,
+    "triangles": 143686,
+    "vertices": 71463,
+    "model_files": 30,
+    "bytes_models": 35570176
+  },
+  "models": [
+    {
+      "id": "01-turbofan-compressor-blisk",
+      "name": "涡扇发动机整体压气机叶盘",
+      "category": "航空发动机",
+      "description": "Ø240mm 整体叶盘（Blisk）：锥形中心轮毂一体成型，Ø36 轴孔带 8mm 键槽与前后倒角，轮毂前缘 R 倒角，18 片带 26° 扭转与 30° 安装角的压气机叶片，后端带平衡凸缘与 12 个减重孔。",
+      "specs": {
+        "外径": "Ø240 mm",
+        "叶片数": "18 片（扭转 26°，安装角 30°）",
+        "轴孔": "Ø36 + 8 mm 键槽",
+        "材料建议": "Ti-6Al-4V 五轴整体铣削"
+      },
+      "dimensions_mm": [
+        238.8,
+        238.9,
+        81.0
+      ],
+      "triangles": 16844,
+      "vertices": 8392,
+      "volume_mm3": 898547.2,
+      "parts": 2,
+      "components": 2,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 32,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/01-turbofan-compressor-blisk.stl ; forma inspect --json --unit m models/01-turbofan-compressor-blisk.glb"
+      },
+      "bytes": {
+        "glb": 407608,
+        "stl": 842284,
+        "step": 8584505,
+        "preview": 319285,
+        "src": 748
+      },
+      "files": {
+        "glb": "models/01-turbofan-compressor-blisk.glb",
+        "stl": "models/01-turbofan-compressor-blisk.stl",
+        "step": "models/01-turbofan-compressor-blisk.step",
+        "preview": "previews/01-turbofan-compressor-blisk.png",
+        "src": "forma-src/01-turbofan-compressor-blisk.forma"
+      }
+    },
+    {
+      "id": "02-rocket-laval-nozzle",
+      "name": "火箭推力室拉瓦尔喷管",
+      "category": "火箭推进",
+      "description": "高 282mm 推力室+拉瓦尔喷管：Ø112 圆柱燃烧室 → 余弦收敛段 → Ø48 喉部 → 钟形扩张段至 Ø180 出口；4mm 等壁厚内腔，顶部 Ø184 安装法兰带 12 个 Ø9 螺栓孔，外壁 4 道环向加强筋 + 8 条纵向筋条。",
+      "specs": {
+        "喉部直径": "Ø48 mm",
+        "出口直径": "Ø180 mm（面积比≈14）",
+        "壁厚": "4 mm",
+        "法兰": "Ø184 × 14 mm，12×Ø9 / PCD160"
+      },
+      "dimensions_mm": [
+        186.0,
+        186.0,
+        282.0
+      ],
+      "triangles": 58708,
+      "vertices": 29350,
+      "volume_mm3": 950696.0,
+      "parts": 3,
+      "components": 10,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/02-rocket-laval-nozzle.stl ; forma inspect --json --unit m models/02-rocket-laval-nozzle.glb"
+      },
+      "bytes": {
+        "glb": 1212892,
+        "stl": 2935484,
+        "step": 11966969,
+        "preview": 204572,
+        "src": 5430
+      },
+      "files": {
+        "glb": "models/02-rocket-laval-nozzle.glb",
+        "stl": "models/02-rocket-laval-nozzle.stl",
+        "step": "models/02-rocket-laval-nozzle.step",
+        "preview": "previews/02-rocket-laval-nozzle.png",
+        "src": "forma-src/02-rocket-laval-nozzle.forma"
+      }
+    },
+    {
+      "id": "03-satellite-solar-wing-panel",
+      "name": "卫星太阳能翼板结构单元",
+      "category": "航天结构",
+      "description": "360×220×22mm 翼板单元：18mm 高三角桁架镂空背框（32 个三角减重孔，8mm 桁条），3mm 面板，正面 16×8=128 片 GaAs 电池片分格凸台阵列，一侧 4 个折叠铰链耳座带 Ø6.4 连接销孔，四角 Ø5.5 安装孔。",
+      "specs": {
+        "外形": "360 × 220 × 22 mm",
+        "电池片": "128 片 20 × 23.5 mm",
+        "铰链": "4 耳座 · Ø6.4 销孔 · 轴线沿 Y",
+        "减重": "背框三角桁架 32 孔"
+      },
+      "dimensions_mm": [
+        381.0,
+        220.0,
+        21.9
+      ],
+      "triangles": 3398,
+      "vertices": 1945,
+      "volume_mm3": 1041371.6,
+      "parts": 3,
+      "components": 131,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/03-satellite-solar-wing-panel.stl ; forma inspect --json --unit m models/03-satellite-solar-wing-panel.glb"
+      },
+      "bytes": {
+        "glb": 144592,
+        "stl": 169984,
+        "step": 989689,
+        "preview": 74124,
+        "src": 3020
+      },
+      "files": {
+        "glb": "models/03-satellite-solar-wing-panel.glb",
+        "stl": "models/03-satellite-solar-wing-panel.stl",
+        "step": "models/03-satellite-solar-wing-panel.step",
+        "preview": "previews/03-satellite-solar-wing-panel.png",
+        "src": "forma-src/03-satellite-solar-wing-panel.forma"
+      }
+    },
+    {
+      "id": "04-spacecraft-docking-ring",
+      "name": "航天器对接环法兰",
+      "category": "航天结构",
+      "description": "Ø260mm 异体同构式对接环：18mm 厚环形法兰盘 + 34mm 内圈凸缘，法兰面内圈 6mm 宽密封槽，周向 20 个 Ø9 沉头螺栓孔（Ø15 沉孔），3 片 20° 内倾梯形对准导向瓣（带三角减重孔与根部加强）。",
+      "specs": {
+        "外径/内径": "Ø260 / Ø184 mm",
+        "螺栓孔": "20 × Ø9，沉孔 Ø15，PCD 244",
+        "导向瓣": "3 片 · 高 100 mm · 内倾 20°",
+        "密封槽": "宽 6 × 深 5 mm"
+      },
+      "dimensions_mm": [
+        260.0,
+        260.0,
+        103.3
+      ],
+      "triangles": 9182,
+      "vertices": 4549,
+      "volume_mm3": 1656280.3,
+      "parts": 2,
+      "components": 2,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/04-spacecraft-docking-ring.stl ; forma inspect --json --unit m models/04-spacecraft-docking-ring.glb"
+      },
+      "bytes": {
+        "glb": 265408,
+        "stl": 459184,
+        "step": 487272,
+        "preview": 153679,
+        "src": 818
+      },
+      "files": {
+        "glb": "models/04-spacecraft-docking-ring.glb",
+        "stl": "models/04-spacecraft-docking-ring.stl",
+        "step": "models/04-spacecraft-docking-ring.step",
+        "preview": "previews/04-spacecraft-docking-ring.png",
+        "src": "forma-src/04-spacecraft-docking-ring.forma"
+      }
+    },
+    {
+      "id": "05-ventilated-brake-rotor",
+      "name": "打孔通风刹车盘",
+      "category": "赛车底盘",
+      "description": "Ø330×32mm 双层摩擦盘：上下 9mm 摩擦面之间 36 片 12° 弧向通风散热风道叶片，盘面 54 个 Ø7 交叉打孔（3 圈错位），中心 64mm 高阶梯式安装帽，Ø66 中心孔与 5×Ø14 螺栓孔（PCD 114.3），帽壁 10 个通风缺口。",
+      "specs": {
+        "外径 × 厚": "Ø330 × 29 mm 盘体",
+        "通风叶片": "36 片 · 12° 弧向",
+        "打孔": "54 × Ø7 三圈错位",
+        "安装帽": "5×Ø14 · PCD 114.3 · 中心孔 Ø66"
+      },
+      "dimensions_mm": [
+        330.0,
+        330.0,
+        64.0
+      ],
+      "triangles": 16132,
+      "vertices": 7754,
+      "volume_mm3": 1958942.8,
+      "parts": 2,
+      "components": 2,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/05-ventilated-brake-rotor.stl ; forma inspect --json --unit m models/05-ventilated-brake-rotor.glb"
+      },
+      "bytes": {
+        "glb": 462540,
+        "stl": 806684,
+        "step": 438959,
+        "preview": 109632,
+        "src": 884
+      },
+      "files": {
+        "glb": "models/05-ventilated-brake-rotor.glb",
+        "stl": "models/05-ventilated-brake-rotor.stl",
+        "step": "models/05-ventilated-brake-rotor.step",
+        "preview": "previews/05-ventilated-brake-rotor.png",
+        "src": "forma-src/05-ventilated-brake-rotor.forma"
+      }
+    },
+    {
+      "id": "06-forged-multisport-wheel-rim",
+      "name": "多辐锻造汽车轮毂",
+      "category": "赛车底盘",
+      "description": "Ø450×210mm（18×8J 级）锻造轮毂：外唇/内桶双阶梯轮辋（6mm 壁厚，含胎圈座、驼峰与深槽），5 组 Y 型双辐（10 辐）锻造轮辐，中心 Ø73 中心孔 + Ø84 盖沉孔，5×Ø14 螺栓孔（PCD 114.3）带锥面沉孔，内桶气门嘴凸台与 Ø9 孔。",
+      "specs": {
+        "规格": "Ø450 × 210 mm（约 18×8J）",
+        "轮辐": "5×2 Y 型锻造辐",
+        "PCD": "5 × 114.3 · 中心孔 Ø73",
+        "偏距": "轮面位于外侧 ET≈+45"
+      },
+      "dimensions_mm": [
+        450.0,
+        450.0,
+        210.0
+      ],
+      "triangles": 10192,
+      "vertices": 5066,
+      "volume_mm3": 3530893.0,
+      "parts": 2,
+      "components": 2,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/06-forged-multisport-wheel-rim.stl ; forma inspect --json --unit m models/06-forged-multisport-wheel-rim.glb"
+      },
+      "bytes": {
+        "glb": 288964,
+        "stl": 509684,
+        "step": 492489,
+        "preview": 166482,
+        "src": 1214
+      },
+      "files": {
+        "glb": "models/06-forged-multisport-wheel-rim.glb",
+        "stl": "models/06-forged-multisport-wheel-rim.stl",
+        "step": "models/06-forged-multisport-wheel-rim.step",
+        "preview": "previews/06-forged-multisport-wheel-rim.png",
+        "src": "forma-src/06-forged-multisport-wheel-rim.forma"
+      }
+    },
+    {
+      "id": "07-aero-rear-wing-assembly",
+      "name": "赛车空气动力学尾翼与端板组件",
+      "category": "空气动力学",
+      "description": "翼展 420mm 双层尾翼：倒置 NACA 6412 主翼（弦长 120mm，攻角 8°）+ 上层襟翼（弦长 72mm，攻角 32°）双层翼型截面，左右异形端板带 5 道导流百叶槽与底部切口，双鹅颈式（Swan-neck）支撑架从翼面上方吊挂，带底座安装板与 4 个 M6 孔。",
+      "specs": {
+        "翼展": "420 mm（含端板）",
+        "主翼 / 襟翼": "NACA 6412 倒置 · 弦长 120 / 72 mm",
+        "攻角": "主翼 8° · 襟翼 32°",
+        "支撑": "双鹅颈 · 间距 180 mm"
+      },
+      "dimensions_mm": [
+        261.0,
+        412.0,
+        252.0
+      ],
+      "triangles": 1648,
+      "vertices": 800,
+      "volume_mm3": 1110882.6,
+      "parts": 4,
+      "components": 6,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/07-aero-rear-wing-assembly.stl ; forma inspect --json --unit m models/07-aero-rear-wing-assembly.glb"
+      },
+      "bytes": {
+        "glb": 55756,
+        "stl": 82484,
+        "step": 331254,
+        "preview": 51377,
+        "src": 3518
+      },
+      "files": {
+        "glb": "models/07-aero-rear-wing-assembly.glb",
+        "stl": "models/07-aero-rear-wing-assembly.stl",
+        "step": "models/07-aero-rear-wing-assembly.step",
+        "preview": "previews/07-aero-rear-wing-assembly.png",
+        "src": "forma-src/07-aero-rear-wing-assembly.forma"
+      }
+    },
+    {
+      "id": "08-landing-gear-oleo-strut",
+      "name": "航空起落架减震支柱组件",
+      "category": "航空起落架",
+      "description": "高 394mm 油气式减震支柱：Ø68 上段主油气筒体带顶部 Ø40 横置耳轴与端盖、侧向撑杆耳座，Ø48 镀铬活塞杆与密封压盖，前侧上下两节防扭剪刀臂（3 个 Ø14 铰销），底部轮叉座与 Ø32 机轮轴，左右双侧机轮轴套与 6 孔法兰。",
+      "specs": {
+        "总高": "≈394 mm",
+        "筒体 / 活塞杆": "Ø68 / Ø48 镀铬",
+        "机轮轴": "Ø32 × 230 mm",
+        "法兰": "Ø92 · 6 × Ø8 螺栓孔"
+      },
+      "dimensions_mm": [
+        240.0,
+        170.0,
+        394.0
+      ],
+      "triangles": 9056,
+      "vertices": 4508,
+      "volume_mm3": 1948512.9,
+      "parts": 6,
+      "components": 9,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/08-landing-gear-oleo-strut.stl ; forma inspect --json --unit m models/08-landing-gear-oleo-strut.glb"
+      },
+      "bytes": {
+        "glb": 258644,
+        "stl": 452884,
+        "step": 385045,
+        "preview": 97031,
+        "src": 1825
+      },
+      "files": {
+        "glb": "models/08-landing-gear-oleo-strut.glb",
+        "stl": "models/08-landing-gear-oleo-strut.stl",
+        "step": "models/08-landing-gear-oleo-strut.step",
+        "preview": "previews/08-landing-gear-oleo-strut.png",
+        "src": "forma-src/08-landing-gear-oleo-strut.forma"
+      }
+    },
+    {
+      "id": "09-rotorcraft-swashplate-hub",
+      "name": "直升机旋翼桨毂核心座",
+      "category": "旋翼机",
+      "description": "Ø220mm 四桨叶桨毂核心座：Ø92×76 中心毂体，24 齿渐开线式花键主轴孔（Ø40/Ø46），4 组对称挥舞/变距铰链双耳叉（Ø11 铰销孔，耳距 18mm），底部 Ø216 斜盘安装环（12 个 Ø8 孔）与 4 条三角加强筋。",
+      "specs": {
+        "外径": "Ø220 mm",
+        "主轴花键": "24 齿 · Ø40 / Ø46",
+        "铰链耳叉": "4 组 · Ø11 销孔 · 耳距 18 mm",
+        "斜盘环": "Ø216 / Ø184 · 12 × Ø8"
+      },
+      "dimensions_mm": [
+        220.0,
+        220.0,
+        83.0
+      ],
+      "triangles": 6558,
+      "vertices": 3231,
+      "volume_mm3": 693771.1,
+      "parts": 2,
+      "components": 2,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/09-rotorcraft-swashplate-hub.stl ; forma inspect --json --unit m models/09-rotorcraft-swashplate-hub.glb"
+      },
+      "bytes": {
+        "glb": 190576,
+        "stl": 327984,
+        "step": 657180,
+        "preview": 131096,
+        "src": 2807
+      },
+      "files": {
+        "glb": "models/09-rotorcraft-swashplate-hub.glb",
+        "stl": "models/09-rotorcraft-swashplate-hub.stl",
+        "step": "models/09-rotorcraft-swashplate-hub.step",
+        "preview": "previews/09-rotorcraft-swashplate-hub.png",
+        "src": "forma-src/09-rotorcraft-swashplate-hub.forma"
+      }
+    },
+    {
+      "id": "10-rover-rocker-bogie-arm",
+      "name": "火星车摇臂悬架镂空减重主梁",
+      "category": "行星车",
+      "description": "轴承中心距 440mm（总长 508mm）折弯式摇臂主梁（中部上拱 12°）：50mm 高箱型/工字截面——30mm 宽外缘翼缘 + 12mm 腹板 + 24mm 宽孔缘加强环，沿梁体 12 个交替三角/梯形等强度镂空减重孔，两端与中部共 3 处 Ø56 轴承关节耳座（Ø32 轴承孔）与端面法兰。",
+      "specs": {
+        "长度": "≈440 mm 中心距 2×220",
+        "截面": "50 × 30 mm 翼缘 + 12 mm 腹板",
+        "轴承座": "3 × Ø56 · 轴承孔 Ø32",
+        "减重孔": "12 个三角/梯形"
+      },
+      "dimensions_mm": [
+        508.0,
+        50.0,
+        114.0
+      ],
+      "triangles": 11968,
+      "vertices": 5868,
+      "volume_mm3": 607689.0,
+      "parts": 2,
+      "components": 4,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "command": "forma inspect --json --unit mm models/10-rover-rocker-bogie-arm.stl ; forma inspect --json --unit m models/10-rover-rocker-bogie-arm.glb"
+      },
+      "bytes": {
+        "glb": 368408,
+        "stl": 598484,
+        "step": 396286,
+        "preview": 95373,
+        "src": 3823
+      },
+      "files": {
+        "glb": "models/10-rover-rocker-bogie-arm.glb",
+        "stl": "models/10-rover-rocker-bogie-arm.stl",
+        "step": "models/10-rover-rocker-bogie-arm.step",
+        "preview": "previews/10-rover-rocker-bogie-arm.png",
+        "src": "forma-src/10-rover-rocker-bogie-arm.forma"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D 资产库总门户 · 3d-asset-hub</title>
+<meta name="description" content="本地 3D 零件资产库统一浏览器：按包筛选、实时搜索、PBR/白模/线框/剖切视图与多格式下载。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<a class="skip" href="#viewport">跳到 3D 画布</a>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>3D 资产库总门户</h1>
+      <p class="sub" id="stats">正在读取 catalog.json…</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button class="theme-switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="切换昼夜主题（当前：暗色）" title="昼夜切换">
+      <span class="knob" aria-hidden="true">
+        <svg class="ico moon" viewBox="0 0 20 20"><g id="dotsMoon"></g></svg>
+        <svg class="ico sun" viewBox="0 0 20 20"><g id="dotsSun"></g></svg>
+      </span>
+    </button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="panel left" aria-label="资产检索">
+    <div class="search">
+      <label for="q" class="vh">搜索模型</label>
+      <input id="q" type="search" placeholder="搜索模型名 / 包名 / 分类" autocomplete="off" spellcheck="false">
+      <button id="clearQ" class="icon-btn" type="button" aria-label="清空搜索" hidden>×</button>
+    </div>
+    <div class="hits" id="hits" aria-live="polite"></div>
+    <div class="chips" id="packChips" role="group" aria-label="按资产包筛选"></div>
+    <button class="list-toggle" id="listToggle" type="button" aria-expanded="true" aria-controls="modelList">收起模型列表</button>
+    <ul class="model-list" id="modelList" aria-label="模型列表"></ul>
+  </aside>
+
+  <main class="stage">
+    <div class="viewport" id="viewport" tabindex="-1" aria-label="3D 预览画布（拖动旋转，滚轮或双指缩放，R 键复位）">
+      <canvas id="c"></canvas>
+      <div class="overlay loading" id="loading" hidden><span class="spinner" aria-hidden="true"></span><span id="loadingText">加载中…</span></div>
+      <div class="overlay error" id="errorBox" hidden role="alert"></div>
+      <div class="overlay nowebgl" id="noWebgl" hidden role="alert">
+        <strong>当前浏览器不支持 WebGL</strong>
+        <span>3D 预览不可用，但仍可浏览列表、查看参数并下载全部格式。</span>
+      </div>
+      <div class="cap-title" id="capTitle" aria-hidden="true"></div>
+    </div>
+    <div class="toolbar" role="toolbar" aria-label="视图工具">
+      <div class="seg" role="radiogroup" aria-label="渲染视图" id="viewSeg">
+        <button type="button" role="radio" data-view="pbr" aria-checked="true">实体 PBR</button>
+        <button type="button" role="radio" data-view="clay" aria-checked="false">白模</button>
+        <button type="button" role="radio" data-view="wire" aria-checked="false">线框</button>
+        <button type="button" role="radio" data-view="section" aria-checked="false">剖切视图</button>
+      </div>
+      <button type="button" class="btn" id="resetBtn" title="快捷键 R">自动居中 / 重置视角</button>
+      <div class="section-ctl" id="sectionCtl" hidden>
+        <div class="seg small" role="radiogroup" aria-label="剖切轴">
+          <button type="button" role="radio" data-axis="y" aria-checked="true">Y 轴</button>
+          <button type="button" role="radio" data-axis="x" aria-checked="false">X 轴</button>
+        </div>
+        <label for="secRange" class="sec-label">剖切位置 <output id="secOut">50%</output></label>
+        <input id="secRange" type="range" min="0" max="100" value="50" step="1">
+      </div>
+    </div>
+  </main>
+
+  <aside class="panel right" aria-label="参数与下载">
+    <div class="preview-wrap"><img id="pPreview" alt="" hidden><div class="ph" id="pPh">未选择模型</div></div>
+    <p class="pack-name" id="pPack">—</p>
+    <h2 id="pName">请选择模型</h2>
+    <p class="desc" id="pDesc"></p>
+    <dl class="params">
+      <div><dt>外形尺寸</dt><dd id="pDims">—</dd></div>
+      <div><dt>三角面数</dt><dd id="pTris">—</dd></div>
+      <div><dt>水密状态</dt><dd id="pWt">—</dd></div>
+      <div><dt>分类</dt><dd id="pCat">—</dd></div>
+      <div><dt>文件格式</dt><dd id="pFmtCount">—</dd></div>
+    </dl>
+    <h3>下载</h3>
+    <div class="downloads" id="downloads"></div>
+    <p class="hint">拖动旋转 · 滚轮/双指缩放 · 右键平移 · <kbd>R</kbd> 复位</p>
+  </aside>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

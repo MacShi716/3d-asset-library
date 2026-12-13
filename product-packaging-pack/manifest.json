@@ -1,0 +1,601 @@
+{
+ "name": "product-packaging-pack",
+ "title_zh": "现代消费品与工业包装 3D 库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 10,
+ "all_pass": true,
+ "parts": [
+  {
+   "id": "minimalist-perfume-bottle",
+   "name_zh": "极简香水瓶 + 磁吸盖",
+   "name_en": "Minimalist Perfume Bottle + Magnetic Cap",
+   "category": "美妆包装",
+   "default_material": "glass",
+   "highlights": "倒角厚壁玻璃方瓶 + Ø23 颈环 + 方柱磁吸盖（盖内Ø17.2 套口、顶部金属片凹位）",
+   "dimensions_mm": {
+    "x": 60.0,
+    "y": 38.0,
+    "z": 111.0
+   },
+   "volume_mm3": 129374.6,
+   "surface_area_mm2": 34509.1,
+   "triangles": 1842,
+   "vertices": 925,
+   "components": 2,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    }
+   },
+   "files": {
+    "glb": "models/minimalist-perfume-bottle/minimalist-perfume-bottle.glb",
+    "step": "models/minimalist-perfume-bottle/minimalist-perfume-bottle.step",
+    "stl": "models/minimalist-perfume-bottle/minimalist-perfume-bottle.stl",
+    "png": "models/minimalist-perfume-bottle/minimalist-perfume-bottle.png"
+   },
+   "file_bytes": {
+    "glb": 54932,
+    "step": 266218,
+    "stl": 92184,
+    "png": 128254
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/minimalist-perfume-bottle.forma",
+   "pass": true
+  },
+  {
+   "id": "serum-pump-bottle",
+   "name_zh": "按压泵头精华瓶",
+   "name_en": "Serum Pump Bottle",
+   "category": "美妆包装",
+   "default_material": "frosted",
+   "highlights": "Ø32 修长瓶身 + 阶梯肩环 + 36 道滚纹锁环 + 按压泵头与 12° 斜向出液嘴",
+   "dimensions_mm": {
+    "x": 37.32,
+    "y": 32.0,
+    "z": 123.0
+   },
+   "volume_mm3": 28946.2,
+   "surface_area_mm2": 23007.9,
+   "triangles": 4840,
+   "vertices": 2424,
+   "components": 3,
+   "genus": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    }
+   },
+   "files": {
+    "glb": "models/serum-pump-bottle/serum-pump-bottle.glb",
+    "step": "models/serum-pump-bottle/serum-pump-bottle.step",
+    "stl": "models/serum-pump-bottle/serum-pump-bottle.stl",
+    "png": "models/serum-pump-bottle/serum-pump-bottle.png"
+   },
+   "file_bytes": {
+    "glb": 142052,
+    "step": 911240,
+    "stl": 242084,
+    "png": 93140
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/serum-pump-bottle.forma",
+   "pass": true
+  },
+  {
+   "id": "v60-coffee-dripper",
+   "name_zh": "V60 螺旋导流滤杯",
+   "name_en": "V60 Spiral Coffee Dripper",
+   "category": "厨房器具",
+   "default_material": "ceramic",
+   "highlights": "60° 锥形滤杯 + 12 条螺旋导流肋 + Ø21 大滤孔 + 托盘脚环 + 贝塞尔弧形手柄",
+   "dimensions_mm": {
+    "x": 135.93,
+    "y": 122.0,
+    "z": 83.0
+   },
+   "volume_mm3": 131174.9,
+   "surface_area_mm2": 57405.3,
+   "triangles": 3980,
+   "vertices": 1990,
+   "components": 1,
+   "genus": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    }
+   },
+   "files": {
+    "glb": "models/v60-coffee-dripper/v60-coffee-dripper.glb",
+    "step": "models/v60-coffee-dripper/v60-coffee-dripper.step",
+    "stl": "models/v60-coffee-dripper/v60-coffee-dripper.stl",
+    "png": "models/v60-coffee-dripper/v60-coffee-dripper.png"
+   },
+   "file_bytes": {
+    "glb": 96132,
+    "step": 912203,
+    "stl": 199084,
+    "png": 251368
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/v60-coffee-dripper.forma",
+   "pass": true
+  },
+  {
+   "id": "insulated-tumbler-cup",
+   "name_zh": "双层保温随行杯 + 杯盖",
+   "name_en": "Insulated Tumbler + Lid",
+   "category": "厨房器具",
+   "default_material": "metal",
+   "highlights": "上宽下收杯身 + 内置真空夹层（剖切可见）+ 3 道防滑环槽 + 塞入式密封盖 + 直饮口与滑盖",
+   "dimensions_mm": {
+    "x": 70.0,
+    "y": 70.0,
+    "z": 170.8
+   },
+   "volume_mm3": 85561.6,
+   "surface_area_mm2": 76039.4,
+   "triangles": 7868,
+   "vertices": 3938,
+   "components": 3,
+   "genus": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    }
+   },
+   "files": {
+    "glb": "models/insulated-tumbler-cup/insulated-tumbler-cup.glb",
+    "step": "models/insulated-tumbler-cup/insulated-tumbler-cup.step",
+    "stl": "models/insulated-tumbler-cup/insulated-tumbler-cup.stl",
+    "png": "models/insulated-tumbler-cup/insulated-tumbler-cup.png"
+   },
+   "file_bytes": {
+    "glb": 208636,
+    "step": 1713656,
+    "stl": 393484,
+    "png": 76696
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/insulated-tumbler-cup.forma",
+   "pass": true
+  },
+  {
+   "id": "ceramic-teacup-saucer",
+   "name_zh": "极简陶瓷茶杯 + 杯托",
+   "name_en": "Ceramic Teacup + Saucer",
+   "category": "厨房器具",
+   "default_material": "ceramic",
+   "highlights": "微收口弧面杯 + C 形耳柄 + Ø150 居中凹槽茶托碟",
+   "dimensions_mm": {
+    "x": 150.0,
+    "y": 150.0,
+    "z": 60.0
+   },
+   "volume_mm3": 99058.9,
+   "surface_area_mm2": 66191.7,
+   "triangles": 5786,
+   "vertices": 2897,
+   "components": 2,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    }
+   },
+   "files": {
+    "glb": "models/ceramic-teacup-saucer/ceramic-teacup-saucer.glb",
+    "step": "models/ceramic-teacup-saucer/ceramic-teacup-saucer.step",
+    "stl": "models/ceramic-teacup-saucer/ceramic-teacup-saucer.stl",
+    "png": "models/ceramic-teacup-saucer/ceramic-teacup-saucer.png"
+   },
+   "file_bytes": {
+    "glb": 128460,
+    "step": 96144,
+    "stl": 289384,
+    "png": 289104
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/ceramic-teacup-saucer.forma",
+   "pass": true
+  },
+  {
+   "id": "wireless-charger-stand",
+   "name_zh": "桌面立式无线充电座",
+   "name_en": "Wireless Charger Stand",
+   "category": "消费电子",
+   "default_material": "metal",
+   "highlights": "圆角底座 + 60° 倾角背板 + Ø62 线圈凹位 + 托唇 + 背部 6 道散热槽 + 底部线槽",
+   "dimensions_mm": {
+    "x": 90.0,
+    "y": 91.74,
+    "z": 107.29
+   },
+   "volume_mm3": 164705.6,
+   "surface_area_mm2": 36959.8,
+   "triangles": 896,
+   "vertices": 450,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    }
+   },
+   "files": {
+    "glb": "models/wireless-charger-stand/wireless-charger-stand.glb",
+    "step": "models/wireless-charger-stand/wireless-charger-stand.step",
+    "stl": "models/wireless-charger-stand/wireless-charger-stand.stl",
+    "png": "models/wireless-charger-stand/wireless-charger-stand.png"
+   },
+   "file_bytes": {
+    "glb": 28412,
+    "step": 167815,
+    "stl": 44884,
+    "png": 172631
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/wireless-charger-stand.forma",
+   "pass": true
+  },
+  {
+   "id": "tws-earbud-case",
+   "name_zh": "TWS 耳机充电仓",
+   "name_en": "TWS Earbud Charging Case",
+   "category": "消费电子",
+   "default_material": "matte",
+   "highlights": "鹅卵石圆润仓体 + 腰线分模 + 双耳机仓位 + LED 凹点 + 开盖指槽 + 铰链槽 + Type-C 口",
+   "dimensions_mm": {
+    "x": 62.0,
+    "y": 28.0,
+    "z": 50.0
+   },
+   "volume_mm3": 58679.3,
+   "surface_area_mm2": 16550.3,
+   "triangles": 2192,
+   "vertices": 1100,
+   "components": 2,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    }
+   },
+   "files": {
+    "glb": "models/tws-earbud-case/tws-earbud-case.glb",
+    "step": "models/tws-earbud-case/tws-earbud-case.step",
+    "stl": "models/tws-earbud-case/tws-earbud-case.stl",
+    "png": "models/tws-earbud-case/tws-earbud-case.png"
+   },
+   "file_bytes": {
+    "glb": 54940,
+    "step": 324153,
+    "stl": 109684,
+    "png": 280276
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/tws-earbud-case.forma",
+   "pass": true
+  },
+  {
+   "id": "luxury-cream-jar",
+   "name_zh": "双层护肤膏霜罐",
+   "name_en": "Luxury Double-Wall Cream Jar",
+   "category": "美妆包装",
+   "default_material": "frosted",
+   "highlights": "厚底宽体罐身 + 装饰腰环 + 可取出内胆 + 宽旋盖（顶部微凹、90 道侧面滚花）",
+   "dimensions_mm": {
+    "x": 82.0,
+    "y": 82.0,
+    "z": 54.0
+   },
+   "volume_mm3": 209750.1,
+   "surface_area_mm2": 63598.1,
+   "triangles": 8978,
+   "vertices": 4495,
+   "components": 3,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    }
+   },
+   "files": {
+    "glb": "models/luxury-cream-jar/luxury-cream-jar.glb",
+    "step": "models/luxury-cream-jar/luxury-cream-jar.step",
+    "stl": "models/luxury-cream-jar/luxury-cream-jar.stl",
+    "png": "models/luxury-cream-jar/luxury-cream-jar.png"
+   },
+   "file_bytes": {
+    "glb": 265968,
+    "step": 975242,
+    "stl": 448984,
+    "png": 309119
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/luxury-cream-jar.forma",
+   "pass": true
+  },
+  {
+   "id": "retro-film-camera-body",
+   "name_zh": "复古胶片相机外壳",
+   "name_en": "Retro Film Camera Body",
+   "category": "消费电子",
+   "default_material": "matte",
+   "highlights": "倒角机身 + 三级镜头筒 + 取景窗凸台 + 快门键/拨盘/卷片旋钮滚花 + 手柄 + 背带孔",
+   "dimensions_mm": {
+    "x": 118.0,
+    "y": 55.0,
+    "z": 77.0
+   },
+   "volume_mm3": 322284.4,
+   "surface_area_mm2": 33904.1,
+   "triangles": 4168,
+   "vertices": 2094,
+   "components": 8,
+   "genus": 3,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 8
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 8
+    }
+   },
+   "files": {
+    "glb": "models/retro-film-camera-body/retro-film-camera-body.glb",
+    "step": "models/retro-film-camera-body/retro-film-camera-body.step",
+    "stl": "models/retro-film-camera-body/retro-film-camera-body.stl",
+    "png": "models/retro-film-camera-body/retro-film-camera-body.png"
+   },
+   "file_bytes": {
+    "glb": 143092,
+    "step": 3090609,
+    "stl": 208484,
+    "png": 132455
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/retro-film-camera-body.forma",
+   "pass": true
+  },
+  {
+   "id": "aroma-diffuser-base",
+   "name_zh": "桌面香薰扩香底座",
+   "name_en": "Aroma Diffuser Base",
+   "category": "家居香氛",
+   "default_material": "ceramic",
+   "highlights": "流线花瓶形底座 + 顶部扩香孔与灯环槽 + 内腔水箱 + 脚环与 12 道进风槽 + 正面双控制键凹槽",
+   "dimensions_mm": {
+    "x": 92.0,
+    "y": 91.89,
+    "z": 104.0
+   },
+   "volume_mm3": 200394.4,
+   "surface_area_mm2": 59316.8,
+   "triangles": 5466,
+   "vertices": 2735,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "non_manifold_verts": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    }
+   },
+   "files": {
+    "glb": "models/aroma-diffuser-base/aroma-diffuser-base.glb",
+    "step": "models/aroma-diffuser-base/aroma-diffuser-base.step",
+    "stl": "models/aroma-diffuser-base/aroma-diffuser-base.stl",
+    "png": "models/aroma-diffuser-base/aroma-diffuser-base.png"
+   },
+   "file_bytes": {
+    "glb": 133092,
+    "step": 480065,
+    "stl": 273384,
+    "png": 321338
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "sources/aroma-diffuser-base.forma",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+  "pack": "hardware-pack",
+  "title": "硬件与桌面电子 3D 模型包",
+  "version": "1.0.0",
+  "generated": "2026-12-13T17:18:16+09:00",
+  "tool": "Sculta forma 0.4.6 (CLI, offline export only; forma source/WASM not redistributed)",
+  "units": "mm (GLB in metres per glTF spec)",
+  "up_axis": "Z (source) / Y (glTF)",
+  "models": [
+    {
+      "id": "01-itx-mini-case",
+      "name": "ITX 镂空迷你机箱外壳",
+      "category": "机箱与散热",
+      "description": "Mini-ITX 机箱外壳：2.5mm 壁厚中空壳体，侧板 15×4 散热阵列槽，顶部冲孔与提手，前置 I/O 与进风孔阵列，后置 I/O 挡板/扩展槽/SFX 电源开口，底部脚垫。",
+      "dimensions_mm": [
+        210.0,
+        135.6,
+        245.0
+      ],
+      "triangles": 19232,
+      "vertices": 9114,
+      "components": 17,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 268,
+        "source": "forma inspect --json --unit mm models/01-itx-mini-case.stl"
+      },
+      "bytes": {
+        "glb": 575672,
+        "stl": 961684,
+        "step": 4111238,
+        "preview": 116473,
+        "src": 1838
+      },
+      "files": {
+        "glb": "models/01-itx-mini-case.glb",
+        "stl": "models/01-itx-mini-case.stl",
+        "step": "models/01-itx-mini-case.step",
+        "preview": "previews/01-itx-mini-case.png",
+        "src": "forma-src/01-itx-mini-case.forma"
+      }
+    },
+    {
+      "id": "02-120mm-fan-frame",
+      "name": "120mm 散热风扇外框与轮毂",
+      "category": "机箱与散热",
+      "description": "标准 120×120×25mm 风扇：105mm 孔距四角 Ø4.5 安装孔带沉孔，外框圆角，进出风口内倒角，Ø40 轮毂经 4 根加强筋与外框一体，7 片倾斜扇叶。",
+      "dimensions_mm": [
+        120.0,
+        120.0,
+        25.0
+      ],
+      "triangles": 3910,
+      "vertices": 1957,
+      "components": 9,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 8,
+        "source": "forma inspect --json --unit mm models/02-120mm-fan-frame.stl"
+      },
+      "bytes": {
+        "glb": 117568,
+        "stl": 195584,
+        "step": 514605,
+        "preview": 96036,
+        "src": 1072
+      },
+      "files": {
+        "glb": "models/02-120mm-fan-frame.glb",
+        "stl": "models/02-120mm-fan-frame.stl",
+        "step": "models/02-120mm-fan-frame.step",
+        "preview": "previews/02-120mm-fan-frame.png",
+        "src": "forma-src/02-120mm-fan-frame.forma"
+      }
+    },
+    {
+      "id": "03-usbc-dock",
+      "name": "多口 USB-C 铝合金扩展坞",
+      "category": "桌面外设",
+      "description": "130×52×18mm 圆角铝合金一体机身：前置 HDMI、2×USB-A、2×USB-C、SD/microSD 卡槽，后置 RJ45 与 PD 输入，顶部 9 道散热浅槽，尾部编织线与指示灯。",
+      "dimensions_mm": [
+        138.0,
+        52.0,
+        19.0
+      ],
+      "triangles": 1194,
+      "vertices": 607,
+      "components": 5,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "source": "forma inspect --json --unit mm models/03-usbc-dock.stl"
+      },
+      "bytes": {
+        "glb": 40996,
+        "stl": 59784,
+        "step": 189394,
+        "preview": 97309,
+        "src": 1193
+      },
+      "files": {
+        "glb": "models/03-usbc-dock.glb",
+        "stl": "models/03-usbc-dock.stl",
+        "step": "models/03-usbc-dock.step",
+        "preview": "previews/03-usbc-dock.png",
+        "src": "forma-src/03-usbc-dock.forma"
+      }
+    },
+    {
+      "id": "04-audio-knob-controller",
+      "name": "桌面旋钮音频控制器",
+      "category": "桌面外设",
+      "description": "95×85×42mm 倾斜人体工学底座，Ø44 滚花主音量旋钮（48 道防滑槽+顶部凹盘+指示点）与 LED 光环，3 颗功能按键凹位，后置 USB-C。",
+      "dimensions_mm": [
+        95.0,
+        85.0,
+        42.38
+      ],
+      "triangles": 3892,
+      "vertices": 1964,
+      "components": 10,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "source": "forma inspect --json --unit mm models/04-audio-knob-controller.stl"
+      },
+      "bytes": {
+        "glb": 103912,
+        "stl": 194684,
+        "step": 452460,
+        "preview": 123623,
+        "src": 1551
+      },
+      "files": {
+        "glb": "models/04-audio-knob-controller.glb",
+        "stl": "models/04-audio-knob-controller.stl",
+        "step": "models/04-audio-knob-controller.step",
+        "preview": "previews/04-audio-knob-controller.png",
+        "src": "forma-src/04-audio-knob-controller.forma"
+      }
+    },
+    {
+      "id": "05-lens-filter-adapter",
+      "name": "相机镜头滤镜转接环",
+      "category": "影像配件",
+      "description": "62mm 公螺纹 → 67mm 母螺纹阶梯转接环，外径 72mm：外圈 90 道防滑滚花、内壁 7 道阶梯消光槽、内外螺纹牙形与薄壁圆环结构。",
+      "dimensions_mm": [
+        71.97,
+        72.0,
+        15.0
+      ],
+      "triangles": 22968,
+      "vertices": 11486,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "source": "forma inspect --json --unit mm models/05-lens-filter-adapter.stl"
+      },
+      "bytes": {
+        "glb": 704440,
+        "stl": 1148484,
+        "step": 522768,
+        "preview": 149021,
+        "src": 1123
+      },
+      "files": {
+        "glb": "models/05-lens-filter-adapter.glb",
+        "stl": "models/05-lens-filter-adapter.stl",
+        "step": "models/05-lens-filter-adapter.step",
+        "preview": "previews/05-lens-filter-adapter.png",
+        "src": "forma-src/05-lens-filter-adapter.forma"
+      }
+    },
+    {
+      "id": "06-monitor-riser",
+      "name": "铝合金显示器增高架",
+      "category": "桌面收纳",
+      "description": "460×210×85mm 一体折弯桥式铝架：8mm 板厚 R12 折弯，桌面下 444×77mm 键盘收纳空间，后部 2 个理线长孔，双侧镂空长圆窗，脚底 12 道防滑槽。",
+      "dimensions_mm": [
+        460.0,
+        210.0,
+        86.2
+      ],
+      "triangles": 1580,
+      "vertices": 788,
+      "components": 3,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 4,
+        "source": "forma inspect --json --unit mm models/06-monitor-riser.stl"
+      },
+      "bytes": {
+        "glb": 59256,
+        "stl": 79084,
+        "step": 312939,
+        "preview": 48492,
+        "src": 1384
+      },
+      "files": {
+        "glb": "models/06-monitor-riser.glb",
+        "stl": "models/06-monitor-riser.stl",
+        "step": "models/06-monitor-riser.step",
+        "preview": "previews/06-monitor-riser.png",
+        "src": "forma-src/06-monitor-riser.forma"
+      }
+    },
+    {
+      "id": "07-magsafe-phone-stand",
+      "name": "桌面手机磁吸立式支架",
+      "category": "桌面收纳",
+      "description": "95×95×145mm：R22 圆角配重底座，9.6° 斜柱支撑臂，65° 倾斜 Ø72 环形磁吸充电托盘（Ø58 凹位+硅胶磁吸垫+光环），柱背理线槽与底部走线槽。",
+      "dimensions_mm": [
+        95.0,
+        95.0,
+        144.96
+      ],
+      "triangles": 4244,
+      "vertices": 2126,
+      "components": 4,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 2,
+        "source": "forma inspect --json --unit mm models/07-magsafe-phone-stand.stl"
+      },
+      "bytes": {
+        "glb": 106336,
+        "stl": 212284,
+        "step": 759210,
+        "preview": 134196,
+        "src": 1084
+      },
+      "files": {
+        "glb": "models/07-magsafe-phone-stand.glb",
+        "stl": "models/07-magsafe-phone-stand.stl",
+        "step": "models/07-magsafe-phone-stand.step",
+        "preview": "previews/07-magsafe-phone-stand.png",
+        "src": "forma-src/07-magsafe-phone-stand.forma"
+      }
+    },
+    {
+      "id": "08-wifi-router-shell",
+      "name": "极简立式 Wi-Fi 路由器外壳",
+      "category": "网络设备",
+      "description": "185×62×210mm 微弧收腰立式塔身（5 截面放样），顶部 24 道格栅散热口，前下进风格栅，前置 5 颗指示灯微槽，背面 4×LAN+WAN、DC 电源与复位孔凹槽，圆角底座。",
+      "dimensions_mm": [
+        185.0,
+        66.0,
+        210.0
+      ],
+      "triangles": 1426,
+      "vertices": 729,
+      "components": 8,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "source": "forma inspect --json --unit mm models/08-wifi-router-shell.stl"
+      },
+      "bytes": {
+        "glb": 57848,
+        "stl": 71384,
+        "step": 743624,
+        "preview": 79005,
+        "src": 3240
+      },
+      "files": {
+        "glb": "models/08-wifi-router-shell.glb",
+        "stl": "models/08-wifi-router-shell.stl",
+        "step": "models/08-wifi-router-shell.step",
+        "preview": "previews/08-wifi-router-shell.png",
+        "src": "forma-src/08-wifi-router-shell.forma"
+      }
+    },
+    {
+      "id": "09-usb-audio-interface",
+      "name": "桌面外置声卡/音频接口盒",
+      "category": "桌面外设",
+      "description": "165×115×46mm：前面板 2 个 XLR/TRS 组合接口凹位（含三芯针孔）、2 颗增益旋钮+耳机音量旋钮、6.35 耳机孔与双电平灯槽；顶部 Ø36 监听主旋钮与散热槽；背面 USB-C、双 TRS 监听输出与防盗锁孔。",
+      "dimensions_mm": [
+        165.0,
+        125.0,
+        53.5
+      ],
+      "triangles": 8054,
+      "vertices": 4065,
+      "components": 20,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "source": "forma inspect --json --unit mm models/09-usb-audio-interface.stl"
+      },
+      "bytes": {
+        "glb": 229392,
+        "stl": 402784,
+        "step": 1252400,
+        "preview": 86946,
+        "src": 2925
+      },
+      "files": {
+        "glb": "models/09-usb-audio-interface.glb",
+        "stl": "models/09-usb-audio-interface.stl",
+        "step": "models/09-usb-audio-interface.step",
+        "preview": "previews/09-usb-audio-interface.png",
+        "src": "forma-src/09-usb-audio-interface.forma"
+      }
+    },
+    {
+      "id": "10-sbc-heatsink-case",
+      "name": "迷你单板机散热外壳",
+      "category": "机箱与散热",
+      "description": "92×64×28mm 一体铝散热壳：顶部 14 片 1.6mm 平行散热鳍片阵列，侧边 2×USB、RJ45、USB-C 供电、双 micro-HDMI、音频与 microSD 开槽，四角沉头螺孔与底部螺丝柱。",
+      "dimensions_mm": [
+        92.0,
+        64.0,
+        28.8
+      ],
+      "triangles": 2874,
+      "vertices": 1427,
+      "components": 5,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 10,
+        "source": "forma inspect --json --unit mm models/10-sbc-heatsink-case.stl"
+      },
+      "bytes": {
+        "glb": 91584,
+        "stl": 143784,
+        "step": 198948,
+        "preview": 86537,
+        "src": 1320
+      },
+      "files": {
+        "glb": "models/10-sbc-heatsink-case.glb",
+        "stl": "models/10-sbc-heatsink-case.stl",
+        "step": "models/10-sbc-heatsink-case.step",
+        "preview": "previews/10-sbc-heatsink-case.png",
+        "src": "forma-src/10-sbc-heatsink-case.forma"
+      }
+    },
+    {
+      "id": "11-underdesk-cable-tray",
+      "name": "桌下隐藏式理线槽",
+      "category": "桌面收纳",
+      "description": "420×115×90mm 3mm 钣金 U 型托槽：外壁 16 道竖向加强筋+底部 8 道横筋，底部 14 个走线/散热长圆孔，两侧 4 处出线豁口，顶部 10 个带 Ø5.2 螺孔的桌板安装耳。",
+      "dimensions_mm": [
+        420.0,
+        115.0,
+        90.0
+      ],
+      "triangles": 3266,
+      "vertices": 1587,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 24,
+        "source": "forma inspect --json --unit mm models/11-underdesk-cable-tray.stl"
+      },
+      "bytes": {
+        "glb": 105300,
+        "stl": 163384,
+        "step": 296067,
+        "preview": 44372,
+        "src": 1137
+      },
+      "files": {
+        "glb": "models/11-underdesk-cable-tray.glb",
+        "stl": "models/11-underdesk-cable-tray.stl",
+        "step": "models/11-underdesk-cable-tray.step",
+        "preview": "previews/11-underdesk-cable-tray.png",
+        "src": "forma-src/11-underdesk-cable-tray.forma"
+      }
+    },
+    {
+      "id": "12-angled-power-strip",
+      "name": "桌面模块化斜坡插排外壳",
+      "category": "桌面收纳",
+      "description": "220×95×58mm 斜坡插排外壳：35° 倾斜面板上 3 组国标五孔（两极+三极）插座模块凹位、USB 模块（2×USB-C + 1×USB-A），顶部总开关槽与橙色翘板开关，后置线缆护套。",
+      "dimensions_mm": [
+        220.0,
+        99.0,
+        61.77
+      ],
+      "triangles": 1428,
+      "vertices": 730,
+      "components": 8,
+      "watertight": true,
+      "inspect": {
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "source": "forma inspect --json --unit mm models/12-angled-power-strip.stl"
+      },
+      "bytes": {
+        "glb": 51764,
+        "stl": 71484,
+        "step": 278655,
+        "preview": 74753,
+        "src": 3060
+      },
+      "files": {
+        "glb": "models/12-angled-power-strip.glb",
+        "stl": "models/12-angled-power-strip.stl",
+        "step": "models/12-angled-power-strip.step",
+        "preview": "previews/12-angled-power-strip.png",
+        "src": "forma-src/12-angled-power-strip.forma"
+      }
+    }
+  ],
+  "summary": {
+    "count": 12,
+    "watertight": 12,
+    "triangles_total": 74068,
+    "vertices_total": 36580,
+    "categories": [
+      "影像配件",
+      "机箱与散热",
+      "桌面外设",
+      "桌面收纳",
+      "网络设备"
+    ],
+    "files_total": 60
+  }
+}

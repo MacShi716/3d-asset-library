@@ -1,0 +1,512 @@
+{
+  "name": "printable-desk-kit",
+  "title_zh": "可 3D 打印桌面配件模型库",
+  "version": "0.1.0",
+  "unit": "mm",
+  "up_axis": "Z（STL/3MF）；GLB 为 glTF 标准 Y-up",
+  "generated_at": "2026-12-13T08:06:35.019Z",
+  "tool": "forma 0.4.6（/workspace/sculta-test/bin/forma），本包只含离线导出模型，不含 forma 源码/WASM",
+  "note": "wall_thickness_mm 为设计结构壁厚；measured_wall_min_mm 为 forma inspect 测得的全模型最小厚度（含凸条、凹位等表面细节）",
+  "models": [
+    {
+      "slug": "01-legion-laptop-stand",
+      "name_zh": "笔记本镂空散热增高架",
+      "purpose": "把拯救者笔记本垫高约 10° 倾角，底部 40 个通风槽 + 4 mm 纵横加强筋，前挡边防滑落",
+      "fits": "联想拯救者 Legion 15.6/16 英寸笔记本",
+      "size_mm": {
+        "L": 280,
+        "W": 230,
+        "H": 55
+      },
+      "wall_thickness_mm": 4,
+      "wall_note": "顶板 4 mm、外墙 6 mm、加强筋 4 mm",
+      "measured_wall_min_mm": 4,
+      "measured_wall_median_mm": 4,
+      "triangles": 990,
+      "vertices": 417,
+      "volume_mm3": 526833.8,
+      "est_mass_g_pla_100pct": 653.3,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 40,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.24,
+        "infill": "20% 网格/gyroid",
+        "supports": "不需要（底面朝下打印）",
+        "walls": 3,
+        "note": "280×230 mm 需 ≥300 mm 打印平台，或在切片软件中沿中线切两半打印后粘接"
+      },
+      "files": {
+        "source": "forma-src/01-legion-laptop-stand.forma",
+        "stl": "models/01-legion-laptop-stand.stl",
+        "3mf": "models/01-legion-laptop-stand.3mf",
+        "glb": "models/01-legion-laptop-stand.glb",
+        "preview_png": "previews/01-legion-laptop-stand.png"
+      },
+      "file_bytes": {
+        "stl": 49584,
+        "3mf": 59791,
+        "glb": 36588
+      }
+    },
+    {
+      "slug": "02-desk-headphone-hook",
+      "name_zh": "桌边夹式头戴耳机挂钩",
+      "purpose": "C 型夹口夹在桌板边，底部 M6 螺丝 + 六角螺母锁紧；下方 44 mm 宽椭圆弧托架防压头梁，末端挡边与防滑凸条",
+      "fits": "20–35 mm 厚桌板，常见头戴耳机",
+      "size_mm": {
+        "L": 118,
+        "W": 44,
+        "H": 109.04
+      },
+      "wall_thickness_mm": 6,
+      "wall_note": "夹臂/背板 6 mm、底夹 10 mm（防滑凸条 1.2 mm 为表面细节）",
+      "measured_wall_min_mm": 1.2,
+      "measured_wall_median_mm": 10.348,
+      "triangles": 1110,
+      "vertices": 555,
+      "volume_mm3": 80053.9,
+      "est_mass_g_pla_100pct": 99.3,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "40% gyroid",
+        "supports": "侧躺打印（44 mm 宽方向朝下）可免支撑",
+        "walls": 4,
+        "note": "受力件，建议 PETG；配 M6×30 螺丝 + M6 螺母"
+      },
+      "files": {
+        "source": "forma-src/02-desk-headphone-hook.forma",
+        "stl": "models/02-desk-headphone-hook.stl",
+        "3mf": "models/02-desk-headphone-hook.3mf",
+        "glb": "models/02-desk-headphone-hook.glb",
+        "preview_png": "previews/02-desk-headphone-hook.png"
+      },
+      "file_bytes": {
+        "stl": 55584,
+        "3mf": 71142,
+        "glb": 36468
+      }
+    },
+    {
+      "slug": "03-mouse-gamepad-dock",
+      "name_zh": "无线鼠标与游戏手柄展示底座",
+      "purpose": "左侧 72×126 鼠标凹位；右侧加高 8 mm 阶梯平台 + 15° 后倾靠背 + 手柄底部定位槽；底部配重仓、4 个防滑垫凹位、走线豁口",
+      "fits": "罗技无线鼠标（约 118×62 mm）+ 北通蓝牙手柄（约 155 mm 宽）",
+      "size_mm": {
+        "L": 250,
+        "W": 140,
+        "H": 70.79
+      },
+      "wall_thickness_mm": 4,
+      "wall_note": "底板 12 mm、靠背 14 mm、凹位底 ≥4 mm",
+      "measured_wall_min_mm": 4,
+      "measured_wall_median_mm": 17,
+      "triangles": 890,
+      "vertices": 445,
+      "volume_mm3": 647255.9,
+      "est_mass_g_pla_100pct": 802.6,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.24,
+        "infill": "15% 网格",
+        "supports": "靠背后倾 15°，无需支撑",
+        "walls": 3,
+        "note": "250 mm 长需 ≥256 mm 平台；配重仓可放硬币/钢片"
+      },
+      "files": {
+        "source": "forma-src/03-mouse-gamepad-dock.forma",
+        "stl": "models/03-mouse-gamepad-dock.stl",
+        "3mf": "models/03-mouse-gamepad-dock.3mf",
+        "glb": "models/03-mouse-gamepad-dock.glb",
+        "preview_png": "previews/03-mouse-gamepad-dock.png"
+      },
+      "file_bytes": {
+        "stl": 44584,
+        "3mf": 57508,
+        "glb": 28716
+      }
+    },
+    {
+      "slug": "04-sd-tf-card-case",
+      "name_zh": "SD/TF 卡便携收纳卡盒",
+      "purpose": "6 个 SD 槽（32.8×2.8×16）+ 16 个 TF 槽（11.6×1.6×10），顶部 1.5 mm 卡扣台阶与凸点，两侧手指抠槽",
+      "fits": "标准 SD 卡 32×24×2.1 mm、MicroSD/TF 15×11×1 mm",
+      "size_mm": {
+        "L": 100,
+        "W": 62,
+        "H": 24
+      },
+      "wall_thickness_mm": 3,
+      "wall_note": "外墙 ≥3 mm、槽间隔 3 mm",
+      "measured_wall_min_mm": 3,
+      "measured_wall_median_mm": 15.8,
+      "triangles": 1016,
+      "vertices": 510,
+      "volume_mm3": 133854.6,
+      "est_mass_g_pla_100pct": 166,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.12,
+        "infill": "20%",
+        "supports": "不需要",
+        "walls": 3,
+        "note": "0.12 mm 层高保证卡槽精度"
+      },
+      "files": {
+        "source": "forma-src/04-sd-tf-card-case.forma",
+        "stl": "models/04-sd-tf-card-case.stl",
+        "3mf": "models/04-sd-tf-card-case.3mf",
+        "glb": "models/04-sd-tf-card-case.glb",
+        "preview_png": "previews/04-sd-tf-card-case.png"
+      },
+      "file_bytes": {
+        "stl": 50884,
+        "3mf": 65221,
+        "glb": 34340
+      }
+    },
+    {
+      "slug": "05-cable-comb-5slot",
+      "name_zh": "桌面五孔线缆梳夹",
+      "purpose": "5 个 U 型线槽：2×Ø5.8（USB-C）+ 3×Ø7.0（电源线），入口收窄防脱 + 顶部漏斗倒角；底面 1.2 mm 背胶凹位",
+      "fits": "USB-C 数据线、笔记本电源线",
+      "size_mm": {
+        "L": 110,
+        "W": 30,
+        "H": 24
+      },
+      "wall_thickness_mm": 4,
+      "wall_note": "槽间实体 ≥4 mm、底座 4 mm",
+      "measured_wall_min_mm": 4,
+      "measured_wall_median_mm": 15.307,
+      "triangles": 808,
+      "vertices": 406,
+      "volume_mm3": 49189.2,
+      "est_mass_g_pla_100pct": 61,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "30%",
+        "supports": "不需要",
+        "walls": 3,
+        "note": "建议 PETG/TPU，入口略有弹性更好卡线；配 3M VHB 双面胶"
+      },
+      "files": {
+        "source": "forma-src/05-cable-comb-5slot.forma",
+        "stl": "models/05-cable-comb-5slot.stl",
+        "3mf": "models/05-cable-comb-5slot.3mf",
+        "glb": "models/05-cable-comb-5slot.glb",
+        "preview_png": "previews/05-cable-comb-5slot.png"
+      },
+      "file_bytes": {
+        "stl": 40484,
+        "3mf": 52171,
+        "glb": 25700
+      }
+    },
+    {
+      "slug": "06-modular-pen-tray",
+      "name_zh": "模块化笔筒与桌面分隔托盘",
+      "purpose": "Ø76×105 笔筒（壁 2.5、底 3）+ 90×46 便签格 + 2 个 42×38 小格（U 盘/回形针），底部外扩 3 mm 防滑加强边与 4 个脚垫凹位",
+      "fits": "普通笔、76 mm 便签纸、U 盘",
+      "size_mm": {
+        "L": 186,
+        "W": 106,
+        "H": 105
+      },
+      "wall_thickness_mm": 2.5,
+      "wall_note": "笔筒壁 2.5 mm、托盘隔墙 ≥4 mm、底 3 mm",
+      "measured_wall_min_mm": 1.8,
+      "measured_wall_median_mm": 6,
+      "triangles": 1532,
+      "vertices": 768,
+      "volume_mm3": 270002.3,
+      "est_mass_g_pla_100pct": 334.8,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "15%",
+        "supports": "不需要",
+        "walls": 3,
+        "note": "脚垫凹位处底厚 1.8 mm"
+      },
+      "files": {
+        "source": "forma-src/06-modular-pen-tray.forma",
+        "stl": "models/06-modular-pen-tray.stl",
+        "3mf": "models/06-modular-pen-tray.3mf",
+        "glb": "models/06-modular-pen-tray.glb",
+        "preview_png": "previews/06-modular-pen-tray.png"
+      },
+      "file_bytes": {
+        "stl": 76684,
+        "3mf": 98518,
+        "glb": 45728
+      }
+    },
+    {
+      "slug": "07-phone-dual-stand",
+      "name_zh": "手机横竖双角度桌面支架",
+      "purpose": "三角管结构：正面 65° 竖屏看消息（托唇 + 12×14 充电线穿线槽），翻面 50° 横屏追剧，两侧托唇防滑",
+      "fits": "6–7 英寸手机（带壳厚度 ≤11 mm）",
+      "size_mm": {
+        "L": 80,
+        "W": 134,
+        "H": 80
+      },
+      "wall_thickness_mm": 5,
+      "wall_note": "三角管壁约 5 mm、托唇 6 mm",
+      "measured_wall_min_mm": 4.992,
+      "measured_wall_median_mm": 33,
+      "triangles": 80,
+      "vertices": 40,
+      "volume_mm3": 150395,
+      "est_mass_g_pla_100pct": 186.5,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "20%",
+        "supports": "侧躺打印（三角形截面朝下）免支撑",
+        "walls": 3,
+        "note": ""
+      },
+      "files": {
+        "source": "forma-src/07-phone-dual-stand.forma",
+        "stl": "models/07-phone-dual-stand.stl",
+        "3mf": "models/07-phone-dual-stand.3mf",
+        "glb": "models/07-phone-dual-stand.glb",
+        "preview_png": "previews/07-phone-dual-stand.png"
+      },
+      "file_bytes": {
+        "stl": 4084,
+        "3mf": 6013,
+        "glb": 4140
+      }
+    },
+    {
+      "slug": "08-keyboard-75-wrist-rest",
+      "name_zh": "75% 机械键盘斜坡手托",
+      "purpose": "315×80 mm，靠键盘一侧 22 mm、靠手腕一侧 16 mm 的弧顶斜坡；底部蜂窝减重孔（筋 3 mm）+ 4 个 Ø12 防滑脚垫凹位",
+      "fits": "75% 配列机械键盘（宽约 310–320 mm）",
+      "size_mm": {
+        "L": 315,
+        "W": 80,
+        "H": 22.02
+      },
+      "wall_thickness_mm": 2.6,
+      "wall_note": "蜂窝筋设计间隙 3 mm（六边形最窄处实测 2.59 mm）、顶面 ≥6 mm、外墙 ≥4 mm",
+      "measured_wall_min_mm": 2.589,
+      "measured_wall_median_mm": 10.5,
+      "triangles": 2130,
+      "vertices": 1067,
+      "volume_mm3": 376615,
+      "est_mass_g_pla_100pct": 467,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "15%",
+        "supports": "不需要（底面朝下）",
+        "walls": 3,
+        "note": "315 mm 长需 ≥320 mm 平台，或沿中线切两半打印"
+      },
+      "files": {
+        "source": "forma-src/08-keyboard-75-wrist-rest.forma",
+        "stl": "models/08-keyboard-75-wrist-rest.stl",
+        "3mf": "models/08-keyboard-75-wrist-rest.3mf",
+        "glb": "models/08-keyboard-75-wrist-rest.glb",
+        "preview_png": "previews/08-keyboard-75-wrist-rest.png"
+      },
+      "file_bytes": {
+        "stl": 106584,
+        "3mf": 137041,
+        "glb": 81952
+      }
+    },
+    {
+      "slug": "09-mini-drawer-shell",
+      "name_zh": "桌面小型抽屉收纳盒外壳",
+      "purpose": "120×150×72 外壳，壁 3、底 4.5；内侧 4 mm 滑轨槽、顶部堆叠凸缘 + 底部对应定位凹槽、后部 2 个限位块",
+      "fits": "桌面小件收纳（抽屉另配）",
+      "size_mm": {
+        "L": 120,
+        "W": 150,
+        "H": 74.5
+      },
+      "wall_thickness_mm": 3,
+      "wall_note": "侧壁/顶 3 mm、底 4.5 mm（定位凹槽处 1.7 mm）",
+      "measured_wall_min_mm": 1.7,
+      "measured_wall_median_mm": 3,
+      "triangles": 260,
+      "vertices": 132,
+      "volume_mm3": 218052.8,
+      "est_mass_g_pla_100pct": 270.4,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "15%",
+        "supports": "前开口朝下或侧放需少量支撑；推荐背面朝下打印免支撑",
+        "walls": 3,
+        "note": ""
+      },
+      "files": {
+        "source": "forma-src/09-mini-drawer-shell.forma",
+        "stl": "models/09-mini-drawer-shell.stl",
+        "3mf": "models/09-mini-drawer-shell.3mf",
+        "glb": "models/09-mini-drawer-shell.glb",
+        "preview_png": "previews/09-mini-drawer-shell.png"
+      },
+      "file_bytes": {
+        "stl": 13084,
+        "3mf": 17250,
+        "glb": 10796
+      }
+    },
+    {
+      "slug": "10-anti-tip-coaster-ring",
+      "name_zh": "桌面杯垫与防倾倒杯托环",
+      "purpose": "Ø112×6 底座 + 内径 Ø89 高 42 防碰倒围栏（壁 3.5）+ 环形蓄水槽 + 十字导流筋 + 34 mm 手柄豁口",
+      "fits": "直径 ≤88 mm 的马克杯/水杯",
+      "size_mm": {
+        "L": 112,
+        "W": 112,
+        "H": 42
+      },
+      "wall_thickness_mm": 3.5,
+      "wall_note": "围栏 3.5 mm、底座 6 mm",
+      "measured_wall_min_mm": 2.5,
+      "measured_wall_median_mm": 6,
+      "triangles": 2368,
+      "vertices": 1186,
+      "volume_mm3": 91562.4,
+      "est_mass_g_pla_100pct": 113.5,
+      "watertight_check": {
+        "tool": "forma inspect 0.4.6 (STL + GLB)",
+        "watertight": true,
+        "components": 1,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_boundary_edges": 0,
+        "glb_non_manifold_edges": 0
+      },
+      "print": {
+        "layer_mm": 0.2,
+        "infill": "20%",
+        "supports": "不需要",
+        "walls": 3,
+        "note": "盛热饮建议 PETG/ASA"
+      },
+      "files": {
+        "source": "forma-src/10-anti-tip-coaster-ring.forma",
+        "stl": "models/10-anti-tip-coaster-ring.stl",
+        "3mf": "models/10-anti-tip-coaster-ring.3mf",
+        "glb": "models/10-anti-tip-coaster-ring.glb",
+        "preview_png": "previews/10-anti-tip-coaster-ring.png"
+      },
+      "file_bytes": {
+        "stl": 118484,
+        "3mf": 151984,
+        "glb": 68044
+      }
+    }
+  ]
+}

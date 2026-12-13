@@ -1,0 +1,779 @@
+{
+ "pack": "medical-lab-equipment-pack",
+ "generator": "forma 0.4.6 (offline CLI; tool not bundled)",
+ "units": "mm",
+ "models": [
+  {
+   "id": "pipette-carousel-stand",
+   "name": "微量移液器多工位桌面立架",
+   "category": "样品存放",
+   "description": "加厚 Ø140×10mm 圆盘防倾底座（底面 4 个 Ø16 防滑垫凹位、顶面 R55 滴液环槽），Ø18 中心立柱，顶部 Ø130×6mm 挂架盘带 6 个 60° 均布 U 形缺口（宽 12mm、深 26mm，适配移液器手柄），挂盘下 Ø28 加强轴套，柱顶 R18 提手环。",
+   "params": [
+    [
+     "底座",
+     "Ø140×10 mm，上沿倒角 2 mm"
+    ],
+    [
+     "防滑垫凹位",
+     "4× Ø16×1.5 mm（R50 均布）"
+    ],
+    [
+     "滴液环槽",
+     "R53.5–56.5 环槽，深 0.6 mm"
+    ],
+    [
+     "中心立柱",
+     "Ø18，z 9.5–271.5 mm"
+    ],
+    [
+     "挂架盘",
+     "Ø130×6 mm，z 240–246 mm"
+    ],
+    [
+     "U 形缺口",
+     "6× 宽 12 mm、深 26 mm（R6 圆底），60° 均布"
+    ],
+    [
+     "加强轴套",
+     "Ø28×14 mm（z 227–241）"
+    ],
+    [
+     "提手环",
+     "环中径 R18、截面 Ø8，环心高 290 mm"
+    ]
+   ],
+   "src": "src/pipette-carousel-stand.forma",
+   "iso_png": "previews/pipette-carousel-stand.png",
+   "files": {
+    "glb": {
+     "path": "models/pipette-carousel-stand.glb",
+     "bytes": 102476
+    },
+    "step": {
+     "path": "models/pipette-carousel-stand.step",
+     "bytes": 336252
+    },
+    "stl": {
+     "path": "models/pipette-carousel-stand.stl",
+     "bytes": 194984
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/pipette-carousel-stand.stl",
+    "size_mm": [
+     140.0,
+     140.0,
+     312.0
+    ],
+    "tris": 3898,
+    "verts": 1949,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 293025.0,
+    "surface_area_mm2": 78861.9,
+    "wall_min_mm": 6.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 3898
+    }
+   }
+  },
+  {
+   "id": "centrifuge-tube-rack-12",
+   "name": "12 孔 15ml/50ml 离心管双层架",
+   "category": "样品存放",
+   "description": "212×90×95mm 双层离心管架：底托 200×90×6mm 带 12 个管底定位凹槽，3 根 Ø10 支撑立柱 + 两端 6mm 侧板，上层 4mm 定位孔板含 8 孔 Ø17（适配 15ml 管 Ø16.6）与 4 孔 Ø30（适配 50ml 管 Ø29.1），两侧板上部带 60×16mm 长圆提手槽。",
+   "params": [
+    [
+     "外形",
+     "212×90×95 mm"
+    ],
+    [
+     "底托",
+     "200×90×6 mm，管底凹槽 Ø17/Ø30 深 3 mm"
+    ],
+    [
+     "上层孔板",
+     "200×90×4 mm，z 66–70 mm"
+    ],
+    [
+     "15ml 孔",
+     "8× Ø17，节距 22 mm（前排）"
+    ],
+    [
+     "50ml 孔",
+     "4× Ø30，节距 44 mm（后排）"
+    ],
+    [
+     "支撑立柱",
+     "3× Ø10，z 5.8–66.2 mm"
+    ],
+    [
+     "侧板/提手槽",
+     "2× 6×90×95 mm，长圆槽 60×16 mm 中心高 82 mm"
+    ]
+   ],
+   "src": "src/centrifuge-tube-rack-12.forma",
+   "iso_png": "previews/centrifuge-tube-rack-12.png",
+   "files": {
+    "glb": {
+     "path": "models/centrifuge-tube-rack-12.glb",
+     "bytes": 160116
+    },
+    "step": {
+     "path": "models/centrifuge-tube-rack-12.step",
+     "bytes": 65843
+    },
+    "stl": {
+     "path": "models/centrifuge-tube-rack-12.stl",
+     "bytes": 266984
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/centrifuge-tube-rack-12.stl",
+    "size_mm": [
+     212.0,
+     90.0,
+     95.0
+    ],
+    "tris": 5338,
+    "verts": 2635,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 253403.5,
+    "surface_area_mm2": 112429.5,
+    "wall_min_mm": 3.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 5336
+    }
+   }
+  },
+  {
+   "id": "micro-centrifuge-rotor",
+   "name": "微型离心机 8 孔角转子与防风盖",
+   "category": "离心与搅拌",
+   "description": "Ø128 回转体角转子（高 50mm）：8 个 Ø11.2 微量离心管孔（1.5/2.0ml 管 Ø10.8）45° 倾角均布，中心 Ø8 主轴孔带 2.5mm 键槽，顶部 Ø24 锁紧凸台，底部 Ø60 驱动座凹腔；配套可拆防风旋盖（Ø136，壁厚 2mm，Ø20 滚花旋钮），爆炸图位置展示。",
+   "params": [
+    [
+     "转子外形",
+     "Ø128×50 mm（底柱 z 0–22，锥面至 Ø92 顶面）"
+    ],
+    [
+     "管孔",
+     "8× Ø11.2×44 mm，倾角 45°，孔心 R34 @ z34"
+    ],
+    [
+     "主轴孔/键槽",
+     "Ø8 通孔 + 2.5×2 mm 键槽"
+    ],
+    [
+     "锁紧凸台",
+     "Ø24×8 mm"
+    ],
+    [
+     "底部驱动座",
+     "Ø60×6 mm 凹腔"
+    ],
+    [
+     "防风盖",
+     "Ø136×22 mm，壁厚 2 mm，z 70–92（爆炸位）"
+    ],
+    [
+     "旋钮",
+     "Ø20×12 mm，12 道滚花槽"
+    ]
+   ],
+   "src": "src/micro-centrifuge-rotor.forma",
+   "iso_png": "previews/micro-centrifuge-rotor.png",
+   "files": {
+    "glb": {
+     "path": "models/micro-centrifuge-rotor.glb",
+     "bytes": 127932
+    },
+    "step": {
+     "path": "models/micro-centrifuge-rotor.step",
+     "bytes": 132864
+    },
+    "stl": {
+     "path": "models/micro-centrifuge-rotor.stl",
+     "bytes": 207284
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/micro-centrifuge-rotor.stl",
+    "size_mm": [
+     136.0,
+     136.0,
+     103.5
+    ],
+    "tris": 4144,
+    "verts": 2072,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 548718.2,
+    "surface_area_mm2": 99690.8,
+    "wall_min_mm": 1.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 4144
+    }
+   }
+  },
+  {
+   "id": "microscope-stage-clip",
+   "name": "显微镜载物台精密夹具与标尺座",
+   "category": "光学检测",
+   "description": "110×60×6mm 标尺基座：顶面 80×30×2mm 玻片定位台面带 76.4×26.4×1mm 沉槽（适配 76×26mm 标准载玻片），沉槽左侧与下侧 L 形限位靠山，右上 Ø8 弹簧摆臂轴柱 + 3 圈弹簧环 + 1.6mm 压片臂与 Ø6 压头，前沿 1mm 主刻度（0–40mm）与 0.9mm 游标刻度，2 个 M3 沉头安装孔（孔距 96mm）。",
+   "params": [
+    [
+     "基座",
+     "110×60×6 mm，竖边 R3"
+    ],
+    [
+     "玻片台面",
+     "80×30×2 mm，沉槽 76.4×26.4×1 mm"
+    ],
+    [
+     "L 形靠山",
+     "左 3×33×3 mm + 下 83×3×3 mm"
+    ],
+    [
+     "弹簧摆臂",
+     "轴柱 Ø8×12 mm，弹簧环 3× (R4.6/截面 Ø1.6)，臂 46×5×1.6 mm，压头 Ø6"
+    ],
+    [
+     "主刻度",
+     "41 刻线，节距 1 mm（每 5 mm 长线）"
+    ],
+    [
+     "游标刻度",
+     "11 刻线，节距 0.9 mm（0.1 mm 读数）"
+    ],
+    [
+     "安装孔",
+     "2× M3 Ø3.4，沉头 Ø6.4×2 mm，孔距 96 mm"
+    ]
+   ],
+   "src": "src/microscope-stage-clip.forma",
+   "iso_png": "previews/microscope-stage-clip.png",
+   "files": {
+    "glb": {
+     "path": "models/microscope-stage-clip.glb",
+     "bytes": 120476
+    },
+    "step": {
+     "path": "models/microscope-stage-clip.step",
+     "bytes": 312107
+    },
+    "stl": {
+     "path": "models/microscope-stage-clip.stl",
+     "bytes": 230584
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/microscope-stage-clip.stl",
+    "size_mm": [
+     110.0,
+     60.0,
+     18.1
+    ],
+    "tris": 4610,
+    "verts": 2303,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 43918.2,
+    "surface_area_mm2": 18308.3,
+    "wall_min_mm": 0.5,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 4610
+    }
+   }
+  },
+  {
+   "id": "magnetic-stirrer-body",
+   "name": "加热磁力搅拌器主机壳体",
+   "category": "离心与搅拌",
+   "description": "180×260×62mm 主机壳体（壁厚 3mm，底部开放）：后部 Ø136 圆形加热工作盘凸台（含 Ø130 承载面与环形隔热槽），前部 24.6° 倾斜控制面板带转速/温度双旋钮（Ø24 带指针槽）与 2 个 4 位数码管视窗，两侧各 8 道散热栅，底部 4 个 Ø16 脚墩（向内延伸为角部加强柱）。",
+   "params": [
+    [
+     "壳体外形",
+     "180×260×62 mm（加热盘顶 72 mm）"
+    ],
+    [
+     "壁厚",
+     "3.0 mm，底部开放"
+    ],
+    [
+     "加热工作盘",
+     "Ø136×8 mm 凸台 + Ø130×2 mm 承载面，隔热环槽 1.5 mm"
+    ],
+    [
+     "控制面板",
+     "倾角 24.6°，斜面长 77 mm"
+    ],
+    [
+     "双旋钮",
+     "2× Ø24×12 mm（转速 / 温度），指针槽 2×8 mm"
+    ],
+    [
+     "数码管视窗",
+     "2× 30×12 mm，沉深 1.5 mm"
+    ],
+    [
+     "散热栅",
+     "两侧各 8× 4×30 mm"
+    ],
+    [
+     "底脚",
+     "4× Ø16，外露 6 mm，内延 20 mm 作角部加强柱（与侧壁/前后壁连接）"
+    ]
+   ],
+   "src": "src/magnetic-stirrer-body.forma",
+   "iso_png": "previews/magnetic-stirrer-body.png",
+   "files": {
+    "glb": {
+     "path": "models/magnetic-stirrer-body.glb",
+     "bytes": 86560
+    },
+    "step": {
+     "path": "models/magnetic-stirrer-body.step",
+     "bytes": 173624
+    },
+    "stl": {
+     "path": "models/magnetic-stirrer-body.stl",
+     "bytes": 137284
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/magnetic-stirrer-body.stl",
+    "size_mm": [
+     180.0,
+     260.0,
+     77.8
+    ],
+    "tris": 2744,
+    "verts": 1334,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 435788.1,
+    "surface_area_mm2": 196715.0,
+    "wall_min_mm": 1.7,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 2744
+    }
+   }
+  },
+  {
+   "id": "cuvette-holder-4slot",
+   "name": "分光光度计比色皿四联防尘座",
+   "category": "光学检测",
+   "description": "100×44mm 防滑加宽底座（底面 6 道防滑槽）上的 80×24×30mm 比色皿座：4 个 12.8×12.8×26mm 方槽（适配 12.5×12.5mm 标准比色皿，节距 18mm），每槽带 3×10mm 贯通光路侧窗（中心高 15mm，对应 8.5mm 光路中心）与两端指取缺口；独立可盖防尘上盖 84×28×14mm（壁厚 2mm，内插唇），爆炸图位置展示。",
+   "params": [
+    [
+     "底座",
+     "100×44×4 mm，R4，底面 6 道 1×0.8 mm 防滑槽"
+    ],
+    [
+     "比色皿座",
+     "80×24×30 mm（总高 34 mm）"
+    ],
+    [
+     "比色皿槽",
+     "4× 12.8×12.8×26 mm，节距 18 mm"
+    ],
+    [
+     "光路侧窗",
+     "4× 3×10 mm 贯通（Y 向），中心高 15 mm"
+    ],
+    [
+     "指取缺口",
+     "每槽 Ø8 半圆 × 两侧"
+    ],
+    [
+     "防尘上盖",
+     "84×28×14 mm，壁厚 2 mm，内插唇 79.6×23.6×5 mm"
+    ]
+   ],
+   "src": "src/cuvette-holder-4slot.forma",
+   "iso_png": "previews/cuvette-holder-4slot.png",
+   "files": {
+    "glb": {
+     "path": "models/cuvette-holder-4slot.glb",
+     "bytes": 37392
+    },
+    "step": {
+     "path": "models/cuvette-holder-4slot.step",
+     "bytes": 195049
+    },
+    "stl": {
+     "path": "models/cuvette-holder-4slot.stl",
+     "bytes": 50884
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/cuvette-holder-4slot.stl",
+    "size_mm": [
+     100.0,
+     44.0,
+     64.0
+    ],
+    "tris": 1016,
+    "verts": 488,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 66922.3,
+    "surface_area_mm2": 35272.5,
+    "wall_min_mm": 1.6,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1016
+    }
+   }
+  },
+  {
+   "id": "microplate-96well-tray",
+   "name": "96 孔标准酶标板定位托盘",
+   "category": "光学检测",
+   "description": "143×101×10mm 定位托盘：128.3×86.0×6mm 外框定位沉槽适配 ANSI/SLAS 127.76×85.48mm 酶标板（单边间隙 ≈0.27mm），A1 角 6mm 斜切防呆块，两短边 Ø22 取放手指缺口，沉槽底 100×60mm 透光窗，边框 8 行（A–H）+12 列刻线（9mm 孔距，A1 偏置 14.38/11.24mm），底部 4 道防滑筋。",
+   "params": [
+    [
+     "外形",
+     "143×101×10 mm，竖边 R6（含防滑筋总高 11.5 mm）"
+    ],
+    [
+     "定位沉槽",
+     "128.3×86.0×6 mm（适配 127.76×85.48 SLAS）"
+    ],
+    [
+     "A1 防呆",
+     "6×6 mm 斜切三角块，高 6 mm"
+    ],
+    [
+     "手指缺口",
+     "2× Ø22，深至沉槽底"
+    ],
+    [
+     "透光窗",
+     "100×60 mm 贯通"
+    ],
+    [
+     "行列刻线",
+     "8+12 条 0.8×3×0.6 mm，节距 9 mm"
+    ],
+    [
+     "防滑筋",
+     "4× 130×2×1.6 mm（y=±34/±44，避开透光窗）"
+    ]
+   ],
+   "src": "src/microplate-96well-tray.forma",
+   "iso_png": "previews/microplate-96well-tray.png",
+   "files": {
+    "glb": {
+     "path": "models/microplate-96well-tray.glb",
+     "bytes": 26112
+    },
+    "step": {
+     "path": "models/microplate-96well-tray.step",
+     "bytes": 151849
+    },
+    "stl": {
+     "path": "models/microplate-96well-tray.stl",
+     "bytes": 35184
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/microplate-96well-tray.stl",
+    "size_mm": [
+     143.0,
+     101.0,
+     11.5
+    ],
+    "tris": 702,
+    "verts": 351,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 53596.8,
+    "surface_area_mm2": 26584.9,
+    "wall_min_mm": 0.33,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 702
+    }
+   }
+  },
+  {
+   "id": "peristaltic-pump-head",
+   "name": "蠕动泵泵头外壳与三滚轮转子架",
+   "category": "流体与温控",
+   "description": "60×60×27mm 泵头：5mm 法兰底板带 4× M3 NEMA17 安装孔（31×31mm 孔距，相对泵腔 45° 菱形布置，顶部 Ø6.2 沉孔）、Ø22.5 电机定位凸台沉槽与 Ø8 轴孔；R16.5 圆弧泵腔（深 19mm），前壁 2 条 4.8mm 硅胶管切向卡槽 + 外侧 U 形夹齿（4.2mm 夹紧口）；独立三臂转子架：Ø12 轮毂带 Ø5 D 形轴孔、上下 3 臂支架与 3 根 Ø7 滚轮柱（R10，外包络 R13.5，与泵腔留 3mm 压管间隙）。",
+   "params": [
+    [
+     "法兰底板",
+     "60×60×5 mm"
+    ],
+    [
+     "安装孔",
+     "4× M3 Ø3.4，孔距 31×31 mm（45° 布置），沉孔 Ø6.2"
+    ],
+    [
+     "电机定位",
+     "Ø22.5×2 mm 沉槽 + Ø8 轴孔"
+    ],
+    [
+     "泵腔",
+     "R16.5，腔底 z 8 mm，腔深 19 mm"
+    ],
+    [
+     "管卡槽",
+     "2× 4.8 mm（适配 1.6×1.6 硅胶管 OD 4.8），夹口 4.2 mm"
+    ],
+    [
+     "转子轮毂",
+     "Ø12×13 mm，Ø5 D 形孔（平面 0.5 mm）"
+    ],
+    [
+     "滚轮柱",
+     "3× Ø7，分布半径 R10，压管间隙 3 mm"
+    ]
+   ],
+   "src": "src/peristaltic-pump-head.forma",
+   "iso_png": "previews/peristaltic-pump-head.png",
+   "files": {
+    "glb": {
+     "path": "models/peristaltic-pump-head.glb",
+     "bytes": 97316
+    },
+    "step": {
+     "path": "models/peristaltic-pump-head.step",
+     "bytes": 145705
+    },
+    "stl": {
+     "path": "models/peristaltic-pump-head.stl",
+     "bytes": 156684
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/peristaltic-pump-head.stl",
+    "size_mm": [
+     60.0,
+     65.9,
+     27.05
+    ],
+    "tris": 3132,
+    "verts": 1554,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 68470.7,
+    "surface_area_mm2": 21303.4,
+    "wall_min_mm": 2.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 3132
+    }
+   }
+  },
+  {
+   "id": "waterbath-controller-bezel",
+   "name": "恒温水浴锅数显控制面板外壳",
+   "category": "流体与温控",
+   "description": "150×70×30mm 面板外壳（壁厚 2.5mm，背面开放），整体前倾 15° 安装：面板四周 3mm 防水挡边 + 顶部 12mm 防溅檐，双排 LED 数码管视窗（PV/SV 各 58×16mm，外圈 64×22mm 沉框），4 个 Ø12 按键凹位（带 Ø7 键孔），3 个 Ø3.2 指示灯孔，内侧 4 颗 M2.5 螺柱，背面两侧 4 个卡扣耳，底边 12 个散热孔。",
+   "params": [
+    [
+     "外形（面板坐标）",
+     "150×70×30 mm，竖边 R6，壁厚 2.5 mm"
+    ],
+    [
+     "安装倾角",
+     "前倾 15°（面板法线仰 15°）"
+    ],
+    [
+     "防水挡边/防溅檐",
+     "四周 3×2 mm 挡边，顶部 150×2.5×12 mm 檐"
+    ],
+    [
+     "数码管视窗",
+     "PV/SV 2× 58×16 mm 通窗，沉框 64×22×1 mm"
+    ],
+    [
+     "按键凹位",
+     "4× Ø12×1.5 mm，键孔 Ø7"
+    ],
+    [
+     "指示灯孔",
+     "3× Ø3.2"
+    ],
+    [
+     "卡扣耳",
+     "4× 12×2×10 mm + 1.2 mm 倒钩"
+    ],
+    [
+     "散热孔",
+     "12× 4×14 mm（底边）"
+    ],
+    [
+     "内部螺柱",
+     "4× Ø7×15 mm，M2.5 孔 Ø2.1"
+    ]
+   ],
+   "src": "src/waterbath-controller-bezel.forma",
+   "iso_png": "previews/waterbath-controller-bezel.png",
+   "files": {
+    "glb": {
+     "path": "models/waterbath-controller-bezel.glb",
+     "bytes": 92648
+    },
+    "step": {
+     "path": "models/waterbath-controller-bezel.step",
+     "bytes": 174828
+    },
+    "stl": {
+     "path": "models/waterbath-controller-bezel.stl",
+     "bytes": 150284
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/waterbath-controller-bezel.stl",
+    "size_mm": [
+     150.0,
+     58.74,
+     81.94
+    ],
+    "tris": 3004,
+    "verts": 1462,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 56693.2,
+    "surface_area_mm2": 49613.5,
+    "wall_min_mm": 1.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 3004
+    }
+   }
+  },
+  {
+   "id": "reagent-bottle-caddy",
+   "name": "实验试剂瓶防倾倒模块化提篮",
+   "category": "样品存放",
+   "description": "246×176×153mm 试剂瓶提篮：8mm 底板带 6 个 Ø74×4mm 圆形瓶座（适配 100ml Ø56 – 250ml Ø70 试剂瓶，3×2 布置节距 80/88mm），每座 Ø20 中心排水孔 + 4 个 Ø8 减重孔；3mm 加高护栏围边高 60mm（6 个 56×30mm 标签视窗），2 道横向隔板与中心纵向隔墙，中心拱形提手（外 R100×95、内 R86×81，厚 12mm）。",
+   "params": [
+    [
+     "外形",
+     "246×176×153 mm（含提手）"
+    ],
+    [
+     "底板",
+     "246×176×8 mm，竖边 R12"
+    ],
+    [
+     "瓶座",
+     "6× Ø74×4 mm，节距 X 80 / Y 88 mm"
+    ],
+    [
+     "排水/减重孔",
+     "每座 Ø20 + 4× Ø8（R26）"
+    ],
+    [
+     "护栏围边",
+     "壁厚 3 mm，高 60 mm，6× 56×30 mm 视窗"
+    ],
+    [
+     "隔板",
+     "2× 3×170×45 mm（x=±40）+ 中心隔墙 240×6×50 mm"
+    ],
+    [
+     "拱形提手",
+     "外半椭圆 100×95、内 86×81 mm，厚 12 mm，顶高 153 mm"
+    ]
+   ],
+   "src": "src/reagent-bottle-caddy.forma",
+   "iso_png": "previews/reagent-bottle-caddy.png",
+   "files": {
+    "glb": {
+     "path": "models/reagent-bottle-caddy.glb",
+     "bytes": 196908
+    },
+    "step": {
+     "path": "models/reagent-bottle-caddy.step",
+     "bytes": 293002
+    },
+    "stl": {
+     "path": "models/reagent-bottle-caddy.stl",
+     "bytes": 330384
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/reagent-bottle-caddy.stl",
+    "size_mm": [
+     246.0,
+     176.0,
+     153.0
+    ],
+    "tris": 6606,
+    "verts": 3231,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 490559.4,
+    "surface_area_mm2": 230431.9,
+    "wall_min_mm": 2.97,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 6586
+    }
+   }
+  }
+ ]
+}

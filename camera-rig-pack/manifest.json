@@ -1,0 +1,512 @@
+{
+  "pack": "camera-rig-pack",
+  "title": "摄影器材与桌面云台配件 3D 库",
+  "version": "1.0.0",
+  "generated": "2026-12-13T17:19:18+09:00",
+  "tool": "Sculta forma 0.4.6 CLI - offline export only (glb/step/stl/iso PNG); forma engine source/WASM NOT included",
+  "units": "mm (GLB in metres per glTF spec)",
+  "up_axis": "Z (source/STL/STEP) / Y (glTF)",
+  "license_note": "Models: own parametric designs. Viewer vendors three.js (MIT, LICENSE-three.txt).",
+  "models": [
+    {
+      "id": "01-arca-swiss-plate",
+      "slug": "arca-swiss-plate",
+      "name": "Arca-Swiss 雅佳标准快装板",
+      "category": "快装与云台",
+      "description": "60×38×10mm Arca-Swiss 兼容快装板：38mm 宽 45° 燕尾、中心 1/4\"-20 长条通孔+底部沉头槽、顶面 5 道防滑浅槽、底部双减重槽、两端 M3 安全止挡螺丝孔。",
+      "specs": {
+        "燕尾宽度": "38 mm / 45°",
+        "相机螺丝": "1/4\"-20 长条孔 6.6×20 mm，沉头槽 13×4.5 mm",
+        "安全止挡": "2× M3 底孔 Ø2.5 @ ±25 mm",
+        "防滑": "5× 1.2×0.8 mm 横槽"
+      },
+      "print_notes": "CNC：6061-T6 铝，燕尾用 45° 燕尾刀；FDM：PETG/PA-CF，平放打印，100% 外壁 4 圈。",
+      "dimensions_mm": [
+        60.0,
+        38.0,
+        10.0
+      ],
+      "volume_mm3": 18673.9,
+      "surface_area_mm2": 7388.7,
+      "triangles": 734,
+      "vertices": 363,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 3,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/01-arca-swiss-plate.stl ; forma inspect --json --unit m models/01-arca-swiss-plate.glb"
+      },
+      "bytes": {
+        "glb": 24864,
+        "step": 92767,
+        "stl": 36784,
+        "preview": 69615,
+        "src": 928
+      },
+      "files": {
+        "glb": "models/01-arca-swiss-plate.glb",
+        "step": "models/01-arca-swiss-plate.step",
+        "stl": "models/01-arca-swiss-plate.stl",
+        "preview": "previews/01-arca-swiss-plate.png",
+        "src": "model-src/01-arca-swiss-plate.forma"
+      }
+    },
+    {
+      "id": "02-triple-cold-shoe-mount",
+      "slug": "triple-cold-shoe-mount",
+      "name": "三头冷靴转接拓展座",
+      "category": "冷靴与扩展",
+      "description": "64×24×36mm 三头冷靴座：顶部与左右两侧共 3 个 ISO 518 冷靴插槽（前端开口、后端止挡），底部法兰 1/4\"-20 螺纹底孔，四道三角加强筋。",
+      "specs": {
+        "冷靴槽": "3× ISO 518，内槽 18.6×2.2 mm，开口 12.6 mm，深 21 mm",
+        "底部安装": "1/4\"-20 底孔 Ø5.2×12（攻丝或热熔铜螺母）",
+        "加强筋": "4× 3 mm 三角筋"
+      },
+      "print_notes": "FDM：PETG，底面朝下打印，冷靴槽无需支撑（12.6 开口桥接）；CNC：POM/铝。",
+      "dimensions_mm": [
+        64.0,
+        24.0,
+        36.0
+      ],
+      "volume_mm3": 35771.3,
+      "surface_area_mm2": 9793.0,
+      "triangles": 650,
+      "vertices": 323,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 2,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/02-triple-cold-shoe-mount.stl ; forma inspect --json --unit m models/02-triple-cold-shoe-mount.glb"
+      },
+      "bytes": {
+        "glb": 21600,
+        "step": 82104,
+        "stl": 32584,
+        "preview": 60790,
+        "src": 882
+      },
+      "files": {
+        "glb": "models/02-triple-cold-shoe-mount.glb",
+        "step": "models/02-triple-cold-shoe-mount.step",
+        "stl": "models/02-triple-cold-shoe-mount.stl",
+        "preview": "previews/02-triple-cold-shoe-mount.png",
+        "src": "model-src/02-triple-cold-shoe-mount.forma"
+      }
+    },
+    {
+      "id": "03-petal-lens-hood-58mm",
+      "slug": "petal-lens-hood-58mm",
+      "name": "58mm 花瓣形镜头遮光罩",
+      "category": "镜头配件",
+      "description": "Ø58mm 滤镜口螺旋/卡口式花瓣遮光罩：Ø57.4 接口环、3 个卡口凸台 + 止转凸键、外环 24 道防滑纹，经典高低四瓣花瓣遮光筒（上下长瓣、左右短瓣），1.6mm 壁厚。",
+      "specs": {
+        "接口": "Ø58 mm 滤镜口（Ø57.4 内径 + 3× 卡口凸台，可改 M58×0.75 攻丝）",
+        "遮光筒": "Ø90.4 mm 口径，高 40 mm，壁厚 1.6 mm",
+        "花瓣": "4 瓣：长瓣 40 mm / 短瓣约 34 mm"
+      },
+      "print_notes": "FDM：哑光黑 PETG/ASA，接口环朝下打印，花瓣外扩角 20° 无需支撑；内壁建议植绒或哑光喷涂。",
+      "dimensions_mm": [
+        86.1,
+        90.4,
+        40.0
+      ],
+      "volume_mm3": 38364.6,
+      "surface_area_mm2": 21159.2,
+      "triangles": 3184,
+      "vertices": 1594,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/03-petal-lens-hood-58mm.stl ; forma inspect --json --unit m models/03-petal-lens-hood-58mm.glb"
+      },
+      "bytes": {
+        "glb": 95636,
+        "step": 808967,
+        "stl": 159284,
+        "preview": 59069,
+        "src": 574
+      },
+      "files": {
+        "glb": "models/03-petal-lens-hood-58mm.glb",
+        "step": "models/03-petal-lens-hood-58mm.step",
+        "stl": "models/03-petal-lens-hood-58mm.stl",
+        "preview": "previews/03-petal-lens-hood-58mm.png",
+        "src": "model-src/03-petal-lens-hood-58mm.forma"
+      }
+    },
+    {
+      "id": "04-follow-focus-gear-ring",
+      "slug": "follow-focus-gear-ring",
+      "name": "0.8 模数跟焦齿轮环",
+      "category": "跟焦与对焦",
+      "description": "Mod 0.8 标准跟焦齿轮环：108 齿（分度圆 Ø86.4，齿顶 Ø88），Ø76 镜头筒内孔带 36 道防滑内筋，6mm 夹紧环 + 开口锁紧耳（M3 螺钉夹紧）。",
+      "specs": {
+        "模数": "0.8 (32 pitch)，108 齿，分度圆 Ø86.4 mm",
+        "内径": "Ø76 mm（内筋顶 Ø75.2，可贴 TPU 垫适配 74–76 mm）",
+        "锁紧": "2 mm 开口 + 双耳 M3 螺钉孔 Ø3.2",
+        "齿宽": "8 mm"
+      },
+      "print_notes": "FDM：PETG/PA，齿面朝上平放，0.12 mm 层高保证齿形；CNC：POM 最佳。",
+      "dimensions_mm": [
+        95.0,
+        88.0,
+        14.0
+      ],
+      "volume_mm3": 17086.7,
+      "surface_area_mm2": 12945.2,
+      "triangles": 3984,
+      "vertices": 1988,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 3,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/04-follow-focus-gear-ring.stl ; forma inspect --json --unit m models/04-follow-focus-gear-ring.glb"
+      },
+      "bytes": {
+        "glb": 145904,
+        "step": 1122073,
+        "stl": 199284,
+        "preview": 70942,
+        "src": 520
+      },
+      "files": {
+        "glb": "models/04-follow-focus-gear-ring.glb",
+        "step": "models/04-follow-focus-gear-ring.step",
+        "stl": "models/04-follow-focus-gear-ring.stl",
+        "preview": "previews/04-follow-focus-gear-ring.png",
+        "src": "model-src/04-follow-focus-gear-ring.forma"
+      }
+    },
+    {
+      "id": "05-camera-cage-top-handle",
+      "slug": "camera-cage-top-handle",
+      "name": "相机兔笼顶提手",
+      "category": "兔笼与提手",
+      "description": "150×28×54mm 兔笼顶提手：人体工学握柄（底部 4 道指槽、全圆角），握柄顶部与前端各 1 个 ISO 518 冷靴槽，底座 1/4\"-20 ×6 与 3/8\"-16 ×1 螺纹底孔阵列 + ARRI 式 Ø4.1 定位销孔，底部 NATO 燕尾夹槽。",
+      "specs": {
+        "握柄": "130×28×24 mm，R6 圆角，4 道 R6 指槽",
+        "冷靴": "2× ISO 518（顶部 + 前端）",
+        "螺孔": "6× 1/4\"-20 (Ø5.2 底孔) + 1× 3/8\"-16 (Ø8.0 底孔)",
+        "定位销": "2× ARRI 式 Ø4.1 @ 3/8\" 孔两侧 11 mm",
+        "底部": "NATO 燕尾槽 16.5/21.4×4 mm"
+      },
+      "print_notes": "FDM：PA-CF/PETG，侧放打印让握柄层线顺长度方向；CNC：6061 铝 3 轴两面加工。",
+      "dimensions_mm": [
+        150.0,
+        28.0,
+        54.0
+      ],
+      "volume_mm3": 16071.2,
+      "surface_area_mm2": 4650.7,
+      "triangles": 2002,
+      "vertices": 983,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 10,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/05-camera-cage-top-handle.stl ; forma inspect --json --unit m models/05-camera-cage-top-handle.glb"
+      },
+      "bytes": {
+        "glb": 60936,
+        "step": 235830,
+        "stl": 100184,
+        "preview": 121846,
+        "src": 1143
+      },
+      "files": {
+        "glb": "models/05-camera-cage-top-handle.glb",
+        "step": "models/05-camera-cage-top-handle.step",
+        "stl": "models/05-camera-cage-top-handle.stl",
+        "preview": "previews/05-camera-cage-top-handle.png",
+        "src": "model-src/05-camera-cage-top-handle.forma"
+      }
+    },
+    {
+      "id": "06-mini-ballhead-body",
+      "slug": "mini-ballhead-body",
+      "name": "迷你桌面三脚架球台主体",
+      "category": "快装与云台",
+      "description": "Ø52×46mm 迷你球台壳体：Ø28.5 球窝（卡扣式装球，顶部 Ø25 开口）、90° 竖拍 U 型缺口、侧向 M6 锁紧旋钮凸台与螺孔、底座 1/4\"-20 螺纹底孔 + 3/8\" 沉孔、法兰顶面 72 刻度环（每 30° 长刻线）。",
+      "specs": {
+        "球径": "适配 Ø28 mm 球（窝 Ø28.5）",
+        "竖拍缺口": "10.5 mm 宽 U 型槽，到球心高度",
+        "锁紧": "M6 侧孔 Ø5.0 + Ø14 凸台",
+        "底部": "1/4\"-20 底孔 Ø5.2×10 + 3/8\" 沉孔 Ø9.6×3",
+        "刻度": "72 格 (5°)，12 长刻线"
+      },
+      "print_notes": "FDM：PETG/PA-CF，底面朝下，球窝顶部 45° 内倒角免支撑；CNC：铝合金车铣复合。",
+      "dimensions_mm": [
+        52.0,
+        53.75,
+        46.0
+      ],
+      "volume_mm3": 57484.9,
+      "surface_area_mm2": 12720.0,
+      "triangles": 5376,
+      "vertices": 2688,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 1,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/06-mini-ballhead-body.stl ; forma inspect --json --unit m models/06-mini-ballhead-body.glb"
+      },
+      "bytes": {
+        "glb": 161044,
+        "step": 1006827,
+        "stl": 268884,
+        "preview": 149315,
+        "src": 761
+      },
+      "files": {
+        "glb": "models/06-mini-ballhead-body.glb",
+        "step": "models/06-mini-ballhead-body.step",
+        "stl": "models/06-mini-ballhead-body.stl",
+        "preview": "previews/06-mini-ballhead-body.png",
+        "src": "model-src/06-mini-ballhead-body.forma"
+      }
+    },
+    {
+      "id": "07-nd-filter-caddy",
+      "slug": "nd-filter-caddy",
+      "name": "ND 滤镜多槽收纳盒",
+      "category": "收纳与整理",
+      "description": "140×88×50mm 圆形滤镜收纳座：8 条弧形分槽（3×77mm、3×67mm、2×58mm，槽宽 6mm 深 14mm），两侧 4 个手指取拿缺口，两端 50mm 高防倾倒挡壁，正面刻印口径。",
+      "specs": {
+        "槽位": "3× Ø77 + 3× Ø67 + 2× Ø58（含 1 mm 间隙）",
+        "槽宽/深": "6 mm / 14 mm，槽距 14 mm",
+        "挡壁": "2× 6 mm 厚，高 50 mm",
+        "取拿缺口": "4× R14"
+      },
+      "print_notes": "FDM：PLA/PETG，底面朝下，弧形槽免支撑；底部可贴 4 个 Ø10 硅胶脚垫。",
+      "dimensions_mm": [
+        140.0,
+        88.0,
+        50.0
+      ],
+      "volume_mm3": 311107.9,
+      "surface_area_mm2": 55150.2,
+      "triangles": 2620,
+      "vertices": 1312,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 0,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/07-nd-filter-caddy.stl ; forma inspect --json --unit m models/07-nd-filter-caddy.glb"
+      },
+      "bytes": {
+        "glb": 80572,
+        "step": 148672,
+        "stl": 131084,
+        "preview": 78588,
+        "src": 1307
+      },
+      "files": {
+        "glb": "models/07-nd-filter-caddy.glb",
+        "step": "models/07-nd-filter-caddy.step",
+        "stl": "models/07-nd-filter-caddy.stl",
+        "preview": "previews/07-nd-filter-caddy.png",
+        "src": "model-src/07-nd-filter-caddy.forma"
+      }
+    },
+    {
+      "id": "08-vertical-l-bracket",
+      "slug": "vertical-l-bracket",
+      "name": "竖拍 L 型快装支架",
+      "category": "快装与云台",
+      "description": "90×38×100mm 手机/微单竖拍 L 板：底板与侧板双 Arca-Swiss 38mm 燕尾，底板 1/4\"-20 滑槽（42mm 行程 + 底部沉头槽），侧板 1/4\" 滑槽与 14×44mm 线缆避让孔，两侧 45° 加强角撑。",
+      "specs": {
+        "燕尾": "2× Arca-Swiss 38 mm / 45°（底面 + 外侧面）",
+        "滑槽": "底板 6.6×42 mm + 13×44 沉头槽；侧板 6.6×30 mm",
+        "线缆孔": "14×44 mm 长圆孔",
+        "角撑": "2× 12×12 mm"
+      },
+      "print_notes": "FDM：PA-CF，侧板竖直方向打印需支撑燕尾；推荐 CNC 6061 铝一体加工。",
+      "dimensions_mm": [
+        90.0,
+        38.0,
+        100.0
+      ],
+      "volume_mm3": 29822.3,
+      "surface_area_mm2": 10053.2,
+      "triangles": 750,
+      "vertices": 371,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 3,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/08-vertical-l-bracket.stl ; forma inspect --json --unit m models/08-vertical-l-bracket.glb"
+      },
+      "bytes": {
+        "glb": 24136,
+        "step": 62964,
+        "stl": 37584,
+        "preview": 49657,
+        "src": 1123
+      },
+      "files": {
+        "glb": "models/08-vertical-l-bracket.glb",
+        "step": "models/08-vertical-l-bracket.step",
+        "stl": "models/08-vertical-l-bracket.stl",
+        "preview": "previews/08-vertical-l-bracket.png",
+        "src": "model-src/08-vertical-l-bracket.forma"
+      }
+    },
+    {
+      "id": "09-action-cam-3prong-mount",
+      "slug": "action-cam-3prong-mount",
+      "name": "运动相机三爪转接底座",
+      "category": "运动相机",
+      "description": "Ø36×24mm GoPro 兼容三爪底座：3 片 3.0mm 耳片（间隙 3.2mm）、M5 贯通孔 + 外侧 M5 六角螺母沉槽，Ø36 平面法兰带 3× M3 沉头孔，底部 1/4\"-20 螺纹底孔。",
+      "specs": {
+        "三爪": "3× 3.0 mm 耳片，间隙 3.2 mm，总宽 15.4 mm，耳片外 R7.5",
+        "转轴": "M5 通孔 Ø5.3，六角螺母槽 8 mm 对边 × 2.6 mm",
+        "法兰": "Ø36×6 mm，3× M3 沉头孔 @ R13",
+        "底部": "1/4\"-20 底孔 Ø5.2×6"
+      },
+      "print_notes": "FDM：PA/PETG，耳片竖直方向打印强度最佳（法兰朝下）；耳片间隙按打印机公差可放大至 3.3 mm。",
+      "dimensions_mm": [
+        36.0,
+        36.0,
+        28.3
+      ],
+      "volume_mm3": 8809.8,
+      "surface_area_mm2": 4824.4,
+      "triangles": 2818,
+      "vertices": 1399,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 6,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/09-action-cam-3prong-mount.stl ; forma inspect --json --unit m models/09-action-cam-3prong-mount.glb"
+      },
+      "bytes": {
+        "glb": 81492,
+        "step": 376784,
+        "stl": 140984,
+        "preview": 78252,
+        "src": 668
+      },
+      "files": {
+        "glb": "models/09-action-cam-3prong-mount.glb",
+        "step": "models/09-action-cam-3prong-mount.step",
+        "stl": "models/09-action-cam-3prong-mount.stl",
+        "preview": "previews/09-action-cam-3prong-mount.png",
+        "src": "model-src/09-action-cam-3prong-mount.forma"
+      }
+    },
+    {
+      "id": "10-knurled-shutter-button",
+      "slug": "knurled-shutter-button",
+      "name": "滚花凹面快门增高按钮",
+      "category": "按键与旋钮",
+      "description": "Ø12×13mm 快门增高按钮：0.8mm 人体工学微凹顶面，外周 30 道直纹滚花，Ø7 防松台阶（可放 O 圈），底部锥形螺纹杆（ISO 6053 风格，大端 Ø3.5→小端 Ø3.0，0.7 螺距）。",
+      "specs": {
+        "按钮": "Ø12×6 mm，顶面凹深 0.8 mm (R22.9 球面)",
+        "滚花": "30 道 0.8×0.6 mm 直纹",
+        "台阶": "Ø7×1.5 mm",
+        "螺纹杆": "锥形 Ø3.5→Ø3.0，长 4.5 mm，P0.7"
+      },
+      "print_notes": "CNC：黄铜车削（推荐，螺纹用板牙修整）；FDM/树脂：0.05 mm 层高光固化打印。",
+      "dimensions_mm": [
+        12.0,
+        12.0,
+        11.96
+      ],
+      "volume_mm3": 661.4,
+      "surface_area_mm2": 615.4,
+      "triangles": 6696,
+      "vertices": 3290,
+      "components": 1,
+      "watertight": true,
+      "inspect": {
+        "open_edges": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "genus": 30,
+        "glb_open_edges": 0,
+        "glb_non_manifold_edges": 0,
+        "source": "forma inspect --json --unit mm models/10-knurled-shutter-button.stl ; forma inspect --json --unit m models/10-knurled-shutter-button.glb"
+      },
+      "bytes": {
+        "glb": 190176,
+        "step": 5000099,
+        "stl": 334884,
+        "preview": 146803,
+        "src": 509
+      },
+      "files": {
+        "glb": "models/10-knurled-shutter-button.glb",
+        "step": "models/10-knurled-shutter-button.step",
+        "stl": "models/10-knurled-shutter-button.stl",
+        "preview": "previews/10-knurled-shutter-button.png",
+        "src": "model-src/10-knurled-shutter-button.forma"
+      }
+    }
+  ]
+}

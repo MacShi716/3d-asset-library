@@ -1,0 +1,663 @@
+{
+  "kit": "keyboard-parts-kit",
+  "title_zh": "客制化机械键盘零件 3D 模型库",
+  "title_en": "Custom Mechanical Keyboard Parts Kit",
+  "version": "1.0.0",
+  "unit": "mm",
+  "up_axis": "Z (source) / glTF Y-up",
+  "generator": "forma 0.4.6 (offline export; no forma source/WASM bundled)",
+  "created": "2026-12-13",
+  "watertight_pass": "10/10",
+  "parts": [
+    {
+      "id": "01-keycap-1u",
+      "name_zh": "1u 弧面键帽(带十字轴心插槽)",
+      "name_en": "1u Spherical-Dish Keycap (MX cross stem)",
+      "category": "keycap",
+      "default_material": "PBT",
+      "dimensions_mm": {
+        "x": 18.0,
+        "y": 18.0,
+        "z": 8.6
+      },
+      "description": "18×18mm base, tapered to 12.6×14.2mm top, 0.9mm spherical dish (R32), 1.2mm walls, MX stem Ø5.5 with 4.1×1.15mm cross slot",
+      "files": {
+        "glb": "models/01-keycap-1u.glb",
+        "stl": "models/01-keycap-1u.stl",
+        "step": "models/01-keycap-1u.step",
+        "preview": "previews/01-keycap-1u-iso.png",
+        "src": "forma-src/01-keycap-1u.forma"
+      },
+      "file_bytes": {
+        "glb": 15756,
+        "stl": 24784,
+        "step": 188663
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 494,
+          "edges": 741,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1435.69,
+          "tris": 494,
+          "verts": 249,
+          "volume_mm3": 891.149
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 494,
+          "edges": 741,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1435.69,
+          "tris": 494,
+          "verts": 249,
+          "volume_mm3": 891.149
+        }
+      }
+    },
+    {
+      "id": "02-keycap-1-5u",
+      "name_zh": "1.5u Tab/功能键帽",
+      "name_en": "1.5u Tab / Modifier Keycap",
+      "category": "keycap",
+      "default_material": "PBT",
+      "dimensions_mm": {
+        "x": 27.5,
+        "y": 18.0,
+        "z": 8.45
+      },
+      "description": "27.5×18mm base, cylindrical dish (R40, 0.8mm), centered MX stem",
+      "files": {
+        "glb": "models/02-keycap-1-5u.glb",
+        "stl": "models/02-keycap-1-5u.stl",
+        "step": "models/02-keycap-1-5u.step",
+        "preview": "previews/02-keycap-1-5u-iso.png",
+        "src": "forma-src/02-keycap-1-5u.forma"
+      },
+      "file_bytes": {
+        "glb": 13548,
+        "stl": 18884,
+        "step": 158383
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 376,
+          "edges": 564,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1979.67,
+          "tris": 376,
+          "verts": 190,
+          "volume_mm3": 1203.413
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 376,
+          "edges": 564,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1979.67,
+          "tris": 376,
+          "verts": 190,
+          "volume_mm3": 1203.413
+        }
+      }
+    },
+    {
+      "id": "03-keycap-2-25u",
+      "name_zh": "2.25u Enter/Shift 键帽",
+      "name_en": "2.25u Enter/Shift Keycap (MX + stabilizers ±11.9mm)",
+      "category": "keycap",
+      "default_material": "PBT",
+      "dimensions_mm": {
+        "x": 41.8,
+        "y": 18.0,
+        "z": 8.45
+      },
+      "description": "41.8×18mm base, cylindrical dish, MX stem + 2 stabilizer stems at ±11.9mm",
+      "files": {
+        "glb": "models/03-keycap-2-25u.glb",
+        "stl": "models/03-keycap-2-25u.stl",
+        "step": "models/03-keycap-2-25u.step",
+        "preview": "previews/03-keycap-2-25u-iso.png",
+        "src": "forma-src/03-keycap-2-25u.forma"
+      },
+      "file_bytes": {
+        "glb": 28768,
+        "stl": 42484,
+        "step": 284941
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 848,
+          "edges": 1272,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 3135.85,
+          "tris": 848,
+          "verts": 426,
+          "volume_mm3": 1933.367
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 848,
+          "edges": 1272,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 3135.85,
+          "tris": 848,
+          "verts": 426,
+          "volume_mm3": 1933.367
+        }
+      }
+    },
+    {
+      "id": "04-keycap-6-25u-spacebar",
+      "name_zh": "6.25u 空格键帽(带内部加强筋)",
+      "name_en": "6.25u Spacebar (crowned, stabilizers ±50mm, internal ribs)",
+      "category": "keycap",
+      "default_material": "PBT",
+      "dimensions_mm": {
+        "x": 117.0,
+        "y": 18.0,
+        "z": 8.2
+      },
+      "description": "117×18mm base, convex crown (R60), MX stem + stabilizer stems at ±50mm, 1 longitudinal + 6 transverse internal ribs",
+      "files": {
+        "glb": "models/04-keycap-6-25u-spacebar.glb",
+        "stl": "models/04-keycap-6-25u-spacebar.stl",
+        "step": "models/04-keycap-6-25u-spacebar.step",
+        "preview": "previews/04-keycap-6-25u-spacebar-iso.png",
+        "src": "forma-src/04-keycap-6-25u-spacebar.forma"
+      },
+      "file_bytes": {
+        "glb": 41708,
+        "stl": 58484,
+        "step": 386203
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 1168,
+          "edges": 1752,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 8192.43,
+          "tris": 1168,
+          "verts": 586,
+          "volume_mm3": 5005.8
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 1168,
+          "edges": 1752,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 8192.43,
+          "tris": 1168,
+          "verts": 586,
+          "volume_mm3": 5005.801
+        }
+      }
+    },
+    {
+      "id": "05-keycap-esc-artisan",
+      "name_zh": "个性几何浮雕 ESC 键帽",
+      "name_en": "Artisan ESC Keycap (stepped-pyramid relief)",
+      "category": "keycap",
+      "default_material": "PBT",
+      "dimensions_mm": {
+        "x": 18.0,
+        "y": 18.0,
+        "z": 10.9
+      },
+      "description": "1u sculpted cap with 3-tier stepped pyramid + faceted 4-sided peak relief (2.3mm above top)",
+      "files": {
+        "glb": "models/05-keycap-esc-artisan.glb",
+        "stl": "models/05-keycap-esc-artisan.stl",
+        "step": "models/05-keycap-esc-artisan.step",
+        "preview": "previews/05-keycap-esc-artisan-iso.png",
+        "src": "forma-src/05-keycap-esc-artisan.forma"
+      },
+      "file_bytes": {
+        "glb": 19904,
+        "stl": 30384,
+        "step": 294695
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 606,
+          "edges": 909,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1474.88,
+          "tris": 606,
+          "verts": 305,
+          "volume_mm3": 963.559
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 606,
+          "edges": 909,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 1474.88,
+          "tris": 606,
+          "verts": 305,
+          "volume_mm3": 963.559
+        }
+      }
+    },
+    {
+      "id": "06-knob-48-knurl",
+      "name_zh": "48 齿细滚花音量旋钮",
+      "name_en": "48-Flute Fine-Knurl Volume Knob",
+      "category": "knob",
+      "default_material": "Aluminum",
+      "dimensions_mm": {
+        "x": 19.5,
+        "y": 19.5,
+        "z": 15.0
+      },
+      "description": "Ø19.5×15mm, 48 vertical knurl flutes, 1.4mm top chamfer, indicator groove, Ø6mm D-shaft bore (4.5mm flat) 11mm deep, underside relief groove",
+      "files": {
+        "glb": "models/06-knob-48-knurl.glb",
+        "stl": "models/06-knob-48-knurl.stl",
+        "step": "models/06-knob-48-knurl.step",
+        "preview": "previews/06-knob-48-knurl-iso.png",
+        "src": "forma-src/06-knob-48-knurl.forma"
+      },
+      "file_bytes": {
+        "glb": 118876,
+        "stl": 168884,
+        "step": 497224
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 3376,
+          "edges": 5064,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 2045.83,
+          "tris": 3376,
+          "verts": 1690,
+          "volume_mm3": 3789.817
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 3376,
+          "edges": 5064,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 2045.83,
+          "tris": 3376,
+          "verts": 1690,
+          "volume_mm3": 3789.817
+        }
+      }
+    },
+    {
+      "id": "07-knob-coarse-dimple",
+      "name_zh": "粗滚花带指槽编码器旋钮",
+      "name_en": "Coarse 18-Flute Encoder Knob with Finger Dimple",
+      "category": "knob",
+      "default_material": "Aluminum",
+      "dimensions_mm": {
+        "x": 22.0,
+        "y": 22.0,
+        "z": 14.0
+      },
+      "description": "Ø22×14mm, 18 coarse flutes, off-center concave finger dimple (1.6mm deep), Ø6mm D-shaft bore 10mm deep",
+      "files": {
+        "glb": "models/07-knob-coarse-dimple.glb",
+        "stl": "models/07-knob-coarse-dimple.stl",
+        "step": "models/07-knob-coarse-dimple.step",
+        "preview": "previews/07-knob-coarse-dimple-iso.png",
+        "src": "forma-src/07-knob-coarse-dimple.forma"
+      },
+      "file_bytes": {
+        "glb": 86168,
+        "stl": 141184,
+        "step": 479627
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 2790,
+          "edges": 4185,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 2182.14,
+          "tris": 2790,
+          "verts": 1397,
+          "volume_mm3": 4383.706
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "euler": 2,
+          "faces": 2822,
+          "edges": 4233,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 2182.16,
+          "tris": 2822,
+          "verts": 1413,
+          "volume_mm3": 4383.698
+        }
+      }
+    },
+    {
+      "id": "08-case-65-cnc",
+      "name_zh": "65% 极简 CNC 键盘底壳(带斜度与 USB-C 开孔)",
+      "name_en": "65% Minimalist CNC Case (6.25° wedge, USB-C cutout)",
+      "category": "case",
+      "default_material": "Aluminum",
+      "dimensions_mm": {
+        "x": 315.0,
+        "y": 114.0,
+        "z": 26.84
+      },
+      "description": "315×114mm footprint, front 14.5mm / rear 27mm (≈6.25° typing angle), 7mm walls, 4mm floor, 10 M2 standoffs, rear USB-C stadium 12×6.5mm with 14×8mm boot relief, 4 foot recesses, chamfered edges",
+      "files": {
+        "glb": "models/08-case-65-cnc.glb",
+        "stl": "models/08-case-65-cnc.stl",
+        "step": "models/08-case-65-cnc.step",
+        "preview": "previews/08-case-65-cnc-iso.png",
+        "src": "forma-src/08-case-65-cnc.forma"
+      },
+      "file_bytes": {
+        "glb": 108024,
+        "stl": 178684,
+        "step": 139483
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "euler": 0,
+          "faces": 3568,
+          "edges": 5352,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 103354.05,
+          "tris": 3568,
+          "verts": 1784,
+          "volume_mm3": 239539.137
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "euler": 0,
+          "faces": 3572,
+          "edges": 5358,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 103354.05,
+          "tris": 3572,
+          "verts": 1786,
+          "volume_mm3": 239539.146
+        }
+      }
+    },
+    {
+      "id": "09-weight-brass-striped",
+      "name_zh": "黄铜条纹配重块",
+      "name_en": "Striped CNC Brass Weight",
+      "category": "weight",
+      "default_material": "Brass",
+      "dimensions_mm": {
+        "x": 180.0,
+        "y": 42.0,
+        "z": 6.0
+      },
+      "description": "180×42×6mm, 0.6mm perimeter chamfer, 35 machined grooves (0.8mm wide, 0.6mm deep, 4mm pitch), 2× M3 countersunk holes at ±82mm",
+      "files": {
+        "glb": "models/09-weight-brass-striped.glb",
+        "stl": "models/09-weight-brass-striped.stl",
+        "step": "models/09-weight-brass-striped.step",
+        "preview": "previews/09-weight-brass-striped-iso.png",
+        "src": "forma-src/09-weight-brass-striped.forma"
+      },
+      "file_bytes": {
+        "glb": 39012,
+        "stl": 51384,
+        "step": 510060
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 2,
+          "euler": -2,
+          "faces": 1026,
+          "edges": 1539,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 18780.85,
+          "tris": 1026,
+          "verts": 511,
+          "volume_mm3": 43927.183
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 2,
+          "euler": -2,
+          "faces": 1026,
+          "edges": 1539,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 18780.85,
+          "tris": 1026,
+          "verts": 511,
+          "volume_mm3": 43927.181
+        }
+      }
+    },
+    {
+      "id": "10-switch-tester-2x2",
+      "name_zh": "2×2 桌面试轴器底座",
+      "name_en": "2×2 Desktop MX Switch Tester Base",
+      "category": "tester",
+      "default_material": "Aluminum",
+      "dimensions_mm": {
+        "x": 46.0,
+        "y": 46.0,
+        "z": 16.0
+      },
+      "description": "46×46×16mm, tapered/beveled walls, 2×2 MX 14×14mm cutouts at 19.05mm pitch in 1.5mm plate, 12mm-deep hollow cavity, 4 foot recesses",
+      "files": {
+        "glb": "models/10-switch-tester-2x2.glb",
+        "stl": "models/10-switch-tester-2x2.stl",
+        "step": "models/10-switch-tester-2x2.step",
+        "preview": "previews/10-switch-tester-2x2-iso.png",
+        "src": "forma-src/10-switch-tester-2x2.forma"
+      },
+      "file_bytes": {
+        "glb": 24840,
+        "stl": 37384,
+        "step": 256472
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 3,
+          "euler": -4,
+          "faces": 746,
+          "edges": 1119,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 9530.26,
+          "tris": 746,
+          "verts": 369,
+          "volume_mm3": 13619.363
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 3,
+          "euler": -4,
+          "faces": 746,
+          "edges": 1119,
+          "degenerate_faces": 0,
+          "consistent_winding": true,
+          "watertight_flag": true,
+          "non_manifold_verts": 0,
+          "surface_area_mm2": 9530.26,
+          "tris": 746,
+          "verts": 369,
+          "volume_mm3": 13619.362
+        }
+      }
+    }
+  ]
+}

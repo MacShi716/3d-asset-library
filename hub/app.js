@@ -1,0 +1,367 @@
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const $ = (s) => document.querySelector(s);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const state = {
+  catalogLoaded: false, catalogError: null, packs: [], models: [], byId: new Map(),
+  pack: 'all', query: '', filtered: [], current: null, loading: false, loadError: null,
+  view: 'pbr', theme: 'dark', sectionAxis: 'y', sectionPct: 50, webgl: false, loadCount: 0,
+  frames: 0, lastLoadedUrl: null, meshCount: 0, toasts: 0, lastToast: '',
+};
+
+// ---------- 只读调试钩子 ----------
+const snapshot = () => ({
+  ready: state.catalogLoaded && !state.loading, catalogLoaded: state.catalogLoaded, catalogError: state.catalogError,
+  packCount: state.packs.length, modelCount: state.models.length, filteredCount: state.filtered.length,
+  pack: state.pack, query: state.query, currentModelId: state.current?.id ?? null, currentPackId: state.current?.packId ?? null,
+  loading: state.loading, loadError: state.loadError, loadCount: state.loadCount, lastLoadedUrl: state.lastLoadedUrl, meshCount: state.meshCount,
+  view: state.view, theme: state.theme, sectionAxis: state.sectionAxis, sectionPct: state.sectionPct,
+  clippingActive: renderer ? renderer.localClippingEnabled && state.view === 'section' : false,
+  tweening: !!tween, pendingRender: needsRender,
+  webgl: state.webgl, lite: LITE, glRenderer: glRendererName, envReady: !!envTex, gpuMem: renderer ? { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures, programs: renderer.info.programs?.length ?? 0 } : null, reducedMotion: reduced, frames: state.frames, toasts: state.toasts, lastToast: state.lastToast,
+  camera: camera ? camera.position.toArray().map((v) => +v.toFixed(3)) : null,
+});
+Object.defineProperty(window, '__HUB_DEBUG__', { value: Object.freeze({ get state() { return snapshot(); }, snapshot, models: () => state.models.map((m) => m.id) }), writable: false, configurable: false });
+
+// ---------- Toast ----------
+let toastTimer;
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show'); state.toasts++; state.lastToast = msg;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+}
+
+// ---------- 主题开关点阵图标 ----------
+(function dots() {
+  const mk = (cx, cy, r, color) => '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + color + '"/>';
+  let moon = '', sun = '';
+  for (let y = 2; y <= 18; y += 2.6) for (let x = 2; x <= 18; x += 2.6) {
+    const d1 = Math.hypot(x - 10, y - 10), d2 = Math.hypot(x - 13.2, y - 7.4);
+    if (d1 <= 7.6 && d2 > 5.6) moon += mk(x, y, 0.95, d1 < 4.5 ? '#ffffff' : '#9fd0ff');
+    if (d1 <= 4.6) sun += mk(x, y, 1, '#ffb020');
+    else if (d1 > 6.2 && d1 <= 8.6 && (Math.round(Math.atan2(y - 10, x - 10) / (Math.PI / 4)) % 1 === 0) && Math.abs(Math.atan2(y - 10, x - 10) % (Math.PI / 4)) < 0.35) sun += mk(x, y, 0.8, '#ff8a00');
+  }
+  $('#dotsMoon').innerHTML = moon; $('#dotsSun').innerHTML = sun;
+})();
+
+// ---------- Three.js ----------
+let renderer, scene, camera, controls, grid, ground, keyLight, fillLight, rimLight, hemi, pmrem, envTex;
+let modelRoot = null; let needsRender = true; const invalidate = () => { needsRender = true; }; let worldBox = new THREE.Box3(); let homePos = new THREE.Vector3(3, 2.2, 3.6); const homeTarget = new THREE.Vector3(0, 0.8, 0);
+const clipPlane = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0);
+const clayMat = new THREE.MeshStandardMaterial({ color: 0xe9e4da, roughness: 0.92, metalness: 0 });
+const wireBase = new THREE.MeshStandardMaterial({ color: 0x2a3140, roughness: 0.9, metalness: 0, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+const wireLine = new THREE.LineBasicMaterial({ color: 0x7fd4ff });
+const capMat = new THREE.MeshBasicMaterial({ color: 0xff7a1a, side: THREE.BackSide, clippingPlanes: [clipPlane] });
+let planeViz;
+
+// 软件渲染（SwiftShader / llvmpipe 等）检测：这类环境下 PMREM 预过滤与阴影贴图会把主线程卡死数分钟，改用轻量光照。
+// 可用 ?gl=lite 强制轻量、?gl=full 强制完整画质。
+const GL_PARAM = new URLSearchParams(location.search).get('gl');
+function detectSoftwareGL() {
+  try {
+    const c = document.createElement('canvas'); const gl = c.getContext('webgl2') || c.getContext('webgl'); if (!gl) return { soft: false, renderer: '' };
+    const ext = gl.getExtension('WEBGL_debug_renderer_info');
+    const r = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
+    return { soft: /swiftshader|llvmpipe|softpipe|software|basic render|mesa offscreen/i.test(r), renderer: r };
+  } catch { return { soft: false, renderer: '' }; }
+}
+let LITE = false; let glRendererName = '';
+function hasWebGL() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; } }
+
+function initThree() {
+  const canvas = $('#c');
+  const det = detectSoftwareGL(); glRendererName = det.renderer;
+  LITE = GL_PARAM === 'lite' || (GL_PARAM !== 'full' && det.soft);
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: !LITE, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(LITE ? 1 : Math.min(devicePixelRatio, 1.5));
+  renderer.shadowMap.enabled = !LITE; renderer.shadowMap.type = THREE.PCFShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+  renderer.localClippingEnabled = true;
+  scene = new THREE.Scene();
+  camera = new THREE.PerspectiveCamera(40, 1, 0.01, 200);
+  controls = new OrbitControls(camera, canvas); controls.enableDamping = !reduced; controls.dampingFactor = 0.08; controls.minDistance = 0.4; controls.maxDistance = 30;
+  hemi = new THREE.HemisphereLight(0xffffff, 0x404858, 0.6); scene.add(hemi);
+  keyLight = new THREE.DirectionalLight(0xffffff, 2.2); keyLight.position.set(4, 6, 3); keyLight.castShadow = !LITE;
+  keyLight.shadow.mapSize.set(768, 768); Object.assign(keyLight.shadow.camera, { left: -3, right: 3, top: 3, bottom: -3, near: 0.5, far: 20 }); keyLight.shadow.bias = -0.0005; keyLight.shadow.normalBias = 0.02;
+  fillLight = new THREE.DirectionalLight(0xbfd6ff, 0.7); fillLight.position.set(-5, 3, 2);
+  rimLight = new THREE.DirectionalLight(0xffffff, 1.0); rimLight.position.set(-2, 4, -5);
+  scene.add(keyLight, fillLight, rimLight);
+  ground = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.28 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = !LITE; ground.visible = !LITE; scene.add(ground);
+  planeViz = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ color: 0xff9a3c, transparent: true, opacity: 0.12, side: THREE.DoubleSide, depthWrite: false }));
+  planeViz.visible = false; scene.add(planeViz);
+  applyThemeToScene();
+  camera.position.copy(homePos); controls.target.copy(homeTarget);
+  new ResizeObserver(resize).observe($('#viewport')); resize();
+  controls.addEventListener('change', invalidate);
+  renderer.setAnimationLoop(() => { const tw = !!tween; tickTween(); const moved = controls.update(); if (needsRender || tw || moved) { needsRender = false; renderer.render(scene, camera); state.frames++; } });
+}
+
+function resize() {
+  const v = $('#viewport'); const w = Math.max(1, v.clientWidth), h = Math.max(1, v.clientHeight);
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); invalidate();
+}
+
+function applyThemeToScene() {
+  if (!scene) return;
+  const dark = state.theme === 'dark';
+  scene.background = new THREE.Color(dark ? 0x1b1e25 : 0xf2f3f5);
+  if (grid) { scene.remove(grid); grid.geometry.dispose(); grid.material.dispose(); }
+  grid = new THREE.GridHelper(12, 48, dark ? 0x56627a : 0x9aa3b2, dark ? 0x2d333f : 0xd5d9e0); grid.position.y = 0.0005; scene.add(grid);
+  ground.material.opacity = dark ? 0.45 : 0.22;
+  hemi.color.set(dark ? 0xcfd8ff : 0xffffff); hemi.groundColor.set(dark ? 0x1a1d24 : 0x8f8a80); hemi.intensity = (dark ? 0.5 : 0.75) * (LITE ? 1.9 : 1);
+  keyLight.color.set(dark ? 0xeef3ff : 0xfff4e6); keyLight.intensity = dark ? 2.0 : 2.4;
+  rimLight.color.set(dark ? 0x7fb6ff : 0xffffff); rimLight.intensity = dark ? 1.4 : 0.8;
+  wireLine.color.set(dark ? 0x7fd4ff : 0x0b4f9c); wireBase.color.set(dark ? 0x2a3140 : 0xf4f6f9);
+  scene.environmentIntensity = dark ? 0.45 : 0.65;
+  invalidate();
+}
+
+// ---------- 加载与视图 ----------
+const loader = new GLTFLoader();
+let loadToken = 0;
+function disposeModel() {
+  if (!modelRoot) return;
+  scene.remove(modelRoot);
+  modelRoot.traverse((o) => {
+    if (o.geometry) o.geometry.dispose();
+    const mats = []; if (o.userData.orig) mats.push(...[].concat(o.userData.orig)); if (o.userData.sec) mats.push(...[].concat(o.userData.sec));
+    mats.forEach((m) => { for (const k in m) if (m[k] && m[k].isTexture) m[k].dispose(); m.dispose(); });
+  });
+  modelRoot = null;
+  renderer.renderLists.dispose();
+}
+
+function loadModel(m) {
+  if (!state.webgl) return;
+  const token = ++loadToken; state.loading = true; state.loadError = null;
+  $('#errorBox').hidden = true; $('#loading').hidden = false; $('#loadingText').textContent = '加载中… ' + m.name;
+  loader.load(m.formats.glb, (gltf) => {
+    if (token !== loadToken) return;
+    disposeModel();
+    const inner = gltf.scene; const pivot = new THREE.Group(); pivot.name = 'hub-model'; pivot.add(inner);
+    const box = new THREE.Box3().setFromObject(inner); const size = box.getSize(new THREE.Vector3()); const center = box.getCenter(new THREE.Vector3());
+    const s = 2.2 / Math.max(size.x, size.y, size.z, 1e-6);
+    inner.position.sub(center); pivot.scale.setScalar(s); pivot.position.set(0, (size.y / 2) * s, 0);
+    // 先收集再挂子节点：若在 traverse 回调里给 Mesh 加剖切盖子 Mesh，traverse 会继续走进新加的盖子并无限递归（原卡死/OOM 根因）
+    const meshList = []; pivot.traverse((o) => { if (o.isMesh) meshList.push(o); });
+    const meshes = meshList.length;
+    for (const o of meshList) {
+      o.castShadow = !LITE; o.receiveShadow = !LITE; o.userData.orig = o.material;
+      const cap = new THREE.Mesh(o.geometry, capMat); cap.visible = false; cap.userData.isCap = true; cap.renderOrder = -1; o.add(cap);
+    }
+    modelRoot = pivot; scene.add(pivot); pivot.updateMatrixWorld(true);
+    worldBox = new THREE.Box3().setFromObject(pivot);
+    state.meshCount = meshes; state.loadCount++; state.lastLoadedUrl = m.formats.glb;
+    $('#loading').hidden = true;
+    applyView(); frameModel(true); ensureEnv();
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (token === loadToken) { state.loading = false; } }));
+  }, undefined, (err) => {
+    if (token !== loadToken) return;
+    state.loading = false; state.loadError = String(err?.message || err);
+    $('#loading').hidden = true; const e = $('#errorBox'); e.hidden = false; e.textContent = '模型加载失败：' + m.formats.glb + '（' + state.loadError + '）';
+  });
+}
+
+function setMeshMaterial(o, view) {
+  const orig = o.userData.orig;
+  if (view === 'pbr') o.material = orig;
+  else if (view === 'clay') o.material = clayMat;
+  else if (view === 'wire') o.material = wireBase;
+  else if (view === 'section') {
+    if (!o.userData.sec) o.userData.sec = [].concat(orig).map((mm) => { const c = mm.clone(); c.clippingPlanes = [clipPlane]; c.side = THREE.FrontSide; return c; });
+    o.material = Array.isArray(orig) ? o.userData.sec : o.userData.sec[0];
+  }
+}
+
+function applyView() {
+  if (!modelRoot) return;
+  const v = state.view;
+  modelRoot.traverse((o) => {
+    if (o.userData.isWire) { o.visible = v === 'wire'; return; }
+    if (o.isMesh && v === 'wire' && !o.userData.wire) { const w = new THREE.LineSegments(new THREE.WireframeGeometry(o.geometry), wireLine); w.userData.isWire = true; o.userData.wire = w; o.add(w); w.visible = true; }
+    if (o.userData.isCap) { o.visible = v === 'section'; return; }
+    if (o.isMesh) setMeshMaterial(o, v);
+  });
+  planeViz.visible = v === 'section';
+  updateClip(); invalidate();
+}
+
+function updateClip() {
+  const p = state.sectionPct / 100; const b = worldBox; if (b.isEmpty()) return;
+  const size = b.getSize(new THREE.Vector3()); const c = b.getCenter(new THREE.Vector3());
+  if (state.sectionAxis === 'y') {
+    const y = b.min.y + size.y * p; clipPlane.normal.set(0, -1, 0); clipPlane.constant = y;
+    planeViz.position.set(c.x, y, c.z); planeViz.rotation.set(-Math.PI / 2, 0, 0); planeViz.scale.set(size.x * 1.3 + 0.1, size.z * 1.3 + 0.1, 1);
+  } else {
+    const x = b.min.x + size.x * p; clipPlane.normal.set(-1, 0, 0); clipPlane.constant = x;
+    planeViz.position.set(x, c.y, c.z); planeViz.rotation.set(0, Math.PI / 2, 0); planeViz.scale.set(size.z * 1.3 + 0.1, size.y * 1.3 + 0.1, 1);
+  }
+  invalidate();
+}
+
+// 环境光照（首个模型显示后再生成，降低首屏开销）
+let envQueued = false;
+function ensureEnv() {
+  if (envQueued || LITE) return; envQueued = true;
+  setTimeout(() => { try { pmrem = new THREE.PMREMGenerator(renderer); const room = new RoomEnvironment(); envTex = pmrem.fromScene(room, 0.04).texture; scene.environment = envTex; room.traverse((o) => { o.geometry?.dispose(); o.material?.dispose?.(); }); applyThemeToScene(); pmrem.dispose(); pmrem = null; invalidate(); } catch (e) { /* 无环境贴图时退回纯灯光 */ } }, 1200);
+}
+
+// 相机补间
+let tween = null;
+function frameModel(animate) {
+  const b = worldBox.isEmpty() ? new THREE.Box3(new THREE.Vector3(-1, 0, -1), new THREE.Vector3(1, 2, 1)) : worldBox;
+  const sphere = b.getBoundingSphere(new THREE.Sphere());
+  const fov = THREE.MathUtils.degToRad(camera.fov); const fit = Math.min(fov, 2 * Math.atan(Math.tan(fov / 2) * camera.aspect));
+  const dist = (sphere.radius / Math.sin(fit / 2)) * 1.08;
+  const dir = new THREE.Vector3(1, 0.62, 1.15).normalize();
+  homeTarget.copy(sphere.center); homePos.copy(sphere.center).addScaledVector(dir, dist);
+  if (!animate || reduced) { camera.position.copy(homePos); controls.target.copy(homeTarget); controls.update(); tween = null; invalidate(); return; }
+  tween = { t0: performance.now(), dur: 650, p0: camera.position.clone(), q0: controls.target.clone() };
+}
+function tickTween() {
+  if (!tween) return; const k = Math.min(1, (performance.now() - tween.t0) / tween.dur); const e = 1 - Math.pow(1 - k, 3);
+  camera.position.lerpVectors(tween.p0, homePos, e); controls.target.lerpVectors(tween.q0, homeTarget, e); if (k >= 1) tween = null;
+}
+
+// ---------- UI ----------
+const fmtNum = (n) => (n == null ? '—' : Number(n).toLocaleString('zh-CN'));
+const fmtBytes = (b) => (b == null ? '' : b > 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB');
+function fmtDims(d) {
+  if (!d) return '—'; const r = (v) => (Math.round(v * 100) / 100).toString();
+  return r(d.x) + ' × ' + r(d.y) + ' × ' + r(d.z) + ' ' + (d.unit || 'mm');
+}
+const packLabel = (p) => (p.name && p.name !== p.id ? p.name : p.id.replace(/-pack$|-kit$/, '').replace(/-/g, ' ') + ' 资产包');
+
+function renderChips() {
+  const box = $('#packChips'); box.innerHTML = '';
+  const mk = (id, label, n) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.pack = id; b.setAttribute('aria-pressed', String(state.pack === id)); b.innerHTML = '<span></span><span class="n"></span>'; b.firstChild.textContent = label; b.lastChild.textContent = n; b.title = id; return b; };
+  box.append(mk('all', '全部', state.models.length));
+  for (const p of state.packs) box.append(mk(p.id, packLabel(p), p.modelCount));
+}
+
+function applyFilter() {
+  const q = state.query.trim().toLowerCase();
+  state.filtered = state.models.filter((m) => (state.pack === 'all' || m.packId === state.pack) && (!q || m._hay.includes(q)));
+  $('#hits').textContent = (q ? '“' + state.query.trim() + '” 命中 ' : '共 ') + state.filtered.length + ' 个模型' + (state.pack !== 'all' ? '（' + packLabel(state.packs.find((p) => p.id === state.pack)) + '）' : '');
+  $('#clearQ').hidden = !state.query;
+  renderList();
+}
+
+function renderList() {
+  const ul = $('#modelList'); ul.innerHTML = '';
+  if (!state.filtered.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = '没有匹配的模型，换个关键词或切到「全部」。'; ul.append(li); return; }
+  const frag = document.createDocumentFragment();
+  for (const m of state.filtered) {
+    const li = document.createElement('li'); const b = document.createElement('button'); b.type = 'button'; b.className = 'item'; b.dataset.id = m.id;
+    if (state.current?.id === m.id) b.setAttribute('aria-current', 'true');
+    let th;
+    if (m.preview) { th = document.createElement('img'); th.className = 'thumb'; th.loading = 'lazy'; th.decoding = 'async'; th.alt = ''; th.src = m.preview; th.onerror = () => { const ph = document.createElement('span'); ph.className = 'thumb ph'; ph.textContent = '无预览'; th.replaceWith(ph); }; }
+    else { th = document.createElement('span'); th.className = 'thumb ph'; th.textContent = (m.formats.glb ? 'GLB' : '3D'); }
+    const t = document.createElement('span'); t.className = 't';
+    const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = m.name;
+    const meta = document.createElement('span'); meta.className = 'meta'; meta.textContent = packLabel(m._pack) + ' · ' + m.category;
+    t.append(nm, document.createElement('br'), meta); b.append(th, t); li.append(b); frag.append(li);
+  }
+  ul.append(frag);
+}
+
+function select(m, opts = {}) {
+  if (!m) return;
+  state.current = m;
+  document.querySelectorAll('.item[aria-current]').forEach((x) => x.removeAttribute('aria-current'));
+  const it = document.querySelector('.item[data-id="' + CSS.escape(m.id) + '"]'); if (it) { it.setAttribute('aria-current', 'true'); if (opts.scroll) it.scrollIntoView({ block: 'nearest' }); }
+  $('#pPack').textContent = packLabel(m._pack) + ' · ' + m.packId;
+  $('#pName').textContent = m.name;
+  $('#pDesc').textContent = m.description || (m.nameEn || '');
+  $('#pDims').textContent = fmtDims(m.dimensions);
+  $('#pTris').textContent = fmtNum(m.triangles);
+  $('#pWt').innerHTML = m.watertight === true ? '<span class="badge ok">✓ 水密</span>' : '<span class="badge warn">待检</span>';
+  $('#pCat').textContent = m.category;
+  $('#pFmtCount').textContent = m.formatCount + ' 种';
+  $('#capTitle').textContent = m.name + ' — ' + packLabel(m._pack);
+  const img = $('#pPreview');
+  if (m.preview) { img.hidden = false; img.src = m.preview; img.alt = m.name + ' 预览图'; $('#pPh').hidden = true; img.onerror = () => { img.hidden = true; $('#pPh').hidden = false; $('#pPh').textContent = '预览图缺失'; }; }
+  else { img.hidden = true; img.removeAttribute('src'); $('#pPh').hidden = false; $('#pPh').textContent = '该模型暂无预览图'; }
+  const dl = $('#downloads'); dl.innerHTML = '';
+  for (const f of ['glb', 'stl', 'step', '3mf']) {
+    const href = m.formats[f]; if (!href) continue;
+    const a = document.createElement('a'); a.className = 'dl'; a.href = href; a.dataset.fmt = f;
+    a.setAttribute('download', m.slug + '.' + f);
+    a.innerHTML = '<b></b><span></span>'; a.firstChild.textContent = '下载 .' + f.toUpperCase(); a.lastChild.textContent = fmtBytes(m.bytes?.[f]);
+    a.setAttribute('aria-label', '下载 ' + m.name + ' 的 .' + f + ' 文件');
+    a.addEventListener('click', () => toast('开始下载 ' + m.slug + '.' + f));
+    dl.append(a);
+  }
+  if (!opts.silentHash) history.replaceState(null, '', '#model=' + encodeURIComponent(m.id));
+  loadModel(m);
+}
+
+function setView(v, quiet) {
+  state.view = v;
+  document.querySelectorAll('#viewSeg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.view === v)));
+  $('#sectionCtl').hidden = v !== 'section';
+  applyView();
+  if (!quiet) toast({ pbr: '实体 PBR 材质', clay: '白模（哑光粘土）', wire: '工程线框', section: '剖切视图：拖动滑杆剖开内部' }[v]);
+}
+
+function setTheme(t, quiet) {
+  state.theme = t; document.documentElement.dataset.theme = t;
+  const sw = $('#themeSwitch'); sw.setAttribute('aria-checked', String(t === 'light')); sw.setAttribute('aria-label', '切换昼夜主题（当前：' + (t === 'light' ? '亮色' : '暗色') + '）');
+  applyThemeToScene();
+  try { localStorage.setItem('hub-theme', t); } catch {}
+  if (!quiet) toast(t === 'light' ? '已切换：亮色工程展台' : '已切换：暗色专业工作台');
+}
+
+function bind() {
+  $('#q').addEventListener('input', (e) => { state.query = e.target.value; applyFilter(); });
+  $('#clearQ').addEventListener('click', () => { state.query = ''; $('#q').value = ''; applyFilter(); $('#q').focus(); toast('已清空搜索'); });
+  $('#packChips').addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return; state.pack = b.dataset.pack;
+    document.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+    applyFilter(); toast(state.pack === 'all' ? '显示全部资产包' : '筛选：' + b.firstChild.textContent);
+  });
+  $('#modelList').addEventListener('click', (e) => { const b = e.target.closest('.item'); if (!b) return; const m = state.byId.get(b.dataset.id); if (m && m !== state.current) select(m); });
+  $('#viewSeg').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) setView(b.dataset.view); });
+  document.querySelectorAll('[data-axis]').forEach((b) => b.addEventListener('click', () => {
+    state.sectionAxis = b.dataset.axis; document.querySelectorAll('[data-axis]').forEach((x) => x.setAttribute('aria-checked', String(x === b))); updateClip(); toast('剖切轴：' + b.textContent);
+  }));
+  $('#secRange').addEventListener('input', (e) => { state.sectionPct = +e.target.value; $('#secOut').textContent = state.sectionPct + '%'; updateClip(); });
+  $('#resetBtn').addEventListener('click', () => { if (renderer) { frameModel(true); invalidate(); } toast('视角已重置并自动居中'); });
+  $('#themeSwitch').addEventListener('click', () => setTheme(state.theme === 'dark' ? 'light' : 'dark'));
+  $('#listToggle').addEventListener('click', (e) => {
+    const ul = $('#modelList'); const col = ul.classList.toggle('collapsed'); e.currentTarget.setAttribute('aria-expanded', String(!col)); e.currentTarget.textContent = col ? '展开模型列表' : '收起模型列表';
+  });
+  addEventListener('keydown', (e) => {
+    if (e.target.matches('input, textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === 'r' || e.key === 'R') { if (renderer) frameModel(true); toast('视角已重置（R）'); }
+  });
+}
+
+async function main() {
+  let saved = null; try { saved = localStorage.getItem('hub-theme'); } catch {}
+  setTheme(saved === 'light' ? 'light' : 'dark', true);
+  bind();
+  state.webgl = hasWebGL();
+  let cat = null;
+  try { const res = await fetch('./catalog.json', { cache: 'no-cache' }); if (!res.ok) throw new Error('HTTP ' + res.status); cat = await res.json(); } catch (e) { state.catalogError = String(e.message || e); }
+  if (state.webgl) { try { initThree(); } catch (e) { state.webgl = false; } }
+  if (!state.webgl) $('#noWebgl').hidden = false;
+  try {
+    if (!cat) throw new Error(state.catalogError || 'catalog 不可用');
+    state.packs = cat.packs || [];
+    for (const p of state.packs) for (const m of p.models) { m._pack = p; m._hay = [m.name, m.nameEn, p.name, p.id, m.category, m.slug, m.description].filter(Boolean).join(' ').toLowerCase(); state.models.push(m); state.byId.set(m.id, m); }
+    state.catalogLoaded = true;
+    const tri = state.models.reduce((s, m) => s + (m.triangles || 0), 0);
+    $('#stats').textContent = state.packs.length + ' 个资产包 · ' + state.models.length + ' 个模型 · ' + fmtNum(tri) + ' 三角面 · 索引于 ' + new Date(cat.generatedAt).toLocaleString('zh-CN', { hour12: false });
+    renderChips(); applyFilter();
+    const hashId = decodeURIComponent((location.hash.match(/model=([^&]+)/) || [])[1] || '');
+    select(state.byId.get(hashId) || state.models[0], { scroll: true, silentHash: !hashId });
+  } catch (e) {
+    state.catalogError = String(e.message || e);
+    $('#stats').textContent = 'catalog.json 读取失败：' + state.catalogError + '（请先运行 node hub/build-catalog.mjs，并在资产库根目录起静态服务）';
+  }
+}
+main();

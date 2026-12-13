@@ -1,0 +1,663 @@
+{
+  "pack": "mechanical-parts-pack",
+  "title_zh": "精密机械与齿轮传动零件库",
+  "title_en": "Precision Mechanical & Gear Transmission Parts Library",
+  "version": "1.0.0",
+  "created": "2026-12-13",
+  "generator": "forma 0.4.6 (headless CSG, Z-up, millimetres)",
+  "preview_render": "forma native --render --view iso --size 1024",
+  "gear_system": {
+    "module_mm": 2,
+    "note": "12T/24T/36T share module 2 → mesh at center distances 36 / 48 / 60 mm"
+  },
+  "count": 10,
+  "parts": [
+    {
+      "slug": "spur-gear-12t",
+      "name_zh": "模数一致的 12 齿直齿轮",
+      "name_en": "12-Tooth Spur Gear (m2)",
+      "category": "gear",
+      "material": "Steel",
+      "unit": "mm",
+      "specs": {
+        "module_mm": 2,
+        "teeth": 12,
+        "pitch_diameter_mm": 24,
+        "outer_diameter_mm": 28,
+        "face_width_mm": 12,
+        "hub": "Ø17 × 8 mm",
+        "bore": "Ø8 H7",
+        "keyway": "3 × 1.4 mm (DIN 6885)",
+        "pressure_angle": "forma gear() involute-approx profile"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 1,
+        "triangles": 1188,
+        "vertices": 594,
+        "volume_mm3": 5754.67,
+        "surface_area_mm2": 3579.49,
+        "bbox_min": [
+          -14,
+          -14,
+          -6
+        ],
+        "bbox_max": [
+          14,
+          14,
+          13.5
+        ],
+        "size_mm": [
+          28,
+          28,
+          19.5
+        ]
+      },
+      "files": {
+        "glb": "models/spur-gear-12t.glb",
+        "step": "models/spur-gear-12t.step",
+        "stl": "models/spur-gear-12t.stl",
+        "png": "previews/spur-gear-12t.png",
+        "source": "forma-src/spur-gear-12t.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 39160,
+        "step": 246633,
+        "stl": 59484
+      }
+    },
+    {
+      "slug": "spur-gear-24t",
+      "name_zh": "模数一致的 24 齿直齿轮",
+      "name_en": "24-Tooth Spur Gear (m2)",
+      "category": "gear",
+      "material": "Brass",
+      "unit": "mm",
+      "specs": {
+        "module_mm": 2,
+        "teeth": 24,
+        "pitch_diameter_mm": 48,
+        "outer_diameter_mm": 52,
+        "face_width_mm": 12,
+        "hub": "Ø26 × 10 mm",
+        "bore": "Ø12 H7",
+        "keyway": "4 × 1.8 mm",
+        "center_distance_to_12t_mm": 36
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 1,
+        "triangles": 1780,
+        "vertices": 890,
+        "volume_mm3": 23609.87,
+        "surface_area_mm2": 8737.19,
+        "bbox_min": [
+          -26,
+          -26,
+          -6
+        ],
+        "bbox_max": [
+          26,
+          26,
+          15.5
+        ],
+        "size_mm": [
+          52,
+          52,
+          21.5
+        ]
+      },
+      "files": {
+        "glb": "models/spur-gear-24t.glb",
+        "step": "models/spur-gear-24t.step",
+        "stl": "models/spur-gear-24t.stl",
+        "png": "previews/spur-gear-24t.png",
+        "source": "forma-src/spur-gear-24t.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 59348,
+        "step": 377573,
+        "stl": 89284
+      }
+    },
+    {
+      "slug": "spur-gear-36t",
+      "name_zh": "模数一致的 36 齿直齿轮（含减重孔）",
+      "name_en": "36-Tooth Spur Gear with Lightening Holes (m2)",
+      "category": "gear",
+      "material": "Steel",
+      "unit": "mm",
+      "specs": {
+        "module_mm": 2,
+        "teeth": 36,
+        "pitch_diameter_mm": 72,
+        "outer_diameter_mm": 76,
+        "face_width_mm": 12,
+        "web_thickness_mm": 5,
+        "lightening_holes": "6 × Ø10 on PCD 42.5",
+        "hub": "Ø30 (+Ø27 × 6 boss)",
+        "bore": "Ø14 H7",
+        "keyway": "5 × 2.3 mm",
+        "center_distance_to_24t_mm": 60,
+        "center_distance_to_12t_mm": 48
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 7,
+        "triangles": 4052,
+        "vertices": 2014,
+        "volume_mm3": 34417.84,
+        "surface_area_mm2": 16472.69,
+        "bbox_min": [
+          -38,
+          -38,
+          -6
+        ],
+        "bbox_max": [
+          38,
+          38,
+          11.5
+        ],
+        "size_mm": [
+          76,
+          76,
+          17.5
+        ]
+      },
+      "files": {
+        "glb": "models/spur-gear-36t.glb",
+        "step": "models/spur-gear-36t.step",
+        "stl": "models/spur-gear-36t.stl",
+        "png": "previews/spur-gear-36t.png",
+        "source": "forma-src/spur-gear-36t.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 129116,
+        "step": 708568,
+        "stl": 202684
+      }
+    },
+    {
+      "slug": "planetary-carrier",
+      "name_zh": "行星齿轮架托盘",
+      "name_en": "Planetary Gear Carrier Plate",
+      "category": "transmission",
+      "material": "Anodized aluminium",
+      "unit": "mm",
+      "specs": {
+        "outer_diameter_mm": 90,
+        "plate_thickness_mm": 8,
+        "planet_pins": "3 × Ø10 × 18 mm on R30 (matches m2 12T planet + 24T sun: (24+36)/2=30)",
+        "pin_center_holes": "3 × Ø4",
+        "central_boss": "Ø32 × 16 mm",
+        "bore": "Ø20 H7",
+        "keyway": "6 × 2.8 mm",
+        "mounting_holes": "6 × Ø6.6 (M6) on PCD 78",
+        "windows": "3 × Ø16 lightening windows"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 13,
+        "triangles": 5266,
+        "vertices": 2609,
+        "volume_mm3": 50361.01,
+        "surface_area_mm2": 19609.38,
+        "bbox_min": [
+          -45,
+          -45,
+          -2
+        ],
+        "bbox_max": [
+          45,
+          45,
+          28
+        ],
+        "size_mm": [
+          90,
+          90,
+          30
+        ]
+      },
+      "files": {
+        "glb": "models/planetary-carrier.glb",
+        "step": "models/planetary-carrier.step",
+        "stl": "models/planetary-carrier.stl",
+        "png": "previews/planetary-carrier.png",
+        "source": "forma-src/planetary-carrier.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 157904,
+        "step": 41394,
+        "stl": 263384
+      }
+    },
+    {
+      "slug": "rigid-flange-coupling",
+      "name_zh": "刚性法兰联轴器",
+      "name_en": "Rigid Flange Coupling (half)",
+      "category": "transmission",
+      "material": "Cast iron",
+      "unit": "mm",
+      "specs": {
+        "outer_diameter_mm": 100,
+        "flange_thickness_mm": 14,
+        "hub_diameter_mm": 40,
+        "overall_length_mm": 46.5,
+        "bore": "Ø25 H7",
+        "keyway": "8 × 3.3 mm",
+        "bolt_holes": "6 × Ø11 (M10) on PCD 74, Ø18 counterbore",
+        "spigot": "Ø60 × 2.5 mm male pilot",
+        "set_screw": "M6 radial"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 8,
+        "triangles": 5474,
+        "vertices": 2723,
+        "volume_mm3": 120730.54,
+        "surface_area_mm2": 28430.21,
+        "bbox_min": [
+          -50,
+          -50,
+          0
+        ],
+        "bbox_max": [
+          50,
+          50,
+          46.5
+        ],
+        "size_mm": [
+          100,
+          100,
+          46.5
+        ]
+      },
+      "files": {
+        "glb": "models/rigid-flange-coupling.glb",
+        "step": "models/rigid-flange-coupling.step",
+        "stl": "models/rigid-flange-coupling.stl",
+        "png": "previews/rigid-flange-coupling.png",
+        "source": "forma-src/rigid-flange-coupling.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 164748,
+        "step": 180342,
+        "stl": 273784
+      }
+    },
+    {
+      "slug": "pillow-block-bearing",
+      "name_zh": "立式枕型轴承座",
+      "name_en": "Pillow Block Bearing Housing (UCP205-style)",
+      "category": "bearing",
+      "material": "Cast iron (painted)",
+      "unit": "mm",
+      "specs": {
+        "base_mm": "130 × 38 × 14",
+        "shaft_center_height_mm": 50,
+        "bearing_bore": "Ø52 (fits 6205 / UC205 insert)",
+        "retaining_groove": "Ø54.4 × 4 mm",
+        "housing_outer_diameter_mm": 68,
+        "mounting": "2 × slotted 11 × 21 mm (M10)",
+        "grease": "top boss Ø12 + nipple, Ø3 oil hole",
+        "overall_height_mm": 99.6
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 4,
+        "triangles": 4106,
+        "vertices": 2047,
+        "volume_mm3": 146028.33,
+        "surface_area_mm2": 31488.27,
+        "bbox_min": [
+          -65,
+          -19,
+          0
+        ],
+        "bbox_max": [
+          65,
+          19,
+          99.599
+        ],
+        "size_mm": [
+          130,
+          38,
+          99.599
+        ]
+      },
+      "files": {
+        "glb": "models/pillow-block-bearing.glb",
+        "step": "models/pillow-block-bearing.step",
+        "stl": "models/pillow-block-bearing.stl",
+        "png": "previews/pillow-block-bearing.png",
+        "source": "forma-src/pillow-block-bearing.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 118788,
+        "step": 192773,
+        "stl": 205684
+      }
+    },
+    {
+      "slug": "timing-pulley",
+      "name_zh": "同步带轮（带挡边与键槽）",
+      "name_en": "HTD-5M 30T Timing Pulley with Flanges & Keyway",
+      "category": "transmission",
+      "material": "Aluminium",
+      "unit": "mm",
+      "specs": {
+        "profile": "HTD 5M (approx. circular grooves)",
+        "teeth": 30,
+        "pitch_mm": 5,
+        "pitch_diameter_mm": 47.75,
+        "outer_diameter_mm": 46.6,
+        "flange_diameter_mm": 54,
+        "belt_width_mm": 15,
+        "hub": "Ø24 × 12.5 mm",
+        "bore": "Ø14 H7",
+        "keyway": "5 × 2.3 mm",
+        "set_screw": "M5 radial"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 2,
+        "triangles": 5076,
+        "vertices": 2536,
+        "volume_mm3": 39195.76,
+        "surface_area_mm2": 11950.71,
+        "bbox_min": [
+          -27,
+          -27,
+          0
+        ],
+        "bbox_max": [
+          27,
+          27,
+          35
+        ],
+        "size_mm": [
+          54,
+          54,
+          35
+        ]
+      },
+      "files": {
+        "glb": "models/timing-pulley.glb",
+        "step": "models/timing-pulley.step",
+        "stl": "models/timing-pulley.stl",
+        "png": "previews/timing-pulley.png",
+        "source": "forma-src/timing-pulley.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 148032,
+        "step": 237242,
+        "stl": 254984
+      }
+    },
+    {
+      "slug": "watch-case-crown",
+      "name_zh": "精密机械腕表表壳与表冠组件",
+      "name_en": "Mechanical Wristwatch Case & Crown",
+      "category": "precision",
+      "material": "Polished 316L steel",
+      "unit": "mm",
+      "specs": {
+        "case_diameter_mm": 40,
+        "thickness_mm": 11.3,
+        "lug_to_lug_mm": 50.4,
+        "lug_width_mm": 20,
+        "crystal_opening_mm": 30.8,
+        "spring_bar_holes": "Ø1.1",
+        "crown": "Ø6.6 × 3.6 mm, 20 flutes",
+        "crown_guards": "2 shoulders",
+        "caseback_lip": "Ø33.6"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 4,
+        "triangles": 5188,
+        "vertices": 2588,
+        "volume_mm3": 12706.92,
+        "surface_area_mm2": 4303.74,
+        "bbox_min": [
+          -25.2,
+          -20,
+          0
+        ],
+        "bbox_max": [
+          25.4,
+          20,
+          11.3
+        ],
+        "size_mm": [
+          50.6,
+          40,
+          11.3
+        ]
+      },
+      "files": {
+        "glb": "models/watch-case-crown.glb",
+        "step": "models/watch-case-crown.step",
+        "stl": "models/watch-case-crown.stl",
+        "png": "previews/watch-case-crown.png",
+        "source": "forma-src/watch-case-crown.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 148252,
+        "step": 351295,
+        "stl": 259484
+      }
+    },
+    {
+      "slug": "extruded-heatsink",
+      "name_zh": "铝型材密集散热鳍片模块",
+      "name_en": "Extruded Aluminium Dense-Fin Heatsink",
+      "category": "thermal",
+      "material": "6063-T5 aluminium",
+      "unit": "mm",
+      "specs": {
+        "envelope_mm": "100 × 90 × 39.9",
+        "base_thickness_mm": 6,
+        "fins": "19 × 1.6 mm, 34 mm tall, 5 mm pitch, 70 mm long",
+        "fin_gap_mm": 3.4,
+        "mounting_holes": "4 × Ø3.4 (M3) with Ø6 counterbore"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 4,
+        "triangles": 1276,
+        "vertices": 632,
+        "volume_mm3": 125678.6,
+        "surface_area_mm2": 112730.43,
+        "bbox_min": [
+          -50,
+          -45,
+          0
+        ],
+        "bbox_max": [
+          50,
+          45,
+          39.9
+        ],
+        "size_mm": [
+          100,
+          90,
+          39.9
+        ]
+      },
+      "files": {
+        "glb": "models/extruded-heatsink.glb",
+        "step": "models/extruded-heatsink.step",
+        "stl": "models/extruded-heatsink.stl",
+        "png": "previews/extruded-heatsink.png",
+        "source": "forma-src/extruded-heatsink.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 42660,
+        "step": 116515,
+        "stl": 63884
+      }
+    },
+    {
+      "slug": "industrial-l-bracket",
+      "name_zh": "工业 L 型加强筋角码",
+      "name_en": "Industrial Gusseted L-Bracket",
+      "category": "structural",
+      "material": "Zinc-plated steel",
+      "unit": "mm",
+      "specs": {
+        "envelope_mm": "60 × 80 × 60",
+        "plate_thickness_mm": 8,
+        "gussets": "2 × triangular 6 mm ribs",
+        "base_slots": "2 × 9 × 23 mm (M8)",
+        "upright_holes": "2 × Ø9 countersunk 90°, Ø17",
+        "inner_fillet": "6 mm chamfer"
+      },
+      "inspect": {
+        "tool": "forma inspect 0.4.6 --unit mm",
+        "checked_files": [
+          "glb",
+          "stl"
+        ],
+        "watertight": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "consistent_winding": true,
+        "components": 1,
+        "genus": 4,
+        "triangles": 1060,
+        "vertices": 524,
+        "volume_mm3": 77983.99,
+        "surface_area_mm2": 23880,
+        "bbox_min": [
+          0,
+          -40,
+          0
+        ],
+        "bbox_max": [
+          60,
+          40,
+          60
+        ],
+        "size_mm": [
+          60,
+          80,
+          60
+        ]
+      },
+      "files": {
+        "glb": "models/industrial-l-bracket.glb",
+        "step": "models/industrial-l-bracket.step",
+        "stl": "models/industrial-l-bracket.stl",
+        "png": "previews/industrial-l-bracket.png",
+        "source": "forma-src/industrial-l-bracket.forma"
+      },
+      "file_sizes_bytes": {
+        "glb": 35636,
+        "step": 116625,
+        "stl": 53184
+      }
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "name": "建筑与室内家具 3D 组件库",
+  "pack": "arch-furniture-pack",
+  "version": "1.0.0",
+  "generated": "2026-12-13",
+  "tool": "forma 0.4.6 (eval --scene / inspect)",
+  "units": "m",
+  "up_axis_source": "Z-up (forma)；GLB 按 glTF 规范 Y-up",
+  "count": 12,
+  "total_triangles": 30588,
+  "watertight_pass": 12,
+  "room": {
+    "floor": {
+      "x": [
+        -4,
+        4
+      ],
+      "y": [
+        -3,
+        3
+      ]
+    },
+    "ceiling_height": 3
+  },
+  "components": [
+    {
+      "id": 1,
+      "name": "极简实木风书桌",
+      "slug": "01_minimalist_desk",
+      "category": "家具·桌",
+      "glb": "models/01_minimalist_desk.glb",
+      "obj": "models/01_minimalist_desk.obj",
+      "preview": "previews/01_minimalist_desk.png",
+      "forma_src": "forma-src/01_minimalist_desk.forma",
+      "triangles": 1572,
+      "vertices": 780,
+      "dimensions": {
+        "x": 1.4,
+        "y": 0.7,
+        "z": 0.759,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.7,
+        -0.35,
+        -0.0015
+      ],
+      "bbox_max": [
+        0.7,
+        0.35,
+        0.758
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 4
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 1572
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 0,
+          "y": 0.3,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 2,
+      "name": "多层开放式模块化书架",
+      "slug": "02_modular_bookshelf",
+      "category": "家具·收纳",
+      "glb": "models/02_modular_bookshelf.glb",
+      "obj": "models/02_modular_bookshelf.obj",
+      "preview": "previews/02_modular_bookshelf.png",
+      "forma_src": "forma-src/02_modular_bookshelf.forma",
+      "triangles": 1148,
+      "vertices": 558,
+      "dimensions": {
+        "x": 1.24,
+        "y": 0.38,
+        "z": 1.86,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.62,
+        -0.19,
+        0
+      ],
+      "bbox_max": [
+        0.62,
+        0.19,
+        1.86
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 2
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 1148
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 1.3,
+          "y": 2.78,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 3,
+      "name": "现代简约人体工学椅（硬表面几何版）",
+      "slug": "03_ergonomic_chair",
+      "category": "家具·座椅",
+      "glb": "models/03_ergonomic_chair.glb",
+      "obj": "models/03_ergonomic_chair.obj",
+      "preview": "previews/03_ergonomic_chair.png",
+      "forma_src": "forma-src/03_ergonomic_chair.forma",
+      "triangles": 5890,
+      "vertices": 2977,
+      "dimensions": {
+        "x": 0.655,
+        "y": 0.759,
+        "z": 1.195,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.305,
+        -0.3343,
+        0
+      ],
+      "bbox_max": [
+        0.35,
+        0.4242,
+        1.1953
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 16
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 5890
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 0,
+          "y": -0.38,
+          "z": 0
+        },
+        "rotationZ_deg": 180,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 4,
+      "name": "极简落地拱形灯",
+      "slug": "04_arched_floor_lamp",
+      "category": "灯具",
+      "glb": "models/04_arched_floor_lamp.glb",
+      "obj": "models/04_arched_floor_lamp.obj",
+      "preview": "previews/04_arched_floor_lamp.png",
+      "forma_src": "forma-src/04_arched_floor_lamp.forma",
+      "triangles": 3546,
+      "vertices": 1781,
+      "dimensions": {
+        "x": 2.025,
+        "y": 0.44,
+        "z": 1.932,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.205,
+        -0.22,
+        0
+      ],
+      "bbox_max": [
+        1.82,
+        0.22,
+        1.9316
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 4
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 3546
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": -1.45,
+          "y": 0.25,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 5,
+      "name": "美术馆斜切面展台",
+      "slug": "05_gallery_pedestal",
+      "category": "展陈",
+      "glb": "models/05_gallery_pedestal.glb",
+      "obj": "models/05_gallery_pedestal.obj",
+      "preview": "previews/05_gallery_pedestal.png",
+      "forma_src": "forma-src/05_gallery_pedestal.forma",
+      "triangles": 304,
+      "vertices": 158,
+      "dimensions": {
+        "x": 0.62,
+        "y": 0.62,
+        "z": 1.035,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.31,
+        -0.31,
+        0
+      ],
+      "bbox_max": [
+        0.31,
+        0.31,
+        1.035
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 3
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 304
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": -1.6,
+          "y": -2.1,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 6,
+      "name": "模块化螺旋楼梯段",
+      "slug": "06_spiral_stair_module",
+      "category": "建筑构件",
+      "glb": "models/06_spiral_stair_module.glb",
+      "obj": "models/06_spiral_stair_module.obj",
+      "preview": "previews/06_spiral_stair_module.png",
+      "forma_src": "forma-src/06_spiral_stair_module.forma",
+      "triangles": 2986,
+      "vertices": 1523,
+      "dimensions": {
+        "x": 1.56,
+        "y": 1.56,
+        "z": 3.397,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.7799,
+        -0.78,
+        0
+      ],
+      "bbox_max": [
+        0.78,
+        0.78,
+        3.3974
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 15
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 2986
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": -3,
+          "y": 1.9,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 7,
+      "name": "古典/现代结合拱形门廊",
+      "slug": "07_arched_archway",
+      "category": "建筑构件",
+      "glb": "models/07_arched_archway.glb",
+      "obj": "models/07_arched_archway.obj",
+      "preview": "previews/07_arched_archway.png",
+      "forma_src": "forma-src/07_arched_archway.forma",
+      "triangles": 1918,
+      "vertices": 971,
+      "dimensions": {
+        "x": 2.96,
+        "y": 0.7,
+        "z": 3.49,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -1.48,
+        -0.39,
+        0
+      ],
+      "bbox_max": [
+        1.48,
+        0.31,
+        3.49
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 6
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 1918
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": -3.82,
+          "y": -1.2,
+          "z": 0
+        },
+        "rotationZ_deg": 90,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 8,
+      "name": "建筑立面百叶窗框组件",
+      "slug": "08_facade_louver_frame",
+      "category": "建筑构件",
+      "glb": "models/08_facade_louver_frame.glb",
+      "obj": "models/08_facade_louver_frame.obj",
+      "preview": "previews/08_facade_louver_frame.png",
+      "forma_src": "forma-src/08_facade_louver_frame.forma",
+      "triangles": 354,
+      "vertices": 207,
+      "dimensions": {
+        "x": 1.36,
+        "y": 0.28,
+        "z": 1.69,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.68,
+        -0.17,
+        0
+      ],
+      "bbox_max": [
+        0.68,
+        0.11,
+        1.69
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 17
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 350
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": -0.6,
+          "y": 2.86,
+          "z": 0.85
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 9,
+      "name": "咖啡吧台与高脚凳组合件",
+      "slug": "09_cafe_bar_stool_set",
+      "category": "家具·吧台",
+      "glb": "models/09_cafe_bar_stool_set.glb",
+      "obj": "models/09_cafe_bar_stool_set.obj",
+      "preview": "previews/09_cafe_bar_stool_set.png",
+      "forma_src": "forma-src/09_cafe_bar_stool_set.forma",
+      "triangles": 6424,
+      "vertices": 3216,
+      "dimensions": {
+        "x": 1.7,
+        "y": 1.23,
+        "z": 1.155,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.85,
+        -0.9,
+        0
+      ],
+      "bbox_max": [
+        0.85,
+        0.33,
+        1.155
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 8
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 6424
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 3.4,
+          "y": -0.8,
+          "z": 0
+        },
+        "rotationZ_deg": -90,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 10,
+      "name": "玻璃展示柜框架",
+      "slug": "10_glass_display_cabinet",
+      "category": "展陈",
+      "glb": "models/10_glass_display_cabinet.glb",
+      "obj": "models/10_glass_display_cabinet.obj",
+      "preview": "previews/10_glass_display_cabinet.png",
+      "forma_src": "forma-src/10_glass_display_cabinet.forma",
+      "triangles": 520,
+      "vertices": 302,
+      "dimensions": {
+        "x": 0.92,
+        "y": 0.446,
+        "z": 2.08,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.46,
+        -0.226,
+        0
+      ],
+      "bbox_max": [
+        0.46,
+        0.22,
+        2.08
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 24
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 520
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 2.45,
+          "y": 2.74,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 11,
+      "name": "几何切面落地花盆",
+      "slug": "11_faceted_planter",
+      "category": "软装·绿植",
+      "glb": "models/11_faceted_planter.glb",
+      "obj": "models/11_faceted_planter.obj",
+      "preview": "previews/11_faceted_planter.png",
+      "forma_src": "forma-src/11_faceted_planter.forma",
+      "triangles": 1050,
+      "vertices": 527,
+      "dimensions": {
+        "x": 0.536,
+        "y": 0.636,
+        "z": 1.234,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.2679,
+        -0.3177,
+        0
+      ],
+      "bbox_max": [
+        0.2679,
+        0.3179,
+        1.2342
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 4
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 1050
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 3.4,
+          "y": 2.5,
+          "z": 0
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    },
+    {
+      "id": 12,
+      "name": "现代环形吊灯组件",
+      "slug": "12_ring_pendant_lamp",
+      "category": "灯具",
+      "glb": "models/12_ring_pendant_lamp.glb",
+      "obj": "models/12_ring_pendant_lamp.obj",
+      "preview": "previews/12_ring_pendant_lamp.png",
+      "forma_src": "forma-src/12_ring_pendant_lamp.forma",
+      "triangles": 4876,
+      "vertices": 2434,
+      "dimensions": {
+        "x": 0.948,
+        "y": 0.948,
+        "z": 1.336,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.474,
+        -0.474,
+        -0.186
+      ],
+      "bbox_max": [
+        0.474,
+        0.474,
+        1.15
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 7
+        },
+        "obj": {
+          "watertight": true,
+          "triangles": 4876
+        }
+      },
+      "roomPlacement": {
+        "position": {
+          "x": 0.6,
+          "y": 0.4,
+          "z": 1.85
+        },
+        "rotationZ_deg": 0,
+        "note": "Z-up 米制；three.js 中映射为 (x, z, -y)，rotation.y = rotationZ"
+      }
+    }
+  ]
+}

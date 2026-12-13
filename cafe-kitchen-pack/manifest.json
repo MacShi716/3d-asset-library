@@ -1,0 +1,711 @@
+{
+  "name": "咖啡馆与现代厨房道具 3D 组件库",
+  "pack": "cafe-kitchen-pack",
+  "version": "1.0.0",
+  "generated": "2026-12-13",
+  "tool": "forma 0.4.6 (eval --scene / inspect)；仅离线导出模型，不含 forma 源码或 WASM",
+  "units": "m",
+  "up_axis_source": "Z-up (forma)；GLB 按 glTF 规范 Y-up",
+  "count": 12,
+  "total_triangles": 108484,
+  "watertight_pass": 12,
+  "bar": {
+    "main_counter": {
+      "x": [
+        -1.85,
+        0.9
+      ],
+      "y": [
+        -0.38,
+        0.38
+      ],
+      "top_z": 0.9
+    },
+    "side_counter": {
+      "x": [
+        1.0,
+        2.6
+      ],
+      "y": [
+        -0.38,
+        0.38
+      ],
+      "top_z": 0.9
+    },
+    "back_wall_y": 0.75
+  },
+  "components": [
+    {
+      "id": 1,
+      "slug": "espresso-machine-prop",
+      "name": "双头商用咖啡机道具",
+      "category": "咖啡设备",
+      "glb": "models/espresso-machine-prop.glb",
+      "obj": "models/espresso-machine-prop.obj",
+      "preview": "previews/espresso-machine-prop.png",
+      "forma_src": "forma-src/espresso-machine-prop.forma",
+      "triangles": 13962,
+      "vertices": 7063,
+      "dimensions": {
+        "x": 0.736,
+        "y": 0.735,
+        "z": 0.475,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.368,
+        -0.485,
+        0.0
+      ],
+      "bbox_max": [
+        0.368,
+        0.25,
+        0.475
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 49,
+          "triangles": 13962
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 49,
+          "triangles": 13962
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": -0.75,
+          "y": 0.05,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "coffee-grinder-hopper",
+      "name": "锥刀磨豆机与豆仓",
+      "category": "咖啡设备",
+      "glb": "models/coffee-grinder-hopper.glb",
+      "obj": "models/coffee-grinder-hopper.obj",
+      "preview": "previews/coffee-grinder-hopper.png",
+      "forma_src": "forma-src/coffee-grinder-hopper.forma",
+      "triangles": 7594,
+      "vertices": 3821,
+      "dimensions": {
+        "x": 0.182,
+        "y": 0.25,
+        "z": 0.55,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.091,
+        -0.125,
+        0.0
+      ],
+      "bbox_max": [
+        0.091,
+        0.125,
+        0.55
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 12,
+          "triangles": 7594
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 12,
+          "triangles": 7594
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": -0.2,
+          "y": 0.15,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "gooseneck-kettle",
+      "name": "鹅颈手冲壶",
+      "category": "手冲器具",
+      "glb": "models/gooseneck-kettle.glb",
+      "obj": "models/gooseneck-kettle.obj",
+      "preview": "previews/gooseneck-kettle.png",
+      "forma_src": "forma-src/gooseneck-kettle.forma",
+      "triangles": 5948,
+      "vertices": 2994,
+      "dimensions": {
+        "x": 0.388,
+        "y": 0.188,
+        "z": 0.219,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.1501,
+        -0.094,
+        0.0
+      ],
+      "bbox_max": [
+        0.2375,
+        0.094,
+        0.219
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 11,
+          "triangles": 5948
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 11,
+          "triangles": 5948
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 0.25,
+          "y": 0.15,
+          "z": 0.9
+        },
+        "rotationZ_deg": -30,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "french-press-carafe",
+      "name": "法压壶",
+      "category": "手冲器具",
+      "glb": "models/french-press-carafe.glb",
+      "obj": "models/french-press-carafe.obj",
+      "preview": "previews/french-press-carafe.png",
+      "forma_src": "forma-src/french-press-carafe.forma",
+      "triangles": 4158,
+      "vertices": 2087,
+      "dimensions": {
+        "x": 0.183,
+        "y": 0.116,
+        "z": 0.338,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.1071,
+        -0.058,
+        0.001
+      ],
+      "bbox_max": [
+        0.0755,
+        0.058,
+        0.339
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 7,
+          "triangles": 4158
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 7,
+          "triangles": 4158
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 0.58,
+          "y": 0.16,
+          "z": 0.9
+        },
+        "rotationZ_deg": 20,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "pour-over-scale-set",
+      "name": "手冲电子秤与分享壶",
+      "category": "手冲器具",
+      "glb": "models/pour-over-scale-set.glb",
+      "obj": "models/pour-over-scale-set.obj",
+      "preview": "previews/pour-over-scale-set.png",
+      "forma_src": "forma-src/pour-over-scale-set.forma",
+      "triangles": 3860,
+      "vertices": 2032,
+      "dimensions": {
+        "x": 0.171,
+        "y": 0.21,
+        "z": 0.226,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.087,
+        -0.105,
+        0.0
+      ],
+      "bbox_max": [
+        0.0844,
+        0.105,
+        0.2263
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 53,
+          "triangles": 3860
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 53,
+          "triangles": 3860
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 0.27,
+          "y": -0.16,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "pastry-display-case",
+      "name": "台面玻璃甜品展示柜",
+      "category": "陈列展示",
+      "glb": "models/pastry-display-case.glb",
+      "obj": "models/pastry-display-case.obj",
+      "preview": "previews/pastry-display-case.png",
+      "forma_src": "forma-src/pastry-display-case.forma",
+      "triangles": 23984,
+      "vertices": 12098,
+      "dimensions": {
+        "x": 0.6,
+        "y": 0.405,
+        "z": 0.412,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.3,
+        -0.2045,
+        0.0
+      ],
+      "bbox_max": [
+        0.3,
+        0.2,
+        0.412
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 53,
+          "triangles": 23984
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 53,
+          "triangles": 23984
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": -1.45,
+          "y": 0.02,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 7,
+      "slug": "wall-shelf-cup-rack",
+      "name": "咖啡馆墙面层板杯架",
+      "category": "陈列展示",
+      "glb": "models/wall-shelf-cup-rack.glb",
+      "obj": "models/wall-shelf-cup-rack.obj",
+      "preview": "previews/wall-shelf-cup-rack.png",
+      "forma_src": "forma-src/wall-shelf-cup-rack.forma",
+      "triangles": 28196,
+      "vertices": 14162,
+      "dimensions": {
+        "x": 0.8,
+        "y": 0.21,
+        "z": 0.67,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.4,
+        -0.1,
+        0.0
+      ],
+      "bbox_max": [
+        0.4,
+        0.11,
+        0.6705
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 43,
+          "triangles": 28196
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 43,
+          "triangles": 28196
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": -0.3,
+          "y": 0.64,
+          "z": 1.32
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "retro-toaster",
+      "name": "复古两片烤面包机",
+      "category": "厨房电器",
+      "glb": "models/retro-toaster.glb",
+      "obj": "models/retro-toaster.obj",
+      "preview": "previews/retro-toaster.png",
+      "forma_src": "forma-src/retro-toaster.forma",
+      "triangles": 1668,
+      "vertices": 960,
+      "dimensions": {
+        "x": 0.328,
+        "y": 0.191,
+        "z": 0.256,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.15,
+        -0.096,
+        0.0
+      ],
+      "bbox_max": [
+        0.1775,
+        0.095,
+        0.256
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 65,
+          "triangles": 1668
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 65,
+          "triangles": 1668
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 1.22,
+          "y": 0.08,
+          "z": 0.9
+        },
+        "rotationZ_deg": 10,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "dutch-oven-pot",
+      "name": "铸铁珐琅炖锅",
+      "category": "厨房锅具",
+      "glb": "models/dutch-oven-pot.glb",
+      "obj": "models/dutch-oven-pot.obj",
+      "preview": "previews/dutch-oven-pot.png",
+      "forma_src": "forma-src/dutch-oven-pot.forma",
+      "triangles": 7282,
+      "vertices": 3647,
+      "dimensions": {
+        "x": 0.383,
+        "y": 0.3,
+        "z": 0.247,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.1915,
+        -0.15,
+        0.0
+      ],
+      "bbox_max": [
+        0.1915,
+        0.15,
+        0.247
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 10,
+          "triangles": 7282
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 10,
+          "triangles": 7282
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 1.66,
+          "y": 0.05,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 10,
+      "slug": "knife-block-board",
+      "name": "木质刀架与砧板组合",
+      "category": "厨房刀具",
+      "glb": "models/knife-block-board.glb",
+      "obj": "models/knife-block-board.obj",
+      "preview": "previews/knife-block-board.png",
+      "forma_src": "forma-src/knife-block-board.forma",
+      "triangles": 1186,
+      "vertices": 643,
+      "dimensions": {
+        "x": 0.535,
+        "y": 0.303,
+        "z": 0.337,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.225,
+        -0.145,
+        0.0
+      ],
+      "bbox_max": [
+        0.31,
+        0.1583,
+        0.3371
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 26,
+          "triangles": 1186
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 26,
+          "triangles": 1186
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 2.2,
+          "y": 0.03,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 11,
+      "slug": "tamper-pitcher-set",
+      "name": "压粉器与拉花缸套装",
+      "category": "咖啡设备",
+      "glb": "models/tamper-pitcher-set.glb",
+      "obj": "models/tamper-pitcher-set.obj",
+      "preview": "previews/tamper-pitcher-set.png",
+      "forma_src": "forma-src/tamper-pitcher-set.forma",
+      "triangles": 4086,
+      "vertices": 2055,
+      "dimensions": {
+        "x": 0.281,
+        "y": 0.15,
+        "z": 0.14,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.145,
+        -0.075,
+        -0.0
+      ],
+      "bbox_max": [
+        0.1365,
+        0.075,
+        0.14
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 6,
+          "triangles": 4086
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 6,
+          "triangles": 4086
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": -0.18,
+          "y": -0.17,
+          "z": 0.9
+        },
+        "rotationZ_deg": 0,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    },
+    {
+      "id": 12,
+      "slug": "cafe-menu-stand",
+      "name": "桌面菜单立牌与呼叫铃",
+      "category": "前台陈设",
+      "glb": "models/cafe-menu-stand.glb",
+      "obj": "models/cafe-menu-stand.obj",
+      "preview": "previews/cafe-menu-stand.png",
+      "forma_src": "forma-src/cafe-menu-stand.forma",
+      "triangles": 6560,
+      "vertices": 4206,
+      "dimensions": {
+        "x": 0.282,
+        "y": 0.107,
+        "z": 0.225,
+        "unit": "m"
+      },
+      "bbox_min": [
+        -0.085,
+        -0.057,
+        0.0
+      ],
+      "bbox_max": [
+        0.197,
+        0.05,
+        0.2253
+      ],
+      "watertight": true,
+      "inspect": {
+        "glb": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 0,
+          "components": 463,
+          "triangles": 6560
+        },
+        "obj": {
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "degenerate_faces": 1,
+          "components": 463,
+          "triangles": 6560
+        }
+      },
+      "barPlacement": {
+        "position": {
+          "x": 0.66,
+          "y": -0.2,
+          "z": 0.9
+        },
+        "rotationZ_deg": -15,
+        "frame": "forma Z-up (m)；Three.js 中映射为 (x, z, -y)"
+      }
+    }
+  ]
+}

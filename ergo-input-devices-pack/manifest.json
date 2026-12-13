@@ -1,0 +1,623 @@
+{
+  "kit": "ergo-input-devices-pack",
+  "title_zh": "人体工学外设与桌面输入设备 3D 零件库",
+  "title_en": "Ergonomic Peripherals & Desktop Input Devices Parts Pack",
+  "version": "1.0.0",
+  "unit": "mm",
+  "up_axis": "Z (source) / glTF Y-up",
+  "generator": "forma 0.4.6 (offline export only; no forma source/WASM bundled)",
+  "created": "2026-12-13",
+  "parts": [
+    {
+      "id": "split-ergo-left-case",
+      "slug": "split-ergo-left-case",
+      "name_zh": "分体式人体工学左半键盘倾斜底壳",
+      "name_en": "Split Ergonomic Left-Half Tented Case",
+      "category": "keyboard-case",
+      "default_material": "Aluminum",
+      "description": "列交错轮廓+拇指区外凸, 前 12mm→后 26mm 打字楔角, 3mm 壁厚 PCB 腔, 8 个 M2 铜柱, 后部 USB-C 与 TRRS 开孔, 4 个脚垫槽",
+      "files": {
+        "glb": "models/split-ergo-left-case.glb",
+        "stl": "models/split-ergo-left-case.stl",
+        "step": "models/split-ergo-left-case.step",
+        "preview": "previews/split-ergo-left-case-iso.png",
+        "src": "forma-src/01-split-ergo-left-case.forma"
+      },
+      "file_bytes": {
+        "glb": 104816,
+        "stl": 173184,
+        "step": 302678
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "faces": 3458,
+          "volume_mm3": 68024.02,
+          "size_mm": [
+            148.0,
+            121.92,
+            25.89
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "faces": 3462,
+          "volume_mm3": 68024.02,
+          "size_mm": [
+            148.0,
+            121.92,
+            25.89
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 148.0,
+        "y": 121.92,
+        "z": 25.89
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "vertical-ergo-mouse-shell",
+      "slug": "vertical-ergo-mouse-shell",
+      "name_zh": "垂直人体工学鼠标外壳体块",
+      "name_en": "Vertical Ergonomic Mouse Shell",
+      "category": "mouse",
+      "default_material": "PBT",
+      "description": "约 57° 握手式垂直斜面, 左侧拇指凹窝, 两个侧键槽, 滚轮槽与按键分缝, 底部倒角",
+      "files": {
+        "glb": "models/vertical-ergo-mouse-shell.glb",
+        "stl": "models/vertical-ergo-mouse-shell.stl",
+        "step": "models/vertical-ergo-mouse-shell.step",
+        "preview": "previews/vertical-ergo-mouse-shell-iso.png",
+        "src": "forma-src/02-vertical-ergo-mouse-shell.forma"
+      },
+      "file_bytes": {
+        "glb": 18500,
+        "stl": 33984,
+        "step": 396600
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 678,
+          "volume_mm3": 386987.64,
+          "size_mm": [
+            78.0,
+            118.0,
+            74.0
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 678,
+          "volume_mm3": 386987.64,
+          "size_mm": [
+            78.0,
+            118.0,
+            74.0
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 78.0,
+        "y": 118.0,
+        "z": 74.0
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "trackball-cup-base",
+      "slug": "trackball-cup-base",
+      "name_zh": "桌面轨迹球倾斜底座与滚珠杯",
+      "name_en": "Trackball Palm-Angled Base & Ball Cup",
+      "category": "trackball",
+      "default_material": "PBT",
+      "description": "前 26mm→后 44mm 掌托斜面, Ø55mm 球窝(配 52mm 球), 3 个陶瓷珠支撑凸点, 两侧按键凹位, 掌心微凹",
+      "files": {
+        "glb": "models/trackball-cup-base.glb",
+        "stl": "models/trackball-cup-base.stl",
+        "step": "models/trackball-cup-base.step",
+        "preview": "previews/trackball-cup-base-iso.png",
+        "src": "forma-src/03-trackball-cup-base.forma"
+      },
+      "file_bytes": {
+        "glb": 59188,
+        "stl": 132684,
+        "step": 570612
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 2652,
+          "volume_mm3": 359013.16,
+          "size_mm": [
+            102.0,
+            132.0,
+            43.74
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 2652,
+          "volume_mm3": 359013.16,
+          "size_mm": [
+            102.0,
+            132.0,
+            43.74
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 102.0,
+        "y": 132.0,
+        "z": 43.74
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "macropad-4key-dual-knob",
+      "slug": "macropad-4key-dual-knob",
+      "name_zh": "4 键+双编码器 CNC 宏键盘外壳",
+      "name_en": "4-Key + Dual-Encoder CNC Macropad Case",
+      "category": "macropad",
+      "default_material": "Aluminum",
+      "description": "前 14mm→后 22mm CNC 斜面, 2×2 14×14mm MX 开孔(19mm 间距), 2 个 Ø7mm 编码器孔+沉台, 底部中空, 后部 USB-C 槽",
+      "files": {
+        "glb": "models/macropad-4key-dual-knob.glb",
+        "stl": "models/macropad-4key-dual-knob.stl",
+        "step": "models/macropad-4key-dual-knob.step",
+        "preview": "previews/macropad-4key-dual-knob-iso.png",
+        "src": "forma-src/04-macropad-4key-dual-knob.forma"
+      },
+      "file_bytes": {
+        "glb": 37348,
+        "stl": 59984,
+        "step": 114882
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 7,
+          "faces": 1198,
+          "volume_mm3": 51666.05,
+          "size_mm": [
+            98.0,
+            66.0,
+            22.47
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 7,
+          "faces": 1198,
+          "volume_mm3": 51666.05,
+          "size_mm": [
+            98.0,
+            66.0,
+            22.47
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 98.0,
+        "y": 66.0,
+        "z": 22.47
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "stylus-pen-desk-dock",
+      "slug": "stylus-pen-desk-dock",
+      "name_zh": "数位板手写笔配重立座",
+      "name_en": "Weighted Stylus Pen Desk Dock",
+      "category": "desk-accessory",
+      "default_material": "Brass",
+      "description": "16 棱 CNC 柱体, 15° 倾斜锥孔(口 13mm→底 9mm)+沉头, 顶部横向笔托槽, 底部倒角圈与配重腔",
+      "files": {
+        "glb": "models/stylus-pen-desk-dock.glb",
+        "stl": "models/stylus-pen-desk-dock.stl",
+        "step": "models/stylus-pen-desk-dock.step",
+        "preview": "previews/stylus-pen-desk-dock-iso.png",
+        "src": "forma-src/05-stylus-pen-desk-dock.forma"
+      },
+      "file_bytes": {
+        "glb": 21232,
+        "stl": 33384,
+        "step": 194557
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 666,
+          "volume_mm3": 98357.59,
+          "size_mm": [
+            58.0,
+            58.0,
+            42.0
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 666,
+          "volume_mm3": 98357.6,
+          "size_mm": [
+            58.0,
+            58.0,
+            42.0
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 58.0,
+        "y": 58.0,
+        "z": 42.0
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "sculpted-split-wrist-rest",
+      "slug": "sculpted-split-wrist-rest",
+      "name_zh": "人体工学曲面分体掌托",
+      "name_en": "Sculpted Split Wrist Rest",
+      "category": "wrist-rest",
+      "default_material": "PBT",
+      "description": "前 10mm→后 19mm 楔形, 前后圆角, R260 掌心微凹, 底部 4 个 Ø11 防滑脚垫槽",
+      "files": {
+        "glb": "models/sculpted-split-wrist-rest.glb",
+        "stl": "models/sculpted-split-wrist-rest.stl",
+        "step": "models/sculpted-split-wrist-rest.step",
+        "preview": "previews/sculpted-split-wrist-rest-iso.png",
+        "src": "forma-src/06-sculpted-split-wrist-rest.forma"
+      },
+      "file_bytes": {
+        "glb": 32620,
+        "stl": 54384,
+        "step": 784873
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 1086,
+          "volume_mm3": 191985.1,
+          "size_mm": [
+            150.0,
+            88.0,
+            18.94
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 1086,
+          "volume_mm3": 191985.09,
+          "size_mm": [
+            150.0,
+            88.0,
+            18.94
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 150.0,
+        "y": 88.0,
+        "z": 18.94
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "controller-back-paddle-kit",
+      "slug": "controller-back-paddle-kit",
+      "name_zh": "游戏手柄模块化背键拨片",
+      "name_en": "Modular Controller Back-Paddle Kit",
+      "category": "controller",
+      "default_material": "Aluminum",
+      "description": "燕尾槽安装座+M2.5 螺丝柱, 弧形双指拨杆+4 道防滑纹, 中间分叉, 凹槽内触发凸点",
+      "files": {
+        "glb": "models/controller-back-paddle-kit.glb",
+        "stl": "models/controller-back-paddle-kit.stl",
+        "step": "models/controller-back-paddle-kit.step",
+        "preview": "previews/controller-back-paddle-kit-iso.png",
+        "src": "forma-src/07-controller-back-paddle-kit.forma"
+      },
+      "file_bytes": {
+        "glb": 35968,
+        "stl": 55084,
+        "step": 151588
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "faces": 1100,
+          "volume_mm3": 10076.4,
+          "size_mm": [
+            68.0,
+            44.0,
+            13.5
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 1,
+          "faces": 1100,
+          "volume_mm3": 10076.4,
+          "size_mm": [
+            68.0,
+            44.0,
+            13.5
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 68.0,
+        "y": 44.0,
+        "z": 13.5
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "usb-foot-pedal-housing",
+      "slug": "usb-foot-pedal-housing",
+      "name_zh": "USB 脚踏快捷键单踏板外壳",
+      "name_en": "USB Foot-Pedal Hotkey Housing",
+      "category": "foot-pedal",
+      "default_material": "Aluminum",
+      "description": "前 13mm→后 34mm 斜面踏板, 11 道防滑纹, 两侧铰链耳+Ø4 销孔, 底部倒角与中空腔, 后部 USB-C 与线缆减力凹位",
+      "files": {
+        "glb": "models/usb-foot-pedal-housing.glb",
+        "stl": "models/usb-foot-pedal-housing.stl",
+        "step": "models/usb-foot-pedal-housing.step",
+        "preview": "previews/usb-foot-pedal-housing-iso.png",
+        "src": "forma-src/08-usb-foot-pedal-housing.forma"
+      },
+      "file_bytes": {
+        "glb": 32292,
+        "stl": 46484,
+        "step": 95260
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 2,
+          "faces": 928,
+          "volume_mm3": 124118.95,
+          "size_mm": [
+            102.0,
+            72.0,
+            34.0
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 2,
+          "faces": 928,
+          "volume_mm3": 124118.94,
+          "size_mm": [
+            102.0,
+            72.0,
+            34.0
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 102.0,
+        "y": 72.0,
+        "z": 34.0
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "stream-deck-6key-stand",
+      "slug": "stream-deck-6key-stand",
+      "name_zh": "6 键桌面快捷控制台倾斜外壳",
+      "name_en": "6-Key Desktop Control-Deck Stand",
+      "category": "control-deck",
+      "default_material": "Aluminum",
+      "description": "35° 控制面, 3×2 16×16mm LCD 键窗+22mm 沉框, 前框倒角, 后部配重支脚, 后部 USB-C, 底部浅腔",
+      "files": {
+        "glb": "models/stream-deck-6key-stand.glb",
+        "stl": "models/stream-deck-6key-stand.stl",
+        "step": "models/stream-deck-6key-stand.step",
+        "preview": "previews/stream-deck-6key-stand-iso.png",
+        "src": "forma-src/09-stream-deck-6key-stand.forma"
+      },
+      "file_bytes": {
+        "glb": 13012,
+        "stl": 14284,
+        "step": 88960
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 284,
+          "volume_mm3": 227969.4,
+          "size_mm": [
+            112.0,
+            78.0,
+            52.0
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 0,
+          "faces": 284,
+          "volume_mm3": 227969.39,
+          "size_mm": [
+            112.0,
+            78.0,
+            52.0
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 112.0,
+        "y": 78.0,
+        "z": 52.0
+      },
+      "watertight_pass": true
+    },
+    {
+      "id": "cnc-keycap-switch-puller",
+      "slug": "cnc-keycap-switch-puller",
+      "name_zh": "CNC 一体式拔键/拔轴器手柄",
+      "name_en": "CNC Dual-End Keycap & Switch Puller",
+      "category": "tool",
+      "default_material": "Brass",
+      "description": "倒角八棱收腰握柄, 两段 6 道防滑槽, 一端开槽+2 个钢丝孔(拔键), 另一端叉形夹爪带卡唇(拔轴)",
+      "files": {
+        "glb": "models/cnc-keycap-switch-puller.glb",
+        "stl": "models/cnc-keycap-switch-puller.stl",
+        "step": "models/cnc-keycap-switch-puller.step",
+        "preview": "previews/cnc-keycap-switch-puller-iso.png",
+        "src": "forma-src/10-cnc-keycap-switch-puller.forma"
+      },
+      "file_bytes": {
+        "glb": 38440,
+        "stl": 61684,
+        "step": 662603
+      },
+      "forma_inspect": {
+        "glb": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 4,
+          "faces": 1232,
+          "volume_mm3": 18720.1,
+          "size_mm": [
+            128.0,
+            18.0,
+            12.0
+          ]
+        },
+        "stl": {
+          "ok": true,
+          "watertight": true,
+          "consistent_winding": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "genus": 4,
+          "faces": 1232,
+          "volume_mm3": 18720.1,
+          "size_mm": [
+            128.0,
+            18.0,
+            12.0
+          ]
+        }
+      },
+      "dimensions_mm": {
+        "x": 128.0,
+        "y": 18.0,
+        "z": 12.0
+      },
+      "watertight_pass": true
+    }
+  ],
+  "watertight_pass": "10/10"
+}

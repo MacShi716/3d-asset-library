@@ -1,0 +1,1476 @@
+{
+  "name": "科幻太空站与星际载具模块 3D 库",
+  "pack": "scifi-station-pack",
+  "version": "1.0.0",
+  "generated": "2026-12-13",
+  "tool": "forma 0.4.6（仅离线调用 eval --scene / inspect，未打包 forma 本体）",
+  "units": "mm（GLB 按 glTF 规范为米、Y-up）",
+  "count": 10,
+  "total_triangles": 155698,
+  "watertight_pass": 10,
+  "models": [
+    {
+      "id": 1,
+      "slug": "orbital-ring-habitat",
+      "name": "离心重力环形太空站",
+      "category": "太空站舱段",
+      "description": "中枢对接轴 + 4 组辐射桁架连接臂 + 环形居住舱 + 24 道外舱肋 + 48 扇发光舷窗 + 太阳能翼",
+      "files": {
+        "glb": "exports/orbital-ring-habitat.glb",
+        "step": "exports/orbital-ring-habitat.step",
+        "stl": "exports/orbital-ring-habitat.stl"
+      },
+      "file_bytes": {
+        "glb": 308060,
+        "step": 526566,
+        "stl": 543084
+      },
+      "iso_png": "renders/orbital-ring-habitat_iso.png",
+      "forma_src": "forma-src/orbital-ring-habitat.forma",
+      "dimensions_mm": {
+        "x": 232.4,
+        "y": 232.4,
+        "z": 149.0
+      },
+      "volume_mm3": 587369.9,
+      "triangles": 10860,
+      "parts": [
+        "docking",
+        "habitat",
+        "hub",
+        "mast",
+        "rails",
+        "ribs",
+        "solar",
+        "truss",
+        "windows"
+      ],
+      "eval_parts": {
+        "docking": {
+          "tris": 3072,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 7205.4
+        },
+        "habitat": {
+          "tris": 1024,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 374603.1
+        },
+        "hub": {
+          "tris": 1132,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 122948.5
+        },
+        "mast": {
+          "tris": 88,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 1477.4
+        },
+        "rails": {
+          "tris": 352,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 8,
+          "volume_mm3": 12330.2
+        },
+        "ribs": {
+          "tris": 3744,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 24,
+          "volume_mm3": 59118.7
+        },
+        "solar": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 5068.8
+        },
+        "truss": {
+          "tris": 848,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 2822.4
+        },
+        "windows": {
+          "tris": 576,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 48,
+          "volume_mm3": 1795.2
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 81.819751,
+          "ok": true,
+          "part": "orbital-ring-habitat",
+          "text": "OK [81.82ms]\n- orbital-ring-habitat: V=5608 F=10860 WT=ok NM=0 B=0 g=4 vol=587369.848 bbox=[-116.20,-116.20,0.00]..[116.20,116.20,149.00] size=[232.40,232.40,149.00]\n  tags: imported(10860)\nfeatures(orbital-ring-habitat): size=[232.400,232.400,149.000] center=[0.000,0.000,74.500] sym=none wall_min=0.090 wall_p01=0.374 wall_med=10.000 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=32.800 area=1584.000 center=[39.598,39.598,32.800] span=[63.640,63.640,0.000]\n    +z @ z=32.800 area=1584.000 center=[-39.598,-39.598,32.800] span=[63.640,63.640,0.000]\n    -z @ z=31.200 area=1584.000 center=[39.598,39.598,31.200] span=[63.640,63.640,0.000]\n    -z @ z=31.200 area=1584.000 center=[-39.598,-39.598,31.200] span=[63.640,63.640,0.000]\n    oblique @ n=[-0.71,-0.71,0.00] d=1.500 area=821.093 center=[69.650,-71.771,60.000] span=[22.910,22.910,32.400]\n    oblique @ n=[0.71,-0.71,0.00] d=1.500 area=821.093 center=[71.771,69.650,60.000] span=[22.910,22.910,32.400]\n  cylinders(32) (top 12 of 32):\n    boss axis=+z r=21.000 d=42.000 h=10.000 center=[0.000,0.000,25.000] arc=360deg\n    boss axis=+z r=21.000 d=42.000 h=10.000 center=[0.000,0.000,105.000] arc=360deg\n    boss axis=[0.71,0.71,0.00] r=16.200 d=32.400 h=3.000 center=[70.711,-70.711,60.000] arc=360deg\n    boss axis=[-0.71,0.71,0.00] r=16.200 d=32.400 h=3.000 center=[-70.711,-70.711,60.000] arc=360deg\n    boss axis=[0.71,0.71,0.00] r=16.200 d=32.400 h=3.000 center=[-70.711,70.711,60.000] arc=360deg\n    boss axis=[-0.71,0.71,0.00] r=16.200 d=32.400 h=3.000 center=[70.711,70.711,60.000] arc=360deg\n    boss axis=[-0.26,0.97,0.00] r=16.200 d=32.400 h=3.000 center=[-96.593,-25.882,60.000] arc=360deg\n    boss axis=[0.26,0.97,0.00] r=16.200 d=32.400 h=3.000 center=[-96.593,25.882,60.000] arc=360deg\n    boss axis=[0.97,0.26,0.00] r=16.200 d=32.400 h=3.000 center=[-25.882,96.593,60.000] arc=360deg\n    boss axis=[0.97,0.26,0.00] r=16.200 d=32.400 h=3.000 center=[25.882,-96.593,60.000] arc=360deg\n    boss axis=[0.97,-0.26,0.00] r=16.200 d=32.400 h=3.000 center=[25.882,96.593,60.000] arc=360deg\n    boss axis=[0.26,0.97,0.00] r=16.200 d=32.400 h=3.000 center=[96.593,-25.882,60.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 117.854466,
+          "ok": true,
+          "part": "orbital-ring-habitat",
+          "text": "OK [117.85ms]\n- orbital-ring-habitat: V=5608 F=10860 WT=ok NM=0 B=0 g=4 vol=5.87e-4 bbox=[-0.12,-0.12,0.00]..[0.12,0.12,0.15] size=[0.23,0.23,0.15]\n  tags: imported(10860)\nfeatures(orbital-ring-habitat): size=[0.232,0.232,0.149] center=[0.000,0.000,0.075] sym=none wall_min=0.000 wall_p01=0.000 wall_med=0.006\n  planes(16) (top 6 of 16):\n    +z @ z=0.033 area=0.002 center=[0.040,0.040,0.033] span=[0.064,0.064,0.000]\n    +z @ z=0.033 area=0.002 center=[-0.040,-0.040,0.033] span=[0.064,0.064,0.000]\n    -z @ z=0.031 area=0.002 center=[0.040,0.040,0.031] span=[0.064,0.064,0.000]\n    -z @ z=0.031 area=0.002 center=[-0.040,-0.040,0.031] span=[0.064,0.064,0.000]\n    oblique @ n=[-0.71,-0.71,0.00] d=0.001 area=0.001 center=[-0.072,0.070,0.060] span=[0.023,0.023,0.032]\n    oblique @ n=[0.71,-0.71,0.00] d=0.001 area=0.001 center=[-0.070,-0.072,0.060] span=[0.023,0.023,0.032]\n  cylinders(32) (top 12 of 32):\n    boss axis=+z r=0.021 d=0.042 h=0.010 center=[0.000,0.000,0.025] arc=360deg\n    boss axis=+z r=0.021 d=0.042 h=0.010 center=[0.000,0.000,0.105] arc=360deg\n    boss axis=[-0.71,0.71,0.00] r=0.016 d=0.032 h=0.003 center=[-0.071,-0.071,0.060] arc=360deg\n    boss axis=[0.71,0.71,0.00] r=0.016 d=0.032 h=0.003 center=[-0.071,0.071,0.060] arc=360deg\n    boss axis=[0.71,0.71,0.00] r=0.016 d=0.032 h=0.003 center=[0.071,-0.071,0.060] arc=360deg\n    boss axis=[-0.71,0.71,0.00] r=0.016 d=0.032 h=0.003 center=[0.071,0.071,0.060] arc=360deg\n    boss axis=[0.97,-0.26,0.00] r=0.016 d=0.032 h=0.003 center=[-0.026,-0.097,0.060] arc=360deg\n    boss axis=[-0.26,0.97,0.00] r=0.016 d=0.032 h=0.003 center=[-0.097,-0.026,0.060] arc=360deg\n    boss axis=[0.26,0.97,0.00] r=0.016 d=0.032 h=0.003 center=[-0.097,0.026,0.060] arc=360deg\n    boss axis=[0.97,0.26,0.00] r=0.016 d=0.032 h=0.003 center=[-0.026,0.097,0.060] arc=360deg\n    boss axis=[0.97,0.26,0.00] r=0.016 d=0.032 h=0.003 center=[0.026,-0.097,0.060] arc=360deg\n    boss axis=[0.97,-0.26,0.00] r=0.016 d=0.032 h=0.003 center=[0.026,0.097,0.060] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 2,
+      "slug": "hex-docking-airlock",
+      "name": "六边形气闸对接舱口",
+      "category": "太空站舱段",
+      "description": "六边形承压框 + 环形气密法兰 + 8 组锁紧卡扣 + 舱门观测窗与手轮 + 状态灯",
+      "files": {
+        "glb": "exports/hex-docking-airlock.glb",
+        "step": "exports/hex-docking-airlock.step",
+        "stl": "exports/hex-docking-airlock.stl"
+      },
+      "file_bytes": {
+        "glb": 150968,
+        "step": 677248,
+        "stl": 260884
+      },
+      "iso_png": "renders/hex-docking-airlock_iso.png",
+      "forma_src": "forma-src/hex-docking-airlock.forma",
+      "dimensions_mm": {
+        "x": 170.0,
+        "y": 70.0,
+        "z": 152.6
+      },
+      "volume_mm3": 517500.3,
+      "triangles": 5216,
+      "parts": [
+        "base",
+        "clamps",
+        "door",
+        "flange",
+        "frame",
+        "lights",
+        "struts",
+        "viewport",
+        "wheel"
+      ],
+      "eval_parts": {
+        "base": {
+          "tris": 44,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 194800.0
+        },
+        "clamps": {
+          "tris": 768,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 8,
+          "volume_mm3": 14067.3
+        },
+        "door": {
+          "tris": 320,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 36606.7
+        },
+        "flange": {
+          "tris": 960,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 48797.7
+        },
+        "frame": {
+          "tris": 1184,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 212442.6
+        },
+        "lights": {
+          "tris": 360,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 6,
+          "volume_mm3": 826.6
+        },
+        "struts": {
+          "tris": 88,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 4688.3
+        },
+        "viewport": {
+          "tris": 124,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 2241.9
+        },
+        "wheel": {
+          "tris": 1368,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3029.1
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 62.61897,
+          "ok": true,
+          "part": "hex-docking-airlock",
+          "text": "OK [62.62ms]\n- hex-docking-airlock: V=2634 F=5216 WT=ok NM=0 B=0 g=9 vol=517500.252 bbox=[-85.00,-35.00,0.00]..[85.00,35.00,152.58] size=[170.00,70.00,152.58]\n  tags: imported(5216)\nfeatures(hex-docking-airlock): size=[170.000,70.000,152.581] center=[0.000,0.000,76.290] sym=X wall_min=0.090 wall_p01=0.147 wall_med=12.000 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=11900.000 center=[0.000,0.000,0.000] span=[170.000,70.000,0.000]\n    +y @ y=12.000 area=8128.676 center=[0.000,12.000,83.000] span=[160.000,0.000,138.564]\n    -y @ y=-12.000 area=8128.676 center=[0.000,-12.000,83.000] span=[160.000,0.000,138.564]\n    +z @ z=12.000 area=7900.000 center=[0.000,0.000,12.000] span=[170.000,70.000,0.000]\n    +y @ y=0.000 area=6101.118 center=[0.000,0.000,81.098] span=[92.000,0.000,92.000]\n    -y @ y=-6.000 area=6101.118 center=[0.000,-6.000,81.098] span=[92.000,0.000,92.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+y r=50.000 d=100.000 h=24.000 center=[0.000,0.000,83.000] arc=360deg\n    bore axis=+y r=47.000 d=94.000 h=12.000 center=[0.000,-16.000,83.000] arc=360deg\n    bore axis=+y r=13.000 d=26.000 h=6.000 center=[0.000,-3.000,105.000] arc=360deg\n    boss axis=+y r=58.000 d=116.000 h=12.000 center=[0.000,-16.000,83.000] arc=360deg\n    boss axis=+y r=46.000 d=92.000 h=6.000 center=[0.000,-3.000,83.000] arc=360deg\n    boss axis=+y r=13.400 d=26.800 h=4.000 center=[0.000,-3.000,105.000] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[-36.000,-12.500,20.646] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[-36.000,12.500,20.646] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[36.000,-12.500,20.646] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[36.000,12.500,20.646] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[-36.000,-12.500,145.354] arc=360deg\n    boss axis=+y r=6.000 d=12.000 h=1.000 center=[-36.000,12.500,145.354] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 37.720119000000004,
+          "ok": true,
+          "part": "hex-docking-airlock",
+          "text": "OK [37.72ms]\n- hex-docking-airlock: V=2634 F=5216 WT=ok NM=0 B=0 g=9 vol=5.18e-4 bbox=[-0.09,-0.04,0.00]..[0.09,0.04,0.15] size=[0.17,0.07,0.15]\n  tags: imported(5216)\nfeatures(hex-docking-airlock): size=[0.170,0.070,0.153] center=[0.000,0.000,0.076] sym=X wall_min=0.000 wall_p01=0.000 wall_med=0.012\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.012 center=[0.000,0.000,0.000] span=[0.170,0.070,0.000]\n    +y @ y=0.012 area=0.008 center=[0.000,0.012,0.083] span=[0.160,0.000,0.139]\n    -y @ y=-0.012 area=0.008 center=[0.000,-0.012,0.083] span=[0.160,0.000,0.139]\n    +z @ z=0.012 area=0.008 center=[0.000,0.000,0.012] span=[0.170,0.070,0.000]\n    +y @ y=0.000 area=0.006 center=[0.000,0.000,0.081] span=[0.092,0.000,0.092]\n    -y @ y=-0.006 area=0.006 center=[0.000,-0.006,0.081] span=[0.092,0.000,0.092]\n  cylinders(32) (top 12 of 32):\n    bore axis=+y r=0.050 d=0.100 h=0.024 center=[0.000,0.000,0.083] arc=360deg\n    bore axis=+y r=0.047 d=0.094 h=0.012 center=[0.000,-0.016,0.083] arc=360deg\n    bore axis=+y r=0.013 d=0.026 h=0.006 center=[0.000,-0.003,0.105] arc=360deg\n    boss axis=+y r=0.058 d=0.116 h=0.012 center=[0.000,-0.016,0.083] arc=360deg\n    boss axis=+y r=0.046 d=0.092 h=0.006 center=[0.000,-0.003,0.083] arc=360deg\n    boss axis=+y r=0.013 d=0.027 h=0.004 center=[0.000,-0.003,0.105] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[-0.072,-0.013,0.083] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[-0.072,0.013,0.083] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[0.072,0.013,0.083] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[0.072,-0.013,0.083] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[-0.036,-0.013,0.021] arc=360deg\n    boss axis=+y r=0.006 d=0.012 h=0.001 center=[-0.036,0.013,0.021] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 3,
+      "slug": "lunar-dome-outpost",
+      "name": "月球网格穹顶前哨站",
+      "category": "太空站舱段",
+      "description": "环形基座 + 12 经 3 纬测地肋条穹顶 + 气闸通道 + 太阳能板与雷达天线",
+      "files": {
+        "glb": "exports/lunar-dome-outpost.glb",
+        "step": "exports/lunar-dome-outpost.step",
+        "stl": "exports/lunar-dome-outpost.stl"
+      },
+      "file_bytes": {
+        "glb": 286348,
+        "step": 835873,
+        "stl": 656484
+      },
+      "iso_png": "renders/lunar-dome-outpost_iso.png",
+      "forma_src": "forma-src/lunar-dome-outpost.forma",
+      "dimensions_mm": {
+        "x": 284.7,
+        "y": 253.9,
+        "z": 96.5
+      },
+      "volume_mm3": 774001.8,
+      "triangles": 13128,
+      "parts": [
+        "airlock",
+        "base",
+        "dome",
+        "lat_rings",
+        "lights",
+        "masts",
+        "radar",
+        "ribs",
+        "solar",
+        "tunnel_ribs"
+      ],
+      "eval_parts": {
+        "airlock": {
+          "tris": 344,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 87679.9
+        },
+        "base": {
+          "tris": 676,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 511153.6
+        },
+        "dome": {
+          "tris": 1024,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 113434.1
+        },
+        "lat_rings": {
+          "tris": 3072,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 11679.6
+        },
+        "lights": {
+          "tris": 144,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 12,
+          "volume_mm3": 768.0
+        },
+        "masts": {
+          "tris": 590,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 9907.5
+        },
+        "radar": {
+          "tris": 480,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3604.3
+        },
+        "ribs": {
+          "tris": 3702,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 26196.2
+        },
+        "solar": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 6272.0
+        },
+        "tunnel_ribs": {
+          "tris": 3072,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 3306.8
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 70.099842,
+          "ok": true,
+          "part": "lunar-dome-outpost",
+          "text": "OK [70.10ms]\n- lunar-dome-outpost: V=6608 F=13128 WT=ok NM=0 B=0 g=6 vol=774001.847 bbox=[-148.71,-136.94,0.00]..[136.00,117.00,96.50] size=[284.71,253.94,96.50]\n  tags: imported(13128)\nfeatures(lunar-dome-outpost): size=[284.711,253.937,96.500] center=[-6.355,-9.968,48.250] sym=none wall_min=0.231 wall_p01=0.231 wall_med=3.715 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=31365.485 center=[0.000,0.000,0.000] span=[200.000,200.000,0.000]\n    +z @ z=16.500 area=23197.912 center=[0.000,0.000,16.500] span=[172.000,172.000,0.000]\n    +z @ z=14.000 area=8167.573 center=[0.000,0.000,14.000] span=[200.000,200.000,0.000]\n    oblique @ n=[0.50,0.00,-0.87] d=-118.822 area=1960.000 center=[-117.600,50.000,69.307] span=[60.622,28.000,35.000]\n    oblique @ n=[0.50,0.00,-0.87] d=-118.822 area=1960.000 center=[-117.600,-50.000,69.307] span=[60.622,28.000,35.000]\n    oblique @ n=[-0.50,0.00,0.87] d=120.422 area=1960.000 center=[-118.400,50.000,70.693] span=[60.622,28.000,35.000]\n  cylinders(10):\n    boss axis=+z r=99.987 d=199.975 h=14.000 center=[0.000,0.000,7.000] arc=360deg\n    boss axis=+z r=86.000 d=172.000 h=2.500 center=[0.000,0.000,15.250] arc=360deg\n    boss axis=[0.00,-0.57,0.82] r=24.000 d=48.000 h=2.000 center=[-60.000,-116.703,78.717] arc=360deg\n    boss axis=+z r=23.970 d=47.941 h=7.000 center=[0.000,0.000,93.000] arc=360deg\n    boss axis=+x r=21.000 d=42.000 h=8.000 center=[132.000,0.000,34.000] arc=360deg\n    boss axis=+x r=16.998 d=33.996 h=60.000 center=[98.000,0.000,34.002] arc=360deg\n    boss axis=+z r=9.000 d=18.000 h=6.000 center=[-60.000,-112.000,3.000] arc=360deg\n    boss axis=+z r=4.000 d=8.000 h=66.000 center=[-118.000,-50.000,33.000] arc=360deg\n    boss axis=+z r=4.000 d=8.000 h=66.000 center=[-118.000,50.000,33.000] arc=360deg\n    boss axis=+z r=3.000 d=6.000 h=64.000 center=[-60.000,-112.000,38.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 220.616797,
+          "ok": true,
+          "part": "lunar-dome-outpost",
+          "text": "OK [220.62ms]\n- lunar-dome-outpost: V=6608 F=13128 WT=ok NM=0 B=0 g=6 vol=7.74e-4 bbox=[-0.15,-0.14,0.00]..[0.14,0.12,0.10] size=[0.28,0.25,0.10]\n  tags: imported(13128)\nfeatures(lunar-dome-outpost): size=[0.285,0.254,0.097] center=[-0.006,-0.010,0.048] sym=none wall_min=0.000 wall_p01=0.000 wall_med=0.004\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.031 center=[0.000,0.000,0.000] span=[0.200,0.200,0.000]\n    +z @ z=0.016 area=0.023 center=[0.000,0.000,0.016] span=[0.172,0.172,0.000]\n    +z @ z=0.014 area=0.008 center=[0.000,0.000,0.014] span=[0.200,0.200,0.000]\n    oblique @ n=[-0.50,0.00,0.87] d=0.120 area=0.002 center=[-0.118,0.050,0.071] span=[0.061,0.028,0.035]\n    oblique @ n=[-0.50,0.00,0.87] d=0.120 area=0.002 center=[-0.118,-0.050,0.071] span=[0.061,0.028,0.035]\n    oblique @ n=[0.50,0.00,-0.87] d=-0.119 area=0.002 center=[-0.118,0.050,0.069] span=[0.061,0.028,0.035]\n  cylinders(10):\n    boss axis=+z r=0.100 d=0.200 h=0.014 center=[0.000,0.000,0.007] arc=360deg\n    boss axis=+z r=0.086 d=0.172 h=0.002 center=[0.000,0.000,0.015] arc=360deg\n    boss axis=[0.00,-0.57,0.82] r=0.024 d=0.048 h=0.002 center=[-0.060,-0.117,0.079] arc=360deg\n    boss axis=+z r=0.024 d=0.048 h=0.007 center=[0.000,0.000,0.093] arc=360deg\n    boss axis=+x r=0.021 d=0.042 h=0.008 center=[0.132,0.000,0.034] arc=360deg\n    boss axis=+x r=0.017 d=0.034 h=0.060 center=[0.098,0.000,0.034] arc=360deg\n    boss axis=+z r=0.009 d=0.018 h=0.006 center=[-0.060,-0.112,0.003] arc=360deg\n    boss axis=+z r=0.004 d=0.008 h=0.066 center=[-0.118,-0.050,0.033] arc=360deg\n    boss axis=+z r=0.004 d=0.008 h=0.066 center=[-0.118,0.050,0.033] arc=360deg\n    boss axis=+z r=0.003 d=0.006 h=0.064 center=[-0.060,-0.112,0.038] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 4,
+      "slug": "ion-thruster-cluster",
+      "name": "离子推进器阵列",
+      "category": "推进与通信",
+      "description": "集束安装盘 + 1 中央 6 外围喇叭形喷口 + 散热环 + 氙气罐与供给管路",
+      "files": {
+        "glb": "exports/ion-thruster-cluster.glb",
+        "step": "exports/ion-thruster-cluster.step",
+        "stl": "exports/ion-thruster-cluster.stl"
+      },
+      "file_bytes": {
+        "glb": 449096,
+        "step": 6669320,
+        "stl": 1017384
+      },
+      "iso_png": "renders/ion-thruster-cluster_iso.png",
+      "forma_src": "forma-src/ion-thruster-cluster.forma",
+      "dimensions_mm": {
+        "x": 176.0,
+        "y": 174.0,
+        "z": 152.7
+      },
+      "volume_mm3": 729180.7,
+      "triangles": 20346,
+      "parts": [
+        "feed_lines",
+        "heat_rings",
+        "ion_glow",
+        "mount",
+        "nozzles",
+        "tanks",
+        "throats"
+      ],
+      "eval_parts": {
+        "feed_lines": {
+          "tris": 408,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 6,
+          "volume_mm3": 2220.9
+        },
+        "heat_rings": {
+          "tris": 7168,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 10538.5
+        },
+        "ion_glow": {
+          "tris": 868,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 4315.1
+        },
+        "mount": {
+          "tris": 700,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 472477.0
+        },
+        "nozzles": {
+          "tris": 8414,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 144187.6
+        },
+        "tanks": {
+          "tris": 1920,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 40502.2
+        },
+        "throats": {
+          "tris": 868,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 54939.4
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 312.771476,
+          "ok": true,
+          "part": "ion-thruster-cluster",
+          "text": "OK [312.77ms]\n- ion-thruster-cluster: V=10207 F=20346 WT=ok NM=0 B=0 g=20 vol=729180.671 bbox=[-88.00,-87.00,-9.70]..[88.00,87.00,143.00] size=[176.00,174.00,152.70]\n  tags: imported(20346)\nfeatures(ion-thruster-cluster): size=[176.000,174.000,152.700] center=[0.000,0.000,66.650] sym=XY wall_min=2.000 wall_p01=2.000 wall_med=4.309 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=80.000 area=19754.680 center=[0.000,0.000,80.000] span=[172.536,152.420,0.000]\n    +z @ z=92.000 area=11294.704 center=[0.000,0.000,92.000] span=[172.536,152.420,0.000]\n    -z @ z=12.000 area=3061.196 center=[0.000,0.000,12.000] span=[153.994,169.000,0.000]\n    +z @ z=123.000 area=2809.301 center=[0.000,0.000,123.000] span=[60.000,60.000,0.000]\n    +z @ z=82.000 area=1279.988 center=[0.000,0.000,82.000] span=[40.500,40.500,0.000]\n    -z @ z=72.000 area=1279.988 center=[0.000,0.000,72.000] span=[40.500,40.500,0.000]\n  cylinders(15) (top 12 of 15):\n    boss axis=+z r=51.953 d=103.907 h=19.000 center=[0.000,0.000,101.500] arc=360deg\n    boss axis=+z r=20.250 d=40.500 h=10.000 center=[0.000,0.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[0.000,56.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[0.000,-56.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[-48.497,-28.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[-48.497,28.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[48.497,-28.000,77.000] arc=360deg\n    boss axis=+z r=15.000 d=30.000 h=10.000 center=[48.497,28.000,77.000] arc=360deg\n    boss axis=+z r=12.690 d=25.380 h=2.000 center=[0.000,0.000,57.800] arc=360deg\n    boss axis=+z r=9.400 d=18.800 h=2.000 center=[0.000,56.000,62.000] arc=360deg\n    boss axis=+z r=9.400 d=18.800 h=2.000 center=[0.000,-56.000,62.000] arc=360deg\n    boss axis=+z r=9.400 d=18.800 h=2.000 center=[-48.497,-28.000,62.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 297.42276,
+          "ok": true,
+          "part": "ion-thruster-cluster",
+          "text": "OK [297.42ms]\n- ion-thruster-cluster: V=10191 F=20314 WT=ok NM=0 B=0 g=20 vol=7.29e-4 bbox=[-0.09,-0.09,-0.01]..[0.09,0.09,0.14] size=[0.18,0.17,0.15]\n  tags: imported(20314)\nfeatures(ion-thruster-cluster): size=[0.176,0.174,0.153] center=[0.000,0.000,0.067] sym=XY wall_min=0.002 wall_p01=0.002 wall_med=0.004\n  planes(16) (top 6 of 16):\n    -z @ z=0.080 area=0.020 center=[0.000,0.000,0.080] span=[0.173,0.152,0.000]\n    +z @ z=0.092 area=0.011 center=[0.000,0.000,0.092] span=[0.173,0.152,0.000]\n    -z @ z=0.012 area=0.003 center=[0.000,0.000,0.012] span=[0.154,0.169,0.000]\n    +z @ z=0.123 area=0.003 center=[0.000,0.000,0.123] span=[0.060,0.060,0.000]\n    +z @ z=0.082 area=0.001 center=[0.000,0.000,0.082] span=[0.041,0.041,0.000]\n    -z @ z=0.072 area=0.001 center=[0.000,0.000,0.072] span=[0.041,0.041,0.000]\n  cylinders(15) (top 12 of 15):\n    boss axis=+z r=0.052 d=0.104 h=0.019 center=[0.000,0.000,0.102] arc=360deg\n    boss axis=+z r=0.020 d=0.041 h=0.010 center=[0.000,0.000,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[-0.048,-0.028,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[-0.048,0.028,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[0.048,-0.028,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[0.048,0.028,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[0.000,-0.056,0.077] arc=360deg\n    boss axis=+z r=0.015 d=0.030 h=0.010 center=[0.000,0.056,0.077] arc=360deg\n    boss axis=+z r=0.013 d=0.025 h=0.002 center=[0.000,0.000,0.058] arc=360deg\n    boss axis=+z r=0.009 d=0.019 h=0.002 center=[-0.048,-0.028,0.062] arc=360deg\n    boss axis=+z r=0.009 d=0.019 h=0.002 center=[-0.048,0.028,0.062] arc=360deg\n    boss axis=+z r=0.009 d=0.019 h=0.002 center=[0.048,-0.028,0.062] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 5,
+      "slug": "deep-space-dish-array",
+      "name": "深空抛物面天线阵列",
+      "category": "推进与通信",
+      "description": "基座转台 + 俯仰支架 + 抛物面主反射盘 + 三脚馈源塔 + 2 面辅助天线",
+      "files": {
+        "glb": "exports/deep-space-dish-array.glb",
+        "step": "exports/deep-space-dish-array.step",
+        "stl": "exports/deep-space-dish-array.stl"
+      },
+      "file_bytes": {
+        "glb": 267808,
+        "step": 609851,
+        "stl": 583484
+      },
+      "iso_png": "renders/deep-space-dish-array_iso.png",
+      "forma_src": "forma-src/deep-space-dish-array.forma",
+      "dimensions_mm": {
+        "x": 314.0,
+        "y": 154.2,
+        "z": 222.5
+      },
+      "volume_mm3": 481971.0,
+      "triangles": 11668,
+      "parts": [
+        "auxL_dish",
+        "auxL_feed",
+        "auxR_dish",
+        "auxR_feed",
+        "backing",
+        "base",
+        "cables",
+        "dish",
+        "feed",
+        "posts",
+        "rim",
+        "yoke"
+      ],
+      "eval_parts": {
+        "auxL_dish": {
+          "tris": 2560,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3597.2
+        },
+        "auxL_feed": {
+          "tris": 282,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 218.7
+        },
+        "auxR_dish": {
+          "tris": 2560,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3597.2
+        },
+        "auxR_feed": {
+          "tris": 282,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 218.7
+        },
+        "backing": {
+          "tris": 514,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 15001.9
+        },
+        "base": {
+          "tris": 540,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 247494.9
+        },
+        "cables": {
+          "tris": 136,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 3493.0
+        },
+        "dish": {
+          "tris": 2560,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 80029.0
+        },
+        "feed": {
+          "tris": 282,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 4768.6
+        },
+        "posts": {
+          "tris": 504,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 25545.9
+        },
+        "rim": {
+          "tris": 1024,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 13825.0
+        },
+        "yoke": {
+          "tris": 424,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 84181.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 241.499514,
+          "ok": true,
+          "part": "deep-space-dish-array",
+          "text": "OK [241.50ms]\n- deep-space-dish-array: V=5858 F=11668 WT=ok NM=0 B=0 g=2 vol=481971.002 bbox=[-157.00,-58.00,0.00]..[157.00,96.15,222.46] size=[314.00,154.15,222.46]\n  tags: imported(11668)\nfeatures(deep-space-dish-array): size=[314.000,154.153,222.458] center=[0.000,19.076,111.229] sym=X wall_min=0.946 wall_p01=0.946 wall_med=3.053 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=8470.628 center=[0.000,0.000,0.000] span=[104.000,104.000,0.000]\n    +z @ z=12.000 area=3458.422 center=[0.000,0.000,12.000] span=[104.000,104.000,0.000]\n    +z @ z=20.000 area=2897.212 center=[0.000,0.000,20.000] span=[80.000,80.000,0.000]\n    +z @ z=70.000 area=2114.994 center=[0.000,0.000,70.000] span=[52.000,52.000,0.000]\n    +x @ x=40.000 area=1922.613 center=[40.000,0.000,92.060] span=[0.000,30.000,76.000]\n    -x @ x=-40.000 area=1922.613 center=[-40.000,0.000,92.060] span=[0.000,30.000,76.000]\n  cylinders(32) (top 12 of 32):\n    boss axis=[0.00,0.57,0.82] r=90.000 d=180.000 h=3.150 center=[0.000,19.637,168.044] arc=360deg\n    boss axis=+z r=52.000 d=104.000 h=12.000 center=[0.000,0.000,6.000] arc=360deg\n    boss axis=+z r=40.000 d=80.000 h=8.000 center=[0.000,0.000,16.000] arc=360deg\n    boss axis=[0.00,0.77,0.64] r=32.000 d=64.000 h=1.120 center=[-125.000,-31.400,79.217] arc=360deg\n    boss axis=[0.00,0.77,0.64] r=32.000 d=64.000 h=1.120 center=[125.000,-31.400,79.217] arc=360deg\n    boss axis=+z r=26.000 d=52.000 h=50.000 center=[0.000,0.000,45.000] arc=360deg\n    boss axis=+z r=18.000 d=36.000 h=8.000 center=[-125.000,-40.000,4.000] arc=360deg\n    boss axis=+z r=18.000 d=36.000 h=8.000 center=[125.000,-40.000,4.000] arc=360deg\n    boss axis=[0.00,0.57,0.82] r=14.369 d=28.737 h=18.000 center=[0.000,-4.130,134.102] arc=360deg\n    boss axis=+x r=8.998 d=17.996 h=84.000 center=[0.000,0.000,127.997] arc=348deg\n    boss axis=[0.00,0.57,0.82] r=8.095 d=16.190 h=12.600 center=[0.000,36.365,191.934] arc=360deg\n    boss axis=+z r=5.000 d=10.000 h=60.000 center=[-125.000,-40.000,38.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 476.183131,
+          "ok": true,
+          "part": "deep-space-dish-array",
+          "text": "OK [476.18ms]\n- deep-space-dish-array: V=5858 F=11668 WT=ok NM=0 B=0 g=2 vol=4.82e-4 bbox=[-0.16,-0.06,0.00]..[0.16,0.10,0.22] size=[0.31,0.15,0.22]\n  tags: imported(11668)\nfeatures(deep-space-dish-array): size=[0.314,0.154,0.222] center=[0.000,0.019,0.111] sym=X wall_min=0.001 wall_p01=0.001 wall_med=0.003\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.008 center=[0.000,0.000,0.000] span=[0.104,0.104,0.000]\n    +z @ z=0.012 area=0.003 center=[0.000,0.000,0.012] span=[0.104,0.104,0.000]\n    +z @ z=0.020 area=0.003 center=[0.000,0.000,0.020] span=[0.080,0.080,0.000]\n    +z @ z=0.070 area=0.002 center=[0.000,0.000,0.070] span=[0.052,0.052,0.000]\n    +x @ x=0.040 area=0.002 center=[0.040,0.000,0.092] span=[0.000,0.030,0.076]\n    -x @ x=-0.040 area=0.002 center=[-0.040,0.000,0.092] span=[0.000,0.030,0.076]\n  cylinders(32) (top 12 of 32):\n    boss axis=[0.00,0.57,0.82] r=0.090 d=0.180 h=0.003 center=[0.000,0.020,0.168] arc=360deg\n    boss axis=+z r=0.052 d=0.104 h=0.012 center=[0.000,0.000,0.006] arc=360deg\n    boss axis=+z r=0.040 d=0.080 h=0.008 center=[0.000,0.000,0.016] arc=360deg\n    boss axis=[0.00,0.77,0.64] r=0.032 d=0.064 h=0.001 center=[-0.125,-0.031,0.079] arc=360deg\n    boss axis=[0.00,0.77,0.64] r=0.032 d=0.064 h=0.001 center=[0.125,-0.031,0.079] arc=360deg\n    boss axis=+z r=0.026 d=0.052 h=0.050 center=[0.000,0.000,0.045] arc=360deg\n    boss axis=+z r=0.018 d=0.036 h=0.008 center=[-0.125,-0.040,0.004] arc=360deg\n    boss axis=+z r=0.018 d=0.036 h=0.008 center=[0.125,-0.040,0.004] arc=360deg\n    boss axis=[0.00,0.57,0.82] r=0.014 d=0.029 h=0.018 center=[0.000,-0.004,0.134] arc=360deg\n    boss axis=+x r=0.009 d=0.018 h=0.084 center=[0.000,0.000,0.128] arc=348deg\n    boss axis=[0.00,0.57,0.82] r=0.008 d=0.016 h=0.013 center=[0.000,0.036,0.192] arc=360deg\n    boss axis=+z r=0.005 d=0.010 h=0.060 center=[-0.125,-0.040,0.038] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 6,
+      "slug": "cargo-shuttle-hull",
+      "name": "轨道货运穿梭机",
+      "category": "载具与装备",
+      "description": "流线驾驶舱 + 货舱脊背与舱门筋条 + 三角翼 + 垂尾 + 尾部双主推喷口",
+      "files": {
+        "glb": "exports/cargo-shuttle-hull.glb",
+        "step": "exports/cargo-shuttle-hull.step",
+        "stl": "exports/cargo-shuttle-hull.stl"
+      },
+      "file_bytes": {
+        "glb": 126468,
+        "step": 871508,
+        "stl": 233684
+      },
+      "iso_png": "renders/cargo-shuttle-hull_iso.png",
+      "forma_src": "forma-src/cargo-shuttle-hull.forma",
+      "dimensions_mm": {
+        "x": 328.6,
+        "y": 242.0,
+        "z": 112.0
+      },
+      "volume_mm3": 1095799.1,
+      "triangles": 4672,
+      "parts": [
+        "canopy",
+        "cargo_spine",
+        "door_seams",
+        "engine_glow",
+        "engine_pods",
+        "fuselage",
+        "nozzles",
+        "skids",
+        "tail_fin",
+        "wing_tips",
+        "wings"
+      ],
+      "eval_parts": {
+        "canopy": {
+          "tris": 960,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 64088.0
+        },
+        "cargo_spine": {
+          "tris": 356,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 35200.0
+        },
+        "door_seams": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 460.8
+        },
+        "engine_glow": {
+          "tris": 248,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 799.1
+        },
+        "engine_pods": {
+          "tris": 280,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 56262.0
+        },
+        "fuselage": {
+          "tris": 332,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 838720.0
+        },
+        "nozzles": {
+          "tris": 2328,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 12741.3
+        },
+        "skids": {
+          "tris": 84,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 3,
+          "volume_mm3": 6480.0
+        },
+        "tail_fin": {
+          "tris": 12,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 8160.0
+        },
+        "wing_tips": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 3360.0
+        },
+        "wings": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 69528.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 74.684556,
+          "ok": true,
+          "part": "cargo-shuttle-hull",
+          "text": "OK [74.68ms]\n- cargo-shuttle-hull: V=2368 F=4672 WT=ok NM=0 B=0 g=2 vol=1095799.151 bbox=[-6.00,-121.00,0.00]..[322.64,121.00,112.00] size=[328.64,242.00,112.00]\n  tags: imported(4672)\nfeatures(cargo-shuttle-hull): size=[328.640,242.000,112.000] center=[158.320,0.000,56.000] sym=none wall_min=1.000 wall_p01=1.000 wall_med=4.697 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=28.000 area=5794.000 center=[193.590,-65.412,28.000] span=[118.000,90.000,0.000]\n    +z @ z=28.000 area=5794.000 center=[193.590,65.412,28.000] span=[118.000,90.000,0.000]\n    -z @ z=22.000 area=5794.000 center=[193.590,-65.412,22.000] span=[118.000,90.000,0.000]\n    -z @ z=22.000 area=5794.000 center=[193.590,65.412,22.000] span=[118.000,90.000,0.000]\n    +z @ z=67.383 area=5208.916 center=[145.325,2.014,68.503] span=[130.000,40.669,1.000]\n    -z @ z=16.615 area=5208.916 center=[145.325,-2.014,15.497] span=[130.000,40.669,1.000]\n  cylinders(4):\n    boss axis=+x r=15.000 d=30.000 h=40.000 center=[262.000,-20.000,42.000] arc=360deg\n    boss axis=+x r=15.000 d=30.000 h=40.000 center=[262.000,20.000,42.000] arc=360deg\n    boss axis=+x r=8.000 d=16.000 h=2.000 center=[282.000,-20.000,42.000] arc=360deg\n    boss axis=+x r=8.000 d=16.000 h=2.000 center=[282.000,20.000,42.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 97.186335,
+          "ok": true,
+          "part": "cargo-shuttle-hull",
+          "text": "OK [97.19ms]\n- cargo-shuttle-hull: V=2368 F=4672 WT=ok NM=0 B=0 g=2 vol=0.00110 bbox=[-0.01,-0.12,0.00]..[0.32,0.12,0.11] size=[0.33,0.24,0.11]\n  tags: imported(4672)\nfeatures(cargo-shuttle-hull): size=[0.329,0.242,0.112] center=[0.158,0.000,0.056] sym=none wall_min=0.001 wall_p01=0.001 wall_med=0.005\n  planes(16) (top 6 of 16):\n    +z @ z=0.028 area=0.006 center=[0.194,-0.065,0.028] span=[0.118,0.090,0.000]\n    +z @ z=0.028 area=0.006 center=[0.194,0.065,0.028] span=[0.118,0.090,0.000]\n    -z @ z=0.022 area=0.006 center=[0.194,-0.065,0.022] span=[0.118,0.090,0.000]\n    -z @ z=0.022 area=0.006 center=[0.194,0.065,0.022] span=[0.118,0.090,0.000]\n    -z @ z=0.017 area=0.005 center=[0.145,-0.002,0.015] span=[0.130,0.041,0.001]\n    +z @ z=0.067 area=0.005 center=[0.145,0.002,0.069] span=[0.130,0.041,0.001]\n  cylinders(4):\n    boss axis=+x r=0.015 d=0.030 h=0.040 center=[0.262,0.020,0.042] arc=360deg\n    boss axis=+x r=0.015 d=0.030 h=0.040 center=[0.262,-0.020,0.042] arc=360deg\n    boss axis=+x r=0.008 d=0.016 h=0.002 center=[0.282,-0.020,0.042] arc=360deg\n    boss axis=+x r=0.008 d=0.016 h=0.002 center=[0.282,0.020,0.042] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 7,
+      "slug": "hydroponic-bay-module",
+      "name": "太空水培温室舱",
+      "category": "太空站舱段",
+      "description": "八边形骨架舱 + 3 层双侧水培种植架 + 顶部补光灯轨 + 两端对接环",
+      "files": {
+        "glb": "exports/hydroponic-bay-module.glb",
+        "step": "exports/hydroponic-bay-module.step",
+        "stl": "exports/hydroponic-bay-module.stl"
+      },
+      "file_bytes": {
+        "glb": 1036336,
+        "step": 40979242,
+        "stl": 2773084
+      },
+      "iso_png": "renders/hydroponic-bay-module_iso.png",
+      "forma_src": "forma-src/hydroponic-bay-module.forma",
+      "dimensions_mm": {
+        "x": 236.0,
+        "y": 114.4,
+        "z": 135.2
+      },
+      "volume_mm3": 686718.2,
+      "triangles": 55460,
+      "parts": [
+        "cradle",
+        "docking_rings",
+        "frames",
+        "glass",
+        "grow_lights",
+        "plants",
+        "stringers",
+        "trays"
+      ],
+      "eval_parts": {
+        "cradle": {
+          "tris": 88,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 98400.0
+        },
+        "docking_rings": {
+          "tris": 2560,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 77405.2
+        },
+        "frames": {
+          "tris": 320,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 5,
+          "volume_mm3": 76026.5
+        },
+        "glass": {
+          "tris": 64,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 113971.1
+        },
+        "grow_lights": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 6696.0
+        },
+        "plants": {
+          "tris": 51840,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 54,
+          "volume_mm3": 104466.5
+        },
+        "stringers": {
+          "tris": 480,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 8,
+          "volume_mm3": 33112.8
+        },
+        "trays": {
+          "tris": 84,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 7,
+          "volume_mm3": 176640.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 1162.596889,
+          "ok": true,
+          "part": "hydroponic-bay-module",
+          "text": "OK [1162.60ms]\n- hydroponic-bay-module: V=27876 F=55460 WT=ok NM=0 B=0 g=10 vol=686718.122 bbox=[-118.00,-57.20,0.00]..[118.00,57.20,135.20] size=[236.00,114.40,135.20]\n  tags: imported(55460)\nfeatures(hydroponic-bay-module): size=[236.000,114.402,135.201] center=[0.000,0.000,67.601] sym=Y wall_min=0.877 wall_p01=0.877 wall_med=2.839 unit=mm\n  planes(16) (top 6 of 16):\n    +y @ y=2.000 area=11040.000 center=[0.000,2.000,72.000] span=[184.000,0.000,60.000]\n    -y @ y=-2.000 area=11040.000 center=[0.000,-2.000,72.000] span=[184.000,0.000,60.000]\n    +z @ z=50.000 area=5520.000 center=[0.000,-20.000,50.000] span=[184.000,30.000,0.000]\n    +z @ z=50.000 area=5520.000 center=[0.000,20.000,50.000] span=[184.000,30.000,0.000]\n    +z @ z=76.000 area=5520.000 center=[0.000,-20.000,76.000] span=[184.000,30.000,0.000]\n    +z @ z=76.000 area=5520.000 center=[0.000,20.000,76.000] span=[184.000,30.000,0.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+x r=55.800 d=111.599 h=197.400 center=[0.000,0.000,78.000] arc=360deg\n    bore axis=+x r=52.000 d=104.001 h=6.000 center=[-97.000,0.000,78.000] arc=360deg\n    bore axis=+x r=52.000 d=104.001 h=6.000 center=[-49.000,0.000,78.000] arc=360deg\n    bore axis=+x r=52.000 d=104.001 h=6.000 center=[0.000,0.000,78.000] arc=360deg\n    bore axis=+x r=52.000 d=104.001 h=6.000 center=[49.000,0.000,78.000] arc=360deg\n    bore axis=+x r=52.000 d=104.001 h=6.000 center=[97.000,0.000,78.000] arc=360deg\n    bore axis=+x r=30.000 d=60.000 h=10.000 center=[104.000,0.000,78.000] arc=360deg\n    bore axis=+x r=30.000 d=60.000 h=10.000 center=[-104.000,0.000,78.000] arc=360deg\n    boss axis=+x r=60.000 d=120.000 h=6.000 center=[-97.000,0.000,78.000] arc=360deg\n    boss axis=+x r=60.000 d=120.000 h=6.000 center=[-49.000,0.000,78.000] arc=360deg\n    boss axis=+x r=60.000 d=120.000 h=6.000 center=[0.000,0.000,78.000] arc=360deg\n    boss axis=+x r=60.000 d=120.000 h=6.000 center=[49.000,0.000,78.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 955.688316,
+          "ok": true,
+          "part": "hydroponic-bay-module",
+          "text": "OK [955.69ms]\n- hydroponic-bay-module: V=27876 F=55460 WT=ok NM=0 B=0 g=10 vol=6.87e-4 bbox=[-0.12,-0.06,0.00]..[0.12,0.06,0.14] size=[0.24,0.11,0.14]\n  tags: imported(55460)\nfeatures(hydroponic-bay-module): size=[0.236,0.114,0.135] center=[0.000,0.000,0.068] sym=Y wall_min=0.001 wall_p01=0.001 wall_med=0.003\n  planes(16) (top 6 of 16):\n    +y @ y=0.002 area=0.011 center=[0.000,0.002,0.072] span=[0.184,0.000,0.060]\n    -y @ y=-0.002 area=0.011 center=[0.000,-0.002,0.072] span=[0.184,0.000,0.060]\n    +z @ z=0.050 area=0.006 center=[0.000,-0.020,0.050] span=[0.184,0.030,0.000]\n    +z @ z=0.050 area=0.006 center=[0.000,0.020,0.050] span=[0.184,0.030,0.000]\n    +z @ z=0.076 area=0.006 center=[0.000,-0.020,0.076] span=[0.184,0.030,0.000]\n    +z @ z=0.076 area=0.006 center=[0.000,0.020,0.076] span=[0.184,0.030,0.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+x r=0.056 d=0.112 h=0.197 center=[0.000,0.000,0.078] arc=360deg\n    bore axis=+x r=0.052 d=0.104 h=0.006 center=[-0.097,0.000,0.078] arc=360deg\n    bore axis=+x r=0.052 d=0.104 h=0.006 center=[-0.049,0.000,0.078] arc=360deg\n    bore axis=+x r=0.052 d=0.104 h=0.006 center=[0.000,0.000,0.078] arc=360deg\n    bore axis=+x r=0.052 d=0.104 h=0.006 center=[0.049,0.000,0.078] arc=360deg\n    bore axis=+x r=0.052 d=0.104 h=0.006 center=[0.097,0.000,0.078] arc=360deg\n    bore axis=+x r=0.030 d=0.060 h=0.010 center=[-0.104,0.000,0.078] arc=360deg\n    bore axis=+x r=0.030 d=0.060 h=0.010 center=[0.104,0.000,0.078] arc=360deg\n    boss axis=+x r=0.060 d=0.120 h=0.006 center=[-0.097,0.000,0.078] arc=360deg\n    boss axis=+x r=0.060 d=0.120 h=0.006 center=[-0.049,0.000,0.078] arc=360deg\n    boss axis=+x r=0.060 d=0.120 h=0.006 center=[0.000,0.000,0.078] arc=360deg\n    boss axis=+x r=0.060 d=0.120 h=0.006 center=[0.049,0.000,0.078] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 8,
+      "slug": "mech-armor-chestplate",
+      "name": "机甲重装躯干核心",
+      "category": "载具与装备",
+      "description": "反应堆胸核 + 斜角胸甲与腹甲 + 球形肩甲接口 + 背部双推进挂架",
+      "files": {
+        "glb": "exports/mech-armor-chestplate.glb",
+        "step": "exports/mech-armor-chestplate.step",
+        "stl": "exports/mech-armor-chestplate.stl"
+      },
+      "file_bytes": {
+        "glb": 140000,
+        "step": 536554,
+        "stl": 279484
+      },
+      "iso_png": "renders/mech-armor-chestplate_iso.png",
+      "forma_src": "forma-src/mech-armor-chestplate.forma",
+      "dimensions_mm": {
+        "x": 213.9,
+        "y": 136.7,
+        "z": 185.0
+      },
+      "volume_mm3": 1662785.4,
+      "triangles": 5588,
+      "parts": [
+        "chest_plates",
+        "neck",
+        "pauldrons",
+        "reactor",
+        "reactor_core",
+        "reactor_ring",
+        "shoulders",
+        "stripes",
+        "thruster_glow",
+        "thruster_pack",
+        "torso"
+      ],
+      "eval_parts": {
+        "chest_plates": {
+          "tris": 60,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 5,
+          "volume_mm3": 66768.0
+        },
+        "neck": {
+          "tris": 1116,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 23706.1
+        },
+        "pauldrons": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 51520.0
+        },
+        "reactor": {
+          "tris": 156,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 25229.8
+        },
+        "reactor_core": {
+          "tris": 156,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 4223.7
+        },
+        "reactor_ring": {
+          "tris": 1024,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 4892.8
+        },
+        "shoulders": {
+          "tris": 2060,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 97958.2
+        },
+        "stripes": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 1440.0
+        },
+        "thruster_glow": {
+          "tris": 248,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 1510.8
+        },
+        "thruster_pack": {
+          "tris": 484,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 194955.1
+        },
+        "torso": {
+          "tris": 236,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 1190581.0
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 64.560485,
+          "ok": true,
+          "part": "mech-armor-chestplate",
+          "text": "OK [64.56ms]\n- mech-armor-chestplate: V=2830 F=5588 WT=ok NM=0 B=0 g=1 vol=1662785.406 bbox=[-106.96,-57.71,0.00]..[106.96,79.00,185.00] size=[213.92,136.71,185.00]\n  tags: imported(5588)\nfeatures(mech-armor-chestplate): size=[213.916,136.709,185.000] center=[0.000,10.645,92.500] sym=X wall_min=1.000 wall_p01=1.000 wall_med=6.276 unit=mm\n  planes(16) (top 6 of 16):\n    +z @ z=170.000 area=7180.543 center=[0.000,0.000,170.000] span=[120.000,66.000,0.000]\n    -y @ y=33.000 area=5600.000 center=[0.000,33.000,115.000] span=[80.000,0.000,70.000]\n    -z @ z=0.000 area=3157.024 center=[0.000,0.000,0.000] span=[70.000,50.000,0.000]\n    +y @ y=31.543 area=3118.565 center=[0.186,38.543,115.715] span=[67.598,3.000,50.000]\n    -y @ y=-31.543 area=3118.565 center=[-0.186,-38.543,115.715] span=[67.598,3.000,50.000]\n    +y @ y=59.000 area=2915.762 center=[0.000,59.000,119.450] span=[80.000,0.000,70.000]\n  cylinders(8):\n    boss axis=+y r=24.000 d=48.000 h=14.000 center=[0.000,-40.000,108.000] arc=360deg\n    boss axis=+z r=21.974 d=43.949 h=10.020 center=[0.000,0.000,174.010] arc=360deg\n    boss axis=+x r=15.984 d=31.967 h=10.111 center=[62.055,0.000,140.000] arc=360deg\n    boss axis=+y r=15.000 d=30.000 h=6.000 center=[0.000,-48.000,108.000] arc=360deg\n    boss axis=+z r=11.993 d=23.987 h=56.000 center=[28.000,64.010,113.000] arc=239deg\n    boss axis=+z r=11.993 d=23.987 h=56.000 center=[-28.000,64.010,113.000] arc=239deg\n    boss axis=+z r=11.000 d=22.000 h=2.000 center=[-28.000,64.000,71.000] arc=360deg\n    boss axis=+z r=11.000 d=22.000 h=2.000 center=[28.000,64.000,71.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 97.585603,
+          "ok": true,
+          "part": "mech-armor-chestplate",
+          "text": "OK [97.59ms]\n- mech-armor-chestplate: V=2830 F=5588 WT=ok NM=0 B=0 g=1 vol=0.00166 bbox=[-0.11,-0.06,0.00]..[0.11,0.08,0.19] size=[0.21,0.14,0.19]\n  tags: imported(5588)\nfeatures(mech-armor-chestplate): size=[0.214,0.137,0.185] center=[0.000,0.011,0.093] sym=X wall_min=0.001 wall_p01=0.001 wall_med=0.006\n  planes(16) (top 6 of 16):\n    +z @ z=0.170 area=0.007 center=[0.000,0.000,0.170] span=[0.120,0.066,0.000]\n    -y @ y=0.033 area=0.006 center=[0.000,0.033,0.115] span=[0.080,0.000,0.070]\n    -z @ z=0.000 area=0.003 center=[0.000,0.000,0.000] span=[0.070,0.050,0.000]\n    +y @ y=0.032 area=0.003 center=[0.000,0.039,0.116] span=[0.068,0.003,0.050]\n    -y @ y=-0.032 area=0.003 center=[0.000,-0.039,0.116] span=[0.068,0.003,0.050]\n    +y @ y=0.059 area=0.003 center=[0.000,0.059,0.119] span=[0.080,0.000,0.070]\n  cylinders(8):\n    boss axis=+y r=0.024 d=0.048 h=0.014 center=[0.000,-0.040,0.108] arc=360deg\n    boss axis=+z r=0.022 d=0.044 h=0.010 center=[0.000,0.000,0.174] arc=360deg\n    boss axis=+x r=0.016 d=0.032 h=0.010 center=[0.062,0.000,0.140] arc=360deg\n    boss axis=+y r=0.015 d=0.030 h=0.006 center=[0.000,-0.048,0.108] arc=360deg\n    boss axis=+z r=0.012 d=0.024 h=0.056 center=[-0.028,0.064,0.113] arc=239deg\n    boss axis=+z r=0.012 d=0.024 h=0.056 center=[0.028,0.064,0.113] arc=239deg\n    boss axis=+z r=0.011 d=0.022 h=0.002 center=[-0.028,0.064,0.071] arc=360deg\n    boss axis=+z r=0.011 d=0.022 h=0.002 center=[0.028,0.064,0.071] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 9,
+      "slug": "cryo-pod-chamber",
+      "name": "星际休眠舱",
+      "category": "载具与装备",
+      "description": "控制基台 + 流线舱体 + 透明观察罩与弧形框 + 两侧维生管路与冷却罐",
+      "files": {
+        "glb": "exports/cryo-pod-chamber.glb",
+        "step": "exports/cryo-pod-chamber.step",
+        "stl": "exports/cryo-pod-chamber.stl"
+      },
+      "file_bytes": {
+        "glb": 113824,
+        "step": 2915349,
+        "stl": 226684
+      },
+      "iso_png": "renders/cryo-pod-chamber_iso.png",
+      "forma_src": "forma-src/cryo-pod-chamber.forma",
+      "dimensions_mm": {
+        "x": 270.9,
+        "y": 124.0,
+        "z": 94.2
+      },
+      "volume_mm3": 1428607.4,
+      "triangles": 4532,
+      "parts": [
+        "base",
+        "canopy",
+        "canopy_frames",
+        "control_panel",
+        "cryo_bed",
+        "pipes",
+        "pod_shell",
+        "seal_seam",
+        "tanks"
+      ],
+      "eval_parts": {
+        "base": {
+          "tris": 68,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 764442.2
+        },
+        "canopy": {
+          "tris": 736,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 266532.3
+        },
+        "canopy_frames": {
+          "tris": 2160,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 4765.7
+        },
+        "control_panel": {
+          "tris": 12,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 3000.0
+        },
+        "cryo_bed": {
+          "tris": 12,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 20400.0
+        },
+        "pipes": {
+          "tris": 544,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 8,
+          "volume_mm3": 10813.4
+        },
+        "pod_shell": {
+          "tris": 728,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 311053.5
+        },
+        "seal_seam": {
+          "tris": 24,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 3900.0
+        },
+        "tanks": {
+          "tris": 248,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 43700.2
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 117.709455,
+          "ok": true,
+          "part": "cryo-pod-chamber",
+          "text": "OK [117.71ms]\n- cryo-pod-chamber: V=2306 F=4532 WT=ok NM=0 B=0 g=1 vol=1428607.354 bbox=[-125.00,-62.00,0.00]..[145.92,62.00,94.16] size=[270.92,124.00,94.16]\n  tags: imported(4532)\nfeatures(cryo-pod-chamber): size=[270.924,124.000,94.160] center=[10.462,0.000,47.080] sym=Y wall_min=0.243 wall_p01=0.243 wall_med=21.630 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=20240.000 center=[0.000,0.000,0.000] span=[220.000,92.000,0.000]\n    +z @ z=36.000 area=15897.284 center=[-0.641,0.000,36.000] span=[200.000,80.000,0.000]\n    +z @ z=66.000 area=15168.391 center=[0.000,0.000,66.000] span=[238.000,68.000,0.000]\n    -z @ z=66.400 area=14055.387 center=[0.000,0.000,66.400] span=[233.902,63.934,0.000]\n    +y @ y=46.000 area=5720.000 center=[0.000,46.000,13.000] span=[220.000,0.000,26.000]\n    -y @ y=-46.000 area=5720.000 center=[0.000,-46.000,13.000] span=[220.000,0.000,26.000]\n  cylinders(2):\n    boss axis=+x r=10.000 d=20.000 h=70.000 center=[0.000,-52.000,36.000] arc=360deg\n    boss axis=+x r=10.000 d=20.000 h=70.000 center=[0.000,52.000,36.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 69.230442,
+          "ok": true,
+          "part": "cryo-pod-chamber",
+          "text": "OK [69.23ms]\n- cryo-pod-chamber: V=2306 F=4532 WT=ok NM=0 B=0 g=1 vol=0.00143 bbox=[-0.12,-0.06,0.00]..[0.15,0.06,0.09] size=[0.27,0.12,0.09]\n  tags: imported(4532)\nfeatures(cryo-pod-chamber): size=[0.271,0.124,0.094] center=[0.010,0.000,0.047] sym=Y wall_min=0.000 wall_p01=0.000 wall_med=0.020\n  planes(16) (top 6 of 16):\n    -z @ z=0.000 area=0.020 center=[0.000,0.000,0.000] span=[0.220,0.092,0.000]\n    +z @ z=0.036 area=0.016 center=[-0.001,0.000,0.036] span=[0.200,0.080,0.000]\n    +z @ z=0.066 area=0.015 center=[0.000,0.000,0.066] span=[0.238,0.068,0.000]\n    -z @ z=0.066 area=0.014 center=[0.000,0.000,0.066] span=[0.234,0.064,0.000]\n    +y @ y=0.046 area=0.006 center=[0.000,0.046,0.013] span=[0.220,0.000,0.026]\n    -y @ y=-0.046 area=0.006 center=[0.000,-0.046,0.013] span=[0.220,0.000,0.026]\n  cylinders(2):\n    boss axis=+x r=0.010 d=0.020 h=0.070 center=[0.000,-0.052,0.036] arc=360deg\n    boss axis=+x r=0.010 d=0.020 h=0.070 center=[0.000,0.052,0.036] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "id": 10,
+      "slug": "space-elevator-climber",
+      "name": "太空电梯攀爬器",
+      "category": "推进与通信",
+      "description": "缆绳夹紧导轨通道 + 空间桁架机身 + 对称货舱 + 底部能量接收板",
+      "files": {
+        "glb": "exports/space-elevator-climber.glb",
+        "step": "exports/space-elevator-climber.step",
+        "stl": "exports/space-elevator-climber.stl"
+      },
+      "file_bytes": {
+        "glb": 508604,
+        "step": 2848990,
+        "stl": 1211484
+      },
+      "iso_png": "renders/space-elevator-climber_iso.png",
+      "forma_src": "forma-src/space-elevator-climber.forma",
+      "dimensions_mm": {
+        "x": 217.6,
+        "y": 176.0,
+        "z": 330.0
+      },
+      "volume_mm3": 884172.2,
+      "triangles": 24228,
+      "parts": [
+        "cable",
+        "cargo_pods",
+        "channel",
+        "clamps",
+        "energy_cells",
+        "legs",
+        "nodes",
+        "pod_bands",
+        "pod_struts",
+        "receiver",
+        "truss"
+      ],
+      "eval_parts": {
+        "cable": {
+          "tris": 92,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 16398.8
+        },
+        "cargo_pods": {
+          "tris": 2880,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 387887.3
+        },
+        "channel": {
+          "tris": 112,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 229234.6
+        },
+        "clamps": {
+          "tris": 424,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 2,
+          "volume_mm3": 31543.4
+        },
+        "energy_cells": {
+          "tris": 312,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 26,
+          "volume_mm3": 16848.0
+        },
+        "legs": {
+          "tris": 176,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 3101.1
+        },
+        "nodes": {
+          "tris": 11520,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 12,
+          "volume_mm3": 6182.9
+        },
+        "pod_bands": {
+          "tris": 6144,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 6,
+          "volume_mm3": 13653.6
+        },
+        "pod_struts": {
+          "tris": 176,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 4,
+          "volume_mm3": 2089.0
+        },
+        "receiver": {
+          "tris": 212,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 127412.8
+        },
+        "truss": {
+          "tris": 2180,
+          "watertight": true,
+          "boundary_edges": 0,
+          "non_manifold_edges": 0,
+          "components": 1,
+          "volume_mm3": 49820.6
+        }
+      },
+      "inspect": {
+        "stl": {
+          "elapsed_ms": 651.485141,
+          "ok": true,
+          "part": "space-elevator-climber",
+          "text": "OK [651.49ms]\n- space-elevator-climber: V=12186 F=24228 WT=ok NM=0 B=0 g=24 vol=884172.182 bbox=[-108.80,-88.00,0.00]..[108.80,88.00,330.00] size=[217.60,176.00,330.00]\n  tags: imported(24228)\nfeatures(space-elevator-climber): size=[217.600,176.000,330.000] center=[0.000,0.000,165.000] sym=none wall_min=0.500 wall_p01=0.500 wall_med=7.914 unit=mm\n  planes(16) (top 6 of 16):\n    -z @ z=18.000 area=19967.260 center=[0.000,0.000,18.000] span=[152.420,176.000,0.000]\n    +z @ z=24.000 area=19510.697 center=[0.000,0.000,24.000] span=[152.420,176.000,0.000]\n    +x @ x=20.000 area=6800.000 center=[20.000,0.000,141.000] span=[0.000,40.000,170.000]\n    +y @ y=20.000 area=6800.000 center=[0.000,20.000,141.000] span=[40.000,0.000,170.000]\n    -x @ x=-20.000 area=6800.000 center=[-20.000,0.000,141.000] span=[0.000,40.000,170.000]\n    -y @ y=-20.000 area=6800.000 center=[0.000,-20.000,141.000] span=[40.000,0.000,170.000]\n  cylinders(32) (top 12 of 32):\n    bore axis=+z r=9.000 d=18.000 h=170.000 center=[0.000,0.000,141.000] arc=360deg\n    bore axis=+z r=7.000 d=14.000 h=4.000 center=[0.000,0.000,20.000] arc=360deg\n    boss axis=+z r=23.962 d=47.924 h=76.000 center=[82.000,0.000,150.000] arc=360deg\n    boss axis=+z r=23.962 d=47.924 h=76.000 center=[-82.000,0.000,150.000] arc=360deg\n    boss axis=+z r=14.000 d=28.000 h=12.000 center=[0.000,0.000,30.000] arc=360deg\n    boss axis=+x r=9.997 d=19.993 h=8.000 center=[0.000,-15.000,46.006] arc=298deg\n    boss axis=+x r=9.997 d=19.993 h=8.000 center=[0.000,15.000,46.006] arc=298deg\n    boss axis=+x r=9.997 d=19.993 h=8.000 center=[0.000,-15.000,235.994] arc=298deg\n    boss axis=+x r=9.997 d=19.993 h=8.000 center=[0.000,15.000,235.994] arc=298deg\n    boss axis=+z r=4.000 d=8.000 h=330.000 center=[0.000,0.000,165.000] arc=360deg\n    boss axis=+x r=3.200 d=6.400 h=17.000 center=[-53.500,0.000,175.000] arc=360deg\n    boss axis=+x r=3.200 d=6.400 h=17.000 center=[53.500,0.000,175.000] arc=360deg",
+          "unit": "mm"
+        },
+        "glb": {
+          "elapsed_ms": 594.287783,
+          "ok": true,
+          "part": "space-elevator-climber",
+          "text": "OK [594.29ms]\n- space-elevator-climber: V=12186 F=24228 WT=ok NM=0 B=0 g=24 vol=8.84e-4 bbox=[-0.11,-0.09,0.00]..[0.11,0.09,0.33] size=[0.22,0.18,0.33]\n  tags: imported(24228)\nfeatures(space-elevator-climber): size=[0.218,0.176,0.330] center=[0.000,0.000,0.165] sym=none wall_min=0.001 wall_p01=0.001 wall_med=0.008\n  planes(16) (top 6 of 16):\n    -z @ z=0.018 area=0.020 center=[0.000,0.000,0.018] span=[0.152,0.176,0.000]\n    +z @ z=0.024 area=0.020 center=[0.000,0.000,0.024] span=[0.152,0.176,0.000]\n    +x @ x=0.020 area=0.007 center=[0.020,0.000,0.141] span=[0.000,0.040,0.170]\n    +y @ y=0.020 area=0.007 center=[0.000,0.020,0.141] span=[0.040,0.000,0.170]\n    -x @ x=-0.020 area=0.007 center=[-0.020,0.000,0.141] span=[0.000,0.040,0.170]\n    -y @ y=-0.020 area=0.007 center=[0.000,-0.020,0.141] span=[0.040,0.000,0.170]\n  cylinders(32) (top 12 of 32):\n    bore axis=+z r=0.009 d=0.018 h=0.170 center=[0.000,0.000,0.141] arc=360deg\n    bore axis=+z r=0.007 d=0.014 h=0.004 center=[0.000,0.000,0.020] arc=360deg\n    boss axis=+z r=0.024 d=0.048 h=0.076 center=[0.082,0.000,0.150] arc=360deg\n    boss axis=+z r=0.024 d=0.048 h=0.076 center=[-0.082,0.000,0.150] arc=360deg\n    boss axis=+z r=0.014 d=0.028 h=0.012 center=[0.000,0.000,0.030] arc=360deg\n    boss axis=+x r=0.010 d=0.020 h=0.008 center=[0.000,-0.015,0.046] arc=298deg\n    boss axis=+x r=0.010 d=0.020 h=0.008 center=[0.000,0.015,0.046] arc=298deg\n    boss axis=+x r=0.010 d=0.020 h=0.008 center=[0.000,-0.015,0.236] arc=298deg\n    boss axis=+x r=0.010 d=0.020 h=0.008 center=[0.000,0.015,0.236] arc=298deg\n    boss axis=+z r=0.004 d=0.008 h=0.330 center=[0.000,0.000,0.165] arc=360deg\n    boss axis=+x r=0.003 d=0.006 h=0.017 center=[0.054,0.000,0.125] arc=360deg\n    boss axis=+x r=0.003 d=0.006 h=0.017 center=[-0.054,0.000,0.125] arc=360deg",
+          "unit": "m"
+        },
+        "stl_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        },
+        "glb_summary": {
+          "watertight": true,
+          "non_manifold_edges": 0,
+          "open_edges": 0
+        }
+      },
+      "watertight": true,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    }
+  ]
+}

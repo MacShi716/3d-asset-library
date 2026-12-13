@@ -1,0 +1,739 @@
+{
+ "pack": "electronics-enclosures-pack",
+ "generator": "forma 0.4.6 (offline CLI; tool not bundled)",
+ "units": "mm",
+ "models": [
+  {
+   "id": "rpi5-vented-case",
+   "name": "树莓派 5 散热风道外壳",
+   "category": "单板机外壳",
+   "description": "两件式：底壳 96×67×22mm（壁厚 2mm）内含 85×56mm 板位与 4 颗 M2.5 螺柱（58×49mm 孔距），侧壁开 USB-C、2×micro-HDMI、网口、2×双层 USB、TF 卡槽口；顶盖 9 道风道槽 + Ø30 风扇格栅 + 定位内唇（爆炸图位置展示）。",
+   "params": [
+    [
+     "外形（底壳）",
+     "96×67×22 mm，竖边 R4"
+    ],
+    [
+     "壁厚",
+     "2.0 mm（底板 2.0 mm）"
+    ],
+    [
+     "板位",
+     "85×56 mm，板底高 7 mm"
+    ],
+    [
+     "安装螺柱",
+     "4× Ø6×5 mm，M2.5 孔 Ø2.5，孔距 58×49 mm，底部沉头 Ø5"
+    ],
+    [
+     "前侧开孔",
+     "USB-C 10×4.5、micro-HDMI 2× 8×4.5"
+    ],
+    [
+     "端面开孔",
+     "RJ45 17×14、USB 2× 15×16（开口至上沿）"
+    ],
+    [
+     "顶盖",
+     "96×67×8 mm，风道槽 9×(50×2.4)，风扇格栅 Ø30"
+    ]
+   ],
+   "src": "src/rpi5-vented-case.forma",
+   "iso_png": "previews/rpi5-vented-case.png",
+   "files": {
+    "glb": {
+     "path": "models/rpi5-vented-case.glb",
+     "bytes": 124244
+    },
+    "step": {
+     "path": "models/rpi5-vented-case.step",
+     "bytes": 2334837
+    },
+    "stl": {
+     "path": "models/rpi5-vented-case.stl",
+     "bytes": 201884
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/rpi5-vented-case.stl",
+    "size_mm": [
+     96.0,
+     67.0,
+     38.0
+    ],
+    "tris": 4036,
+    "verts": 1916,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 41276.1,
+    "surface_area_mm2": 46395.4,
+    "wall_min_mm": 0.61,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 4036
+    }
+   }
+  },
+  {
+   "id": "esp32-sensor-box",
+   "name": "ESP32-S3 物联网传感器盒",
+   "category": "物联网",
+   "description": "72×52×30mm 盒体（壁厚 2mm）：两长边各 5 道 35° 斜百叶通风槽，端面 USB-C 开孔，内部 4 颗 M2 定位柱（46×23mm），两端带长圆孔壁挂耳；顶盖 6×4 格栅透气孔 + 传感器视窗（爆炸图位置展示）。",
+   "params": [
+    [
+     "外形（盒体）",
+     "72×52×30 mm，竖边 R5"
+    ],
+    [
+     "壁厚",
+     "2.0 mm"
+    ],
+    [
+     "百叶槽",
+     "2×5 道，34×1.8 mm，倾角 35°"
+    ],
+    [
+     "USB-C 开孔",
+     "9.5×3.6 mm 长圆，中心高 8 mm"
+    ],
+    [
+     "定位柱",
+     "4× Ø5×5 mm，M2 自攻孔 Ø1.8，孔距 46×23 mm"
+    ],
+    [
+     "壁挂耳",
+     "2× 12×22×3 mm，长圆孔 8×4.4 mm"
+    ],
+    [
+     "顶盖",
+     "72×52×6 mm，24 个 Ø2.4 透气孔 + 12×8 视窗"
+    ]
+   ],
+   "src": "src/esp32-sensor-box.forma",
+   "iso_png": "previews/esp32-sensor-box.png",
+   "files": {
+    "glb": {
+     "path": "models/esp32-sensor-box.glb",
+     "bytes": 104276
+    },
+    "step": {
+     "path": "models/esp32-sensor-box.step",
+     "bytes": 678042
+    },
+    "stl": {
+     "path": "models/esp32-sensor-box.stl",
+     "bytes": 171084
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/esp32-sensor-box.stl",
+    "size_mm": [
+     94.0,
+     52.0,
+     44.0
+    ],
+    "tris": 3420,
+    "verts": 1638,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 31541.4,
+    "surface_area_mm2": 34454.6,
+    "wall_min_mm": 1.17,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 3412
+    }
+   }
+  },
+  {
+   "id": "dual-18650-holder",
+   "name": "双节 18650 电池仓壳体",
+   "category": "电源",
+   "description": "48×80×14mm 电池仓：两条 Ø19 圆弧电芯槽（长 70mm，适配 18650 Ø18.5×65），中心 2.4mm 隔筋，两端各 2 条电极端片插槽 12×0.9mm，端面导线出口，底部 2 个 M3 沉头安装孔。",
+   "params": [
+    [
+     "外形",
+     "48×80×14 mm（隔筋顶 18.6 mm）"
+    ],
+    [
+     "电芯槽",
+     "2× Ø19×70 mm，中心距 21 mm，槽底厚 2.5 mm"
+    ],
+    [
+     "中心隔筋",
+     "2.4×64×4.8 mm"
+    ],
+    [
+     "电极片槽",
+     "4× 12×0.9 mm，深 11 mm"
+    ],
+    [
+     "导线出口",
+     "2× 3×3 mm 端面槽"
+    ],
+    [
+     "安装孔",
+     "2× M3 Ø3.4，沉头 Ø6.4，孔距 Y 50 mm"
+    ]
+   ],
+   "src": "src/dual-18650-holder.forma",
+   "iso_png": "previews/dual-18650-holder.png",
+   "files": {
+    "glb": {
+     "path": "models/dual-18650-holder.glb",
+     "bytes": 51284
+    },
+    "step": {
+     "path": "models/dual-18650-holder.step",
+     "bytes": 411236
+    },
+    "stl": {
+     "path": "models/dual-18650-holder.stl",
+     "bytes": 74184
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/dual-18650-holder.stl",
+    "size_mm": [
+     48.0,
+     80.0,
+     18.6
+    ],
+    "tris": 1482,
+    "verts": 739,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 28200.7,
+    "surface_area_mm2": 15655.1,
+    "wall_min_mm": 0.19,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1454
+    }
+   }
+  },
+  {
+   "id": "oled-mini-meter-case",
+   "name": "0.96 寸 OLED 桌面倾斜仪表壳",
+   "category": "显示",
+   "description": "44×44×34mm 楔形桌面仪表壳：前面板后仰 30°，25×14mm OLED 视窗，面板背后 4 颗 M2 安装柱（23×23.5mm），壁厚 2mm 底部开放便于装配，背面 10×5mm 线缆出口与 4 个脚垫位。",
+   "params": [
+    [
+     "外形",
+     "44(宽)×44(深)×34(高) mm"
+    ],
+    [
+     "前面板",
+     "后仰 30°，斜面长 32 mm"
+    ],
+    [
+     "壁厚",
+     "2.0 mm，底部开放"
+    ],
+    [
+     "OLED 视窗",
+     "25×14 mm（适配 0.96 寸 128×64 显示区 21.7×10.9）"
+    ],
+    [
+     "安装柱",
+     "4× Ø4×6 mm，M2 自攻孔 Ø1.6，孔距 23×23.5 mm"
+    ],
+    [
+     "线缆出口",
+     "背面 10×5 mm 长圆"
+    ]
+   ],
+   "src": "src/oled-mini-meter-case.forma",
+   "iso_png": "previews/oled-mini-meter-case.png",
+   "files": {
+    "glb": {
+     "path": "models/oled-mini-meter-case.glb",
+     "bytes": 25712
+    },
+    "step": {
+     "path": "models/oled-mini-meter-case.step",
+     "bytes": 38659
+    },
+    "stl": {
+     "path": "models/oled-mini-meter-case.stl",
+     "bytes": 40284
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/oled-mini-meter-case.stl",
+    "size_mm": [
+     44.0,
+     44.0,
+     34.0
+    ],
+    "tris": 804,
+    "verts": 400,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 12217.3,
+    "surface_area_mm2": 12899.9,
+    "wall_min_mm": 1.19,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 804
+    }
+   }
+  },
+  {
+   "id": "din-rail-enclosure",
+   "name": "DIN 35mm 导轨控制器卡扣外壳",
+   "category": "工业控制",
+   "description": "2 模数（36mm）标准 DIN 阶梯外壳 36×90×58mm：背面 35mm 导轨卡槽（上固定钩 + 下弹性舌片卡扣与起子释放孔），上下各 2 个接线窗与 2 个螺丝刀孔，前面板 6 道散热格栅与标签凹槽，两侧散热槽，内腔壁厚 2mm。",
+   "params": [
+    [
+     "外形",
+     "36×90×58 mm（2 模数，前凸 45 mm 宽）"
+    ],
+    [
+     "导轨卡槽",
+     "35.4 mm 槽宽，导轨片间隙 1.2 mm，钩高 4 mm"
+    ],
+    [
+     "弹性卡扣",
+     "14 mm 宽舌片（2 条 1.2 mm 分离槽，长 24 mm）+ 6×3 mm 释放孔"
+    ],
+    [
+     "接线窗",
+     "上下各 2× 12×9 mm"
+    ],
+    [
+     "螺丝刀孔",
+     "上下各 2× Ø5"
+    ],
+    [
+     "散热",
+     "前格栅 6×(24×1.8)，侧槽 2×4"
+    ],
+    [
+     "壁厚",
+     "2.0 mm"
+    ]
+   ],
+   "src": "src/din-rail-enclosure.forma",
+   "iso_png": "previews/din-rail-enclosure.png",
+   "files": {
+    "glb": {
+     "path": "models/din-rail-enclosure.glb",
+     "bytes": 35060
+    },
+    "step": {
+     "path": "models/din-rail-enclosure.step",
+     "bytes": 154477
+    },
+    "stl": {
+     "path": "models/din-rail-enclosure.stl",
+     "bytes": 51084
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/din-rail-enclosure.stl",
+    "size_mm": [
+     36.0,
+     90.0,
+     62.0
+    ],
+    "tris": 1020,
+    "verts": 464,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 37833.2,
+    "surface_area_mm2": 35012.4,
+    "wall_min_mm": 1.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1020
+    }
+   }
+  },
+  {
+   "id": "usbc-dock-chassis",
+   "name": "USB-C 桌面扩展坞铝合金外壳",
+   "category": "桌面外设",
+   "description": "一体圆角挤压型材腔体 120×50×16mm（壁厚 2mm，R6 圆角）带内部 PCB 导槽与两侧散热鳍槽；前面板 2×USB-C、2×USB-A、SD/microSD 卡槽，后面板 HDMI、RJ45、PD USB-C，端板带插入凸台与 M2 螺孔（爆炸图位置展示）。",
+   "params": [
+    [
+     "型材外形",
+     "120×50×16 mm，R6 圆角，壁厚 2.0 mm"
+    ],
+    [
+     "PCB 导槽",
+     "两侧导轨 2×(2.8×1.2 mm)，槽宽 1.7 mm"
+    ],
+    [
+     "散热鳍",
+     "两侧各 4 道 1.2×0.8 mm 槽 / 顶部 10 道 1.2×0.6 mm 浅槽"
+    ],
+    [
+     "前面板",
+     "USB-C 2× 9×3.4、USB-A 2× 13×5.6、SD 24×2.4、microSD 12×1.4"
+    ],
+    [
+     "后面板",
+     "HDMI 15×6、RJ45 16×13.5→限高 11、USB-C PD 9×3.4"
+    ],
+    [
+     "端板",
+     "50×16×2.5 mm + 2 mm 插入凸台，2× M2 Ø2.2"
+    ]
+   ],
+   "src": "src/usbc-dock-chassis.forma",
+   "iso_png": "previews/usbc-dock-chassis.png",
+   "files": {
+    "glb": {
+     "path": "models/usbc-dock-chassis.glb",
+     "bytes": 48424
+    },
+    "step": {
+     "path": "models/usbc-dock-chassis.step",
+     "bytes": 374022
+    },
+    "stl": {
+     "path": "models/usbc-dock-chassis.stl",
+     "bytes": 67684
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/usbc-dock-chassis.stl",
+    "size_mm": [
+     144.0,
+     50.0,
+     16.0
+    ],
+    "tris": 1352,
+    "verts": 674,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 3,
+    "watertight": true,
+    "volume_mm3": 31872.4,
+    "surface_area_mm2": 36182.7,
+    "wall_min_mm": 0.19,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1352
+    }
+   }
+  },
+  {
+   "id": "ssd-25inch-enclosure",
+   "name": "2.5 寸 SSD 散热硬盘盒",
+   "category": "存储",
+   "description": "108×76×21mm 一体抽拉式硬盘盒：内腔 102×71×8mm 适配 100×69.85×7mm 盘体，顶部 12 道 1.6mm 散热鳍片（高 8mm），两侧各 2 个 M3 固定孔（孔距 76.6mm，带沉孔），接口端端盖含 USB-C 与 LED 孔（爆炸图位置展示），底部 4 个脚垫凹位。",
+   "params": [
+    [
+     "外形",
+     "108×76×13 mm 盒体 + 8 mm 鳍片"
+    ],
+    [
+     "内腔",
+     "102×71×8 mm（适配 100×69.85×7 盘体）"
+    ],
+    [
+     "散热鳍",
+     "12× 100×1.6×8 mm，间距 5.8 mm"
+    ],
+    [
+     "M3 固定孔",
+     "两侧各 2× Ø3.4，孔距 76.6 mm，中心高 5.5 mm，外沉孔 Ø6"
+    ],
+    [
+     "接口端盖",
+     "76×13×3 mm + 插入凸台，USB-C 9×3.4 + LED Ø2"
+    ],
+    [
+     "脚垫凹位",
+     "4× Ø8×1 mm"
+    ]
+   ],
+   "src": "src/ssd-25inch-enclosure.forma",
+   "iso_png": "previews/ssd-25inch-enclosure.png",
+   "files": {
+    "glb": {
+     "path": "models/ssd-25inch-enclosure.glb",
+     "bytes": 55308
+    },
+    "step": {
+     "path": "models/ssd-25inch-enclosure.step",
+     "bytes": 145485
+    },
+    "stl": {
+     "path": "models/ssd-25inch-enclosure.stl",
+     "bytes": 83784
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/ssd-25inch-enclosure.stl",
+    "size_mm": [
+     119.5,
+     76.0,
+     21.0
+    ],
+    "tris": 1674,
+    "verts": 829,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 2,
+    "watertight": true,
+    "volume_mm3": 66887.6,
+    "surface_area_mm2": 60142.3,
+    "wall_min_mm": 0.5,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1674
+    }
+   }
+  },
+  {
+   "id": "breadboard-power-tray",
+   "name": "面包板 + 电源模块实验底座",
+   "category": "原型开发",
+   "description": "250×100×8mm 实验底座：830 孔面包板沉槽 165.5×55.5×5mm，右侧 Arduino Uno 尺寸开发板 4 颗 M3 螺柱（真实孔位），左上 MB102 电源模块限位框，3 条 4mm 走线槽与边缘出线口，底部 4 个 Ø12 橡胶脚垫凹位与减重槽。",
+   "params": [
+    [
+     "外形",
+     "250×100×8 mm，R6 圆角"
+    ],
+    [
+     "面包板沉槽",
+     "165.5×55.5×5 mm（830 孔标准板 165×55）"
+    ],
+    [
+     "开发板螺柱",
+     "4× Ø6×6 mm，M3 孔 Ø2.8；Uno 孔位 (14,2.5)/(15.3,50.7)/(66.1,7.6)/(66.1,35.5)"
+    ],
+    [
+     "电源模块位",
+     "53×35 mm 限位框，高 3 mm"
+    ],
+    [
+     "走线槽",
+     "3× 4×3 mm + 2 个边缘出线口"
+    ],
+    [
+     "脚垫凹位",
+     "4× Ø12×1.5 mm（底面）"
+    ]
+   ],
+   "src": "src/breadboard-power-tray.forma",
+   "iso_png": "previews/breadboard-power-tray.png",
+   "files": {
+    "glb": {
+     "path": "models/breadboard-power-tray.glb",
+     "bytes": 60876
+    },
+    "step": {
+     "path": "models/breadboard-power-tray.step",
+     "bytes": 162704
+    },
+    "stl": {
+     "path": "models/breadboard-power-tray.stl",
+     "bytes": 96084
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/breadboard-power-tray.stl",
+    "size_mm": [
+     250.0,
+     100.0,
+     14.0
+    ],
+    "tris": 1920,
+    "verts": 942,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 143171.9,
+    "surface_area_mm2": 62989.3,
+    "wall_min_mm": 1.0,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 1920
+    }
+   }
+  },
+  {
+   "id": "fan-40mm-shroud",
+   "name": "40×40 散热风扇导流罩",
+   "category": "散热",
+   "description": "40×40×3mm 安装法兰（标准 32×32mm 孔距 4× M3 Ø3.4，角部 Ø6.4 螺丝刀让位孔），方形渐变圆形导流风道（入口 Ø37 → 出口 Ø24，高 25mm），出口 Ø28 套环带十字 + 环形防护筋。",
+   "params": [
+    [
+     "法兰",
+     "40×40×3 mm，R3"
+    ],
+    [
+     "安装孔",
+     "4× M3 Ø3.4，孔距 32×32 mm，螺丝刀让位 Ø6.4"
+    ],
+    [
+     "导流风道",
+     "方 40 → 圆 Ø28 外形，内径 Ø37 → Ø24，高 25 mm"
+    ],
+    [
+     "出口套环",
+     "Ø28/Ø24×4 mm"
+    ],
+    [
+     "防护筋",
+     "十字 2× 1.2 mm + 环形 Ø14"
+    ]
+   ],
+   "src": "src/fan-40mm-shroud.forma",
+   "iso_png": "previews/fan-40mm-shroud.png",
+   "files": {
+    "glb": {
+     "path": "models/fan-40mm-shroud.glb",
+     "bytes": 70956
+    },
+    "step": {
+     "path": "models/fan-40mm-shroud.step",
+     "bytes": 1811771
+    },
+    "stl": {
+     "path": "models/fan-40mm-shroud.stl",
+     "bytes": 123284
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/fan-40mm-shroud.stl",
+    "size_mm": [
+     40.0,
+     40.0,
+     29.1
+    ],
+    "tris": 2464,
+    "verts": 1210,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 8131.2,
+    "surface_area_mm2": 8104.0,
+    "wall_min_mm": 0.28,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 2430
+    }
+   }
+  },
+  {
+   "id": "terminal-block-cover",
+   "name": "模块化接线端子排护罩",
+   "category": "工业控制",
+   "description": "8 路 7.5mm 节距端子排护罩 66×26×18mm（顶板 2mm、侧壁 2mm）：两长边各 8 个导线入口拱槽（宽 5mm），顶部 8 个 Ø4.4 螺丝刀操作孔与标签凹槽，两端带 M3 沉孔固定耳。",
+   "params": [
+    [
+     "外形",
+     "66×26×18 mm（含耳 86 mm）"
+    ],
+    [
+     "壁厚",
+     "顶 2.0 / 侧 2.0 mm"
+    ],
+    [
+     "路数/节距",
+     "8 路 / 7.5 mm"
+    ],
+    [
+     "导线拱槽",
+     "2×8 个，宽 5 mm，拱顶高 7.5 mm"
+    ],
+    [
+     "螺丝刀孔",
+     "8× Ø4.4"
+    ],
+    [
+     "固定耳",
+     "2× 12×26×3 mm，M3 Ø3.4 + 沉孔 Ø6.4"
+    ],
+    [
+     "标签槽",
+     "50×6×0.6 mm"
+    ]
+   ],
+   "src": "src/terminal-block-cover.forma",
+   "iso_png": "previews/terminal-block-cover.png",
+   "files": {
+    "glb": {
+     "path": "models/terminal-block-cover.glb",
+     "bytes": 74476
+    },
+    "step": {
+     "path": "models/terminal-block-cover.step",
+     "bytes": 163342
+    },
+    "stl": {
+     "path": "models/terminal-block-cover.stl",
+     "bytes": 121084
+    }
+   },
+   "inspect": {
+    "source": "forma inspect --json --unit mm models/terminal-block-cover.stl",
+    "size_mm": [
+     89.8,
+     26.0,
+     18.0
+    ],
+    "tris": 2420,
+    "verts": 1192,
+    "open_edges": 0,
+    "non_manifold_edges": 0,
+    "non_manifold_verts": 0,
+    "components": 1,
+    "watertight": true,
+    "volume_mm3": 9051.9,
+    "surface_area_mm2": 10007.3,
+    "wall_min_mm": 1.4,
+    "glb": {
+     "open_edges": 0,
+     "non_manifold_edges": 0,
+     "watertight": true,
+     "tris": 2414
+    }
+   }
+  }
+ ]
+}
