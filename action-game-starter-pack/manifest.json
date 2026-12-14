@@ -1,0 +1,969 @@
+{
+ "name": "action-game-starter-pack",
+ "title_zh": "动作游戏入门 3D 资产包",
+ "title_en": "Action Game Starter 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 10:17 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、自动蒙皮与动画；未使用 forma",
+ "license_note": "全部模型、材质、动画为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "count": 17,
+ "triangles_total": 2198,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "floor-tile-2m",
+   "name_zh": "地砖 2×2 m",
+   "name_en": "Floor Tile 2x2 m",
+   "category": "模块化场景",
+   "description": "2×2 m、厚 0.1 m 的地砖；顶面与地面齐平（厚度向下），原点在顶面中心，按 2 m 网格拼接",
+   "dimensions": {
+    "x": 2.0,
+    "y": 0.1,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    2000.0,
+    100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 60,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在顶面中心",
+   "nodes": [
+    "floor-tile-2m"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/floor-tile-2m/floor-tile-2m.glb",
+    "fbx": "models/floor-tile-2m/floor-tile-2m.fbx",
+    "obj": "models/floor-tile-2m/floor-tile-2m.obj",
+    "mtl": "models/floor-tile-2m/floor-tile-2m.mtl",
+    "png": "models/floor-tile-2m/floor-tile-2m.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.0,
+     0.1,
+     2.0
+    ]
+   }
+  },
+  {
+   "slug": "wall-segment-2m",
+   "name_zh": "墙段 2 m",
+   "name_en": "Wall Segment 2 m",
+   "category": "模块化场景",
+   "description": "宽 2 m、高 3 m、厚 0.25 m 的石墙，带踢脚和压顶；两端平齐，可沿 X 轴首尾拼接",
+   "dimensions": {
+    "x": 2.0,
+    "y": 3.0,
+    "z": 0.31,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    310.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 60,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "wall-segment-2m"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/wall-segment-2m/wall-segment-2m.glb",
+    "fbx": "models/wall-segment-2m/wall-segment-2m.fbx",
+    "obj": "models/wall-segment-2m/wall-segment-2m.obj",
+    "mtl": "models/wall-segment-2m/wall-segment-2m.mtl",
+    "png": "models/wall-segment-2m/wall-segment-2m.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.0,
+     3.0,
+     0.31
+    ]
+   }
+  },
+  {
+   "slug": "wall-corner",
+   "name_zh": "墙角",
+   "name_en": "Wall Corner",
+   "category": "模块化场景",
+   "description": "L 形外墙角，两边从角心各伸出 1 m，高 3 m、厚 0.25 m，与墙段端头对齐",
+   "dimensions": {
+    "x": 1.06,
+    "y": 3.0,
+    "z": 1.06,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1060.0,
+    1060.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 72,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面；角心在 (-1, -1)（Blender XY）",
+   "nodes": [
+    "wall-corner"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/wall-corner/wall-corner.glb",
+    "fbx": "models/wall-corner/wall-corner.fbx",
+    "obj": "models/wall-corner/wall-corner.obj",
+    "mtl": "models/wall-corner/wall-corner.mtl",
+    "png": "models/wall-corner/wall-corner.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.06,
+     3.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "slug": "platform-2m",
+   "name_zh": "平台 2×2 m",
+   "name_en": "Platform 2x2 m",
+   "category": "模块化场景",
+   "description": "2×2 m、高 1 m 的可站立平台，可跳上去",
+   "dimensions": {
+    "x": 2.02,
+    "y": 1.0,
+    "z": 2.02,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2020.0,
+    2020.0,
+    1000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 36,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "platform-2m"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/platform-2m/platform-2m.glb",
+    "fbx": "models/platform-2m/platform-2m.fbx",
+    "obj": "models/platform-2m/platform-2m.obj",
+    "mtl": "models/platform-2m/platform-2m.mtl",
+    "png": "models/platform-2m/platform-2m.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.02,
+     1.0,
+     2.02
+    ]
+   }
+  },
+  {
+   "slug": "stairs-1m",
+   "name_zh": "台阶（升高 1 m）",
+   "name_en": "Stairs 1 m rise",
+   "category": "模块化场景",
+   "description": "宽 2 m，4 级台阶，每级高 0.25 m、深 0.3 m，总升高 1 m，正好接到 1 m 平台",
+   "dimensions": {
+    "x": 2.0,
+    "y": 1.0,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    1200.0,
+    1000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 48,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心；沿 glTF +Z 方向升高",
+   "nodes": [
+    "stairs-1m"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stairs-1m/stairs-1m.glb",
+    "fbx": "models/stairs-1m/stairs-1m.fbx",
+    "obj": "models/stairs-1m/stairs-1m.obj",
+    "mtl": "models/stairs-1m/stairs-1m.mtl",
+    "png": "models/stairs-1m/stairs-1m.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.0,
+     1.0,
+     1.2
+    ]
+   }
+  },
+  {
+   "slug": "ramp-2m",
+   "name_zh": "斜坡",
+   "name_en": "Ramp",
+   "category": "模块化场景",
+   "description": "宽 2 m、长 2 m、升高 1 m 的斜坡，可走上 1 m 平台",
+   "dimensions": {
+    "x": 2.0,
+    "y": 1.0,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    2000.0,
+    1000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 8,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 1,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心；沿 glTF +Z 方向升高",
+   "nodes": [
+    "ramp-2m"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ramp-2m/ramp-2m.glb",
+    "fbx": "models/ramp-2m/ramp-2m.fbx",
+    "obj": "models/ramp-2m/ramp-2m.obj",
+    "mtl": "models/ramp-2m/ramp-2m.mtl",
+    "png": "models/ramp-2m/ramp-2m.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.0,
+     1.0,
+     2.0
+    ]
+   }
+  },
+  {
+   "slug": "door-frame",
+   "name_zh": "门框",
+   "name_en": "Door Frame",
+   "category": "模块化场景",
+   "description": "外框宽 2 m、高 3 m，门洞宽 1.2 m、高 2.4 m，可嵌进 2 m 墙段",
+   "dimensions": {
+    "x": 2.06,
+    "y": 3.0,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2060.0,
+    360.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 72,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "door-frame"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/door-frame/door-frame.glb",
+    "fbx": "models/door-frame/door-frame.fbx",
+    "obj": "models/door-frame/door-frame.obj",
+    "mtl": "models/door-frame/door-frame.mtl",
+    "png": "models/door-frame/door-frame.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.06,
+     3.0,
+     0.36
+    ]
+   }
+  },
+  {
+   "slug": "pillar",
+   "name_zh": "柱子",
+   "name_en": "Pillar",
+   "category": "模块化场景",
+   "description": "高 3 m 石柱，柱础和柱头 0.6×0.6 m，柱身为八棱柱",
+   "dimensions": {
+    "x": 0.6,
+    "y": 3.0,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    600.0,
+    600.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 52,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "pillar"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/pillar/pillar.glb",
+    "fbx": "models/pillar/pillar.fbx",
+    "obj": "models/pillar/pillar.obj",
+    "mtl": "models/pillar/pillar.mtl",
+    "png": "models/pillar/pillar.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.6,
+     3.0,
+     0.6
+    ]
+   }
+  },
+  {
+   "slug": "breakable-crate",
+   "name_zh": "可破坏木箱",
+   "name_en": "Breakable Crate",
+   "category": "模块化场景",
+   "description": "0.8 m 见方的木箱，带边框和斜撑；建议配碰撞体，打碎后换成碎块或掉落道具",
+   "dimensions": {
+    "x": 0.82,
+    "y": 0.8,
+    "z": 0.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    820.0,
+    820.0,
+    800.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 204,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "breakable-crate"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/breakable-crate/breakable-crate.glb",
+    "fbx": "models/breakable-crate/breakable-crate.fbx",
+    "obj": "models/breakable-crate/breakable-crate.obj",
+    "mtl": "models/breakable-crate/breakable-crate.mtl",
+    "png": "models/breakable-crate/breakable-crate.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.82,
+     0.8,
+     0.82
+    ]
+   }
+  },
+  {
+   "slug": "sword",
+   "name_zh": "剑",
+   "name_en": "Sword",
+   "category": "武器",
+   "description": "约 1.26 m 长的单手剑，剑身朝上（glTF +Y）；Grip 在握柄中心，BladeTip 在剑尖，可用来做刀光拖尾",
+   "dimensions": {
+    "x": 0.3,
+    "y": 1.255,
+    "z": 0.07,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    300.0,
+    70.0,
+    1255.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 102,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在握柄中心",
+   "nodes": [
+    "sword",
+    "BladeTip",
+    "Grip"
+   ],
+   "node_notes": {
+    "Grip": "武器挂点（握柄中心）",
+    "BladeTip": "剑尖，用于刀光/拖尾特效"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/sword/sword.glb",
+    "fbx": "models/sword/sword.fbx",
+    "obj": "models/sword/sword.obj",
+    "mtl": "models/sword/sword.mtl",
+    "png": "models/sword/sword.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.3,
+     1.255,
+     0.07
+    ]
+   }
+  },
+  {
+   "slug": "battle-axe",
+   "name_zh": "战斧",
+   "name_en": "Battle Axe",
+   "category": "武器",
+   "description": "约 1.12 m 长的双刃战斧，斧柄朝上；Grip 在握柄处",
+   "dimensions": {
+    "x": 0.54,
+    "y": 1.12,
+    "z": 0.08,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    540.0,
+    80.0,
+    1120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 188,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在斧柄底端附近",
+   "nodes": [
+    "battle-axe",
+    "Grip"
+   ],
+   "node_notes": {
+    "Grip": "武器挂点（握柄处）"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/battle-axe/battle-axe.glb",
+    "fbx": "models/battle-axe/battle-axe.fbx",
+    "obj": "models/battle-axe/battle-axe.obj",
+    "mtl": "models/battle-axe/battle-axe.mtl",
+    "png": "models/battle-axe/battle-axe.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.54,
+     1.12,
+     0.08
+    ]
+   }
+  },
+  {
+   "slug": "bow",
+   "name_zh": "弓",
+   "name_en": "Bow",
+   "category": "武器",
+   "description": "约 1.31 m 高的木弓带弓弦；Grip 在握把处，StringNock 在弓弦中点，可用来生成箭",
+   "dimensions": {
+    "x": 0.032,
+    "y": 1.311,
+    "z": 0.184,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    32.0,
+    184.0,
+    1311.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 120,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在弓的中心高度",
+   "nodes": [
+    "bow",
+    "Grip",
+    "StringNock"
+   ],
+   "node_notes": {
+    "Grip": "武器挂点（握把）",
+    "StringNock": "弓弦中点，用于生成箭"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/bow/bow.glb",
+    "fbx": "models/bow/bow.fbx",
+    "obj": "models/bow/bow.obj",
+    "mtl": "models/bow/bow.mtl",
+    "png": "models/bow/bow.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.032,
+     1.3114,
+     0.184
+    ]
+   }
+  },
+  {
+   "slug": "health-potion",
+   "name_zh": "血瓶",
+   "name_en": "Health Potion",
+   "category": "道具",
+   "description": "高约 0.22 m 的红色药水瓶，玻璃瓶身加软木塞；拾取后回复生命",
+   "dimensions": {
+    "x": 0.143,
+    "y": 0.217,
+    "z": 0.15,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    142.7,
+    150.0,
+    217.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 272,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "health-potion"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/health-potion/health-potion.glb",
+    "fbx": "models/health-potion/health-potion.fbx",
+    "obj": "models/health-potion/health-potion.obj",
+    "mtl": "models/health-potion/health-potion.mtl",
+    "png": "models/health-potion/health-potion.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.1427,
+     0.2175,
+     0.15
+    ]
+   }
+  },
+  {
+   "slug": "treasure-chest",
+   "name_zh": "宝箱",
+   "name_en": "Treasure Chest",
+   "category": "道具",
+   "description": "约 0.8×0.54×0.71 m 宝箱；盖子是单独节点 Lid，原点在后侧铰链处，绕 X 轴旋转约 -100° 即可开盖",
+   "dimensions": {
+    "x": 0.82,
+    "y": 0.712,
+    "z": 0.535,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    820.0,
+    535.0,
+    712.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 204,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心；Lid 原点在铰链",
+   "nodes": [
+    "treasure-chest",
+    "Lid",
+    "Lock"
+   ],
+   "node_notes": {
+    "Lid": "盖子（单独网格节点，原点在后侧铰链）",
+    "Lock": "锁扣（单独网格节点）"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/treasure-chest/treasure-chest.glb",
+    "fbx": "models/treasure-chest/treasure-chest.fbx",
+    "obj": "models/treasure-chest/treasure-chest.obj",
+    "mtl": "models/treasure-chest/treasure-chest.mtl",
+    "png": "models/treasure-chest/treasure-chest.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.82,
+     0.7123,
+     0.535
+    ]
+   }
+  },
+  {
+   "slug": "key",
+   "name_zh": "钥匙",
+   "name_en": "Key",
+   "category": "道具",
+   "description": "长约 0.17 m 的金色钥匙，平放；用来开门或开宝箱",
+   "dimensions": {
+    "x": 0.074,
+    "y": 0.012,
+    "z": 0.174,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    74.0,
+    173.6,
+    12.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 156,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 1,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在钥匙圈中心",
+   "nodes": [
+    "key"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/key/key.glb",
+    "fbx": "models/key/key.fbx",
+    "obj": "models/key/key.obj",
+    "mtl": "models/key/key.mtl",
+    "png": "models/key/key.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.074,
+     0.012,
+     0.1736
+    ]
+   }
+  },
+  {
+   "slug": "coin",
+   "name_zh": "金币",
+   "name_en": "Coin",
+   "category": "道具",
+   "description": "直径 0.12 m、厚约 0.02 m 的金币，竖直站立，方便旋转展示",
+   "dimensions": {
+    "x": 0.12,
+    "y": 0.12,
+    "z": 0.022,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    120.0,
+    22.0,
+    120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 132,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底部",
+   "nodes": [
+    "coin"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/coin/coin.glb",
+    "fbx": "models/coin/coin.fbx",
+    "obj": "models/coin/coin.obj",
+    "mtl": "models/coin/coin.mtl",
+    "png": "models/coin/coin.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.12,
+     0.12,
+     0.022
+    ]
+   }
+  },
+  {
+   "slug": "hero-character",
+   "name_zh": "主角（带骨骼）",
+   "name_en": "Hero Character (rigged)",
+   "category": "角色",
+   "description": "约 1.8 m 高的低面数人形角色，T 姿势，23 根 Mixamo 风格骨骼，带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+   "dimensions": {
+    "x": 1.65,
+    "y": 1.785,
+    "z": 0.287,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1650.0,
+    287.5,
+    1785.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 412,
+   "triangle_budget": 5000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在两脚之间的地面",
+   "nodes": [
+    "HeroRig",
+    "Hero",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "HeroRig": "骨架根节点",
+    "Hero": "蒙皮网格",
+    "Hips": "根骨骼"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/hero-character/hero-character.glb",
+    "fbx": "models/hero-character/hero-character.fbx",
+    "obj": "models/hero-character/hero-character.obj",
+    "mtl": "models/hero-character/hero-character.mtl",
+    "png": "models/hero-character/hero-character.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.65,
+     1.785,
+     0.2875
+    ]
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 1.785,
+    "weights": {
+     "vertices": 816,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 4,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Wave",
+     "duration_s": 2.4,
+     "channels": 69
+    }
+   ]
+  }
+ ]
+}

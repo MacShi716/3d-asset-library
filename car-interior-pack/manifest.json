@@ -1,0 +1,891 @@
+{
+ "name": "car-interior-pack",
+ "title_zh": "汽车车内配件 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "cable-clips-6",
+   "name_zh": "车内理线夹 6 只",
+   "name_en": "Car Cable Clips (6)",
+   "category": "理线",
+   "default_material": "clip_black",
+   "highlights": "每只底座 20x3（背面贴 3M 双面胶），上方 C 形卡环内 Ø5.5、壁厚 2，顶部开口卡入充电线，宽 12",
+   "dimensions_mm": {
+    "x": 150.0,
+    "y": 11.31,
+    "z": 12.0
+   },
+   "volume_mm3": 7049.9,
+   "surface_area_mm2": 6937.6,
+   "triangles": 2472,
+   "vertices": 1248,
+   "components": 6,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 6
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 6
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 35798,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印，轮廓平放在热床；100% 填充以保持卡口弹性；6 只并排",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 587.5,
+    "filament_est_g_petg_100pct": 9.0
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/cable-clips-6/cable-clips-6.glb",
+    "step": "models/cable-clips-6/cable-clips-6.step",
+    "stl": "models/cable-clips-6/cable-clips-6.stl",
+    "png": "models/cable-clips-6/cable-clips-6.png"
+   },
+   "file_bytes": {
+    "glb": 75264,
+    "step": 734623,
+    "stl": 123684,
+    "png": 46962
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cable-clips-6.forma",
+   "pass": true,
+   "dimensions_note": "6 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "car-trash-bin",
+   "name_zh": "车载垃圾桶（桶身 + 盖）",
+   "name_en": "Car Trash Bin",
+   "category": "清洁收纳",
+   "default_material": "bin_black",
+   "highlights": "桶 150x100x180，壁厚 3、底厚 3，圆角；背面 2 个 30x8 绑带孔可挂在座椅背后；盖外 157x107x14，顶厚 2.4，中央 90x40 投放口",
+   "dimensions_mm": {
+    "x": 318.5,
+    "y": 107.0,
+    "z": 180.0
+   },
+   "volume_mm3": 336425.5,
+   "surface_area_mm2": 233753.1,
+   "triangles": 372,
+   "vertices": 184,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.4,
+    "design_min_wall_mm": 1.6,
+    "samples": 39487,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件并排：桶开口朝上；盖顶面朝下（盖口朝上）；绑带孔上沿为 30 mm 短桥接；3 圈壁、15% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 180.0,
+    "bed_contact_area_mm2": 27683.7,
+    "filament_est_g_petg_100pct": 427.3
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/car-trash-bin/car-trash-bin.glb",
+    "step": "models/car-trash-bin/car-trash-bin.step",
+    "stl": "models/car-trash-bin/car-trash-bin.stl",
+    "png": "models/car-trash-bin/car-trash-bin.png"
+   },
+   "file_bytes": {
+    "glb": 12420,
+    "step": 63117,
+    "stl": 18684,
+    "png": 75933
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/car-trash-bin.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "console-organizer-tray",
+   "name_zh": "中控扶手箱分格托盘",
+   "name_en": "Console Organizer Tray",
+   "category": "中控收纳",
+   "default_material": "tray_grey",
+   "highlights": "150x100x40，壁厚 2.5、底厚 2.5，1 道纵隔板 + 1 道横隔板分成 3 格（零钱 / 卡片 / 钥匙）",
+   "dimensions_mm": {
+    "x": 150.0,
+    "y": 100.0,
+    "z": 40.0
+   },
+   "volume_mm3": 101367.2,
+   "surface_area_mm2": 81968.8,
+   "triangles": 66,
+   "vertices": 35,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、15% 填充；尺寸按自己车的扶手箱核对后缩放",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 15000.0,
+    "filament_est_g_petg_100pct": 128.7
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/console-organizer-tray/console-organizer-tray.glb",
+    "step": "models/console-organizer-tray/console-organizer-tray.step",
+    "stl": "models/console-organizer-tray/console-organizer-tray.stl",
+    "png": "models/console-organizer-tray/console-organizer-tray.png"
+   },
+   "file_bytes": {
+    "glb": 3544,
+    "step": 21051,
+    "stl": 3384,
+    "png": 59803
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/console-organizer-tray.forma",
+   "pass": true
+  },
+  {
+   "id": "cup-holder-coin-holder",
+   "name_zh": "杯架硬币收纳筒",
+   "name_en": "Cup Holder Coin Holder",
+   "category": "杯架",
+   "default_material": "coin_black",
+   "highlights": "Ø76x50，插进车内杯架，4 个深 45 的硬币孔（Ø27.5 / Ø25 / Ø22.5 / Ø19），底厚 5",
+   "dimensions_mm": {
+    "x": 76.0,
+    "y": 76.0,
+    "z": 50.0
+   },
+   "volume_mm3": 147391.0,
+   "surface_area_mm2": 34289.7,
+   "triangles": 1534,
+   "vertices": 769,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.69,
+    "design_min_wall_mm": 1.6,
+    "samples": 19819,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印；3 圈壁、20% 填充；杯架偏小时按比例缩放",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 4534.6,
+    "filament_est_g_petg_100pct": 187.2
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/cup-holder-coin-holder/cup-holder-coin-holder.glb",
+    "step": "models/cup-holder-coin-holder/cup-holder-coin-holder.step",
+    "stl": "models/cup-holder-coin-holder/cup-holder-coin-holder.stl",
+    "png": "models/cup-holder-coin-holder/cup-holder-coin-holder.png"
+   },
+   "file_bytes": {
+    "glb": 46900,
+    "step": 9620,
+    "stl": 76784,
+    "png": 56725
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cup-holder-coin-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "cup-holder-expander",
+   "name_zh": "杯架扩展器",
+   "name_en": "Cup Holder Expander",
+   "category": "杯架",
+   "default_material": "cup_black",
+   "highlights": "下部 Ø70 插座（高 60）插进 Ø72~76 杯架，经 45° 锥面过渡到上部 Ø106 杯托（内 Ø100、壁 3、底厚 3），侧面 26 宽把手缺口",
+   "dimensions_mm": {
+    "x": 106.0,
+    "y": 106.0,
+    "z": 140.0
+   },
+   "volume_mm3": 421942.1,
+   "surface_area_mm2": 69989.5,
+   "triangles": 1548,
+   "vertices": 776,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 32952,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "插座朝下直立打印，45° 锥面无需支撑；4 圈壁、20% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 3846.9,
+    "filament_est_g_petg_100pct": 535.9
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/cup-holder-expander/cup-holder-expander.glb",
+    "step": "models/cup-holder-expander/cup-holder-expander.step",
+    "stl": "models/cup-holder-expander/cup-holder-expander.stl",
+    "png": "models/cup-holder-expander/cup-holder-expander.png"
+   },
+   "file_bytes": {
+    "glb": 47512,
+    "step": 10939,
+    "stl": 77484,
+    "png": 56493
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cup-holder-expander.forma",
+   "pass": true
+  },
+  {
+   "id": "cup-holder-phone-stand",
+   "name_zh": "杯架手机座",
+   "name_en": "Cup Holder Phone Stand",
+   "category": "杯架",
+   "default_material": "stand_black",
+   "highlights": "下部 Ø70x50 插座插进杯架，上部 60x24x40 座体开 12 宽、25 深竖槽，手机竖插（带壳 ≤11 mm）",
+   "dimensions_mm": {
+    "x": 70.0,
+    "y": 70.0,
+    "z": 90.0
+   },
+   "volume_mm3": 231945.3,
+   "surface_area_mm2": 27808.3,
+   "triangles": 540,
+   "vertices": 272,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印；4 圈壁、30% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 3846.9,
+    "filament_est_g_petg_100pct": 294.6
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/cup-holder-phone-stand/cup-holder-phone-stand.glb",
+    "step": "models/cup-holder-phone-stand/cup-holder-phone-stand.step",
+    "stl": "models/cup-holder-phone-stand/cup-holder-phone-stand.stl",
+    "png": "models/cup-holder-phone-stand/cup-holder-phone-stand.png"
+   },
+   "file_bytes": {
+    "glb": 17460,
+    "step": 13110,
+    "stl": 27084,
+    "png": 49656
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cup-holder-phone-stand.forma",
+   "pass": true
+  },
+  {
+   "id": "headrest-hook",
+   "name_zh": "头枕挂钩",
+   "name_en": "Headrest Hook",
+   "category": "挂钩",
+   "default_material": "hook_black",
+   "highlights": "夹座 30x30x24，Ø13 通孔开 11 mm 卡口，卡在头枕立柱（Ø12~14）上；挂钩杆厚 10、钩口深 14、钩尖上翘 22，可挂购物袋/包",
+   "dimensions_mm": {
+    "x": 45.0,
+    "y": 90.0,
+    "z": 24.0
+   },
+   "volume_mm3": 26171.1,
+   "surface_area_mm2": 9569.2,
+   "triangles": 204,
+   "vertices": 104,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 34326,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印，轮廓平放，卡口朝上，无需支撑；4 圈壁、50% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 1812.0,
+    "filament_est_g_petg_100pct": 33.2
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/headrest-hook/headrest-hook.glb",
+    "step": "models/headrest-hook/headrest-hook.step",
+    "stl": "models/headrest-hook/headrest-hook.stl",
+    "png": "models/headrest-hook/headrest-hook.png"
+   },
+   "file_bytes": {
+    "glb": 7704,
+    "step": 23819,
+    "stl": 10284,
+    "png": 70807
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/headrest-hook.forma",
+   "pass": true
+  },
+  {
+   "id": "parking-phone-sign",
+   "name_zh": "挪车电话牌",
+   "name_en": "Parking Phone Sign",
+   "category": "标识",
+   "default_material": "sign_white",
+   "highlights": "底座 140x40x6，两片 2.4 厚立板夹出 1.2 mm 插卡缝，前板 124x42 显示窗上方开口，两端封边；插入 128x45 号码卡",
+   "dimensions_mm": {
+    "x": 140.0,
+    "y": 40.0,
+    "z": 56.0
+   },
+   "volume_mm3": 55420.8,
+   "surface_area_mm2": 30665.6,
+   "triangles": 96,
+   "vertices": 50,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.4,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；显示窗上方开口，无桥接；3 圈壁、20% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 5600.0,
+    "filament_est_g_petg_100pct": 70.4
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/parking-phone-sign/parking-phone-sign.glb",
+    "step": "models/parking-phone-sign/parking-phone-sign.step",
+    "stl": "models/parking-phone-sign/parking-phone-sign.stl",
+    "png": "models/parking-phone-sign/parking-phone-sign.png"
+   },
+   "file_bytes": {
+    "glb": 4204,
+    "step": 20787,
+    "stl": 4884,
+    "png": 54950
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/parking-phone-sign.forma",
+   "pass": true
+  },
+  {
+   "id": "seat-gap-organizer",
+   "name_zh": "座椅缝隙收纳盒",
+   "name_en": "Seat Gap Organizer",
+   "category": "缝隙收纳",
+   "default_material": "gap_grey",
+   "highlights": "220x45x110，插在座椅与中控台之间，壁厚 2.5、底厚 3，中间隔板分成两格",
+   "dimensions_mm": {
+    "x": 220.0,
+    "y": 45.0,
+    "z": 110.0
+   },
+   "volume_mm3": 179200.0,
+   "surface_area_mm2": 140470.0,
+   "triangles": 44,
+   "vertices": 24,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、15% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9900.0,
+    "filament_est_g_petg_100pct": 227.6
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/seat-gap-organizer/seat-gap-organizer.glb",
+    "step": "models/seat-gap-organizer/seat-gap-organizer.step",
+    "stl": "models/seat-gap-organizer/seat-gap-organizer.stl",
+    "png": "models/seat-gap-organizer/seat-gap-organizer.png"
+   },
+   "file_bytes": {
+    "glb": 2760,
+    "step": 16629,
+    "stl": 2284,
+    "png": 51534
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/seat-gap-organizer.forma",
+   "pass": true
+  },
+  {
+   "id": "sun-visor-clip",
+   "name_zh": "遮阳板卡夹",
+   "name_en": "Sun Visor Clip",
+   "category": "遮阳板",
+   "default_material": "visor_grey",
+   "highlights": "U 形夹口 22 mm 夹在遮阳板上，两腿厚 3、长 60，外侧下端 9 mm 深钩槽可挂墨镜或夹停车卡，宽 25",
+   "dimensions_mm": {
+    "x": 40.0,
+    "y": 60.0,
+    "z": 25.0
+   },
+   "volume_mm3": 12450.0,
+   "surface_area_mm2": 9446.0,
+   "triangles": 44,
+   "vertices": 24,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印，轮廓平放；4 圈壁、40% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 498.0,
+    "filament_est_g_petg_100pct": 15.8
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/sun-visor-clip/sun-visor-clip.glb",
+    "step": "models/sun-visor-clip/sun-visor-clip.step",
+    "stl": "models/sun-visor-clip/sun-visor-clip.stl",
+    "png": "models/sun-visor-clip/sun-visor-clip.png"
+   },
+   "file_bytes": {
+    "glb": 2752,
+    "step": 15904,
+    "stl": 2284,
+    "png": 51093
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/sun-visor-clip.forma",
+   "pass": true
+  },
+  {
+   "id": "umbrella-sleeve",
+   "name_zh": "雨伞收纳筒",
+   "name_en": "Umbrella Sleeve",
+   "category": "雨具",
+   "default_material": "umbrella_navy",
+   "highlights": "Ø64x220，壁厚 3、底厚 3，封底接住滴水；上部 2 个 24x6 绑带孔，可绑在座椅背",
+   "dimensions_mm": {
+    "x": 64.0,
+    "y": 64.0,
+    "z": 220.0
+   },
+   "volume_mm3": 133423.1,
+   "surface_area_mm2": 89970.3,
+   "triangles": 996,
+   "vertices": 496,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39948,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "开口朝上直立打印；绑带孔上沿为短桥接；3 圈壁、15% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 148.0,
+    "bed_contact_area_mm2": 3214.7,
+    "filament_est_g_petg_100pct": 169.4
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/umbrella-sleeve/umbrella-sleeve.glb",
+    "step": "models/umbrella-sleeve/umbrella-sleeve.step",
+    "stl": "models/umbrella-sleeve/umbrella-sleeve.stl",
+    "png": "models/umbrella-sleeve/umbrella-sleeve.png"
+   },
+   "file_bytes": {
+    "glb": 30952,
+    "step": 15678,
+    "stl": 49884,
+    "png": 33300
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/umbrella-sleeve.forma",
+   "pass": true
+  },
+  {
+   "id": "vent-phone-mount",
+   "name_zh": "出风口手机支架（夹 + 托盘）",
+   "name_en": "Vent Phone Mount",
+   "category": "手机支架",
+   "default_material": "vent_black",
+   "highlights": "出风口夹 30x37x20，两根 3 mm 夹片间隙 2 mm 卡住叶片，中心 Ø5.5 孔；托盘 80x110x18，背板 4，挡边高 14，底部 28 宽过线口，两件用 M5 螺栓连接",
+   "dimensions_mm": {
+    "x": 175.0,
+    "y": 110.0,
+    "z": 20.0
+   },
+   "volume_mm3": 60233.5,
+   "surface_area_mm2": 31755.6,
+   "triangles": 398,
+   "vertices": 199,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.75,
+    "design_min_wall_mm": 1.6,
+    "samples": 39063,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件均平放打印；4 圈壁、40% 填充；夹片 100% 填充",
+    "recommended_material": "ASA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9262.8,
+    "filament_est_g_petg_100pct": 76.5
+   },
+   "safety": "车内高温用 ASA/PETG，不用 PLA；不得遮挡视线或影响安全气囊，详见 README",
+   "files": {
+    "glb": "models/vent-phone-mount/vent-phone-mount.glb",
+    "step": "models/vent-phone-mount/vent-phone-mount.step",
+    "stl": "models/vent-phone-mount/vent-phone-mount.stl",
+    "png": "models/vent-phone-mount/vent-phone-mount.png"
+   },
+   "file_bytes": {
+    "glb": 13488,
+    "step": 33578,
+    "stl": 19984,
+    "png": 54642
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/vent-phone-mount.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  }
+ ]
+}

@@ -1,17 +1,578 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T00:45:31.303Z",
+  "generatedAt": "2026-12-14T01:18:15.751Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 25,
-  "modelCount": 270,
+  "packCount": 27,
+  "modelCount": 299,
   "formatTotals": {
-    "glb": 270,
-    "stl": 246,
-    "step": 216,
+    "glb": 299,
+    "stl": 258,
+    "step": 228,
     "3mf": 30
   },
   "packs": [
+    {
+      "id": "action-game-starter-pack",
+      "name": "动作游戏入门 3D 资产包",
+      "nameEn": "Action Game Starter 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-14 10:17 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 17,
+      "watertightCount": 0,
+      "triangleTotal": 2198,
+      "formatsAvailable": [
+        "glb"
+      ],
+      "models": [
+        {
+          "id": "action-game-starter-pack/floor-tile-2m",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "floor-tile-2m",
+          "name": "地砖 2×2 m",
+          "nameEn": "Floor Tile 2x2 m",
+          "description": "2×2 m、厚 0.1 m 的地砖；顶面与地面齐平（厚度向下），原点在顶面中心，按 2 m 网格拼接",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2000,
+            "y": 2000,
+            "z": 100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 60,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 5504
+          }
+        },
+        {
+          "id": "action-game-starter-pack/wall-segment-2m",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "wall-segment-2m",
+          "name": "墙段 2 m",
+          "nameEn": "Wall Segment 2 m",
+          "description": "宽 2 m、高 3 m、厚 0.25 m 的石墙，带踢脚和压顶；两端平齐，可沿 X 轴首尾拼接",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2000,
+            "y": 310,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 60,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 5496
+          }
+        },
+        {
+          "id": "action-game-starter-pack/wall-corner",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "wall-corner",
+          "name": "墙角",
+          "nameEn": "Wall Corner",
+          "description": "L 形外墙角，两边从角心各伸出 1 m，高 3 m、厚 0.25 m，与墙段端头对齐",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1060,
+            "y": 1060,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 72,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/wall-corner/wall-corner.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/wall-corner/wall-corner.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 5864
+          }
+        },
+        {
+          "id": "action-game-starter-pack/platform-2m",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "platform-2m",
+          "name": "平台 2×2 m",
+          "nameEn": "Platform 2x2 m",
+          "description": "2×2 m、高 1 m 的可站立平台，可跳上去",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2020,
+            "y": 2020,
+            "z": 1000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 36,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/platform-2m/platform-2m.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/platform-2m/platform-2m.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 4016
+          }
+        },
+        {
+          "id": "action-game-starter-pack/stairs-1m",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "stairs-1m",
+          "name": "台阶（升高 1 m）",
+          "nameEn": "Stairs 1 m rise",
+          "description": "宽 2 m，4 级台阶，每级高 0.25 m、深 0.3 m，总升高 1 m，正好接到 1 m 平台",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2000,
+            "y": 1200,
+            "z": 1000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 48,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/stairs-1m/stairs-1m.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/stairs-1m/stairs-1m.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 4052
+          }
+        },
+        {
+          "id": "action-game-starter-pack/ramp-2m",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "ramp-2m",
+          "name": "斜坡",
+          "nameEn": "Ramp",
+          "description": "宽 2 m、长 2 m、升高 1 m 的斜坡，可走上 1 m 平台",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2000,
+            "y": 2000,
+            "z": 1000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/ramp-2m/ramp-2m.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/ramp-2m/ramp-2m.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 1456
+          }
+        },
+        {
+          "id": "action-game-starter-pack/door-frame",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "door-frame",
+          "name": "门框",
+          "nameEn": "Door Frame",
+          "description": "外框宽 2 m、高 3 m，门洞宽 1.2 m、高 2.4 m，可嵌进 2 m 墙段",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2060,
+            "y": 360,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 72,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/door-frame/door-frame.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/door-frame/door-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 5336
+          }
+        },
+        {
+          "id": "action-game-starter-pack/pillar",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "pillar",
+          "name": "柱子",
+          "nameEn": "Pillar",
+          "description": "高 3 m 石柱，柱础和柱头 0.6×0.6 m，柱身为八棱柱",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 600,
+            "y": 600,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 52,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/pillar/pillar.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/pillar/pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 5228
+          }
+        },
+        {
+          "id": "action-game-starter-pack/breakable-crate",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "breakable-crate",
+          "name": "可破坏木箱",
+          "nameEn": "Breakable Crate",
+          "description": "0.8 m 见方的木箱，带边框和斜撑；建议配碰撞体，打碎后换成碎块或掉落道具",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 820,
+            "y": 820,
+            "z": 800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 204,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/breakable-crate/breakable-crate.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/breakable-crate/breakable-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 12856
+          }
+        },
+        {
+          "id": "action-game-starter-pack/sword",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "sword",
+          "name": "剑",
+          "nameEn": "Sword",
+          "description": "约 1.26 m 长的单手剑，剑身朝上（glTF +Y）；Grip 在握柄中心，BladeTip 在剑尖，可用来做刀光拖尾",
+          "category": "武器",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 300,
+            "y": 70,
+            "z": 1255,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 102,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/sword/sword.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/sword/sword.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 8536
+          }
+        },
+        {
+          "id": "action-game-starter-pack/battle-axe",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "battle-axe",
+          "name": "战斧",
+          "nameEn": "Battle Axe",
+          "description": "约 1.12 m 长的双刃战斧，斧柄朝上；Grip 在握柄处",
+          "category": "武器",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 540,
+            "y": 80,
+            "z": 1120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/battle-axe/battle-axe.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/battle-axe/battle-axe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 12448
+          }
+        },
+        {
+          "id": "action-game-starter-pack/bow",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "bow",
+          "name": "弓",
+          "nameEn": "Bow",
+          "description": "约 1.31 m 高的木弓带弓弦；Grip 在握把处，StringNock 在弓弦中点，可用来生成箭",
+          "category": "武器",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 32,
+            "y": 184,
+            "z": 1311.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/bow/bow.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/bow/bow.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 9256
+          }
+        },
+        {
+          "id": "action-game-starter-pack/health-potion",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "health-potion",
+          "name": "血瓶",
+          "nameEn": "Health Potion",
+          "description": "高约 0.22 m 的红色药水瓶，玻璃瓶身加软木塞；拾取后回复生命",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 142.7,
+            "y": 150,
+            "z": 217.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/health-potion/health-potion.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/health-potion/health-potion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 17628
+          }
+        },
+        {
+          "id": "action-game-starter-pack/treasure-chest",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "treasure-chest",
+          "name": "宝箱",
+          "nameEn": "Treasure Chest",
+          "description": "约 0.8×0.54×0.71 m 宝箱；盖子是单独节点 Lid，原点在后侧铰链处，绕 X 轴旋转约 -100° 即可开盖",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 820,
+            "y": 535,
+            "z": 712.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 204,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/treasure-chest/treasure-chest.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/treasure-chest/treasure-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 14416
+          }
+        },
+        {
+          "id": "action-game-starter-pack/key",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "key",
+          "name": "钥匙",
+          "nameEn": "Key",
+          "description": "长约 0.17 m 的金色钥匙，平放；用来开门或开宝箱",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 74,
+            "y": 173.6,
+            "z": 12,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 156,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/key/key.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/key/key.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 9492
+          }
+        },
+        {
+          "id": "action-game-starter-pack/coin",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "coin",
+          "name": "金币",
+          "nameEn": "Coin",
+          "description": "直径 0.12 m、厚约 0.02 m 的金币，竖直站立，方便旋转展示",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 120,
+            "y": 22,
+            "z": 120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 132,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/coin/coin.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/coin/coin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 7784
+          }
+        },
+        {
+          "id": "action-game-starter-pack/hero-character",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "hero-character",
+          "name": "主角（带骨骼）",
+          "nameEn": "Hero Character (rigged)",
+          "description": "约 1.8 m 高的低面数人形角色，T 姿势，23 根 Mixamo 风格骨骼，带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1650,
+            "y": 287.5,
+            "z": 1785,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 412,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/hero-character/hero-character.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/hero-character/hero-character.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null
+          },
+          "formatCount": 1,
+          "bytes": {
+            "glb": 83508
+          }
+        }
+      ]
+    },
     {
       "id": "aerospace-vehicle-pack",
       "name": "航空航天与载具机械部件 3D 库",
@@ -2314,6 +2875,433 @@
             "glb": 190176,
             "stl": 334884,
             "step": 5000099
+          }
+        }
+      ]
+    },
+    {
+      "id": "car-interior-pack",
+      "name": "汽车车内配件 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 8314,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "car-interior-pack/cable-clips-6",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "cable-clips-6",
+          "name": "车内理线夹 6 只",
+          "nameEn": "Car Cable Clips (6)",
+          "description": "每只底座 20x3（背面贴 3M 双面胶），上方 C 形卡环内 Ø5.5、壁厚 2，顶部开口卡入充电线，宽 12",
+          "category": "理线",
+          "material": "clip_black",
+          "dimensions": {
+            "x": 150,
+            "y": 11.31,
+            "z": 12,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2472,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/cable-clips-6/cable-clips-6.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/cable-clips-6/cable-clips-6.glb",
+            "stl": "../car-interior-pack/models/cable-clips-6/cable-clips-6.stl",
+            "step": "../car-interior-pack/models/cable-clips-6/cable-clips-6.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 75264,
+            "stl": 123684,
+            "step": 734623
+          }
+        },
+        {
+          "id": "car-interior-pack/car-trash-bin",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "car-trash-bin",
+          "name": "车载垃圾桶（桶身 + 盖）",
+          "nameEn": "Car Trash Bin",
+          "description": "桶 150x100x180，壁厚 3、底厚 3，圆角；背面 2 个 30x8 绑带孔可挂在座椅背后；盖外 157x107x14，顶厚 2.4，中央 90x40 投放口",
+          "category": "清洁收纳",
+          "material": "bin_black",
+          "dimensions": {
+            "x": 318.5,
+            "y": 107,
+            "z": 180,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 372,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/car-trash-bin/car-trash-bin.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/car-trash-bin/car-trash-bin.glb",
+            "stl": "../car-interior-pack/models/car-trash-bin/car-trash-bin.stl",
+            "step": "../car-interior-pack/models/car-trash-bin/car-trash-bin.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 12420,
+            "stl": 18684,
+            "step": 63117
+          }
+        },
+        {
+          "id": "car-interior-pack/console-organizer-tray",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "console-organizer-tray",
+          "name": "中控扶手箱分格托盘",
+          "nameEn": "Console Organizer Tray",
+          "description": "150x100x40，壁厚 2.5、底厚 2.5，1 道纵隔板 + 1 道横隔板分成 3 格（零钱 / 卡片 / 钥匙）",
+          "category": "中控收纳",
+          "material": "tray_grey",
+          "dimensions": {
+            "x": 150,
+            "y": 100,
+            "z": 40,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 66,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.glb",
+            "stl": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.stl",
+            "step": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 3544,
+            "stl": 3384,
+            "step": 21051
+          }
+        },
+        {
+          "id": "car-interior-pack/cup-holder-coin-holder",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "cup-holder-coin-holder",
+          "name": "杯架硬币收纳筒",
+          "nameEn": "Cup Holder Coin Holder",
+          "description": "Ø76x50，插进车内杯架，4 个深 45 的硬币孔（Ø27.5 / Ø25 / Ø22.5 / Ø19），底厚 5",
+          "category": "杯架",
+          "material": "coin_black",
+          "dimensions": {
+            "x": 76,
+            "y": 76,
+            "z": 50,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1534,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.glb",
+            "stl": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.stl",
+            "step": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 46900,
+            "stl": 76784,
+            "step": 9620
+          }
+        },
+        {
+          "id": "car-interior-pack/cup-holder-expander",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "cup-holder-expander",
+          "name": "杯架扩展器",
+          "nameEn": "Cup Holder Expander",
+          "description": "下部 Ø70 插座（高 60）插进 Ø72~76 杯架，经 45° 锥面过渡到上部 Ø106 杯托（内 Ø100、壁 3、底厚 3），侧面 26 宽把手缺口",
+          "category": "杯架",
+          "material": "cup_black",
+          "dimensions": {
+            "x": 106,
+            "y": 106,
+            "z": 140,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1548,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.glb",
+            "stl": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.stl",
+            "step": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 47512,
+            "stl": 77484,
+            "step": 10939
+          }
+        },
+        {
+          "id": "car-interior-pack/cup-holder-phone-stand",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "cup-holder-phone-stand",
+          "name": "杯架手机座",
+          "nameEn": "Cup Holder Phone Stand",
+          "description": "下部 Ø70x50 插座插进杯架，上部 60x24x40 座体开 12 宽、25 深竖槽，手机竖插（带壳 ≤11 mm）",
+          "category": "杯架",
+          "material": "stand_black",
+          "dimensions": {
+            "x": 70,
+            "y": 70,
+            "z": 90,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 540,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.glb",
+            "stl": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.stl",
+            "step": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 17460,
+            "stl": 27084,
+            "step": 13110
+          }
+        },
+        {
+          "id": "car-interior-pack/headrest-hook",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "headrest-hook",
+          "name": "头枕挂钩",
+          "nameEn": "Headrest Hook",
+          "description": "夹座 30x30x24，Ø13 通孔开 11 mm 卡口，卡在头枕立柱（Ø12~14）上；挂钩杆厚 10、钩口深 14、钩尖上翘 22，可挂购物袋/包",
+          "category": "挂钩",
+          "material": "hook_black",
+          "dimensions": {
+            "x": 45,
+            "y": 90,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 204,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/headrest-hook/headrest-hook.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/headrest-hook/headrest-hook.glb",
+            "stl": "../car-interior-pack/models/headrest-hook/headrest-hook.stl",
+            "step": "../car-interior-pack/models/headrest-hook/headrest-hook.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 7704,
+            "stl": 10284,
+            "step": 23819
+          }
+        },
+        {
+          "id": "car-interior-pack/parking-phone-sign",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "parking-phone-sign",
+          "name": "挪车电话牌",
+          "nameEn": "Parking Phone Sign",
+          "description": "底座 140x40x6，两片 2.4 厚立板夹出 1.2 mm 插卡缝，前板 124x42 显示窗上方开口，两端封边；插入 128x45 号码卡",
+          "category": "标识",
+          "material": "sign_white",
+          "dimensions": {
+            "x": 140,
+            "y": 40,
+            "z": 56,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 96,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.glb",
+            "stl": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.stl",
+            "step": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 4204,
+            "stl": 4884,
+            "step": 20787
+          }
+        },
+        {
+          "id": "car-interior-pack/seat-gap-organizer",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "seat-gap-organizer",
+          "name": "座椅缝隙收纳盒",
+          "nameEn": "Seat Gap Organizer",
+          "description": "220x45x110，插在座椅与中控台之间，壁厚 2.5、底厚 3，中间隔板分成两格",
+          "category": "缝隙收纳",
+          "material": "gap_grey",
+          "dimensions": {
+            "x": 220,
+            "y": 45,
+            "z": 110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 44,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.glb",
+            "stl": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.stl",
+            "step": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2760,
+            "stl": 2284,
+            "step": 16629
+          }
+        },
+        {
+          "id": "car-interior-pack/sun-visor-clip",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "sun-visor-clip",
+          "name": "遮阳板卡夹",
+          "nameEn": "Sun Visor Clip",
+          "description": "U 形夹口 22 mm 夹在遮阳板上，两腿厚 3、长 60，外侧下端 9 mm 深钩槽可挂墨镜或夹停车卡，宽 25",
+          "category": "遮阳板",
+          "material": "visor_grey",
+          "dimensions": {
+            "x": 40,
+            "y": 60,
+            "z": 25,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 44,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.glb",
+            "stl": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.stl",
+            "step": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2752,
+            "stl": 2284,
+            "step": 15904
+          }
+        },
+        {
+          "id": "car-interior-pack/umbrella-sleeve",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "umbrella-sleeve",
+          "name": "雨伞收纳筒",
+          "nameEn": "Umbrella Sleeve",
+          "description": "Ø64x220，壁厚 3、底厚 3，封底接住滴水；上部 2 个 24x6 绑带孔，可绑在座椅背",
+          "category": "雨具",
+          "material": "umbrella_navy",
+          "dimensions": {
+            "x": 64,
+            "y": 64,
+            "z": 220,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 996,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.glb",
+            "stl": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.stl",
+            "step": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 30952,
+            "stl": 49884,
+            "step": 15678
+          }
+        },
+        {
+          "id": "car-interior-pack/vent-phone-mount",
+          "packId": "car-interior-pack",
+          "packName": "汽车车内配件 3D 打印库",
+          "slug": "vent-phone-mount",
+          "name": "出风口手机支架（夹 + 托盘）",
+          "nameEn": "Vent Phone Mount",
+          "description": "出风口夹 30x37x20，两根 3 mm 夹片间隙 2 mm 卡住叶片，中心 Ø5.5 孔；托盘 80x110x18，背板 4，挡边高 14，底部 28 宽过线口，两件用 M5 螺栓连接",
+          "category": "手机支架",
+          "material": "vent_black",
+          "dimensions": {
+            "x": 175,
+            "y": 110,
+            "z": 20,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 398,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.png",
+          "formats": {
+            "glb": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.glb",
+            "stl": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.stl",
+            "step": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 13488,
+            "stl": 19984,
+            "step": 33578
           }
         }
       ]
