@@ -72,3 +72,38 @@ button:disabled { filter: grayscale(0.7); cursor: wait; }
 
 /* 胜利/失败面板放到下方，露出主角和胜利动作 */
 #endScreen { align-items: flex-end; padding-bottom: 4vh; background: rgba(8, 10, 18, 0.28); }
+
+/* ---- 敌人包接入：伤害数字类型、波次横幅、触屏按钮 ---- */
+.dmg.block { color: #9cc8ff; font-size: 17px; }
+.dmg.kill { color: #ffffff; font-size: 24px; letter-spacing: 2px; }
+.dmg.alert { color: #ffcf3a; font-size: 30px; font-weight: 900; }
+.dmg.enemy { font-size: 22px; }
+.wave-banner { position: absolute; left: 50%; top: 30%; transform: translate(-50%, -50%) scale(0.85); opacity: 0; pointer-events: none; text-align: center;
+  padding: 14px 34px; border-radius: 14px; background: rgba(10, 12, 20, 0.8); border: 1px solid rgba(255,255,255,0.2);
+  transition: opacity 0.25s, transform 0.25s cubic-bezier(.2,1.6,.4,1); }
+.wave-banner.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.wave-banner .t { font-size: 30px; font-weight: 800; letter-spacing: 2px; }
+.wave-banner .s { font-size: 15px; opacity: 0.85; margin-top: 4px; }
+.wave-banner.bad { border-color: #ff6b6b; box-shadow: 0 0 30px rgba(255, 80, 80, 0.25); }
+.wave-banner.good { border-color: #7be07b; box-shadow: 0 0 30px rgba(120, 230, 120, 0.25); }
+.wave-banner.boss { border-color: #e04fd0; box-shadow: 0 0 40px rgba(224, 79, 208, 0.45); }
+.wave-banner.boss .t { color: #ff9af0; }
+#endScreen.lost .card h1 { color: #ff8a8a; }
+
+#touchUI { position: absolute; inset: 0; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.joy { position: absolute; left: max(18px, env(safe-area-inset-left)); bottom: max(22px, env(safe-area-inset-bottom)); width: 132px; height: 132px; border-radius: 50%;
+  background: rgba(255,255,255,0.08); border: 2px solid rgba(255,255,255,0.25); pointer-events: auto; touch-action: none; transition: background 0.15s; }
+.joy.on { background: rgba(120,170,255,0.18); border-color: rgba(150,190,255,0.6); }
+.knob { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%;
+  background: rgba(230,236,255,0.75); box-shadow: 0 4px 12px rgba(0,0,0,0.4); }
+.tbtns { position: absolute; right: max(16px, env(safe-area-inset-right)); bottom: max(20px, env(safe-area-inset-bottom)); width: 190px; height: 170px; pointer-events: none; }
+.tbtn { position: absolute; pointer-events: auto; touch-action: none; width: 62px; height: 62px; padding: 0; border-radius: 50%;
+  background: rgba(30, 40, 64, 0.72); border: 2px solid rgba(255,255,255,0.3); font-size: 24px; line-height: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.tbtn span { font-size: 11px; margin-top: 2px; opacity: 0.9; }
+.tbtn.on { background: rgba(90, 140, 255, 0.85); transform: scale(0.92); }
+.tbtn.lit { border-color: #ffd75a; box-shadow: 0 0 12px rgba(255, 215, 90, 0.6); }
+.tbtn.big { width: 86px; height: 86px; right: 0; bottom: 0; font-size: 32px; background: rgba(160, 50, 50, 0.75); }
+#btnJump { right: 96px; bottom: 4px; }
+#btnRun { right: 22px; bottom: 98px; }
+#btnUse { right: 100px; bottom: 82px; width: 52px; height: 52px; font-size: 20px; }
+@media (pointer: coarse) { .help { display: none; } }

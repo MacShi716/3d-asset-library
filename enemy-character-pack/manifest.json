@@ -1,0 +1,601 @@
+{
+ "name": "enemy-character-pack",
+ "title_zh": "动作游戏敌人角色包",
+ "title_en": "Action Game Enemy Character Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 16:32 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、自动蒙皮与关键帧动画；未使用 forma",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/action-game/index.html（动作小关卡：波次刷怪，最后出 Boss）",
+ "count": 4,
+ "triangles_total": 2296,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "grunt-soldier",
+   "name_zh": "兽人小兵（近战）",
+   "name_en": "Orc Grunt Soldier (melee)",
+   "category": "敌人·近战",
+   "description": "约 1.6 m 高的兽人近战小兵：铁盔带小角、獠牙、破布裙和胸前铁片，右手握砍刀。23 根 Mixamo 风格骨骼（与主角同名同轴向），T 姿势绑定；动画 Idle（持刀警戒）、Walk（行走）、Attack（举刀过肩下劈，约 0.37 s 命中）、Hit（受击后仰）、Death（向后倒地）",
+   "dimensions": {
+    "x": 1.478,
+    "y": 1.624,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（T 姿势，含武器）"
+   },
+   "dimensions_mm": [
+    1478.4,
+    700.2,
+    1624.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 548,
+   "triangle_budget": 8000,
+   "within_budget": true,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "GruntRig",
+    "Grunt",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "Hips": "根骨骼",
+    "RightHand": "武器已刚性绑定在右手骨骼上"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/grunt-soldier/grunt-soldier.glb",
+    "fbx": "models/grunt-soldier/grunt-soldier.fbx",
+    "obj": "models/grunt-soldier/grunt-soldier.obj",
+    "mtl": "models/grunt-soldier/grunt-soldier.mtl",
+    "png": "models/grunt-soldier/grunt-soldier.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 1.624,
+    "weights": {
+     "vertices": 1092,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 2,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀），与主角 hero-character 相同的轴向约定"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.833,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 0.733,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.533,
+     "channels": 69
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "blender_reimport_animations": true,
+    "trimesh_extents_m": [
+     1.4784,
+     1.6243,
+     0.7002
+    ]
+   }
+  },
+  {
+   "slug": "shield-knight",
+   "name_zh": "持盾重甲兵",
+   "name_en": "Shield Knight (heavy armor)",
+   "category": "敌人·重甲",
+   "description": "约 1.9 m 高的重甲兵：桶盔观察缝里透出红眼、红缨、大护肩，左前臂挂蓝底金十字塔盾，右手握钉锤。23 根骨骼；动画 Idle（举盾警戒）、Walk（沉重行走）、Attack（先举盾前顶，再横扫钉锤，约 0.65 s 命中）、Hit、Death（向前扑倒）",
+   "dimensions": {
+    "x": 1.811,
+    "y": 1.916,
+    "z": 0.914,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（T 姿势，含武器）"
+   },
+   "dimensions_mm": [
+    1811.2,
+    913.5,
+    1916.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 608,
+   "triangle_budget": 8000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "KnightRig",
+    "Knight",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "Hips": "根骨骼",
+    "RightHand": "武器已刚性绑定在右手骨骼上"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/shield-knight/shield-knight.glb",
+    "fbx": "models/shield-knight/shield-knight.fbx",
+    "obj": "models/shield-knight/shield-knight.obj",
+    "mtl": "models/shield-knight/shield-knight.mtl",
+    "png": "models/shield-knight/shield-knight.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 1.916,
+    "weights": {
+     "vertices": 1212,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 2,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀），与主角 hero-character 相同的轴向约定"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Walk",
+     "duration_s": 1.2,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 1.133,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.667,
+     "channels": 69
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "blender_reimport_animations": true,
+    "trimesh_extents_m": [
+     1.8113,
+     1.9162,
+     0.9135
+    ]
+   }
+  },
+  {
+   "slug": "dark-mage",
+   "name_zh": "暗影法师（远程）",
+   "name_en": "Dark Mage (ranged caster)",
+   "category": "敌人·远程",
+   "description": "约 1.95 m 高（含兜帽尖）的远程法师：紫色长袍金边、尖兜帽里两点青色发光眼，右手法杖顶端是发光紫水晶（自发光材质）。23 根骨骼；动画 Idle、Walk、Attack（举杖蓄力、左手前推释放法球，约 0.5 s 释放）、Hit、Death（向后倒地）",
+   "dimensions": {
+    "x": 1.689,
+    "y": 1.95,
+    "z": 1.685,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（T 姿势，含武器）"
+   },
+   "dimensions_mm": [
+    1689.3,
+    1685.0,
+    1950.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 542,
+   "triangle_budget": 8000,
+   "within_budget": true,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "MageRig",
+    "Mage",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "Hips": "根骨骼",
+    "RightHand": "武器已刚性绑定在右手骨骼上"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/dark-mage/dark-mage.glb",
+    "fbx": "models/dark-mage/dark-mage.fbx",
+    "obj": "models/dark-mage/dark-mage.obj",
+    "mtl": "models/dark-mage/dark-mage.mtl",
+    "png": "models/dark-mage/dark-mage.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 1.95,
+    "weights": {
+     "vertices": 1072,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 4,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀），与主角 hero-character 相同的轴向约定"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Walk",
+     "duration_s": 1.2,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 1.033,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.533,
+     "channels": 69
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "blender_reimport_animations": true,
+    "trimesh_extents_m": [
+     1.6893,
+     1.95,
+     1.685
+    ]
+   }
+  },
+  {
+   "slug": "boss-shadow-warlord",
+   "name_zh": "Boss 暗影领主",
+   "name_en": "Boss Shadow Warlord",
+   "category": "敌人·Boss",
+   "description": "约 2.95 m 高的 Boss：黑金重甲、角盔、红色发光眼和胸口核心、红披风（刚性跟随上身），右手巨剑带发光血槽。23 根骨骼；动画 Idle、Walk、Attack（重劈，约 0.6 s 命中）、Hit、Death（跪倒扑地），外加特殊技能 Skill（蓄力下蹲 → 跃起举剑 → 约 1.1 s 砸地冲击波 → 收势，2.0 s）",
+   "dimensions": {
+    "x": 2.604,
+    "y": 2.948,
+    "z": 2.255,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（T 姿势，含武器）"
+   },
+   "dimensions_mm": [
+    2604.0,
+    2255.2,
+    2947.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 598,
+   "triangle_budget": 8000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "WarlordRig",
+    "Warlord",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "Hips": "根骨骼",
+    "RightHand": "武器已刚性绑定在右手骨骼上"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/boss-shadow-warlord/boss-shadow-warlord.glb",
+    "fbx": "models/boss-shadow-warlord/boss-shadow-warlord.fbx",
+    "obj": "models/boss-shadow-warlord/boss-shadow-warlord.obj",
+    "mtl": "models/boss-shadow-warlord/boss-shadow-warlord.mtl",
+    "png": "models/boss-shadow-warlord/boss-shadow-warlord.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 2.948,
+    "weights": {
+     "vertices": 1192,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 2,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀），与主角 hero-character 相同的轴向约定"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Walk",
+     "duration_s": 1.367,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 1.333,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.633,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 2.033,
+     "channels": 69
+    },
+    {
+     "name": "Skill",
+     "duration_s": 2.0,
+     "channels": 69
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "blender_reimport_animations": true,
+    "trimesh_extents_m": [
+     2.604,
+     2.9477,
+     2.2552
+    ]
+   }
+  }
+ ]
+}

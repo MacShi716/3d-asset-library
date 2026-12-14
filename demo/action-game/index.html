@@ -22,21 +22,35 @@
     <div class="panel stats">
       <div class="stat"><span class="ico coin-ico"></span>金币 <b id="coinCount">0</b></div>
       <div class="stat"><span class="ico key-ico" id="keyIco"></span>钥匙 <b id="keyCount">0</b></div>
+      <div class="stat">波次 <b id="waveText">-</b></div>
       <div class="stat">敌人 <b id="enemyCount">0</b></div>
     </div>
     <div class="panel help">
       <div class="label">操作说明</div>
       <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 · <kbd>Shift</kbd> 按住跑 · <kbd>空格</kbd> 跳跃</div>
       <div><kbd>鼠标左键</kbd> 或 <kbd>J</kbd> 挥剑 · <kbd>E</kbd> 开宝箱</div>
+      <div>重甲兵正面会举盾格挡，绕到侧面或趁它出招后打</div>
       <div><kbd>Q</kbd><kbd>R</kbd> 或拖动鼠标 转动镜头</div>
     </div>
     <div id="bossBar" class="panel boss-panel" hidden>
-      <div class="label">Boss 巨魔 <span id="bossText"></span></div>
+      <div class="label">Boss 暗影领主 <span id="bossText"></span></div>
       <div class="bar"><div id="bossFill" class="fill boss"></div></div>
     </div>
   </div>
 
   <div id="toast" class="toast" hidden></div>
+  <div id="waveBanner" class="wave-banner" hidden><div class="t"></div><div class="s"></div></div>
+
+  <!-- 触屏操作（手机自动显示；电脑上网址加 ?touch=1 也能显示） -->
+  <div id="touchUI" hidden>
+    <div id="joy" class="joy"><div id="joyKnob" class="knob"></div></div>
+    <div class="tbtns">
+      <button id="btnAttack" class="tbtn big" aria-label="攻击">⚔<span>攻击</span></button>
+      <button id="btnJump" class="tbtn" aria-label="跳跃">⤒<span>跳</span></button>
+      <button id="btnRun" class="tbtn" aria-label="冲刺开关">»<span>冲刺</span></button>
+      <button id="btnUse" class="tbtn" aria-label="开宝箱">✋<span>开箱</span></button>
+    </div>
+  </div>
   <div id="hurtFlash" class="hurt"></div>
   <div id="damageLayer"></div>
 
@@ -44,11 +58,11 @@
   <div id="startScreen" class="overlay">
     <div class="card">
       <h1>动作小关卡</h1>
-      <p class="sub">用「动作游戏入门 3D 资产包」的模型搭成的 three.js 演示关卡</p>
+      <p class="sub">用「动作游戏入门包」和「敌人角色包」的模型搭成的 three.js 演示关卡</p>
       <ul>
-        <li>打败史莱姆和哥布林，拿到<b>钥匙</b>打开宝箱</li>
-        <li>木箱打一下就会碎开，可能掉东西</li>
-        <li>穿过门框，挑战门后的 <b>Boss 巨魔</b></li>
+        <li>扛住 <b>3 波</b>敌人：兽人小兵、举盾的重甲兵、远处放法球的法师</li>
+        <li>三波打完，<b>Boss 暗影领主</b>登场，看到地上红圈赶紧躲开</li>
+        <li>重甲兵会掉<b>钥匙</b>，可以开东边的宝箱；木箱一打就碎</li>
       </ul>
       <div id="loadText" class="load">正在加载模型…</div>
       <button id="startBtn" disabled>开始游戏</button>
@@ -67,9 +81,9 @@
   <!-- 手机提示 -->
   <div id="mobileTip" class="mobile-tip" hidden>
     <div class="card">
-      <h2>请用电脑玩</h2>
-      <p>这个演示需要键盘（WASD、空格、J）和鼠标操作，手机上只能观看画面。</p>
-      <button id="mobileOk">知道了，先看看画面</button>
+      <h2>手机操作</h2>
+      <p>左下角摇杆移动（推到底就是跑），右下角按钮：⚔ 攻击、⤒ 跳、» 冲刺开关、✋ 开宝箱。单指在空白处拖动可以转镜头。横屏玩更舒服。</p>
+      <button id="mobileOk">知道了</button>
     </div>
   </div>
 </div>

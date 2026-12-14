@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T05:14:40.527Z",
+  "generatedAt": "2026-12-14T08:05:43.659Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 28,
-  "modelCount": 314,
+  "packCount": 31,
+  "modelCount": 335,
   "formatTotals": {
-    "glb": 314,
+    "glb": 335,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 32,
-    "obj": 32
+    "fbx": 53,
+    "obj": 53
   },
   "packs": [
     {
@@ -2466,6 +2466,557 @@
       ]
     },
     {
+      "id": "busan-harbor-pack",
+      "name": "釜山海港 3D 场景包",
+      "nameEn": "Busan Harbor 3D Scene Pack",
+      "version": "1.0",
+      "generated": "2026-12-14 16:42 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 14,
+      "watertightCount": 0,
+      "triangleTotal": 15744,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "busan-harbor-pack/gamcheon-house-a",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "gamcheon-house-a",
+          "name": "甘川文化村彩色房屋 A（单层平顶）",
+          "nameEn": "Gamcheon Colorful House A (single-storey, flat roof)",
+          "description": "甘川文化村风格的单层彩色小屋：天蓝墙面、平屋顶带矮女儿墙，屋顶上有蓝色水箱，正面一扇门和两扇白框窗，侧面也有窗，门口两级台阶。正面朝 glTF +Z。",
+          "category": "房屋",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 4500,
+            "y": 4550,
+            "z": 4220,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/gamcheon-house-a/gamcheon-house-a.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/gamcheon-house-a/gamcheon-house-a.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/gamcheon-house-a/gamcheon-house-a.fbx",
+            "obj": "../busan-harbor-pack/models/gamcheon-house-a/gamcheon-house-a.obj",
+            "mtl": "../busan-harbor-pack/models/gamcheon-house-a/gamcheon-house-a.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 24732,
+            "fbx": 25452,
+            "obj": 11986,
+            "mtl": 1504
+          }
+        },
+        {
+          "id": "busan-harbor-pack/gamcheon-house-b",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "gamcheon-house-b",
+          "name": "甘川文化村彩色房屋 B（两层坡顶）",
+          "nameEn": "Gamcheon Colorful House B (two-storey, gable roof)",
+          "description": "两层彩色房屋：下层粉红、上层淡黄，二层侧面带小阳台和栏杆，蓝灰色双坡屋顶，正面上下各有窗和一扇红门，外墙挂着空调外机。正面朝 glTF +Z。",
+          "category": "房屋",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 5805,
+            "y": 4675,
+            "z": 7250,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/gamcheon-house-b/gamcheon-house-b.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/gamcheon-house-b/gamcheon-house-b.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/gamcheon-house-b/gamcheon-house-b.fbx",
+            "obj": "../busan-harbor-pack/models/gamcheon-house-b/gamcheon-house-b.obj",
+            "mtl": "../busan-harbor-pack/models/gamcheon-house-b/gamcheon-house-b.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35592,
+            "fbx": 27932,
+            "obj": 18833,
+            "mtl": 1688
+          }
+        },
+        {
+          "id": "busan-harbor-pack/gamcheon-house-c",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "gamcheon-house-c",
+          "name": "甘川文化村彩色房屋 C（阶梯错层叠屋）",
+          "nameEn": "Gamcheon Colorful House C (stepped stacked houses)",
+          "description": "沿山坡错层叠起的一组三栋彩色小屋：底部薄荷绿、中间橙色、顶部淡紫，每栋带平屋顶和蓝色水箱或太阳能板，台阶从侧面连通，是甘川文化村常见的层叠景象。正面朝 glTF +Z。",
+          "category": "房屋",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 9100,
+            "y": 5760,
+            "z": 7820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/gamcheon-house-c/gamcheon-house-c.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/gamcheon-house-c/gamcheon-house-c.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/gamcheon-house-c/gamcheon-house-c.fbx",
+            "obj": "../busan-harbor-pack/models/gamcheon-house-c/gamcheon-house-c.obj",
+            "mtl": "../busan-harbor-pack/models/gamcheon-house-c/gamcheon-house-c.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 52516,
+            "fbx": 34860,
+            "obj": 28171,
+            "mtl": 2410
+          }
+        },
+        {
+          "id": "busan-harbor-pack/hillside-stair-street",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "hillside-stair-street",
+          "name": "带台阶的山坡路段",
+          "nameEn": "Hillside Stair Street Section",
+          "description": "长约 10 m 的山坡路段：中间是宽台阶（约 2 m 宽），两侧是坡道和矮挡墙，旁边有蓝色扶手和一小段彩绘墙，可沿坡向拼接。上坡方向为 glTF -Z 到 +Z 视摆放而定。",
+          "category": "道路",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 6670,
+            "y": 10050,
+            "z": 4378.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 744,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/hillside-stair-street/hillside-stair-street.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/hillside-stair-street/hillside-stair-street.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/hillside-stair-street/hillside-stair-street.fbx",
+            "obj": "../busan-harbor-pack/models/hillside-stair-street/hillside-stair-street.obj",
+            "mtl": "../busan-harbor-pack/models/hillside-stair-street/hillside-stair-street.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 45928,
+            "fbx": 28444,
+            "obj": 26247,
+            "mtl": 1495
+          }
+        },
+        {
+          "id": "busan-harbor-pack/fishing-boat",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "fishing-boat",
+          "name": "釜山渔船",
+          "nameEn": "Busan Fishing Boat",
+          "description": "约 9 m 长的近海渔船：蓝色船壳、红色上舷和白色舷线，船头收尖；甲板上有白色驾驶舱、桅杆和顶灯、橙色与蓝色鱼箱、渔网堆，船尾插一面小旗。船头朝 glTF -Z（Blender +Y）。",
+          "category": "船只",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 3000,
+            "y": 9000,
+            "z": 5870,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 454,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/fishing-boat/fishing-boat.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/fishing-boat/fishing-boat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/fishing-boat/fishing-boat.fbx",
+            "obj": "../busan-harbor-pack/models/fishing-boat/fishing-boat.obj",
+            "mtl": "../busan-harbor-pack/models/fishing-boat/fishing-boat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35284,
+            "fbx": 34588,
+            "obj": 20389,
+            "mtl": 2591
+          }
+        },
+        {
+          "id": "busan-harbor-pack/seagull",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "seagull",
+          "name": "海鸥（带扇翅动画）",
+          "nameEn": "Seagull (with wing-flap animation)",
+          "description": "低多边形海鸥，翼展约 2.4 m：白色身体、灰色翅面、黑色翼尖、黄色喙。左右翅膀是单独的网格节点 Wing_L / Wing_R，原点在翅膀根部；GLB 和 FBX 内含循环动画「wing_flap」（约 0.8 秒一个周期，翅膀上下扇动，身体轻微起伏）。OBJ 为静态姿态。鸟头朝 glTF -Z。",
+          "category": "动物",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 2188.9,
+            "y": 1200,
+            "z": 888.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/seagull/seagull.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/seagull/seagull.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/seagull/seagull.fbx",
+            "obj": "../busan-harbor-pack/models/seagull/seagull.obj",
+            "mtl": "../busan-harbor-pack/models/seagull/seagull.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 29272,
+            "fbx": 73596,
+            "obj": 15120,
+            "mtl": 965
+          }
+        },
+        {
+          "id": "busan-harbor-pack/lighthouse",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "lighthouse",
+          "name": "灯塔",
+          "nameEn": "Lighthouse",
+          "description": "约 12 m 高的红白条纹灯塔，立在岩石基座上：圆形塔身向上收细，顶部是带玻璃灯室和黑色尖顶的灯笼间，外圈有栏杆走道。灯室材质名为 lh_glass，网页夜景会让它发光。",
+          "category": "港口设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 5199.6,
+            "y": 5359.1,
+            "z": 13923.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/lighthouse/lighthouse.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/lighthouse/lighthouse.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/lighthouse/lighthouse.fbx",
+            "obj": "../busan-harbor-pack/models/lighthouse/lighthouse.obj",
+            "mtl": "../busan-harbor-pack/models/lighthouse/lighthouse.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 63232,
+            "fbx": 34220,
+            "obj": 39786,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "busan-harbor-pack/container-gantry-crane",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "container-gantry-crane",
+          "name": "集装箱与港口龙门吊",
+          "nameEn": "Containers and Port Gantry Crane",
+          "description": "港口一角：地面上堆着两排彩色集装箱（红、蓝、绿、橙、黄、白，最高三层），旁边是一台轨道式龙门吊，蓝色门架、白色主梁横跨集装箱上方，吊具吊着一只橙色集装箱。集装箱长边沿 X 轴。",
+          "category": "港口设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 26000,
+            "y": 18000,
+            "z": 18100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/container-gantry-crane/container-gantry-crane.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/container-gantry-crane/container-gantry-crane.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/container-gantry-crane/container-gantry-crane.fbx",
+            "obj": "../busan-harbor-pack/models/container-gantry-crane/container-gantry-crane.obj",
+            "mtl": "../busan-harbor-pack/models/container-gantry-crane/container-gantry-crane.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253480,
+            "fbx": 60444,
+            "obj": 175245,
+            "mtl": 2250
+          }
+        },
+        {
+          "id": "busan-harbor-pack/gwangan-bridge-section",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "gwangan-bridge-section",
+          "name": "广安大桥一段（带灯带）",
+          "nameEn": "Gwangan Bridge Section (with light strips)",
+          "description": "广安大桥风格的双层悬索桥一段，长约 30 m：上下两层桥面、两侧钢桁架，中间一座 H 形桥塔，主缆和吊索从塔顶垂到桥面。桥面边缘和主缆上有灯带，材质名为 bridge_light / bridge_light2，网页夜景会让它们发光变色。桥沿 X 轴，可首尾拼接（拼接时去掉一端桥塔）。",
+          "category": "桥梁",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 30187.2,
+            "y": 13800,
+            "z": 30084.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/gwangan-bridge-section/gwangan-bridge-section.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/gwangan-bridge-section/gwangan-bridge-section.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/gwangan-bridge-section/gwangan-bridge-section.fbx",
+            "obj": "../busan-harbor-pack/models/gwangan-bridge-section/gwangan-bridge-section.obj",
+            "mtl": "../busan-harbor-pack/models/gwangan-bridge-section/gwangan-bridge-section.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132392,
+            "fbx": 43596,
+            "obj": 89176,
+            "mtl": 1522
+          }
+        },
+        {
+          "id": "busan-harbor-pack/seafood-market-stall",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "seafood-market-stall",
+          "name": "海鲜市场摊位",
+          "nameEn": "Seafood Market Stall",
+          "description": "釜山海鲜市场风格的摊位：蓝白条纹雨棚、木支架，台面上摆着不锈钢托盘，里面铺冰、放着银色和红色的鱼，旁边有蓝色水桶、泡沫箱和一块黄色招牌（无文字）。正面朝 glTF +Z。",
+          "category": "市场",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 5649.4,
+            "y": 3690,
+            "z": 3265,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1084,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/seafood-market-stall/seafood-market-stall.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/seafood-market-stall/seafood-market-stall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/seafood-market-stall/seafood-market-stall.fbx",
+            "obj": "../busan-harbor-pack/models/seafood-market-stall/seafood-market-stall.obj",
+            "mtl": "../busan-harbor-pack/models/seafood-market-stall/seafood-market-stall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 75028,
+            "fbx": 43084,
+            "obj": 41023,
+            "mtl": 2971
+          }
+        },
+        {
+          "id": "busan-harbor-pack/korean-street-lamp",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "korean-street-lamp",
+          "name": "韩式路灯",
+          "nameEn": "Korean Street Lamp",
+          "description": "约 6 m 高的现代路灯：深灰色灯杆，顶部向一侧伸出弧形灯臂，灯头下有发光面（材质 lamp_glow，网页夜景会亮起），杆身上有一段装饰环。",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 2566.3,
+            "y": 560,
+            "z": 6239.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/korean-street-lamp/korean-street-lamp.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/korean-street-lamp/korean-street-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/korean-street-lamp/korean-street-lamp.fbx",
+            "obj": "../busan-harbor-pack/models/korean-street-lamp/korean-street-lamp.obj",
+            "mtl": "../busan-harbor-pack/models/korean-street-lamp/korean-street-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 14560,
+            "fbx": 20908,
+            "obj": 8632,
+            "mtl": 782
+          }
+        },
+        {
+          "id": "busan-harbor-pack/cherry-blossom-tree",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "cherry-blossom-tree",
+          "name": "樱花树",
+          "nameEn": "Cherry Blossom Tree",
+          "description": "约 5 m 高的樱花树：深褐色树干分出几根斜枝，顶部是几团粉色花簇，深浅不一。釜山春天海边常见。",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 5431.6,
+            "y": 5239.8,
+            "z": 5480,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/cherry-blossom-tree/cherry-blossom-tree.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/cherry-blossom-tree/cherry-blossom-tree.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/cherry-blossom-tree/cherry-blossom-tree.fbx",
+            "obj": "../busan-harbor-pack/models/cherry-blossom-tree/cherry-blossom-tree.obj",
+            "mtl": "../busan-harbor-pack/models/cherry-blossom-tree/cherry-blossom-tree.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 36824,
+            "fbx": 27788,
+            "obj": 23318,
+            "mtl": 767
+          }
+        },
+        {
+          "id": "busan-harbor-pack/pine-tree",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "pine-tree",
+          "name": "松树（海岸黑松）",
+          "nameEn": "Coastal Black Pine",
+          "description": "约 5.5 m 高的海岸松树：弯曲的树干，枝叶分成几层扁平的伞状树冠，是韩国海边常见的黑松样子。",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 4333.2,
+            "y": 4267.3,
+            "z": 5512.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/pine-tree/pine-tree.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/pine-tree/pine-tree.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/pine-tree/pine-tree.fbx",
+            "obj": "../busan-harbor-pack/models/pine-tree/pine-tree.obj",
+            "mtl": "../busan-harbor-pack/models/pine-tree/pine-tree.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 20360,
+            "fbx": 22620,
+            "obj": 15064,
+            "mtl": 583
+          }
+        },
+        {
+          "id": "busan-harbor-pack/coastal-rocks-seawall",
+          "packId": "busan-harbor-pack",
+          "packName": "釜山海港 3D 场景包",
+          "slug": "coastal-rocks-seawall",
+          "name": "海岸礁石与护岸",
+          "nameEn": "Coastal Rocks and Seawall",
+          "description": "长约 12 m 的海岸段：混凝土护岸和顶部步道，靠海一侧堆着灰色消波块（四脚锥），前面是几块大小不一的礁石，礁石底部带一点海藻绿。沿 X 轴可拼接。",
+          "category": "海岸",
+          "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+          "dimensions": {
+            "x": 12820,
+            "y": 9600,
+            "z": 4537.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1938,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../busan-harbor-pack/models/coastal-rocks-seawall/coastal-rocks-seawall.png",
+          "formats": {
+            "glb": "../busan-harbor-pack/models/coastal-rocks-seawall/coastal-rocks-seawall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../busan-harbor-pack/models/coastal-rocks-seawall/coastal-rocks-seawall.fbx",
+            "obj": "../busan-harbor-pack/models/coastal-rocks-seawall/coastal-rocks-seawall.obj",
+            "mtl": "../busan-harbor-pack/models/coastal-rocks-seawall/coastal-rocks-seawall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 110352,
+            "fbx": 52668,
+            "obj": 78481,
+            "mtl": 1309
+          }
+        }
+      ]
+    },
+    {
       "id": "cafe-kitchen-pack",
       "name": "咖啡馆与现代厨房道具 3D 组件库",
       "nameEn": null,
@@ -4546,6 +5097,177 @@
             "glb": 74476,
             "stl": 121084,
             "step": 163342
+          }
+        }
+      ]
+    },
+    {
+      "id": "enemy-character-pack",
+      "name": "动作游戏敌人角色包",
+      "nameEn": "Action Game Enemy Character Pack",
+      "version": "1.0",
+      "generated": "2026-12-14 16:32 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 4,
+      "watertightCount": 0,
+      "triangleTotal": 2296,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "enemy-character-pack/grunt-soldier",
+          "packId": "enemy-character-pack",
+          "packName": "动作游戏敌人角色包",
+          "slug": "grunt-soldier",
+          "name": "兽人小兵（近战）",
+          "nameEn": "Orc Grunt Soldier (melee)",
+          "description": "约 1.6 m 高的兽人近战小兵：铁盔带小角、獠牙、破布裙和胸前铁片，右手握砍刀。23 根 Mixamo 风格骨骼（与主角同名同轴向），T 姿势绑定；动画 Idle（持刀警戒）、Walk（行走）、Attack（举刀过肩下劈，约 0.37 s 命中）、Hit（受击后仰）、Death（向后倒地）",
+          "category": "敌人·近战",
+          "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+          "dimensions": {
+            "x": 1478.4,
+            "y": 700.2,
+            "z": 1624.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 548,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../enemy-character-pack/models/grunt-soldier/grunt-soldier.png",
+          "formats": {
+            "glb": "../enemy-character-pack/models/grunt-soldier/grunt-soldier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../enemy-character-pack/models/grunt-soldier/grunt-soldier.fbx",
+            "obj": "../enemy-character-pack/models/grunt-soldier/grunt-soldier.obj",
+            "mtl": "../enemy-character-pack/models/grunt-soldier/grunt-soldier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 155580,
+            "fbx": 678204,
+            "obj": 23883,
+            "mtl": 2202
+          }
+        },
+        {
+          "id": "enemy-character-pack/shield-knight",
+          "packId": "enemy-character-pack",
+          "packName": "动作游戏敌人角色包",
+          "slug": "shield-knight",
+          "name": "持盾重甲兵",
+          "nameEn": "Shield Knight (heavy armor)",
+          "description": "约 1.9 m 高的重甲兵：桶盔观察缝里透出红眼、红缨、大护肩，左前臂挂蓝底金十字塔盾，右手握钉锤。23 根骨骼；动画 Idle（举盾警戒）、Walk（沉重行走）、Attack（先举盾前顶，再横扫钉锤，约 0.65 s 命中）、Hit、Death（向前扑倒）",
+          "category": "敌人·重甲",
+          "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+          "dimensions": {
+            "x": 1811.2,
+            "y": 913.5,
+            "z": 1916.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../enemy-character-pack/models/shield-knight/shield-knight.png",
+          "formats": {
+            "glb": "../enemy-character-pack/models/shield-knight/shield-knight.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../enemy-character-pack/models/shield-knight/shield-knight.fbx",
+            "obj": "../enemy-character-pack/models/shield-knight/shield-knight.obj",
+            "mtl": "../enemy-character-pack/models/shield-knight/shield-knight.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162336,
+            "fbx": 679724,
+            "obj": 26258,
+            "mtl": 1855
+          }
+        },
+        {
+          "id": "enemy-character-pack/dark-mage",
+          "packId": "enemy-character-pack",
+          "packName": "动作游戏敌人角色包",
+          "slug": "dark-mage",
+          "name": "暗影法师（远程）",
+          "nameEn": "Dark Mage (ranged caster)",
+          "description": "约 1.95 m 高（含兜帽尖）的远程法师：紫色长袍金边、尖兜帽里两点青色发光眼，右手法杖顶端是发光紫水晶（自发光材质）。23 根骨骼；动画 Idle、Walk、Attack（举杖蓄力、左手前推释放法球，约 0.5 s 释放）、Hit、Death（向后倒地）",
+          "category": "敌人·远程",
+          "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+          "dimensions": {
+            "x": 1689.3,
+            "y": 1685,
+            "z": 1950,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 542,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../enemy-character-pack/models/dark-mage/dark-mage.png",
+          "formats": {
+            "glb": "../enemy-character-pack/models/dark-mage/dark-mage.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../enemy-character-pack/models/dark-mage/dark-mage.fbx",
+            "obj": "../enemy-character-pack/models/dark-mage/dark-mage.obj",
+            "mtl": "../enemy-character-pack/models/dark-mage/dark-mage.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157196,
+            "fbx": 676188,
+            "obj": 22589,
+            "mtl": 1504
+          }
+        },
+        {
+          "id": "enemy-character-pack/boss-shadow-warlord",
+          "packId": "enemy-character-pack",
+          "packName": "动作游戏敌人角色包",
+          "slug": "boss-shadow-warlord",
+          "name": "Boss 暗影领主",
+          "nameEn": "Boss Shadow Warlord",
+          "description": "约 2.95 m 高的 Boss：黑金重甲、角盔、红色发光眼和胸口核心、红披风（刚性跟随上身），右手巨剑带发光血槽。23 根骨骼；动画 Idle、Walk、Attack（重劈，约 0.6 s 命中）、Hit、Death（跪倒扑地），外加特殊技能 Skill（蓄力下蹲 → 跃起举剑 → 约 1.1 s 砸地冲击波 → 收势，2.0 s）",
+          "category": "敌人·Boss",
+          "material": "PBR metallic-roughness（多材质槽，平面着色；眼睛/水晶/核心为自发光）",
+          "dimensions": {
+            "x": 2604,
+            "y": 2255.2,
+            "z": 2947.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 598,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../enemy-character-pack/models/boss-shadow-warlord/boss-shadow-warlord.png",
+          "formats": {
+            "glb": "../enemy-character-pack/models/boss-shadow-warlord/boss-shadow-warlord.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../enemy-character-pack/models/boss-shadow-warlord/boss-shadow-warlord.fbx",
+            "obj": "../enemy-character-pack/models/boss-shadow-warlord/boss-shadow-warlord.obj",
+            "mtl": "../enemy-character-pack/models/boss-shadow-warlord/boss-shadow-warlord.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 186748,
+            "fbx": 806012,
+            "obj": 25975,
+            "mtl": 1680
           }
         }
       ]
@@ -11858,6 +12580,139 @@
             "glb": 42724,
             "stl": 64984,
             "3mf": 83321
+          }
+        }
+      ]
+    },
+    {
+      "id": "toy-revolver-pack",
+      "name": "糖衣炮弹玩具左轮包",
+      "nameEn": "Candy-Shell Toy Revolver Pack",
+      "version": "1.0",
+      "generated": "2026-12-14 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 3,
+      "watertightCount": 0,
+      "triangleTotal": 25376,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "toy-revolver-pack/toy-revolver",
+          "packId": "toy-revolver-pack",
+          "packName": "糖衣炮弹玩具左轮包",
+          "slug": "toy-revolver",
+          "name": "糖衣炮弹玩具左轮（可动部件）",
+          "nameEn": "Candy-Shell Toy Revolver (animatable parts)",
+          "description": "超拟物黏土/哑光软塑料风玩具左轮，枪口朝 glTF -X，展示面朝 +Z。49 个独立命名对象：枪身 Frame、带 6 个侧孔的护罩 Barrel_Shroud、枪管 Barrel、枪口圈 Muzzle_Ring、可转 6 孔弹巢 Cylinder_6Shot（原点在弹巢轴上，绕本地 X 转 60° 一格，下挂 6 颗可单独显隐的玩具弹 Shell_1..6）、扳机 Trigger 与护圈 Trigger_Guard、击锤 Hammer（原点在转轴，绕 Z 后扳）、握把 Grip 与侧板/背条/螺丝、剩余弹数表盘 Ammo_Dial 与指针 Dial_Needle、喷射点空物体 Muzzle_Point。",
+          "category": "玩具道具",
+          "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+          "dimensions": {
+            "x": 346,
+            "y": 68,
+            "z": 247.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 20768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../toy-revolver-pack/models/toy-revolver/toy-revolver.png",
+          "formats": {
+            "glb": "../toy-revolver-pack/models/toy-revolver/toy-revolver.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../toy-revolver-pack/models/toy-revolver/toy-revolver.fbx",
+            "obj": "../toy-revolver-pack/models/toy-revolver/toy-revolver.obj",
+            "mtl": "../toy-revolver-pack/models/toy-revolver/toy-revolver.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 490756,
+            "fbx": 433052,
+            "obj": 986451,
+            "mtl": 2056
+          }
+        },
+        {
+          "id": "toy-revolver-pack/display-stand",
+          "packId": "toy-revolver-pack",
+          "packName": "糖衣炮弹玩具左轮包",
+          "slug": "display-stand",
+          "name": "玩具枪展示底座",
+          "nameEn": "Toy Gun Display Stand",
+          "description": "圆角桃色底板 + 玫瑰色台面嵌片 + 两个 U 形托架（托枪管、托枪身）+ 空白标签板 + 4 个橡胶脚。和 toy-revolver 共用坐标系，两者原样叠放就对齐。",
+          "category": "展示底座",
+          "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+          "dimensions": {
+            "x": 400,
+            "y": 173.8,
+            "z": 210.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../toy-revolver-pack/models/display-stand/display-stand.png",
+          "formats": {
+            "glb": "../toy-revolver-pack/models/display-stand/display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../toy-revolver-pack/models/display-stand/display-stand.fbx",
+            "obj": "../toy-revolver-pack/models/display-stand/display-stand.obj",
+            "mtl": "../toy-revolver-pack/models/display-stand/display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 69756,
+            "fbx": 83964,
+            "obj": 151849,
+            "mtl": 780
+          }
+        },
+        {
+          "id": "toy-revolver-pack/toy-shell",
+          "packId": "toy-revolver-pack",
+          "packName": "糖衣炮弹玩具左轮包",
+          "slug": "toy-shell",
+          "name": "玩具软弹",
+          "nameEn": "Toy Soft Shell",
+          "description": "单颗玩具弹：黄色弹身带底缘 + 番茄红软弹头，直立放置，可当子弹拾取物或装弹动画道具。",
+          "category": "玩具道具",
+          "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+          "dimensions": {
+            "x": 16.1,
+            "y": 16.1,
+            "z": 52.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1440,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../toy-revolver-pack/models/toy-shell/toy-shell.png",
+          "formats": {
+            "glb": "../toy-revolver-pack/models/toy-shell/toy-shell.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../toy-revolver-pack/models/toy-shell/toy-shell.fbx",
+            "obj": "../toy-revolver-pack/models/toy-shell/toy-shell.obj",
+            "mtl": "../toy-revolver-pack/models/toy-shell/toy-shell.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 30332,
+            "fbx": 36844,
+            "obj": 62642,
+            "mtl": 418
           }
         }
       ]

@@ -1,4 +1,4 @@
-// 动作小关卡：three.js 演示，模型来自 ../../action-game-starter-pack/models/（相对路径，可随 GitHub Pages 一起发布）
+// 动作小关卡：three.js 演示。场景、主角和道具来自 ../../action-game-starter-pack/models/，敌人来自 ../../enemy-character-pack/models/（相对路径，可随 GitHub Pages 一起发布）
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneSkinned } from 'three/addons/utils/SkeletonUtils.js';
@@ -8,8 +8,10 @@ const FILES = {
   floor: 'floor-tile-2m', wall: 'wall-segment-2m', corner: 'wall-corner', platform: 'platform-2m', stairs: 'stairs-1m',
   door: 'door-frame', pillar: 'pillar', crate: 'breakable-crate', crateBroken: 'breakable-crate-broken',
   sword: 'sword', potion: 'health-potion', chest: 'treasure-chest', key: 'key', coin: 'coin',
-  hero: 'hero-character', slime: 'slime-enemy', goblin: 'goblin-enemy', boss: 'boss-troll',
+  hero: 'hero-character',
 };
+const ENEMY_BASE = '../../enemy-character-pack/models/';
+const ENEMY_FILES = { grunt: 'grunt-soldier', knight: 'shield-knight', mage: 'dark-mage', boss: 'boss-shadow-warlord' };
 
 const canvas = document.getElementById('c');
 const $ = (id) => document.getElementById(id);
@@ -50,10 +52,11 @@ window.addEventListener('resize', resize);
 const loader = new GLTFLoader();
 const assets = {};
 async function loadAll() {
-  const entries = Object.entries(FILES);
+  const entries = [...Object.entries(FILES).map(([k, n]) => [k, MODEL_BASE + n + '/' + n + '.glb']),
+    ...Object.entries(ENEMY_FILES).map(([k, n]) => [k, ENEMY_BASE + n + '/' + n + '.glb'])];
   let done = 0;
-  await Promise.all(entries.map(async ([k, name]) => {
-    assets[k] = await loader.loadAsync(MODEL_BASE + name + '/' + name + '.glb');
+  await Promise.all(entries.map(async ([k, url]) => {
+    assets[k] = await loader.loadAsync(url);
     done++;
     $('loadText').textContent = '正在加载模型… ' + done + ' / ' + entries.length;
   }));
@@ -145,6 +148,45 @@ window.addEventListener('mousemove', (e) => {
   lastMX = e.clientX; lastMY = e.clientY;
 });
 canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+// ---- 触屏：左下摇杆移动，右侧按钮攻击/跳跃/冲刺/开箱，空白处单指拖动转镜头 ----
+const touch = { x: 0, y: 0, active: false, jump: false, run: false, id: null, camId: null, camX: 0, camY: 0 };
+function setupTouch() {
+  const ui = $('touchUI'); ui.hidden = false;
+  const joy = $('joy'), knob = $('joyKnob');
+  const R = 46;
+  const moveJoy = (t) => {
+    const r = joy.getBoundingClientRect();
+    let dx = t.clientX - (r.left + r.width / 2), dy = t.clientY - (r.top + r.height / 2);
+    const l = Math.hypot(dx, dy); if (l > R) { dx *= R / l; dy *= R / l; }
+    knob.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
+    touch.x = dx / R; touch.y = dy / R;
+  };
+  joy.addEventListener('touchstart', (e) => { e.preventDefault(); const t = e.changedTouches[0]; touch.id = t.identifier; touch.active = true; joy.classList.add('on'); moveJoy(t); }, { passive: false });
+  joy.addEventListener('touchmove', (e) => { e.preventDefault(); for (const t of e.changedTouches) if (t.identifier === touch.id) moveJoy(t); }, { passive: false });
+  const endJoy = (e) => { for (const t of e.changedTouches) if (t.identifier === touch.id) { touch.active = false; touch.x = touch.y = 0; touch.id = null; knob.style.transform = ''; joy.classList.remove('on'); } };
+  joy.addEventListener('touchend', endJoy); joy.addEventListener('touchcancel', endJoy);
+  const btn = (id, down, up) => {
+    const b = $(id);
+    b.addEventListener('touchstart', (e) => { e.preventDefault(); b.classList.add('on'); down(); if (navigator.vibrate) navigator.vibrate(12); }, { passive: false });
+    const u = (e) => { e.preventDefault(); b.classList.remove('on'); if (up) up(); };
+    b.addEventListener('touchend', u, { passive: false }); b.addEventListener('touchcancel', u, { passive: false });
+    b.addEventListener('mousedown', (e) => { e.preventDefault(); b.classList.add('on'); down(); });
+    b.addEventListener('mouseup', () => { b.classList.remove('on'); if (up) up(); });
+  };
+  btn('btnAttack', () => { attackQueued = true; });
+  btn('btnJump', () => { touch.jump = true; }, () => { touch.jump = false; });
+  btn('btnRun', () => { touch.run = !touch.run; $('btnRun').classList.toggle('lit', touch.run); });
+  btn('btnUse', () => { interactQueued = true; });
+  canvas.addEventListener('touchstart', (e) => { const t = e.changedTouches[0]; if (touch.camId === null) { touch.camId = t.identifier; touch.camX = t.clientX; touch.camY = t.clientY; } }, { passive: true });
+  canvas.addEventListener('touchmove', (e) => {
+    for (const t of e.changedTouches) if (t.identifier === touch.camId) {
+      camYaw -= (t.clientX - touch.camX) * 0.008; camPitch = THREE.MathUtils.clamp(camPitch + (t.clientY - touch.camY) * 0.005, 0.12, 1.1);
+      touch.camX = t.clientX; touch.camY = t.clientY;
+    }
+  }, { passive: true });
+  const endCam = (e) => { for (const t of e.changedTouches) if (t.identifier === touch.camId) touch.camId = null; };
+  canvas.addEventListener('touchend', endCam); canvas.addEventListener('touchcancel', endCam);
+}
 canvas.addEventListener('wheel', (e) => { camDist = THREE.MathUtils.clamp(camDist + e.deltaY * 0.004, 3.5, 10); }, { passive: true });
 
 // ---------------- 反馈 ----------------
@@ -215,6 +257,7 @@ class Actor {
 const G = {
   state: 'loading', hp: 100, maxHp: 100, coins: 0, keys: 0, kills: 0, cratesBroken: 0, chestOpened: false,
   bossActive: false, bossDead: false, attackCount: 0, hitsLanded: 0, hurtCount: 0,
+  wave: 0, waveState: 'none', waveTimer: 0, spawned: 0, blocks: 0, startTime: 0, endTime: 0, invincible: false,
 };
 let hero, sword;
 const enemies = [], crates = [], pickups = [], shards = [], effects = [];
@@ -263,18 +306,155 @@ function updateHeroAnim() {
   } else setHeroAnim('Idle', { fade: 0.22 });
 }
 
+// ---------------- 敌人（enemy-character-pack） ----------------
+const ENEMY_CFG = {
+  grunt:  { name: '兽人小兵', hp: 45, speed: 2.7, patrolSpeed: 1.2, walkRef: 1.6, dmg: 10, range: 1.5, radius: 0.42, attackHitAt: 0.37, attackLen: 0.73, cooldown: 1.2, aggro: 8.5, barH: 1.95, barW: 0.9, kb: 4.0 },
+  knight: { name: '持盾重甲兵', hp: 80, speed: 1.9, patrolSpeed: 0.9, walkRef: 1.2, dmg: 16, range: 1.8, radius: 0.5, attackHitAt: 0.65, attackLen: 1.13, cooldown: 1.7, aggro: 8.5, barH: 2.3, barW: 1.05, kb: 1.4, block: 0.5 },
+  mage:   { name: '暗影法师', hp: 40, speed: 2.1, patrolSpeed: 1.0, walkRef: 1.3, dmg: 12, range: 8.0, keep: 4.2, radius: 0.42, attackHitAt: 0.5, attackLen: 1.03, cooldown: 2.3, aggro: 11, barH: 2.3, barW: 0.9, kb: 4.2, ranged: true },
+  boss:   { name: '暗影领主', hp: 420, speed: 2.1, patrolSpeed: 1.0, walkRef: 1.6, dmg: 22, range: 2.7, radius: 0.85, attackHitAt: 0.6, attackLen: 1.33, cooldown: 1.5, aggro: 99, barH: 3.45, barW: 1.7, kb: 0.5,
+            skillLen: 2.0, skillHitAt: 1.13, skillRadius: 3.6, skillDmg: 28, skillCd: 6.5 },
+};
+const enemyBars = [];
+function makeHpBar(e) {
+  const cv = document.createElement('canvas'); cv.width = 128; cv.height = 16;
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthWrite: false, transparent: true }));
+  sp.scale.set(e.barW, e.barW * 0.13, 1); sp.position.y = e.barH; sp.renderOrder = 10;
+  e.root.add(sp);
+  e.bar = { cv, tex, sp, shown: -1, ghost: 1 };
+  drawHpBar(e);
+}
+function drawHpBar(e) {
+  const b = e.bar; if (!b) return;
+  const k = Math.max(0, e.hp / e.maxHp);
+  const g = b.cv.getContext('2d');
+  g.clearRect(0, 0, 128, 16);
+  g.fillStyle = 'rgba(10,10,16,0.85)'; g.fillRect(0, 0, 128, 16);
+  g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(2, 2, 124 * b.ghost, 12);      // 白色残影，掉血后慢慢缩
+  g.fillStyle = e.type === 'boss' ? '#c040e0' : k > 0.5 ? '#e8413a' : k > 0.25 ? '#ff8a3a' : '#ffd23a';
+  g.fillRect(2, 2, 124 * k, 12);
+  b.tex.needsUpdate = true; b.shown = k;
+}
+function updateHpBar(e, dt) {
+  const b = e.bar; if (!b) return;
+  const k = Math.max(0, e.hp / e.maxHp);
+  if (b.ghost > k) { b.ghost = Math.max(k, b.ghost - dt * 0.6); drawHpBar(e); }
+  else if (b.shown !== k) drawHpBar(e);
+}
 function spawnEnemy(type, x, z) {
   const e = new Actor(type);
-  const cfg = {
-    slime: { hp: 30, speed: 2.0, dmg: 8, range: 1.3, radius: 0.5, attackHitAt: 0.38, attackLen: 0.83, cooldown: 1.4, aggro: 9 },
-    goblin: { hp: 50, speed: 2.8, dmg: 12, range: 1.6, radius: 0.45, attackHitAt: 0.55, attackLen: 1.03, cooldown: 1.6, aggro: 11 },
-    boss: { hp: 220, speed: 1.9, dmg: 22, range: 2.8, radius: 1.1, attackHitAt: 0.85, attackLen: 1.53, cooldown: 2.2, aggro: 99 },
-  }[type];
-  Object.assign(e, cfg, { type, maxHp: cfg.hp, state: 'idle', t: 0, cd: 0, hitDone: false, dead: false, facing: 0 });
+  const cfg = ENEMY_CFG[type];
+  Object.assign(e, cfg, { type, maxHp: cfg.hp, state: 'spawn', t: 0, cd: 0.8 + Math.random() * 0.6, hitDone: false, dead: false, removed: false,
+    facing: Math.atan2(hero.pos.x - x, hero.pos.z - z), home: new THREE.Vector3(x, 0, z), wp: null, wait: 0, kbx: 0, kbz: 0,
+    alerted: false, hitCd: 0, skillCdT: cfg.skillCd || 0, enraged: false });
   e.pos.set(x, 0, z);
+  e.root.rotation.y = e.facing;
+  e.root.scale.setScalar(0.05);
   e.play('Idle');
+  if (type === 'mage') e.castBone = findBone(e.root, 'LeftHand');
+  makeHpBar(e);
+  e.mixer.addEventListener('finished', (ev) => { if (ev.action === e.actions.Hit && e.state === 'hit') e.t = 99; });
   enemies.push(e);
+  spawnRing(x, z, type === 'boss' ? 0xff3040 : 0x9a5cff, type === 'boss' ? 3.2 : 1.4, 0.7);
+  G.spawned++;
   return e;
+}
+
+// 地面光环特效（出场、Boss 技能预警、冲击波）
+const rings = [];
+function spawnRing(x, z, color, size, life, { y = 0.04, grow = true, telegraph = false } = {}) {
+  const m = new THREE.Mesh(new THREE.RingGeometry(telegraph ? 0.0 : 0.55, 1.0, 40), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false }));
+  m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); m.scale.setScalar(grow ? size * 0.2 : size);
+  scene.add(m);
+  const r = { obj: m, t: 0, life, size, grow, telegraph };
+  rings.push(r);
+  return r;
+}
+function updateRings(dt) {
+  for (let i = rings.length - 1; i >= 0; i--) {
+    const r = rings[i]; r.t += dt; const k = Math.min(1, r.t / r.life);
+    if (r.telegraph) { r.obj.material.opacity = 0.25 + 0.35 * Math.abs(Math.sin(r.t * 14)); r.obj.scale.setScalar(r.size * (0.3 + 0.7 * k)); }
+    else { if (r.grow) r.obj.scale.setScalar(r.size * (0.2 + 0.8 * (1 - Math.pow(1 - k, 3)))); r.obj.material.opacity = 0.9 * (1 - k); }
+    if (r.t >= r.life || r.dead) { scene.remove(r.obj); r.obj.geometry.dispose(); r.obj.material.dispose(); rings.splice(i, 1); }
+  }
+}
+
+// 法师法球
+const bolts = [];
+const boltGeo = new THREE.IcosahedronGeometry(0.16, 1);
+function castBolt(e) {
+  const from = new THREE.Vector3();
+  if (e.castBone) e.castBone.getWorldPosition(from); else from.copy(e.pos).add(new THREE.Vector3(0, 1.4, 0));
+  const target = new THREE.Vector3(hero.pos.x, hero.pos.y + 1.0, hero.pos.z);
+  const dir = target.sub(from).normalize();
+  const m = new THREE.Mesh(boltGeo, new THREE.MeshBasicMaterial({ color: 0xc08bff }));
+  const glow = new THREE.PointLight(0xa060ff, lowQuality ? 0 : 6, 4);
+  m.add(glow);
+  m.position.copy(from); scene.add(m);
+  bolts.push({ obj: m, vel: dir.multiplyScalar(7.5), t: 0, dmg: e.dmg, from: e });
+}
+function updateBolts(dt) {
+  for (let i = bolts.length - 1; i >= 0; i--) {
+    const b = bolts[i]; b.t += dt;
+    b.obj.position.addScaledVector(b.vel, dt);
+    b.obj.rotation.x += dt * 6; b.obj.rotation.y += dt * 9;
+    const p = b.obj.position;
+    let hit = false;
+    const dx = p.x - hero.pos.x, dz = p.z - hero.pos.z, dy = p.y - (hero.pos.y + 1.0);
+    if (dx * dx + dz * dz < 0.5 * 0.5 && Math.abs(dy) < 0.95) { damageHero(b.dmg, p); hit = true; }
+    if (!hit) for (const c of colliders) { if (p.x > c.minX && p.x < c.maxX && p.z > c.minZ && p.z < c.maxZ && p.y < c.top && p.y > (c.bottom || 0)) { hit = true; break; } }
+    if (hit || b.t > 2.6 || p.y < 0.05) {
+      spawnRing(p.x, p.z, 0xb070ff, 0.9, 0.35, { y: Math.max(0.04, p.y - 0.5) });
+      scene.remove(b.obj); b.obj.material.dispose(); bolts.splice(i, 1);
+    }
+  }
+}
+
+// ---------------- 波次 ----------------
+const WAVES = [
+  { title: '第 1 波 · 兽人小兵', list: [['grunt', -4, -3], ['grunt', 4, -2], ['grunt', 0, -5.5]] },
+  { title: '第 2 波 · 重甲兵和法师', list: [['grunt', -5, -2], ['grunt', 5, -1], ['knight', 0, -5], ['mage', -3, -6.5]] },
+  { title: '第 3 波 · 精锐小队', list: [['knight', -4, -4], ['knight', 4, -4], ['mage', -5.5, -6.5], ['mage', 5.5, -6.5], ['grunt', -2, 0], ['grunt', 2, 0]] },
+];
+function banner(text, sub = '', kind = '') {
+  const b = $('waveBanner');
+  b.querySelector('.t').textContent = text; b.querySelector('.s').textContent = sub;
+  b.className = 'wave-banner ' + kind; b.hidden = false;
+  void b.offsetWidth; b.classList.add('show');
+  clearTimeout(banner.tm); banner.tm = setTimeout(() => { b.classList.remove('show'); setTimeout(() => { b.hidden = true; }, 300); }, 2200);
+}
+function startWave(i) {
+  G.wave = i + 1; G.waveState = 'fighting';
+  const w = WAVES[i];
+  banner(w.title, '敌人 ' + w.list.length + ' 个', 'bad');
+  w.list.forEach(([type, x, z], k) => setTimeout(() => { if (G.state === 'playing' || G.state === 'ready') spawnEnemy(type, x, z); }, k * 260));
+  G.waveTimer = 0;
+}
+function spawnBoss() {
+  G.wave = WAVES.length + 1; G.waveState = 'boss'; G.bossActive = true;
+  const b = spawnEnemy('boss', 0, -5);
+  $('bossBar').hidden = false;
+  bossLight.position.set(0, 4, -5); bossLight.intensity = 30;
+  banner('Boss · 暗影领主', '小心它跃起砸地的冲击波（地上红圈）', 'boss');
+  shake = 0.6;
+  return b;
+}
+function updateWaves(dt) {
+  if (G.state !== 'playing') return;
+  const alive = enemies.filter((e) => !e.dead).length;
+  if (G.waveState === 'fighting') {
+    G.waveTimer += dt;
+    const w = WAVES[G.wave - 1];
+    if (G.waveTimer > 0.4 + w.list.length * 0.26 && alive === 0) {
+      G.waveState = 'cleared'; G.waveTimer = 0;
+      if (G.wave < WAVES.length) banner('第 ' + G.wave + ' 波清除！', '下一波马上来，先捡血瓶和金币', 'good');
+      else banner('三波全部清除！', 'Boss 要来了……', 'good');
+      if (G.hp < G.maxHp) { const heal = Math.min(15, G.maxHp - G.hp); G.hp += heal; floatText(hero.pos.clone().add(new THREE.Vector3(0, 2.0, 0)), '+' + heal + ' 血量', 'heal'); }
+    }
+  } else if (G.waveState === 'cleared') {
+    G.waveTimer += dt;
+    if (G.waveTimer > 3.0) { if (G.wave < WAVES.length) startWave(G.wave); else spawnBoss(); }
+  }
 }
 
 function spawnCrate(x, z, drop = null, y = 0) {
@@ -327,14 +507,13 @@ function heroDealDamage() {
   const f = hero.facing;
   let hitAny = false;
   for (const e of enemies) {
-    if (e.dead) continue;
-    if (e.type === 'boss' && !G.bossActive) continue;
+    if (e.dead || e.state === 'spawn') continue;
     const dx = e.pos.x - hero.pos.x, dz = e.pos.z - hero.pos.z;
     const dist = Math.hypot(dx, dz);
     if (dist > 2.3 + e.radius) continue;
     if (dist > 0.01 && Math.abs(angleDiff(Math.atan2(dx, dz), f)) > Math.PI * 0.42) continue;
     if (Math.abs(e.pos.y - hero.pos.y) > 1.5) continue;
-    damageEnemy(e, e.type === 'boss' ? 20 : 15, dist > 0.01 ? dx / dist : 0, dist > 0.01 ? dz / dist : 0);
+    damageEnemy(e, e.type === 'boss' ? 18 : 15, dist > 0.01 ? dx / dist : 0, dist > 0.01 ? dz / dist : 0);
     hitAny = true;
   }
   for (const c of crates) {
@@ -345,21 +524,56 @@ function heroDealDamage() {
     if (Math.abs(c.y - hero.pos.y) > 1.2) continue;
     breakCrate(c); hitAny = true;
   }
-  if (hitAny) { hitStop = 0.09; shake = 0.18; G.hitsLanded++; }
+  if (hitAny) { hitStop = 0.09; shake = Math.max(shake, 0.18); G.hitsLanded++; }
+}
+
+function hitSpark(pos, color = 0xffffff, size = 0.7) {
+  const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.25, 0), new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.95, depthWrite: false }));
+  m.position.copy(pos); m.scale.setScalar(size); scene.add(m);
+  sparks.push({ obj: m, t: 0, life: 0.18, size });
+}
+const sparks = [];
+function updateSparks(dt) {
+  for (let i = sparks.length - 1; i >= 0; i--) {
+    const s = sparks[i]; s.t += dt; const k = s.t / s.life;
+    s.obj.scale.setScalar(s.size * (1 + k * 2.2)); s.obj.material.opacity = 0.95 * (1 - k); s.obj.rotation.y += dt * 10;
+    if (k >= 1) { scene.remove(s.obj); s.obj.geometry.dispose(); s.obj.material.dispose(); sparks.splice(i, 1); }
+  }
 }
 
 function damageEnemy(e, dmg, nx, nz) {
+  e.alerted = true;
+  // 重甲兵：正面且不在出招/受击时用盾格挡，伤害减半
+  let blocked = false;
+  if (e.block && e.state !== 'attack' && e.state !== 'hit') {
+    const toHero = Math.atan2(hero.pos.x - e.pos.x, hero.pos.z - e.pos.z);
+    if (Math.abs(angleDiff(toHero, e.facing)) < Math.PI * 0.33) { blocked = true; dmg = Math.round(dmg * e.block); G.blocks++; }
+  }
   e.hp -= dmg;
-  flashMaterials(e.root, 0xff3030, 0.14);
-  floatText(e.pos.clone().add(new THREE.Vector3(0, e.type === 'boss' ? 3.4 : e.type === 'slime' ? 1.1 : 1.7, 0)), '-' + dmg, 'enemy');
-  e.pos.x += nx * 0.35; e.pos.z += nz * 0.35;
+  const head = e.pos.clone().add(new THREE.Vector3(0, e.barH - 0.25, 0));
+  flashMaterials(e.root, blocked ? 0x3060ff : 0xffffff, 0.12);                       // 命中闪白（格挡闪蓝）
+  hitSpark(e.pos.clone().add(new THREE.Vector3(-nx * e.radius, e.barH * 0.55, -nz * e.radius)), blocked ? 0x9cc8ff : 0xfff3c0, blocked ? 0.9 : 0.7);
+  floatText(head, (blocked ? '格挡 -' : '-') + dmg, blocked ? 'block' : 'enemy');
+  const kb = e.kb * (blocked ? 0.5 : 1);
+  e.kbx += nx * kb; e.kbz += nz * kb;                                                  // 击退（速度衰减）
   if (e.hp <= 0) {
-    e.dead = true; e.state = 'dead'; e.t = 0;
+    e.hp = 0; e.dead = true; e.state = 'dead'; e.t = 0;
     e.play('Death', { loop: false, fade: 0.08 });
     G.kills++;
-    if (e.type === 'boss') { G.bossDead = true; setTimeout(() => endGame(true), 2400); toast('Boss 被打败了！', 'good'); }
-    else if (e.type === 'goblin') { spawnPickup('key', e.pos.x, e.pos.z); toast('哥布林掉了一把钥匙！', 'good'); }
-    else { spawnPickup('coin', e.pos.x, e.pos.z); toast('史莱姆被打败了，掉了一枚金币', 'good'); }
+    shake = Math.max(shake, e.type === 'boss' ? 0.7 : 0.28); hitStop = Math.max(hitStop, e.type === 'boss' ? 0.35 : 0.12);
+    floatText(head.clone().add(new THREE.Vector3(0, 0.3, 0)), e.type === 'boss' ? '击败 Boss！' : '击败', 'kill');
+    if (e.type === 'boss') {
+      G.bossDead = true; bossLight.intensity = 0; $('bossBar').hidden = true;
+      for (const o of enemies) if (!o.dead) { o.hp = 0; damageEnemy(o, 0, 0, 0); }
+      toast('暗影领主被打败了！', 'good'); setTimeout(() => endGame(true), 2600);
+    } else if (e.type === 'knight' && !G.keyDropped) { G.keyDropped = true; spawnPickup('key', e.pos.x, e.pos.z); toast('重甲兵掉了一把钥匙！', 'good'); }
+    else if (e.type === 'mage' && Math.random() < 0.5) spawnPickup('potion', e.pos.x, e.pos.z);
+    else spawnPickup('coin', e.pos.x, e.pos.z);
+  } else if (blocked) {
+    // 格挡不打断
+  } else if (e.type === 'boss') {
+    if (e.state !== 'attack' && e.state !== 'skill' && e.hitCd <= 0) { e.state = 'hit'; e.t = 0; e.hitCd = 1.4; e.play('Hit', { loop: false, fade: 0.05 }); }
+    if (!e.enraged && e.hp < e.maxHp * 0.5) { e.enraged = true; e.speed *= 1.25; e.cooldown *= 0.75; e.skillCd = 4.5; toast('暗影领主狂暴了！', 'bad'); shake = 0.4; bossLight.color.setHex(0xff2010); }
   } else {
     e.state = 'hit'; e.t = 0;
     e.play('Hit', { loop: false, fade: 0.05 });
@@ -368,12 +582,14 @@ function damageEnemy(e, dmg, nx, nz) {
 
 function damageHero(dmg, from) {
   if (hero.invuln > 0 || G.state !== 'playing') return;
+  if (G.invincible) dmg = 0;
   G.hp = Math.max(0, G.hp - dmg);
   G.hurtCount++;
   hero.invuln = 0.8;
   if (hero.attackT < 0) { hero.hitT = 0.5; hero.anim = hero.anim === 'Hit' ? null : hero.anim; }
   hurtFlash(); shake = 0.25;
   floatText(hero.pos.clone().add(new THREE.Vector3(0, 2.1, 0)), '-' + dmg, 'player');
+  hitSpark(hero.pos.clone().add(new THREE.Vector3(0, 1.1, 0)), 0xff5040, 0.6);
   flashMaterials(hero.root, 0xff2020, 0.2);
   const dx = hero.pos.x - from.x, dz = hero.pos.z - from.z, d = Math.hypot(dx, dz) || 1;
   hero.pos.x += dx / d * 0.5; hero.pos.z += dz / d * 0.5;
@@ -411,7 +627,7 @@ function tryInteract() {
   if (!chest || G.chestOpened) return;
   const d = Math.hypot(chest.position.x - hero.pos.x, chest.position.z - hero.pos.z);
   if (d > 2.2) return;
-  if (G.keys <= 0) { toast('宝箱锁着，需要钥匙（打败哥布林会掉钥匙）', 'bad'); flashMaterials(chest, 0xff4020, 0.3); return; }
+  if (G.keys <= 0) { toast('宝箱锁着，需要钥匙（打败持盾重甲兵会掉钥匙）', 'bad'); flashMaterials(chest, 0xff4020, 0.3); return; }
   G.keys--; G.chestOpened = true; chestOpenT = 0;
   G.coins += 10; popStat('coinCount');
   toast('打开宝箱！获得 10 枚金币', 'good');
@@ -453,10 +669,13 @@ function updateHero(dt) {
   if (keys.has('KeyS') || keys.has('ArrowDown')) iz += 1;
   if (keys.has('KeyA') || keys.has('ArrowLeft')) ix -= 1;
   if (keys.has('KeyD') || keys.has('ArrowRight')) ix += 1;
+  const touchMag = Math.hypot(touch.x, touch.y);
+  if (touch.active && touchMag > 0.15) { ix = touch.x; iz = touch.y; }
   if (keys.has('KeyQ')) camYaw += dt * 1.8;
   if (keys.has('KeyR')) camYaw -= dt * 1.8;
   const moving = ix !== 0 || iz !== 0;
-  const speed = (keys.has('ShiftLeft') || keys.has('ShiftRight')) ? 7.2 : 4.6;
+  const runKey = keys.has('ShiftLeft') || keys.has('ShiftRight') || touch.run || (touch.active && touchMag > 0.95);
+  const speed = runKey ? 7.2 : 4.6;
   if (moving) {
     const fx = -Math.sin(camYaw), fz = -Math.cos(camYaw);
     const rx = Math.cos(camYaw), rz = -Math.sin(camYaw);
@@ -467,11 +686,11 @@ function updateHero(dt) {
     hero.facing += angleDiff(target, hero.facing) * Math.min(1, dt * 14);
   }
   hero.moving = moving;
-  hero.running = moving && (keys.has('ShiftLeft') || keys.has('ShiftRight'));
+  hero.running = moving && runKey;
   hero.root.rotation.y = hero.facing;
   if (attackQueued) { attackQueued = false; heroAttack(); }
   if (interactQueued) { interactQueued = false; tryInteract(); }
-  if (keys.has('Space') && hero.onGround) { hero.vy = 6.6; hero.onGround = false; }
+  if ((keys.has('Space') || touch.jump) && hero.onGround) { hero.vy = 6.6; hero.onGround = false; }
   hero.vy -= 18 * dt;
   hero.pos.y += hero.vy * dt;
   resolveCollisions(hero.pos, 0.38, hero.pos.y, 1.7);
@@ -494,57 +713,123 @@ function updateHero(dt) {
   updateFlash(hero.root, dt);
 }
 
-// ---------------- 敌人更新 ----------------
+// ---------------- 敌人更新：巡逻 → 发现主角追击 → 攻击；受击 Hit，没血 Death 后沉入地面消失 ----------------
+function enemyMove(e, dirX, dirZ, speed, dt, anim = 'Walk') {
+  e.pos.x += dirX * speed * dt; e.pos.z += dirZ * speed * dt;
+  const a = e.play(anim);
+  if (a) a.timeScale = THREE.MathUtils.clamp(speed / e.walkRef, 0.6, 2.0);
+}
+function pickWaypoint(e) {
+  const a = Math.random() * Math.PI * 2, r = 1.2 + Math.random() * 2.2;
+  e.wp = new THREE.Vector3(THREE.MathUtils.clamp(e.home.x + Math.cos(a) * r, -7, 7), 0, THREE.MathUtils.clamp(e.home.z + Math.sin(a) * r, -7.4, 14));
+}
 function updateEnemies(dt) {
-  for (const e of enemies) {
+  for (let i = enemies.length - 1; i >= 0; i--) {
+    const e = enemies[i];
     e.mixer.update(dt);
     updateFlash(e.root, dt);
-    if (e.type === 'boss' && !G.bossActive) continue;
+    updateHpBar(e, dt);
     if (e.dead) {
       e.t += dt;
-      if (e.t > 3 && e.root.visible) { e.root.position.y -= dt * 0.6; if (e.t > 4.5) e.root.visible = false; }
+      if (e.bar && e.t > 0.4) e.bar.sp.visible = false;
+      e.pos.x += e.kbx * dt; e.pos.z += e.kbz * dt; e.kbx *= Math.exp(-dt * 6); e.kbz *= Math.exp(-dt * 6);
+      const sinkAt = e.type === 'boss' ? 3.0 : 1.9;
+      if (e.t > sinkAt) e.root.position.y -= dt * 0.7;
+      if (e.t > sinkAt + 1.3 && !e.removed) {
+        e.removed = true; scene.remove(e.root);
+        e.root.traverse((o) => { if (o.isMesh || o.isSprite) { (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => { if (m.map && o.isSprite) m.map.dispose(); m.dispose(); }); } });
+        enemies.splice(i, 1);
+      }
+      continue;
+    }
+    if (e.state === 'spawn') {
+      e.t += dt; const k = Math.min(1, e.t / 0.6);
+      e.root.scale.setScalar(0.05 + 0.95 * (1 - Math.pow(1 - k, 3)));
+      if (k >= 1) { e.root.scale.setScalar(1); e.state = 'patrol'; e.t = 0; e.wait = 0.3; }
       continue;
     }
     const dx = hero.pos.x - e.pos.x, dz = hero.pos.z - e.pos.z;
-    const dist = Math.hypot(dx, dz);
+    const dist = Math.hypot(dx, dz) || 1e-4;
     const toHero = Math.atan2(dx, dz);
-    e.cd = Math.max(0, e.cd - dt);
+    e.cd = Math.max(0, e.cd - dt); e.hitCd = Math.max(0, e.hitCd - dt);
+    if (e.skillCd) e.skillCdT = Math.max(0, e.skillCdT - dt);
+    let faceTarget = toHero, turn = 8;
+    const heroOk = G.state === 'playing';
     if (e.state === 'hit') {
       e.t += dt;
-      if (e.t > 0.45) { e.state = 'chase'; e.play('Move' in e.actions ? 'Move' : 'Idle'); }
+      if (e.t > (e.type === 'boss' ? 0.5 : 0.42)) { e.state = 'chase'; e.t = 0; }
     } else if (e.state === 'attack') {
-      e.t += dt;
+      e.t += dt; turn = e.t < e.attackHitAt * 0.7 ? 5 : 0;
       if (!e.hitDone && e.t >= e.attackHitAt) {
         e.hitDone = true;
-        const dy = Math.abs(hero.pos.y - e.pos.y);
-        if (dist < e.range + 0.5 && dy < 1.5) damageHero(e.dmg, e.pos);
+        if (e.ranged) castBolt(e);
+        else {
+          const dy = Math.abs(hero.pos.y - e.pos.y);
+          const inFront = Math.abs(angleDiff(toHero, e.facing)) < Math.PI * 0.5;
+          if (dist < e.range + 0.6 && dy < 1.5 && inFront) damageHero(e.dmg, e.pos);
+          hitSpark(e.pos.clone().add(new THREE.Vector3(Math.sin(e.facing) * e.range * 0.8, 0.9, Math.cos(e.facing) * e.range * 0.8)), 0xffa060, e.type === 'boss' ? 1.4 : 0.6);
+        }
       }
-      if (e.t >= e.attackLen) { e.state = 'chase'; e.cd = e.cooldown; e.play('Move' in e.actions ? 'Move' : 'Idle'); }
+      if (e.t >= e.attackLen) { e.state = 'chase'; e.t = 0; e.cd = e.cooldown; }
+    } else if (e.state === 'skill') {
+      e.t += dt; turn = e.t < 0.5 ? 4 : 0;
+      if (e.tele) { e.tele.obj.position.x = e.pos.x + Math.sin(e.facing) * 1.4; e.tele.obj.position.z = e.pos.z + Math.cos(e.facing) * 1.4; }
+      if (!e.hitDone && e.t >= e.skillHitAt) {
+        e.hitDone = true;
+        const cx = e.pos.x + Math.sin(e.facing) * 1.4, cz = e.pos.z + Math.cos(e.facing) * 1.4;
+        if (e.tele) { e.tele.dead = true; e.tele = null; }
+        spawnRing(cx, cz, 0xff5030, e.skillRadius * 1.15, 0.6);
+        spawnRing(cx, cz, 0xffd080, e.skillRadius * 0.7, 0.45);
+        shake = Math.max(shake, 0.6); hitStop = Math.max(hitStop, 0.06);
+        const d2 = Math.hypot(hero.pos.x - cx, hero.pos.z - cz);
+        if (d2 < e.skillRadius && hero.pos.y < 1.2) { damageHero(e.skillDmg, new THREE.Vector3(cx, 0, cz)); }
+      }
+      if (e.t >= e.skillLen) { e.state = 'chase'; e.t = 0; e.cd = e.cooldown * 0.6; e.skillCdT = e.skillCd; }
     } else {
-      if (dist < e.aggro && dist > e.range * 0.85) {
-        e.pos.x += dx / dist * e.speed * dt; e.pos.z += dz / dist * e.speed * dt;
-        if (e.state !== 'chase') { e.state = 'chase'; e.play('Move' in e.actions ? 'Move' : 'Idle'); }
-      } else if (dist <= e.range * 0.85 && e.cd <= 0 && G.state === 'playing') {
-        e.state = 'attack'; e.t = 0; e.hitDone = false;
-        e.play('Attack', { loop: false, fade: 0.08 });
-      } else if (e.state !== 'idle' && dist >= e.aggro) { e.state = 'idle'; e.play('Idle'); }
-      e.facing += angleDiff(toHero, e.facing) * Math.min(1, dt * 8);
+      // 巡逻 / 追击
+      if (e.state === 'patrol' && (dist < e.aggro || e.alerted) && heroOk) {
+        e.state = 'chase'; e.alerted = true;
+        floatText(e.pos.clone().add(new THREE.Vector3(0, e.barH + 0.2, 0)), '!', 'alert');
+      }
+      if (e.state === 'chase' && dist > Math.max(e.aggro * 1.8, 14) && e.type !== 'boss') { e.state = 'patrol'; e.alerted = false; e.wp = null; }
+      if (e.state === 'patrol' || !heroOk) {
+        if (e.wait > 0) { e.wait -= dt; e.play('Idle'); faceTarget = e.facing; }
+        else {
+          if (!e.wp) pickWaypoint(e);
+          const wx = e.wp.x - e.pos.x, wz = e.wp.z - e.pos.z, wd = Math.hypot(wx, wz);
+          if (wd < 0.3) { e.wp = null; e.wait = 0.8 + Math.random() * 1.6; }
+          else { enemyMove(e, wx / wd, wz / wd, e.patrolSpeed, dt); faceTarget = Math.atan2(wx, wz); turn = 5; }
+        }
+      } else if (e.ranged) {
+        if (dist < e.keep - 0.6) enemyMove(e, -dx / dist, -dz / dist, e.speed * 0.8, dt);          // 后撤拉开距离
+        else if (dist > e.range * 0.85) enemyMove(e, dx / dist, dz / dist, e.speed, dt);
+        else e.play('Idle');
+        if (dist <= e.range && e.cd <= 0) { e.state = 'attack'; e.t = 0; e.hitDone = false; e.play('Attack', { loop: false, fade: 0.08 }); }
+      } else {
+        const canSkill = e.skillCd && e.skillCdT <= 0 && dist < 6.5;
+        if (canSkill) {
+          e.state = 'skill'; e.t = 0; e.hitDone = false; e.play('Skill', { loop: false, fade: 0.1 });
+          e.tele = spawnRing(e.pos.x + Math.sin(e.facing) * 1.4, e.pos.z + Math.cos(e.facing) * 1.4, 0xff2020, e.skillRadius, e.skillHitAt, { telegraph: true, grow: false });
+        } else if (dist > e.range * 0.85) enemyMove(e, dx / dist, dz / dist, e.speed, dt);
+        else if (e.cd <= 0) { e.state = 'attack'; e.t = 0; e.hitDone = false; e.play('Attack', { loop: false, fade: 0.08 }); }
+        else e.play('Idle');
+      }
     }
+    e.facing += angleDiff(faceTarget, e.facing) * Math.min(1, dt * turn);
     e.root.rotation.y = e.facing;
+    // 击退速度衰减
+    e.pos.x += e.kbx * dt; e.pos.z += e.kbz * dt;
+    const decay = Math.exp(-dt * 7); e.kbx *= decay; e.kbz *= decay;
     resolveCollisions(e.pos, e.radius, 0, 1.5);
     for (const o of enemies) {
       if (o === e || o.dead) continue;
       const sx = e.pos.x - o.pos.x, sz = e.pos.z - o.pos.z, sd = Math.hypot(sx, sz), min = e.radius + o.radius;
       if (sd > 1e-4 && sd < min) { e.pos.x += sx / sd * (min - sd) * 0.5; e.pos.z += sz / sd * (min - sd) * 0.5; }
     }
+    // 不和主角重叠
+    const hd = Math.hypot(e.pos.x - hero.pos.x, e.pos.z - hero.pos.z), hmin = e.radius + 0.38;
+    if (hd > 1e-4 && hd < hmin && Math.abs(hero.pos.y - e.pos.y) < 1.2) { e.pos.x += (e.pos.x - hero.pos.x) / hd * (hmin - hd); e.pos.z += (e.pos.z - hero.pos.z) / hd * (hmin - hd); }
     e.pos.y = groundHeight(e.pos.x, e.pos.z, 0.2);
-  }
-  if (!G.bossActive && hero.pos.z < -8.6) {
-    G.bossActive = true;
-    $('bossBar').hidden = false;
-    bossLight.intensity = 30;
-    toast('Boss 巨魔出现了！', 'bad');
-    shake = 0.5;
   }
 }
 
@@ -648,6 +933,7 @@ function updateHud() {
   $('keyCount').textContent = G.keys;
   $('keyIco').classList.toggle('have', G.keys > 0);
   $('enemyCount').textContent = enemies.filter((e) => !e.dead).length;
+  $('waveText').textContent = G.wave === 0 ? '-' : G.wave > WAVES.length ? 'Boss' : G.wave + ' / ' + WAVES.length;
   const boss = enemies.find((e) => e.type === 'boss');
   if (boss) { $('bossFill').style.width = Math.max(0, boss.hp / boss.maxHp) * 100 + '%'; $('bossText').textContent = Math.max(0, boss.hp) + ' / ' + boss.maxHp; }
 }
@@ -656,7 +942,11 @@ function endGame(win) {
   if (G.state !== 'playing') return;
   G.state = win ? 'won' : 'lost';
   $('endTitle').textContent = win ? '胜利！' : '你被打倒了';
-  $('endText').textContent = win ? ('打败了 Boss，收集了 ' + G.coins + ' 枚金币，打碎了 ' + G.cratesBroken + ' 个木箱。') : '再试一次吧。';
+  G.endTime = performance.now();
+  const secs = Math.round((G.endTime - G.startTime) / 1000);
+  $('endText').textContent = win ? ('打完 3 波敌人并击败暗影领主！用时 ' + Math.floor(secs / 60) + ' 分 ' + (secs % 60) + ' 秒，击败 ' + G.kills + ' 个敌人，剩余血量 ' + G.hp + '，金币 ' + G.coins + '。')
+    : ('倒在了第 ' + Math.min(G.wave, WAVES.length + 1) + ' 关（' + (G.wave > WAVES.length ? 'Boss 战' : '第 ' + G.wave + ' 波') + '），击败了 ' + G.kills + ' 个敌人。再试一次吧。');
+  $('endScreen').classList.toggle('lost', !win);
   $('endScreen').hidden = false;
 }
 
@@ -664,10 +954,6 @@ function endGame(win) {
 function buildWorld() {
   buildLevel();
   spawnHero();
-  spawnEnemy('slime', -2.5, 2);
-  spawnEnemy('slime', 3, 0);
-  spawnEnemy('goblin', 1, -4.5);
-  spawnEnemy('boss', 0, -14);
   spawnCrate(2.5, 5, 'coin');
   spawnCrate(-2, -1, 'potion');
   spawnCrate(5.5, 3, null);
@@ -680,7 +966,7 @@ function buildWorld() {
 
 async function main() {
   resize();
-  if (isMobile) $('mobileTip').hidden = false;
+  if (isMobile || new URLSearchParams(location.search).get('touch') === '1') { setupTouch(); if (isMobile) $('mobileTip').hidden = false; }
   $('mobileOk').onclick = () => { $('mobileTip').hidden = true; };
   try {
     await loadAll();
@@ -692,7 +978,7 @@ async function main() {
   $('loadText').textContent = '模型加载完成';
   $('startBtn').disabled = false;
   G.state = 'ready';
-  const start = () => { if (G.state === 'ready') { G.state = 'playing'; $('startScreen').hidden = true; toast('WASD 移动，Shift 加速跑，J 或鼠标左键挥剑'); } };
+  const start = () => { if (G.state === 'ready') { G.state = 'playing'; G.startTime = performance.now(); $('startScreen').hidden = true; startWave(0); } };
   $('startBtn').onclick = start;
   window.addEventListener('keydown', (e) => { if (e.code === 'Enter') start(); });
   $('restartBtn').onclick = () => location.reload();
@@ -712,6 +998,10 @@ function loop(now) {
   if (G.state === 'playing') {
     updateHero(simDt);
     updateEnemies(simDt);
+    updateWaves(simDt);
+    updateBolts(simDt);
+    updateRings(simDt);
+    updateSparks(simDt);
     updatePickups(simDt);
     updateShards(simDt);
     updateHud();
@@ -726,13 +1016,27 @@ function loop(now) {
 
 const api = {
   get state() { return { ...G, hero: hero ? { x: hero.pos.x, y: hero.pos.y, z: hero.pos.z, facing: hero.facing } : null,
-    enemies: enemies.map((e) => ({ type: e.type, hp: e.hp, dead: e.dead, state: e.state, x: e.pos.x, z: e.pos.z, anim: e.current ? e.current.getClip().name : null })),
+    enemies: enemies.map((e) => ({ type: e.type, hp: e.hp, maxHp: e.maxHp, dead: e.dead, state: e.state, x: e.pos.x, z: e.pos.z, anim: e.current ? e.current.getClip().name : null, clips: Object.keys(e.actions), bar: !!(e.bar && e.bar.sp.visible) })),
+    bolts: bolts.length, rings: rings.length,
     crates: crates.map((c) => ({ x: c.x, z: c.z, broken: c.broken })), shards: shards.length, pickups: pickups.filter((p) => !p.taken).map((p) => p.type),
     chestLidRotX: chestLid ? chestLid.rotation.x : null, swordParent: sword && sword.parent ? sword.parent.name : null, heroAnim: hero ? hero.anim : null, heroClips: hero ? Object.keys(hero.actions) : [], shardNames: shards.map(s=>s.obj.name), chestInfo: (() => { if(!chest) return null; const o={lidName: chestLid && chestLid.name, children: chest.children.map(c=>c.name+':'+(c.isMesh?'mesh':'node')), lidQ: chestLid && chestLid.quaternion.toArray().map(v=>+v.toFixed(2)), lidPos: chestLid && chestLid.position.toArray()}; if(chestLid){const bb=new THREE.Box3().setFromObject(chestLid); o.lidBox=[bb.min.toArray().map(v=>+v.toFixed(2)), bb.max.toArray().map(v=>+v.toFixed(2))];} return o; })(), debug: (() => { const o={}; for (const n of ['RightHand','LeftHand','Hips','Head']) { const bn=hero&&findBone(hero.root,n); if(bn){const v=new THREE.Vector3(); bn.getWorldPosition(v); o[n]=v.toArray().map(x=>+x.toFixed(2));} } if(sword){const v=new THREE.Vector3(); sword.getWorldPosition(v); o.sword=v.toArray().map(x=>+x.toFixed(2)); const t=sword.getObjectByName('BladeTip'); if(t){t.getWorldPosition(v); o.tip=v.toArray().map(x=>+x.toFixed(2));}} o.cam=camera.position.toArray().map(x=>+x.toFixed(2)); return o; })(), fps: fpsN / Math.max(fpsAcc, 1e-6) }; },
   teleport(x, z) { hero.pos.set(x, 0, z); },
   face(a) { hero.facing = a; hero.root.rotation.y = a; },
   setCam(yaw) { camYaw = yaw; },
-  start() { if (G.state === 'ready') { G.state = 'playing'; $('startScreen').hidden = true; } },
+  start() { if (G.state === 'ready') { G.state = 'playing'; G.startTime = performance.now(); $('startScreen').hidden = true; startWave(0); } },
+  // 仅供自动测试：精简状态、无敌、找到最近的敌人
+  get quick() { return { state: G.state, wave: G.wave, waveState: G.waveState, hp: G.hp, kills: G.kills, hitsLanded: G.hitsLanded, blocks: G.blocks, bossDead: G.bossDead,
+    attacking: hero ? hero.attackT >= 0 : false, alive: enemies.filter((e) => !e.dead && e.state !== 'spawn').length, bolts: bolts.length, rings: rings.length,
+    boss: (() => { const b = enemies.find((e) => e.type === 'boss'); return b ? { hp: b.hp, state: b.state, anim: b.current ? b.current.getClip().name : null } : null; })(), fps: fpsN / Math.max(fpsAcc, 1e-6) }; },
+  setInvincible(on) { G.invincible = !!on; },
+  nearestEnemy() { let best = null, bd = 1e9; for (const e of enemies) { if (e.dead || e.state === 'spawn') continue; const d = Math.hypot(e.pos.x - hero.pos.x, e.pos.z - hero.pos.z); if (d < bd) { bd = d; best = e; } } return best ? { type: best.type, x: best.pos.x, z: best.pos.z, dist: bd, hp: best.hp, state: best.state } : null; },
+  approachNearest(gap = 1.4, flank = false) {
+    let best = null, bd = 1e9; for (const e of enemies) { if (e.dead || e.state === 'spawn') continue; const d = Math.hypot(e.pos.x - hero.pos.x, e.pos.z - hero.pos.z); if (d < bd) { bd = d; best = e; } }
+    if (!best) return null;
+    let dx = best.pos.x - hero.pos.x, dz = best.pos.z - hero.pos.z, d = Math.hypot(dx, dz) || 1; dx /= d; dz /= d;
+    if (flank && best.block) { dx = Math.sin(best.facing); dz = Math.cos(best.facing); }   // 绕到持盾兵背后
+    hero.pos.set(best.pos.x - dx * gap, 0, best.pos.z - dz * gap); resolveCollisions(hero.pos, 0.38, 0, 1.7);
+    hero.facing = Math.atan2(best.pos.x - hero.pos.x, best.pos.z - hero.pos.z); hero.root.rotation.y = hero.facing; return best.type; },
 };
 
 main();
