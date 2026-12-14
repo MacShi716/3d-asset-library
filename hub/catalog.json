@@ -1,14 +1,14 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T00:39:18.917Z",
+  "generatedAt": "2026-12-14T00:45:31.303Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 24,
-  "modelCount": 258,
+  "packCount": 25,
+  "modelCount": 270,
   "formatTotals": {
-    "glb": 258,
-    "stl": 234,
-    "step": 204,
+    "glb": 270,
+    "stl": 246,
+    "step": 216,
     "3mf": 30
   },
   "packs": [
@@ -5099,6 +5099,433 @@
             "glb": 24840,
             "stl": 37384,
             "step": 256472
+          }
+        }
+      ]
+    },
+    {
+      "id": "kitchen-storage-pack",
+      "name": "厨房收纳配件 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 11356,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "kitchen-storage-pack/bag-sealing-clips-4",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "bag-sealing-clips-4",
+          "name": "封口夹 4 只",
+          "nameEn": "Bag Sealing Clips (4)",
+          "description": "每只 C 形卡环外 Ø22、内 Ø15，壁厚 3.5，长 50，开口约 5 mm，夹住零食袋/面粉袋口",
+          "category": "封口保鲜",
+          "material": "clip_red",
+          "dimensions": {
+            "x": 99.67,
+            "y": 22,
+            "z": 50,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1808,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.glb",
+            "stl": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.stl",
+            "step": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 56184,
+            "stl": 90484,
+            "step": 596474
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/cabinet-door-hook",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "cabinet-door-hook",
+          "name": "厨柜门挂钩",
+          "nameEn": "Cabinet Door Hook",
+          "description": "卡在厚 ≤19 mm 的厨柜门/抽屉板上，门外侧向外伸出 40 mm 的挂钩可挂抹布/垃圾袋/围裙，钩尖上翘 13，壁厚 5，宽 30",
+          "category": "挂钩",
+          "material": "door_hook",
+          "dimensions": {
+            "x": 69,
+            "y": 75,
+            "z": 30,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 44,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.glb",
+            "stl": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.stl",
+            "step": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2756,
+            "stl": 2284,
+            "step": 16404
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/egg-tray-12",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "egg-tray-12",
+          "name": "鸡蛋托 12 格",
+          "nameEn": "Egg Tray 12",
+          "description": "192x146x34，12 个 Ø40 深 28 的圆窝（4x3，孔距 46，窝壁 ≥6，底厚 6），放冰箱隔板或台面",
+          "category": "冰箱收纳",
+          "material": "egg_cream",
+          "dimensions": {
+            "x": 192,
+            "y": 146,
+            "z": 34,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3086,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.glb",
+            "stl": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.stl",
+            "step": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 93628,
+            "stl": 154384,
+            "step": 25343
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/knife-block-slots",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "knife-block-slots",
+          "name": "刀架（插槽式）",
+          "nameEn": "Knife Block Slots",
+          "description": "134x72x100，外壳壁厚 3、底厚 3，内置 8 片竖向隔片厚 3，形成 9 条 11 mm 宽的刀槽，刀片竖直插入",
+          "category": "刀具收纳",
+          "material": "knife_dark",
+          "dimensions": {
+            "x": 134,
+            "y": 72,
+            "z": 100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 156,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.glb",
+            "stl": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.stl",
+            "step": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 7496,
+            "stl": 7884,
+            "step": 47657
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/ladle-rest-tray",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "ladle-rest-tray",
+          "name": "汤勺锅铲托盘",
+          "nameEn": "Ladle Rest Tray",
+          "description": "230x80x28，底厚 3，壁厚 3，两端壁各有 16 宽 10 深的凹口架住勺柄，盘内接汤汁",
+          "category": "灶台",
+          "material": "ladle_green",
+          "dimensions": {
+            "x": 230,
+            "y": 80,
+            "z": 28,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 60,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.glb",
+            "stl": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.stl",
+            "step": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 3460,
+            "stl": 3084,
+            "step": 20366
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/mug-hook-rail",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "mug-hook-rail",
+          "name": "马克杯挂钩排",
+          "nameEn": "Mug Hook Rail",
+          "description": "壁挂，背板厚 6 + 2 个 Ø4.5 螺丝孔，3 个挂钩间距 75，臂长 44、厚 8，钩尖上翘 14，每个钩宽 22",
+          "category": "挂钩",
+          "material": "mug_wood",
+          "dimensions": {
+            "x": 50,
+            "y": 225,
+            "z": 22,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 342,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.glb",
+            "stl": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.stl",
+            "step": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 11920,
+            "stl": 17184,
+            "step": 27621
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/oil-bottle-tray",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "oil-bottle-tray",
+          "name": "油瓶调料托盘",
+          "nameEn": "Oil Bottle Tray",
+          "description": "Ø130x18，底厚 3，壁厚 3，中央 Ø74 定位圈（环壁 3、高 4），接住瓶底流下的油和酱汁",
+          "category": "灶台",
+          "material": "oil_amber",
+          "dimensions": {
+            "x": 130,
+            "y": 130,
+            "z": 18,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2048,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.glb",
+            "stl": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.stl",
+            "step": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 62272,
+            "stl": 102484,
+            "step": 8276
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/paper-towel-rack",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "paper-towel-rack",
+          "name": "壁挂厨房纸架（2 托架 + 1 杆）",
+          "nameEn": "Paper Towel Rack",
+          "description": "托架背板厚 6 带 2 个 Ø4.5 螺丝孔，伸出臂 52，顶部开口槽 Ø10.4 放杆；八角杆对边 9.6、长 280，适配宽 ≤260 的纸巾卷",
+          "category": "壁挂",
+          "material": "towel_white",
+          "dimensions": {
+            "x": 280,
+            "y": 86.8,
+            "z": 20,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 820,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.glb",
+            "stl": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.stl",
+            "step": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 26460,
+            "stl": 41084,
+            "step": 43594
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/pot-lid-rack",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "pot-lid-rack",
+          "name": "锅盖架",
+          "nameEn": "Pot Lid Rack",
+          "description": "120x148x90，底板厚 6，6 片隔板厚 4、间隔 24 形成 5 个竖放锅盖的槽，后侧脊板连接，上方开放",
+          "category": "锅具收纳",
+          "material": "rack_wood",
+          "dimensions": {
+            "x": 120,
+            "y": 148,
+            "z": 90,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 138,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.glb",
+            "stl": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.stl",
+            "step": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 6232,
+            "stl": 6984,
+            "step": 35713
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/sponge-caddy",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "sponge-caddy",
+          "name": "水槽海绵沥水架",
+          "nameEn": "Sponge Caddy",
+          "description": "120x75x40，底厚 3，壁厚 3，前壁降到高 20 方便取放，底面 4 条 90x5 沥水缝",
+          "category": "水槽",
+          "material": "sponge_yellow",
+          "dimensions": {
+            "x": 120,
+            "y": 75,
+            "z": 40,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 124,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.glb",
+            "stl": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.stl",
+            "step": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 5408,
+            "stl": 6284,
+            "step": 32444
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/utensil-crock",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "utensil-crock",
+          "name": "餐具沥水筒（筒身 + 接水盘）",
+          "nameEn": "Utensil Crock",
+          "description": "筒身 Ø90x120，壁厚 3、底厚 3，底部 7 个 Ø6 沥水孔；接水盘外 Ø106、高 12，壁厚 3、底厚 3",
+          "category": "餐具收纳",
+          "material": "crock_grey",
+          "dimensions": {
+            "x": 208,
+            "y": 106,
+            "z": 120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2240,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.glb",
+            "stl": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.stl",
+            "step": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 67360,
+            "stl": 112084,
+            "step": 19257
+          }
+        },
+        {
+          "id": "kitchen-storage-pack/wrap-foil-holder",
+          "packId": "kitchen-storage-pack",
+          "packName": "厨房收纳配件 3D 打印库",
+          "slug": "wrap-foil-holder",
+          "name": "保鲜膜盒壁挂托架",
+          "nameEn": "Wrap Foil Holder",
+          "description": "320x60x60，底板厚 5，后板厚 5 带 3 个 Ø4.5 螺丝孔，两端挡板厚 5，前沿高 12，托住 ≤300 mm 长的保鲜膜/锡纸盒",
+          "category": "壁挂",
+          "material": "wrap_blue",
+          "dimensions": {
+            "x": 320,
+            "y": 60,
+            "z": 60,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 490,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.png",
+          "formats": {
+            "glb": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.glb",
+            "stl": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.stl",
+            "step": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 15380,
+            "stl": 24584,
+            "step": 20700
           }
         }
       ]

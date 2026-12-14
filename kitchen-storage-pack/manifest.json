@@ -1,0 +1,891 @@
+{
+ "name": "kitchen-storage-pack",
+ "title_zh": "厨房收纳配件 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "bag-sealing-clips-4",
+   "name_zh": "封口夹 4 只",
+   "name_en": "Bag Sealing Clips (4)",
+   "category": "封口保鲜",
+   "default_material": "clip_red",
+   "highlights": "每只 C 形卡环外 Ø22、内 Ø15，壁厚 3.5，长 50，开口约 5 mm，夹住零食袋/面粉袋口",
+   "dimensions_mm": {
+    "x": 99.67,
+    "y": 22.0,
+    "z": 50.0
+   },
+   "volume_mm3": 37451.5,
+   "surface_area_mm2": 24328.2,
+   "triangles": 1808,
+   "vertices": 912,
+   "components": 4,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 4
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 4
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.49,
+    "design_min_wall_mm": 1.6,
+    "samples": 37546,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "C 轮廓竖直打印（轴线朝上），无需支撑；0.2 mm 层高；100% 填充以保持弹性；4 只并排",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 749.0,
+    "filament_est_g_petg_100pct": 47.6
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/bag-sealing-clips-4/bag-sealing-clips-4.glb",
+    "step": "models/bag-sealing-clips-4/bag-sealing-clips-4.step",
+    "stl": "models/bag-sealing-clips-4/bag-sealing-clips-4.stl",
+    "png": "models/bag-sealing-clips-4/bag-sealing-clips-4.png"
+   },
+   "file_bytes": {
+    "glb": 56184,
+    "step": 596474,
+    "stl": 90484,
+    "png": 51544
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/bag-sealing-clips-4.forma",
+   "pass": true,
+   "dimensions_note": "4 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "cabinet-door-hook",
+   "name_zh": "厨柜门挂钩",
+   "name_en": "Cabinet Door Hook",
+   "category": "挂钩",
+   "default_material": "door_hook",
+   "highlights": "卡在厚 ≤19 mm 的厨柜门/抽屉板上，门外侧向外伸出 40 mm 的挂钩可挂抹布/垃圾袋/围裙，钩尖上翘 13，壁厚 5，宽 30",
+   "dimensions_mm": {
+    "x": 69.0,
+    "y": 75.0,
+    "z": 30.0
+   },
+   "volume_mm3": 28440.0,
+   "surface_area_mm2": 13416.0,
+   "triangles": 44,
+   "vertices": 24,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：轮廓平放在热床，沿 30 mm 宽度堆叠；4 圈壁、40% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 948.0,
+    "filament_est_g_petg_100pct": 36.1
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/cabinet-door-hook/cabinet-door-hook.glb",
+    "step": "models/cabinet-door-hook/cabinet-door-hook.step",
+    "stl": "models/cabinet-door-hook/cabinet-door-hook.stl",
+    "png": "models/cabinet-door-hook/cabinet-door-hook.png"
+   },
+   "file_bytes": {
+    "glb": 2756,
+    "step": 16404,
+    "stl": 2284,
+    "png": 46648
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cabinet-door-hook.forma",
+   "pass": true
+  },
+  {
+   "id": "egg-tray-12",
+   "name_zh": "鸡蛋托 12 格",
+   "name_en": "Egg Tray 12",
+   "category": "冰箱收纳",
+   "default_material": "egg_cream",
+   "highlights": "192x146x34，12 个 Ø40 深 28 的圆窝（4x3，孔距 46，窝壁 ≥6，底厚 6），放冰箱隔板或台面",
+   "dimensions_mm": {
+    "x": 192.0,
+    "y": 146.0,
+    "z": 34.0
+   },
+   "volume_mm3": 531535.9,
+   "surface_area_mm2": 121254.1,
+   "triangles": 3086,
+   "vertices": 1545,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 26366,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "窝口朝上直立打印；3 圈壁、15% 填充；食品接触面见 README 清洁建议",
+    "recommended_material": "PETG（食品接触级）",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 28032.0,
+    "filament_est_g_petg_100pct": 675.1
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/egg-tray-12/egg-tray-12.glb",
+    "step": "models/egg-tray-12/egg-tray-12.step",
+    "stl": "models/egg-tray-12/egg-tray-12.stl",
+    "png": "models/egg-tray-12/egg-tray-12.png"
+   },
+   "file_bytes": {
+    "glb": 93628,
+    "step": 25343,
+    "stl": 154384,
+    "png": 65442
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/egg-tray-12.forma",
+   "pass": true
+  },
+  {
+   "id": "knife-block-slots",
+   "name_zh": "刀架（插槽式）",
+   "name_en": "Knife Block Slots",
+   "category": "刀具收纳",
+   "default_material": "knife_dark",
+   "highlights": "134x72x100，外壳壁厚 3、底厚 3，内置 8 片竖向隔片厚 3，形成 9 条 11 mm 宽的刀槽，刀片竖直插入",
+   "dimensions_mm": {
+    "x": 134.0,
+    "y": 72.0,
+    "z": 100.0
+   },
+   "volume_mm3": 287904.0,
+   "surface_area_mm2": 188852.0,
+   "triangles": 156,
+   "vertices": 80,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、20% 填充；隔片顶部开放，无悬垂",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9648.0,
+    "filament_est_g_petg_100pct": 365.6
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/knife-block-slots/knife-block-slots.glb",
+    "step": "models/knife-block-slots/knife-block-slots.step",
+    "stl": "models/knife-block-slots/knife-block-slots.stl",
+    "png": "models/knife-block-slots/knife-block-slots.png"
+   },
+   "file_bytes": {
+    "glb": 7496,
+    "step": 47657,
+    "stl": 7884,
+    "png": 77676
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/knife-block-slots.forma",
+   "pass": true
+  },
+  {
+   "id": "ladle-rest-tray",
+   "name_zh": "汤勺锅铲托盘",
+   "name_en": "Ladle Rest Tray",
+   "category": "灶台",
+   "default_material": "ladle_green",
+   "highlights": "230x80x28，底厚 3，壁厚 3，两端壁各有 16 宽 10 深的凹口架住勺柄，盘内接汤汁",
+   "dimensions_mm": {
+    "x": 230.0,
+    "y": 80.0,
+    "z": 28.0
+   },
+   "volume_mm3": 100032.0,
+   "surface_area_mm2": 68644.0,
+   "triangles": 60,
+   "vertices": 32,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印；3 圈壁、15% 填充；不要靠近明火和灶口",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 18400.0,
+    "filament_est_g_petg_100pct": 127.0
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/ladle-rest-tray/ladle-rest-tray.glb",
+    "step": "models/ladle-rest-tray/ladle-rest-tray.step",
+    "stl": "models/ladle-rest-tray/ladle-rest-tray.stl",
+    "png": "models/ladle-rest-tray/ladle-rest-tray.png"
+   },
+   "file_bytes": {
+    "glb": 3460,
+    "step": 20366,
+    "stl": 3084,
+    "png": 52747
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/ladle-rest-tray.forma",
+   "pass": true
+  },
+  {
+   "id": "mug-hook-rail",
+   "name_zh": "马克杯挂钩排",
+   "name_en": "Mug Hook Rail",
+   "category": "挂钩",
+   "default_material": "mug_wood",
+   "highlights": "壁挂，背板厚 6 + 2 个 Ø4.5 螺丝孔，3 个挂钩间距 75，臂长 44、厚 8，钩尖上翘 14，每个钩宽 22",
+   "dimensions_mm": {
+    "x": 50.0,
+    "y": 225.0,
+    "z": 22.0
+   },
+   "volume_mm3": 58286.4,
+   "surface_area_mm2": 23242.2,
+   "triangles": 342,
+   "vertices": 169,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39540,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：轮廓平放在热床；4 圈壁、40% 填充；螺丝孔上拱为 Ø4.5 小拱，可桥接",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 42.3,
+    "bed_contact_area_mm2": 2658.0,
+    "filament_est_g_petg_100pct": 74.0
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/mug-hook-rail/mug-hook-rail.glb",
+    "step": "models/mug-hook-rail/mug-hook-rail.step",
+    "stl": "models/mug-hook-rail/mug-hook-rail.stl",
+    "png": "models/mug-hook-rail/mug-hook-rail.png"
+   },
+   "file_bytes": {
+    "glb": 11920,
+    "step": 27621,
+    "stl": 17184,
+    "png": 51544
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/mug-hook-rail.forma",
+   "pass": true
+  },
+  {
+   "id": "oil-bottle-tray",
+   "name_zh": "油瓶调料托盘",
+   "name_en": "Oil Bottle Tray",
+   "category": "灶台",
+   "default_material": "oil_amber",
+   "highlights": "Ø130x18，底厚 3，壁厚 3，中央 Ø74 定位圈（环壁 3、高 4），接住瓶底流下的油和酱汁",
+   "dimensions_mm": {
+    "x": 130.0,
+    "y": 130.0,
+    "z": 18.0
+   },
+   "volume_mm3": 60652.4,
+   "surface_area_mm2": 41664.2,
+   "triangles": 2048,
+   "vertices": 1026,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、15% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 13267.9,
+    "filament_est_g_petg_100pct": 77.0
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/oil-bottle-tray/oil-bottle-tray.glb",
+    "step": "models/oil-bottle-tray/oil-bottle-tray.step",
+    "stl": "models/oil-bottle-tray/oil-bottle-tray.stl",
+    "png": "models/oil-bottle-tray/oil-bottle-tray.png"
+   },
+   "file_bytes": {
+    "glb": 62272,
+    "step": 8276,
+    "stl": 102484,
+    "png": 70549
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/oil-bottle-tray.forma",
+   "pass": true
+  },
+  {
+   "id": "paper-towel-rack",
+   "name_zh": "壁挂厨房纸架（2 托架 + 1 杆）",
+   "name_en": "Paper Towel Rack",
+   "category": "壁挂",
+   "default_material": "towel_white",
+   "highlights": "托架背板厚 6 带 2 个 Ø4.5 螺丝孔，伸出臂 52，顶部开口槽 Ø10.4 放杆；八角杆对边 9.6、长 280，适配宽 ≤260 的纸巾卷",
+   "dimensions_mm": {
+    "x": 280.0,
+    "y": 86.8,
+    "z": 20.0
+   },
+   "volume_mm3": 82631.3,
+   "surface_area_mm2": 26392.5,
+   "triangles": 820,
+   "vertices": 408,
+   "components": 3,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 37602,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "三件并排：托架侧躺，轮廓平放；八角杆以一个平面贴热床平放；托架 4 圈壁、40% 填充；杆 100% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 84.7,
+    "bed_contact_area_mm2": 4195.0,
+    "filament_est_g_petg_100pct": 104.9
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/paper-towel-rack/paper-towel-rack.glb",
+    "step": "models/paper-towel-rack/paper-towel-rack.step",
+    "stl": "models/paper-towel-rack/paper-towel-rack.stl",
+    "png": "models/paper-towel-rack/paper-towel-rack.png"
+   },
+   "file_bytes": {
+    "glb": 26460,
+    "step": 43594,
+    "stl": 41084,
+    "png": 59494
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/paper-towel-rack.forma",
+   "pass": true,
+   "dimensions_note": "3 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "pot-lid-rack",
+   "name_zh": "锅盖架",
+   "name_en": "Pot Lid Rack",
+   "category": "锅具收纳",
+   "default_material": "rack_wood",
+   "highlights": "120x148x90，底板厚 6，6 片隔板厚 4、间隔 24 形成 5 个竖放锅盖的槽，后侧脊板连接，上方开放",
+   "dimensions_mm": {
+    "x": 120.0,
+    "y": 148.0,
+    "z": 90.0
+   },
+   "volume_mm3": 378048.0,
+   "surface_area_mm2": 175152.0,
+   "triangles": 138,
+   "vertices": 71,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、20% 填充；隔板顶部开放无悬垂",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 17760.0,
+    "filament_est_g_petg_100pct": 480.1
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/pot-lid-rack/pot-lid-rack.glb",
+    "step": "models/pot-lid-rack/pot-lid-rack.step",
+    "stl": "models/pot-lid-rack/pot-lid-rack.stl",
+    "png": "models/pot-lid-rack/pot-lid-rack.png"
+   },
+   "file_bytes": {
+    "glb": 6232,
+    "step": 35713,
+    "stl": 6984,
+    "png": 75661
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/pot-lid-rack.forma",
+   "pass": true
+  },
+  {
+   "id": "sponge-caddy",
+   "name_zh": "水槽海绵沥水架",
+   "name_en": "Sponge Caddy",
+   "category": "水槽",
+   "default_material": "sponge_yellow",
+   "highlights": "120x75x40，底厚 3，壁厚 3，前壁降到高 20 方便取放，底面 4 条 90x5 沥水缝",
+   "dimensions_mm": {
+    "x": 120.0,
+    "y": 75.0,
+    "z": 40.0
+   },
+   "volume_mm3": 56718.0,
+   "surface_area_mm2": 41382.0,
+   "triangles": 124,
+   "vertices": 56,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立打印；3 圈壁、15% 填充；沥水缝从底面直接穿透，不需桥接",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 7200.0,
+    "filament_est_g_petg_100pct": 72.0
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/sponge-caddy/sponge-caddy.glb",
+    "step": "models/sponge-caddy/sponge-caddy.step",
+    "stl": "models/sponge-caddy/sponge-caddy.stl",
+    "png": "models/sponge-caddy/sponge-caddy.png"
+   },
+   "file_bytes": {
+    "glb": 5408,
+    "step": 32444,
+    "stl": 6284,
+    "png": 71090
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/sponge-caddy.forma",
+   "pass": true
+  },
+  {
+   "id": "utensil-crock",
+   "name_zh": "餐具沥水筒（筒身 + 接水盘）",
+   "name_en": "Utensil Crock",
+   "category": "餐具收纳",
+   "default_material": "crock_grey",
+   "highlights": "筒身 Ø90x120，壁厚 3、底厚 3，底部 7 个 Ø6 沥水孔；接水盘外 Ø106、高 12，壁厚 3、底厚 3",
+   "dimensions_mm": {
+    "x": 208.0,
+    "y": 106.0,
+    "z": 120.0
+   },
+   "volume_mm3": 149536.7,
+   "surface_area_mm2": 101970.1,
+   "triangles": 2240,
+   "vertices": 1110,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39746,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件并排：筒身开口朝上，接水盘开口朝上；3 圈壁、15% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 14980.0,
+    "filament_est_g_petg_100pct": 189.9
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/utensil-crock/utensil-crock.glb",
+    "step": "models/utensil-crock/utensil-crock.step",
+    "stl": "models/utensil-crock/utensil-crock.stl",
+    "png": "models/utensil-crock/utensil-crock.png"
+   },
+   "file_bytes": {
+    "glb": 67360,
+    "step": 19257,
+    "stl": 112084,
+    "png": 59865
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/utensil-crock.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "wrap-foil-holder",
+   "name_zh": "保鲜膜盒壁挂托架",
+   "name_en": "Wrap Foil Holder",
+   "category": "壁挂",
+   "default_material": "wrap_blue",
+   "highlights": "320x60x60，底板厚 5，后板厚 5 带 3 个 Ø4.5 螺丝孔，两端挡板厚 5，前沿高 12，托住 ≤300 mm 长的保鲜膜/锡纸盒",
+   "dimensions_mm": {
+    "x": 320.0,
+    "y": 60.0,
+    "z": 60.0
+   },
+   "volume_mm3": 213863.0,
+   "surface_area_mm2": 90036.9,
+   "triangles": 490,
+   "vertices": 241,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39877,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；3 圈壁、20% 填充；长度 320，需较大热床，也可沿对角线摆放",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 52.9,
+    "bed_contact_area_mm2": 19200.0,
+    "filament_est_g_petg_100pct": 271.6
+   },
+   "safety": "厨房使用与清洁建议见 README：耐热、食品接触、挂钩承重",
+   "files": {
+    "glb": "models/wrap-foil-holder/wrap-foil-holder.glb",
+    "step": "models/wrap-foil-holder/wrap-foil-holder.step",
+    "stl": "models/wrap-foil-holder/wrap-foil-holder.stl",
+    "png": "models/wrap-foil-holder/wrap-foil-holder.png"
+   },
+   "file_bytes": {
+    "glb": 15380,
+    "step": 20700,
+    "stl": 24584,
+    "png": 39499
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/wrap-foil-holder.forma",
+   "pass": true
+  }
+ ]
+}
