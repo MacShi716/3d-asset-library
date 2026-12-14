@@ -69,3 +69,6 @@ button:disabled { filter: grayscale(0.7); cursor: wait; }
   .hp-panel { width: 170px; }
   .stats { top: 74px; gap: 8px; font-size: 12px; }
 }
+
+/* 胜利/失败面板放到下方，露出主角和胜利动作 */
+#endScreen { align-items: flex-end; padding-bottom: 4vh; background: rgba(8, 10, 18, 0.28); }

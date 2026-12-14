@@ -231,11 +231,36 @@ function spawnHero() {
   sword = assets.sword.scene.clone(true);
   prepMeshes(sword);
   sword.position.set(0, 0.06, 0);
+  sword.rotation.x = Math.PI; // 剑身沿模型 +Y，手臂下垂后手骨 +Y 朝下，翻转 180° 让剑尖朝上，不插进地面
   hand.add(sword);
-  hero.vy = 0; hero.onGround = true; hero.attackT = -1; hero.attackHit = false; hero.invuln = 0; hero.walkPhase = 0; hero.facing = Math.PI;
-  hero.bones = {};
-  for (const n of ['RightArm', 'RightForeArm', 'LeftArm', 'LeftForeArm', 'LeftUpLeg', 'RightUpLeg']) hero.bones[n] = findBone(hero.root, n);
-  hero.baseQ = {}; for (const [n, b] of Object.entries(hero.bones)) hero.baseQ[n] = b.quaternion.clone();
+  hero.vy = 0; hero.onGround = true; hero.attackT = -1; hero.attackHit = false; hero.invuln = 0; hero.facing = Math.PI;
+  hero.anim = 'Idle'; hero.hitT = 0; hero.jumpStarted = false; hero.wasGround = true; hero.moving = false; hero.running = false;
+  hero.mixer.addEventListener('finished', (ev) => {
+    // 一次性动作（Attack / Hit / Jump 落地）播完后回到移动或待机
+    if (ev.action === hero.actions[hero.anim] && ['Attack', 'Hit', 'Jump'].includes(hero.anim)) hero.anim = null;
+  });
+}
+
+// 主角动画状态机：用模型自带的 Idle / Walk / Run / Attack / Jump / Hit / Death，AnimationMixer 淡入淡出切换
+function setHeroAnim(name, { fade = 0.18, loop = true, timeScale = 1, restart = false } = {}) {
+  if (hero.anim === name && !restart) { const c = hero.actions[name]; if (c) c.timeScale = timeScale; return; }
+  hero.anim = name;
+  const a = hero.play(name, { loop, fade });
+  if (a) a.timeScale = timeScale;
+}
+function updateHeroAnim() {
+  if (G.state === 'lost') { setHeroAnim('Death', { loop: false, fade: 0.12 }); return; }
+  if (G.state === 'won') { setHeroAnim('Wave', { loop: false, fade: 0.25 }); return; }
+  if (hero.anim === 'Death') return;
+  if (hero.attackT >= 0) { setHeroAnim('Attack', { loop: false, fade: 0.08, restart: false, timeScale: ATTACK_CLIP_SCALE }); return; }
+  if (hero.hitT > 0) { setHeroAnim('Hit', { loop: false, fade: 0.06 }); return; }
+  if (!hero.onGround) { setHeroAnim('Jump', { loop: false, fade: 0.12, timeScale: 1.0 }); return; }
+  if (hero.anim === 'Attack' || hero.anim === 'Hit') return; // 等 finished 事件清掉
+  if (hero.anim === 'Jump' && hero.actions.Jump && hero.actions.Jump.isRunning() && hero.actions.Jump.time < hero.actions.Jump.getClip().duration - 0.12) return; // 落地缓冲播完
+  if (hero.moving) {
+    if (hero.running) setHeroAnim('Run', { fade: 0.18, timeScale: 1.15 });
+    else setHeroAnim('Walk', { fade: 0.18, timeScale: 1.2 });
+  } else setHeroAnim('Idle', { fade: 0.22 });
 }
 
 function spawnEnemy(type, x, z) {
@@ -276,7 +301,8 @@ function spawnChest() {
 }
 
 // ---------------- 战斗 ----------------
-const ATTACK_LEN = 0.42, ATTACK_HIT_AT = 0.16;
+const ATTACK_LEN = 0.62, ATTACK_HIT_AT = 0.28; // 对应 Attack 动画：约第 10 帧（0.3 s）劈下
+const ATTACK_CLIP_SCALE = 1.0;
 function heroAttack() {
   if (hero.attackT >= 0 || G.state !== 'playing') return;
   hero.attackT = 0; hero.attackHit = false; G.attackCount++;
@@ -345,6 +371,7 @@ function damageHero(dmg, from) {
   G.hp = Math.max(0, G.hp - dmg);
   G.hurtCount++;
   hero.invuln = 0.8;
+  if (hero.attackT < 0) { hero.hitT = 0.5; hero.anim = hero.anim === 'Hit' ? null : hero.anim; }
   hurtFlash(); shake = 0.25;
   floatText(hero.pos.clone().add(new THREE.Vector3(0, 2.1, 0)), '-' + dmg, 'player');
   flashMaterials(hero.root, 0xff2020, 0.2);
@@ -420,13 +447,6 @@ function updatePickups(dt) {
 }
 
 // ---------------- 主角更新 ----------------
-const tmpQ = new THREE.Quaternion(), eul = new THREE.Euler();
-function rotateBone(name, x, y = 0, z = 0) {
-  const b = hero.bones[name]; if (!b) return;
-  tmpQ.setFromEuler(eul.set(x, y, z));
-  b.quaternion.copy(hero.baseQ[name]).multiply(tmpQ);
-}
-
 function updateHero(dt) {
   let ix = 0, iz = 0;
   if (keys.has('KeyW') || keys.has('ArrowUp')) iz -= 1;
@@ -436,7 +456,7 @@ function updateHero(dt) {
   if (keys.has('KeyQ')) camYaw += dt * 1.8;
   if (keys.has('KeyR')) camYaw -= dt * 1.8;
   const moving = ix !== 0 || iz !== 0;
-  const speed = 4.6;
+  const speed = (keys.has('ShiftLeft') || keys.has('ShiftRight')) ? 7.2 : 4.6;
   if (moving) {
     const fx = -Math.sin(camYaw), fz = -Math.cos(camYaw);
     const rx = Math.cos(camYaw), rz = -Math.sin(camYaw);
@@ -445,8 +465,9 @@ function updateHero(dt) {
     hero.pos.x += mx * speed * dt; hero.pos.z += mz * speed * dt;
     const target = Math.atan2(mx, mz);
     hero.facing += angleDiff(target, hero.facing) * Math.min(1, dt * 14);
-    hero.walkPhase += dt * 11;
   }
+  hero.moving = moving;
+  hero.running = moving && (keys.has('ShiftLeft') || keys.has('ShiftRight'));
   hero.root.rotation.y = hero.facing;
   if (attackQueued) { attackQueued = false; heroAttack(); }
   if (interactQueued) { interactQueued = false; tryInteract(); }
@@ -462,17 +483,9 @@ function updateHero(dt) {
     if (!hero.attackHit && hero.attackT >= ATTACK_HIT_AT) { hero.attackHit = true; heroDealDamage(); }
     if (hero.attackT >= ATTACK_LEN) hero.attackT = -1;
   }
+  if (hero.hitT > 0) hero.hitT -= dt;
+  updateHeroAnim();
   hero.mixer.update(dt);
-  const swing = hero.attackT >= 0 ? Math.sin(Math.min(1, hero.attackT / ATTACK_LEN) * Math.PI) : 0;
-  if (moving && hero.onGround) {
-    const s = Math.sin(hero.walkPhase);
-    rotateBone('LeftArm', s * 0.6); rotateBone('RightArm', -s * 0.6 - swing * 1.6, 0, swing * 0.6);
-    rotateBone('LeftUpLeg', -s * 0.55); rotateBone('RightUpLeg', s * 0.55);
-  } else {
-    rotateBone('LeftArm', 0); rotateBone('RightArm', -swing * 1.6, 0, swing * 0.6);
-    rotateBone('LeftUpLeg', 0); rotateBone('RightUpLeg', 0);
-  }
-  if (!hero.onGround) { rotateBone('LeftUpLeg', -0.6); rotateBone('RightUpLeg', 0.3); }
   if (hero.invuln > 0) {
     hero.invuln -= dt;
     hero.root.visible = Math.floor(hero.invuln * 12) % 2 === 0;
@@ -565,7 +578,25 @@ function updateShards(dt) {
 
 // ---------------- 镜头 ----------------
 const camPos = new THREE.Vector3(0, 4, 9.7);
+let endCamT = 0;
 function updateCamera(dt) {
+  if (G.state === 'won' || G.state === 'lost') {
+    endCamT = Math.min(1, endCamT + dt / 1.6);
+    const k = 1 - Math.pow(1 - endCamT, 3);
+    // 站在主角身后偏一侧、略高于头部，看向主角胸口；Boss 房里身后是门那边，仍在房间内
+    const side = hero.pos.x > 0 ? -1 : 1;
+    const focus = new THREE.Vector3(hero.pos.x, hero.pos.y + 1.05, hero.pos.z);
+    const ang = hero.facing + Math.PI + side * (0.45 + 0.25 * k);
+    const dist = 5.0 - 0.6 * k;
+    const desired = new THREE.Vector3(focus.x + Math.sin(ang) * dist, focus.y + 1.5, focus.z + Math.cos(ang) * dist);
+    desired.x = THREE.MathUtils.clamp(desired.x, -7.6, 7.6);
+    desired.z = THREE.MathUtils.clamp(desired.z, -17.6, 15.6);
+    if (hero.pos.z < -8 && desired.z > -8.4) desired.z = -8.4;
+    camPos.lerp(desired, 1 - Math.exp(-dt * 3));
+    camera.position.copy(camPos);
+    camera.lookAt(focus);
+    return;
+  }
   const focus = new THREE.Vector3(hero.pos.x, hero.pos.y + 1.4, hero.pos.z);
   const off = new THREE.Vector3(Math.sin(camYaw) * Math.cos(camPitch), Math.sin(camPitch), Math.cos(camYaw) * Math.cos(camPitch)).multiplyScalar(camDist);
   // 镜头不穿出外墙：沿视线方向缩短距离，并限制在场地内侧
@@ -661,7 +692,7 @@ async function main() {
   $('loadText').textContent = '模型加载完成';
   $('startBtn').disabled = false;
   G.state = 'ready';
-  const start = () => { if (G.state === 'ready') { G.state = 'playing'; $('startScreen').hidden = true; toast('WASD 移动，J 或鼠标左键挥剑'); } };
+  const start = () => { if (G.state === 'ready') { G.state = 'playing'; $('startScreen').hidden = true; toast('WASD 移动，Shift 加速跑，J 或鼠标左键挥剑'); } };
   $('startBtn').onclick = start;
   window.addEventListener('keydown', (e) => { if (e.code === 'Enter') start(); });
   $('restartBtn').onclick = () => location.reload();
@@ -685,7 +716,7 @@ function loop(now) {
     updateShards(simDt);
     updateHud();
   } else {
-    if (hero) hero.mixer.update(dt);
+    if (hero) { if (G.state === 'won' || G.state === 'lost') updateHeroAnim(); hero.mixer.update(dt); }
     for (const e of enemies) e.mixer.update(dt);
     for (const p of pickups) { p.t += dt; p.obj.rotation.y += dt * 2.2; p.obj.position.y = p.baseY + 0.15 + Math.sin(p.t * 3) * 0.08; }
   }
@@ -697,7 +728,7 @@ const api = {
   get state() { return { ...G, hero: hero ? { x: hero.pos.x, y: hero.pos.y, z: hero.pos.z, facing: hero.facing } : null,
     enemies: enemies.map((e) => ({ type: e.type, hp: e.hp, dead: e.dead, state: e.state, x: e.pos.x, z: e.pos.z, anim: e.current ? e.current.getClip().name : null })),
     crates: crates.map((c) => ({ x: c.x, z: c.z, broken: c.broken })), shards: shards.length, pickups: pickups.filter((p) => !p.taken).map((p) => p.type),
-    chestLidRotX: chestLid ? chestLid.rotation.x : null, swordParent: sword && sword.parent ? sword.parent.name : null, shardNames: shards.map(s=>s.obj.name), chestInfo: (() => { if(!chest) return null; const o={lidName: chestLid && chestLid.name, children: chest.children.map(c=>c.name+':'+(c.isMesh?'mesh':'node')), lidQ: chestLid && chestLid.quaternion.toArray().map(v=>+v.toFixed(2)), lidPos: chestLid && chestLid.position.toArray()}; if(chestLid){const bb=new THREE.Box3().setFromObject(chestLid); o.lidBox=[bb.min.toArray().map(v=>+v.toFixed(2)), bb.max.toArray().map(v=>+v.toFixed(2))];} return o; })(), debug: (() => { const o={}; for (const n of ['RightHand','LeftHand','Hips','Head']) { const bn=hero&&findBone(hero.root,n); if(bn){const v=new THREE.Vector3(); bn.getWorldPosition(v); o[n]=v.toArray().map(x=>+x.toFixed(2));} } if(sword){const v=new THREE.Vector3(); sword.getWorldPosition(v); o.sword=v.toArray().map(x=>+x.toFixed(2)); const t=sword.getObjectByName('BladeTip'); if(t){t.getWorldPosition(v); o.tip=v.toArray().map(x=>+x.toFixed(2));}} o.cam=camera.position.toArray().map(x=>+x.toFixed(2)); return o; })(), fps: fpsN / Math.max(fpsAcc, 1e-6) }; },
+    chestLidRotX: chestLid ? chestLid.rotation.x : null, swordParent: sword && sword.parent ? sword.parent.name : null, heroAnim: hero ? hero.anim : null, heroClips: hero ? Object.keys(hero.actions) : [], shardNames: shards.map(s=>s.obj.name), chestInfo: (() => { if(!chest) return null; const o={lidName: chestLid && chestLid.name, children: chest.children.map(c=>c.name+':'+(c.isMesh?'mesh':'node')), lidQ: chestLid && chestLid.quaternion.toArray().map(v=>+v.toFixed(2)), lidPos: chestLid && chestLid.position.toArray()}; if(chestLid){const bb=new THREE.Box3().setFromObject(chestLid); o.lidBox=[bb.min.toArray().map(v=>+v.toFixed(2)), bb.max.toArray().map(v=>+v.toFixed(2))];} return o; })(), debug: (() => { const o={}; for (const n of ['RightHand','LeftHand','Hips','Head']) { const bn=hero&&findBone(hero.root,n); if(bn){const v=new THREE.Vector3(); bn.getWorldPosition(v); o[n]=v.toArray().map(x=>+x.toFixed(2));} } if(sword){const v=new THREE.Vector3(); sword.getWorldPosition(v); o.sword=v.toArray().map(x=>+x.toFixed(2)); const t=sword.getObjectByName('BladeTip'); if(t){t.getWorldPosition(v); o.tip=v.toArray().map(x=>+x.toFixed(2));}} o.cam=camera.position.toArray().map(x=>+x.toFixed(2)); return o; })(), fps: fpsN / Math.max(fpsAcc, 1e-6) }; },
   teleport(x, z) { hero.pos.set(x, 0, z); },
   face(a) { hero.facing = a; hero.root.rotation.y = a; },
   setCam(yaw) { camYaw = yaw; },

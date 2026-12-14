@@ -3,7 +3,7 @@
  "title_zh": "动作游戏入门 3D 资产包",
  "title_en": "Action Game Starter 3D Asset Pack",
  "version": "1.0",
- "generated": "2026-12-14 10:38 KST",
+ "generated": "2026-12-14 11:28 KST",
  "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
@@ -842,7 +842,7 @@
    "name_zh": "主角（带骨骼）",
    "name_en": "Hero Character (rigged)",
    "category": "角色",
-   "description": "约 1.8 m 高的低面数人形角色，T 姿势，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+   "description": "约 1.8 m 高的低面数人形角色，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），绑定姿势为 T 姿势；带 8 段动画：Idle（待机呼吸，手臂自然下垂）、Wave（挥手）、Walk（走路循环）、Run（跑步循环）、Attack（挥剑劈砍）、Jump（跳跃）、Hit（受击）、Death（向后倒地）。除 Wave 举手外，各动画里手臂都从 T 姿势放下",
    "dimensions": {
     "x": 1.79,
     "y": 1.785,
@@ -969,6 +969,36 @@
     {
      "name": "Wave",
      "duration_s": 2.4,
+     "channels": 81
+    },
+    {
+     "name": "Walk",
+     "duration_s": 1.033,
+     "channels": 81
+    },
+    {
+     "name": "Run",
+     "duration_s": 0.7,
+     "channels": 81
+    },
+    {
+     "name": "Attack",
+     "duration_s": 0.633,
+     "channels": 81
+    },
+    {
+     "name": "Jump",
+     "duration_s": 0.833,
+     "channels": 81
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 81
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.533,
      "channels": 81
     }
    ]

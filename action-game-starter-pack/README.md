@@ -53,10 +53,21 @@
   `Hips, Spine, Spine1, Spine2, Neck, Head, HeadTop_End, LeftShoulder, LeftArm, LeftForeArm, LeftHand, RightShoulder, RightArm, RightForeArm, RightHand, LeftUpLeg, LeftLeg, LeftFoot, LeftToeBase, RightUpLeg, RightLeg, RightFoot, RightToeBase`。
 - 骨骼总数 27 根 = 原来的 23 根 + 4 根手指骨骼。
 - 蒙皮：先用 Blender 自动权重，自动权重漏掉的顶点再按到骨骼的距离补上。导出后检查：所有顶点权重之和为 1，每个顶点最多受 4 根骨骼影响。
-- 自带动画：
-  - `Idle`：待机呼吸，2.0 秒，首尾相同，可循环。
-  - `Wave`：右手举起挥手 3 次再放下，2.4 秒。
-- 手指：每只手有 2 节简易手指骨骼（LeftHandIndex1、LeftHandIndex2、RightHandIndex1、RightHandIndex2），是把四指合成一根的简化手指，可以做握紧、张开。原有 23 根骨骼的名称和层级没变，Idle、Wave 两段动画也不变（动画里手指保持默认姿势）。Mixamo 上传时会按自己的规则重新绑骨，这些手指骨骼不影响上传。
+- 自带动画（GLB 和 FBX 都包含全部 8 段；时长按 GLB 读回值）：
+
+| 动画 | 时长 | 循环 | 内容 |
+|---|---|---|---|
+| `Idle` | 2.03 s | 是 | 待机呼吸，双臂自然下垂 |
+| `Wave` | 2.4 s | 否 | 右手从下垂举起挥手 3 次再放下，左手保持下垂 |
+| `Walk` | 1.03 s | 是 | 走路，双腿交替，手臂反向摆动，手臂下垂 |
+| `Run` | 0.70 s | 是 | 跑步，步幅更大，身体前倾，手臂弯曲摆动 |
+| `Attack` | 0.63 s | 否 | 右手挥剑：第 6 帧左右举剑蓄力，第 10 帧左右向前下劈，之后收回 |
+| `Jump` | 0.83 s | 否 | 下蹲、起跳收腿、空中、落地缓冲；原地动画，位移由游戏控制 |
+| `Hit` | 0.53 s | 否 | 受击：上身和头后仰，双臂张开 |
+| `Death` | 1.53 s | 否 | 踉跄后仰，向后倒地躺平，停在最后一帧 |
+
+- 绑定姿势仍是 T 姿势（方便 Mixamo 等工具识别），各段动画里把手臂从 T 姿势旋下来，所以播放动画时不会是 T 字姿势。预览图 `hero-character.png` 显示的是 Idle 第 1 帧（手臂下垂）。
+- 手指：每只手有 2 节简易手指骨骼（LeftHandIndex1、LeftHandIndex2、RightHandIndex1、RightHandIndex2），是把四指合成一根的简化手指，可以做握紧、张开。原有 23 根骨骼的名称和层级没变，原有动画名称不变（动画里手指保持默认姿势）。Mixamo 上传时会按自己的规则重新绑骨，这些手指骨骼不影响上传。
 
 ## 敌人
 

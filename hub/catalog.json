@@ -1,6 +1,6 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T01:39:02.547Z",
+  "generatedAt": "2026-12-14T02:59:45.160Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
   "packCount": 27,
@@ -19,7 +19,7 @@
       "name": "动作游戏入门 3D 资产包",
       "nameEn": "Action Game Starter 3D Asset Pack",
       "version": "1.0",
-      "generated": "2026-12-14 10:38 KST",
+      "generated": "2026-12-14 11:28 KST",
       "unit": "m",
       "manifestKey": "models",
       "modelCount": 21,
@@ -646,7 +646,7 @@
           "slug": "hero-character",
           "name": "主角（带骨骼）",
           "nameEn": "Hero Character (rigged)",
-          "description": "约 1.8 m 高的低面数人形角色，T 姿势，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+          "description": "约 1.8 m 高的低面数人形角色，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），绑定姿势为 T 姿势；带 8 段动画：Idle（待机呼吸，手臂自然下垂）、Wave（挥手）、Walk（走路循环）、Run（跑步循环）、Attack（挥剑劈砍）、Jump（跳跃）、Hit（受击）、Death（向后倒地）。除 Wave 举手外，各动画里手臂都从 T 姿势放下",
           "category": "角色",
           "material": "PBR metallic-roughness（多材质槽，平面着色）",
           "dimensions": {
@@ -671,9 +671,9 @@
           },
           "formatCount": 3,
           "bytes": {
-            "glb": 91672,
-            "fbx": 363052,
-            "obj": 16187,
+            "glb": 193120,
+            "fbx": 1190780,
+            "obj": 17769,
             "mtl": 1651
           }
         },
@@ -11426,5 +11426,8 @@
       ]
     }
   ],
-  "warnings": []
+  "warnings": [
+    "skip demo: no manifest.json (未完工或非资产包)",
+    "skip shaoxing-water-town-pack: no manifest.json (未完工或非资产包)"
+  ]
 }
