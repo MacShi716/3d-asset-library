@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>程序化小岛 · nature-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="fade"></div>
+
+  <header id="topbar" class="panel">
+    <h1>🏝️ 程序化小岛</h1>
+    <form id="seedForm" autocomplete="off">
+      <input id="seedInput" type="text" maxlength="24" placeholder="输入种子" aria-label="种子">
+      <button id="seedGo" type="submit" class="btn small">生成</button>
+    </form>
+    <button id="newBtn" class="btn primary" type="button">🎲 新小岛</button>
+  </header>
+
+  <aside id="controls" class="panel">
+    <div class="row">
+      <span class="lbl">模式</span>
+      <div class="seg" role="group">
+        <button id="orbitBtn" class="btn seg-btn active" type="button" aria-pressed="true">🛰️ 环绕</button>
+        <button id="walkBtn" class="btn seg-btn" type="button" aria-pressed="false">🚶 行走</button>
+      </div>
+    </div>
+    <div class="row">
+      <label class="lbl" for="timeSlider">时间 <span id="timeLabel">12:00</span></label>
+      <input id="timeSlider" type="range" min="0" max="24" step="0.05" value="12" aria-label="昼夜时间">
+    </div>
+    <div class="row">
+      <button id="cycleBtn" class="btn small" type="button" aria-pressed="false">▶ 昼夜自动</button>
+      <div class="seg" role="group" aria-label="画质">
+        <button id="qLow" class="btn seg-btn" type="button">画质 低</button>
+        <button id="qHigh" class="btn seg-btn active" type="button">画质 高</button>
+      </div>
+    </div>
+    <div class="row">
+      <button id="muteBtn" class="btn small" type="button" aria-pressed="false">🔊 声音开</button>
+      <button id="windBtn" class="btn small active" type="button" aria-pressed="true">🍃 风吹动画</button>
+    </div>
+  </aside>
+
+  <div id="stats" class="panel">种子 <b id="statSeed">-</b> · 物体 <b id="statCount">0</b> · <b id="statFps">-</b> FPS</div>
+  <div id="hint" class="panel">环绕：拖动旋转 · 滚轮缩放 · 点「行走」在岛上散步</div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <div id="joystick" aria-label="虚拟摇杆"><div id="joyKnob"></div></div>
+  <button id="runBtn" class="btn" type="button">🏃</button>
+  <div id="loading" class="panel">正在生成小岛…</div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

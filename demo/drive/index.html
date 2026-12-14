@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>城市兜风 · 可动载具驾驶</title>
+<meta name="description" content="在环形赛道上驾驶 8 辆低多边形原创载具：漂移、车灯、开门、警笛、计时圈速。">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div class="hud-top">
+  <div class="lap-box">
+    <div class="lap-row"><span>圈数</span><b id="lapNum">0</b><span class="muted">/ <span id="lapTotal">3</span></span></div>
+    <div class="lap-row"><span>本圈</span><b id="curTime">0:00.00</b></div>
+    <div class="lap-row"><span>上圈</span><b id="lastTime">—</b></div>
+    <div class="lap-row best"><span>最佳</span><b id="bestTime">—</b></div>
+    <div class="cp-row" id="cpRow" aria-label="检查点进度"></div>
+  </div>
+  <div class="top-btns">
+    <button class="icon-btn" id="camBtn" type="button" title="切换视角 (C)">🎥</button>
+    <button class="icon-btn" id="nightBtn" type="button" title="白天 / 夜间 (N)" aria-pressed="false">🌙</button>
+    <button class="icon-btn" id="muteBtn" type="button" title="静音 / 开声音 (M)" aria-pressed="false">🔊</button>
+    <button class="icon-btn" id="helpBtn" type="button" title="操作说明">?</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="count" id="count" hidden></div>
+
+<aside class="garage" id="garage" aria-label="选车">
+  <div class="garage-head"><b>车库</b><span id="vehName">小轿车</span><button class="icon-btn small" id="garageToggle" type="button" aria-label="收起车库">▾</button></div>
+  <div class="cards" id="cards" role="listbox" aria-label="载具"></div>
+</aside>
+
+<div class="actions" id="actions">
+  <button class="act" id="lightBtn" type="button" aria-pressed="false"><span>💡</span>车灯<kbd>L</kbd></button>
+  <button class="act" id="doorBtn" type="button" aria-pressed="false"><span>🚪</span>车门<kbd>E</kbd></button>
+  <button class="act" id="sirenBtn" type="button" aria-pressed="false" hidden><span>🚨</span>警笛<kbd>H</kbd></button>
+  <button class="act" id="hornBtn" type="button"><span>📢</span>喇叭<kbd>F</kbd></button>
+  <button class="act" id="resetBtn" type="button"><span>🏁</span>重来<kbd>R</kbd></button>
+</div>
+
+<div class="speedo" id="speedo">
+  <svg viewBox="0 0 120 80" aria-hidden="true"><path class="sp-bg" d="M12 70 A48 48 0 0 1 108 70"/><path class="sp-fg" id="spArc" d="M12 70 A48 48 0 0 1 108 70"/></svg>
+  <div class="sp-num"><b id="speedNum">0</b><small>km/h</small></div>
+  <div class="sp-gear" id="gearNum">N</div>
+  <div class="drift-tag" id="driftTag">漂移!</div>
+</div>
+
+<div class="touch" id="touch" hidden>
+  <div class="touch-left">
+    <button class="tbtn steer" id="tLeft" type="button" aria-label="左转">◀</button>
+    <button class="tbtn steer" id="tRight" type="button" aria-label="右转">▶</button>
+  </div>
+  <div class="touch-right">
+    <button class="tbtn hand" id="tHand" type="button" aria-label="手刹">漂移</button>
+    <button class="tbtn brake" id="tBrake" type="button" aria-label="刹车">刹车</button>
+    <button class="tbtn gas" id="tGas" type="button" aria-label="油门">油门</button>
+  </div>
+</div>
+
+<div class="modal" id="result" hidden>
+  <div class="modal-card" role="dialog" aria-label="比赛结果">
+    <h2>🏁 完赛！</h2>
+    <p class="veh" id="resVeh"></p>
+    <table><tbody id="resLaps"></tbody></table>
+    <p class="res-best">最佳圈速 <b id="resBest"></b> <span id="resNew" class="new" hidden>新纪录!</span></p>
+    <div class="modal-btns"><button class="btn primary" id="againBtn" type="button">再来一局</button><button class="btn" id="closeResBtn" type="button">自由驾驶</button></div>
+  </div>
+</div>
+
+<div class="modal" id="help" hidden>
+  <div class="modal-card" role="dialog" aria-label="操作说明">
+    <h2>操作说明</h2>
+    <ul class="keys">
+      <li><kbd>W</kbd>/<kbd>↑</kbd> 油门，<kbd>S</kbd>/<kbd>↓</kbd> 刹车 / 倒车</li>
+      <li><kbd>A</kbd><kbd>D</kbd>/<kbd>←</kbd><kbd>→</kbd> 转向</li>
+      <li><kbd>空格</kbd> 手刹漂移（留下轮胎印和烟）</li>
+      <li><kbd>L</kbd> 车灯，<kbd>N</kbd> 白天/夜间</li>
+      <li><kbd>E</kbd> 开车门（停车时），<kbd>H</kbd> 警笛灯（警车）</li>
+      <li><kbd>F</kbd> 喇叭，<kbd>C</kbd> 视角，<kbd>R</kbd> 回到起点，<kbd>M</kbd> 静音</li>
+    </ul>
+    <p>按顺序通过 4 个检查点再过起终点线算一圈，共 3 圈。</p>
+    <div class="modal-btns"><button class="btn primary" id="closeHelpBtn" type="button">知道了</button></div>
+  </div>
+</div>
+
+<div class="loading" id="loading"><div class="spinner"></div><p id="loadingText">正在把车开进车库…</p></div>
+<div class="quality" id="qualityTag"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

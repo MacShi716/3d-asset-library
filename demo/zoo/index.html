@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>低多边形动物园 · animal-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🦁</span><div><h1>低多边形动物园</h1><p id="subtitle">点一只动物看看它 · 8 只动物 · animal-pack</p></div></div>
+    <div class="topbtns">
+      <button id="btnQuality" class="iconbtn" type="button" title="切换画质">画质：高</button>
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊 声音</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在加载动物… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <nav id="roster" aria-label="动物列表"></nav>
+
+  <div id="feedWrap">
+    <button id="btnFeed" class="feedbtn" type="button"><span class="fi">🥕</span><span>喂食</span></button>
+    <div id="feedCount" class="chip">已喂食 0 次</div>
+  </div>
+
+  <aside id="card" class="panel hidden" aria-live="polite">
+    <button id="cardClose" class="close" type="button" aria-label="关闭">✕</button>
+    <div class="cardhead">
+      <img id="cardImg" alt="">
+      <div>
+        <h2 id="cardName">—</h2>
+        <div id="cardEn" class="en"></div>
+        <div id="cardState" class="chip state">散步中</div>
+      </div>
+    </div>
+    <p id="cardInfo"></p>
+    <dl class="stats">
+      <div><dt>身高</dt><dd id="cardH">—</dd></div>
+      <div><dt>三角面</dt><dd id="cardTris">—</dd></div>
+      <div><dt>骨骼</dt><dd id="cardBones">—</dd></div>
+    </dl>
+    <div class="animbtns" id="animBtns"></div>
+    <div class="cardfoot">
+      <button id="btnFocus" class="smallbtn" type="button">🎯 镜头对准</button>
+      <button id="btnSpeak" class="smallbtn" type="button">🔊 叫一声</button>
+    </div>
+  </aside>
+
+  <div id="hint" class="hint">拖动旋转 · 滚轮/双指缩放 · 点动物选中</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+</div>
+<script type="module" src="./zoo.js"></script>
+</body>
+</html>

@@ -1,0 +1,800 @@
+{
+ "name": "nature-pack",
+ "title_zh": "自然场景包",
+ "title_en": "Nature Pack (low-poly stylized)",
+ "version": "1.0",
+ "generated": "2026-12-14 18:53 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型、材质和动画为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "demo": "../demo/island/index.html（程序化小岛：按种子生成，可环绕/行走）",
+ "count": 20,
+ "triangles_total": 3070,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "pine",
+   "name_zh": "松树",
+   "name_en": "Pine Tree",
+   "category": "树",
+   "description": "三层锥形树冠的低多边形松树，约 5.2 m 高，带 Wind 风吹循环动画（形变键，3 s）。适合山地和较高的草地。",
+   "dimensions": {
+    "x": 3.1,
+    "y": 5.25,
+    "z": 3.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3100.0,
+    3100.0,
+    5250.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 62,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/pine/pine.glb",
+    "fbx": "models/pine/pine.fbx",
+    "obj": "models/pine/pine.obj",
+    "mtl": "models/pine/pine.mtl",
+    "png": "models/pine/pine.png"
+   }
+  },
+  {
+   "slug": "oak",
+   "name_zh": "橡树",
+   "name_en": "Oak Tree",
+   "category": "树",
+   "description": "粗树干加三根分枝、圆润树冠的阔叶橡树，约 5.5 m 高，带 Wind 风吹循环动画。",
+   "dimensions": {
+    "x": 3.907,
+    "y": 5.455,
+    "z": 3.391,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3907.0,
+    3391.0,
+    5455.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 192,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/oak/oak.glb",
+    "fbx": "models/oak/oak.fbx",
+    "obj": "models/oak/oak.obj",
+    "mtl": "models/oak/oak.mtl",
+    "png": "models/oak/oak.png"
+   }
+  },
+  {
+   "slug": "birch",
+   "name_zh": "白桦",
+   "name_en": "Birch Tree",
+   "category": "树",
+   "description": "白色树干带黑色横纹、细长浅绿色树冠的白桦，约 6.1 m 高，带 Wind 风吹循环动画。",
+   "dimensions": {
+    "x": 2.218,
+    "y": 6.098,
+    "z": 1.945,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2218.0,
+    1945.0,
+    6098.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 140,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/birch/birch.glb",
+    "fbx": "models/birch/birch.fbx",
+    "obj": "models/birch/birch.obj",
+    "mtl": "models/birch/birch.mtl",
+    "png": "models/birch/birch.png"
+   }
+  },
+  {
+   "slug": "palm",
+   "name_zh": "棕榈树",
+   "name_en": "Palm Tree",
+   "category": "树",
+   "description": "弯曲树干、七片下垂叶片和三颗椰子的热带棕榈，约 4.1 m 高，带 Wind 风吹循环动画。适合沙滩。",
+   "dimensions": {
+    "x": 4.492,
+    "y": 4.114,
+    "z": 4.404,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4492.0,
+    4404.0,
+    4114.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 176,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/palm/palm.glb",
+    "fbx": "models/palm/palm.fbx",
+    "obj": "models/palm/palm.obj",
+    "mtl": "models/palm/palm.mtl",
+    "png": "models/palm/palm.png"
+   }
+  },
+  {
+   "slug": "dead-tree",
+   "name_zh": "枯树",
+   "name_en": "Dead Tree",
+   "category": "树",
+   "description": "没有叶子的枯树，灰色树干、几根虬曲枝杈和根部外露，约 4.3 m 高，带轻微 Wind 动画。",
+   "dimensions": {
+    "x": 3.327,
+    "y": 4.292,
+    "z": 1.644,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3327.0,
+    1644.0,
+    4292.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 152,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/dead-tree/dead-tree.glb",
+    "fbx": "models/dead-tree/dead-tree.fbx",
+    "obj": "models/dead-tree/dead-tree.obj",
+    "mtl": "models/dead-tree/dead-tree.mtl",
+    "png": "models/dead-tree/dead-tree.png"
+   }
+  },
+  {
+   "slug": "oak-autumn",
+   "name_zh": "秋色橡树",
+   "name_en": "Autumn Oak Tree",
+   "category": "树",
+   "description": "橡树的秋季变体：橙色主树冠，配黄色和红色的小树冠，带 Wind 风吹循环动画。",
+   "dimensions": {
+    "x": 3.719,
+    "y": 5.511,
+    "z": 3.647,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3719.0,
+    3647.0,
+    5511.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 192,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/oak-autumn/oak-autumn.glb",
+    "fbx": "models/oak-autumn/oak-autumn.fbx",
+    "obj": "models/oak-autumn/oak-autumn.obj",
+    "mtl": "models/oak-autumn/oak-autumn.mtl",
+    "png": "models/oak-autumn/oak-autumn.png"
+   }
+  },
+  {
+   "slug": "bush-round",
+   "name_zh": "圆灌木",
+   "name_en": "Round Bush",
+   "category": "灌木",
+   "description": "三个圆团组成的绿色灌木，约 1.1 m 高。",
+   "dimensions": {
+    "x": 1.994,
+    "y": 1.098,
+    "z": 1.386,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1994.0,
+    1386.0,
+    1098.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 60,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/bush-round/bush-round.glb",
+    "fbx": "models/bush-round/bush-round.fbx",
+    "obj": "models/bush-round/bush-round.obj",
+    "mtl": "models/bush-round/bush-round.mtl",
+    "png": "models/bush-round/bush-round.png"
+   }
+  },
+  {
+   "slug": "bush-berry",
+   "name_zh": "浆果灌木",
+   "name_en": "Berry Bush",
+   "category": "灌木",
+   "description": "深绿色灌木上点缀七颗红色浆果，约 1.0 m 高。",
+   "dimensions": {
+    "x": 1.732,
+    "y": 1.041,
+    "z": 1.314,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1732.0,
+    1314.0,
+    1041.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 180,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/bush-berry/bush-berry.glb",
+    "fbx": "models/bush-berry/bush-berry.fbx",
+    "obj": "models/bush-berry/bush-berry.obj",
+    "mtl": "models/bush-berry/bush-berry.mtl",
+    "png": "models/bush-berry/bush-berry.png"
+   }
+  },
+  {
+   "slug": "rock-small",
+   "name_zh": "小石头",
+   "name_en": "Small Rock",
+   "category": "岩石",
+   "description": "拳头到膝盖大小的扁平小石头，约 0.3 m 高。",
+   "dimensions": {
+    "x": 0.665,
+    "y": 0.311,
+    "z": 0.576,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    665.0,
+    576.0,
+    311.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 20,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/rock-small/rock-small.glb",
+    "fbx": "models/rock-small/rock-small.fbx",
+    "obj": "models/rock-small/rock-small.obj",
+    "mtl": "models/rock-small/rock-small.mtl",
+    "png": "models/rock-small/rock-small.png"
+   }
+  },
+  {
+   "slug": "rock-medium",
+   "name_zh": "中石头",
+   "name_en": "Medium Rock",
+   "category": "岩石",
+   "description": "约 0.8 m 高的中等石头，顶部有一片苔藓。",
+   "dimensions": {
+    "x": 1.457,
+    "y": 0.802,
+    "z": 1.292,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1457.0,
+    1292.0,
+    802.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 40,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/rock-medium/rock-medium.glb",
+    "fbx": "models/rock-medium/rock-medium.fbx",
+    "obj": "models/rock-medium/rock-medium.obj",
+    "mtl": "models/rock-medium/rock-medium.mtl",
+    "png": "models/rock-medium/rock-medium.png"
+   }
+  },
+  {
+   "slug": "rock-large",
+   "name_zh": "大石头",
+   "name_en": "Large Rock",
+   "category": "岩石",
+   "description": "约 1.5 m 高的大石头。",
+   "dimensions": {
+    "x": 3.027,
+    "y": 1.513,
+    "z": 2.446,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3027.0,
+    2446.0,
+    1513.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 80,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/rock-large/rock-large.glb",
+    "fbx": "models/rock-large/rock-large.fbx",
+    "obj": "models/rock-large/rock-large.obj",
+    "mtl": "models/rock-large/rock-large.mtl",
+    "png": "models/rock-large/rock-large.png"
+   }
+  },
+  {
+   "slug": "rock-boulder",
+   "name_zh": "巨石",
+   "name_en": "Boulder",
+   "category": "岩石",
+   "description": "约 2.7 m 高的巨石，顶部有苔藓。",
+   "dimensions": {
+    "x": 5.29,
+    "y": 2.656,
+    "z": 4.135,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5290.0,
+    4135.0,
+    2656.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 100,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/rock-boulder/rock-boulder.glb",
+    "fbx": "models/rock-boulder/rock-boulder.fbx",
+    "obj": "models/rock-boulder/rock-boulder.obj",
+    "mtl": "models/rock-boulder/rock-boulder.mtl",
+    "png": "models/rock-boulder/rock-boulder.png"
+   }
+  },
+  {
+   "slug": "cliff-piece",
+   "name_zh": "悬崖块",
+   "name_en": "Cliff Piece",
+   "category": "岩石",
+   "description": "约 6.6 m 宽、4.8 m 高的悬崖岩壁块，由三块岩石拼成，顶部覆苔藓。",
+   "dimensions": {
+    "x": 6.641,
+    "y": 4.763,
+    "z": 3.236,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6641.0,
+    3236.0,
+    4763.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 80,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/cliff-piece/cliff-piece.glb",
+    "fbx": "models/cliff-piece/cliff-piece.fbx",
+    "obj": "models/cliff-piece/cliff-piece.obj",
+    "mtl": "models/cliff-piece/cliff-piece.mtl",
+    "png": "models/cliff-piece/cliff-piece.png"
+   }
+  },
+  {
+   "slug": "grass-clump",
+   "name_zh": "草丛",
+   "name_en": "Grass Clump",
+   "category": "小物件",
+   "description": "九片草叶组成的草丛，约 0.6 m 高，带 Wind 风吹循环动画。",
+   "dimensions": {
+    "x": 0.374,
+    "y": 0.586,
+    "z": 0.513,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    374.0,
+    513.0,
+    586.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 27,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/grass-clump/grass-clump.glb",
+    "fbx": "models/grass-clump/grass-clump.fbx",
+    "obj": "models/grass-clump/grass-clump.obj",
+    "mtl": "models/grass-clump/grass-clump.mtl",
+    "png": "models/grass-clump/grass-clump.png"
+   }
+  },
+  {
+   "slug": "flower-patch",
+   "name_zh": "花丛",
+   "name_en": "Flower Patch",
+   "category": "小物件",
+   "description": "红、黄、白、紫五朵小花和几片草叶组成的花丛。",
+   "dimensions": {
+    "x": 0.779,
+    "y": 0.409,
+    "z": 0.841,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    779.0,
+    841.0,
+    409.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 764,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/flower-patch/flower-patch.glb",
+    "fbx": "models/flower-patch/flower-patch.fbx",
+    "obj": "models/flower-patch/flower-patch.obj",
+    "mtl": "models/flower-patch/flower-patch.mtl",
+    "png": "models/flower-patch/flower-patch.png"
+   }
+  },
+  {
+   "slug": "mushroom",
+   "name_zh": "蘑菇",
+   "name_en": "Mushrooms",
+   "category": "小物件",
+   "description": "一大两小三只蘑菇，红色蘑菇伞上有白点。",
+   "dimensions": {
+    "x": 0.726,
+    "y": 0.404,
+    "z": 0.455,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    726.0,
+    455.0,
+    404.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 240,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/mushroom/mushroom.glb",
+    "fbx": "models/mushroom/mushroom.fbx",
+    "obj": "models/mushroom/mushroom.obj",
+    "mtl": "models/mushroom/mushroom.mtl",
+    "png": "models/mushroom/mushroom.png"
+   }
+  },
+  {
+   "slug": "log",
+   "name_zh": "倒木",
+   "name_en": "Fallen Log",
+   "category": "小物件",
+   "description": "横躺的倒木，两端是浅色切面，带一截断枝和苔藓，约 2.5 m 长。",
+   "dimensions": {
+    "x": 2.46,
+    "y": 0.987,
+    "z": 0.809,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2460.0,
+    809.0,
+    987.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 120,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/log/log.glb",
+    "fbx": "models/log/log.fbx",
+    "obj": "models/log/log.obj",
+    "mtl": "models/log/log.mtl",
+    "png": "models/log/log.png"
+   }
+  },
+  {
+   "slug": "stump",
+   "name_zh": "树桩",
+   "name_en": "Tree Stump",
+   "category": "小物件",
+   "description": "带浅色切面和三条外露树根的树桩，约 0.66 m 高。",
+   "dimensions": {
+    "x": 1.003,
+    "y": 0.661,
+    "z": 0.994,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1003.0,
+    994.0,
+    661.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 92,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/stump/stump.glb",
+    "fbx": "models/stump/stump.fbx",
+    "obj": "models/stump/stump.obj",
+    "mtl": "models/stump/stump.mtl",
+    "png": "models/stump/stump.png"
+   }
+  },
+  {
+   "slug": "reeds",
+   "name_zh": "芦苇",
+   "name_en": "Reeds",
+   "category": "小物件",
+   "description": "七根芦苇，其中几根带褐色香蒲穗，约 1.7 m 高，带 Wind 风吹循环动画。适合水边。",
+   "dimensions": {
+    "x": 0.722,
+    "y": 1.673,
+    "z": 0.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    722.0,
+    500.0,
+    1673.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 133,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [
+    {
+     "name": "Wind",
+     "duration_s": 3.0,
+     "loop": true,
+     "type": "形变键 Wind_A / Wind_B"
+    }
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/reeds/reeds.glb",
+    "fbx": "models/reeds/reeds.fbx",
+    "obj": "models/reeds/reeds.obj",
+    "mtl": "models/reeds/reeds.mtl",
+    "png": "models/reeds/reeds.png"
+   }
+  },
+  {
+   "slug": "lily-pad",
+   "name_zh": "荷叶",
+   "name_en": "Lily Pads",
+   "category": "小物件",
+   "description": "一大一小两片带缺口的荷叶，配一朵粉色睡莲。适合浅水。",
+   "dimensions": {
+    "x": 1.615,
+    "y": 0.136,
+    "z": 1.207,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1615.0,
+    1207.0,
+    136.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 220,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "origin": "底面中心（最低点 y=0）",
+   "materials": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/lily-pad/lily-pad.glb",
+    "fbx": "models/lily-pad/lily-pad.fbx",
+    "obj": "models/lily-pad/lily-pad.obj",
+    "mtl": "models/lily-pad/lily-pad.mtl",
+    "png": "models/lily-pad/lily-pad.png"
+   }
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>太空飞行 · spaceship-pack</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="view"></canvas>
+
+  <div id="hud">
+    <div class="hud-left">
+      <div class="stat score-box"><span class="lbl">得分</span><span id="score" class="val">0</span></div>
+      <div class="stat"><span class="lbl">最高</span><span id="best" class="val small">0</span></div>
+    </div>
+    <div class="hud-mid">
+      <div class="bar-row"><span class="lbl">护盾</span><div class="bar"><div id="shieldBar" class="fill shield"></div></div><span id="shieldVal" class="num">100</span></div>
+      <div class="bar-row"><span class="lbl">加速</span><div class="bar"><div id="boostBar" class="fill boost"></div></div><span id="boostVal" class="num">100</span></div>
+      <div id="speedTag" class="speed">速度 0</div>
+    </div>
+    <div class="hud-right">
+      <canvas id="radar" width="140" height="140" aria-label="雷达"></canvas>
+      <div class="tools">
+        <button id="btnPause" class="tbtn" title="暂停 (P / Esc)" aria-label="暂停">⏸</button>
+        <button id="btnMute" class="tbtn" title="静音 (M)" aria-label="静音">🔊</button>
+        <button id="btnQuality" class="tbtn" title="画质切换" aria-label="画质">✨高</button>
+        <button id="btnRestart" class="tbtn" title="重新开始 (R)" aria-label="重新开始">↻</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="crosshair" aria-hidden="true"></div>
+  <div id="hitMarker" aria-hidden="true">✕</div>
+  <div id="damageFlash" aria-hidden="true"></div>
+  <div id="boostLines" aria-hidden="true"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <div id="touchUI">
+    <div id="joystick" aria-label="虚拟摇杆"><div id="joyKnob"></div></div>
+    <button id="btnFire" class="cbtn fire" aria-label="开火">🔥<span>开火</span></button>
+    <button id="btnBoost" class="cbtn boostb" aria-label="加速">⚡<span>加速</span></button>
+  </div>
+
+  <div id="help" class="help">WASD / 方向键 或 鼠标 转向 · 空格 / 点击 开火 · Shift 加速 · P 暂停 · R 重开 · M 静音</div>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel">
+      <h1>🚀 太空飞行</h1>
+      <p class="sub">spaceship-pack · 原创低多边形模型</p>
+      <p>驾驶战斗机穿越空间站旁的小行星带，击落敌方无人机、打碎小行星，收集补给箱。</p>
+      <ul class="keys">
+        <li><b>电脑</b>：WASD / 方向键转向，移动鼠标瞄准转向，空格或鼠标左键开火，Shift 加速</li>
+        <li><b>手机</b>：左侧摇杆转向，右侧「开火」「加速」按钮</li>
+      </ul>
+      <p>最高分：<b id="startBest">0</b></p>
+      <button id="btnStart" class="big">▶ 开始飞行</button>
+    </div>
+  </div>
+
+  <div id="pauseScreen" class="overlay hidden">
+    <div class="panel">
+      <h2>⏸ 已暂停</h2>
+      <p>得分 <b id="pauseScore">0</b></p>
+      <div class="row"><button id="btnResume" class="big">▶ 继续</button><button id="btnPauseRestart" class="big alt">↻ 重新开始</button></div>
+    </div>
+  </div>
+
+  <div id="overScreen" class="overlay hidden">
+    <div class="panel">
+      <h2>💥 飞船被摧毁</h2>
+      <p>本次得分 <b id="overScore">0</b> · 最高分 <b id="overBest">0</b></p>
+      <p id="newBest" class="newbest hidden">🏆 新纪录！</p>
+      <button id="btnOverRestart" class="big">↻ 再来一局</button>
+    </div>
+  </div>
+
+  <div id="loading" class="loading">正在加载模型…</div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

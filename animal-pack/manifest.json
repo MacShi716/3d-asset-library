@@ -1,0 +1,1088 @@
+{
+ "name": "animal-pack",
+ "title_zh": "低多边形动物包",
+ "title_en": "Low-Poly Animal Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 19:06 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、刚性部件绑定与关键帧动画；未使用 forma",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/zoo/index.html（低多边形动物园：8 只动物散步、点击选中、播放动作、喂食）",
+ "count": 8,
+ "triangles_total": 5714,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "dog",
+   "name_zh": "小狗",
+   "name_en": "Dog",
+   "category": "动物·犬科",
+   "description": "约 0.81 m 高（到耳朵）的棕色小狗：垂耳、奶油色口鼻和胸脯。22 根骨骼（躯干、颈、头、双耳、两段尾巴、四条腿各三段）；动画 Idle（呼吸、摇尾巴、耳朵动）、Walk（原地四足行走循环）、Sit（后腿折叠坐下，前腿撑地）",
+   "dimensions": {
+    "x": 0.292,
+    "y": 0.811,
+    "z": 1.117,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    291.5,
+    1117.0,
+    810.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 660,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "DogRig",
+    "Dog",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "EarL",
+    "EarR",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/dog/dog.glb",
+    "fbx": "models/dog/dog.fbx",
+    "obj": "models/dog/dog.obj",
+    "mtl": "models/dog/dog.mtl",
+    "png": "models/dog/dog.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 22,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "EarL",
+     "EarR",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1374,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 66
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 66
+    },
+    {
+     "name": "Sit",
+     "duration_s": 2.0,
+     "channels": 66
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Sit": 48,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Sit": 60,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.2915,
+     0.8105,
+     1.117
+    ]
+   }
+  },
+  {
+   "slug": "cat",
+   "name_zh": "小猫",
+   "name_en": "Cat",
+   "category": "动物·猫科",
+   "description": "约 0.63 m 高（含耳朵）的灰色小猫：白胸、白袜子、粉色耳内、竖起的长尾巴。22 根骨骼；动画 Idle、Walk、Sit（坐下）",
+   "dimensions": {
+    "x": 0.214,
+    "y": 0.627,
+    "z": 0.991,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    214.1,
+    991.2,
+    627.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 736,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "CatRig",
+    "Cat",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "EarL",
+    "EarR",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/cat/cat.glb",
+    "fbx": "models/cat/cat.fbx",
+    "obj": "models/cat/cat.obj",
+    "mtl": "models/cat/cat.mtl",
+    "png": "models/cat/cat.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 22,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "EarL",
+     "EarR",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1530,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 66
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 66
+    },
+    {
+     "name": "Sit",
+     "duration_s": 2.0,
+     "channels": 66
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Sit": 48,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Sit": 60,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.2141,
+     0.6274,
+     0.9912
+    ]
+   }
+  },
+  {
+   "slug": "horse",
+   "name_zh": "马",
+   "name_en": "Horse",
+   "category": "动物·马科",
+   "description": "约 2.21 m 高（到耳朵）的棕色马：深色鬃毛、深色长尾巴、深色蹄子。20 根骨骼；动画 Idle、Walk、Rear（前腿抬起、后腿站立扬蹄，绕地面根骨骼旋转）",
+   "dimensions": {
+    "x": 0.533,
+    "y": 2.213,
+    "z": 2.376,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    532.6,
+    2375.9,
+    2212.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 684,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "HorseRig",
+    "Horse",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/horse/horse.glb",
+    "fbx": "models/horse/horse.fbx",
+    "obj": "models/horse/horse.obj",
+    "mtl": "models/horse/horse.mtl",
+    "png": "models/horse/horse.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 20,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1416,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 60
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 60
+    },
+    {
+     "name": "Rear",
+     "duration_s": 1.533,
+     "channels": 60
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Rear": 37,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Rear": 46,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.5326,
+     2.2129,
+     2.3759
+    ]
+   }
+  },
+  {
+   "slug": "deer",
+   "name_zh": "梅花鹿",
+   "name_en": "Deer",
+   "category": "动物·鹿科",
+   "description": "约 2.16 m 高（含鹿角）的梅花鹿：背上浅色斑点、两侧鹿角、大耳朵。20 根骨骼；动画 Idle、Walk、Eat（低头吃草）",
+   "dimensions": {
+    "x": 0.547,
+    "y": 2.145,
+    "z": 1.747,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    547.3,
+    1747.3,
+    2145.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 952,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "DeerRig",
+    "Deer",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/deer/deer.glb",
+    "fbx": "models/deer/deer.fbx",
+    "obj": "models/deer/deer.obj",
+    "mtl": "models/deer/deer.mtl",
+    "png": "models/deer/deer.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 20,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 2010,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 60
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 60
+    },
+    {
+     "name": "Eat",
+     "duration_s": 1.733,
+     "channels": 60
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Eat": 42,
+      "Idle": 49,
+      "Walk": 21
+     },
+     "fbx": {
+      "Eat": 52,
+      "Idle": 61,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.5473,
+     2.1454,
+     1.7473
+    ]
+   }
+  },
+  {
+   "slug": "rabbit",
+   "name_zh": "兔子",
+   "name_en": "Rabbit",
+   "category": "动物·兔科",
+   "description": "约 0.60 m 高（含耳朵）的小白兔：长耳朵、粗壮后腿、圆尾巴、粉色耳内。22 根骨骼；动画 Idle（耳朵轻动）、Walk（小跑）、Jump（蹲下蓄力后跳起）",
+   "dimensions": {
+    "x": 0.271,
+    "y": 0.6,
+    "z": 0.609,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    271.2,
+    609.4,
+    599.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 700,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "RabbitRig",
+    "Rabbit",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "EarL",
+    "EarR",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/rabbit/rabbit.glb",
+    "fbx": "models/rabbit/rabbit.fbx",
+    "obj": "models/rabbit/rabbit.obj",
+    "mtl": "models/rabbit/rabbit.mtl",
+    "png": "models/rabbit/rabbit.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 22,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "EarL",
+     "EarR",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1446,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 66
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 66
+    },
+    {
+     "name": "Jump",
+     "duration_s": 1.333,
+     "channels": 66
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Jump": 32,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Jump": 40,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.2712,
+     0.5997,
+     0.6094
+    ]
+   }
+  },
+  {
+   "slug": "bear",
+   "name_zh": "棕熊",
+   "name_en": "Bear",
+   "category": "动物·熊科",
+   "description": "约 1.31 m 高的棕熊：圆耳朵、厚实身体、浅色口鼻、短尾巴。20 根骨骼；动画 Idle、Walk、Roar（抬头吼叫并左右摇头）",
+   "dimensions": {
+    "x": 0.647,
+    "y": 1.308,
+    "z": 1.795,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    646.7,
+    1795.4,
+    1307.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 668,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "BearRig",
+    "Bear",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/bear/bear.glb",
+    "fbx": "models/bear/bear.fbx",
+    "obj": "models/bear/bear.obj",
+    "mtl": "models/bear/bear.mtl",
+    "png": "models/bear/bear.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 20,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1386,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 60
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 60
+    },
+    {
+     "name": "Roar",
+     "duration_s": 1.733,
+     "channels": 60
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Roar": 42,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Roar": 52,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.6467,
+     1.3076,
+     1.7954
+    ]
+   }
+  },
+  {
+   "slug": "penguin",
+   "name_zh": "企鹅",
+   "name_en": "Penguin",
+   "category": "动物·鸟类",
+   "description": "约 0.77 m 高的企鹅：黑背白肚、橙色嘴和脚、两侧翅膀。12 根骨骼（两足 + 翅膀 + 尾）；动画 Idle（转头、翅膀轻摆）、Walk（左右摇摆行走）、Dance（张开翅膀左右摇摆跳舞）",
+   "dimensions": {
+    "x": 0.368,
+    "y": 0.769,
+    "z": 0.422,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    367.7,
+    422.0,
+    768.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 578,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "PenguinRig",
+    "Penguin",
+    "Hips",
+    "LegL",
+    "FootL",
+    "LegR",
+    "FootR",
+    "Spine",
+    "Neck",
+    "Head",
+    "WingL",
+    "WingR",
+    "Tail",
+    "Root"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/penguin/penguin.glb",
+    "fbx": "models/penguin/penguin.fbx",
+    "obj": "models/penguin/penguin.obj",
+    "mtl": "models/penguin/penguin.mtl",
+    "png": "models/penguin/penguin.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 12,
+    "joints": [
+     "Hips",
+     "LegL",
+     "FootL",
+     "LegR",
+     "FootR",
+     "Spine",
+     "Neck",
+     "Head",
+     "WingL",
+     "WingR",
+     "Tail",
+     "Root"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1262,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 36
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.833,
+     "channels": 36
+    },
+    {
+     "name": "Dance",
+     "duration_s": 1.633,
+     "channels": 36
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Dance": 39,
+      "Idle": 49,
+      "Walk": 20
+     },
+     "fbx": {
+      "Dance": 49,
+      "Idle": 61,
+      "Walk": 25
+     }
+    },
+    "trimesh_extents_m": [
+     0.3677,
+     0.7688,
+     0.422
+    ]
+   }
+  },
+  {
+   "slug": "fox",
+   "name_zh": "狐狸",
+   "name_en": "Fox",
+   "category": "动物·犬科",
+   "description": "约 0.78 m 高（含耳朵）的橙色狐狸：尖耳、黑腿、蓬松大尾巴白色尾尖。22 根骨骼；动画 Idle、Walk、Jump（向前跳）",
+   "dimensions": {
+    "x": 0.247,
+    "y": 0.775,
+    "z": 1.304,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止站姿，含尾巴）"
+   },
+   "dimensions_mm": [
+    246.5,
+    1304.4,
+    775.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 736,
+   "triangle_budget": 1500,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在四脚（企鹅为两脚）之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "FoxRig",
+    "Fox",
+    "Root",
+    "Hips",
+    "BUL",
+    "BLL",
+    "BFL",
+    "BUR",
+    "BLR",
+    "BFR",
+    "Spine",
+    "Chest",
+    "FUL",
+    "FLL",
+    "FFL",
+    "FUR",
+    "FLR",
+    "FFR",
+    "Neck",
+    "Head",
+    "EarL",
+    "EarR",
+    "Tail1",
+    "Tail2"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/fox/fox.glb",
+    "fbx": "models/fox/fox.fbx",
+    "obj": "models/fox/fox.obj",
+    "mtl": "models/fox/fox.mtl",
+    "png": "models/fox/fox.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 22,
+    "joints": [
+     "Root",
+     "Hips",
+     "BUL",
+     "BLL",
+     "BFL",
+     "BUR",
+     "BLR",
+     "BFR",
+     "Spine",
+     "Chest",
+     "FUL",
+     "FLL",
+     "FFL",
+     "FUR",
+     "FLR",
+     "FFR",
+     "Neck",
+     "Head",
+     "EarL",
+     "EarR",
+     "Tail1",
+     "Tail2"
+    ],
+    "pose": "静止站姿绑定",
+    "weights": {
+     "vertices": 1530,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼（每顶点 1 根骨骼影响）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 66
+    },
+    {
+     "name": "Walk",
+     "duration_s": 0.867,
+     "channels": 66
+    },
+    {
+     "name": "Jump",
+     "duration_s": 1.333,
+     "channels": 66
+    }
+   ],
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "blender_reimport_animations": true,
+    "blender_reimport_frames": {
+     "glb": {
+      "Idle": 49,
+      "Jump": 32,
+      "Walk": 21
+     },
+     "fbx": {
+      "Idle": 61,
+      "Jump": 40,
+      "Walk": 26
+     }
+    },
+    "trimesh_extents_m": [
+     0.2465,
+     0.7753,
+     1.3044
+    ]
+   }
+  }
+ ]
+}

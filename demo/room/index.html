@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>房间布置 · furniture-pack</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="logo">🛋️</span><span class="title">房间布置</span><span class="sub">furniture-pack</span></div>
+    <div class="tools">
+      <button id="btnUndo" class="tbtn" title="撤销 (Ctrl+Z)" aria-label="撤销">↶<span class="lbl">撤销</span></button>
+      <button id="btnRedo" class="tbtn" title="重做 (Ctrl+Y)" aria-label="重做">↷<span class="lbl">重做</span></button>
+      <button id="btnDay" class="tbtn" title="切换白天/夜晚" aria-label="切换白天夜晚">🌙<span class="lbl">夜晚</span></button>
+      <button id="btnSnap" class="tbtn on" title="网格吸附开关" aria-label="网格吸附">▦<span class="lbl">吸附</span></button>
+      <button id="btnMute" class="tbtn" title="静音开关" aria-label="静音">🔊<span class="lbl">声音</span></button>
+      <button id="btnShot" class="tbtn" title="导出 PNG 截图" aria-label="导出截图">📷<span class="lbl">截图</span></button>
+      <button id="btnClear" class="tbtn" title="清空房间" aria-label="清空房间">🧹<span class="lbl">清空</span></button>
+    </div>
+    <button id="btnCatalog" class="tbtn catalog-toggle" aria-label="打开家具目录">☰ 家具</button>
+  </header>
+
+  <aside id="sidebar" aria-label="家具目录">
+    <div class="side-head"><h2>家具目录</h2><button id="btnCloseCat" class="icon-btn" aria-label="关闭目录">✕</button></div>
+    <p class="hint">点击加入房间，或拖到地面上放置</p>
+    <div id="catalog" class="catalog"></div>
+    <div class="side-foot"><a href="../../furniture-pack/README.md">furniture-pack 说明</a> · 全部原创低多边形模型</div>
+  </aside>
+  <div id="scrim"></div>
+
+  <main id="stage">
+    <canvas id="view"></canvas>
+    <div id="selbar" class="selbar hidden" role="toolbar" aria-label="选中家具操作">
+      <span id="selName" class="sel-name"></span>
+      <button id="btnRotL" class="sbtn" title="向左旋转 45°" aria-label="向左旋转">⟲</button>
+      <button id="btnRotR" class="sbtn" title="向右旋转 45° (R)" aria-label="向右旋转">⟳<small>R</small></button>
+      <button id="btnAction" class="sbtn hidden" aria-label="互动"></button>
+      <button id="btnDup" class="sbtn" title="复制" aria-label="复制">⧉</button>
+      <button id="btnDel" class="sbtn danger" title="删除 (Delete)" aria-label="删除">🗑</button>
+      <button id="btnDesel" class="sbtn" title="取消选择" aria-label="取消选择">✕</button>
+    </div>
+    <div id="status" class="status"></div>
+    <div id="help" class="help">拖动家具移动 · 拖空白处旋转视角 · 滚轮缩放 · R 旋转 · Del 删除 · Ctrl+Z 撤销</div>
+    <div id="loading" class="loading">正在加载家具…</div>
+  </main>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="dragGhost" class="drag-ghost hidden"><img alt=""></div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

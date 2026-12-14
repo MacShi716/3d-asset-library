@@ -1,0 +1,1152 @@
+{
+ "name": "vehicle-pack",
+ "title_zh": "可动载具模型包",
+ "title_en": "Drivable Vehicle Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 KST",
+ "asset_type": "游戏载具（实时渲染用，部件可动，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米，真实尺寸）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "forward": "车头朝 glTF -Z（Blender 中为 +Y）",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型和材质为本机 bpy 程序化生成的原创内容，没有下载外部模型或图片，没有贴图文件。",
+ "demo": "../demo/drive/index.html（本地 demo，尚未部署）",
+ "count": 8,
+ "triangles_total": 12456,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "sedan",
+   "name_zh": "小轿车",
+   "name_en": "Sedan",
+   "category": "载具/轿车",
+   "description": "蓝色四门小轿车（前排两扇可开车门），长约 4.6 m。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 2.26,
+    "y": 1.495,
+    "z": 4.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 2.26,
+    "height": 1.495,
+    "length": 4.82
+   },
+   "triangles": 1592,
+   "materials": 13,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Sedan",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FL",
+    "Door_FR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+   ],
+   "hierarchy": {
+    "Sedan": null,
+    "Body": "Sedan",
+    "Headlight_L": "Sedan",
+    "Headlight_R": "Sedan",
+    "Taillight_L": "Sedan",
+    "Taillight_R": "Sedan",
+    "Door_FL": "Sedan",
+    "Door_FR": "Sedan",
+    "Steer_FL": "Sedan",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "Sedan",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "Sedan",
+    "Wheel_RR": "Sedan"
+   },
+   "pivots_blender_zup": {
+    "Sedan": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FL": [
+     0.922,
+     0.95,
+     0.6
+    ],
+    "Door_FR": [
+     -0.922,
+     0.95,
+     0.6
+    ],
+    "Steer_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Steer_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_RL": [
+     0.81,
+     -1.38,
+     0.32
+    ],
+    "Wheel_RR": [
+     -0.81,
+     -1.38,
+     0.32
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/sedan/sedan.glb",
+    "fbx": "models/sedan/sedan.fbx",
+    "obj": "models/sedan/sedan.obj",
+    "mtl": "models/sedan/sedan.mtl",
+    "png": "models/sedan/sedan.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1592,
+    "obj_trimesh_faces": 1592,
+    "fbx_blender_reimport_objects": 14,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "taxi",
+   "name_zh": "出租车",
+   "name_en": "Taxi",
+   "category": "载具/轿车",
+   "description": "黄色出租车，车顶发光 TA 灯牌，两侧棋盘格条纹，前排两扇可开车门。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 2.26,
+    "y": 1.68,
+    "z": 4.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 2.26,
+    "height": 1.68,
+    "length": 4.82
+   },
+   "triangles": 1940,
+   "materials": 15,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Taxi",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FL",
+    "Door_FR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+   ],
+   "hierarchy": {
+    "Taxi": null,
+    "Body": "Taxi",
+    "Headlight_L": "Taxi",
+    "Headlight_R": "Taxi",
+    "Taillight_L": "Taxi",
+    "Taillight_R": "Taxi",
+    "Door_FL": "Taxi",
+    "Door_FR": "Taxi",
+    "Steer_FL": "Taxi",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "Taxi",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "Taxi",
+    "Wheel_RR": "Taxi"
+   },
+   "pivots_blender_zup": {
+    "Taxi": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FL": [
+     0.922,
+     0.95,
+     0.6
+    ],
+    "Door_FR": [
+     -0.922,
+     0.95,
+     0.6
+    ],
+    "Steer_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Steer_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_RL": [
+     0.81,
+     -1.38,
+     0.32
+    ],
+    "Wheel_RR": [
+     -0.81,
+     -1.38,
+     0.32
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/taxi/taxi.glb",
+    "fbx": "models/taxi/taxi.fbx",
+    "obj": "models/taxi/taxi.obj",
+    "mtl": "models/taxi/taxi.mtl",
+    "png": "models/taxi/taxi.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1940,
+    "obj_trimesh_faces": 1940,
+    "fbx_blender_reimport_objects": 14,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "bus",
+   "name_zh": "公交车",
+   "name_en": "City Bus",
+   "category": "载具/公交车",
+   "description": "青绿色城市公交车，长约 10.5 m，右侧前门 Door_FR 和中门 Door_MR（原点在门前缘，绕竖直轴开），线路牌发光。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 3.34,
+    "y": 3.15,
+    "z": 10.76,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 3.34,
+    "height": 3.15,
+    "length": 10.76
+   },
+   "triangles": 1772,
+   "materials": 11,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Bus",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FR",
+    "Door_MR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+   ],
+   "hierarchy": {
+    "Bus": null,
+    "Body": "Bus",
+    "Headlight_L": "Bus",
+    "Headlight_R": "Bus",
+    "Taillight_L": "Bus",
+    "Taillight_R": "Bus",
+    "Door_FR": "Bus",
+    "Door_MR": "Bus",
+    "Steer_FL": "Bus",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "Bus",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "Bus",
+    "Wheel_RR": "Bus"
+   },
+   "pivots_blender_zup": {
+    "Bus": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FR": [
+     -1.262,
+     5.05,
+     1.6
+    ],
+    "Door_MR": [
+     -1.262,
+     0.8,
+     1.6
+    ],
+    "Steer_FL": [
+     1.12,
+     3.2,
+     0.5
+    ],
+    "Wheel_FL": [
+     1.12,
+     3.2,
+     0.5
+    ],
+    "Steer_FR": [
+     -1.12,
+     3.2,
+     0.5
+    ],
+    "Wheel_FR": [
+     -1.12,
+     3.2,
+     0.5
+    ],
+    "Wheel_RL": [
+     1.12,
+     -2.9,
+     0.5
+    ],
+    "Wheel_RR": [
+     -1.12,
+     -2.9,
+     0.5
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/bus/bus.glb",
+    "fbx": "models/bus/bus.fbx",
+    "obj": "models/bus/bus.obj",
+    "mtl": "models/bus/bus.mtl",
+    "png": "models/bus/bus.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1772,
+    "obj_trimesh_faces": 1772,
+    "fbx_blender_reimport_objects": 14,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "pickup",
+   "name_zh": "皮卡",
+   "name_en": "Pickup Truck",
+   "category": "载具/皮卡",
+   "description": "红色皮卡，开放货斗 + 防滚架，前排两扇可开车门。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 2.39,
+    "y": 1.82,
+    "z": 5.52,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 2.39,
+    "height": 1.82,
+    "length": 5.52
+   },
+   "triangles": 1676,
+   "materials": 14,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Pickup",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FL",
+    "Door_FR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+   ],
+   "hierarchy": {
+    "Pickup": null,
+    "Body": "Pickup",
+    "Headlight_L": "Pickup",
+    "Headlight_R": "Pickup",
+    "Taillight_L": "Pickup",
+    "Taillight_R": "Pickup",
+    "Door_FL": "Pickup",
+    "Door_FR": "Pickup",
+    "Steer_FL": "Pickup",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "Pickup",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "Pickup",
+    "Wheel_RR": "Pickup"
+   },
+   "pivots_blender_zup": {
+    "Pickup": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FL": [
+     0.987,
+     1.2,
+     0.75
+    ],
+    "Door_FR": [
+     -0.987,
+     1.2,
+     0.75
+    ],
+    "Steer_FL": [
+     0.87,
+     1.65,
+     0.39
+    ],
+    "Wheel_FL": [
+     0.87,
+     1.65,
+     0.39
+    ],
+    "Steer_FR": [
+     -0.87,
+     1.65,
+     0.39
+    ],
+    "Wheel_FR": [
+     -0.87,
+     1.65,
+     0.39
+    ],
+    "Wheel_RL": [
+     0.87,
+     -1.6,
+     0.39
+    ],
+    "Wheel_RR": [
+     -0.87,
+     -1.6,
+     0.39
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/pickup/pickup.glb",
+    "fbx": "models/pickup/pickup.fbx",
+    "obj": "models/pickup/pickup.obj",
+    "mtl": "models/pickup/pickup.mtl",
+    "png": "models/pickup/pickup.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1676,
+    "obj_trimesh_faces": 1676,
+    "fbx_blender_reimport_objects": 14,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "sports-car",
+   "name_zh": "跑车",
+   "name_en": "Sports Car",
+   "category": "载具/跑车",
+   "description": "橙色低趴跑车，尾翼、前铲、侧进气口，两扇可开车门。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 2.39,
+    "y": 1.295,
+    "z": 4.84,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 2.39,
+    "height": 1.295,
+    "length": 4.84
+   },
+   "triangles": 1696,
+   "materials": 13,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "SportsCar",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FL",
+    "Door_FR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+   ],
+   "hierarchy": {
+    "SportsCar": null,
+    "Body": "SportsCar",
+    "Headlight_L": "SportsCar",
+    "Headlight_R": "SportsCar",
+    "Taillight_L": "SportsCar",
+    "Taillight_R": "SportsCar",
+    "Door_FL": "SportsCar",
+    "Door_FR": "SportsCar",
+    "Steer_FL": "SportsCar",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "SportsCar",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "SportsCar",
+    "Wheel_RR": "SportsCar"
+   },
+   "pivots_blender_zup": {
+    "SportsCar": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FL": [
+     0.987,
+     0.9,
+     0.47
+    ],
+    "Door_FR": [
+     -0.987,
+     0.9,
+     0.47
+    ],
+    "Steer_FL": [
+     0.87,
+     1.35,
+     0.34
+    ],
+    "Wheel_FL": [
+     0.87,
+     1.35,
+     0.34
+    ],
+    "Steer_FR": [
+     -0.87,
+     1.35,
+     0.34
+    ],
+    "Wheel_FR": [
+     -0.87,
+     1.35,
+     0.34
+    ],
+    "Wheel_RL": [
+     0.87,
+     -1.4,
+     0.34
+    ],
+    "Wheel_RR": [
+     -0.87,
+     -1.4,
+     0.34
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/sports-car/sports-car.glb",
+    "fbx": "models/sports-car/sports-car.fbx",
+    "obj": "models/sports-car/sports-car.obj",
+    "mtl": "models/sports-car/sports-car.mtl",
+    "png": "models/sports-car/sports-car.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1696,
+    "obj_trimesh_faces": 1696,
+    "fbx_blender_reimport_objects": 14,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "police-car",
+   "name_zh": "警车",
+   "name_en": "Police Car",
+   "category": "载具/警车",
+   "description": "白黑涂装警车，车顶警灯条，红灯 Siren_Red、蓝灯 Siren_Blue 是单独的发光对象，网页里交替闪烁；前后两排共 4 扇可开车门。车轮 Wheel_* 是单独对象，原点在轮轴中心，绕本地 X 轴（轮轴）转；前轮挂在转向节点 Steer_FL/FR 下，转向节点原点在轮轴中心（转向轴为竖直轴，绕 Y 转）；车门 Door_* 原点在前缘铰链，绕竖直轴开；Headlight_*/Taillight_* 单独对象，用发光材质 head/tail。",
+   "dimensions": {
+    "x": 2.26,
+    "y": 1.65,
+    "z": 4.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 2.26,
+    "height": 1.65,
+    "length": 4.82
+   },
+   "triangles": 1724,
+   "materials": 16,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "PoliceCar",
+    "Body",
+    "Headlight_L",
+    "Headlight_R",
+    "Taillight_L",
+    "Taillight_R",
+    "Door_FL",
+    "Door_FR",
+    "Door_RL",
+    "Door_RR",
+    "Steer_FL",
+    "Wheel_FL",
+    "Steer_FR",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR",
+    "Siren_Red",
+    "Siren_Blue",
+    "Livery"
+   ],
+   "hierarchy": {
+    "PoliceCar": null,
+    "Body": "PoliceCar",
+    "Headlight_L": "PoliceCar",
+    "Headlight_R": "PoliceCar",
+    "Taillight_L": "PoliceCar",
+    "Taillight_R": "PoliceCar",
+    "Door_FL": "PoliceCar",
+    "Door_FR": "PoliceCar",
+    "Door_RL": "PoliceCar",
+    "Door_RR": "PoliceCar",
+    "Steer_FL": "PoliceCar",
+    "Wheel_FL": "Steer_FL",
+    "Steer_FR": "PoliceCar",
+    "Wheel_FR": "Steer_FR",
+    "Wheel_RL": "PoliceCar",
+    "Wheel_RR": "PoliceCar",
+    "Siren_Red": "PoliceCar",
+    "Siren_Blue": "PoliceCar",
+    "Livery": "PoliceCar"
+   },
+   "pivots_blender_zup": {
+    "PoliceCar": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_L": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight_R": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Door_FL": [
+     0.922,
+     0.95,
+     0.6
+    ],
+    "Door_FR": [
+     -0.922,
+     0.95,
+     0.6
+    ],
+    "Door_RL": [
+     0.922,
+     -0.17,
+     0.6
+    ],
+    "Door_RR": [
+     -0.922,
+     -0.17,
+     0.6
+    ],
+    "Steer_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FL": [
+     0.81,
+     1.38,
+     0.32
+    ],
+    "Steer_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_FR": [
+     -0.81,
+     1.38,
+     0.32
+    ],
+    "Wheel_RL": [
+     0.81,
+     -1.38,
+     0.32
+    ],
+    "Wheel_RR": [
+     -0.81,
+     -1.38,
+     0.32
+    ],
+    "Siren_Red": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Siren_Blue": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Livery": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/police-car/police-car.glb",
+    "fbx": "models/police-car/police-car.fbx",
+    "obj": "models/police-car/police-car.obj",
+    "mtl": "models/police-car/police-car.mtl",
+    "png": "models/police-car/police-car.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1724,
+    "obj_trimesh_faces": 1724,
+    "fbx_blender_reimport_objects": 19,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "motorcycle",
+   "name_zh": "摩托车",
+   "name_en": "Motorcycle",
+   "category": "载具/两轮",
+   "description": "红色摩托车，前轮 Wheel_F、前叉下半和前挡泥板 FrontFork 挂在转向节点 Steer_F 下；前灯 Headlight、尾灯 Taillight 单独对象。",
+   "dimensions": {
+    "x": 0.72,
+    "y": 1.022,
+    "z": 2.06,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 0.72,
+    "height": 1.022,
+    "length": 2.06
+   },
+   "triangles": 772,
+   "materials": 12,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Motorcycle",
+    "Body",
+    "Headlight",
+    "Taillight",
+    "Steer_F",
+    "Wheel_F",
+    "FrontFork",
+    "Wheel_R"
+   ],
+   "hierarchy": {
+    "Motorcycle": null,
+    "Body": "Motorcycle",
+    "Headlight": "Motorcycle",
+    "Taillight": "Motorcycle",
+    "Steer_F": "Motorcycle",
+    "Wheel_F": "Steer_F",
+    "FrontFork": "Steer_F",
+    "Wheel_R": "Motorcycle"
+   },
+   "pivots_blender_zup": {
+    "Motorcycle": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Steer_F": [
+     0.0,
+     0.72,
+     0.31
+    ],
+    "Wheel_F": [
+     0.0,
+     0.72,
+     0.31
+    ],
+    "FrontFork": [
+     0.0,
+     0.72,
+     0.31
+    ],
+    "Wheel_R": [
+     0.0,
+     -0.72,
+     0.31
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/motorcycle/motorcycle.glb",
+    "fbx": "models/motorcycle/motorcycle.fbx",
+    "obj": "models/motorcycle/motorcycle.obj",
+    "mtl": "models/motorcycle/motorcycle.mtl",
+    "png": "models/motorcycle/motorcycle.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 772,
+    "obj_trimesh_faces": 772,
+    "fbx_blender_reimport_objects": 8,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  },
+  {
+   "slug": "bicycle",
+   "name_zh": "自行车",
+   "name_en": "Bicycle",
+   "category": "载具/两轮",
+   "description": "绿色城市自行车，带辐条车轮；前轮 Wheel_F 和前叉 FrontFork 挂在转向节点 Steer_F 下；前灯 Headlight、尾灯 Taillight 单独对象。",
+   "dimensions": {
+    "x": 0.62,
+    "y": 1.05,
+    "z": 1.78,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 长（车头朝 -Z）"
+   },
+   "dimensions_m": {
+    "width": 0.62,
+    "height": 1.05,
+    "length": 1.78
+   },
+   "triangles": 1284,
+   "materials": 9,
+   "material": "PBR metallic-roughness，平面着色，无贴图；车灯 head/tail、警灯 siren_red/siren_blue 为发光材质",
+   "pivot": "根节点在地面中心（车底投影中心，y=0）",
+   "forward": "glTF/OBJ：-Z；FBX：+Y 向上、-Z 向前；Blender 源文件：+Y",
+   "nodes": [
+    "Bicycle",
+    "Body",
+    "Headlight",
+    "Taillight",
+    "Steer_F",
+    "Wheel_F",
+    "FrontFork",
+    "Wheel_R"
+   ],
+   "hierarchy": {
+    "Bicycle": null,
+    "Body": "Bicycle",
+    "Headlight": "Bicycle",
+    "Taillight": "Bicycle",
+    "Steer_F": "Bicycle",
+    "Wheel_F": "Steer_F",
+    "FrontFork": "Steer_F",
+    "Wheel_R": "Bicycle"
+   },
+   "pivots_blender_zup": {
+    "Bicycle": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Body": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Headlight": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Taillight": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Steer_F": [
+     0.0,
+     0.55,
+     0.34
+    ],
+    "Wheel_F": [
+     0.0,
+     0.55,
+     0.34
+    ],
+    "FrontFork": [
+     0.0,
+     0.55,
+     0.34
+    ],
+    "Wheel_R": [
+     0.0,
+     -0.55,
+     0.34
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/bicycle/bicycle.glb",
+    "fbx": "models/bicycle/bicycle.fbx",
+    "obj": "models/bicycle/bicycle.obj",
+    "mtl": "models/bicycle/bicycle.mtl",
+    "png": "models/bicycle/bicycle.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1284,
+    "obj_trimesh_faces": 1284,
+    "fbx_blender_reimport_objects": 8,
+    "absolute_paths_in_files": 0,
+    "pivots_ok": true,
+    "hierarchy_ok": true,
+    "pass": true
+   }
+  }
+ ]
+}
