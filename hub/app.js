@@ -1,5 +1,5 @@
-// 非 3D 打印件（游戏资产、场景展示资产）：水密一栏显示「不适用」
-const NOT_PRINT_PACKS = new Set(['action-game-starter-pack', 'shaoxing-water-town-pack']);
+// 非 3D 打印件（游戏资产、场景展示资产）：水密一栏显示「不适用」。与 build-catalog.mjs 的 GAME_FORMAT_PACKS 保持一致。
+const NOT_PRINT_PACKS = new Set(['action-game-starter-pack', 'shaoxing-water-town-pack', 'busan-harbor-pack', 'toy-revolver-pack', 'enemy-character-pack']);
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
@@ -25,6 +25,7 @@ const snapshot = () => ({
   tweening: !!tween, pendingRender: needsRender,
   webgl: state.webgl, lite: LITE, glRenderer: glRendererName, envReady: !!envTex, gpuMem: renderer ? { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures, programs: renderer.info.programs?.length ?? 0 } : null, reducedMotion: reduced, frames: state.frames, toasts: state.toasts, lastToast: state.lastToast,
   camera: camera ? camera.position.toArray().map((v) => +v.toFixed(3)) : null,
+  anim: { names: anims.map((a) => a.name), current: curAnim?.name ?? null, paused: animPaused, mixerTime: mixer ? +mixer.time.toFixed(3) : null, actionTime: curAnim ? +curAnim.action.time.toFixed(3) : null },
 });
 Object.defineProperty(window, '__HUB_DEBUG__', { value: Object.freeze({ get state() { return snapshot(); }, snapshot, models: () => state.models.map((m) => m.id) }), writable: false, configurable: false });
 
@@ -56,6 +57,13 @@ const clayMat = new THREE.MeshStandardMaterial({ color: 0xe9e4da, roughness: 0.9
 const wireBase = new THREE.MeshStandardMaterial({ color: 0x2a3140, roughness: 0.9, metalness: 0, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
 const wireLine = new THREE.LineBasicMaterial({ color: 0x7fd4ff });
 const capMat = new THREE.MeshBasicMaterial({ color: 0xff7a1a, side: THREE.BackSide, clippingPlanes: [clipPlane] });
+const wireSkinMat = new THREE.MeshBasicMaterial({ color: 0x7fd4ff, wireframe: true }); // 蒙皮网格的线框要跟着骨骼动，不能用静态 WireframeGeometry
+// 动画：AnimationMixer 在渲染循环里推进
+let mixer = null, anims = [], curAnim = null, animPaused = false; const animClock = new THREE.Clock();
+const ANIM_LABEL = { idle: '待机', walk: '行走', run: '奔跑', move: '移动', attack: '攻击', hit: '受击', death: '死亡', die: '死亡', skill: '技能', jump: '跳跃', wave: '挥手', wing_flap: '扇翅' };
+const animLabel = (n) => { const zh = ANIM_LABEL[String(n).toLowerCase()]; return zh ? n + ' ' + zh : n; };
+// 让子网格（剖切盖子 / 线框）跟随母网格的骨骼
+function twinMesh(o, mat) { if (o.isSkinnedMesh) { const t = new THREE.SkinnedMesh(o.geometry, mat); t.bind(o.skeleton, o.bindMatrix); t.frustumCulled = false; return t; } return new THREE.Mesh(o.geometry, mat); }
 let planeViz;
 
 // 软件渲染（SwiftShader / llvmpipe 等）检测：这类环境下 PMREM 预过滤与阴影贴图会把主线程卡死数分钟，改用轻量光照。
@@ -98,7 +106,13 @@ function initThree() {
   camera.position.copy(homePos); controls.target.copy(homeTarget);
   new ResizeObserver(resize).observe($('#viewport')); resize();
   controls.addEventListener('change', invalidate);
-  renderer.setAnimationLoop(() => { const tw = !!tween; tickTween(); const moved = controls.update(); if (needsRender || tw || moved) { needsRender = false; renderer.render(scene, camera); state.frames++; } });
+  renderer.setAnimationLoop(() => {
+    const dt = Math.min(animClock.getDelta(), 0.1);
+    const animating = !!(mixer && curAnim && !animPaused);
+    if (animating) mixer.update(dt);
+    const tw = !!tween; tickTween(); const moved = controls.update();
+    if (needsRender || tw || moved || animating) { needsRender = false; renderer.render(scene, camera); state.frames++; }
+  });
 }
 
 function resize() {
@@ -116,7 +130,7 @@ function applyThemeToScene() {
   hemi.color.set(dark ? 0xcfd8ff : 0xffffff); hemi.groundColor.set(dark ? 0x1a1d24 : 0x8f8a80); hemi.intensity = (dark ? 0.5 : 0.75) * (LITE ? 1.9 : 1);
   keyLight.color.set(dark ? 0xeef3ff : 0xfff4e6); keyLight.intensity = dark ? 2.0 : 2.4;
   rimLight.color.set(dark ? 0x7fb6ff : 0xffffff); rimLight.intensity = dark ? 1.4 : 0.8;
-  wireLine.color.set(dark ? 0x7fd4ff : 0x0b4f9c); wireBase.color.set(dark ? 0x2a3140 : 0xf4f6f9);
+  wireLine.color.set(dark ? 0x7fd4ff : 0x0b4f9c); wireSkinMat.color.copy(wireLine.color); wireBase.color.set(dark ? 0x2a3140 : 0xf4f6f9);
   scene.environmentIntensity = dark ? 0.45 : 0.65;
   invalidate();
 }
@@ -124,7 +138,12 @@ function applyThemeToScene() {
 // ---------- 加载与视图 ----------
 const loader = new GLTFLoader();
 let loadToken = 0;
+function disposeAnim() {
+  if (mixer) { mixer.stopAllAction(); mixer.uncacheRoot(mixer.getRoot()); }
+  mixer = null; anims = []; curAnim = null; animPaused = false; renderAnimUI();
+}
 function disposeModel() {
+  disposeAnim();
   if (!modelRoot) return;
   scene.remove(modelRoot);
   modelRoot.traverse((o) => {
@@ -152,13 +171,15 @@ function loadModel(m) {
     const meshes = meshList.length;
     for (const o of meshList) {
       o.castShadow = !LITE; o.receiveShadow = !LITE; o.userData.orig = o.material;
-      const cap = new THREE.Mesh(o.geometry, capMat); cap.visible = false; cap.userData.isCap = true; cap.renderOrder = -1; o.add(cap);
+      if (o.isSkinnedMesh) o.frustumCulled = false; // 骨骼动起来后包围盒会变，避免被误裁掉
+      const cap = twinMesh(o, capMat); cap.visible = false; cap.userData.isCap = true; cap.renderOrder = -1; o.add(cap);
     }
     modelRoot = pivot; scene.add(pivot); pivot.updateMatrixWorld(true);
     worldBox = new THREE.Box3().setFromObject(pivot);
     state.meshCount = meshes; state.loadCount++; state.lastLoadedUrl = m.formats.glb;
     $('#loading').hidden = true;
     applyView(); frameModel(true); ensureEnv();
+    setupAnim(inner, gltf.animations || []);
     requestAnimationFrame(() => requestAnimationFrame(() => { if (token === loadToken) { state.loading = false; } }));
   }, undefined, (err) => {
     if (token !== loadToken) return;
@@ -183,7 +204,7 @@ function applyView() {
   const v = state.view;
   modelRoot.traverse((o) => {
     if (o.userData.isWire) { o.visible = v === 'wire'; return; }
-    if (o.isMesh && v === 'wire' && !o.userData.wire) { const w = new THREE.LineSegments(new THREE.WireframeGeometry(o.geometry), wireLine); w.userData.isWire = true; o.userData.wire = w; o.add(w); w.visible = true; }
+    if (o.isMesh && v === 'wire' && !o.userData.wire) { const w = o.isSkinnedMesh ? twinMesh(o, wireSkinMat) : new THREE.LineSegments(new THREE.WireframeGeometry(o.geometry), wireLine); w.userData.isWire = true; o.userData.wire = w; o.add(w); w.visible = true; }
     if (o.userData.isCap) { o.visible = v === 'section'; return; }
     if (o.isMesh) setMeshMaterial(o, v);
   });
@@ -226,6 +247,66 @@ function frameModel(animate) {
 function tickTween() {
   if (!tween) return; const k = Math.min(1, (performance.now() - tween.t0) / tween.dur); const e = 1 - Math.pow(1 - k, 3);
   camera.position.lerpVectors(tween.p0, homePos, e); controls.target.lerpVectors(tween.q0, homeTarget, e); if (k >= 1) tween = null;
+}
+
+// ---------- 动画播放 ----------
+function setupAnim(root, clips) {
+  disposeAnim();
+  const usable = clips.filter((c) => c && c.duration > 0 && c.tracks.length);
+  if (!usable.length) return; // 无动画的模型：行为与之前完全一样
+  mixer = new THREE.AnimationMixer(root);
+  anims = usable.map((clip) => {
+    const action = mixer.clipAction(clip);
+    if (/death|die/i.test(clip.name)) { action.setLoop(THREE.LoopOnce, 1); action.clampWhenFinished = true; }
+    return { name: clip.name || 'Clip', clip, action };
+  });
+  const def = anims.find((a) => /^idle$/i.test(a.name)) || anims.find((a) => /idle/i.test(a.name)) || anims[0];
+  animClock.getDelta();
+  playAnim(def.name, true);
+}
+function playAnim(name, quiet) {
+  const a = anims.find((x) => x.name === name); if (!a || !mixer) return;
+  const prev = curAnim;
+  a.action.reset(); a.action.setEffectiveTimeScale(1); a.action.setEffectiveWeight(1); a.action.play();
+  if (prev && prev !== a) a.action.crossFadeFrom(prev.action, 0.2, false);
+  curAnim = a; animPaused = false;
+  renderAnimUI(); invalidate();
+  if (!quiet) toast('播放动画：' + animLabel(a.name));
+}
+function toggleAnimPause() {
+  if (!mixer || !curAnim) return;
+  animPaused = !animPaused; animClock.getDelta();
+  renderAnimUI(); invalidate();
+  toast(animPaused ? '动画已暂停' : '继续播放：' + animLabel(curAnim.name));
+}
+let animCtl = null;
+function ensureAnimCtl() {
+  if (animCtl) return animCtl;
+  animCtl = document.createElement('div'); animCtl.className = 'anim-ctl'; animCtl.id = 'animCtl'; animCtl.hidden = true;
+  animCtl.innerHTML = '<span class="anim-label">动画</span><div class="seg small anim-seg" role="radiogroup" aria-label="选择动画" id="animSeg"></div><button type="button" class="btn anim-pause" id="animPause" aria-pressed="false">⏸ 暂停</button>';
+  $('.toolbar').append(animCtl);
+  animCtl.querySelector('#animSeg').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-anim]'); if (!b) return;
+    // 先立刻高亮，再切动画，保证点击有即时反馈
+    animCtl.querySelectorAll('#animSeg button').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+    playAnim(b.dataset.anim);
+  });
+  animCtl.querySelector('#animPause').addEventListener('click', toggleAnimPause);
+  return animCtl;
+}
+function renderAnimUI() {
+  const ctl = ensureAnimCtl();
+  if (!anims.length) { ctl.hidden = true; ctl.querySelector('#animSeg').innerHTML = ''; ctl.dataset.for = ''; return; }
+  const seg = ctl.querySelector('#animSeg'); const key = anims.map((a) => a.name).join('|');
+  if (ctl.dataset.for !== key || seg.children.length !== anims.length) {
+    seg.innerHTML = '';
+    for (const a of anims) { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'radio'); b.dataset.anim = a.name; b.textContent = animLabel(a.name); b.title = a.name + '（' + a.clip.duration.toFixed(2) + ' 秒）'; seg.append(b); }
+    ctl.dataset.for = key;
+  }
+  seg.querySelectorAll('button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.anim === curAnim?.name)));
+  const pb = ctl.querySelector('#animPause'); pb.setAttribute('aria-pressed', String(animPaused)); pb.textContent = animPaused ? '▶ 播放' : '⏸ 暂停';
+  pb.setAttribute('aria-label', animPaused ? '继续播放动画' : '暂停动画');
+  ctl.hidden = false;
 }
 
 // ---------- UI ----------
