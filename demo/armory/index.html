@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>奇幻军械库 · fantasy-weapon-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">⚔️</span><div><h1>奇幻军械库</h1><p>点击武器查看 · 拖动环视 · 15 件装备 · fantasy-weapon-pack</p></div></div>
+    <div class="topbtns">
+      <button id="btnQuality" class="iconbtn" type="button" title="切换画质">画质：高</button>
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊 声音</button>
+    </div>
+  </header>
+
+  <div id="filters" class="panel" aria-label="筛选">
+    <div class="frow" id="typeFilters"><span class="flabel">类型</span></div>
+    <div class="frow" id="rarityFilters"><span class="flabel">稀有度</span></div>
+    <div id="filterCount" class="chip">显示 15 / 15</div>
+  </div>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在布置军械库… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="hoverLabel" class="hoverlabel"></div>
+
+  <aside id="inspect" class="panel hidden" aria-live="polite">
+    <button id="inspectClose" class="close" type="button" aria-label="返回军械库">✕</button>
+    <div class="ihead">
+      <div>
+        <h2 id="iName">—</h2>
+        <div id="iEn" class="en"></div>
+      </div>
+      <span id="iRarity" class="rarity">普通</span>
+    </div>
+    <dl class="stats" id="statsCard">
+      <div><dt>类型</dt><dd id="sType">—</dd></div>
+      <div><dt>攻击力</dt><dd id="sDmg">—</dd></div>
+      <div><dt>重量</dt><dd id="sWt">—</dd></div>
+      <div><dt>三角面</dt><dd id="sTris">—</dd></div>
+    </dl>
+    <p id="iDesc"></p>
+    <div class="ibtns">
+      <button id="btnEquip" class="primary" type="button">🛡️ 装备</button>
+      <button id="btnAttack" type="button">💥 攻击预览</button>
+      <button id="btnChest" type="button" class="hidden">📦 打开宝箱</button>
+    </div>
+    <div class="izoom">
+      <button id="btnZoomIn" type="button" aria-label="放大">＋</button>
+      <button id="btnZoomOut" type="button" aria-label="缩小">－</button>
+      <button id="btnResetView" type="button">↺ 复位</button>
+    </div>
+    <div class="ihint">拖动旋转 · 滚轮/双指或 ＋－ 缩放</div>
+  </aside>
+
+  <div id="hotbarWrap">
+    <div id="hotbar" aria-label="快捷栏"></div>
+    <div id="coinsChip" class="chip">🪙 金币 0</div>
+  </div>
+
+  <div id="hint" class="hint">拖动环视军械库 · 点击装备查看详情 · 点宝箱开箱</div>
+  <div id="toast" class="toast"></div>
+</div>
+<script type="module" src="./armory.js"></script>
+</body>
+</html>

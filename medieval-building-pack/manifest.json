@@ -1,0 +1,1279 @@
+{
+ "name": "medieval-building-pack",
+ "title_zh": "低多边形中世纪建筑包",
+ "title_en": "Low-poly Medieval Building Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 20:17 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "grid": "2 m 模块化网格；占地见各模型 footprint_cells",
+ "pivot": "原点在占地底面中心，直接放在格心即可拼接",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型、材质和动画为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "demo": "../demo/build/index.html（中世纪小镇建造：2 m 网格吸附放置、旋转、删除、撤销重做、昼夜、随机村庄、保存与导入导出）",
+ "count": 16,
+ "triangles_total": 4680,
+ "triangle_budget_total": 12000,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "stone-wall",
+   "name_zh": "石墙段",
+   "name_en": "Stone Wall Segment",
+   "category": "城墙",
+   "description": "2 m 长的石砌城墙，带墙顶走道和城垛，两端平齐，可首尾相接拼成长墙。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.12,
+    "y": 2.96,
+    "z": 0.62,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2120.0,
+    620.0,
+    2960.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 144,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "merlon_0",
+    "merlon_2",
+    "root",
+    "stone_b_0",
+    "stone_b_1",
+    "stone_b_2",
+    "stone_b_3",
+    "stone_f_0",
+    "stone_f_1",
+    "stone_f_2",
+    "stone_f_3",
+    "wall",
+    "wall_top"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/stone-wall/stone-wall.glb",
+    "fbx": "models/stone-wall/stone-wall.fbx",
+    "obj": "models/stone-wall/stone-wall.obj",
+    "mtl": "models/stone-wall/stone-wall.mtl",
+    "png": "models/stone-wall/stone-wall.png"
+   }
+  },
+  {
+   "slug": "wall-corner",
+   "name_zh": "城墙转角",
+   "name_en": "Wall Corner",
+   "category": "城墙",
+   "description": "L 形转角，两段墙分别沿 +X 与 +Y（Blender）伸出，拐角有加高方柱；旋转 90° 可做四个方向的角。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 1.38,
+    "y": 3.06,
+    "z": 1.37,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1380.0,
+    1370.0,
+    3060.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 144,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "corner_cap",
+    "corner_post",
+    "merlon_x",
+    "merlon_y",
+    "root",
+    "stone_0",
+    "stone_1",
+    "stone_2",
+    "stone_3",
+    "wall_top_x",
+    "wall_top_y",
+    "wall_x",
+    "wall_y"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/wall-corner/wall-corner.glb",
+    "fbx": "models/wall-corner/wall-corner.fbx",
+    "obj": "models/wall-corner/wall-corner.obj",
+    "mtl": "models/wall-corner/wall-corner.mtl",
+    "png": "models/wall-corner/wall-corner.png"
+   }
+  },
+  {
+   "slug": "wall-gate",
+   "name_zh": "城门墙",
+   "name_en": "Wall with Gate",
+   "category": "城墙",
+   "description": "带门洞的城墙段，两侧门柱上各有一支火把（torch_flame_* 自发光，夜晚闪烁）。门扇是独立节点 gate，原点在左侧铰链。动画 Open：关门 → 打开约 100° → 关回，约 3 s。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.0,
+    "y": 3.46,
+    "z": 0.946,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    946.0,
+    3460.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 268,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [
+    "torch_emit"
+   ],
+   "animations": [
+    {
+     "name": "Open",
+     "duration_s": 2.958,
+     "description": "城门关闭 → 打开 → 关闭"
+    }
+   ],
+   "shape_keys": {},
+   "nodes": [
+    "arch_key",
+    "gate",
+    "gate_band_0",
+    "gate_band_1",
+    "gate_band_2",
+    "gate_inner_dark",
+    "gate_panel",
+    "gate_plank_0",
+    "gate_plank_1",
+    "gate_ring",
+    "gate_top",
+    "lintel",
+    "merlon_0",
+    "merlon_1",
+    "merlon_2",
+    "pier_-1",
+    "pier_1",
+    "root",
+    "torch_flame_-1",
+    "torch_flame_1",
+    "torch_stick_-1",
+    "torch_stick_1"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/wall-gate/wall-gate.glb",
+    "fbx": "models/wall-gate/wall-gate.fbx",
+    "obj": "models/wall-gate/wall-gate.obj",
+    "mtl": "models/wall-gate/wall-gate.mtl",
+    "png": "models/wall-gate/wall-gate.png"
+   }
+  },
+  {
+   "slug": "castle-tower",
+   "name_zh": "城堡塔楼",
+   "name_en": "Castle Tower",
+   "category": "城堡",
+   "description": "圆形石塔，顶部城垛和锥形石板屋顶，正面有门和两扇窗。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 1.96,
+    "y": 6.23,
+    "z": 1.95,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1960.0,
+    1950.0,
+    6230.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 304,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_1",
+    "window_glow_2"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "crenel_0",
+    "crenel_1",
+    "crenel_2",
+    "crenel_3",
+    "crenel_4",
+    "crenel_5",
+    "crenel_6",
+    "crenel_7",
+    "door",
+    "door_frame",
+    "root",
+    "tower_base",
+    "tower_body",
+    "tower_roof",
+    "tower_top",
+    "window_glow_1",
+    "window_glow_1_frame",
+    "window_glow_2",
+    "window_glow_2_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/castle-tower/castle-tower.glb",
+    "fbx": "models/castle-tower/castle-tower.fbx",
+    "obj": "models/castle-tower/castle-tower.obj",
+    "mtl": "models/castle-tower/castle-tower.mtl",
+    "png": "models/castle-tower/castle-tower.png"
+   }
+  },
+  {
+   "slug": "keep",
+   "name_zh": "城堡主楼",
+   "name_en": "Castle Keep",
+   "category": "城堡",
+   "description": "占地 2×2 格的方形主楼，四角圆塔带锥顶，顶部城垛和小屋，门上挂红旗，四面有窗。",
+   "footprint_cells": [
+    2,
+    2
+   ],
+   "footprint_m": [
+    4,
+    4
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 4.6,
+    "y": 6.55,
+    "z": 5.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4600.0,
+    5000.0,
+    6550.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 772,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_b0",
+    "window_glow_b1",
+    "window_glow_f0",
+    "window_glow_f1",
+    "window_glow_f20",
+    "window_glow_f21",
+    "window_glow_l0",
+    "window_glow_l1",
+    "window_glow_r0",
+    "window_glow_r1"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "banner_cloth",
+    "banner_pole",
+    "crenel_e_0",
+    "crenel_e_1",
+    "crenel_e_2",
+    "crenel_e_3",
+    "crenel_n_0",
+    "crenel_n_1",
+    "crenel_n_2",
+    "crenel_n_3",
+    "crenel_s_0",
+    "crenel_s_1",
+    "crenel_s_2",
+    "crenel_s_3",
+    "crenel_w_0",
+    "crenel_w_1",
+    "crenel_w_2",
+    "crenel_w_3",
+    "door",
+    "door_frame",
+    "foundation",
+    "keep_band",
+    "keep_body",
+    "keep_top",
+    "roof_house",
+    "roof_house_top",
+    "root",
+    "turret_-1_-1",
+    "turret_-1_1",
+    "turret_1_-1",
+    "turret_1_1",
+    "turret_roof_-1_-1",
+    "turret_roof_-1_1",
+    "turret_roof_1_-1",
+    "turret_roof_1_1",
+    "window_glow_b0",
+    "window_glow_b0_frame",
+    "window_glow_b1",
+    "window_glow_b1_frame",
+    "window_glow_f0",
+    "window_glow_f0_frame",
+    "window_glow_f1",
+    "window_glow_f1_frame",
+    "window_glow_f20",
+    "window_glow_f20_frame",
+    "window_glow_f21",
+    "window_glow_f21_frame",
+    "window_glow_l0",
+    "window_glow_l0_frame",
+    "window_glow_l1",
+    "window_glow_l1_frame",
+    "window_glow_r0",
+    "window_glow_r0_frame",
+    "window_glow_r1",
+    "window_glow_r1_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/keep/keep.glb",
+    "fbx": "models/keep/keep.fbx",
+    "obj": "models/keep/keep.obj",
+    "mtl": "models/keep/keep.mtl",
+    "png": "models/keep/keep.png"
+   }
+  },
+  {
+   "slug": "wooden-house",
+   "name_zh": "木屋",
+   "name_en": "Wooden House",
+   "category": "民居",
+   "description": "木板墙、深色木框架、红瓦双坡屋顶和烟囱。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.1,
+    "y": 2.95,
+    "z": 1.96,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2100.0,
+    1960.0,
+    2950.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 236,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_1",
+    "window_glow_2"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "chimney",
+    "door",
+    "door_frame",
+    "foundation",
+    "plank_line_0",
+    "plank_line_1",
+    "plank_line_2",
+    "roof",
+    "roof_ridge",
+    "root",
+    "tf_beam_b",
+    "tf_beam_f",
+    "tf_post_-1_-1",
+    "tf_post_-1_1",
+    "tf_post_1_-1",
+    "tf_post_1_1",
+    "walls",
+    "window_glow_1",
+    "window_glow_1_frame",
+    "window_glow_2",
+    "window_glow_2_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/wooden-house/wooden-house.glb",
+    "fbx": "models/wooden-house/wooden-house.fbx",
+    "obj": "models/wooden-house/wooden-house.obj",
+    "mtl": "models/wooden-house/wooden-house.mtl",
+    "png": "models/wooden-house/wooden-house.png"
+   }
+  },
+  {
+   "slug": "cottage",
+   "name_zh": "茅草屋",
+   "name_en": "Thatched Cottage",
+   "category": "民居",
+   "description": "灰泥墙配木框架，厚茅草屋顶，门口有小花箱。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.25,
+    "y": 2.94,
+    "z": 2.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2250.0,
+    2100.0,
+    2940.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 280,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_1",
+    "window_glow_2"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "chimney",
+    "door",
+    "door_frame",
+    "flower_0",
+    "flower_1",
+    "flower_2",
+    "flower_box",
+    "foundation",
+    "roof_thatch",
+    "roof_thatch_ridge",
+    "root",
+    "tf_beam_b",
+    "tf_beam_f",
+    "tf_cross_f",
+    "tf_post_-1_-1",
+    "tf_post_-1_1",
+    "tf_post_1_-1",
+    "tf_post_1_1",
+    "walls",
+    "window_glow_1",
+    "window_glow_1_frame",
+    "window_glow_2",
+    "window_glow_2_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/cottage/cottage.glb",
+    "fbx": "models/cottage/cottage.fbx",
+    "obj": "models/cottage/cottage.obj",
+    "mtl": "models/cottage/cottage.mtl",
+    "png": "models/cottage/cottage.png"
+   }
+  },
+  {
+   "slug": "tavern",
+   "name_zh": "酒馆（挂招牌）",
+   "name_en": "Tavern with Hanging Sign",
+   "category": "民居",
+   "description": "占地 2×1 格的两层酒馆：底层石墙、上层灰泥木框架、红瓦屋顶，门口有酒桶。招牌是独立节点 sign。动画 Sway：招牌前后轻摆，约 2.3 s。",
+   "footprint_cells": [
+    2,
+    1
+   ],
+   "footprint_m": [
+    4,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 4.35,
+    "y": 4.37,
+    "z": 2.75,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4350.0,
+    2750.0,
+    4370.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 484,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_b0",
+    "window_glow_g0",
+    "window_glow_g1",
+    "window_glow_u0",
+    "window_glow_u1",
+    "window_glow_u2"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [
+    {
+     "name": "Sway",
+     "duration_s": 2.292,
+     "description": "酒馆招牌前后摆动（循环）"
+    }
+   ],
+   "shape_keys": {},
+   "nodes": [
+    "barrel",
+    "barrel_band",
+    "chimney",
+    "door",
+    "door_frame",
+    "foundation",
+    "ground_floor",
+    "roof",
+    "roof_ridge",
+    "root",
+    "sign",
+    "sign_board",
+    "sign_bracket",
+    "sign_bracket_v",
+    "sign_chain_-1",
+    "sign_chain_1",
+    "sign_foam",
+    "sign_mug",
+    "sign_text",
+    "sign_text2",
+    "tf_beam_b",
+    "tf_beam_f",
+    "tf_mid",
+    "tf_post_-1_-1",
+    "tf_post_-1_1",
+    "tf_post_1_-1",
+    "tf_post_1_1",
+    "upper_floor",
+    "window_glow_b0",
+    "window_glow_b0_frame",
+    "window_glow_g0",
+    "window_glow_g0_frame",
+    "window_glow_g1",
+    "window_glow_g1_frame",
+    "window_glow_u0",
+    "window_glow_u0_frame",
+    "window_glow_u1",
+    "window_glow_u1_frame",
+    "window_glow_u2",
+    "window_glow_u2_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/tavern/tavern.glb",
+    "fbx": "models/tavern/tavern.fbx",
+    "obj": "models/tavern/tavern.obj",
+    "mtl": "models/tavern/tavern.mtl",
+    "png": "models/tavern/tavern.png"
+   }
+  },
+  {
+   "slug": "blacksmith",
+   "name_zh": "铁匠铺（带熔炉）",
+   "name_en": "Blacksmith with Forge",
+   "category": "民居",
+   "description": "半开放工棚，内有熔炉、铁砧、淬火水槽和工具架。熔炉口 forge_glow 与火焰 forge_flame 为自发光节点，夜晚发光。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.16,
+    "y": 2.85,
+    "z": 2.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2160.0,
+    2110.0,
+    2850.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 252,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [
+    "flame_emit",
+    "forge_emit"
+   ],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "anvil_base",
+    "anvil_stump",
+    "anvil_top",
+    "back_wall",
+    "forge_body",
+    "forge_chimney",
+    "forge_flame",
+    "forge_glow",
+    "forge_hood",
+    "foundation",
+    "front_beam",
+    "post_-1",
+    "post_1",
+    "quench_tub",
+    "quench_water",
+    "rack",
+    "rack_tool_0",
+    "rack_tool_1",
+    "roof",
+    "root",
+    "side_wall_l"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/blacksmith/blacksmith.glb",
+    "fbx": "models/blacksmith/blacksmith.fbx",
+    "obj": "models/blacksmith/blacksmith.obj",
+    "mtl": "models/blacksmith/blacksmith.mtl",
+    "png": "models/blacksmith/blacksmith.png"
+   }
+  },
+  {
+   "slug": "windmill",
+   "name_zh": "风车",
+   "name_en": "Windmill",
+   "category": "生产",
+   "description": "石基、收分塔身、茅草顶。四片风叶是独立节点 blades，原点在轮毂。动画 Spin：绕风叶轴转一圈，约 4 s，可循环。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 4.3,
+    "y": 5.7,
+    "z": 2.08,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4300.0,
+    2080.0,
+    5700.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 412,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [
+    "window_glow_1"
+   ],
+   "emissive_materials": [
+    "window_emit"
+   ],
+   "animations": [
+    {
+     "name": "Spin",
+     "duration_s": 3.958,
+     "description": "风叶旋转一圈（循环）"
+    }
+   ],
+   "shape_keys": {},
+   "nodes": [
+    "blade_0",
+    "blade_0_batten_0",
+    "blade_0_batten_1",
+    "blade_0_batten_2",
+    "blade_0_sail",
+    "blade_0_spar",
+    "blade_1",
+    "blade_1_batten_0",
+    "blade_1_batten_1",
+    "blade_1_batten_2",
+    "blade_1_sail",
+    "blade_1_spar",
+    "blade_2",
+    "blade_2_batten_0",
+    "blade_2_batten_1",
+    "blade_2_batten_2",
+    "blade_2_sail",
+    "blade_2_spar",
+    "blade_3",
+    "blade_3_batten_0",
+    "blade_3_batten_1",
+    "blade_3_batten_2",
+    "blade_3_sail",
+    "blade_3_spar",
+    "blades",
+    "blades_hub",
+    "door",
+    "door_frame",
+    "mill_base",
+    "mill_body",
+    "mill_cap",
+    "mill_step",
+    "root",
+    "window_glow_1",
+    "window_glow_1_frame"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/windmill/windmill.glb",
+    "fbx": "models/windmill/windmill.fbx",
+    "obj": "models/windmill/windmill.obj",
+    "mtl": "models/windmill/windmill.mtl",
+    "png": "models/windmill/windmill.png"
+   }
+  },
+  {
+   "slug": "well",
+   "name_zh": "水井",
+   "name_en": "Well",
+   "category": "道具",
+   "description": "石砌井圈、水面、木支架、小屋顶、辘轳和吊桶。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 1.6,
+    "y": 2.45,
+    "z": 1.293,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1600.0,
+    1293.0,
+    2450.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 196,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "root",
+    "well_bucket",
+    "well_post_-1",
+    "well_post_1",
+    "well_rim",
+    "well_ring",
+    "well_roller",
+    "well_roof",
+    "well_rope",
+    "well_water"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/well/well.glb",
+    "fbx": "models/well/well.fbx",
+    "obj": "models/well/well.obj",
+    "mtl": "models/well/well.mtl",
+    "png": "models/well/well.png"
+   }
+  },
+  {
+   "slug": "market-stall",
+   "name_zh": "集市摊位",
+   "name_en": "Market Stall",
+   "category": "道具",
+   "description": "红白条纹雨棚、柜台，摆着苹果、面包、南瓜和货箱。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 1.78,
+    "y": 2.305,
+    "z": 1.921,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1780.0,
+    1921.0,
+    2305.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 392,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "apple_0",
+    "apple_1",
+    "apple_2",
+    "apple_3",
+    "awning_0",
+    "awning_1",
+    "awning_2",
+    "awning_3",
+    "awning_4",
+    "awning_5",
+    "awning_front",
+    "bread_0",
+    "bread_1",
+    "counter",
+    "counter_top",
+    "crate",
+    "crate_goods_0",
+    "crate_goods_1",
+    "crate_goods_2",
+    "post_-1_-1",
+    "post_-1_1",
+    "post_1_-1",
+    "post_1_1",
+    "pumpkin",
+    "root"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/market-stall/market-stall.glb",
+    "fbx": "models/market-stall/market-stall.fbx",
+    "obj": "models/market-stall/market-stall.obj",
+    "mtl": "models/market-stall/market-stall.mtl",
+    "png": "models/market-stall/market-stall.png"
+   }
+  },
+  {
+   "slug": "wooden-bridge",
+   "name_zh": "木桥",
+   "name_en": "Wooden Bridge",
+   "category": "道路",
+   "description": "沿纵深跨 2 格（4 m）的拱形木板桥，两侧有栏杆，两端有石基。",
+   "footprint_cells": [
+    1,
+    2
+   ],
+   "footprint_m": [
+    2,
+    4
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 1.54,
+    "y": 1.29,
+    "z": 4.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1540.0,
+    4000.0,
+    1290.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 348,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "plank_0",
+    "plank_1",
+    "plank_2",
+    "plank_3",
+    "plank_4",
+    "plank_5",
+    "plank_6",
+    "plank_7",
+    "plank_8",
+    "rail_-1_0",
+    "rail_-1_1",
+    "rail_-1_2",
+    "rail_-1_3",
+    "rail_1_0",
+    "rail_1_1",
+    "rail_1_2",
+    "rail_1_3",
+    "rail_post_-1_0",
+    "rail_post_-1_1",
+    "rail_post_-1_2",
+    "rail_post_-1_3",
+    "rail_post_-1_4",
+    "rail_post_1_0",
+    "rail_post_1_1",
+    "rail_post_1_2",
+    "rail_post_1_3",
+    "rail_post_1_4",
+    "root",
+    "support_-1",
+    "support_1"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/wooden-bridge/wooden-bridge.glb",
+    "fbx": "models/wooden-bridge/wooden-bridge.fbx",
+    "obj": "models/wooden-bridge/wooden-bridge.obj",
+    "mtl": "models/wooden-bridge/wooden-bridge.mtl",
+    "png": "models/wooden-bridge/wooden-bridge.png"
+   }
+  },
+  {
+   "slug": "fence",
+   "name_zh": "木栅栏",
+   "name_en": "Wooden Fence",
+   "category": "道具",
+   "description": "三根立柱加两道横杆，长 2 m，可首尾相接。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 2.0,
+    "y": 1.0,
+    "z": 0.15,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    150.0,
+    1000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 96,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "post_-0.9",
+    "post_0.0",
+    "post_0.9",
+    "post_cap_-0.9",
+    "post_cap_0.0",
+    "post_cap_0.9",
+    "rail_0.35",
+    "rail_0.72",
+    "root"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/fence/fence.glb",
+    "fbx": "models/fence/fence.fbx",
+    "obj": "models/fence/fence.obj",
+    "mtl": "models/fence/fence.mtl",
+    "png": "models/fence/fence.png"
+   }
+  },
+  {
+   "slug": "cobble-road",
+   "name_zh": "鹅卵石路砖",
+   "name_en": "Cobblestone Road Tile",
+   "category": "道路",
+   "description": "2×2 m 的鹅卵石路面，厚约 0.1 m，属于地面层，可以铺在建筑旁边或下面。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "ground",
+   "dimensions": {
+    "x": 2.024,
+    "y": 0.095,
+    "z": 2.009,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2024.0,
+    2009.0,
+    95.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 204,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [],
+   "shape_keys": {},
+   "nodes": [
+    "cobble_0_0",
+    "cobble_0_1",
+    "cobble_0_2",
+    "cobble_0_3",
+    "cobble_1_0",
+    "cobble_1_1",
+    "cobble_1_2",
+    "cobble_1_3",
+    "cobble_2_0",
+    "cobble_2_1",
+    "cobble_2_2",
+    "cobble_2_3",
+    "cobble_3_0",
+    "cobble_3_1",
+    "cobble_3_2",
+    "cobble_3_3",
+    "road_base",
+    "root"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/cobble-road/cobble-road.glb",
+    "fbx": "models/cobble-road/cobble-road.fbx",
+    "obj": "models/cobble-road/cobble-road.obj",
+    "mtl": "models/cobble-road/cobble-road.mtl",
+    "png": "models/cobble-road/cobble-road.png"
+   }
+  },
+  {
+   "slug": "banner-flag",
+   "name_zh": "旗帜",
+   "name_en": "Banner Flag",
+   "category": "道具",
+   "description": "石座、木旗杆、横臂和红底金条旗布。旗布 flag_cloth 带两个形状键 Wave1/Wave2。动画 Wave：旗布左右波动，约 2 s，可循环。",
+   "footprint_cells": [
+    1,
+    1
+   ],
+   "footprint_m": [
+    2,
+    2
+   ],
+   "layer": "solid",
+   "dimensions": {
+    "x": 0.6,
+    "y": 3.718,
+    "z": 1.525,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    600.0,
+    1525.0,
+    3718.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 148,
+   "triangle_budget": 1000,
+   "within_budget": true,
+   "origin": "占地底面中心（y = 0）",
+   "forward": "正面朝 glTF +Z（Blender 源文件里朝 -Y）",
+   "materials": "PBR metallic-roughness 纯色材质，平面着色，无贴图；窗户 window_glow*、熔炉 forge_glow/forge_flame、火把 torch_flame_* 为自发光材质",
+   "window_glow_nodes": [],
+   "emissive_materials": [],
+   "animations": [
+    {
+     "name": "Wave",
+     "duration_s": 1.958,
+     "description": "旗布波动（形状键，循环）"
+    }
+   ],
+   "shape_keys": {
+    "flag_cloth": [
+     "Basis",
+     "Wave1",
+     "Wave2"
+    ]
+   },
+   "nodes": [
+    "flag_arm",
+    "flag_base",
+    "flag_cloth",
+    "flag_finial",
+    "flag_pole",
+    "root"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，非 3D 打印件，水密不适用",
+   "reimport_ok": true,
+   "files": {
+    "glb": "models/banner-flag/banner-flag.glb",
+    "fbx": "models/banner-flag/banner-flag.fbx",
+    "obj": "models/banner-flag/banner-flag.obj",
+    "mtl": "models/banner-flag/banner-flag.mtl",
+    "png": "models/banner-flag/banner-flag.png"
+   }
+  }
+ ]
+}

@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
+const QA_MODE = new URLSearchParams(location.search).get('qa') === '1';   // 调试/自测接口只在 ?qa=1 时挂到 window 上
 
 const PACK = '../../animal-pack/models/';
 const ANIMALS = [
@@ -537,7 +538,7 @@ function animate() {
 animate();
 
 // ---------------- 调试钩子（自动化测试用） ----------------
-window.__ZOO__ = {
+if (QA_MODE) window.__ZOO__ = {
   get ready() { return ready; },
   get muted() { return settings.muted; },
   get quality() { return quality; },

@@ -1,6 +1,7 @@
 // 太空飞行 demo：spaceship-pack 模型，本地 three.js，零外部请求，声音用 WebAudio 实时合成
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const QA_MODE = new URLSearchParams(location.search).get('qa') === '1';   // 调试/自测接口只在 ?qa=1 时挂到 window 上
 
 const PACK = '../../spaceship-pack/models/';
 const SLUGS = ['fighter', 'interceptor', 'freighter', 'explorer', 'enemy-drone', 'mothership', 'station-ring', 'asteroid-a', 'asteroid-b', 'asteroid-c', 'laser-bolt', 'pickup-crate'];
@@ -85,12 +86,28 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPrefere
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.1;
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x03040c);
-scene.fog = new THREE.FogExp2(0x03040c, 0.0009);
+scene.background = new THREE.Color(0x060a1c);
+scene.fog = new THREE.FogExp2(0x0b1030, 0.00055);   // 雾色偏星云蓝，远处物体不再沉进纯黑
 const camera = new THREE.PerspectiveCamera(65, 1, 0.1, 6000);
-scene.add(new THREE.HemisphereLight(0x9fb8ff, 0x202030, 0.9));
-const sun = new THREE.DirectionalLight(0xfff1dc, 2.6); sun.position.set(300, 400, 200); scene.add(sun);
-const rim = new THREE.DirectionalLight(0x5577ff, 0.8); rim.position.set(-300, -100, -300); scene.add(rim);
+// 灯光：天光更亮 + 暖色主光 + 两盏冷色/品红轮廓光（不用点光源，保持性能），小行星和飞船的轮廓都能看清
+scene.add(new THREE.HemisphereLight(0xb4c8ff, 0x2a2440, 1.6));
+scene.add(new THREE.AmbientLight(0x404a70, 0.6));
+const sun = new THREE.DirectionalLight(0xfff1dc, 3.0); sun.position.set(300, 400, 200); scene.add(sun);
+const rim = new THREE.DirectionalLight(0x6f8dff, 1.6); rim.position.set(-300, -100, -300); scene.add(rim);
+const rim2 = new THREE.DirectionalLight(0xff7ad0, 0.9); rim2.position.set(-200, 260, 380); scene.add(rim2);
+// 菲涅尔轮廓光：给材质加一圈边缘自发光，小行星在深色背景上也有清晰的亮边
+const RIM_UNIFORMS = new Map();
+function addRim(material, color, strength, power = 2.4) {
+  if (material.userData.rim) return;
+  material.userData.rim = true;
+  material.onBeforeCompile = (sh) => {
+    sh.uniforms.uRimColor = { value: new THREE.Color(color) }; sh.uniforms.uRimStrength = { value: strength }; sh.uniforms.uRimPower = { value: power };
+    sh.fragmentShader = 'uniform vec3 uRimColor; uniform float uRimStrength; uniform float uRimPower;\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>',
+      '#include <emissivemap_fragment>\n float rimF = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), uRimPower);\n totalEmissiveRadiance += uRimColor * rimF * uRimStrength;');
+  };
+  material.customProgramCacheKey = () => 'rim' + color + '_' + strength + '_' + power;
+  material.needsUpdate = true;
+}
 
 let quality = lsGet(LS_QUALITY) || ((window.innerWidth < 700 || matchMedia('(pointer: coarse)').matches) ? 'low' : 'high');
 function applyQuality() {
@@ -106,7 +123,10 @@ function resize() {
 }
 window.addEventListener('resize', resize);
 
-// 星空
+// 星空（圆形柔光星点）
+const starTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d');
+  const grd = g.createRadialGradient(16, 16, 0, 16, 16, 16); grd.addColorStop(0, 'rgba(255,255,255,1)'); grd.addColorStop(0.35, 'rgba(255,255,255,.7)'); grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grd; g.fillRect(0, 0, 32, 32); return new THREE.CanvasTexture(c); })();
 function makeStars(n, radius, size, color) {
   const pos = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) {
@@ -114,22 +134,44 @@ function makeStars(n, radius, size, color) {
     pos.set([v.x, v.y, v.z], i * 3);
   }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  const m = new THREE.PointsMaterial({ color, size, sizeAttenuation: false, fog: false });
+  const m = new THREE.PointsMaterial({ color, size, sizeAttenuation: false, fog: false, map: starTex, transparent: true, depthWrite: false });
   return new THREE.Points(g, m);
 }
 const stars = new THREE.Group();
-stars.add(makeStars(1800, 2800, 1.6, 0xffffff));
-stars.add(makeStars(500, 2800, 2.6, 0x9fc4ff));
-stars.add(makeStars(200, 2800, 3.0, 0xffd9a0));
+stars.add(makeStars(2200, 2800, 2.2, 0xffffff));
+stars.add(makeStars(600, 2800, 3.4, 0x9fc4ff));
+stars.add(makeStars(240, 2800, 4.0, 0xffd9a0));
 scene.add(stars);
-// 星云（大的半透明球壳色块）
-for (let i = 0; i < 5; i++) {
-  const c = [0x3a2a7a, 0x1d4a6a, 0x5a2a5a, 0x23406a, 0x40204a][i];
-  const neb = new THREE.Mesh(new THREE.SphereGeometry(500 + i * 80, 12, 8), new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0.13, side: THREE.BackSide, fog: false, depthWrite: false }));
-  neb.position.copy(new THREE.Vector3().randomDirection().multiplyScalar(1800));
-  scene.add(neb);
+// 星云背景：一张程序生成的全景贴图（彩色云团 + 银河带 + 细碎星点），贴在跟随镜头的大球内侧，只多 1 次绘制
+function makeNebulaTexture(w, h) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  const bg = g.createLinearGradient(0, 0, 0, h); bg.addColorStop(0, '#05081a'); bg.addColorStop(0.5, '#0a1030'); bg.addColorStop(1, '#060818');
+  g.fillStyle = bg; g.fillRect(0, 0, w, h);
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  g.globalCompositeOperation = 'lighter';
+  // 银河带：沿一条正弦曲线的柔光
+  for (let i = 0; i < 260; i++) {
+    const x = rnd() * w, y = h * (0.5 + 0.12 * Math.sin(x / w * Math.PI * 2 + 0.6)) + (rnd() - 0.5) * h * 0.16, r = 20 + rnd() * 70;
+    const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, 'rgba(120,140,220,0.07)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(x - r, y - r, r * 2, r * 2);
+  }
+  // 彩色星云团
+  const cols = [[120, 60, 200], [40, 120, 200], [200, 60, 150], [60, 160, 190], [220, 110, 70]];
+  for (let k = 0; k < 9; k++) {
+    const cx = rnd() * w, cy = h * (0.2 + rnd() * 0.6), col = cols[k % cols.length];
+    for (let i = 0; i < 40; i++) {
+      const x = cx + (rnd() - 0.5) * w * 0.16, y = cy + (rnd() - 0.5) * h * 0.22, r = 18 + rnd() * 80;
+      const gr = g.createRadialGradient(x, y, 0, x, y, r);
+      gr.addColorStop(0, 'rgba(' + col[0] + ',' + col[1] + ',' + col[2] + ',0.10)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = gr; g.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+  }
+  // 细碎星点
+  for (let i = 0; i < 2600; i++) { const a = 0.25 + rnd() * 0.6; g.fillStyle = 'rgba(255,255,255,' + a.toFixed(2) + ')'; g.fillRect(rnd() * w, rnd() * h, rnd() < 0.08 ? 2 : 1, 1); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; return t;
 }
-
+const sky = new THREE.Mesh(new THREE.SphereGeometry(3000, 48, 24), new THREE.MeshBasicMaterial({ map: makeNebulaTexture(2048, 1024), side: THREE.BackSide, fog: false, depthWrite: false }));
+sky.renderOrder = -10; stars.add(sky);   // 挂在 stars 组上，跟随镜头移动
 // ---------------- 模型 ----------------
 const loader = new GLTFLoader();
 const protos = {}; const clips = {}; const loaded = {};
@@ -141,11 +183,19 @@ function loadAll() {
   })));
 }
 const mixers = [];
+// 哪些模型加轮廓光：[颜色, 强度, 指数]。小行星用暖橙亮边最显眼，舰船用冷蓝细边
+const RIM_FOR = {
+  'asteroid-a': [0xffb070, 0.9, 2.2], 'asteroid-b': [0xffb070, 0.9, 2.2], 'asteroid-c': [0xffb070, 0.9, 2.2],
+  'fighter': [0x7fb0ff, 0.35, 3.0], 'interceptor': [0x7fb0ff, 0.5, 2.6], 'freighter': [0x7fb0ff, 0.5, 2.6], 'explorer': [0x7fb0ff, 0.5, 2.6],
+  'mothership': [0x7fb0ff, 0.55, 2.6], 'station-ring': [0x7fb0ff, 0.45, 2.6], 'enemy-drone': [0xff6a6a, 0.6, 2.4],
+};
 function instance(slug, playClip = null) {
   const obj = protos[slug].clone(true);
   obj.traverse((o) => {
     if (o.isMesh) {
       o.material = Array.isArray(o.material) ? o.material.map((m) => m.clone()) : o.material.clone();
+      const rimSpec = RIM_FOR[slug];
+      if (rimSpec) for (const m of (Array.isArray(o.material) ? o.material : [o.material])) if (m.isMeshStandardMaterial) addRim(m, rimSpec[0], rimSpec[1], rimSpec[2]);
     }
   });
   if (playClip) {
@@ -168,6 +218,12 @@ const G = {
 const ship = { obj: null, pos: new THREE.Vector3(), quat: new THREE.Quaternion(), radius: 2.6, glows: [], gearMixer: null };
 const asteroids = [], drones = [], lasers = [], enemyLasers = [], pickups = [], particles = [], floats = [];
 let station = null, stationMixer = null, mothership = null;
+const scenery = [];
+function updateScenery(t) {
+  for (const s of scenery) {
+    s.obj.position.set(s.base.x + Math.sin(t * s.speed + s.phase) * s.amp, s.base.y + Math.sin(t * s.speed * 0.7 + s.phase) * s.amp * 0.25, s.base.z + Math.cos(t * s.speed + s.phase) * s.amp * 0.5);
+  }
+}
 const tmpV = new THREE.Vector3(), tmpV2 = new THREE.Vector3(), tmpQ = new THREE.Quaternion();
 const FORWARD = new THREE.Vector3(0, 0, -1);
 
@@ -229,10 +285,15 @@ const stationPos = new THREE.Vector3(0, 30, -260);
 function rand(a, b) { return a + Math.random() * (b - a); }
 function buildStatic() {
   station = instance('station-ring', 'RingSpin'); station.position.copy(stationPos); scene.add(station);
-  mothership = instance('mothership'); mothership.position.set(170, 90, -420); mothership.rotation.y = -0.6; scene.add(mothership);
-  const fr = instance('freighter'); fr.position.set(-150, -40, -330); fr.rotation.y = 2.2; scene.add(fr);
-  const ex = instance('explorer', 'DishSpin'); ex.position.set(60, -70, -180); ex.rotation.y = 0.8; scene.add(ex);
-  const ic = instance('interceptor'); ic.position.set(-60, 60, -300); ic.rotation.y = -1.2; scene.add(ic);
+  // 背景舰船拉近到 110~300 单位内，并缓慢巡航（scenery 数组每帧更新），画面不再空
+  mothership = instance('mothership'); mothership.position.set(105, 50, -245); mothership.rotation.y = -0.6; scene.add(mothership);
+  const fr = instance('freighter'); fr.position.set(-95, -25, -210); fr.rotation.y = 2.2; scene.add(fr);
+  const ex = instance('explorer', 'DishSpin'); ex.position.set(55, -38, -130); ex.rotation.y = 0.8; scene.add(ex);
+  const ic = instance('interceptor'); ic.position.set(-45, 38, -175); ic.rotation.y = -1.2; scene.add(ic);
+  const fr2 = instance('freighter'); fr2.position.set(150, -20, -120); fr2.rotation.y = -1.9; fr2.scale.setScalar(0.8); scene.add(fr2);
+  for (const [obj, amp, speed] of [[mothership, 6, 0.05], [fr, 14, 0.09], [ex, 5, 0.12], [ic, 18, 0.15], [fr2, 12, 0.07]]) {
+    scenery.push({ obj, base: obj.position.clone(), amp, speed, phase: Math.random() * 6 });
+  }
 }
 function spawnAsteroid(near = null) {
   const slug = ['asteroid-a', 'asteroid-b', 'asteroid-c'][Math.floor(Math.random() * 3)];
@@ -429,7 +490,7 @@ function updateShip(dt) {
   const wantBoost = (keys.ShiftLeft || keys.ShiftRight || touch.boost) && G.boost > 1;
   if (wantBoost && !G.boosting) { Sound.boost(); toast('⚡ 加速！', '', 700); }
   G.boosting = !!wantBoost;
-  if (G.boosting) G.boost = Math.max(0, G.boost - 32 * dt); else G.boost = Math.min(100, G.boost + 14 * dt);
+  if (G.boosting) G.boost = Math.max(0, G.boost - 32 * dt); else G.boost = Math.min(100, G.boost + 30 * dt);   // 松开加速后恢复更快，约 3.3 秒回满
   const target = G.boosting ? BOOST_SPEED : BASE_SPEED;
   G.speed = THREE.MathUtils.lerp(G.speed, target, 1 - Math.pow(0.02, dt));
   const fwd = FORWARD.clone().applyQuaternion(ship.quat);
@@ -666,6 +727,8 @@ function animate() {
   if (G.state === 'play') {
     G.time += dt;
     updateShip(dt); updateLasers(dt); updateAsteroids(dt); updateDrones(dt); updatePickups(dt);
+    // 同一帧里先护盾归零结算、后捡到补给时，补记最高分
+    if (G.state === 'over' && G.score > G.best) { G.best = G.score; lsSet(LS_BEST, String(G.best)); $('#overScore').textContent = G.score; $('#overBest').textContent = G.best; show('#newBest', true); }
     for (const m of mixers) m.update(dt);
     if (stationMixer) stationMixer.update(dt);
   } else if (G.state === 'menu' || G.state === 'over' || G.state === 'pause') {
@@ -673,6 +736,7 @@ function animate() {
     if (G.state === 'menu') { camera.position.set(Math.sin(performance.now() / 6000) * 40, 14, 150); camera.up.set(0, 1, 0); camera.lookAt(stationPos.clone().multiplyScalar(0.4)); }
   }
   updateParticles(dt);
+  updateScenery(performance.now() / 1000);
   updateCamera(dt);
   hudTick += dt;
   if (hudTick > 0.08) { hudTick = 0; if (G.state !== 'loading') { updateHud(); drawRadar(); } }
@@ -696,7 +760,7 @@ async function boot() {
 boot();
 
 // ---------------- 调试 / 自测接口 ----------------
-window.__space = {
+if (QA_MODE) window.__space = {
   get state() { return G.state; },
   get score() { return G.score; },
   get best() { return G.best; },
@@ -731,5 +795,7 @@ window.__space = {
   putPickupAhead(dist = 30) { const fwd = FORWARD.clone().applyQuaternion(ship.quat); spawnPickup(ship.pos.clone().addScaledVector(fwd, dist)); },
   setShield: (v) => { G.shield = v; updateHud(); },
   setInvuln: (v) => { G.invuln = v; },
+  scenery: () => scenery.map((s) => ({ dist: +s.obj.position.distanceTo(ship.pos).toFixed(1) })),
+  visuals: () => ({ sky: !!sky.material.map, lights: (() => { let n = 0; scene.traverse((o) => { if (o.isLight) n++; }); return n; })(), rimMaterials: (() => { let n = 0; scene.traverse((o) => { if (o.isMesh && o.material && o.material.userData && o.material.userData.rim) n++; }); return n; })(), drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles }),
   clearAsteroidsNearShip(r = 60) { for (const a of asteroids) if (a.alive && a.obj.position.distanceTo(ship.pos) < r) { a.alive = false; scene.remove(a.obj); } for (let i = asteroids.length - 1; i >= 0; i--) if (!asteroids[i].alive) asteroids.splice(i, 1); },
 };

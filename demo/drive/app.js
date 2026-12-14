@@ -8,6 +8,7 @@ const errors = [];
 window.addEventListener('error', (e) => errors.push(String(e.message || e)));
 window.addEventListener('unhandledrejection', (e) => errors.push(String(e.reason)));
 const params = new URLSearchParams(location.search);
+const QA_MODE = params.get("qa") === "1";   // 调试/自测接口只在 ?qa=1 时挂到 window 上
 
 // ---------------- 载具参数 ----------------
 const VEHICLES = [
@@ -74,6 +75,7 @@ function applyDayNight() {
   $('nightBtn').setAttribute('aria-pressed', String(night));
 }
 const cityGlow = [], streetLights = [];
+const camBlockers = [];   // 追尾相机避障用：树（圆形）；建筑用 colliders（矩形）
 
 // ---------------- 赛道：圆角矩形环线 ----------------
 // 中心线：直道 x=±A（沿 z），两端半圆半径 R
@@ -249,7 +251,8 @@ function building(x, z, w, d, h, color) {
     const x = p.x + nx * side * off, z = p.z + nz * side * off;
     if (colliders.some((c) => Math.abs(x - c.x) < c.hx + 2 && Math.abs(z - c.z) < c.hz + 2)) continue;
     const t = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.35, 2.2, 6), trunkM); t.position.set(x, 1.1, z); scene.add(t);
-    const l = new THREE.Mesh(new THREE.ConeGeometry(1.8 + rnd(), 4 + rnd() * 2, 7), leafM); l.position.set(x, 4.2, z); l.castShadow = !lowQuality; scene.add(l);
+    const lr = 1.8 + rnd(); const l = new THREE.Mesh(new THREE.ConeGeometry(lr, 4 + rnd() * 2, 7), leafM); l.position.set(x, 4.2, z); l.castShadow = !lowQuality; scene.add(l);
+    camBlockers.push({ x, z, r: lr + 0.4 });
   }
   // 路灯（夜间点亮）
   const poleM = new THREE.MeshStandardMaterial({ color: 0x3b3f47, flatShading: true });
@@ -471,7 +474,7 @@ function updateButtons() {
 }
 
 // ---------------- 粒子：轮胎烟、火花 ----------------
-const smokeN = lowQuality ? 60 : 160, sparkN = 80;
+const smokeN = lowQuality ? 140 : 260, sparkN = 80;   // 烟团池够大，旧烟能完整淡出再被复用（单次实例化绘制，开销很小）
 function particlePool(n, color, size, opacity) {
   const geo = new THREE.PlaneGeometry(1, 1);
   const mat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity, depthWrite: false });
@@ -480,26 +483,58 @@ function particlePool(n, color, size, opacity) {
   const items = Array.from({ length: n }, () => ({ life: 0 }));
   return { im, items, next: 0, size };
 }
-const smoke = particlePool(smokeN, 0xdddddd, 1, 0.55);
+// 轮胎烟：柔和圆形烟团（着色器画径向渐变 + 噪点边缘），每个粒子单独淡出、慢慢变大、随机旋转
+function smokePool(n, color, opacity) {
+  const geo = new THREE.PlaneGeometry(1, 1);
+  const alpha = new THREE.InstancedBufferAttribute(new Float32Array(n), 1); alpha.setUsage(THREE.DynamicDrawUsage);
+  const seed = new THREE.InstancedBufferAttribute(new Float32Array(n).map(() => Math.random() * 10), 1);
+  geo.setAttribute('aAlpha', alpha); geo.setAttribute('aSeed', seed);
+  const mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, fog: false,
+    uniforms: { uColor: { value: new THREE.Color(color) }, uOpacity: { value: opacity } },
+    vertexShader: 'attribute float aAlpha; attribute float aSeed; varying vec2 vUv; varying float vA; varying float vSeed;\n' +
+      'void main(){ vUv = uv; vA = aAlpha; vSeed = aSeed; gl_Position = projectionMatrix * modelViewMatrix * instanceMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'uniform vec3 uColor; uniform float uOpacity; varying vec2 vUv; varying float vA; varying float vSeed;\n' +
+      'void main(){ vec2 p = vUv - 0.5; float r = length(p) * 2.0; float ang = atan(p.y, p.x);\n' +
+      ' float edge = 0.82 + 0.1 * sin(ang * 5.0 + vSeed) + 0.06 * sin(ang * 9.0 - vSeed * 2.0);\n' +
+      ' float a = smoothstep(edge, 0.0, r); a *= a; if (a < 0.01) discard;\n' +
+      ' vec3 c = uColor * (0.88 + 0.12 * (1.0 - r));\n' +
+      ' gl_FragColor = vec4(c, a * vA * uOpacity); }',
+  });
+  const im = new THREE.InstancedMesh(geo, mat, n); im.frustumCulled = false; im.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  im.renderOrder = 2; scene.add(im);
+  const items = Array.from({ length: n }, () => ({ life: 0, rot: 0, spin: 0 }));
+  return { im, items, next: 0, size: 1, alpha, soft: true };
+}
+const smoke = smokePool(smokeN, 0xd8d8d8, 0.5);
 const sparks = particlePool(sparkN, 0xffc050, 1, 1);
 sparks.im.material.blending = THREE.AdditiveBlending;
 const tmpM = new THREE.Matrix4(), tmpQ = new THREE.Quaternion(), tmpS = new THREE.Vector3(), tmpP = new THREE.Vector3();
 function emit(pool, x, y, z, vx, vy, vz, life, size) {
   const p = pool.items[pool.next]; pool.next = (pool.next + 1) % pool.items.length;
-  Object.assign(p, { x, y, z, vx, vy, vz, life, max: life, size });
+  Object.assign(p, { x, y, z, vx, vy, vz, life, max: life, size, rot: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 1.6 });
 }
+const tmpRoll = new THREE.Quaternion(), zAxis = new THREE.Vector3(0, 0, 1);
 function updatePool(pool, dt, grow) {
   pool.items.forEach((p, i) => {
+    let a = 0;
     if (p.life > 0) {
       p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.z += p.vz * dt;
       const k = Math.max(0, p.life / p.max);
-      const s = p.life > 0 ? p.size * (grow ? 1 + (1 - k) * 2 : k) : 0;
-      tmpP.set(p.x, p.y, p.z); tmpQ.copy(camera.quaternion); tmpS.set(s, s, s);
+      if (pool.soft) { p.vx *= 1 - dt * 1.6; p.vz *= 1 - dt * 1.6; p.vy *= 1 - dt * 0.8; p.rot += p.spin * dt; }
+      const s = p.life > 0 ? p.size * (grow ? 1 + (1 - k) * 2.4 : k) : 0;
+      // 淡入 0.12 秒，之后按剩余寿命平滑淡出
+      a = p.life > 0 ? Math.min(1, (1 - k) * p.max / 0.12) * k * k * (3 - 2 * k) : 0;
+      tmpP.set(p.x, p.y, p.z); tmpQ.copy(camera.quaternion);
+      if (pool.soft) tmpQ.multiply(tmpRoll.setFromAxisAngle(zAxis, p.rot));
+      tmpS.set(s, s, s);
       tmpM.compose(tmpP, tmpQ, tmpS);
     } else tmpM.makeScale(0, 0, 0);
     pool.im.setMatrixAt(i, tmpM);
+    if (pool.alpha) pool.alpha.array[i] = a;
   });
   pool.im.instanceMatrix.needsUpdate = true;
+  if (pool.alpha) pool.alpha.needsUpdate = true;
 }
 
 // 轮胎印
@@ -742,6 +777,30 @@ function showResult(lastBest) {
 
 // ---------------- 相机 ----------------
 const camPos = new THREE.Vector3(), camLook = new THREE.Vector3();
+let camPulled = false;
+// 返回车(ax,az)到相机(bx,bz)线段上第一个障碍物的位置比例 0..1（1 表示无遮挡）
+function camObstacle(ax, az, bx, bz) {
+  const dx = bx - ax, dz = bz - az, L2 = dx * dx + dz * dz; if (L2 < 1e-6) return 1;
+  let best = 1;
+  for (const c of camBlockers) {
+    const fx = ax - c.x, fz = az - c.z;
+    const b = fx * dx + fz * dz, cc = fx * fx + fz * fz - c.r * c.r;
+    if (cc < 0) continue;  // 车本身在树冠半径内：不处理
+    const disc = b * b - L2 * cc; if (disc < 0) continue;
+    const t = (-b - Math.sqrt(disc)) / L2; if (t > 0 && t < best) best = t;
+  }
+  for (const c of colliders) {
+    const hx = c.hx + 0.6, hz = c.hz + 0.6;
+    let t0 = 0, t1 = 1, ok = true;
+    for (const [p, d, lo, hi] of [[ax, dx, c.x - hx, c.x + hx], [az, dz, c.z - hz, c.z + hz]]) {
+      if (Math.abs(d) < 1e-9) { if (p < lo || p > hi) { ok = false; break; } continue; }
+      let u0 = (lo - p) / d, u1 = (hi - p) / d; if (u0 > u1) [u0, u1] = [u1, u0];
+      t0 = Math.max(t0, u0); t1 = Math.min(t1, u1); if (t0 > t1) { ok = false; break; }
+    }
+    if (ok && t0 > 0 && t0 < best) best = t0;
+  }
+  return best;
+}
 function updateCamera(dt) {
   const f = forwardVec();
   const speed = Math.hypot(car.vx, car.vz);
@@ -752,12 +811,33 @@ function updateCamera(dt) {
     const h = (portrait ? 6 : 3.6) + car.spec.halfL * 0.15;
     tp = new THREE.Vector3(car.x - f.x * back, h, car.z - f.z * back);
     tl = new THREE.Vector3(car.x + f.x * 6, 1.2, car.z + f.z * 6);
+    // 相机避障：从车到相机目标点的连线上如果有树或建筑，就把相机拉近到障碍物前面并稍微抬高，保证车一直看得见
+    const hit = camObstacle(car.x, car.z, tp.x, tp.z);
+    camPulled = hit < 1;
+    if (camPulled) {
+      // 拉近时改成从车后上方俯视：保持在障碍物前面，但抬得足够高，让整辆车都在画面里
+      const minBack = car.spec.halfL + 0.2;
+      const backT = Math.min(back, Math.max(minBack, back * hit - 0.6));
+      const t = backT / back;
+      tp.x = car.x + (tp.x - car.x) * t; tp.z = car.z + (tp.z - car.z) * t;
+      tp.y = Math.max(h + (1 - t) * 5.5, backT * 1.6 + 2.6);
+      tl.set(car.x, 0.6, car.z);
+    }
   } else {
     tp = new THREE.Vector3(car.x + f.x * 0.3, 1.6 + car.spec.halfL * 0.2, car.z + f.z * 0.3);
     tl = new THREE.Vector3(car.x + f.x * 20, 1.0, car.z + f.z * 20);
   }
   if (camPos.lengthSq() === 0) camPos.copy(tp);
-  camPos.lerp(tp, 1 - Math.exp(-dt * (camMode ? 20 : 4.5)));
+  camPos.lerp(tp, 1 - Math.exp(-dt * (camMode ? 20 : (camPulled ? 14 : 4.5))));
+  // 平滑后的位置如果仍在障碍物里（例如刚撞墙时相机还在后面），直接按避障结果夹住
+  if (camMode === 0) {
+    const h2 = camObstacle(car.x, car.z, camPos.x, camPos.z);
+    if (h2 < 1) {
+        const back2 = Math.hypot(camPos.x - car.x, camPos.z - car.z) || 1;
+        const k = Math.min(back2, Math.max(car.spec.halfL + 0.2, back2 * h2 - 0.6)) / back2;
+        camPos.x = car.x + (camPos.x - car.x) * k; camPos.z = car.z + (camPos.z - car.z) * k; camPos.y = Math.max(camPos.y, tp.y);
+      }
+  }
   camLook.lerp(tl, 1 - Math.exp(-dt * 8));
   camera.position.copy(camPos);
   if (shake > 0) { camera.position.x += (Math.random() - 0.5) * shake * 0.8; camera.position.y += (Math.random() - 0.5) * shake * 0.6; shake = Math.max(0, shake - dt * 2.5); }
@@ -819,7 +899,7 @@ addEventListener('resize', () => {
     updateGates(); updateHud();
     startCountdown();
     requestAnimationFrame(frame);
-    window.__DRIVE__ = {
+    if (QA_MODE) window.__DRIVE__ = {
       ready: true, errors, lowQuality, gpu: gpu.name, get lq() { return lowQuality; },
       get state() {
         const ns = nearestS(car.x, car.z);
@@ -840,6 +920,9 @@ addEventListener('resize', () => {
       get colliders() { return colliders.map((c) => ({ ...c })); },
       teleport(s, lat = 0) { const p = evalS(s); const nx = -p.tz, nz = p.tx; car.x = p.x + nx * lat; car.z = p.z + nz * lat; car.heading = Math.atan2(-p.tx, -p.tz); car.vx = car.vz = 0; race.prevS = nearestS(car.x, car.z).s; camPos.set(0, 0, 0); },
       setNight: (n) => { if (night !== n) toggleNight(); },
+      camInfo() { return { pulled: camPulled, blocked: camObstacle(car.x, car.z, camera.position.x, camera.position.z) < 0.999, dist: Math.hypot(camera.position.x - car.x, camera.position.z - car.z) }; },
+      get trees() { return camBlockers.map((c) => ({ ...c })); },
+      smokeInfo() { const live = smoke.items.filter((p) => p.life > 0); return { shader: smoke.im.material.type, soft: !!smoke.soft, live: live.length, alphas: live.slice(0, 40).map((p, i) => smoke.alpha.array[smoke.items.indexOf(p)]) }; },
     };
   } catch (e) { errors.push('init: ' + (e && e.stack || e)); $('loadingText').textContent = '加载失败：' + e; }
 })();

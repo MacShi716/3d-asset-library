@@ -1,0 +1,820 @@
+{
+ "name": "food-kitchen-pack",
+ "title_zh": "低多边形食物与厨房用具包",
+ "title_en": "Low-poly Food & Kitchen Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 20:19 KST",
+ "asset_type": "实时渲染用资产（游戏道具，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "pivot": "除厨刀（刀柄中心）外，原点都在底面中心；平底锅原点在锅体底部中心",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "related": "cafe-kitchen-pack 已有咖啡研磨机、手冲、法压壶、菜单架等咖啡器具；本包补充食物与平底锅、汤锅、厨刀、砧板、意式咖啡机。",
+ "demo": "../demo/cafe/index.html（温馨咖啡店柜台小游戏：顾客点单、拼装配餐、上菜得分）",
+ "count": 18,
+ "triangles_total": 6678,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "burger",
+   "name_zh": "汉堡",
+   "name_en": "Burger",
+   "category": "食物·主食",
+   "description": "芝士生菜番茄牛肉汉堡，顶部芝麻",
+   "dimensions": {
+    "x": 0.138,
+    "y": 0.106,
+    "z": 0.138,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 420,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "bun_bottom",
+    "bun_top",
+    "cheese",
+    "lettuce",
+    "patty",
+    "sesame0",
+    "sesame1",
+    "sesame2",
+    "sesame3",
+    "sesame4",
+    "sesame5",
+    "tomato",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/burger/burger.glb",
+    "fbx": "models/burger/burger.fbx",
+    "obj": "models/burger/burger.obj",
+    "mtl": "models/burger/burger.mtl",
+    "png": "models/burger/burger.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "pizza",
+   "name_zh": "披萨（切片为独立节点）",
+   "name_en": "Pizza (separate slice nodes)",
+   "category": "食物·主食",
+   "description": "6 片披萨放在白盘上，slice0–slice5 各为独立节点，可一片片取走",
+   "dimensions": {
+    "x": 0.4,
+    "y": 0.034,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 708,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 24,
+   "nodes": [
+    "plate",
+    "slice0_basil",
+    "slice0_body",
+    "slice0_pepperoni0",
+    "slice0_pepperoni1",
+    "slice0",
+    "slice1_basil",
+    "slice1_body",
+    "slice1_pepperoni0",
+    "slice1_pepperoni1",
+    "slice1",
+    "slice2_basil",
+    "slice2_body",
+    "slice2_pepperoni0",
+    "slice2_pepperoni1",
+    "slice2",
+    "slice3_basil",
+    "slice3_body",
+    "slice3_pepperoni0",
+    "slice3_pepperoni1",
+    "slice3",
+    "slice4_basil",
+    "slice4_body",
+    "slice4_pepperoni0",
+    "slice4_pepperoni1",
+    "slice4",
+    "slice5_basil",
+    "slice5_body",
+    "slice5_pepperoni0",
+    "slice5_pepperoni1",
+    "slice5",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/pizza/pizza.glb",
+    "fbx": "models/pizza/pizza.fbx",
+    "obj": "models/pizza/pizza.obj",
+    "mtl": "models/pizza/pizza.mtl",
+    "png": "models/pizza/pizza.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "sliceN": "每片为独立节点，原点在整只的中心，可单独移走/隐藏"
+   }
+  },
+  {
+   "slug": "sushi-plate",
+   "name_zh": "寿司拼盘",
+   "name_en": "Sushi Plate",
+   "category": "食物·日式",
+   "description": "黑盘上 3 个卷寿司、三文鱼和金枪鱼握寿司，配姜片与芥末",
+   "dimensions": {
+    "x": 0.253,
+    "y": 0.044,
+    "z": 0.26,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 384,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "ginger",
+    "maki0_fill",
+    "maki0_nori",
+    "maki0_rice",
+    "maki1_fill",
+    "maki1_nori",
+    "maki1_rice",
+    "maki2_fill",
+    "maki2_nori",
+    "maki2_rice",
+    "nigiri0_rice",
+    "nigiri0_top",
+    "nigiri1_rice",
+    "nigiri1_top",
+    "plate",
+    "wasabi",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/sushi-plate/sushi-plate.glb",
+    "fbx": "models/sushi-plate/sushi-plate.fbx",
+    "obj": "models/sushi-plate/sushi-plate.obj",
+    "mtl": "models/sushi-plate/sushi-plate.mtl",
+    "png": "models/sushi-plate/sushi-plate.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "ramen-bowl",
+   "name_zh": "拉面（带蒸汽）",
+   "name_en": "Ramen Bowl with Steam",
+   "category": "食物·面",
+   "description": "红碗拉面，有溏心蛋、叉烧、海苔、葱花；steam0–steam2 为独立蒸汽节点",
+   "dimensions": {
+    "x": 0.18,
+    "y": 0.218,
+    "z": 0.175,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 590,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "bowl",
+    "broth",
+    "chashu",
+    "egg_white",
+    "egg_yolk",
+    "noodle_ring",
+    "nori",
+    "scallion0",
+    "scallion1",
+    "scallion2",
+    "steam0",
+    "steam1",
+    "steam2",
+    "root"
+   ],
+   "emissive_materials": [
+    "steam"
+   ],
+   "files": {
+    "glb": "models/ramen-bowl/ramen-bowl.glb",
+    "fbx": "models/ramen-bowl/ramen-bowl.fbx",
+    "obj": "models/ramen-bowl/ramen-bowl.obj",
+    "mtl": "models/ramen-bowl/ramen-bowl.mtl",
+    "png": "models/ramen-bowl/ramen-bowl.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "steam0-2": "三团半透明蒸汽，可向上循环飘动"
+   }
+  },
+  {
+   "slug": "kimchi-jar",
+   "name_zh": "泡菜罐",
+   "name_en": "Kimchi Jar",
+   "category": "食物·韩式",
+   "description": "玻璃罐装辣白菜，红盖和标签",
+   "dimensions": {
+    "x": 0.124,
+    "y": 0.185,
+    "z": 0.127,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 258,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "jar_glass",
+    "kimchi",
+    "label",
+    "leaf0",
+    "leaf1",
+    "leaf2",
+    "lid",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/kimchi-jar/kimchi-jar.glb",
+    "fbx": "models/kimchi-jar/kimchi-jar.fbx",
+    "obj": "models/kimchi-jar/kimchi-jar.obj",
+    "mtl": "models/kimchi-jar/kimchi-jar.mtl",
+    "png": "models/kimchi-jar/kimchi-jar.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "tteokbokki-plate",
+   "name_zh": "辣炒年糕",
+   "name_en": "Tteokbokki Plate",
+   "category": "食物·韩式",
+   "description": "盘子里的辣酱年糕、鱼饼和葱花",
+   "dimensions": {
+    "x": 0.234,
+    "y": 0.037,
+    "z": 0.24,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 384,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "fishcake0",
+    "fishcake1",
+    "plate",
+    "sauce",
+    "scallion0",
+    "scallion1",
+    "scallion2",
+    "tteok0",
+    "tteok1",
+    "tteok2",
+    "tteok3",
+    "tteok4",
+    "tteok5",
+    "tteok6",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/tteokbokki-plate/tteokbokki-plate.glb",
+    "fbx": "models/tteokbokki-plate/tteokbokki-plate.fbx",
+    "obj": "models/tteokbokki-plate/tteokbokki-plate.obj",
+    "mtl": "models/tteokbokki-plate/tteokbokki-plate.mtl",
+    "png": "models/tteokbokki-plate/tteokbokki-plate.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "coffee-cup",
+   "name_zh": "咖啡杯",
+   "name_en": "Coffee Cup",
+   "category": "饮品",
+   "description": "白色咖啡杯配杯碟，绿色条纹",
+   "dimensions": {
+    "x": 0.15,
+    "y": 0.07,
+    "z": 0.146,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 420,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "coffee",
+    "cup",
+    "handle",
+    "saucer",
+    "stripe",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/coffee-cup/coffee-cup.glb",
+    "fbx": "models/coffee-cup/coffee-cup.fbx",
+    "obj": "models/coffee-cup/coffee-cup.obj",
+    "mtl": "models/coffee-cup/coffee-cup.mtl",
+    "png": "models/coffee-cup/coffee-cup.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "latte",
+   "name_zh": "拿铁（拉花贴花）",
+   "name_en": "Latte with Latte-art Decal",
+   "category": "饮品",
+   "description": "绿色杯拿铁，latte_art_decal 独立节点上有心形拉花",
+   "dimensions": {
+    "x": 0.163,
+    "y": 0.06,
+    "z": 0.156,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 388,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "cup",
+    "foam",
+    "handle",
+    "latte_art_heart",
+    "latte_art_leaf0",
+    "latte_art_leaf1",
+    "latte_art_decal",
+    "saucer",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/latte/latte.glb",
+    "fbx": "models/latte/latte.fbx",
+    "obj": "models/latte/latte.obj",
+    "mtl": "models/latte/latte.mtl",
+    "png": "models/latte/latte.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "latte_art_decal": "奶泡上的心形拉花贴花节点"
+   }
+  },
+  {
+   "slug": "croissant",
+   "name_zh": "可颂",
+   "name_en": "Croissant",
+   "category": "食物·烘焙",
+   "description": "弯月形可颂，分段鼓包",
+   "dimensions": {
+    "x": 0.154,
+    "y": 0.056,
+    "z": 0.082,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 336,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "roll0",
+    "roll1",
+    "roll2",
+    "roll3",
+    "roll4",
+    "roll5",
+    "roll6",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/croissant/croissant.glb",
+    "fbx": "models/croissant/croissant.fbx",
+    "obj": "models/croissant/croissant.obj",
+    "mtl": "models/croissant/croissant.mtl",
+    "png": "models/croissant/croissant.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "cake",
+   "name_zh": "草莓奶油蛋糕（切片为独立节点）",
+   "name_en": "Strawberry Cake (separate slice nodes)",
+   "category": "食物·甜点",
+   "description": "8 片草莓奶油蛋糕，slice0–slice7 为独立节点，每片顶一颗草莓",
+   "dimensions": {
+    "x": 0.3,
+    "y": 0.114,
+    "z": 0.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 860,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 128,
+   "nodes": [
+    "plate",
+    "slice0_body",
+    "slice0_strawberry",
+    "slice0",
+    "slice1_body",
+    "slice1_strawberry",
+    "slice1",
+    "slice2_body",
+    "slice2_strawberry",
+    "slice2",
+    "slice3_body",
+    "slice3_strawberry",
+    "slice3",
+    "slice4_body",
+    "slice4_strawberry",
+    "slice4",
+    "slice5_body",
+    "slice5_strawberry",
+    "slice5",
+    "slice6_body",
+    "slice6_strawberry",
+    "slice6",
+    "slice7_body",
+    "slice7_strawberry",
+    "slice7",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/cake/cake.glb",
+    "fbx": "models/cake/cake.fbx",
+    "obj": "models/cake/cake.obj",
+    "mtl": "models/cake/cake.mtl",
+    "png": "models/cake/cake.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "sliceN": "每片为独立节点，原点在整只的中心，可单独移走/隐藏"
+   }
+  },
+  {
+   "slug": "donut",
+   "name_zh": "甜甜圈",
+   "name_en": "Donut",
+   "category": "食物·甜点",
+   "description": "粉色糖霜甜甜圈，带彩色糖针",
+   "dimensions": {
+    "x": 0.12,
+    "y": 0.041,
+    "z": 0.117,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 484,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "dough",
+    "icing",
+    "sprinkle0",
+    "sprinkle1",
+    "sprinkle2",
+    "sprinkle3",
+    "sprinkle4",
+    "sprinkle5",
+    "sprinkle6",
+    "sprinkle7",
+    "sprinkle8",
+    "sprinkle9",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/donut/donut.glb",
+    "fbx": "models/donut/donut.fbx",
+    "obj": "models/donut/donut.obj",
+    "mtl": "models/donut/donut.mtl",
+    "png": "models/donut/donut.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "apple",
+   "name_zh": "苹果",
+   "name_en": "Apple",
+   "category": "食物·水果",
+   "description": "红苹果带果柄和叶子",
+   "dimensions": {
+    "x": 0.08,
+    "y": 0.096,
+    "z": 0.084,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 140,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "body",
+    "leaf",
+    "stem",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/apple/apple.glb",
+    "fbx": "models/apple/apple.fbx",
+    "obj": "models/apple/apple.obj",
+    "mtl": "models/apple/apple.mtl",
+    "png": "models/apple/apple.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "bread-loaf",
+   "name_zh": "面包",
+   "name_en": "Bread Loaf",
+   "category": "食物·烘焙",
+   "description": "长条面包，顶部三道割口",
+   "dimensions": {
+    "x": 0.18,
+    "y": 0.087,
+    "z": 0.09,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 108,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "loaf",
+    "score0",
+    "score1",
+    "score2",
+    "top",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/bread-loaf/bread-loaf.glb",
+    "fbx": "models/bread-loaf/bread-loaf.fbx",
+    "obj": "models/bread-loaf/bread-loaf.obj",
+    "mtl": "models/bread-loaf/bread-loaf.mtl",
+    "png": "models/bread-loaf/bread-loaf.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "frying-pan",
+   "name_zh": "平底锅",
+   "name_en": "Frying Pan",
+   "category": "厨房·锅具",
+   "description": "黑色平底锅，原点在锅体底部中心，把手朝 +X",
+   "dimensions": {
+    "x": 0.373,
+    "y": 0.058,
+    "z": 0.23,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 224,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在锅体底部中心，把手朝 glTF +X",
+   "pivot_type": "pan",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "handle",
+    "handle_hole",
+    "inner",
+    "pan",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/frying-pan/frying-pan.glb",
+    "fbx": "models/frying-pan/frying-pan.fbx",
+    "obj": "models/frying-pan/frying-pan.obj",
+    "mtl": "models/frying-pan/frying-pan.mtl",
+    "png": "models/frying-pan/frying-pan.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "pot",
+   "name_zh": "汤锅（带盖子节点）",
+   "name_en": "Pot with Lid Node",
+   "category": "厨房·锅具",
+   "description": "橙色汤锅两侧提手，lid 为独立节点（原点在锅口），可掀开",
+   "dimensions": {
+    "x": 0.266,
+    "y": 0.18,
+    "z": 0.195,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 398,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "lid_dome",
+    "lid_knob",
+    "lid",
+    "pot_body",
+    "pot_handleL",
+    "pot_handleR",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/pot/pot.glb",
+    "fbx": "models/pot/pot.fbx",
+    "obj": "models/pot/pot.obj",
+    "mtl": "models/pot/pot.mtl",
+    "png": "models/pot/pot.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "lid": "锅盖独立节点，原点在锅口中心，可掀开"
+   }
+  },
+  {
+   "slug": "knife",
+   "name_zh": "厨刀",
+   "name_en": "Kitchen Knife",
+   "category": "厨房·刀具",
+   "description": "木柄厨刀，原点在刀柄中心，刀尖朝 glTF -Z",
+   "dimensions": {
+    "x": 0.024,
+    "y": 0.055,
+    "z": 0.31,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 68,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在刀柄中心，刀尖朝 glTF -Z",
+   "pivot_type": "grip",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "blade",
+    "handle",
+    "rivet",
+    "rivet.001",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/knife/knife.glb",
+    "fbx": "models/knife/knife.fbx",
+    "obj": "models/knife/knife.obj",
+    "mtl": "models/knife/knife.mtl",
+    "png": "models/knife/knife.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "cutting-board",
+   "name_zh": "砧板",
+   "name_en": "Cutting Board",
+   "category": "厨房·台面",
+   "description": "木砧板，带挂孔和导流槽",
+   "dimensions": {
+    "x": 0.3,
+    "y": 0.02,
+    "z": 0.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 64,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "board",
+    "groove",
+    "groove2",
+    "hole",
+    "root"
+   ],
+   "emissive_materials": [],
+   "files": {
+    "glb": "models/cutting-board/cutting-board.glb",
+    "fbx": "models/cutting-board/cutting-board.fbx",
+    "obj": "models/cutting-board/cutting-board.obj",
+    "mtl": "models/cutting-board/cutting-board.mtl",
+    "png": "models/cutting-board/cutting-board.png"
+   },
+   "reimport_pass": true
+  },
+  {
+   "slug": "espresso-machine",
+   "name_zh": "意式咖啡机（自发光指示灯）",
+   "name_en": "Espresso Machine (emissive light node)",
+   "category": "厨房·电器",
+   "description": "红色咖啡机，带冲煮头、蒸汽棒、滴水盘和顶部杯子；light 节点为自发光指示灯",
+   "dimensions": {
+    "x": 0.3,
+    "y": 0.345,
+    "z": 0.345,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "triangles": 444,
+   "material": "PBR metallic-roughness 纯色材质，平面着色，无贴图",
+   "pivot": "原点在底面中心",
+   "pivot_type": "floor",
+   "origin_ok": true,
+   "bad_normals": 0,
+   "nodes": [
+    "base",
+    "body",
+    "button0",
+    "button1",
+    "button2",
+    "drip_tray",
+    "front_panel",
+    "gauge",
+    "group_head",
+    "light",
+    "portafilter",
+    "portafilter_handle",
+    "spout",
+    "spout.001",
+    "steam_wand",
+    "top",
+    "warm_cup0",
+    "warm_cup1",
+    "warm_cup2",
+    "warm_cup3",
+    "root"
+   ],
+   "emissive_materials": [
+    "light"
+   ],
+   "files": {
+    "glb": "models/espresso-machine/espresso-machine.glb",
+    "fbx": "models/espresso-machine/espresso-machine.fbx",
+    "obj": "models/espresso-machine/espresso-machine.obj",
+    "mtl": "models/espresso-machine/espresso-machine.mtl",
+    "png": "models/espresso-machine/espresso-machine.png"
+   },
+   "reimport_pass": true,
+   "interactive_nodes": {
+    "light": "自发光指示灯节点，可切换发光强度表示工作状态"
+   }
+  }
+ ]
+}

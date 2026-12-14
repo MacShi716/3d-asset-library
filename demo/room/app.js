@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const QA_MODE = new URLSearchParams(location.search).get('qa') === '1';   // 调试/自测接口只在 ?qa=1 时挂到 window 上
 
 const PACK = '../../furniture-pack/models/';
 const CATALOG = [
@@ -76,7 +77,8 @@ controls.screenSpacePanning = false;
 const hemi = new THREE.HemisphereLight(0xffffff, 0x8d8a80, 0.9); scene.add(hemi);
 const sun = new THREE.DirectionalLight(0xfff4e0, 2.2); sun.position.set(4, 7, 3); sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048); sun.shadow.camera.left = -6; sun.shadow.camera.right = 6; sun.shadow.camera.top = 6; sun.shadow.camera.bottom = -6;
-sun.shadow.bias = -0.0003; sun.shadow.normalBias = 0.03; scene.add(sun);
+// 阴影：收紧阴影相机近远平面（深度精度更高）+ 调大 normalBias，消除地板上的阴影条纹（shadow acne）
+sun.shadow.camera.near = 2; sun.shadow.camera.far = 18; sun.shadow.bias = -0.0002; sun.shadow.normalBias = 0.045; sun.shadow.camera.updateProjectionMatrix(); scene.add(sun);
 const fill = new THREE.DirectionalLight(0xdde8ff, 0.5); fill.position.set(-4, 4, -3); scene.add(fill);
 
 // 房间：地板 + 两面墙 + 网格
@@ -93,7 +95,8 @@ const wallLeft = new THREE.Mesh(new THREE.BoxGeometry(0.1, ROOM.h, ROOM.d + 0.2)
 wallLeft.position.set(-ROOM.w / 2 - 0.05, ROOM.h / 2, 0); wallLeft.receiveShadow = true; scene.add(wallLeft);
 const baseMat = new THREE.MeshStandardMaterial({ color: 0x8a6a4a });
 const base = new THREE.Mesh(new THREE.BoxGeometry(ROOM.w + 0.3, 0.12, ROOM.d + 0.3), baseMat);
-base.position.y = -0.06; base.receiveShadow = true; scene.add(base);
+// 地台顶面原来正好在 y=0，和地板同一高度，深度冲突（z-fighting）会在地板上闪出深色条纹块；下沉 5 mm 消除
+base.position.y = -0.065; base.receiveShadow = true; scene.add(base);
 // 墙上装饰：窗户 + 画（纯几何，原创）
 const win = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.2), new THREE.MeshStandardMaterial({ color: 0xbfe3ff, emissive: 0x88bbff, emissiveIntensity: 0.25 }));
 win.position.set(1.2, 1.7, -ROOM.d / 2 + 0.002); scene.add(win);
@@ -582,7 +585,7 @@ loadAll().then(() => {
   if (Array.isArray(saved) && saved.length) { restore(saved); select(null); toast('已恢复上次保存的布置（' + items.length + ' 件）', 'ok', 2200); }
   updateOverlaps();
   $('#loading').classList.add('done');
-  window.__room = {
+  if (QA_MODE) window.__room = {
     ready: true, items, addItem, select, CATALOG: CATALOG.map((c) => c[0]), protos,
     state: () => serialize(), selectedSlug: () => (selected ? selected.slug : null),
     overlaps: () => items.filter((i) => i.overlap).map((i) => i.slug),
@@ -591,6 +594,7 @@ loadAll().then(() => {
     doorAngles: () => items.filter((i) => i.doors).map((i) => [i.doors.l ? i.doors.l.rotation.y : null, i.doorOpen]),
     lampState: () => items.filter((i) => i.lampLight).map((i) => [i.lampOn, i.lampLight.intensity]),
     night: () => night, undoLen: () => undoStack.length,
+    shadow: () => ({ bias: sun.shadow.bias, normalBias: sun.shadow.normalBias, near: sun.shadow.camera.near, far: sun.shadow.camera.far, baseTop: base.position.y + 0.06 }),
   };
 }).catch((err) => { $('#loading').textContent = '家具加载失败：' + err; console.error(err); });
 animate();

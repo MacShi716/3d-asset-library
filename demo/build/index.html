@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>中世纪小镇建造 · medieval-building-pack</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="logo">🏰</span><span class="title">中世纪小镇建造</span><span class="sub">medieval-building-pack</span></div>
+    <div id="counter" class="counter" title="已放置的部件数">🧱 <b id="countNum">0</b> 件</div>
+    <div class="tools">
+      <button id="btnUndo" class="tbtn" title="撤销 (Ctrl+Z)" aria-label="撤销">↶<span class="lbl">撤销</span></button>
+      <button id="btnRedo" class="tbtn" title="重做 (Ctrl+Y)" aria-label="重做">↷<span class="lbl">重做</span></button>
+      <button id="btnDay" class="tbtn" title="切换白天/夜晚" aria-label="切换白天夜晚">🌙<span class="lbl">夜晚</span></button>
+      <button id="btnQuality" class="tbtn" title="画质：高 / 低" aria-label="画质切换">✨<span class="lbl">高画质</span></button>
+      <button id="btnMute" class="tbtn" title="静音开关" aria-label="静音">🔊<span class="lbl">声音</span></button>
+      <button id="btnRandom" class="tbtn accent" title="随机生成一个村庄" aria-label="随机村庄">🎲<span class="lbl">随机村庄</span></button>
+      <button id="btnExport" class="tbtn" title="导出小镇为 JSON 文件" aria-label="导出">⬇<span class="lbl">导出</span></button>
+      <button id="btnImport" class="tbtn" title="从 JSON 文件导入小镇" aria-label="导入">⬆<span class="lbl">导入</span></button>
+      <button id="btnClear" class="tbtn" title="清空小镇" aria-label="清空">🧹<span class="lbl">清空</span></button>
+    </div>
+    <input id="fileImport" type="file" accept="application/json,.json" hidden>
+  </header>
+
+  <main id="stage">
+    <canvas id="view"></canvas>
+    <div id="modebar" class="modebar" role="toolbar" aria-label="建造工具">
+      <button id="btnBuild" class="mbtn on" aria-label="建造模式">🔨<span>建造</span></button>
+      <button id="btnRotate" class="mbtn" aria-label="旋转 (R)">⟳<span>旋转</span><small id="rotDeg">0°</small></button>
+      <button id="btnDelete" class="mbtn" aria-label="删除工具">🗑<span>删除</span></button>
+    </div>
+    <div id="status" class="status">选择下方部件，移动到地面上预览，点击放置</div>
+    <div id="help" class="help">左键放置 · R 旋转 · 右键删除 · 拖动旋转视角 · 右键/中键拖动平移 · 滚轮缩放 · Ctrl+Z 撤销</div>
+    <div id="loading" class="loading">正在加载中世纪建筑…</div>
+  </main>
+
+  <nav id="palette" class="palette" aria-label="部件面板"></nav>
+  <div id="toasts" aria-live="polite"></div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

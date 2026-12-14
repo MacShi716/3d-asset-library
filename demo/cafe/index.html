@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>温馨咖啡店 · food-kitchen-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">☕</span><div><h1>温馨咖啡店</h1><p>按顾客点单配餐 · food-kitchen-pack</p></div></div>
+    <div class="stats">
+      <div class="chip" id="scoreChip">🪙 <span id="score">0</span></div>
+      <div class="chip" id="bestChip">🏆 <span id="best">0</span></div>
+      <div class="chip" id="livesChip">❤️ <span id="lives">3</span></div>
+      <div class="chip" id="levelChip">Lv <span id="level">1</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnPause" class="iconbtn" type="button" title="暂停">⏸ 暂停</button>
+      <button id="btnRestart" class="iconbtn" type="button" title="重新开始">🔄 重开</button>
+      <button id="btnQuality" class="iconbtn" type="button" title="切换画质">画质：高</button>
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊 声音</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在准备咖啡店… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="bubbles"></div>
+  <div id="hoverLabel" class="hoverlabel"></div>
+
+  <div id="trayBar" class="panel">
+    <div class="trayHead"><span>🍽️ 托盘</span><span id="trayCount" class="small">0 件</span></div>
+    <div id="trayList" class="trayList"><span class="empty">点击柜台上的食物放到托盘</span></div>
+    <div class="trayBtns">
+      <button id="btnClearTray" type="button">🧹 清空</button>
+      <button id="btnServe" class="primary" type="button">🛎️ 上菜</button>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">已暂停</h2>
+      <p id="ovText"></p>
+      <div class="ovBtns">
+        <button id="ovResume" class="primary" type="button">▶ 继续</button>
+        <button id="ovRestart" type="button">🔄 重新开始</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hint" class="hint">点击食物放到托盘 · 披萨和蛋糕点一片取一片 · 点托盘上的食物可拿回 · 空格上菜</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+</div>
+<script type="module" src="./cafe.js"></script>
+</body>
+</html>

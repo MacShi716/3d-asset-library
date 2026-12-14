@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { IslandAudio } from './audio.js';
+const QA_MODE = new URLSearchParams(location.search).get('qa') === '1';   // 调试/自测接口只在 ?qa=1 时挂到 window 上
 
 const PACK = '../../nature-pack/models/';
 const SLUGS = ['pine', 'oak', 'birch', 'palm', 'dead-tree', 'oak-autumn', 'bush-round', 'bush-berry',
@@ -621,7 +622,7 @@ function animate() {
 }
 
 // ---------- 调试接口（自测用） ----------
-window.__island = {
+if (QA_MODE) window.__island = {
   get seed() { return state.seed; },
   get hash() { return state.hash; },
   get counts() { return state.counts; },
