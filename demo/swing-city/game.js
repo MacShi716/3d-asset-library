@@ -221,6 +221,7 @@ async function loadHero() {
   hero = gltf.scene;
   hero.traverse((o) => { if (o.isMesh) { o.castShadow = !LOW; o.frustumCulled = false; } if (o.isBone && /RightHand$/.test(o.name)) handBone = o; });
   heroRoot.add(hero);
+  hero.scale.setScalar(1.35); // 主角放大一点，画面里更清楚
   mixer = new THREE.AnimationMixer(hero);
   for (const clip of gltf.animations) actions[clip.name] = mixer.clipAction(clip);
   return Object.keys(actions);
@@ -437,7 +438,7 @@ function resolveBuildings() {
 }
 
 // ---------------- 镜头 ----------------
-const CAM_DIST = 8.5, CAM_HEIGHT = 3.4;
+const CAM_DIST = 6.4, CAM_HEIGHT = 2.8; // 镜头拉近，主角在画面里更大
 function updateCamera(dt) {
   const hv = Math.hypot(P.vel.x, P.vel.z);
   if (hv > 2.5) {
@@ -581,7 +582,11 @@ function step(dt) {
   }
   resolveBuildings();
   // 低处挂着蛛丝落地不立刻脱绳，让收绳把主角拉起来
-  if (S.attached && P.onGround && !(S.launchT > 0)) detach(true);
+  // 在楼顶/地面按住发射键挂上蛛丝后不要因为仍站在地上就立刻脱绳：给一点向上的速度把主角带离地面
+  if (S.attached && P.onGround) {
+    if (S.launchT > 0) { /* 低处发射：保持挂绳，靠收绳拉起 */ }
+    else { P.onGround = false; P.vel.y = Math.max(P.vel.y, 3.5); }
+  }
   if (P.pos.y < -5) resetPlayer();
   checkRings();
 

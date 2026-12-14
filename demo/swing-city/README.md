@@ -3,15 +3,21 @@
 第三人称网页 3D 摆荡小游戏：在黄昏暖色调的程序化城市里，用蛛丝在高楼之间摆荡，穿过空中光环得分。
 纯静态页面，three.js 使用本地 r187（vendor/three/，附 LICENSE-three.txt），不使用 CDN，不发外部请求。
 
-## 本地运行
+## 在线游玩
+
+线上地址：[蛛丝摆荡 · 黄昏城市](https://macshi716.github.io/3d-asset-library/demo/swing-city/)
+
+网址加 `?q=low` 切换到低画质。
+
+## 本地运行（可选）
 
 ```
 cd 3d-asset-library
 python3 -m http.server 8000
 ```
 
-打开 http://127.0.0.1:8000/demo/swing-city/ 。直接双击 index.html 不行（浏览器不允许 file:// 加载模块和模型）。
-网址加 `?q=low` 切换到低画质（关闭阴影和抗锯齿、像素比降到 1、雾更近）。
+然后在浏览器打开 `http://localhost:8000/demo/swing-city/`。直接双击 index.html 不行（浏览器不允许 file:// 加载模块和模型）。
+低画质会关闭阴影和抗锯齿、像素比降到 1、雾更近。
 
 ## 操作
 

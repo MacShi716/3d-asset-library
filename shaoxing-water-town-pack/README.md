@@ -39,13 +39,13 @@
 
 ## 配套网页与视频
 
-- 网页场景「绍兴·水乡」：`demo/shaoxing/index.html`（计划发布到 https://macshi716.github.io/3d-asset-library/demo/shaoxing/ ，本次未部署）。
+- 网页场景「绍兴·水乡」：`demo/shaoxing/index.html`（线上地址：https://macshi716.github.io/3d-asset-library/demo/shaoxing/ ）。
 - 短片《绍兴的弧度》：`demo/shaoxing/shaoxing-arc.mp4`。
 
 ## 重新生成
 
 ```bash
-PY=/workspace/action-game-venv/bin/python
+PY=python   # 需要安装了 bpy（Blender Python 模块）的 Python
 $PY src/build_models.py -- .            # 生成 GLB / FBX / OBJ
 $PY tools/verify_pack.py                # 读回检查
 $PY tools/fbx_reimport.py               # Blender 读回 FBX

@@ -5,7 +5,7 @@
 - 入口：`index.html`
 - 模型引用路径：`../../shaoxing-water-town-pack/models/<模型>/<模型>.glb`（相对路径）
 - three.js r187（MIT）在 `vendor/three/`，附 `LICENSE-three.txt`
-- 计划发布地址：https://macshi716.github.io/3d-asset-library/demo/shaoxing/ （本次未部署）
+- 线上地址：https://macshi716.github.io/3d-asset-library/demo/shaoxing/
 
 ## 功能
 
