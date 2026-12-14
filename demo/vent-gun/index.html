@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>糖衣炮弹 · 吐槽发射器</title>
+<meta name="description" content="把吐槽打成彩色字块装进玩具左轮，一枪一枪打出去。3D 黏土风小玩具，模型、代码、音效全部原创。">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div class="app">
+  <section class="stage" id="stage" aria-label="玩具左轮展示区">
+    <canvas id="c"></canvas>
+    <div class="stage-tag"><b>糖衣炮弹</b><span>吐槽发射器</span></div>
+    <div class="stage-hint" id="stageHint">点枪或按 <kbd>空格</kbd> 开火</div>
+    <div class="ammo-badge" id="ammoBadge" aria-live="polite"><span id="ammoNum">0</span><small>/6 发</small></div>
+    <button class="fab" id="fabFire" type="button" aria-label="开火">开火</button>
+    <div class="loading-screen" id="loadingScreen"><div class="spinner"></div><p id="loadingText">正在把玩具枪捏出来…</p></div>
+  </section>
+
+  <aside class="panel" aria-label="装弹面板">
+    <header class="panel-head">
+      <div>
+        <h1>今天想打掉什么？</h1>
+        <p class="sub">写下来，拆成字，装进 6 个弹孔，打出去就散了。</p>
+      </div>
+      <button class="icon-btn" id="muteBtn" type="button" aria-pressed="false" title="静音 / 开声音">🔊</button>
+    </header>
+
+    <div class="mode" role="tablist" aria-label="弹型">
+      <span class="mode-pill" id="modePill"></span>
+      <button role="tab" class="mode-btn active" data-mode="party" aria-selected="true">🎉 礼花弹<small>庆祝撒花</small></button>
+      <button role="tab" class="mode-btn" data-mode="rage" aria-selected="false">💥 情绪弹<small>炸开就好</small></button>
+    </div>
+
+    <div class="chambers" id="chambers" aria-label="6 个弹孔">
+      <!-- 6 个弹孔卡片由脚本生成 -->
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+    <div class="emoji-row" id="emojiRow" aria-label="emoji 快捷键"></div>
+
+    <label class="input-wrap">
+      <textarea id="txt" rows="3" maxlength="240" placeholder="比如：方案改到第九版了😮‍💨 甲方说还是第一版好🙃"></textarea>
+      <span class="counter" id="counter">0 / 60 字</span>
+    </label>
+
+    <div class="actions">
+      <button class="btn ghost" id="clearBtn" type="button">清空</button>
+      <button class="btn primary" id="loadBtn" type="button"><span id="loadLabel">装弹</span></button>
+    </div>
+    <button class="btn fire" id="fireBtn" type="button">开火 <kbd>空格</kbd></button>
+
+    <div class="ground">
+      <span id="groundInfo">地上还很干净</span>
+      <button class="btn small" id="sweepBtn" type="button">🧹 扫干净</button>
+    </div>
+
+    <section class="history">
+      <div class="history-head">
+        <h2>打过的话</h2>
+        <button class="link" id="historyClear" type="button">全部删掉</button>
+      </div>
+      <ol id="historyList"></ol>
+      <p class="history-empty" id="historyEmpty">还没打过。装一发试试。</p>
+    </section>
+    <footer class="foot">模型、代码、音效均为原创程序生成 · <a href="../../hub/">3D 资产库</a></footer>
+  </aside>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

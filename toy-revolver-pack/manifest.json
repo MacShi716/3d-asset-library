@@ -1,0 +1,243 @@
+{
+ "name": "toy-revolver-pack",
+ "title_zh": "糖衣炮弹玩具左轮包",
+ "title_en": "Candy-Shell Toy Revolver Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 KST",
+ "asset_type": "玩具道具/展示资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型和材质为本机 bpy 程序化生成的原创内容，没有下载外部模型或图片，没有贴图文件。造型灵感来自抖音 TaiT 的「糖衣炮弹」玩具枪视频（原作无代码和仓库），配色、结构和细节为自行设计。",
+ "demo": "https://macshi716.github.io/3d-asset-library/demo/vent-gun/",
+ "count": 3,
+ "triangles_total": 25376,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "toy-revolver",
+   "name_zh": "糖衣炮弹玩具左轮（可动部件）",
+   "name_en": "Candy-Shell Toy Revolver (animatable parts)",
+   "category": "玩具道具",
+   "description": "超拟物黏土/哑光软塑料风玩具左轮，枪口朝 glTF -X，展示面朝 +Z。49 个独立命名对象：枪身 Frame、带 6 个侧孔的护罩 Barrel_Shroud、枪管 Barrel、枪口圈 Muzzle_Ring、可转 6 孔弹巢 Cylinder_6Shot（原点在弹巢轴上，绕本地 X 转 60° 一格，下挂 6 颗可单独显隐的玩具弹 Shell_1..6）、扳机 Trigger 与护圈 Trigger_Guard、击锤 Hammer（原点在转轴，绕 Z 后扳）、握把 Grip 与侧板/背条/螺丝、剩余弹数表盘 Ammo_Dial 与指针 Dial_Needle、喷射点空物体 Muzzle_Point。",
+   "dimensions": {
+    "x": 0.346,
+    "y": 0.2473,
+    "z": 0.068,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 长、y 高、z 厚"
+   },
+   "dimensions_mm": [
+    346.0,
+    68.0,
+    247.3
+   ],
+   "triangles": 20768,
+   "materials": 11,
+   "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+   "pivot": "原点在世界原点（弹巢下方），各可动部件原点在各自转轴",
+   "nodes": [
+    "ToyRevolver",
+    "Muzzle_Point",
+    "Frame",
+    "Frame_Patch_Sky_L",
+    "Frame_Patch_Sun_L",
+    "Frame_Patch_Lilac_L",
+    "Screw_L0",
+    "Screw_L1",
+    "Screw_L2",
+    "Frame_Patch_Sky_R",
+    "Frame_Patch_Sun_R",
+    "Frame_Patch_Lilac_R",
+    "Screw_R0",
+    "Screw_R1",
+    "Screw_R2",
+    "Barrel_Shroud",
+    "Barrel",
+    "Muzzle_Ring",
+    "Front_Sight",
+    "Ejector_Rod",
+    "Cylinder_6Shot",
+    "Cylinder_Pin",
+    "Shell_1",
+    "Shell_2",
+    "Shell_3",
+    "Shell_4",
+    "Shell_5",
+    "Shell_6",
+    "Trigger_Guard",
+    "Trigger",
+    "Hammer",
+    "Ammo_Dial",
+    "Ammo_Dial_Face",
+    "Dial_Tick_1",
+    "Dial_Tick_2",
+    "Dial_Tick_3",
+    "Dial_Tick_4",
+    "Dial_Tick_5",
+    "Dial_Tick_6",
+    "Dial_Needle",
+    "Grip",
+    "Grip_Backstrap",
+    "Grip_Panel_L",
+    "Grip_Screw_L0",
+    "Grip_Screw_L1",
+    "Grip_Panel_R",
+    "Grip_Screw_R0",
+    "Grip_Screw_R1",
+    "Lanyard_Ring"
+   ],
+   "pivots_blender_zup": {
+    "Muzzle_Point": [
+     -0.236,
+     0.0,
+     0.04
+    ],
+    "Cylinder_6Shot": [
+     -0.029,
+     0.0,
+     0.019
+    ],
+    "Trigger": [
+     0.0,
+     0.0,
+     -0.026
+    ],
+    "Hammer": [
+     0.057,
+     0.0,
+     0.054
+    ],
+    "Dial_Needle": [
+     0.034,
+     -0.0232,
+     0.022
+    ]
+   },
+   "watertight": null,
+   "watertight_note": "展示/游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/toy-revolver/toy-revolver.glb",
+    "fbx": "models/toy-revolver/toy-revolver.fbx",
+    "obj": "models/toy-revolver/toy-revolver.obj",
+    "mtl": "models/toy-revolver/toy-revolver.mtl",
+    "png": "models/toy-revolver/toy-revolver.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 20768,
+    "obj_trimesh_faces": 20768,
+    "fbx_blender_reimport_objects": 49,
+    "absolute_paths_in_files": 0,
+    "pass": true
+   }
+  },
+  {
+   "slug": "display-stand",
+   "name_zh": "玩具枪展示底座",
+   "name_en": "Toy Gun Display Stand",
+   "category": "展示底座",
+   "description": "圆角桃色底板 + 玫瑰色台面嵌片 + 两个 U 形托架（托枪管、托枪身）+ 空白标签板 + 4 个橡胶脚。和 toy-revolver 共用坐标系，两者原样叠放就对齐。",
+   "dimensions": {
+    "x": 0.4,
+    "y": 0.2105,
+    "z": 0.1738,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 长、y 高、z 厚"
+   },
+   "dimensions_mm": [
+    400.0,
+    173.8,
+    210.5
+   ],
+   "triangles": 3168,
+   "materials": 4,
+   "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+   "pivot": "与 toy-revolver 共用坐标系",
+   "nodes": [
+    "DisplayStand",
+    "Stand_Base",
+    "Stand_Top_Inlay",
+    "Stand_Label",
+    "Stand_Cradle_Barrel",
+    "Stand_Cradle_Barrel_Pad",
+    "Stand_Cradle_Frame",
+    "Stand_Cradle_Frame_Pad",
+    "Stand_Foot_1",
+    "Stand_Foot_2",
+    "Stand_Foot_3",
+    "Stand_Foot_4"
+   ],
+   "pivots_blender_zup": {},
+   "watertight": null,
+   "watertight_note": "展示/游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/display-stand/display-stand.glb",
+    "fbx": "models/display-stand/display-stand.fbx",
+    "obj": "models/display-stand/display-stand.obj",
+    "mtl": "models/display-stand/display-stand.mtl",
+    "png": "models/display-stand/display-stand.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 3168,
+    "obj_trimesh_faces": 3168,
+    "fbx_blender_reimport_objects": 12,
+    "absolute_paths_in_files": 0,
+    "pass": true
+   }
+  },
+  {
+   "slug": "toy-shell",
+   "name_zh": "玩具软弹",
+   "name_en": "Toy Soft Shell",
+   "category": "玩具道具",
+   "description": "单颗玩具弹：黄色弹身带底缘 + 番茄红软弹头，直立放置，可当子弹拾取物或装弹动画道具。",
+   "dimensions": {
+    "x": 0.0161,
+    "y": 0.0526,
+    "z": 0.0161,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 长、y 高、z 厚"
+   },
+   "dimensions_mm": [
+    16.1,
+    16.1,
+    52.6
+   ],
+   "triangles": 1440,
+   "materials": 2,
+   "material": "PBR metallic-roughness，哑光黏土/软塑料（roughness 0.62–0.85），弹巢珍珠银（metallic 0.55）；无贴图",
+   "pivot": "原点在弹底中心",
+   "nodes": [
+    "ToyShell",
+    "Toy_Shell",
+    "Toy_Shell_SoftTip"
+   ],
+   "pivots_blender_zup": {},
+   "watertight": null,
+   "watertight_note": "展示/游戏资产，不做 3D 打印水密检查",
+   "files": {
+    "glb": "models/toy-shell/toy-shell.glb",
+    "fbx": "models/toy-shell/toy-shell.fbx",
+    "obj": "models/toy-shell/toy-shell.obj",
+    "mtl": "models/toy-shell/toy-shell.mtl",
+    "png": "models/toy-shell/toy-shell.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh_faces": 1440,
+    "obj_trimesh_faces": 1440,
+    "fbx_blender_reimport_objects": 3,
+    "absolute_paths_in_files": 0,
+    "pass": true
+   }
+  }
+ ]
+}
