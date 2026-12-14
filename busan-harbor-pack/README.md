@@ -45,19 +45,19 @@
 
 ## 配套网页
 
-`demo/busan/index.html`：从山坡彩色房屋俯瞰港口，有海浪、移动的渔船、飞的海鸥，白天 / 夜景切换（计划发布到 https://macshi716.github.io/3d-asset-library/demo/busan/ ，本次未部署）。
+`demo/busan/index.html`：从山坡彩色房屋俯瞰港口，有海浪、移动的渔船、飞的海鸥，白天 / 夜景切换：https://macshi716.github.io/3d-asset-library/demo/busan/。
 
 ## 重新生成
 
 ```bash
-PY=/workspace/action-game-venv/bin/python
+PY=python   # 需要安装了 bpy（Blender Python 模块）的 Python
 $PY src/build_models.py -- .
 $PY tools/merge_gull_anim.py
 $PY tools/render_previews.py -- .
 $PY tools/verify_pack.py > reports/verify.log
 $PY tools/fbx_reimport.py > reports/fbx.log
 $PY tools/build_manifest_and_sheet.py
-grep -rl workspace models/   # 应无输出
+grep -rl '/workspace' models/   # 应无输出
 ```
 
 ## 验收结果
