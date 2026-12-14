@@ -3,15 +3,15 @@
  "title_zh": "动作游戏入门 3D 资产包",
  "title_en": "Action Game Starter 3D Asset Pack",
  "version": "1.0",
- "generated": "2026-12-14 10:17 KST",
+ "generated": "2026-12-14 10:38 KST",
  "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
  "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
  "generator": "Blender 5.3（bpy Python 模块）程序化建模、自动蒙皮与动画；未使用 forma",
  "license_note": "全部模型、材质、动画为本机程序化生成的原创内容，未下载外部模型或贴图。",
- "count": 17,
- "triangles_total": 2198,
+ "count": 21,
+ "triangles_total": 3398,
  "formats": [
   "glb",
   "fbx",
@@ -842,21 +842,21 @@
    "name_zh": "主角（带骨骼）",
    "name_en": "Hero Character (rigged)",
    "category": "角色",
-   "description": "约 1.8 m 高的低面数人形角色，T 姿势，23 根 Mixamo 风格骨骼，带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+   "description": "约 1.8 m 高的低面数人形角色，T 姿势，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），带 Idle（待机呼吸）和 Wave（挥手）两段动画",
    "dimensions": {
-    "x": 1.65,
+    "x": 1.79,
     "y": 1.785,
     "z": 0.287,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
-    1650.0,
+    1790.0,
     287.5,
     1785.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
-   "triangles": 412,
+   "triangles": 460,
    "triangle_budget": 5000,
    "within_budget": true,
    "materials": 9,
@@ -865,6 +865,243 @@
    "nodes": [
     "HeroRig",
     "Hero",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "LeftHandIndex1",
+    "LeftHandIndex2",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand",
+    "RightHandIndex1",
+    "RightHandIndex2"
+   ],
+   "node_notes": {
+    "HeroRig": "骨架根节点",
+    "Hero": "蒙皮网格",
+    "Hips": "根骨骼"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/hero-character/hero-character.glb",
+    "fbx": "models/hero-character/hero-character.fbx",
+    "obj": "models/hero-character/hero-character.obj",
+    "mtl": "models/hero-character/hero-character.mtl",
+    "png": "models/hero-character/hero-character.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.79,
+     1.785,
+     0.2875
+    ]
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 27,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "LeftHandIndex1",
+     "LeftHandIndex2",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand",
+     "RightHandIndex1",
+     "RightHandIndex2"
+    ],
+    "pose": "T 姿势",
+    "height_m": 1.785,
+    "weights": {
+     "vertices": 912,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 4,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 81
+    },
+    {
+     "name": "Wave",
+     "duration_s": 2.4,
+     "channels": 81
+    }
+   ]
+  },
+  {
+   "slug": "slime-enemy",
+   "name_zh": "史莱姆（近战小怪）",
+   "name_en": "Slime Enemy",
+   "category": "敌人",
+   "description": "约 0.86 m 宽、0.72 m 高的绿色史莱姆，2 根骨骼（SlimeRoot、SlimeTop），动画 Idle、Move（跳动）、Attack（前扑）、Hit、Death（瘫成一滩）",
+   "dimensions": {
+    "x": 0.86,
+    "y": 0.722,
+    "z": 0.86,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    860.0,
+    860.0,
+    722.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 304,
+   "triangle_budget": 3000,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底部中心；面朝 glTF +Z",
+   "nodes": [
+    "SlimeRig",
+    "Slime",
+    "SlimeRoot",
+    "SlimeTop"
+   ],
+   "node_notes": {
+    "SlimeRig": "骨架根节点",
+    "Slime": "蒙皮网格",
+    "SlimeRoot": "根骨骼"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/slime-enemy/slime-enemy.glb",
+    "fbx": "models/slime-enemy/slime-enemy.fbx",
+    "obj": "models/slime-enemy/slime-enemy.obj",
+    "mtl": "models/slime-enemy/slime-enemy.mtl",
+    "png": "models/slime-enemy/slime-enemy.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.86,
+     0.7224,
+     0.86
+    ]
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "SlimeRoot",
+     "SlimeTop"
+    ],
+    "pose": "T 姿势",
+    "height_m": 0.722,
+    "weights": {
+     "vertices": 656,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 2,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "自定义骨骼名（非人形）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 2.033,
+     "channels": 6
+    },
+    {
+     "name": "Move",
+     "duration_s": 1.367,
+     "channels": 6
+    },
+    {
+     "name": "Attack",
+     "duration_s": 0.833,
+     "channels": 6
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 6
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.233,
+     "channels": 6
+    }
+   ]
+  },
+  {
+   "slug": "goblin-enemy",
+   "name_zh": "哥布林（人形小怪）",
+   "name_en": "Goblin Enemy",
+   "category": "敌人",
+   "description": "约 1.25 m 高的哥布林，右手拿骨棒，23 根 Mixamo 风格骨骼，动画 Idle、Move（小跑）、Attack（举棒砸下）、Hit、Death（向后倒地）",
+   "dimensions": {
+    "x": 1.277,
+    "y": 1.42,
+    "z": 0.255,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1277.0,
+    255.0,
+    1420.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 344,
+   "triangle_budget": 3000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "GoblinRig",
+    "Goblin",
     "Hips",
     "LeftUpLeg",
     "LeftLeg",
@@ -890,18 +1127,18 @@
     "RightHand"
    ],
    "node_notes": {
-    "HeroRig": "骨架根节点",
-    "Hero": "蒙皮网格",
+    "GoblinRig": "骨架根节点",
+    "Goblin": "蒙皮网格",
     "Hips": "根骨骼"
    },
    "watertight": null,
    "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
    "files": {
-    "glb": "models/hero-character/hero-character.glb",
-    "fbx": "models/hero-character/hero-character.fbx",
-    "obj": "models/hero-character/hero-character.obj",
-    "mtl": "models/hero-character/hero-character.mtl",
-    "png": "models/hero-character/hero-character.png"
+    "glb": "models/goblin-enemy/goblin-enemy.glb",
+    "fbx": "models/goblin-enemy/goblin-enemy.fbx",
+    "obj": "models/goblin-enemy/goblin-enemy.obj",
+    "mtl": "models/goblin-enemy/goblin-enemy.mtl",
+    "png": "models/goblin-enemy/goblin-enemy.png"
    },
    "verify": {
     "glb_pygltflib": true,
@@ -909,9 +1146,9 @@
     "obj_trimesh": true,
     "fbx_blender_reimport": true,
     "trimesh_extents_m": [
-     1.65,
-     1.785,
-     0.2875
+     1.277,
+     1.42,
+     0.255
     ]
    },
    "rig": {
@@ -943,9 +1180,9 @@
      "RightHand"
     ],
     "pose": "T 姿势",
-    "height_m": 1.785,
+    "height_m": 1.42,
     "weights": {
-     "vertices": 816,
+     "vertices": 696,
      "weights_not_sum_to_1": 0,
      "max_influences_per_vertex": 4,
      "inverse_bind_matrices": true
@@ -959,11 +1196,226 @@
      "channels": 69
     },
     {
-     "name": "Wave",
-     "duration_s": 2.4,
+     "name": "Move",
+     "duration_s": 0.833,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 1.033,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.533,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 1.333,
      "channels": 69
     }
    ]
+  },
+  {
+   "slug": "boss-troll",
+   "name_zh": "Boss 巨魔",
+   "name_en": "Boss Troll",
+   "category": "敌人",
+   "description": "约 3.1 m 高（含角）的巨魔 Boss，右手拿石锤，23 根 Mixamo 风格骨骼，动画 Idle、Attack（举锤重砸）、Hit、Death（向前扑倒）",
+   "dimensions": {
+    "x": 3.76,
+    "y": 3.148,
+    "z": 0.76,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3760.0,
+    760.0,
+    3147.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 384,
+   "triangle_budget": 8000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在两脚之间的地面；面朝 glTF +Z",
+   "nodes": [
+    "BossRig",
+    "Boss",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "HeadTop_End",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+   ],
+   "node_notes": {
+    "BossRig": "骨架根节点",
+    "Boss": "蒙皮网格",
+    "Hips": "根骨骼"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/boss-troll/boss-troll.glb",
+    "fbx": "models/boss-troll/boss-troll.fbx",
+    "obj": "models/boss-troll/boss-troll.obj",
+    "mtl": "models/boss-troll/boss-troll.mtl",
+    "png": "models/boss-troll/boss-troll.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.76,
+     3.1478,
+     0.76
+    ]
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 23,
+    "joints": [
+     "Hips",
+     "LeftUpLeg",
+     "LeftLeg",
+     "LeftFoot",
+     "LeftToeBase",
+     "RightUpLeg",
+     "RightLeg",
+     "RightFoot",
+     "RightToeBase",
+     "Spine",
+     "Spine1",
+     "Spine2",
+     "LeftShoulder",
+     "LeftArm",
+     "LeftForeArm",
+     "LeftHand",
+     "Neck",
+     "Head",
+     "HeadTop_End",
+     "RightShoulder",
+     "RightArm",
+     "RightForeArm",
+     "RightHand"
+    ],
+    "pose": "T 姿势",
+    "height_m": 3.148,
+    "weights": {
+     "vertices": 756,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 2,
+     "inverse_bind_matrices": true
+    },
+    "mixamo_naming": "骨骼名与 Mixamo 一致（无 mixamorig: 前缀）"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "duration_s": 3.033,
+     "channels": 69
+    },
+    {
+     "name": "Attack",
+     "duration_s": 1.533,
+     "channels": 69
+    },
+    {
+     "name": "Hit",
+     "duration_s": 0.633,
+     "channels": 69
+    },
+    {
+     "name": "Death",
+     "duration_s": 2.033,
+     "channels": 69
+    }
+   ]
+  },
+  {
+   "slug": "breakable-crate-broken",
+   "name_zh": "木箱碎块",
+   "name_en": "Breakable Crate (broken)",
+   "category": "模块化场景",
+   "description": "可破坏木箱的碎裂版本：10 块碎片（4 侧板、顶板、底板、4 根角柱），每块是单独节点，原点在各自包围盒中心，可直接加刚体做物理碎裂",
+   "dimensions": {
+    "x": 1.164,
+    "y": 0.875,
+    "z": 1.165,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1164.4,
+    1164.6,
+    875.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与打印包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 120,
+   "triangle_budget": 2000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "每块碎片的原点在各自中心",
+   "nodes": [
+    "breakable-crate-broken",
+    "Shard_Bottom",
+    "Shard_Post_LB",
+    "Shard_Post_LF",
+    "Shard_Post_RB",
+    "Shard_Post_RF",
+    "Shard_SideBack",
+    "Shard_SideFront",
+    "Shard_SideLeft",
+    "Shard_SideRight",
+    "Shard_Top"
+   ],
+   "node_notes": {
+    "Shard_*": "10 块碎片，各自独立节点，原点在碎片中心"
+   },
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/breakable-crate-broken/breakable-crate-broken.glb",
+    "fbx": "models/breakable-crate-broken/breakable-crate-broken.fbx",
+    "obj": "models/breakable-crate-broken/breakable-crate-broken.obj",
+    "mtl": "models/breakable-crate-broken/breakable-crate-broken.mtl",
+    "png": "models/breakable-crate-broken/breakable-crate-broken.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.1644,
+     0.875,
+     1.1646
+    ]
+   }
   }
  ]
 }

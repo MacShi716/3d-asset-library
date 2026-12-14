@@ -286,11 +286,12 @@ function select(m, opts = {}) {
   if (m.preview) { img.hidden = false; img.src = m.preview; img.alt = m.name + ' 预览图'; $('#pPh').hidden = true; img.onerror = () => { img.hidden = true; $('#pPh').hidden = false; $('#pPh').textContent = '预览图缺失'; }; }
   else { img.hidden = true; img.removeAttribute('src'); $('#pPh').hidden = false; $('#pPh').textContent = '该模型暂无预览图'; }
   const dl = $('#downloads'); dl.innerHTML = '';
-  for (const f of ['glb', 'stl', 'step', '3mf']) {
+  for (const f of ['glb', 'stl', 'step', '3mf', 'fbx', 'obj']) {
     const href = m.formats[f]; if (!href) continue;
     const a = document.createElement('a'); a.className = 'dl'; a.href = href; a.dataset.fmt = f;
     a.setAttribute('download', m.slug + '.' + f);
-    a.innerHTML = '<b></b><span></span>'; a.firstChild.textContent = '下载 .' + f.toUpperCase(); a.lastChild.textContent = fmtBytes(m.bytes?.[f]);
+    if (f === 'obj' && m.formats.mtl) a.addEventListener('click', () => { setTimeout(() => { const am = document.createElement('a'); am.href = m.formats.mtl; am.setAttribute('download', m.slug + '.mtl'); document.body.append(am); am.click(); am.remove(); }, 400); });
+    a.innerHTML = '<b></b><span></span>'; a.firstChild.textContent = '下载 .' + f.toUpperCase(); a.lastChild.textContent = f === 'obj' && m.formats.mtl ? fmtBytes(m.bytes?.[f]) + ' + .mtl' : fmtBytes(m.bytes?.[f]);
     a.setAttribute('aria-label', '下载 ' + m.name + ' 的 .' + f + ' 文件');
     a.addEventListener('click', () => toast('开始下载 ' + m.slug + '.' + f));
     dl.append(a);

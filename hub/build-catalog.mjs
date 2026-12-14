@@ -6,8 +6,11 @@ import { fileURLToPath } from 'node:url';
 
 const HUB = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HUB, '..');
-const FORMATS = ['glb', 'stl', 'step', '3mf'];
+const FORMATS = ['glb', 'stl', 'step', '3mf', 'fbx', 'obj'];
+// FBX/OBJ 只登记给游戏资产包（按 manifest 里 files 显式写出的路径），其它包保持原样
+const GAME_FORMAT_PACKS = new Set(['action-game-starter-pack']);
 const EXT_TO_FMT = { '.glb': 'glb', '.stl': 'stl', '.step': 'step', '.stp': 'step', '.3mf': '3mf' };
+const GAME_EXT_TO_FMT = { ...EXT_TO_FMT, '.fbx': 'fbx', '.obj': 'obj', '.mtl': 'mtl' };
 const IMG_RE = /\.(png|jpe?g|webp)$/i;
 const ITEM_KEYS = ['models', 'items', 'parts', 'assets', 'components', 'objects'];
 const SKIP_DEEP = new Set(['roomPlacement', 'eval_parts', 'bbox_min', 'bbox_max']);
@@ -105,14 +108,15 @@ function resolveAsset(packDir, rel) {
 }
 const hubRel = (abs) => toPosix(relative(HUB, abs));
 
-function collectFiles(it, packDir) {
-  const formats = { glb: null, stl: null, step: null, '3mf': null };
+function collectFiles(it, packDir, gameFormats = false) {
+  const formats = { glb: null, stl: null, step: null, '3mf': null, fbx: null, obj: null, mtl: null };
+  const EXTMAP = gameFormats ? GAME_EXT_TO_FMT : EXT_TO_FMT;
   let preview = null;
   const leaves = walk(it).filter(([, v]) => typeof v === 'string');
   // 先看 files/路径类字段，再看全体
   const ordered = [...leaves.filter(([p]) => p[0] === 'files'), ...leaves.filter(([p]) => p[0] !== 'files')];
   for (const [p, v] of ordered) {
-    const ext = extname(v).toLowerCase(); const fmt = EXT_TO_FMT[ext];
+    const ext = extname(v).toLowerCase(); const fmt = EXTMAP[ext];
     if (fmt && !formats[fmt]) { const abs = resolveAsset(packDir, v); if (abs) formats[fmt] = abs; else warnings.push('missing ' + fmt + ': ' + toPosix(relative(ROOT, resolve(packDir, v)))); }
     else if (IMG_RE.test(v) && !preview) { const abs = resolveAsset(packDir, v); if (abs) preview = abs; }
   }
@@ -135,7 +139,7 @@ function buildPack(dirName) {
   const packUnit = typeof m.units === 'string' ? m.units.split(/[\s（(]/)[0] : (m.unit || 'mm');
   const models = [];
   picked.items.forEach((it, idx) => {
-    const { formats, preview } = collectFiles(it, packDir);
+    const { formats, preview } = collectFiles(it, packDir, GAME_FORMAT_PACKS.has(dirName));
     if (!formats.glb) { warnings.push('skip model without glb: ' + dirName + '#' + idx + ' ' + (it.slug || it.id || '')); return; }
     const slug = String(it.slug || it.id || basename(formats.glb, '.glb'));
     const g = glbInfo(formats.glb);
@@ -148,6 +152,7 @@ function buildPack(dirName) {
     if (it.watertight_check && typeof it.watertight_check.watertight === 'boolean') wt = it.watertight_check.watertight;
     const fmtOut = {}; for (const f of FORMATS) fmtOut[f] = formats[f] ? hubRel(formats[f]) : null;
     const bytes = {}; for (const f of FORMATS) if (formats[f]) bytes[f] = statSync(formats[f]).size;
+    if (formats.mtl) { fmtOut.mtl = hubRel(formats.mtl); bytes.mtl = statSync(formats.mtl).size; } // OBJ 的材质文件，随 OBJ 一起下载，不单独算一种格式
     models.push({
       id: packId + '/' + slug, packId, packName, slug,
       name: firstStr(it, ['name', 'name_zh', 'title', 'title_zh', 'name_en']) || slug,
@@ -158,7 +163,7 @@ function buildPack(dirName) {
       dimensions: dims, triangles: tris ?? null, trianglesSource: trisSource,
       watertight: typeof wt === 'boolean' ? wt : null,
       preview: preview ? hubRel(preview) : null,
-      formats: fmtOut, formatCount: Object.values(fmtOut).filter(Boolean).length, bytes,
+      formats: fmtOut, formatCount: FORMATS.filter((f) => fmtOut[f]).length, bytes,
     });
   });
   if (!models.length) { warnings.push('skip ' + dirName + ': 0 valid models'); return null; }

@@ -1,15 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T01:18:15.751Z",
+  "generatedAt": "2026-12-14T01:39:02.547Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
   "packCount": 27,
-  "modelCount": 299,
+  "modelCount": 303,
   "formatTotals": {
-    "glb": 299,
+    "glb": 303,
     "stl": 258,
     "step": 228,
-    "3mf": 30
+    "3mf": 30,
+    "fbx": 21,
+    "obj": 21
   },
   "packs": [
     {
@@ -17,14 +19,16 @@
       "name": "动作游戏入门 3D 资产包",
       "nameEn": "Action Game Starter 3D Asset Pack",
       "version": "1.0",
-      "generated": "2026-12-14 10:17 KST",
+      "generated": "2026-12-14 10:38 KST",
       "unit": "m",
       "manifestKey": "models",
-      "modelCount": 17,
+      "modelCount": 21,
       "watertightCount": 0,
-      "triangleTotal": 2198,
+      "triangleTotal": 3398,
       "formatsAvailable": [
-        "glb"
+        "glb",
+        "fbx",
+        "obj"
       ],
       "models": [
         {
@@ -52,11 +56,17 @@
             "glb": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.fbx",
+            "obj": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.obj",
+            "mtl": "../action-game-starter-pack/models/floor-tile-2m/floor-tile-2m.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 5504
+            "glb": 5504,
+            "fbx": 17596,
+            "obj": 2261,
+            "mtl": 596
           }
         },
         {
@@ -84,11 +94,17 @@
             "glb": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.fbx",
+            "obj": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.obj",
+            "mtl": "../action-game-starter-pack/models/wall-segment-2m/wall-segment-2m.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 5496
+            "glb": 5496,
+            "fbx": 17644,
+            "obj": 2245,
+            "mtl": 596
           }
         },
         {
@@ -116,11 +132,17 @@
             "glb": "../action-game-starter-pack/models/wall-corner/wall-corner.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/wall-corner/wall-corner.fbx",
+            "obj": "../action-game-starter-pack/models/wall-corner/wall-corner.obj",
+            "mtl": "../action-game-starter-pack/models/wall-corner/wall-corner.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 5864
+            "glb": 5864,
+            "fbx": 17500,
+            "obj": 2629,
+            "mtl": 596
           }
         },
         {
@@ -148,11 +170,17 @@
             "glb": "../action-game-starter-pack/models/platform-2m/platform-2m.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/platform-2m/platform-2m.fbx",
+            "obj": "../action-game-starter-pack/models/platform-2m/platform-2m.obj",
+            "mtl": "../action-game-starter-pack/models/platform-2m/platform-2m.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 4016
+            "glb": 4016,
+            "fbx": 17324,
+            "obj": 1445,
+            "mtl": 596
           }
         },
         {
@@ -180,11 +208,17 @@
             "glb": "../action-game-starter-pack/models/stairs-1m/stairs-1m.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/stairs-1m/stairs-1m.fbx",
+            "obj": "../action-game-starter-pack/models/stairs-1m/stairs-1m.obj",
+            "mtl": "../action-game-starter-pack/models/stairs-1m/stairs-1m.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 4052
+            "glb": 4052,
+            "fbx": 16364,
+            "obj": 1811,
+            "mtl": 413
           }
         },
         {
@@ -212,11 +246,17 @@
             "glb": "../action-game-starter-pack/models/ramp-2m/ramp-2m.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/ramp-2m/ramp-2m.fbx",
+            "obj": "../action-game-starter-pack/models/ramp-2m/ramp-2m.obj",
+            "mtl": "../action-game-starter-pack/models/ramp-2m/ramp-2m.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 1456
+            "glb": 1456,
+            "fbx": 14940,
+            "obj": 491,
+            "mtl": 229
           }
         },
         {
@@ -244,11 +284,17 @@
             "glb": "../action-game-starter-pack/models/door-frame/door-frame.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/door-frame/door-frame.fbx",
+            "obj": "../action-game-starter-pack/models/door-frame/door-frame.obj",
+            "mtl": "../action-game-starter-pack/models/door-frame/door-frame.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 5336
+            "glb": 5336,
+            "fbx": 16412,
+            "obj": 2618,
+            "mtl": 418
           }
         },
         {
@@ -276,11 +322,17 @@
             "glb": "../action-game-starter-pack/models/pillar/pillar.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/pillar/pillar.fbx",
+            "obj": "../action-game-starter-pack/models/pillar/pillar.obj",
+            "mtl": "../action-game-starter-pack/models/pillar/pillar.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 5228
+            "glb": 5228,
+            "fbx": 17548,
+            "obj": 2051,
+            "mtl": 596
           }
         },
         {
@@ -308,11 +360,17 @@
             "glb": "../action-game-starter-pack/models/breakable-crate/breakable-crate.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/breakable-crate/breakable-crate.fbx",
+            "obj": "../action-game-starter-pack/models/breakable-crate/breakable-crate.obj",
+            "mtl": "../action-game-starter-pack/models/breakable-crate/breakable-crate.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 12856
+            "glb": 12856,
+            "fbx": 17660,
+            "obj": 7335,
+            "mtl": 410
           }
         },
         {
@@ -340,11 +398,17 @@
             "glb": "../action-game-starter-pack/models/sword/sword.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/sword/sword.fbx",
+            "obj": "../action-game-starter-pack/models/sword/sword.obj",
+            "mtl": "../action-game-starter-pack/models/sword/sword.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 8536
+            "glb": 8536,
+            "fbx": 19804,
+            "obj": 4836,
+            "mtl": 588
           }
         },
         {
@@ -372,11 +436,17 @@
             "glb": "../action-game-starter-pack/models/battle-axe/battle-axe.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/battle-axe/battle-axe.fbx",
+            "obj": "../action-game-starter-pack/models/battle-axe/battle-axe.obj",
+            "mtl": "../action-game-starter-pack/models/battle-axe/battle-axe.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 12448
+            "glb": 12448,
+            "fbx": 20956,
+            "obj": 6318,
+            "mtl": 765
           }
         },
         {
@@ -404,11 +474,17 @@
             "glb": "../action-game-starter-pack/models/bow/bow.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/bow/bow.fbx",
+            "obj": "../action-game-starter-pack/models/bow/bow.obj",
+            "mtl": "../action-game-starter-pack/models/bow/bow.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 9256
+            "glb": 9256,
+            "fbx": 20076,
+            "obj": 5285,
+            "mtl": 590
           }
         },
         {
@@ -436,11 +512,17 @@
             "glb": "../action-game-starter-pack/models/health-potion/health-potion.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/health-potion/health-potion.fbx",
+            "obj": "../action-game-starter-pack/models/health-potion/health-potion.obj",
+            "mtl": "../action-game-starter-pack/models/health-potion/health-potion.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 17628
+            "glb": 17628,
+            "fbx": 20716,
+            "obj": 11973,
+            "mtl": 587
           }
         },
         {
@@ -468,11 +550,17 @@
             "glb": "../action-game-starter-pack/models/treasure-chest/treasure-chest.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/treasure-chest/treasure-chest.fbx",
+            "obj": "../action-game-starter-pack/models/treasure-chest/treasure-chest.obj",
+            "mtl": "../action-game-starter-pack/models/treasure-chest/treasure-chest.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 14416
+            "glb": 14416,
+            "fbx": 24316,
+            "obj": 7208,
+            "mtl": 766
           }
         },
         {
@@ -500,11 +588,17 @@
             "glb": "../action-game-starter-pack/models/key/key.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/key/key.fbx",
+            "obj": "../action-game-starter-pack/models/key/key.obj",
+            "mtl": "../action-game-starter-pack/models/key/key.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 9492
+            "glb": 9492,
+            "fbx": 16332,
+            "obj": 5918,
+            "mtl": 229
           }
         },
         {
@@ -532,11 +626,17 @@
             "glb": "../action-game-starter-pack/models/coin/coin.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/coin/coin.fbx",
+            "obj": "../action-game-starter-pack/models/coin/coin.obj",
+            "mtl": "../action-game-starter-pack/models/coin/coin.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 7784
+            "glb": 7784,
+            "fbx": 17084,
+            "obj": 4318,
+            "mtl": 412
           }
         },
         {
@@ -546,17 +646,17 @@
           "slug": "hero-character",
           "name": "主角（带骨骼）",
           "nameEn": "Hero Character (rigged)",
-          "description": "约 1.8 m 高的低面数人形角色，T 姿势，23 根 Mixamo 风格骨骼，带 Idle（待机呼吸）和 Wave（挥手）两段动画",
+          "description": "约 1.8 m 高的低面数人形角色，T 姿势，27 根 Mixamo 风格骨骼（含每只手 2 节简易手指），带 Idle（待机呼吸）和 Wave（挥手）两段动画",
           "category": "角色",
           "material": "PBR metallic-roughness（多材质槽，平面着色）",
           "dimensions": {
-            "x": 1650,
+            "x": 1790,
             "y": 287.5,
             "z": 1785,
             "unit": "mm",
             "source": "manifest:dimensions_mm"
           },
-          "triangles": 412,
+          "triangles": 460,
           "trianglesSource": "manifest",
           "watertight": null,
           "preview": "../action-game-starter-pack/models/hero-character/hero-character.png",
@@ -564,11 +664,169 @@
             "glb": "../action-game-starter-pack/models/hero-character/hero-character.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/hero-character/hero-character.fbx",
+            "obj": "../action-game-starter-pack/models/hero-character/hero-character.obj",
+            "mtl": "../action-game-starter-pack/models/hero-character/hero-character.mtl"
           },
-          "formatCount": 1,
+          "formatCount": 3,
           "bytes": {
-            "glb": 83508
+            "glb": 91672,
+            "fbx": 363052,
+            "obj": 16187,
+            "mtl": 1651
+          }
+        },
+        {
+          "id": "action-game-starter-pack/slime-enemy",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "slime-enemy",
+          "name": "史莱姆（近战小怪）",
+          "nameEn": "Slime Enemy",
+          "description": "约 0.86 m 宽、0.72 m 高的绿色史莱姆，2 根骨骼（SlimeRoot、SlimeTop），动画 Idle、Move（跳动）、Attack（前扑）、Hit、Death（瘫成一滩）",
+          "category": "敌人",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 860,
+            "y": 860,
+            "z": 722.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 304,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/slime-enemy/slime-enemy.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/slime-enemy/slime-enemy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/slime-enemy/slime-enemy.fbx",
+            "obj": "../action-game-starter-pack/models/slime-enemy/slime-enemy.obj",
+            "mtl": "../action-game-starter-pack/models/slime-enemy/slime-enemy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 49028,
+            "fbx": 114028,
+            "obj": 13834,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "action-game-starter-pack/goblin-enemy",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "goblin-enemy",
+          "name": "哥布林（人形小怪）",
+          "nameEn": "Goblin Enemy",
+          "description": "约 1.25 m 高的哥布林，右手拿骨棒，23 根 Mixamo 风格骨骼，动画 Idle、Move（小跑）、Attack（举棒砸下）、Hit、Death（向后倒地）",
+          "category": "敌人",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1277,
+            "y": 255,
+            "z": 1420,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/goblin-enemy/goblin-enemy.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/goblin-enemy/goblin-enemy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/goblin-enemy/goblin-enemy.fbx",
+            "obj": "../action-game-starter-pack/models/goblin-enemy/goblin-enemy.obj",
+            "mtl": "../action-game-starter-pack/models/goblin-enemy/goblin-enemy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 107932,
+            "fbx": 662508,
+            "obj": 14337,
+            "mtl": 955
+          }
+        },
+        {
+          "id": "action-game-starter-pack/boss-troll",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "boss-troll",
+          "name": "Boss 巨魔",
+          "nameEn": "Boss Troll",
+          "description": "约 3.1 m 高（含角）的巨魔 Boss，右手拿石锤，23 根 Mixamo 风格骨骼，动画 Idle、Attack（举锤重砸）、Hit、Death（向前扑倒）",
+          "category": "敌人",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 3760,
+            "y": 760,
+            "z": 3147.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/boss-troll/boss-troll.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/boss-troll/boss-troll.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/boss-troll/boss-troll.fbx",
+            "obj": "../action-game-starter-pack/models/boss-troll/boss-troll.obj",
+            "mtl": "../action-game-starter-pack/models/boss-troll/boss-troll.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112404,
+            "fbx": 550220,
+            "obj": 15851,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "action-game-starter-pack/breakable-crate-broken",
+          "packId": "action-game-starter-pack",
+          "packName": "动作游戏入门 3D 资产包",
+          "slug": "breakable-crate-broken",
+          "name": "木箱碎块",
+          "nameEn": "Breakable Crate (broken)",
+          "description": "可破坏木箱的碎裂版本：10 块碎片（4 侧板、顶板、底板、4 根角柱），每块是单独节点，原点在各自包围盒中心，可直接加刚体做物理碎裂",
+          "category": "模块化场景",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1164.4,
+            "y": 1164.6,
+            "z": 875,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../action-game-starter-pack/models/breakable-crate-broken/breakable-crate-broken.png",
+          "formats": {
+            "glb": "../action-game-starter-pack/models/breakable-crate-broken/breakable-crate-broken.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../action-game-starter-pack/models/breakable-crate-broken/breakable-crate-broken.fbx",
+            "obj": "../action-game-starter-pack/models/breakable-crate-broken/breakable-crate-broken.obj",
+            "mtl": "../action-game-starter-pack/models/breakable-crate-broken/breakable-crate-broken.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 13388,
+            "fbx": 38524,
+            "obj": 6116,
+            "mtl": 410
           }
         }
       ]
@@ -615,7 +873,9 @@
             "glb": "../aerospace-vehicle-pack/models/01-turbofan-compressor-blisk.glb",
             "stl": "../aerospace-vehicle-pack/models/01-turbofan-compressor-blisk.stl",
             "step": "../aerospace-vehicle-pack/models/01-turbofan-compressor-blisk.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -649,7 +909,9 @@
             "glb": "../aerospace-vehicle-pack/models/02-rocket-laval-nozzle.glb",
             "stl": "../aerospace-vehicle-pack/models/02-rocket-laval-nozzle.stl",
             "step": "../aerospace-vehicle-pack/models/02-rocket-laval-nozzle.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -683,7 +945,9 @@
             "glb": "../aerospace-vehicle-pack/models/03-satellite-solar-wing-panel.glb",
             "stl": "../aerospace-vehicle-pack/models/03-satellite-solar-wing-panel.stl",
             "step": "../aerospace-vehicle-pack/models/03-satellite-solar-wing-panel.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -717,7 +981,9 @@
             "glb": "../aerospace-vehicle-pack/models/04-spacecraft-docking-ring.glb",
             "stl": "../aerospace-vehicle-pack/models/04-spacecraft-docking-ring.stl",
             "step": "../aerospace-vehicle-pack/models/04-spacecraft-docking-ring.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -751,7 +1017,9 @@
             "glb": "../aerospace-vehicle-pack/models/05-ventilated-brake-rotor.glb",
             "stl": "../aerospace-vehicle-pack/models/05-ventilated-brake-rotor.stl",
             "step": "../aerospace-vehicle-pack/models/05-ventilated-brake-rotor.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -785,7 +1053,9 @@
             "glb": "../aerospace-vehicle-pack/models/06-forged-multisport-wheel-rim.glb",
             "stl": "../aerospace-vehicle-pack/models/06-forged-multisport-wheel-rim.stl",
             "step": "../aerospace-vehicle-pack/models/06-forged-multisport-wheel-rim.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -819,7 +1089,9 @@
             "glb": "../aerospace-vehicle-pack/models/07-aero-rear-wing-assembly.glb",
             "stl": "../aerospace-vehicle-pack/models/07-aero-rear-wing-assembly.stl",
             "step": "../aerospace-vehicle-pack/models/07-aero-rear-wing-assembly.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -853,7 +1125,9 @@
             "glb": "../aerospace-vehicle-pack/models/08-landing-gear-oleo-strut.glb",
             "stl": "../aerospace-vehicle-pack/models/08-landing-gear-oleo-strut.stl",
             "step": "../aerospace-vehicle-pack/models/08-landing-gear-oleo-strut.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -887,7 +1161,9 @@
             "glb": "../aerospace-vehicle-pack/models/09-rotorcraft-swashplate-hub.glb",
             "stl": "../aerospace-vehicle-pack/models/09-rotorcraft-swashplate-hub.stl",
             "step": "../aerospace-vehicle-pack/models/09-rotorcraft-swashplate-hub.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -921,7 +1197,9 @@
             "glb": "../aerospace-vehicle-pack/models/10-rover-rocker-bogie-arm.glb",
             "stl": "../aerospace-vehicle-pack/models/10-rover-rocker-bogie-arm.stl",
             "step": "../aerospace-vehicle-pack/models/10-rover-rocker-bogie-arm.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -972,7 +1250,9 @@
             "glb": "../arch-furniture-pack/models/01_minimalist_desk.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1004,7 +1284,9 @@
             "glb": "../arch-furniture-pack/models/02_modular_bookshelf.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1036,7 +1318,9 @@
             "glb": "../arch-furniture-pack/models/03_ergonomic_chair.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1068,7 +1352,9 @@
             "glb": "../arch-furniture-pack/models/04_arched_floor_lamp.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1100,7 +1386,9 @@
             "glb": "../arch-furniture-pack/models/05_gallery_pedestal.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1132,7 +1420,9 @@
             "glb": "../arch-furniture-pack/models/06_spiral_stair_module.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1164,7 +1454,9 @@
             "glb": "../arch-furniture-pack/models/07_arched_archway.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1196,7 +1488,9 @@
             "glb": "../arch-furniture-pack/models/08_facade_louver_frame.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1228,7 +1522,9 @@
             "glb": "../arch-furniture-pack/models/09_cafe_bar_stool_set.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1260,7 +1556,9 @@
             "glb": "../arch-furniture-pack/models/10_glass_display_cabinet.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1292,7 +1590,9 @@
             "glb": "../arch-furniture-pack/models/11_faceted_planter.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1324,7 +1624,9 @@
             "glb": "../arch-furniture-pack/models/12_ring_pendant_lamp.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -1375,7 +1677,9 @@
             "glb": "../audio-acoustics-pack/models/bookshelf-speaker-cabinet.glb",
             "stl": "../audio-acoustics-pack/models/bookshelf-speaker-cabinet.stl",
             "step": "../audio-acoustics-pack/models/bookshelf-speaker-cabinet.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1409,7 +1713,9 @@
             "glb": "../audio-acoustics-pack/models/waveguide-tweeter-horn.glb",
             "stl": "../audio-acoustics-pack/models/waveguide-tweeter-horn.stl",
             "step": "../audio-acoustics-pack/models/waveguide-tweeter-horn.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1443,7 +1749,9 @@
             "glb": "../audio-acoustics-pack/models/knurled-volume-knob.glb",
             "stl": "../audio-acoustics-pack/models/knurled-volume-knob.stl",
             "step": "../audio-acoustics-pack/models/knurled-volume-knob.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1477,7 +1785,9 @@
             "glb": "../audio-acoustics-pack/models/xlr-panel-flange.glb",
             "stl": "../audio-acoustics-pack/models/xlr-panel-flange.stl",
             "step": "../audio-acoustics-pack/models/xlr-panel-flange.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1511,7 +1821,9 @@
             "glb": "../audio-acoustics-pack/models/monitor-isolation-stand.glb",
             "stl": "../audio-acoustics-pack/models/monitor-isolation-stand.stl",
             "step": "../audio-acoustics-pack/models/monitor-isolation-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1545,7 +1857,9 @@
             "glb": "../audio-acoustics-pack/models/mic-shockmount-frame.glb",
             "stl": "../audio-acoustics-pack/models/mic-shockmount-frame.stl",
             "step": "../audio-acoustics-pack/models/mic-shockmount-frame.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1579,7 +1893,9 @@
             "glb": "../audio-acoustics-pack/models/headphone-desk-clamp.glb",
             "stl": "../audio-acoustics-pack/models/headphone-desk-clamp.stl",
             "step": "../audio-acoustics-pack/models/headphone-desk-clamp.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1613,7 +1929,9 @@
             "glb": "../audio-acoustics-pack/models/qrd-diffuser-panel.glb",
             "stl": "../audio-acoustics-pack/models/qrd-diffuser-panel.stl",
             "step": "../audio-acoustics-pack/models/qrd-diffuser-panel.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1647,7 +1965,9 @@
             "glb": "../audio-acoustics-pack/models/dac-amp-enclosure.glb",
             "stl": "../audio-acoustics-pack/models/dac-amp-enclosure.stl",
             "step": "../audio-acoustics-pack/models/dac-amp-enclosure.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1681,7 +2001,9 @@
             "glb": "../audio-acoustics-pack/models/cable-comb-organizer.glb",
             "stl": "../audio-acoustics-pack/models/cable-comb-organizer.stl",
             "step": "../audio-acoustics-pack/models/cable-comb-organizer.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1734,7 +2056,9 @@
             "glb": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.glb",
             "stl": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.stl",
             "step": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1768,7 +2092,9 @@
             "glb": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.glb",
             "stl": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.stl",
             "step": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1802,7 +2128,9 @@
             "glb": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.glb",
             "stl": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.stl",
             "step": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1836,7 +2164,9 @@
             "glb": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.glb",
             "stl": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.stl",
             "step": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1870,7 +2200,9 @@
             "glb": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.glb",
             "stl": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.stl",
             "step": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1904,7 +2236,9 @@
             "glb": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.glb",
             "stl": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.stl",
             "step": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1938,7 +2272,9 @@
             "glb": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.glb",
             "stl": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.stl",
             "step": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -1972,7 +2308,9 @@
             "glb": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.glb",
             "stl": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.stl",
             "step": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2006,7 +2344,9 @@
             "glb": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.glb",
             "stl": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.stl",
             "step": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2040,7 +2380,9 @@
             "glb": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.glb",
             "stl": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.stl",
             "step": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2074,7 +2416,9 @@
             "glb": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.glb",
             "stl": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.stl",
             "step": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2108,7 +2452,9 @@
             "glb": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.glb",
             "stl": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.stl",
             "step": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2159,7 +2505,9 @@
             "glb": "../cafe-kitchen-pack/models/espresso-machine-prop.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2191,7 +2539,9 @@
             "glb": "../cafe-kitchen-pack/models/coffee-grinder-hopper.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2223,7 +2573,9 @@
             "glb": "../cafe-kitchen-pack/models/gooseneck-kettle.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2255,7 +2607,9 @@
             "glb": "../cafe-kitchen-pack/models/french-press-carafe.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2287,7 +2641,9 @@
             "glb": "../cafe-kitchen-pack/models/pour-over-scale-set.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2319,7 +2675,9 @@
             "glb": "../cafe-kitchen-pack/models/pastry-display-case.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2351,7 +2709,9 @@
             "glb": "../cafe-kitchen-pack/models/wall-shelf-cup-rack.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2383,7 +2743,9 @@
             "glb": "../cafe-kitchen-pack/models/retro-toaster.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2415,7 +2777,9 @@
             "glb": "../cafe-kitchen-pack/models/dutch-oven-pot.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2447,7 +2811,9 @@
             "glb": "../cafe-kitchen-pack/models/knife-block-board.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2479,7 +2845,9 @@
             "glb": "../cafe-kitchen-pack/models/tamper-pitcher-set.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2511,7 +2879,9 @@
             "glb": "../cafe-kitchen-pack/models/cafe-menu-stand.glb",
             "stl": null,
             "step": null,
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 1,
           "bytes": {
@@ -2562,7 +2932,9 @@
             "glb": "../camera-rig-pack/models/01-arca-swiss-plate.glb",
             "stl": "../camera-rig-pack/models/01-arca-swiss-plate.stl",
             "step": "../camera-rig-pack/models/01-arca-swiss-plate.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2596,7 +2968,9 @@
             "glb": "../camera-rig-pack/models/02-triple-cold-shoe-mount.glb",
             "stl": "../camera-rig-pack/models/02-triple-cold-shoe-mount.stl",
             "step": "../camera-rig-pack/models/02-triple-cold-shoe-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2630,7 +3004,9 @@
             "glb": "../camera-rig-pack/models/03-petal-lens-hood-58mm.glb",
             "stl": "../camera-rig-pack/models/03-petal-lens-hood-58mm.stl",
             "step": "../camera-rig-pack/models/03-petal-lens-hood-58mm.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2664,7 +3040,9 @@
             "glb": "../camera-rig-pack/models/04-follow-focus-gear-ring.glb",
             "stl": "../camera-rig-pack/models/04-follow-focus-gear-ring.stl",
             "step": "../camera-rig-pack/models/04-follow-focus-gear-ring.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2698,7 +3076,9 @@
             "glb": "../camera-rig-pack/models/05-camera-cage-top-handle.glb",
             "stl": "../camera-rig-pack/models/05-camera-cage-top-handle.stl",
             "step": "../camera-rig-pack/models/05-camera-cage-top-handle.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2732,7 +3112,9 @@
             "glb": "../camera-rig-pack/models/06-mini-ballhead-body.glb",
             "stl": "../camera-rig-pack/models/06-mini-ballhead-body.stl",
             "step": "../camera-rig-pack/models/06-mini-ballhead-body.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2766,7 +3148,9 @@
             "glb": "../camera-rig-pack/models/07-nd-filter-caddy.glb",
             "stl": "../camera-rig-pack/models/07-nd-filter-caddy.stl",
             "step": "../camera-rig-pack/models/07-nd-filter-caddy.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2800,7 +3184,9 @@
             "glb": "../camera-rig-pack/models/08-vertical-l-bracket.glb",
             "stl": "../camera-rig-pack/models/08-vertical-l-bracket.stl",
             "step": "../camera-rig-pack/models/08-vertical-l-bracket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2834,7 +3220,9 @@
             "glb": "../camera-rig-pack/models/09-action-cam-3prong-mount.glb",
             "stl": "../camera-rig-pack/models/09-action-cam-3prong-mount.stl",
             "step": "../camera-rig-pack/models/09-action-cam-3prong-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2868,7 +3256,9 @@
             "glb": "../camera-rig-pack/models/10-knurled-shutter-button.glb",
             "stl": "../camera-rig-pack/models/10-knurled-shutter-button.stl",
             "step": "../camera-rig-pack/models/10-knurled-shutter-button.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2921,7 +3311,9 @@
             "glb": "../car-interior-pack/models/cable-clips-6/cable-clips-6.glb",
             "stl": "../car-interior-pack/models/cable-clips-6/cable-clips-6.stl",
             "step": "../car-interior-pack/models/cable-clips-6/cable-clips-6.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2955,7 +3347,9 @@
             "glb": "../car-interior-pack/models/car-trash-bin/car-trash-bin.glb",
             "stl": "../car-interior-pack/models/car-trash-bin/car-trash-bin.stl",
             "step": "../car-interior-pack/models/car-trash-bin/car-trash-bin.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -2989,7 +3383,9 @@
             "glb": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.glb",
             "stl": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.stl",
             "step": "../car-interior-pack/models/console-organizer-tray/console-organizer-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3023,7 +3419,9 @@
             "glb": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.glb",
             "stl": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.stl",
             "step": "../car-interior-pack/models/cup-holder-coin-holder/cup-holder-coin-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3057,7 +3455,9 @@
             "glb": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.glb",
             "stl": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.stl",
             "step": "../car-interior-pack/models/cup-holder-expander/cup-holder-expander.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3091,7 +3491,9 @@
             "glb": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.glb",
             "stl": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.stl",
             "step": "../car-interior-pack/models/cup-holder-phone-stand/cup-holder-phone-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3125,7 +3527,9 @@
             "glb": "../car-interior-pack/models/headrest-hook/headrest-hook.glb",
             "stl": "../car-interior-pack/models/headrest-hook/headrest-hook.stl",
             "step": "../car-interior-pack/models/headrest-hook/headrest-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3159,7 +3563,9 @@
             "glb": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.glb",
             "stl": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.stl",
             "step": "../car-interior-pack/models/parking-phone-sign/parking-phone-sign.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3193,7 +3599,9 @@
             "glb": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.glb",
             "stl": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.stl",
             "step": "../car-interior-pack/models/seat-gap-organizer/seat-gap-organizer.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3227,7 +3635,9 @@
             "glb": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.glb",
             "stl": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.stl",
             "step": "../car-interior-pack/models/sun-visor-clip/sun-visor-clip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3261,7 +3671,9 @@
             "glb": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.glb",
             "stl": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.stl",
             "step": "../car-interior-pack/models/umbrella-sleeve/umbrella-sleeve.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3295,7 +3707,9 @@
             "glb": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.glb",
             "stl": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.stl",
             "step": "../car-interior-pack/models/vent-phone-mount/vent-phone-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3348,7 +3762,9 @@
             "glb": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.glb",
             "stl": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.stl",
             "step": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3382,7 +3798,9 @@
             "glb": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.glb",
             "stl": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.stl",
             "step": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3416,7 +3834,9 @@
             "glb": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.glb",
             "stl": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.stl",
             "step": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3450,7 +3870,9 @@
             "glb": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.glb",
             "stl": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.stl",
             "step": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3484,7 +3906,9 @@
             "glb": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.glb",
             "stl": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.stl",
             "step": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3518,7 +3942,9 @@
             "glb": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.glb",
             "stl": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.stl",
             "step": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3552,7 +3978,9 @@
             "glb": "../cycling-accessories-pack/models/fender-clip/fender-clip.glb",
             "stl": "../cycling-accessories-pack/models/fender-clip/fender-clip.stl",
             "step": "../cycling-accessories-pack/models/fender-clip/fender-clip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3586,7 +4014,9 @@
             "glb": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.glb",
             "stl": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.stl",
             "step": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3620,7 +4050,9 @@
             "glb": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.glb",
             "stl": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.stl",
             "step": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3654,7 +4086,9 @@
             "glb": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.glb",
             "stl": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.stl",
             "step": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3688,7 +4122,9 @@
             "glb": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.glb",
             "stl": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.stl",
             "step": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3722,7 +4158,9 @@
             "glb": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.glb",
             "stl": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.stl",
             "step": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3775,7 +4213,9 @@
             "glb": "../electronics-enclosures-pack/models/rpi5-vented-case.glb",
             "stl": "../electronics-enclosures-pack/models/rpi5-vented-case.stl",
             "step": "../electronics-enclosures-pack/models/rpi5-vented-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3809,7 +4249,9 @@
             "glb": "../electronics-enclosures-pack/models/esp32-sensor-box.glb",
             "stl": "../electronics-enclosures-pack/models/esp32-sensor-box.stl",
             "step": "../electronics-enclosures-pack/models/esp32-sensor-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3843,7 +4285,9 @@
             "glb": "../electronics-enclosures-pack/models/dual-18650-holder.glb",
             "stl": "../electronics-enclosures-pack/models/dual-18650-holder.stl",
             "step": "../electronics-enclosures-pack/models/dual-18650-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3877,7 +4321,9 @@
             "glb": "../electronics-enclosures-pack/models/oled-mini-meter-case.glb",
             "stl": "../electronics-enclosures-pack/models/oled-mini-meter-case.stl",
             "step": "../electronics-enclosures-pack/models/oled-mini-meter-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3911,7 +4357,9 @@
             "glb": "../electronics-enclosures-pack/models/din-rail-enclosure.glb",
             "stl": "../electronics-enclosures-pack/models/din-rail-enclosure.stl",
             "step": "../electronics-enclosures-pack/models/din-rail-enclosure.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3945,7 +4393,9 @@
             "glb": "../electronics-enclosures-pack/models/usbc-dock-chassis.glb",
             "stl": "../electronics-enclosures-pack/models/usbc-dock-chassis.stl",
             "step": "../electronics-enclosures-pack/models/usbc-dock-chassis.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -3979,7 +4429,9 @@
             "glb": "../electronics-enclosures-pack/models/ssd-25inch-enclosure.glb",
             "stl": "../electronics-enclosures-pack/models/ssd-25inch-enclosure.stl",
             "step": "../electronics-enclosures-pack/models/ssd-25inch-enclosure.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4013,7 +4465,9 @@
             "glb": "../electronics-enclosures-pack/models/breadboard-power-tray.glb",
             "stl": "../electronics-enclosures-pack/models/breadboard-power-tray.stl",
             "step": "../electronics-enclosures-pack/models/breadboard-power-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4047,7 +4501,9 @@
             "glb": "../electronics-enclosures-pack/models/fan-40mm-shroud.glb",
             "stl": "../electronics-enclosures-pack/models/fan-40mm-shroud.stl",
             "step": "../electronics-enclosures-pack/models/fan-40mm-shroud.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4081,7 +4537,9 @@
             "glb": "../electronics-enclosures-pack/models/terminal-block-cover.glb",
             "stl": "../electronics-enclosures-pack/models/terminal-block-cover.stl",
             "step": "../electronics-enclosures-pack/models/terminal-block-cover.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4134,7 +4592,9 @@
             "glb": "../ergo-input-devices-pack/models/split-ergo-left-case.glb",
             "stl": "../ergo-input-devices-pack/models/split-ergo-left-case.stl",
             "step": "../ergo-input-devices-pack/models/split-ergo-left-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4168,7 +4628,9 @@
             "glb": "../ergo-input-devices-pack/models/vertical-ergo-mouse-shell.glb",
             "stl": "../ergo-input-devices-pack/models/vertical-ergo-mouse-shell.stl",
             "step": "../ergo-input-devices-pack/models/vertical-ergo-mouse-shell.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4202,7 +4664,9 @@
             "glb": "../ergo-input-devices-pack/models/trackball-cup-base.glb",
             "stl": "../ergo-input-devices-pack/models/trackball-cup-base.stl",
             "step": "../ergo-input-devices-pack/models/trackball-cup-base.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4236,7 +4700,9 @@
             "glb": "../ergo-input-devices-pack/models/macropad-4key-dual-knob.glb",
             "stl": "../ergo-input-devices-pack/models/macropad-4key-dual-knob.stl",
             "step": "../ergo-input-devices-pack/models/macropad-4key-dual-knob.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4270,7 +4736,9 @@
             "glb": "../ergo-input-devices-pack/models/stylus-pen-desk-dock.glb",
             "stl": "../ergo-input-devices-pack/models/stylus-pen-desk-dock.stl",
             "step": "../ergo-input-devices-pack/models/stylus-pen-desk-dock.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4304,7 +4772,9 @@
             "glb": "../ergo-input-devices-pack/models/sculpted-split-wrist-rest.glb",
             "stl": "../ergo-input-devices-pack/models/sculpted-split-wrist-rest.stl",
             "step": "../ergo-input-devices-pack/models/sculpted-split-wrist-rest.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4338,7 +4808,9 @@
             "glb": "../ergo-input-devices-pack/models/controller-back-paddle-kit.glb",
             "stl": "../ergo-input-devices-pack/models/controller-back-paddle-kit.stl",
             "step": "../ergo-input-devices-pack/models/controller-back-paddle-kit.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4372,7 +4844,9 @@
             "glb": "../ergo-input-devices-pack/models/usb-foot-pedal-housing.glb",
             "stl": "../ergo-input-devices-pack/models/usb-foot-pedal-housing.stl",
             "step": "../ergo-input-devices-pack/models/usb-foot-pedal-housing.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4406,7 +4880,9 @@
             "glb": "../ergo-input-devices-pack/models/stream-deck-6key-stand.glb",
             "stl": "../ergo-input-devices-pack/models/stream-deck-6key-stand.stl",
             "step": "../ergo-input-devices-pack/models/stream-deck-6key-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4440,7 +4916,9 @@
             "glb": "../ergo-input-devices-pack/models/cnc-keycap-switch-puller.glb",
             "stl": "../ergo-input-devices-pack/models/cnc-keycap-switch-puller.stl",
             "step": "../ergo-input-devices-pack/models/cnc-keycap-switch-puller.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4493,7 +4971,9 @@
             "glb": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.glb",
             "stl": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.stl",
             "step": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4527,7 +5007,9 @@
             "glb": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.glb",
             "stl": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.stl",
             "step": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4561,7 +5043,9 @@
             "glb": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.glb",
             "stl": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.stl",
             "step": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4595,7 +5079,9 @@
             "glb": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.glb",
             "stl": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.stl",
             "step": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4629,7 +5115,9 @@
             "glb": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.glb",
             "stl": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.stl",
             "step": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4663,7 +5151,9 @@
             "glb": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.glb",
             "stl": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.stl",
             "step": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4697,7 +5187,9 @@
             "glb": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.glb",
             "stl": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.stl",
             "step": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4731,7 +5223,9 @@
             "glb": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.glb",
             "stl": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.stl",
             "step": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4765,7 +5259,9 @@
             "glb": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.glb",
             "stl": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.stl",
             "step": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4799,7 +5295,9 @@
             "glb": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.glb",
             "stl": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.stl",
             "step": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4833,7 +5331,9 @@
             "glb": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.glb",
             "stl": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.stl",
             "step": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4867,7 +5367,9 @@
             "glb": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.glb",
             "stl": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.stl",
             "step": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4920,7 +5422,9 @@
             "glb": "../hardware-pack/models/01-itx-mini-case.glb",
             "stl": "../hardware-pack/models/01-itx-mini-case.stl",
             "step": "../hardware-pack/models/01-itx-mini-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4954,7 +5458,9 @@
             "glb": "../hardware-pack/models/02-120mm-fan-frame.glb",
             "stl": "../hardware-pack/models/02-120mm-fan-frame.stl",
             "step": "../hardware-pack/models/02-120mm-fan-frame.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -4988,7 +5494,9 @@
             "glb": "../hardware-pack/models/03-usbc-dock.glb",
             "stl": "../hardware-pack/models/03-usbc-dock.stl",
             "step": "../hardware-pack/models/03-usbc-dock.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5022,7 +5530,9 @@
             "glb": "../hardware-pack/models/04-audio-knob-controller.glb",
             "stl": "../hardware-pack/models/04-audio-knob-controller.stl",
             "step": "../hardware-pack/models/04-audio-knob-controller.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5056,7 +5566,9 @@
             "glb": "../hardware-pack/models/05-lens-filter-adapter.glb",
             "stl": "../hardware-pack/models/05-lens-filter-adapter.stl",
             "step": "../hardware-pack/models/05-lens-filter-adapter.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5090,7 +5602,9 @@
             "glb": "../hardware-pack/models/06-monitor-riser.glb",
             "stl": "../hardware-pack/models/06-monitor-riser.stl",
             "step": "../hardware-pack/models/06-monitor-riser.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5124,7 +5638,9 @@
             "glb": "../hardware-pack/models/07-magsafe-phone-stand.glb",
             "stl": "../hardware-pack/models/07-magsafe-phone-stand.stl",
             "step": "../hardware-pack/models/07-magsafe-phone-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5158,7 +5674,9 @@
             "glb": "../hardware-pack/models/08-wifi-router-shell.glb",
             "stl": "../hardware-pack/models/08-wifi-router-shell.stl",
             "step": "../hardware-pack/models/08-wifi-router-shell.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5192,7 +5710,9 @@
             "glb": "../hardware-pack/models/09-usb-audio-interface.glb",
             "stl": "../hardware-pack/models/09-usb-audio-interface.stl",
             "step": "../hardware-pack/models/09-usb-audio-interface.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5226,7 +5746,9 @@
             "glb": "../hardware-pack/models/10-sbc-heatsink-case.glb",
             "stl": "../hardware-pack/models/10-sbc-heatsink-case.stl",
             "step": "../hardware-pack/models/10-sbc-heatsink-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5260,7 +5782,9 @@
             "glb": "../hardware-pack/models/11-underdesk-cable-tray.glb",
             "stl": "../hardware-pack/models/11-underdesk-cable-tray.stl",
             "step": "../hardware-pack/models/11-underdesk-cable-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5294,7 +5818,9 @@
             "glb": "../hardware-pack/models/12-angled-power-strip.glb",
             "stl": "../hardware-pack/models/12-angled-power-strip.stl",
             "step": "../hardware-pack/models/12-angled-power-strip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5347,7 +5873,9 @@
             "glb": "../home-organization-pack/models/drawer-divider-box/drawer-divider-box.glb",
             "stl": "../home-organization-pack/models/drawer-divider-box/drawer-divider-box.stl",
             "step": "../home-organization-pack/models/drawer-divider-box/drawer-divider-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5381,7 +5909,9 @@
             "glb": "../home-organization-pack/models/cable-clip-trio/cable-clip-trio.glb",
             "stl": "../home-organization-pack/models/cable-clip-trio/cable-clip-trio.stl",
             "step": "../home-organization-pack/models/cable-clip-trio/cable-clip-trio.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5415,7 +5945,9 @@
             "glb": "../home-organization-pack/models/wall-hook-heavy/wall-hook-heavy.glb",
             "stl": "../home-organization-pack/models/wall-hook-heavy/wall-hook-heavy.stl",
             "step": "../home-organization-pack/models/wall-hook-heavy/wall-hook-heavy.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5449,7 +5981,9 @@
             "glb": "../home-organization-pack/models/headphone-stand-tall/headphone-stand-tall.glb",
             "stl": "../home-organization-pack/models/headphone-stand-tall/headphone-stand-tall.stl",
             "step": "../home-organization-pack/models/headphone-stand-tall/headphone-stand-tall.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5483,7 +6017,9 @@
             "glb": "../home-organization-pack/models/key-tray-pegs/key-tray-pegs.glb",
             "stl": "../home-organization-pack/models/key-tray-pegs/key-tray-pegs.stl",
             "step": "../home-organization-pack/models/key-tray-pegs/key-tray-pegs.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5517,7 +6053,9 @@
             "glb": "../home-organization-pack/models/pegboard-shelf-hook/pegboard-shelf-hook.glb",
             "stl": "../home-organization-pack/models/pegboard-shelf-hook/pegboard-shelf-hook.stl",
             "step": "../home-organization-pack/models/pegboard-shelf-hook/pegboard-shelf-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5551,7 +6089,9 @@
             "glb": "../home-organization-pack/models/stackable-bin-100/stackable-bin-100.glb",
             "stl": "../home-organization-pack/models/stackable-bin-100/stackable-bin-100.stl",
             "step": "../home-organization-pack/models/stackable-bin-100/stackable-bin-100.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5585,7 +6125,9 @@
             "glb": "../home-organization-pack/models/phone-stand-hollow/phone-stand-hollow.glb",
             "stl": "../home-organization-pack/models/phone-stand-hollow/phone-stand-hollow.stl",
             "step": "../home-organization-pack/models/phone-stand-hollow/phone-stand-hollow.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5619,7 +6161,9 @@
             "glb": "../home-organization-pack/models/spice-jar-tray/spice-jar-tray.glb",
             "stl": "../home-organization-pack/models/spice-jar-tray/spice-jar-tray.stl",
             "step": "../home-organization-pack/models/spice-jar-tray/spice-jar-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5653,7 +6197,9 @@
             "glb": "../home-organization-pack/models/door-stop-wedge/door-stop-wedge.glb",
             "stl": "../home-organization-pack/models/door-stop-wedge/door-stop-wedge.stl",
             "step": "../home-organization-pack/models/door-stop-wedge/door-stop-wedge.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5687,7 +6233,9 @@
             "glb": "../home-organization-pack/models/cable-winder-spool/cable-winder-spool.glb",
             "stl": "../home-organization-pack/models/cable-winder-spool/cable-winder-spool.stl",
             "step": "../home-organization-pack/models/cable-winder-spool/cable-winder-spool.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5721,7 +6269,9 @@
             "glb": "../home-organization-pack/models/desk-edge-hook/desk-edge-hook.glb",
             "stl": "../home-organization-pack/models/desk-edge-hook/desk-edge-hook.stl",
             "step": "../home-organization-pack/models/desk-edge-hook/desk-edge-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5774,7 +6324,9 @@
             "glb": "../keyboard-parts-kit/models/01-keycap-1u.glb",
             "stl": "../keyboard-parts-kit/models/01-keycap-1u.stl",
             "step": "../keyboard-parts-kit/models/01-keycap-1u.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5808,7 +6360,9 @@
             "glb": "../keyboard-parts-kit/models/02-keycap-1-5u.glb",
             "stl": "../keyboard-parts-kit/models/02-keycap-1-5u.stl",
             "step": "../keyboard-parts-kit/models/02-keycap-1-5u.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5842,7 +6396,9 @@
             "glb": "../keyboard-parts-kit/models/03-keycap-2-25u.glb",
             "stl": "../keyboard-parts-kit/models/03-keycap-2-25u.stl",
             "step": "../keyboard-parts-kit/models/03-keycap-2-25u.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5876,7 +6432,9 @@
             "glb": "../keyboard-parts-kit/models/04-keycap-6-25u-spacebar.glb",
             "stl": "../keyboard-parts-kit/models/04-keycap-6-25u-spacebar.stl",
             "step": "../keyboard-parts-kit/models/04-keycap-6-25u-spacebar.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5910,7 +6468,9 @@
             "glb": "../keyboard-parts-kit/models/05-keycap-esc-artisan.glb",
             "stl": "../keyboard-parts-kit/models/05-keycap-esc-artisan.stl",
             "step": "../keyboard-parts-kit/models/05-keycap-esc-artisan.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5944,7 +6504,9 @@
             "glb": "../keyboard-parts-kit/models/06-knob-48-knurl.glb",
             "stl": "../keyboard-parts-kit/models/06-knob-48-knurl.stl",
             "step": "../keyboard-parts-kit/models/06-knob-48-knurl.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -5978,7 +6540,9 @@
             "glb": "../keyboard-parts-kit/models/07-knob-coarse-dimple.glb",
             "stl": "../keyboard-parts-kit/models/07-knob-coarse-dimple.stl",
             "step": "../keyboard-parts-kit/models/07-knob-coarse-dimple.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6012,7 +6576,9 @@
             "glb": "../keyboard-parts-kit/models/08-case-65-cnc.glb",
             "stl": "../keyboard-parts-kit/models/08-case-65-cnc.stl",
             "step": "../keyboard-parts-kit/models/08-case-65-cnc.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6046,7 +6612,9 @@
             "glb": "../keyboard-parts-kit/models/09-weight-brass-striped.glb",
             "stl": "../keyboard-parts-kit/models/09-weight-brass-striped.stl",
             "step": "../keyboard-parts-kit/models/09-weight-brass-striped.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6080,7 +6648,9 @@
             "glb": "../keyboard-parts-kit/models/10-switch-tester-2x2.glb",
             "stl": "../keyboard-parts-kit/models/10-switch-tester-2x2.stl",
             "step": "../keyboard-parts-kit/models/10-switch-tester-2x2.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6133,7 +6703,9 @@
             "glb": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.glb",
             "stl": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.stl",
             "step": "../kitchen-storage-pack/models/bag-sealing-clips-4/bag-sealing-clips-4.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6167,7 +6739,9 @@
             "glb": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.glb",
             "stl": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.stl",
             "step": "../kitchen-storage-pack/models/cabinet-door-hook/cabinet-door-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6201,7 +6775,9 @@
             "glb": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.glb",
             "stl": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.stl",
             "step": "../kitchen-storage-pack/models/egg-tray-12/egg-tray-12.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6235,7 +6811,9 @@
             "glb": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.glb",
             "stl": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.stl",
             "step": "../kitchen-storage-pack/models/knife-block-slots/knife-block-slots.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6269,7 +6847,9 @@
             "glb": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.glb",
             "stl": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.stl",
             "step": "../kitchen-storage-pack/models/ladle-rest-tray/ladle-rest-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6303,7 +6883,9 @@
             "glb": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.glb",
             "stl": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.stl",
             "step": "../kitchen-storage-pack/models/mug-hook-rail/mug-hook-rail.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6337,7 +6919,9 @@
             "glb": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.glb",
             "stl": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.stl",
             "step": "../kitchen-storage-pack/models/oil-bottle-tray/oil-bottle-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6371,7 +6955,9 @@
             "glb": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.glb",
             "stl": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.stl",
             "step": "../kitchen-storage-pack/models/paper-towel-rack/paper-towel-rack.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6405,7 +6991,9 @@
             "glb": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.glb",
             "stl": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.stl",
             "step": "../kitchen-storage-pack/models/pot-lid-rack/pot-lid-rack.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6439,7 +7027,9 @@
             "glb": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.glb",
             "stl": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.stl",
             "step": "../kitchen-storage-pack/models/sponge-caddy/sponge-caddy.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6473,7 +7063,9 @@
             "glb": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.glb",
             "stl": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.stl",
             "step": "../kitchen-storage-pack/models/utensil-crock/utensil-crock.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6507,7 +7099,9 @@
             "glb": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.glb",
             "stl": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.stl",
             "step": "../kitchen-storage-pack/models/wrap-foil-holder/wrap-foil-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6560,7 +7154,9 @@
             "glb": "../mechanical-parts-pack/models/spur-gear-12t.glb",
             "stl": "../mechanical-parts-pack/models/spur-gear-12t.stl",
             "step": "../mechanical-parts-pack/models/spur-gear-12t.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6594,7 +7190,9 @@
             "glb": "../mechanical-parts-pack/models/spur-gear-24t.glb",
             "stl": "../mechanical-parts-pack/models/spur-gear-24t.stl",
             "step": "../mechanical-parts-pack/models/spur-gear-24t.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6628,7 +7226,9 @@
             "glb": "../mechanical-parts-pack/models/spur-gear-36t.glb",
             "stl": "../mechanical-parts-pack/models/spur-gear-36t.stl",
             "step": "../mechanical-parts-pack/models/spur-gear-36t.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6662,7 +7262,9 @@
             "glb": "../mechanical-parts-pack/models/planetary-carrier.glb",
             "stl": "../mechanical-parts-pack/models/planetary-carrier.stl",
             "step": "../mechanical-parts-pack/models/planetary-carrier.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6696,7 +7298,9 @@
             "glb": "../mechanical-parts-pack/models/rigid-flange-coupling.glb",
             "stl": "../mechanical-parts-pack/models/rigid-flange-coupling.stl",
             "step": "../mechanical-parts-pack/models/rigid-flange-coupling.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6730,7 +7334,9 @@
             "glb": "../mechanical-parts-pack/models/pillow-block-bearing.glb",
             "stl": "../mechanical-parts-pack/models/pillow-block-bearing.stl",
             "step": "../mechanical-parts-pack/models/pillow-block-bearing.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6764,7 +7370,9 @@
             "glb": "../mechanical-parts-pack/models/timing-pulley.glb",
             "stl": "../mechanical-parts-pack/models/timing-pulley.stl",
             "step": "../mechanical-parts-pack/models/timing-pulley.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6798,7 +7406,9 @@
             "glb": "../mechanical-parts-pack/models/watch-case-crown.glb",
             "stl": "../mechanical-parts-pack/models/watch-case-crown.stl",
             "step": "../mechanical-parts-pack/models/watch-case-crown.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6832,7 +7442,9 @@
             "glb": "../mechanical-parts-pack/models/extruded-heatsink.glb",
             "stl": "../mechanical-parts-pack/models/extruded-heatsink.stl",
             "step": "../mechanical-parts-pack/models/extruded-heatsink.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6866,7 +7478,9 @@
             "glb": "../mechanical-parts-pack/models/industrial-l-bracket.glb",
             "stl": "../mechanical-parts-pack/models/industrial-l-bracket.stl",
             "step": "../mechanical-parts-pack/models/industrial-l-bracket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6919,7 +7533,9 @@
             "glb": "../medical-lab-equipment-pack/models/pipette-carousel-stand.glb",
             "stl": "../medical-lab-equipment-pack/models/pipette-carousel-stand.stl",
             "step": "../medical-lab-equipment-pack/models/pipette-carousel-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6953,7 +7569,9 @@
             "glb": "../medical-lab-equipment-pack/models/centrifuge-tube-rack-12.glb",
             "stl": "../medical-lab-equipment-pack/models/centrifuge-tube-rack-12.stl",
             "step": "../medical-lab-equipment-pack/models/centrifuge-tube-rack-12.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -6987,7 +7605,9 @@
             "glb": "../medical-lab-equipment-pack/models/micro-centrifuge-rotor.glb",
             "stl": "../medical-lab-equipment-pack/models/micro-centrifuge-rotor.stl",
             "step": "../medical-lab-equipment-pack/models/micro-centrifuge-rotor.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7021,7 +7641,9 @@
             "glb": "../medical-lab-equipment-pack/models/microscope-stage-clip.glb",
             "stl": "../medical-lab-equipment-pack/models/microscope-stage-clip.stl",
             "step": "../medical-lab-equipment-pack/models/microscope-stage-clip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7055,7 +7677,9 @@
             "glb": "../medical-lab-equipment-pack/models/magnetic-stirrer-body.glb",
             "stl": "../medical-lab-equipment-pack/models/magnetic-stirrer-body.stl",
             "step": "../medical-lab-equipment-pack/models/magnetic-stirrer-body.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7089,7 +7713,9 @@
             "glb": "../medical-lab-equipment-pack/models/cuvette-holder-4slot.glb",
             "stl": "../medical-lab-equipment-pack/models/cuvette-holder-4slot.stl",
             "step": "../medical-lab-equipment-pack/models/cuvette-holder-4slot.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7123,7 +7749,9 @@
             "glb": "../medical-lab-equipment-pack/models/microplate-96well-tray.glb",
             "stl": "../medical-lab-equipment-pack/models/microplate-96well-tray.stl",
             "step": "../medical-lab-equipment-pack/models/microplate-96well-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7157,7 +7785,9 @@
             "glb": "../medical-lab-equipment-pack/models/peristaltic-pump-head.glb",
             "stl": "../medical-lab-equipment-pack/models/peristaltic-pump-head.stl",
             "step": "../medical-lab-equipment-pack/models/peristaltic-pump-head.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7191,7 +7821,9 @@
             "glb": "../medical-lab-equipment-pack/models/waterbath-controller-bezel.glb",
             "stl": "../medical-lab-equipment-pack/models/waterbath-controller-bezel.stl",
             "step": "../medical-lab-equipment-pack/models/waterbath-controller-bezel.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7225,7 +7857,9 @@
             "glb": "../medical-lab-equipment-pack/models/reagent-bottle-caddy.glb",
             "stl": "../medical-lab-equipment-pack/models/reagent-bottle-caddy.stl",
             "step": "../medical-lab-equipment-pack/models/reagent-bottle-caddy.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7278,7 +7912,9 @@
             "glb": "../miniature-architecture-pack/exports/chinese-octagonal-pavilion.glb",
             "stl": "../miniature-architecture-pack/exports/chinese-octagonal-pavilion.stl",
             "step": "../miniature-architecture-pack/exports/chinese-octagonal-pavilion.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7312,7 +7948,9 @@
             "glb": "../miniature-architecture-pack/exports/dougong-bracket-set.glb",
             "stl": "../miniature-architecture-pack/exports/dougong-bracket-set.stl",
             "step": "../miniature-architecture-pack/exports/dougong-bracket-set.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7346,7 +7984,9 @@
             "glb": "../miniature-architecture-pack/exports/cantilever-modern-villa.glb",
             "stl": "../miniature-architecture-pack/exports/cantilever-modern-villa.stl",
             "step": "../miniature-architecture-pack/exports/cantilever-modern-villa.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7380,7 +8020,9 @@
             "glb": "../miniature-architecture-pack/exports/spiral-staircase-module.glb",
             "stl": "../miniature-architecture-pack/exports/spiral-staircase-module.stl",
             "step": "../miniature-architecture-pack/exports/spiral-staircase-module.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7414,7 +8056,9 @@
             "glb": "../miniature-architecture-pack/exports/stone-arch-bridge.glb",
             "stl": "../miniature-architecture-pack/exports/stone-arch-bridge.stl",
             "step": "../miniature-architecture-pack/exports/stone-arch-bridge.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7448,7 +8092,9 @@
             "glb": "../miniature-architecture-pack/exports/japanese-stone-lantern.glb",
             "stl": "../miniature-architecture-pack/exports/japanese-stone-lantern.stl",
             "step": "../miniature-architecture-pack/exports/japanese-stone-lantern.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7482,7 +8128,9 @@
             "glb": "../miniature-architecture-pack/exports/glass-skyscraper-tower.glb",
             "stl": "../miniature-architecture-pack/exports/glass-skyscraper-tower.stl",
             "step": "../miniature-architecture-pack/exports/glass-skyscraper-tower.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7516,7 +8164,9 @@
             "glb": "../miniature-architecture-pack/exports/garden-moon-gate-wall.glb",
             "stl": "../miniature-architecture-pack/exports/garden-moon-gate-wall.stl",
             "step": "../miniature-architecture-pack/exports/garden-moon-gate-wall.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7550,7 +8200,9 @@
             "glb": "../miniature-architecture-pack/exports/classical-fluted-column.glb",
             "stl": "../miniature-architecture-pack/exports/classical-fluted-column.stl",
             "step": "../miniature-architecture-pack/exports/classical-fluted-column.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7584,7 +8236,9 @@
             "glb": "../miniature-architecture-pack/exports/corner-cafe-block.glb",
             "stl": "../miniature-architecture-pack/exports/corner-cafe-block.stl",
             "step": "../miniature-architecture-pack/exports/corner-cafe-block.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7637,7 +8291,9 @@
             "glb": "../outdoor-edc-gear-pack/models/tactical-d-carabiner.glb",
             "stl": "../outdoor-edc-gear-pack/models/tactical-d-carabiner.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/tactical-d-carabiner.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/tactical-d-carabiner.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7671,7 +8327,9 @@
             "glb": "../outdoor-edc-gear-pack/models/dual-chamber-whistle.glb",
             "stl": "../outdoor-edc-gear-pack/models/dual-chamber-whistle.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/dual-chamber-whistle.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/dual-chamber-whistle.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7705,7 +8363,9 @@
             "glb": "../outdoor-edc-gear-pack/models/waterproof-edc-capsule.glb",
             "stl": "../outdoor-edc-gear-pack/models/waterproof-edc-capsule.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/waterproof-edc-capsule.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/waterproof-edc-capsule.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7739,7 +8399,9 @@
             "glb": "../outdoor-edc-gear-pack/models/molle-webbing-clip.glb",
             "stl": "../outdoor-edc-gear-pack/models/molle-webbing-clip.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/molle-webbing-clip.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/molle-webbing-clip.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7773,7 +8435,9 @@
             "glb": "../outdoor-edc-gear-pack/models/camp-lantern-shade-hook.glb",
             "stl": "../outdoor-edc-gear-pack/models/camp-lantern-shade-hook.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/camp-lantern-shade-hook.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/camp-lantern-shade-hook.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7807,7 +8471,9 @@
             "glb": "../outdoor-edc-gear-pack/models/multitool-belt-sheath.glb",
             "stl": "../outdoor-edc-gear-pack/models/multitool-belt-sheath.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/multitool-belt-sheath.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/multitool-belt-sheath.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7841,7 +8507,9 @@
             "glb": "../outdoor-edc-gear-pack/models/spiral-tent-stake.glb",
             "stl": "../outdoor-edc-gear-pack/models/spiral-tent-stake.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/spiral-tent-stake.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/spiral-tent-stake.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7875,7 +8543,9 @@
             "glb": "../outdoor-edc-gear-pack/models/bottle-carabiner-collar.glb",
             "stl": "../outdoor-edc-gear-pack/models/bottle-carabiner-collar.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/bottle-carabiner-collar.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/bottle-carabiner-collar.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7909,7 +8579,9 @@
             "glb": "../outdoor-edc-gear-pack/models/backpack-strap-cam-mount.glb",
             "stl": "../outdoor-edc-gear-pack/models/backpack-strap-cam-mount.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/backpack-strap-cam-mount.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/backpack-strap-cam-mount.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7943,7 +8615,9 @@
             "glb": "../outdoor-edc-gear-pack/models/mini-camp-tripod-base.glb",
             "stl": "../outdoor-edc-gear-pack/models/mini-camp-tripod-base.stl",
             "step": null,
-            "3mf": "../outdoor-edc-gear-pack/models/mini-camp-tripod-base.3mf"
+            "3mf": "../outdoor-edc-gear-pack/models/mini-camp-tripod-base.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -7996,7 +8670,9 @@
             "glb": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.glb",
             "stl": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.stl",
             "step": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8030,7 +8706,9 @@
             "glb": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.glb",
             "stl": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.stl",
             "step": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8064,7 +8742,9 @@
             "glb": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.glb",
             "stl": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.stl",
             "step": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8098,7 +8778,9 @@
             "glb": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.glb",
             "stl": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.stl",
             "step": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8132,7 +8814,9 @@
             "glb": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.glb",
             "stl": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.stl",
             "step": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8166,7 +8850,9 @@
             "glb": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.glb",
             "stl": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.stl",
             "step": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8200,7 +8886,9 @@
             "glb": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.glb",
             "stl": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.stl",
             "step": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8234,7 +8922,9 @@
             "glb": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.glb",
             "stl": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.stl",
             "step": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8268,7 +8958,9 @@
             "glb": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.glb",
             "stl": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.stl",
             "step": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8302,7 +8994,9 @@
             "glb": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.glb",
             "stl": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.stl",
             "step": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8336,7 +9030,9 @@
             "glb": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.glb",
             "stl": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.stl",
             "step": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8370,7 +9066,9 @@
             "glb": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.glb",
             "stl": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.stl",
             "step": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8423,7 +9121,9 @@
             "glb": "../printable-desk-kit/models/01-legion-laptop-stand.glb",
             "stl": "../printable-desk-kit/models/01-legion-laptop-stand.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/01-legion-laptop-stand.3mf"
+            "3mf": "../printable-desk-kit/models/01-legion-laptop-stand.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8457,7 +9157,9 @@
             "glb": "../printable-desk-kit/models/02-desk-headphone-hook.glb",
             "stl": "../printable-desk-kit/models/02-desk-headphone-hook.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/02-desk-headphone-hook.3mf"
+            "3mf": "../printable-desk-kit/models/02-desk-headphone-hook.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8491,7 +9193,9 @@
             "glb": "../printable-desk-kit/models/03-mouse-gamepad-dock.glb",
             "stl": "../printable-desk-kit/models/03-mouse-gamepad-dock.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/03-mouse-gamepad-dock.3mf"
+            "3mf": "../printable-desk-kit/models/03-mouse-gamepad-dock.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8525,7 +9229,9 @@
             "glb": "../printable-desk-kit/models/04-sd-tf-card-case.glb",
             "stl": "../printable-desk-kit/models/04-sd-tf-card-case.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/04-sd-tf-card-case.3mf"
+            "3mf": "../printable-desk-kit/models/04-sd-tf-card-case.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8559,7 +9265,9 @@
             "glb": "../printable-desk-kit/models/05-cable-comb-5slot.glb",
             "stl": "../printable-desk-kit/models/05-cable-comb-5slot.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/05-cable-comb-5slot.3mf"
+            "3mf": "../printable-desk-kit/models/05-cable-comb-5slot.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8593,7 +9301,9 @@
             "glb": "../printable-desk-kit/models/06-modular-pen-tray.glb",
             "stl": "../printable-desk-kit/models/06-modular-pen-tray.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/06-modular-pen-tray.3mf"
+            "3mf": "../printable-desk-kit/models/06-modular-pen-tray.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8627,7 +9337,9 @@
             "glb": "../printable-desk-kit/models/07-phone-dual-stand.glb",
             "stl": "../printable-desk-kit/models/07-phone-dual-stand.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/07-phone-dual-stand.3mf"
+            "3mf": "../printable-desk-kit/models/07-phone-dual-stand.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8661,7 +9373,9 @@
             "glb": "../printable-desk-kit/models/08-keyboard-75-wrist-rest.glb",
             "stl": "../printable-desk-kit/models/08-keyboard-75-wrist-rest.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/08-keyboard-75-wrist-rest.3mf"
+            "3mf": "../printable-desk-kit/models/08-keyboard-75-wrist-rest.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8695,7 +9409,9 @@
             "glb": "../printable-desk-kit/models/09-mini-drawer-shell.glb",
             "stl": "../printable-desk-kit/models/09-mini-drawer-shell.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/09-mini-drawer-shell.3mf"
+            "3mf": "../printable-desk-kit/models/09-mini-drawer-shell.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8729,7 +9445,9 @@
             "glb": "../printable-desk-kit/models/10-anti-tip-coaster-ring.glb",
             "stl": "../printable-desk-kit/models/10-anti-tip-coaster-ring.stl",
             "step": null,
-            "3mf": "../printable-desk-kit/models/10-anti-tip-coaster-ring.3mf"
+            "3mf": "../printable-desk-kit/models/10-anti-tip-coaster-ring.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8782,7 +9500,9 @@
             "glb": "../product-packaging-pack/models/minimalist-perfume-bottle/minimalist-perfume-bottle.glb",
             "stl": "../product-packaging-pack/models/minimalist-perfume-bottle/minimalist-perfume-bottle.stl",
             "step": "../product-packaging-pack/models/minimalist-perfume-bottle/minimalist-perfume-bottle.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8816,7 +9536,9 @@
             "glb": "../product-packaging-pack/models/serum-pump-bottle/serum-pump-bottle.glb",
             "stl": "../product-packaging-pack/models/serum-pump-bottle/serum-pump-bottle.stl",
             "step": "../product-packaging-pack/models/serum-pump-bottle/serum-pump-bottle.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8850,7 +9572,9 @@
             "glb": "../product-packaging-pack/models/v60-coffee-dripper/v60-coffee-dripper.glb",
             "stl": "../product-packaging-pack/models/v60-coffee-dripper/v60-coffee-dripper.stl",
             "step": "../product-packaging-pack/models/v60-coffee-dripper/v60-coffee-dripper.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8884,7 +9608,9 @@
             "glb": "../product-packaging-pack/models/insulated-tumbler-cup/insulated-tumbler-cup.glb",
             "stl": "../product-packaging-pack/models/insulated-tumbler-cup/insulated-tumbler-cup.stl",
             "step": "../product-packaging-pack/models/insulated-tumbler-cup/insulated-tumbler-cup.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8918,7 +9644,9 @@
             "glb": "../product-packaging-pack/models/ceramic-teacup-saucer/ceramic-teacup-saucer.glb",
             "stl": "../product-packaging-pack/models/ceramic-teacup-saucer/ceramic-teacup-saucer.stl",
             "step": "../product-packaging-pack/models/ceramic-teacup-saucer/ceramic-teacup-saucer.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8952,7 +9680,9 @@
             "glb": "../product-packaging-pack/models/wireless-charger-stand/wireless-charger-stand.glb",
             "stl": "../product-packaging-pack/models/wireless-charger-stand/wireless-charger-stand.stl",
             "step": "../product-packaging-pack/models/wireless-charger-stand/wireless-charger-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -8986,7 +9716,9 @@
             "glb": "../product-packaging-pack/models/tws-earbud-case/tws-earbud-case.glb",
             "stl": "../product-packaging-pack/models/tws-earbud-case/tws-earbud-case.stl",
             "step": "../product-packaging-pack/models/tws-earbud-case/tws-earbud-case.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9020,7 +9752,9 @@
             "glb": "../product-packaging-pack/models/luxury-cream-jar/luxury-cream-jar.glb",
             "stl": "../product-packaging-pack/models/luxury-cream-jar/luxury-cream-jar.stl",
             "step": "../product-packaging-pack/models/luxury-cream-jar/luxury-cream-jar.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9054,7 +9788,9 @@
             "glb": "../product-packaging-pack/models/retro-film-camera-body/retro-film-camera-body.glb",
             "stl": "../product-packaging-pack/models/retro-film-camera-body/retro-film-camera-body.stl",
             "step": "../product-packaging-pack/models/retro-film-camera-body/retro-film-camera-body.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9088,7 +9824,9 @@
             "glb": "../product-packaging-pack/models/aroma-diffuser-base/aroma-diffuser-base.glb",
             "stl": "../product-packaging-pack/models/aroma-diffuser-base/aroma-diffuser-base.stl",
             "step": "../product-packaging-pack/models/aroma-diffuser-base/aroma-diffuser-base.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9141,7 +9879,9 @@
             "glb": "../robotics-drone-pack/exports/quad-drone-arm/quad-drone-arm.glb",
             "stl": "../robotics-drone-pack/exports/quad-drone-arm/quad-drone-arm.stl",
             "step": "../robotics-drone-pack/exports/quad-drone-arm/quad-drone-arm.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9175,7 +9915,9 @@
             "glb": "../robotics-drone-pack/exports/motor-mount-2207/motor-mount-2207.glb",
             "stl": "../robotics-drone-pack/exports/motor-mount-2207/motor-mount-2207.stl",
             "step": "../robotics-drone-pack/exports/motor-mount-2207/motor-mount-2207.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9209,7 +9951,9 @@
             "glb": "../robotics-drone-pack/exports/triblade-propeller-6in/triblade-propeller-6in.glb",
             "stl": "../robotics-drone-pack/exports/triblade-propeller-6in/triblade-propeller-6in.stl",
             "step": "../robotics-drone-pack/exports/triblade-propeller-6in/triblade-propeller-6in.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9243,7 +9987,9 @@
             "glb": "../robotics-drone-pack/exports/servo-u-bracket/servo-u-bracket.glb",
             "stl": "../robotics-drone-pack/exports/servo-u-bracket/servo-u-bracket.stl",
             "step": "../robotics-drone-pack/exports/servo-u-bracket/servo-u-bracket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9277,7 +10023,9 @@
             "glb": "../robotics-drone-pack/exports/harmonic-output-flange/harmonic-output-flange.glb",
             "stl": "../robotics-drone-pack/exports/harmonic-output-flange/harmonic-output-flange.stl",
             "step": "../robotics-drone-pack/exports/harmonic-output-flange/harmonic-output-flange.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9311,7 +10059,9 @@
             "glb": "../robotics-drone-pack/exports/mecanum-wheel-hub/mecanum-wheel-hub.glb",
             "stl": "../robotics-drone-pack/exports/mecanum-wheel-hub/mecanum-wheel-hub.stl",
             "step": "../robotics-drone-pack/exports/mecanum-wheel-hub/mecanum-wheel-hub.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9345,7 +10095,9 @@
             "glb": "../robotics-drone-pack/exports/gripper-finger-jaw/gripper-finger-jaw.glb",
             "stl": "../robotics-drone-pack/exports/gripper-finger-jaw/gripper-finger-jaw.stl",
             "step": "../robotics-drone-pack/exports/gripper-finger-jaw/gripper-finger-jaw.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9379,7 +10131,9 @@
             "glb": "../robotics-drone-pack/exports/lidar-roof-mount/lidar-roof-mount.glb",
             "stl": "../robotics-drone-pack/exports/lidar-roof-mount/lidar-roof-mount.stl",
             "step": "../robotics-drone-pack/exports/lidar-roof-mount/lidar-roof-mount.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9413,7 +10167,9 @@
             "glb": "../robotics-drone-pack/exports/universal-joint-yoke/universal-joint-yoke.glb",
             "stl": "../robotics-drone-pack/exports/universal-joint-yoke/universal-joint-yoke.stl",
             "step": "../robotics-drone-pack/exports/universal-joint-yoke/universal-joint-yoke.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9447,7 +10203,9 @@
             "glb": "../robotics-drone-pack/exports/robot-track-sprocket/robot-track-sprocket.glb",
             "stl": "../robotics-drone-pack/exports/robot-track-sprocket/robot-track-sprocket.stl",
             "step": "../robotics-drone-pack/exports/robot-track-sprocket/robot-track-sprocket.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9500,7 +10258,9 @@
             "glb": "../scifi-station-pack/exports/orbital-ring-habitat.glb",
             "stl": "../scifi-station-pack/exports/orbital-ring-habitat.stl",
             "step": "../scifi-station-pack/exports/orbital-ring-habitat.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9534,7 +10294,9 @@
             "glb": "../scifi-station-pack/exports/hex-docking-airlock.glb",
             "stl": "../scifi-station-pack/exports/hex-docking-airlock.stl",
             "step": "../scifi-station-pack/exports/hex-docking-airlock.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9568,7 +10330,9 @@
             "glb": "../scifi-station-pack/exports/lunar-dome-outpost.glb",
             "stl": "../scifi-station-pack/exports/lunar-dome-outpost.stl",
             "step": "../scifi-station-pack/exports/lunar-dome-outpost.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9602,7 +10366,9 @@
             "glb": "../scifi-station-pack/exports/ion-thruster-cluster.glb",
             "stl": "../scifi-station-pack/exports/ion-thruster-cluster.stl",
             "step": "../scifi-station-pack/exports/ion-thruster-cluster.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9636,7 +10402,9 @@
             "glb": "../scifi-station-pack/exports/deep-space-dish-array.glb",
             "stl": "../scifi-station-pack/exports/deep-space-dish-array.stl",
             "step": "../scifi-station-pack/exports/deep-space-dish-array.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9670,7 +10438,9 @@
             "glb": "../scifi-station-pack/exports/cargo-shuttle-hull.glb",
             "stl": "../scifi-station-pack/exports/cargo-shuttle-hull.stl",
             "step": "../scifi-station-pack/exports/cargo-shuttle-hull.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9704,7 +10474,9 @@
             "glb": "../scifi-station-pack/exports/hydroponic-bay-module.glb",
             "stl": "../scifi-station-pack/exports/hydroponic-bay-module.stl",
             "step": "../scifi-station-pack/exports/hydroponic-bay-module.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9738,7 +10510,9 @@
             "glb": "../scifi-station-pack/exports/mech-armor-chestplate.glb",
             "stl": "../scifi-station-pack/exports/mech-armor-chestplate.stl",
             "step": "../scifi-station-pack/exports/mech-armor-chestplate.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9772,7 +10546,9 @@
             "glb": "../scifi-station-pack/exports/cryo-pod-chamber.glb",
             "stl": "../scifi-station-pack/exports/cryo-pod-chamber.stl",
             "step": "../scifi-station-pack/exports/cryo-pod-chamber.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9806,7 +10582,9 @@
             "glb": "../scifi-station-pack/exports/space-elevator-climber.glb",
             "stl": "../scifi-station-pack/exports/space-elevator-climber.stl",
             "step": "../scifi-station-pack/exports/space-elevator-climber.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9859,7 +10637,9 @@
             "glb": "../study-daily-pack/models/bookend-l/bookend-l.glb",
             "stl": "../study-daily-pack/models/bookend-l/bookend-l.stl",
             "step": "../study-daily-pack/models/bookend-l/bookend-l.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9893,7 +10673,9 @@
             "glb": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.glb",
             "stl": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.stl",
             "step": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9927,7 +10709,9 @@
             "glb": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.glb",
             "stl": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.stl",
             "step": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9961,7 +10745,9 @@
             "glb": "../study-daily-pack/models/bookmark-clip/bookmark-clip.glb",
             "stl": "../study-daily-pack/models/bookmark-clip/bookmark-clip.stl",
             "step": "../study-daily-pack/models/bookmark-clip/bookmark-clip.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -9995,7 +10781,9 @@
             "glb": "../study-daily-pack/models/transit-card-holder/transit-card-holder.glb",
             "stl": "../study-daily-pack/models/transit-card-holder/transit-card-holder.stl",
             "step": "../study-daily-pack/models/transit-card-holder/transit-card-holder.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10029,7 +10817,9 @@
             "glb": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.glb",
             "stl": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.stl",
             "step": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10063,7 +10853,9 @@
             "glb": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.glb",
             "stl": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.stl",
             "step": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10097,7 +10889,9 @@
             "glb": "../study-daily-pack/models/flashcard-box/flashcard-box.glb",
             "stl": "../study-daily-pack/models/flashcard-box/flashcard-box.stl",
             "step": "../study-daily-pack/models/flashcard-box/flashcard-box.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10131,7 +10925,9 @@
             "glb": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.glb",
             "stl": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.stl",
             "step": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10165,7 +10961,9 @@
             "glb": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.glb",
             "stl": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.stl",
             "step": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10199,7 +10997,9 @@
             "glb": "../study-daily-pack/models/ruler-stand/ruler-stand.glb",
             "stl": "../study-daily-pack/models/ruler-stand/ruler-stand.stl",
             "step": "../study-daily-pack/models/ruler-stand/ruler-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10233,7 +11033,9 @@
             "glb": "../study-daily-pack/models/tape-stand/tape-stand.glb",
             "stl": "../study-daily-pack/models/tape-stand/tape-stand.stl",
             "step": "../study-daily-pack/models/tape-stand/tape-stand.step",
-            "3mf": null
+            "3mf": null,
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10286,7 +11088,9 @@
             "glb": "../tool-workshop-kit/models/gridfinity-2x2-bin.glb",
             "stl": "../tool-workshop-kit/models/gridfinity-2x2-bin.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/gridfinity-2x2-bin.3mf"
+            "3mf": "../tool-workshop-kit/models/gridfinity-2x2-bin.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10320,7 +11124,9 @@
             "glb": "../tool-workshop-kit/models/hex-key-step-rack.glb",
             "stl": "../tool-workshop-kit/models/hex-key-step-rack.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/hex-key-step-rack.3mf"
+            "3mf": "../tool-workshop-kit/models/hex-key-step-rack.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10354,7 +11160,9 @@
             "glb": "../tool-workshop-kit/models/screwdriver-bit-caddy.glb",
             "stl": "../tool-workshop-kit/models/screwdriver-bit-caddy.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/screwdriver-bit-caddy.3mf"
+            "3mf": "../tool-workshop-kit/models/screwdriver-bit-caddy.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10388,7 +11196,9 @@
             "glb": "../tool-workshop-kit/models/caliper-wall-mount.glb",
             "stl": "../tool-workshop-kit/models/caliper-wall-mount.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/caliper-wall-mount.3mf"
+            "3mf": "../tool-workshop-kit/models/caliper-wall-mount.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10422,7 +11232,9 @@
             "glb": "../tool-workshop-kit/models/solder-spool-stand.glb",
             "stl": "../tool-workshop-kit/models/solder-spool-stand.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/solder-spool-stand.3mf"
+            "3mf": "../tool-workshop-kit/models/solder-spool-stand.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10456,7 +11268,9 @@
             "glb": "../tool-workshop-kit/models/multimeter-tilt-stand.glb",
             "stl": "../tool-workshop-kit/models/multimeter-tilt-stand.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/multimeter-tilt-stand.3mf"
+            "3mf": "../tool-workshop-kit/models/multimeter-tilt-stand.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10490,7 +11304,9 @@
             "glb": "../tool-workshop-kit/models/precision-pliers-rack.glb",
             "stl": "../tool-workshop-kit/models/precision-pliers-rack.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/precision-pliers-rack.3mf"
+            "3mf": "../tool-workshop-kit/models/precision-pliers-rack.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10524,7 +11340,9 @@
             "glb": "../tool-workshop-kit/models/aa-aaa-battery-dispenser.glb",
             "stl": "../tool-workshop-kit/models/aa-aaa-battery-dispenser.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/aa-aaa-battery-dispenser.3mf"
+            "3mf": "../tool-workshop-kit/models/aa-aaa-battery-dispenser.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10558,7 +11376,9 @@
             "glb": "../tool-workshop-kit/models/mini-bench-vise-jaw.glb",
             "stl": "../tool-workshop-kit/models/mini-bench-vise-jaw.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/mini-bench-vise-jaw.3mf"
+            "3mf": "../tool-workshop-kit/models/mini-bench-vise-jaw.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {
@@ -10592,7 +11412,9 @@
             "glb": "../tool-workshop-kit/models/usb-test-cable-comb.glb",
             "stl": "../tool-workshop-kit/models/usb-test-cable-comb.stl",
             "step": null,
-            "3mf": "../tool-workshop-kit/models/usb-test-cable-comb.3mf"
+            "3mf": "../tool-workshop-kit/models/usb-test-cable-comb.3mf",
+            "fbx": null,
+            "obj": null
           },
           "formatCount": 3,
           "bytes": {

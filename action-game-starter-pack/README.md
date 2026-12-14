@@ -1,6 +1,6 @@
 # action-game-starter-pack — 动作游戏入门 3D 资产包
 
-给动作游戏准备的 17 个低面数模型：模块化场景件 9 个、武器 3 个、道具 4 个、带骨骼的人形角色 1 个。全部是本机用 Blender（bpy）程序化生成的原创模型，没有下载外部模型或贴图，也没有使用 forma。
+给动作游戏准备的 21 个低面数模型：模块化场景件 10 个（含木箱碎块）、武器 3 个、道具 4 个、带骨骼的人形角色 1 个、带骨骼和动画的敌人 3 个。全部是本机用 Blender（bpy）程序化生成的原创模型，没有下载外部模型或贴图，也没有使用 forma。
 
 - **单位**：1 单位 = 1 米。模块化场景件按 2 m 网格设计（墙宽 2 m、墙高 3 m）。
 - **朝向**：GLB 和 OBJ 为 Y 向上；FBX 为 Y 向上、-Z 向前（Unity 默认）。角色面朝 glTF 的 +Z。
@@ -9,7 +9,7 @@
 - **面数**：道具、场景件、武器最多 272 面，角色 412 面，远低于要求的 2000 / 5000 面。
 - 这是**游戏资产**，不是打印件，所以没做水密和壁厚检查（manifest 里标为「游戏资产，不适用」）。
 
-![总览图](previews/contact_sheet_17.png)
+![总览图](previews/contact_sheet_21.png)
 
 ## 模型清单
 
@@ -33,9 +33,13 @@
 | 14 | **宝箱**<br><sub>Treasure Chest · treasure-chest</sub> | 道具 | 0.82 × 0.71 × 0.54 | 204 | Lid, Lock | 原点在底面中心；Lid 原点在铰链 |
 | 15 | **钥匙**<br><sub>Key · key</sub> | 道具 | 0.07 × 0.01 × 0.17 | 156 |  | 原点在钥匙圈中心 |
 | 16 | **金币**<br><sub>Coin · coin</sub> | 道具 | 0.12 × 0.12 × 0.02 | 132 |  | 原点在底部 |
-| 17 | **主角（带骨骼）**<br><sub>Hero Character (rigged) · hero-character</sub> | 角色 | 1.65 × 1.78 × 0.29 | 412 | HeroRig、Hero + 23 根骨骼 | 原点在两脚之间的地面 |
+| 17 | **主角（带骨骼）**<br><sub>Hero Character (rigged) · hero-character</sub> | 角色 | 1.79 × 1.78 × 0.29 | 460 | HeroRig、Hero + 27 根骨骼 | 原点在两脚之间的地面 |
+| 18 | **史莱姆（近战小怪）**<br><sub>Slime Enemy · slime-enemy</sub> | 敌人 | 0.86 × 0.72 × 0.86 | 304 | 骨架 + 2 根骨骼 | 原点在底部中心；面朝 glTF +Z |
+| 19 | **哥布林（人形小怪）**<br><sub>Goblin Enemy · goblin-enemy</sub> | 敌人 | 1.28 × 1.42 × 0.26 | 344 | 骨架 + 23 根骨骼 | 原点在两脚之间的地面；面朝 glTF +Z |
+| 20 | **Boss 巨魔**<br><sub>Boss Troll · boss-troll</sub> | 敌人 | 3.76 × 3.15 × 0.76 | 384 | 骨架 + 23 根骨骼 | 原点在两脚之间的地面；面朝 glTF +Z |
+| 21 | **木箱碎块**<br><sub>Breakable Crate (broken) · breakable-crate-broken</sub> | 模块化场景 | 1.16 × 0.88 × 1.17 | 120 | 10 个碎片节点 Shard_* | 每块碎片的原点在各自中心 |
 
-合计 2198 个三角面。
+合计 3398 个三角面。
 
 ## 节点说明
 
@@ -47,11 +51,32 @@
 
 - 身高约 1.78 m，T 姿势，23 根骨骼，命名与 Mixamo 一致（没有 `mixamorig:` 前缀）：
   `Hips, Spine, Spine1, Spine2, Neck, Head, HeadTop_End, LeftShoulder, LeftArm, LeftForeArm, LeftHand, RightShoulder, RightArm, RightForeArm, RightHand, LeftUpLeg, LeftLeg, LeftFoot, LeftToeBase, RightUpLeg, RightLeg, RightFoot, RightToeBase`。
-- 蒙皮：先用 Blender 自动权重，自动权重漏掉的 48 个顶点再按到骨骼的距离补上。导出后检查：所有顶点权重之和为 1，每个顶点最多受 4 根骨骼影响。
+- 骨骼总数 27 根 = 原来的 23 根 + 4 根手指骨骼。
+- 蒙皮：先用 Blender 自动权重，自动权重漏掉的顶点再按到骨骼的距离补上。导出后检查：所有顶点权重之和为 1，每个顶点最多受 4 根骨骼影响。
 - 自带动画：
   - `Idle`：待机呼吸，2.0 秒，首尾相同，可循环。
   - `Wave`：右手举起挥手 3 次再放下，2.4 秒。
-- 角色没有手指骨骼（Mixamo 的手指可以之后再加，不影响身体动作）。
+- 手指：每只手有 2 节简易手指骨骼（LeftHandIndex1、LeftHandIndex2、RightHandIndex1、RightHandIndex2），是把四指合成一根的简化手指，可以做握紧、张开。原有 23 根骨骼的名称和层级没变，Idle、Wave 两段动画也不变（动画里手指保持默认姿势）。Mixamo 上传时会按自己的规则重新绑骨，这些手指骨骼不影响上传。
+
+## 敌人
+
+三个敌人都绑定了骨骼、带有动画，GLB 和 FBX 里都包含骨骼和全部动画片段（OBJ 不保存骨骼和动画）。
+
+| 敌人 | 骨骼 | 动画（时长） | 说明 |
+|---|---|---|---|
+| 史莱姆 slime-enemy | 2 根：SlimeRoot、SlimeTop（自定义命名，非人形） | Idle 2.03 s（循环）、Move 1.37 s（循环，两跳）、Attack 0.83 s（后缩再前扑）、Hit 0.53 s、Death 1.23 s（瘫成一滩） | 近战小怪，靠挤压拉伸表现动作 |
+| 哥布林 goblin-enemy | 23 根，Mixamo 命名，T 姿势 | Idle 2.03 s（循环）、Move 0.83 s（循环，小跑）、Attack 1.03 s（举骨棒砸下）、Hit 0.53 s、Death 1.33 s（向后倒地） | 人形小怪，右手骨棒绑在 RightHand 上 |
+| Boss 巨魔 boss-troll | 23 根，Mixamo 命名，T 姿势 | Idle 3.03 s（循环）、Attack 1.53 s（举石锤重砸）、Hit 0.63 s、Death 2.03 s（向前扑倒） | 高约 3.1 m（含角），右手石锤绑在 RightHand 上 |
+
+- 时长按 30 fps 计算，含首帧，所以比整秒多约 0.03 s。
+- 引擎里用动画状态机按状态播放：平时 Idle，移动 Move，攻击 Attack，受伤 Hit，死亡 Death。Death 播完停在最后一帧。
+- 哥布林和 Boss 的骨骼名与 Mixamo 相同，可以换成 Mixamo 的动作，做法见下文。
+
+## 木箱碎块 breakable-crate-broken
+
+- 根节点 breakable-crate-broken 下有 10 个碎片节点：Shard_SideFront、Shard_SideBack、Shard_SideLeft、Shard_SideRight、Shard_Top、Shard_Bottom、Shard_Post_LF、Shard_Post_LB、Shard_Post_RF、Shard_Post_RB。
+- 每个碎片的原点都在它自己的包围盒中心，碎片之间已经向外分开一点，方便看出是碎开的。
+- 用法：木箱被打碎时，把完整木箱换成这个碎块，再给每个碎片加刚体和碰撞体（Unity 的 Rigidbody + MeshCollider/BoxCollider，Godot 的 RigidBody3D + CollisionShape3D），给一个向外的冲量即可。OBJ 不保存节点层级，做物理碎裂请用 GLB 或 FBX。
 
 ## 导入 Unity
 
@@ -123,20 +148,23 @@ action-game-starter-pack/
 ├── README.md
 ├── manifest.json          # 每个模型的尺寸、面数、节点、用途、验收结果
 ├── models/<名称>/         # .glb .fbx .obj .mtl .png
-├── previews/contact_sheet_17.png
-├── reports/verify.json    # pygltflib + trimesh 读回结果
-├── reports/fbx-reimport.json
-├── src/                   # 建模脚本（common.py、build_static.py、build_character.py）
-└── tools/                 # 渲染、验收、生成 manifest 和总览图的脚本
+└── previews/contact_sheet_21.png
 ```
 
-重新生成：
+另外还有 src/（建模脚本）、tools/（渲染、验收、生成 manifest 和总览图的脚本）和 reports/（读回验收结果）三个目录，只在制作环境里使用，不会发布到线上。
+
+重新生成（需要用装了 bpy 的 Python，本包用的是 bpy 5.3；读回验收还需要 trimesh 和 pygltflib）：
 
 ```bash
-PY=/workspace/action-game-venv/bin/python
+PY=python3   # 换成装了 bpy 的 Python
 $PY src/build_static.py -- $PWD
 $PY src/build_character.py -- $PWD
+$PY src/build_enemies.py -- $PWD
 $PY tools/render_previews.py -- $PWD
 $PY tools/verify_pack.py
 $PY tools/build_manifest_and_sheet.py
 ```
+
+## hub 下载格式
+
+资产库总览页（hub）的 catalog 为本包每个模型登记了 GLB、FBX、OBJ 三种格式，点「下载 .OBJ」时会同时下载配套的 .mtl 材质文件。
