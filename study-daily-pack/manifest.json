@@ -1,0 +1,813 @@
+{
+ "name": "study-daily-pack",
+ "title_zh": "书桌学习与日常随身收纳 3D 打印包",
+ "unit": "mm",
+ "up_axis": "Z",
+ "generated": "2026-12-14 09:04 KST",
+ "generator": "forma 0.4.6 (仅离线导出; 本包不含 forma 源码/WASM/.forma 源文件)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "导出的 STL/GLB/STEP/PNG 为原创设计; forma 为 GPL-3.0, 仅作为离线建模工具使用, 其源码, WASM 与 .forma 源文件均未随本包分发.",
+ "overview": "previews/contact_sheet_12.png",
+ "parts": [
+  {
+   "id": "bookend-l",
+   "name_zh": "L 形书立",
+   "name_en": "L-shaped Bookend",
+   "category": "书桌学习",
+   "highlights": "底板 + 立板各 5 mm, 45° 三角加强筋; 建议成对打印, 一正一反 (镜像)",
+   "dimensions_mm": {
+    "x": 100.0,
+    "y": 64.0,
+    "z": 125.0
+   },
+   "volume_mm3": 135200.0,
+   "surface_area_mm2": 31337.9,
+   "triangles": 32,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "按导出朝向直立打印 (底板朝下); 加强筋斜面 45°, 无需支撑; 0.2 mm 层高; 3 圈壁, 20% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 6400.0,
+    "filament_est_g_pla_100pct": 167.6
+   },
+   "files": {
+    "glb": "models/bookend-l/bookend-l.glb",
+    "step": "models/bookend-l/bookend-l.step",
+    "stl": "models/bookend-l/bookend-l.stl",
+    "png": "models/bookend-l/bookend-l.png"
+   },
+   "file_bytes": {
+    "glb": 2272,
+    "step": 12544,
+    "stl": 1684,
+    "png": 43674
+   },
+   "pass": true
+  },
+  {
+   "id": "sticky-note-holder",
+   "name_zh": "便签纸座 (76x76 便签)",
+   "name_en": "Sticky Note Holder",
+   "category": "书桌学习",
+   "highlights": "内腔 77.2x77.2, 壁 3.4, 底 3; 前壁 40 宽指取缺口",
+   "dimensions_mm": {
+    "x": 84.0,
+    "y": 84.0,
+    "z": 22.0
+   },
+   "volume_mm3": 39814.3,
+   "surface_area_mm2": 26084.6,
+   "triangles": 156,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 开口朝上; 0.2 mm 层高; 2~3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 7022.2,
+    "filament_est_g_pla_100pct": 49.4
+   },
+   "files": {
+    "glb": "models/sticky-note-holder/sticky-note-holder.glb",
+    "step": "models/sticky-note-holder/sticky-note-holder.step",
+    "stl": "models/sticky-note-holder/sticky-note-holder.stl",
+    "png": "models/sticky-note-holder/sticky-note-holder.png"
+   },
+   "file_bytes": {
+    "glb": 5768,
+    "step": 28775,
+    "stl": 7884,
+    "png": 54483
+   },
+   "pass": true
+  },
+  {
+   "id": "reading-stand-tablet-book",
+   "name_zh": "平板/书本阅读架",
+   "name_en": "Tablet & Book Reading Stand",
+   "category": "书桌学习",
+   "highlights": "65° 靠背 (厚 6) + 前挡唇 16 高 + 底座 8 厚, 宽 170; 靠背根部与底座连接处厚实",
+   "dimensions_mm": {
+    "x": 153.31,
+    "y": 170.0,
+    "z": 114.94
+   },
+   "volume_mm3": 435591.7,
+   "surface_area_mm2": 102899.1,
+   "triangles": 40,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "按导出朝向直立打印 (底座朝下); 靠背与竖直方向成 25°, 无需支撑; 0.2 mm 层高; 3 圈壁, 20% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 25500.0,
+    "filament_est_g_pla_100pct": 540.1
+   },
+   "files": {
+    "glb": "models/reading-stand-tablet-book/reading-stand-tablet-book.glb",
+    "step": "models/reading-stand-tablet-book/reading-stand-tablet-book.step",
+    "stl": "models/reading-stand-tablet-book/reading-stand-tablet-book.stl",
+    "png": "models/reading-stand-tablet-book/reading-stand-tablet-book.png"
+   },
+   "file_bytes": {
+    "glb": 2616,
+    "step": 14994,
+    "stl": 2084,
+    "png": 52255
+   },
+   "pass": true
+  },
+  {
+   "id": "bookmark-clip",
+   "name_zh": "书签夹",
+   "name_en": "Bookmark Clip",
+   "category": "随身学习",
+   "highlights": "6 mm 主板 + 2.4 mm 回折弹片, 夹缝 2.0; 夹在书页或封面边缘",
+   "dimensions_mm": {
+    "x": 130.0,
+    "y": 18.0,
+    "z": 22.0
+   },
+   "volume_mm3": 37637.6,
+   "surface_area_mm2": 12978.4,
+   "triangles": 44,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.6,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印 (夹缝竖直, 沿 22 mm 高度堆叠), 无需支撑; 建议 PETG (弹片需韧性); 3 圈壁",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 1710.8,
+    "filament_est_g_pla_100pct": 46.7
+   },
+   "files": {
+    "glb": "models/bookmark-clip/bookmark-clip.glb",
+    "step": "models/bookmark-clip/bookmark-clip.step",
+    "stl": "models/bookmark-clip/bookmark-clip.stl",
+    "png": "models/bookmark-clip/bookmark-clip.png"
+   },
+   "file_bytes": {
+    "glb": 2752,
+    "step": 16210,
+    "stl": 2284,
+    "png": 42835
+   },
+   "pass": true
+  },
+  {
+   "id": "transit-card-holder",
+   "name_zh": "公交卡/交通卡立式卡座",
+   "name_en": "Transit Card Holder",
+   "category": "日常随身",
+   "highlights": "插槽 87x2.6, 深 9 (标准卡 85.6x54 插入后露出约 45, 方便抽取); 前后壁 2.2, 两端壁 3.5, 底 5",
+   "dimensions_mm": {
+    "x": 94.0,
+    "y": 36.0,
+    "z": 14.0
+   },
+   "volume_mm3": 45011.7,
+   "surface_area_mm2": 11850.9,
+   "triangles": 92,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.5,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 插槽朝上; 0.2 mm 层高; 3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 3360.5,
+    "filament_est_g_pla_100pct": 55.8
+   },
+   "files": {
+    "glb": "models/transit-card-holder/transit-card-holder.glb",
+    "step": "models/transit-card-holder/transit-card-holder.step",
+    "stl": "models/transit-card-holder/transit-card-holder.stl",
+    "png": "models/transit-card-holder/transit-card-holder.png"
+   },
+   "file_bytes": {
+    "glb": 3848,
+    "step": 18139,
+    "stl": 4684,
+    "png": 44945
+   },
+   "pass": true
+  },
+  {
+   "id": "usb-drive-caddy",
+   "name_zh": "U 盘收纳盒 (盒体 + 盖)",
+   "name_en": "USB Drive Caddy with Lid",
+   "category": "日常随身",
+   "highlights": "两件并排导出: 盒体 110x62x22, 8 个 U 盘插槽 20x8x12, 壁 2.6, 底 3; 盖 117x69x8, 内侧 1.5 深定位凹槽 111x63 (比盒体单边大 0.5)",
+   "dimensions_mm": {
+    "x": 117.0,
+    "y": 143.0,
+    "z": 22.0
+   },
+   "volume_mm3": 187259.2,
+   "surface_area_mm2": 45677.7,
+   "triangles": 344,
+   "components": 2,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 1.774,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "盒体与盖同时平放打印; 盖子凹槽朝上打印, 使用时翻过来扣在盒体上; 0.2 mm 层高; 3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 14825.4,
+    "filament_est_g_pla_100pct": 232.2
+   },
+   "files": {
+    "glb": "models/usb-drive-caddy/usb-drive-caddy.glb",
+    "step": "models/usb-drive-caddy/usb-drive-caddy.step",
+    "stl": "models/usb-drive-caddy/usb-drive-caddy.stl",
+    "png": "models/usb-drive-caddy/usb-drive-caddy.png"
+   },
+   "file_bytes": {
+    "glb": 12924,
+    "step": 72932,
+    "stl": 17284,
+    "png": 69025
+   },
+   "components_detail": [
+    {
+     "extents_mm": [
+      117.0,
+      69.0,
+      8.0
+     ],
+     "watertight": true
+    },
+    {
+     "extents_mm": [
+      110.0,
+      62.0,
+      22.0
+     ],
+     "watertight": true
+    }
+   ],
+   "note": "两件 (盒体 + 盖) 并排在同一文件中, 尺寸为两者并排的总占地; 每件各自水密",
+   "pass": true
+  },
+  {
+   "id": "glasses-rest-tray",
+   "name_zh": "眼镜托盘",
+   "name_en": "Glasses Rest Tray",
+   "category": "日常随身",
+   "highlights": "前端小物槽 + 中部鼻梁弧形凹座 + 后部镜腿搁台; 最低处厚 5",
+   "dimensions_mm": {
+    "x": 150.0,
+    "y": 70.0,
+    "z": 38.0
+   },
+   "volume_mm3": 239575.0,
+   "surface_area_mm2": 33426.6,
+   "triangles": 52,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.003,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "按导出朝向平放打印; 0.2 mm 层高; 3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 10500.0,
+    "filament_est_g_pla_100pct": 297.1
+   },
+   "files": {
+    "glb": "models/glasses-rest-tray/glasses-rest-tray.glb",
+    "step": "models/glasses-rest-tray/glasses-rest-tray.step",
+    "stl": "models/glasses-rest-tray/glasses-rest-tray.stl",
+    "png": "models/glasses-rest-tray/glasses-rest-tray.png"
+   },
+   "file_bytes": {
+    "glb": 2872,
+    "step": 18637,
+    "stl": 2684,
+    "png": 94390
+   },
+   "pass": true
+  },
+  {
+   "id": "flashcard-box",
+   "name_zh": "单词卡收纳盒 (双格)",
+   "name_en": "Flashcard Box (2 compartments)",
+   "category": "书桌学习",
+   "highlights": "内腔 95x67 (适配 90x54 单词卡), 壁 2.5, 底 3; 中间 2.4 隔板分\"待复习/已掌握\"; 前后壁与隔板顶部 Ø20 指取缺口",
+   "dimensions_mm": {
+    "x": 100.0,
+    "y": 72.0,
+    "z": 52.0
+   },
+   "volume_mm3": 67624.9,
+   "surface_area_mm2": 52408.3,
+   "triangles": 368,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.392,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 开口朝上; 0.2 mm 层高; 2~3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 7166.2,
+    "filament_est_g_pla_100pct": 83.9
+   },
+   "files": {
+    "glb": "models/flashcard-box/flashcard-box.glb",
+    "step": "models/flashcard-box/flashcard-box.step",
+    "stl": "models/flashcard-box/flashcard-box.stl",
+    "png": "models/flashcard-box/flashcard-box.png"
+   },
+   "file_bytes": {
+    "glb": 12584,
+    "step": 41035,
+    "stl": 18484,
+    "png": 66538
+   },
+   "pass": true
+  },
+  {
+   "id": "pen-rest-groove",
+   "name_zh": "单笔笔搁",
+   "name_en": "Single Pen Rest",
+   "category": "书桌学习",
+   "highlights": "顶部 R7 圆弧槽横放一支笔, 槽底最低处离底约 6; 与已有的笔筒不同, 用于写字间隙临时放笔",
+   "dimensions_mm": {
+    "x": 120.0,
+    "y": 30.0,
+    "z": 14.0
+   },
+   "volume_mm3": 43560.3,
+   "surface_area_mm2": 12025.0,
+   "triangles": 184,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放; 圆弧槽朝上, 无需支撑; 0.2 mm 层高; 3 圈壁",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 3584.0,
+    "filament_est_g_pla_100pct": 54.0
+   },
+   "files": {
+    "glb": "models/pen-rest-groove/pen-rest-groove.glb",
+    "step": "models/pen-rest-groove/pen-rest-groove.step",
+    "stl": "models/pen-rest-groove/pen-rest-groove.stl",
+    "png": "models/pen-rest-groove/pen-rest-groove.png"
+   },
+   "file_bytes": {
+    "glb": 6488,
+    "step": 16050,
+    "stl": 9284,
+    "png": 123901
+   },
+   "pass": true
+  },
+  {
+   "id": "eraser-shavings-tray",
+   "name_zh": "橡皮屑托盘 (带刷槽)",
+   "name_en": "Eraser Shavings Tray",
+   "category": "书桌学习",
+   "highlights": "前格放橡皮并收集橡皮屑 (内深约 15), 后槽 122x14 放橡皮屑刷; 壁 2.6, 底 3",
+   "dimensions_mm": {
+    "x": 130.0,
+    "y": 80.0,
+    "z": 20.0
+   },
+   "volume_mm3": 91760.1,
+   "surface_area_mm2": 37917.9,
+   "triangles": 156,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.6,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 开口朝上; 0.2 mm 层高; 2~3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 10339.9,
+    "filament_est_g_pla_100pct": 113.8
+   },
+   "files": {
+    "glb": "models/eraser-shavings-tray/eraser-shavings-tray.glb",
+    "step": "models/eraser-shavings-tray/eraser-shavings-tray.step",
+    "stl": "models/eraser-shavings-tray/eraser-shavings-tray.stl",
+    "png": "models/eraser-shavings-tray/eraser-shavings-tray.png"
+   },
+   "file_bytes": {
+    "glb": 5740,
+    "step": 29308,
+    "stl": 7884,
+    "png": 58643
+   },
+   "pass": true
+  },
+  {
+   "id": "ruler-stand",
+   "name_zh": "尺子/三角板插槽座",
+   "name_en": "Ruler & Set Square Stand",
+   "category": "书桌学习",
+   "highlights": "3 条插槽 150x3 / 150x3.5 / 150x5, 立放直尺, 三角板, 量角器; 底 4, 槽间壁 >= 4",
+   "dimensions_mm": {
+    "x": 170.0,
+    "y": 44.0,
+    "z": 20.0
+   },
+   "volume_mm3": 121530.7,
+   "surface_area_mm2": 38065.4,
+   "triangles": 124,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 插槽朝上; 0.2 mm 层高; 3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 7456.5,
+    "filament_est_g_pla_100pct": 150.7
+   },
+   "files": {
+    "glb": "models/ruler-stand/ruler-stand.glb",
+    "step": "models/ruler-stand/ruler-stand.step",
+    "stl": "models/ruler-stand/ruler-stand.stl",
+    "png": "models/ruler-stand/ruler-stand.png"
+   },
+   "file_bytes": {
+    "glb": 5168,
+    "step": 27214,
+    "stl": 6284,
+    "png": 69448
+   },
+   "pass": true
+  },
+  {
+   "id": "tape-stand",
+   "name_zh": "小卷胶带座 (带锯齿切台)",
+   "name_en": "Tape Stand with Serrated Cutter",
+   "category": "书桌学习",
+   "highlights": "76x100 底盘 (厚 5) + Ø22 中心立轴 (适配内芯 Ø26 小胶带卷) + 前侧锯齿切台",
+   "dimensions_mm": {
+    "x": 76.0,
+    "y": 100.0,
+    "z": 29.0
+   },
+   "volume_mm3": 50592.7,
+   "surface_area_mm2": 20164.8,
+   "triangles": 626,
+   "components": 1,
+   "genus": 0,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary": 0,
+     "nonmanifold": 0,
+     "winding": true,
+     "degen": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true,
+    "step_valid": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples_per_run": 40000,
+    "runs": 3,
+    "method": "trimesh 表面随机采样 40000 点 x 3 次, 沿内法线射线求对面平行壁 (法线夹角 >165°) 距离, 取最小值"
+   },
+   "print": {
+    "orientation_and_settings": "平放, 立轴朝上; 锯齿朝上无悬垂; 0.2 mm 层高; 3 圈壁, 15% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 7564.2,
+    "filament_est_g_pla_100pct": 62.7
+   },
+   "files": {
+    "glb": "models/tape-stand/tape-stand.glb",
+    "step": "models/tape-stand/tape-stand.step",
+    "stl": "models/tape-stand/tape-stand.stl",
+    "png": "models/tape-stand/tape-stand.png"
+   },
+   "file_bytes": {
+    "glb": 20396,
+    "step": 53316,
+    "stl": 31384,
+    "png": 48497
+   },
+   "pass": true
+  }
+ ]
+}

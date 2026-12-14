@@ -1,14 +1,14 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-13T23:33:10.984Z",
+  "generatedAt": "2026-12-14T00:05:34.934Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 19,
-  "modelCount": 198,
+  "packCount": 21,
+  "modelCount": 222,
   "formatTotals": {
-    "glb": 198,
-    "stl": 174,
-    "step": 144,
+    "glb": 222,
+    "stl": 198,
+    "step": 168,
     "3mf": 30
   },
   "packs": [
@@ -1127,6 +1127,433 @@
             "glb": 62864,
             "stl": 97984,
             "step": 153153
+          }
+        }
+      ]
+    },
+    {
+      "id": "bathroom-laundry-pack",
+      "name": "卫浴与洗衣收纳 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 12606,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "bathroom-laundry-pack/toothbrush-holder-4",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "toothbrush-holder-4",
+          "name": "双格牙刷架（带排水孔）",
+          "nameEn": "Toothbrush Holder (2 compartments)",
+          "description": "壁厚 2.4、底厚 3；内隔板把牙膏与牙刷分区；底部 6 个 Ø6 排水孔",
+          "category": "卫浴收纳",
+          "material": "pp_white",
+          "dimensions": {
+            "x": 96,
+            "y": 60,
+            "z": 90,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 776,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.glb",
+            "stl": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.stl",
+            "step": "../bathroom-laundry-pack/models/toothbrush-holder-4/toothbrush-holder-4.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 23744,
+            "stl": 38884,
+            "step": 37720
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/soap-drain-dish",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "soap-drain-dish",
+          "name": "肥皂沥水盒（沥水筋 + 排水槽）",
+          "nameEn": "Soap Drain Dish",
+          "description": "底厚 3、壁厚 2.5；5 条沥水筋托起肥皂，4 条排水槽把水排走",
+          "category": "卫浴收纳",
+          "material": "soap_blue",
+          "dimensions": {
+            "x": 124,
+            "y": 82,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 316,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.glb",
+            "stl": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.stl",
+            "step": "../bathroom-laundry-pack/models/soap-drain-dish/soap-drain-dish.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 11696,
+            "stl": 15884,
+            "step": 67496
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/razor-wall-holder",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "razor-wall-holder",
+          "name": "剃须刀壁挂架（3 槽位）",
+          "nameEn": "Razor Wall Holder",
+          "description": "6 mm 背板 + 2 个 Ø4.2 螺丝孔；前托板 3 个宽 10 的开口槽，刀柄穿过、刀头搁在托板上",
+          "category": "墙面挂件",
+          "material": "steel_grey",
+          "dimensions": {
+            "x": 38,
+            "y": 80,
+            "z": 50,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 644,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.glb",
+            "stl": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.stl",
+            "step": "../bathroom-laundry-pack/models/razor-wall-holder/razor-wall-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 21048,
+            "stl": 32284,
+            "step": 38829
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/corner-shower-shelf",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "corner-shower-shelf",
+          "name": "浴室角落三角置物架",
+          "nameEn": "Corner Shower Shelf",
+          "description": "直角边贴墙，斜边 22 mm 高挡边；底板厚 3，4 个 Ø10 排水孔；两直角边各 2 个 Ø4.5 螺丝孔",
+          "category": "墙面挂件",
+          "material": "pp_white",
+          "dimensions": {
+            "x": 200,
+            "y": 200,
+            "z": 25,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 804,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.glb",
+            "stl": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.stl",
+            "step": "../bathroom-laundry-pack/models/corner-shower-shelf/corner-shower-shelf.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 25652,
+            "stl": 40284,
+            "step": 33441
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/toilet-brush-holder",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "toilet-brush-holder",
+          "name": "马桶刷收纳筒",
+          "nameEn": "Toilet Brush Holder",
+          "description": "Ø116x154；壁厚 4~5、底厚 5；底部 4 个 Ø8 排水孔，顶部外扩口沿",
+          "category": "卫浴收纳",
+          "material": "pp_white",
+          "dimensions": {
+            "x": 116,
+            "y": 116,
+            "z": 154,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2828,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.glb",
+            "stl": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.stl",
+            "step": "../bathroom-laundry-pack/models/toilet-brush-holder/toilet-brush-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 79192,
+            "stl": 141484,
+            "step": 15380
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/hanging-basket-hooks",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "hanging-basket-hooks",
+          "name": "挂式收纳篮（双挂钩 + 沥水缝）",
+          "nameEn": "Hanging Storage Basket",
+          "description": "壁厚 2.4、底厚 3；前壁 7 条竖向沥水缝；背面 2 个 V 形挂钩（斜边 45°，适配淋浴杆/横杆）+ 2 个 Ø4.5 螺丝孔",
+          "category": "挂式收纳",
+          "material": "pp_mint",
+          "dimensions": {
+            "x": 160,
+            "y": 124,
+            "z": 130,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 760,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.glb",
+            "stl": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.stl",
+            "step": "../bathroom-laundry-pack/models/hanging-basket-hooks/hanging-basket-hooks.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 24680,
+            "stl": 38084,
+            "step": 105616
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/clothespin-storage-box",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "clothespin-storage-box",
+          "name": "晾衣夹收纳盒（双提手口）",
+          "nameEn": "Clothespin Storage Box",
+          "description": "壁厚 2.5、底厚 3；前后壁顶部提手开口；底部 4 个 Ø6 排水孔",
+          "category": "洗衣收纳",
+          "material": "wood_tan",
+          "dimensions": {
+            "x": 150,
+            "y": 100,
+            "z": 110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 630,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.glb",
+            "stl": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.stl",
+            "step": "../bathroom-laundry-pack/models/clothespin-storage-box/clothespin-storage-box.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 19704,
+            "stl": 31584,
+            "step": 44954
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/hanger-hook-multi",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "hanger-hook-multi",
+          "name": "衣架挂钩（壁挂，可挂 3~4 个衣架）",
+          "nameEn": "Wall Hanger Hook",
+          "description": "6 mm 背板 + 2 个 Ø4.2 螺丝孔；托臂前端上翘 10 mm 防滑落",
+          "category": "洗衣收纳",
+          "material": "pla_black",
+          "dimensions": {
+            "x": 40,
+            "y": 80,
+            "z": 60,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 560,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.glb",
+            "stl": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.stl",
+            "step": "../bathroom-laundry-pack/models/hanger-hook-multi/hanger-hook-multi.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 17952,
+            "stl": 28084,
+            "step": 19962
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/laundry-bag-clip",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "laundry-bag-clip",
+          "name": "洗衣袋夹 / 晾衣夹（弹簧夹）",
+          "nameEn": "Laundry Bag Clip",
+          "description": "U 形弹片，夹口 12 mm、弹片厚 4 mm，靠 PETG 弹性夹住袋口或衣物",
+          "category": "洗衣收纳",
+          "material": "petg_teal",
+          "dimensions": {
+            "x": 72,
+            "y": 20,
+            "z": 28,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 28,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.glb",
+            "stl": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.stl",
+            "step": "../bathroom-laundry-pack/models/laundry-bag-clip/laundry-bag-clip.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2080,
+            "stl": 1484,
+            "step": 11309
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/hair-dryer-holder",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "hair-dryer-holder",
+          "name": "吹风机壁挂架（环形托）",
+          "nameEn": "Hair Dryer Holder",
+          "description": "背板 6 mm + 2 个 Ø4.5 螺丝孔；前伸环形托外 Ø86 内 Ø66（壁 10）套住吹风机身",
+          "category": "墙面挂件",
+          "material": "pp_white",
+          "dimensions": {
+            "x": 90,
+            "y": 92,
+            "z": 60,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1392,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.glb",
+            "stl": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.stl",
+            "step": "../bathroom-laundry-pack/models/hair-dryer-holder/hair-dryer-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 42812,
+            "stl": 69684,
+            "step": 28986
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/toilet-paper-holder",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "toilet-paper-holder",
+          "name": "卷纸架（壁挂横杆式，两件套）",
+          "nameEn": "Toilet Paper Holder (2 parts)",
+          "description": "支架：背板 6 mm + 两侧臂 Ø23 横杆孔；可拆横杆 Ø22x132，穿过卷纸（内径 ≥38）插入两侧臂孔",
+          "category": "卫浴收纳",
+          "material": "pp_white",
+          "dimensions": {
+            "x": 140,
+            "y": 121,
+            "z": 132,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1132,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.glb",
+            "stl": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.stl",
+            "step": "../bathroom-laundry-pack/models/toilet-paper-holder/toilet-paper-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 34940,
+            "stl": 56684,
+            "step": 30458
+          }
+        },
+        {
+          "id": "bathroom-laundry-pack/bath-toy-drain-basket",
+          "packId": "bathroom-laundry-pack",
+          "packName": "卫浴与洗衣收纳 3D 打印库",
+          "slug": "bath-toy-drain-basket",
+          "name": "洗澡玩具沥水篮（排水孔 + 沥水缝）",
+          "nameEn": "Bath Toy Drain Basket",
+          "description": "壁厚 2.5、底厚 3；底部 24 个 Ø8 排水孔 + 前壁 7 条竖向沥水缝；两侧提手开口",
+          "category": "卫浴收纳",
+          "material": "toy_yellow",
+          "dimensions": {
+            "x": 170,
+            "y": 110,
+            "z": 90,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2736,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.png",
+          "formats": {
+            "glb": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.glb",
+            "stl": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.stl",
+            "step": "../bathroom-laundry-pack/models/bath-toy-drain-basket/bath-toy-drain-basket.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 81640,
+            "stl": 136884,
+            "step": 103252
           }
         }
       ]
@@ -6690,6 +7117,433 @@
             "glb": 508604,
             "stl": 1211484,
             "step": 2848990
+          }
+        }
+      ]
+    },
+    {
+      "id": "study-daily-pack",
+      "name": "书桌学习与日常随身收纳 3D 打印包",
+      "nameEn": null,
+      "version": null,
+      "generated": "2026-12-14 09:04 KST",
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 2218,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "study-daily-pack/bookend-l",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "bookend-l",
+          "name": "L 形书立",
+          "nameEn": "L-shaped Bookend",
+          "description": "底板 + 立板各 5 mm, 45° 三角加强筋; 建议成对打印, 一正一反 (镜像)",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 100,
+            "y": 64,
+            "z": 125,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 32,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/bookend-l/bookend-l.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/bookend-l/bookend-l.glb",
+            "stl": "../study-daily-pack/models/bookend-l/bookend-l.stl",
+            "step": "../study-daily-pack/models/bookend-l/bookend-l.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2272,
+            "stl": 1684,
+            "step": 12544
+          }
+        },
+        {
+          "id": "study-daily-pack/sticky-note-holder",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "sticky-note-holder",
+          "name": "便签纸座 (76x76 便签)",
+          "nameEn": "Sticky Note Holder",
+          "description": "内腔 77.2x77.2, 壁 3.4, 底 3; 前壁 40 宽指取缺口",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 84,
+            "y": 84,
+            "z": 22,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 156,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.glb",
+            "stl": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.stl",
+            "step": "../study-daily-pack/models/sticky-note-holder/sticky-note-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 5768,
+            "stl": 7884,
+            "step": 28775
+          }
+        },
+        {
+          "id": "study-daily-pack/reading-stand-tablet-book",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "reading-stand-tablet-book",
+          "name": "平板/书本阅读架",
+          "nameEn": "Tablet & Book Reading Stand",
+          "description": "65° 靠背 (厚 6) + 前挡唇 16 高 + 底座 8 厚, 宽 170; 靠背根部与底座连接处厚实",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 153.31,
+            "y": 170,
+            "z": 114.94,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 40,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.glb",
+            "stl": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.stl",
+            "step": "../study-daily-pack/models/reading-stand-tablet-book/reading-stand-tablet-book.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2616,
+            "stl": 2084,
+            "step": 14994
+          }
+        },
+        {
+          "id": "study-daily-pack/bookmark-clip",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "bookmark-clip",
+          "name": "书签夹",
+          "nameEn": "Bookmark Clip",
+          "description": "6 mm 主板 + 2.4 mm 回折弹片, 夹缝 2.0; 夹在书页或封面边缘",
+          "category": "随身学习",
+          "material": null,
+          "dimensions": {
+            "x": 130,
+            "y": 18,
+            "z": 22,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 44,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/bookmark-clip/bookmark-clip.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/bookmark-clip/bookmark-clip.glb",
+            "stl": "../study-daily-pack/models/bookmark-clip/bookmark-clip.stl",
+            "step": "../study-daily-pack/models/bookmark-clip/bookmark-clip.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2752,
+            "stl": 2284,
+            "step": 16210
+          }
+        },
+        {
+          "id": "study-daily-pack/transit-card-holder",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "transit-card-holder",
+          "name": "公交卡/交通卡立式卡座",
+          "nameEn": "Transit Card Holder",
+          "description": "插槽 87x2.6, 深 9 (标准卡 85.6x54 插入后露出约 45, 方便抽取); 前后壁 2.2, 两端壁 3.5, 底 5",
+          "category": "日常随身",
+          "material": null,
+          "dimensions": {
+            "x": 94,
+            "y": 36,
+            "z": 14,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 92,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/transit-card-holder/transit-card-holder.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/transit-card-holder/transit-card-holder.glb",
+            "stl": "../study-daily-pack/models/transit-card-holder/transit-card-holder.stl",
+            "step": "../study-daily-pack/models/transit-card-holder/transit-card-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 3848,
+            "stl": 4684,
+            "step": 18139
+          }
+        },
+        {
+          "id": "study-daily-pack/usb-drive-caddy",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "usb-drive-caddy",
+          "name": "U 盘收纳盒 (盒体 + 盖)",
+          "nameEn": "USB Drive Caddy with Lid",
+          "description": "两件并排导出: 盒体 110x62x22, 8 个 U 盘插槽 20x8x12, 壁 2.6, 底 3; 盖 117x69x8, 内侧 1.5 深定位凹槽 111x63 (比盒体单边大 0.5)",
+          "category": "日常随身",
+          "material": null,
+          "dimensions": {
+            "x": 117,
+            "y": 143,
+            "z": 22,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 344,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.glb",
+            "stl": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.stl",
+            "step": "../study-daily-pack/models/usb-drive-caddy/usb-drive-caddy.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 12924,
+            "stl": 17284,
+            "step": 72932
+          }
+        },
+        {
+          "id": "study-daily-pack/glasses-rest-tray",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "glasses-rest-tray",
+          "name": "眼镜托盘",
+          "nameEn": "Glasses Rest Tray",
+          "description": "前端小物槽 + 中部鼻梁弧形凹座 + 后部镜腿搁台; 最低处厚 5",
+          "category": "日常随身",
+          "material": null,
+          "dimensions": {
+            "x": 150,
+            "y": 70,
+            "z": 38,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 52,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.glb",
+            "stl": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.stl",
+            "step": "../study-daily-pack/models/glasses-rest-tray/glasses-rest-tray.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 2872,
+            "stl": 2684,
+            "step": 18637
+          }
+        },
+        {
+          "id": "study-daily-pack/flashcard-box",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "flashcard-box",
+          "name": "单词卡收纳盒 (双格)",
+          "nameEn": "Flashcard Box (2 compartments)",
+          "description": "内腔 95x67 (适配 90x54 单词卡), 壁 2.5, 底 3; 中间 2.4 隔板分\"待复习/已掌握\"; 前后壁与隔板顶部 Ø20 指取缺口",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 100,
+            "y": 72,
+            "z": 52,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 368,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/flashcard-box/flashcard-box.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/flashcard-box/flashcard-box.glb",
+            "stl": "../study-daily-pack/models/flashcard-box/flashcard-box.stl",
+            "step": "../study-daily-pack/models/flashcard-box/flashcard-box.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 12584,
+            "stl": 18484,
+            "step": 41035
+          }
+        },
+        {
+          "id": "study-daily-pack/pen-rest-groove",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "pen-rest-groove",
+          "name": "单笔笔搁",
+          "nameEn": "Single Pen Rest",
+          "description": "顶部 R7 圆弧槽横放一支笔, 槽底最低处离底约 6; 与已有的笔筒不同, 用于写字间隙临时放笔",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 120,
+            "y": 30,
+            "z": 14,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 184,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.glb",
+            "stl": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.stl",
+            "step": "../study-daily-pack/models/pen-rest-groove/pen-rest-groove.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 6488,
+            "stl": 9284,
+            "step": 16050
+          }
+        },
+        {
+          "id": "study-daily-pack/eraser-shavings-tray",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "eraser-shavings-tray",
+          "name": "橡皮屑托盘 (带刷槽)",
+          "nameEn": "Eraser Shavings Tray",
+          "description": "前格放橡皮并收集橡皮屑 (内深约 15), 后槽 122x14 放橡皮屑刷; 壁 2.6, 底 3",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 130,
+            "y": 80,
+            "z": 20,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 156,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.glb",
+            "stl": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.stl",
+            "step": "../study-daily-pack/models/eraser-shavings-tray/eraser-shavings-tray.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 5740,
+            "stl": 7884,
+            "step": 29308
+          }
+        },
+        {
+          "id": "study-daily-pack/ruler-stand",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "ruler-stand",
+          "name": "尺子/三角板插槽座",
+          "nameEn": "Ruler & Set Square Stand",
+          "description": "3 条插槽 150x3 / 150x3.5 / 150x5, 立放直尺, 三角板, 量角器; 底 4, 槽间壁 >= 4",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 170,
+            "y": 44,
+            "z": 20,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 124,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/ruler-stand/ruler-stand.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/ruler-stand/ruler-stand.glb",
+            "stl": "../study-daily-pack/models/ruler-stand/ruler-stand.stl",
+            "step": "../study-daily-pack/models/ruler-stand/ruler-stand.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 5168,
+            "stl": 6284,
+            "step": 27214
+          }
+        },
+        {
+          "id": "study-daily-pack/tape-stand",
+          "packId": "study-daily-pack",
+          "packName": "书桌学习与日常随身收纳 3D 打印包",
+          "slug": "tape-stand",
+          "name": "小卷胶带座 (带锯齿切台)",
+          "nameEn": "Tape Stand with Serrated Cutter",
+          "description": "76x100 底盘 (厚 5) + Ø22 中心立轴 (适配内芯 Ø26 小胶带卷) + 前侧锯齿切台",
+          "category": "书桌学习",
+          "material": null,
+          "dimensions": {
+            "x": 76,
+            "y": 100,
+            "z": 29,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 626,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../study-daily-pack/models/tape-stand/tape-stand.png",
+          "formats": {
+            "glb": "../study-daily-pack/models/tape-stand/tape-stand.glb",
+            "stl": "../study-daily-pack/models/tape-stand/tape-stand.stl",
+            "step": "../study-daily-pack/models/tape-stand/tape-stand.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 20396,
+            "stl": 31384,
+            "step": 53316
           }
         }
       ]

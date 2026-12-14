@@ -1,0 +1,894 @@
+{
+ "name": "bathroom-laundry-pack",
+ "title_zh": "卫浴与洗衣收纳 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "toothbrush-holder-4",
+   "name_zh": "双格牙刷架（带排水孔）",
+   "name_en": "Toothbrush Holder (2 compartments)",
+   "category": "卫浴收纳",
+   "default_material": "pp_white",
+   "highlights": "壁厚 2.4、底厚 3；内隔板把牙膏与牙刷分区；底部 6 个 Ø6 排水孔",
+   "dimensions_mm": {
+    "x": 96.0,
+    "y": 60.0,
+    "z": 90.0
+   },
+   "volume_mm3": 88598.4,
+   "surface_area_mm2": 72022.4,
+   "triangles": 776,
+   "vertices": 378,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.35,
+    "design_min_wall_mm": 1.6,
+    "samples": 39192,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；0.2 mm 层高；3 圈壁、15% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 5532.2,
+    "filament_est_g_petg_100pct": 112.5
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/toothbrush-holder-4/toothbrush-holder-4.glb",
+    "step": "models/toothbrush-holder-4/toothbrush-holder-4.step",
+    "stl": "models/toothbrush-holder-4/toothbrush-holder-4.stl",
+    "png": "models/toothbrush-holder-4/toothbrush-holder-4.png"
+   },
+   "file_bytes": {
+    "glb": 23744,
+    "step": 37720,
+    "stl": 38884,
+    "png": 51194
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/toothbrush-holder-4.forma",
+   "pass": true
+  },
+  {
+   "id": "soap-drain-dish",
+   "name_zh": "肥皂沥水盒（沥水筋 + 排水槽）",
+   "name_en": "Soap Drain Dish",
+   "category": "卫浴收纳",
+   "default_material": "soap_blue",
+   "highlights": "底厚 3、壁厚 2.5；5 条沥水筋托起肥皂，4 条排水槽把水排走",
+   "dimensions_mm": {
+    "x": 124.0,
+    "y": 82.0,
+    "z": 24.0
+   },
+   "volume_mm3": 52465.2,
+   "surface_area_mm2": 39945.8,
+   "triangles": 316,
+   "vertices": 152,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.45,
+    "design_min_wall_mm": 1.6,
+    "samples": 39641,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 8474.1,
+    "filament_est_g_petg_100pct": 66.6
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/soap-drain-dish/soap-drain-dish.glb",
+    "step": "models/soap-drain-dish/soap-drain-dish.step",
+    "stl": "models/soap-drain-dish/soap-drain-dish.stl",
+    "png": "models/soap-drain-dish/soap-drain-dish.png"
+   },
+   "file_bytes": {
+    "glb": 11696,
+    "step": 67496,
+    "stl": 15884,
+    "png": 88192
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/soap-drain-dish.forma",
+   "pass": true
+  },
+  {
+   "id": "razor-wall-holder",
+   "name_zh": "剃须刀壁挂架（3 槽位）",
+   "name_en": "Razor Wall Holder",
+   "category": "墙面挂件",
+   "default_material": "steel_grey",
+   "highlights": "6 mm 背板 + 2 个 Ø4.2 螺丝孔；前托板 3 个宽 10 的开口槽，刀柄穿过、刀头搁在托板上",
+   "dimensions_mm": {
+    "x": 38.0,
+    "y": 80.0,
+    "z": 50.0
+   },
+   "volume_mm3": 33847.0,
+   "surface_area_mm2": 14494.1,
+   "triangles": 644,
+   "vertices": 314,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39002,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：侧影轮廓贴热床，沿厚度方向堆叠；4 圈壁、40% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 293.3,
+    "bed_contact_area_mm2": 732.0,
+    "filament_est_g_petg_100pct": 43.0
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/razor-wall-holder/razor-wall-holder.glb",
+    "step": "models/razor-wall-holder/razor-wall-holder.step",
+    "stl": "models/razor-wall-holder/razor-wall-holder.stl",
+    "png": "models/razor-wall-holder/razor-wall-holder.png"
+   },
+   "file_bytes": {
+    "glb": 21048,
+    "step": 38829,
+    "stl": 32284,
+    "png": 58615
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/razor-wall-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "corner-shower-shelf",
+   "name_zh": "浴室角落三角置物架",
+   "name_en": "Corner Shower Shelf",
+   "category": "墙面挂件",
+   "default_material": "pp_white",
+   "highlights": "直角边贴墙，斜边 22 mm 高挡边；底板厚 3，4 个 Ø10 排水孔；两直角边各 2 个 Ø4.5 螺丝孔",
+   "dimensions_mm": {
+    "x": 200.0,
+    "y": 200.0,
+    "z": 25.0
+   },
+   "volume_mm3": 95226.0,
+   "surface_area_mm2": 54388.5,
+   "triangles": 804,
+   "vertices": 396,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 37643,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底板朝下平放；0.2 mm 层高；3 圈壁、20% 填充；建议加 Brim",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 46.2,
+    "bed_contact_area_mm2": 19559.8,
+    "filament_est_g_petg_100pct": 120.9
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/corner-shower-shelf/corner-shower-shelf.glb",
+    "step": "models/corner-shower-shelf/corner-shower-shelf.step",
+    "stl": "models/corner-shower-shelf/corner-shower-shelf.stl",
+    "png": "models/corner-shower-shelf/corner-shower-shelf.png"
+   },
+   "file_bytes": {
+    "glb": 25652,
+    "step": 33441,
+    "stl": 40284,
+    "png": 42528
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/corner-shower-shelf.forma",
+   "pass": true
+  },
+  {
+   "id": "toilet-brush-holder",
+   "name_zh": "马桶刷收纳筒",
+   "name_en": "Toilet Brush Holder",
+   "category": "卫浴收纳",
+   "default_material": "pp_white",
+   "highlights": "Ø116x154；壁厚 4~5、底厚 5；底部 4 个 Ø8 排水孔，顶部外扩口沿",
+   "dimensions_mm": {
+    "x": 116.0,
+    "y": 116.0,
+    "z": 154.0
+   },
+   "volume_mm3": 296421.4,
+   "surface_area_mm2": 121170.8,
+   "triangles": 2828,
+   "vertices": 1408,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 37305,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立；0.2~0.28 mm 层高；3 圈壁",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 10364.3,
+    "filament_est_g_petg_100pct": 376.5
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/toilet-brush-holder/toilet-brush-holder.glb",
+    "step": "models/toilet-brush-holder/toilet-brush-holder.step",
+    "stl": "models/toilet-brush-holder/toilet-brush-holder.stl",
+    "png": "models/toilet-brush-holder/toilet-brush-holder.png"
+   },
+   "file_bytes": {
+    "glb": 79192,
+    "step": 15380,
+    "stl": 141484,
+    "png": 112543
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/toilet-brush-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "hanging-basket-hooks",
+   "name_zh": "挂式收纳篮（双挂钩 + 沥水缝）",
+   "name_en": "Hanging Storage Basket",
+   "category": "挂式收纳",
+   "default_material": "pp_mint",
+   "highlights": "壁厚 2.4、底厚 3；前壁 7 条竖向沥水缝；背面 2 个 V 形挂钩（斜边 45°，适配淋浴杆/横杆）+ 2 个 Ø4.5 螺丝孔",
+   "dimensions_mm": {
+    "x": 160.0,
+    "y": 124.0,
+    "z": 130.0
+   },
+   "volume_mm3": 214942.5,
+   "surface_area_mm2": 143862.3,
+   "triangles": 760,
+   "vertices": 364,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.35,
+    "design_min_wall_mm": 1.6,
+    "samples": 38912,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下直立；挂钩斜边 45° 自支撑；3 圈壁、25% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 375.2,
+    "bed_contact_area_mm2": 15964.1,
+    "filament_est_g_petg_100pct": 273.0
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/hanging-basket-hooks/hanging-basket-hooks.glb",
+    "step": "models/hanging-basket-hooks/hanging-basket-hooks.step",
+    "stl": "models/hanging-basket-hooks/hanging-basket-hooks.stl",
+    "png": "models/hanging-basket-hooks/hanging-basket-hooks.png"
+   },
+   "file_bytes": {
+    "glb": 24680,
+    "step": 105616,
+    "stl": 38084,
+    "png": 69422
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/hanging-basket-hooks.forma",
+   "pass": true
+  },
+  {
+   "id": "clothespin-storage-box",
+   "name_zh": "晾衣夹收纳盒（双提手口）",
+   "name_en": "Clothespin Storage Box",
+   "category": "洗衣收纳",
+   "default_material": "wood_tan",
+   "highlights": "壁厚 2.5、底厚 3；前后壁顶部提手开口；底部 4 个 Ø6 排水孔",
+   "dimensions_mm": {
+    "x": 150.0,
+    "y": 100.0,
+    "z": 110.0
+   },
+   "volume_mm3": 166912.0,
+   "surface_area_mm2": 129721.3,
+   "triangles": 630,
+   "vertices": 309,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.45,
+    "design_min_wall_mm": 1.6,
+    "samples": 39460,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放，开口朝上；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 14794.3,
+    "filament_est_g_petg_100pct": 212.0
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/clothespin-storage-box/clothespin-storage-box.glb",
+    "step": "models/clothespin-storage-box/clothespin-storage-box.step",
+    "stl": "models/clothespin-storage-box/clothespin-storage-box.stl",
+    "png": "models/clothespin-storage-box/clothespin-storage-box.png"
+   },
+   "file_bytes": {
+    "glb": 19704,
+    "step": 44954,
+    "stl": 31584,
+    "png": 52819
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/clothespin-storage-box.forma",
+   "pass": true
+  },
+  {
+   "id": "hanger-hook-multi",
+   "name_zh": "衣架挂钩（壁挂，可挂 3~4 个衣架）",
+   "name_en": "Wall Hanger Hook",
+   "category": "洗衣收纳",
+   "default_material": "pla_black",
+   "highlights": "6 mm 背板 + 2 个 Ø4.2 螺丝孔；托臂前端上翘 10 mm 防滑落",
+   "dimensions_mm": {
+    "x": 40.0,
+    "y": 80.0,
+    "z": 60.0
+   },
+   "volume_mm3": 44227.0,
+   "surface_area_mm2": 17270.1,
+   "triangles": 560,
+   "vertices": 278,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39175,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：侧影轮廓贴热床；4 圈壁、40% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 59.3,
+    "bed_contact_area_mm2": 744.0,
+    "filament_est_g_petg_100pct": 56.2
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/hanger-hook-multi/hanger-hook-multi.glb",
+    "step": "models/hanger-hook-multi/hanger-hook-multi.step",
+    "stl": "models/hanger-hook-multi/hanger-hook-multi.stl",
+    "png": "models/hanger-hook-multi/hanger-hook-multi.png"
+   },
+   "file_bytes": {
+    "glb": 17952,
+    "step": 19962,
+    "stl": 28084,
+    "png": 46878
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/hanger-hook-multi.forma",
+   "pass": true
+  },
+  {
+   "id": "laundry-bag-clip",
+   "name_zh": "洗衣袋夹 / 晾衣夹（弹簧夹）",
+   "name_en": "Laundry Bag Clip",
+   "category": "洗衣收纳",
+   "default_material": "petg_teal",
+   "highlights": "U 形弹片，夹口 12 mm、弹片厚 4 mm，靠 PETG 弹性夹住袋口或衣物",
+   "dimensions_mm": {
+    "x": 72.0,
+    "y": 20.0,
+    "z": 28.0
+   },
+   "volume_mm3": 18144.0,
+   "surface_area_mm2": 10144.0,
+   "triangles": 28,
+   "vertices": 16,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印（U 形轮廓贴热床），层线顺着弹片方向；4 圈壁、100% 填充更耐弯",
+    "recommended_material": "PETG（必须，PLA 易断）",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 648.0,
+    "filament_est_g_petg_100pct": 23.0
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/laundry-bag-clip/laundry-bag-clip.glb",
+    "step": "models/laundry-bag-clip/laundry-bag-clip.step",
+    "stl": "models/laundry-bag-clip/laundry-bag-clip.stl",
+    "png": "models/laundry-bag-clip/laundry-bag-clip.png"
+   },
+   "file_bytes": {
+    "glb": 2080,
+    "step": 11309,
+    "stl": 1484,
+    "png": 45991
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/laundry-bag-clip.forma",
+   "pass": true
+  },
+  {
+   "id": "hair-dryer-holder",
+   "name_zh": "吹风机壁挂架（环形托）",
+   "name_en": "Hair Dryer Holder",
+   "category": "墙面挂件",
+   "default_material": "pp_white",
+   "highlights": "背板 6 mm + 2 个 Ø4.5 螺丝孔；前伸环形托外 Ø86 内 Ø66（壁 10）套住吹风机身",
+   "dimensions_mm": {
+    "x": 90.0,
+    "y": 92.0,
+    "z": 60.0
+   },
+   "volume_mm3": 67366.5,
+   "surface_area_mm2": 23474.5,
+   "triangles": 1392,
+   "vertices": 692,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 6,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 38033,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印，背板与圆环底面贴热床；圆环与背板连接处为竖直面；4 圈壁、30% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 42.3,
+    "bed_contact_area_mm2": 3064.2,
+    "filament_est_g_petg_100pct": 85.6
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/hair-dryer-holder/hair-dryer-holder.glb",
+    "step": "models/hair-dryer-holder/hair-dryer-holder.step",
+    "stl": "models/hair-dryer-holder/hair-dryer-holder.stl",
+    "png": "models/hair-dryer-holder/hair-dryer-holder.png"
+   },
+   "file_bytes": {
+    "glb": 42812,
+    "step": 28986,
+    "stl": 69684,
+    "png": 48570
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/hair-dryer-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "toilet-paper-holder",
+   "name_zh": "卷纸架（壁挂横杆式，两件套）",
+   "name_en": "Toilet Paper Holder (2 parts)",
+   "category": "卫浴收纳",
+   "default_material": "pp_white",
+   "highlights": "支架：背板 6 mm + 两侧臂 Ø23 横杆孔；可拆横杆 Ø22x132，穿过卷纸（内径 ≥38）插入两侧臂孔",
+   "dimensions_mm": {
+    "x": 140.0,
+    "y": 121.0,
+    "z": 132.0
+   },
+   "volume_mm3": 182686.4,
+   "surface_area_mm2": 54419.7,
+   "triangles": 1132,
+   "vertices": 562,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 38467,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "支架：背板平放打印，侧臂孔顶靠桥接；横杆：直立打印；4 圈壁、30% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 288.9,
+    "bed_contact_area_mm2": 10143.9,
+    "filament_est_g_petg_100pct": 232.0
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/toilet-paper-holder/toilet-paper-holder.glb",
+    "step": "models/toilet-paper-holder/toilet-paper-holder.step",
+    "stl": "models/toilet-paper-holder/toilet-paper-holder.stl",
+    "png": "models/toilet-paper-holder/toilet-paper-holder.png"
+   },
+   "file_bytes": {
+    "glb": 34940,
+    "step": 30458,
+    "stl": 56684,
+    "png": 62245
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/toilet-paper-holder.forma",
+   "pass": true,
+   "dimensions_note": "导出文件为两件并排摆放的打印布局，外形 140 × 121 × 132 mm；装配后支架本体 140 × 70 × 90 mm，横杆 Ø22 × 132 mm",
+   "assembled_dimensions_mm": {
+    "x": 140,
+    "y": 70,
+    "z": 90
+   }
+  },
+  {
+   "id": "bath-toy-drain-basket",
+   "name_zh": "洗澡玩具沥水篮（排水孔 + 沥水缝）",
+   "name_en": "Bath Toy Drain Basket",
+   "category": "卫浴收纳",
+   "default_material": "toy_yellow",
+   "highlights": "壁厚 2.5、底厚 3；底部 24 个 Ø8 排水孔 + 前壁 7 条竖向沥水缝；两侧提手开口",
+   "dimensions_mm": {
+    "x": 170.0,
+    "y": 110.0,
+    "z": 90.0
+   },
+   "volume_mm3": 161943.2,
+   "surface_area_mm2": 128033.5,
+   "triangles": 2736,
+   "vertices": 1308,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.45,
+    "design_min_wall_mm": 1.6,
+    "samples": 38943,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放，开口朝上；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 140.0,
+    "bed_contact_area_mm2": 17413.5,
+    "filament_est_g_petg_100pct": 205.7
+   },
+   "water_resistance": "建议 PETG（吸水率低、耐潮、耐清洁剂）；打印后可刷防水涂层/环氧树脂封闭层纹缝隙",
+   "files": {
+    "glb": "models/bath-toy-drain-basket/bath-toy-drain-basket.glb",
+    "step": "models/bath-toy-drain-basket/bath-toy-drain-basket.step",
+    "stl": "models/bath-toy-drain-basket/bath-toy-drain-basket.stl",
+    "png": "models/bath-toy-drain-basket/bath-toy-drain-basket.png"
+   },
+   "file_bytes": {
+    "glb": 81640,
+    "step": 103252,
+    "stl": 136884,
+    "png": 64116
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/bath-toy-drain-basket.forma",
+   "pass": true
+  }
+ ]
+}
