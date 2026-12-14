@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>釜山·海港 · 3D 场景</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="title" class="panel">
+    <h1>釜山<span>·</span>海港</h1>
+    <p>从山坡上的甘川文化村往下看：彩色小屋、台阶路、港口和远处的广安大桥。</p>
+    <ul>
+      <li>甘川文化村的房屋依山而建，外墙刷成各种颜色。</li>
+      <li>山坡上的巷子多是台阶路，两侧常有扶手。</li>
+      <li>广安大桥是双层桥面的悬索桥，夜里桥身和主缆会亮起灯带。</li>
+    </ul>
+    <button id="infoToggle" class="linkbtn" aria-expanded="true">收起介绍</button>
+  </header>
+
+  <div id="controls" class="panel">
+    <div class="seg" role="group" aria-label="时间切换">
+      <button id="btnDay" class="segbtn active" aria-pressed="true">☀ 白天</button>
+      <button id="btnNight" class="segbtn" aria-pressed="false">🌉 夜景 · 大桥亮灯</button>
+    </div>
+    <div class="row">
+      <button id="btnMotion" class="btn" aria-pressed="true">⏸ 暂停船和海鸥</button>
+      <button id="btnReset" class="btn">↺ 复位视角</button>
+    </div>
+    <div id="modeText" class="mode">当前：白天</div>
+  </div>
+
+  <div id="hint" class="hint">拖动旋转 · 滚轮或双指缩放 · 点一下模型查看名称和介绍</div>
+
+  <div id="card" class="card" hidden>
+    <button id="cardClose" class="card-close" aria-label="关闭">×</button>
+    <div class="card-name" id="cardName"></div>
+    <div class="card-cat" id="cardCat"></div>
+    <div class="card-desc" id="cardDesc"></div>
+  </div>
+
+  <div id="label" class="label" hidden>
+    <div class="label-name" id="labelName"></div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="fade" class="fade"></div>
+
+  <div id="loading" class="loading">
+    <div class="loading-card">
+      <div>正在加载釜山海港…</div>
+      <div class="bar"><div id="loadFill"></div></div>
+      <div id="loadText">0 / 14</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>

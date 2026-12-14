@@ -1,0 +1,707 @@
+{
+ "name": "busan-harbor-pack",
+ "title_zh": "釜山海港 3D 场景包",
+ "title_en": "Busan Harbor 3D Scene Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 16:42 KST",
+ "asset_type": "场景展示资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型和材质为本机用 Blender 程序化生成的原创内容，没有贴图，未下载外部模型或图片。",
+ "demo": "../../demo/busan/index.html（计划发布地址 https://macshi716.github.io/3d-asset-library/demo/busan/ ，本次未部署）",
+ "count": 14,
+ "triangles_total": 15744,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "gamcheon-house-a",
+   "name_zh": "甘川文化村彩色房屋 A（单层平顶）",
+   "name_en": "Gamcheon Colorful House A (single-storey, flat roof)",
+   "category": "房屋",
+   "description": "甘川文化村风格的单层彩色小屋：天蓝墙面、平屋顶带矮女儿墙，屋顶上有蓝色水箱，正面一扇门和两扇白框窗，侧面也有窗，门口两级台阶。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 4.5,
+    "y": 4.22,
+    "z": 4.55,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4500.0,
+    4550.0,
+    4220.0
+   ],
+   "triangles": 348,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "gamcheon-house-a"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gamcheon-house-a/gamcheon-house-a.glb",
+    "fbx": "models/gamcheon-house-a/gamcheon-house-a.fbx",
+    "obj": "models/gamcheon-house-a/gamcheon-house-a.obj",
+    "mtl": "models/gamcheon-house-a/gamcheon-house-a.mtl",
+    "png": "models/gamcheon-house-a/gamcheon-house-a.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.5,
+     4.22,
+     4.55
+    ]
+   }
+  },
+  {
+   "slug": "gamcheon-house-b",
+   "name_zh": "甘川文化村彩色房屋 B（两层坡顶）",
+   "name_en": "Gamcheon Colorful House B (two-storey, gable roof)",
+   "category": "房屋",
+   "description": "两层彩色房屋：下层粉红、上层淡黄，二层侧面带小阳台和栏杆，蓝灰色双坡屋顶，正面上下各有窗和一扇红门，外墙挂着空调外机。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 5.805,
+    "y": 7.25,
+    "z": 4.675,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5805.0,
+    4675.0,
+    7250.0
+   ],
+   "triangles": 532,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "gamcheon-house-b"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gamcheon-house-b/gamcheon-house-b.glb",
+    "fbx": "models/gamcheon-house-b/gamcheon-house-b.fbx",
+    "obj": "models/gamcheon-house-b/gamcheon-house-b.obj",
+    "mtl": "models/gamcheon-house-b/gamcheon-house-b.mtl",
+    "png": "models/gamcheon-house-b/gamcheon-house-b.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.805,
+     7.25,
+     4.675
+    ]
+   }
+  },
+  {
+   "slug": "gamcheon-house-c",
+   "name_zh": "甘川文化村彩色房屋 C（阶梯错层叠屋）",
+   "name_en": "Gamcheon Colorful House C (stepped stacked houses)",
+   "category": "房屋",
+   "description": "沿山坡错层叠起的一组三栋彩色小屋：底部薄荷绿、中间橙色、顶部淡紫，每栋带平屋顶和蓝色水箱或太阳能板，台阶从侧面连通，是甘川文化村常见的层叠景象。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 9.1,
+    "y": 7.82,
+    "z": 5.76,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    9100.0,
+    5760.0,
+    7820.0
+   ],
+   "triangles": 816,
+   "materials": 13,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在最低一栋底面中心",
+   "nodes": [
+    "gamcheon-house-c"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gamcheon-house-c/gamcheon-house-c.glb",
+    "fbx": "models/gamcheon-house-c/gamcheon-house-c.fbx",
+    "obj": "models/gamcheon-house-c/gamcheon-house-c.obj",
+    "mtl": "models/gamcheon-house-c/gamcheon-house-c.mtl",
+    "png": "models/gamcheon-house-c/gamcheon-house-c.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     9.1,
+     7.82,
+     5.76
+    ]
+   }
+  },
+  {
+   "slug": "hillside-stair-street",
+   "name_zh": "带台阶的山坡路段",
+   "name_en": "Hillside Stair Street Section",
+   "category": "道路",
+   "description": "长约 10 m 的山坡路段：中间是宽台阶（约 2 m 宽），两侧是坡道和矮挡墙，旁边有蓝色扶手和一小段彩绘墙，可沿坡向拼接。上坡方向为 glTF -Z 到 +Z 视摆放而定。",
+   "dimensions": {
+    "x": 6.67,
+    "y": 4.378,
+    "z": 10.05,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6670.0,
+    10050.0,
+    4378.4
+   ],
+   "triangles": 744,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在最低一级台阶底面中心",
+   "nodes": [
+    "hillside-stair-street"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/hillside-stair-street/hillside-stair-street.glb",
+    "fbx": "models/hillside-stair-street/hillside-stair-street.fbx",
+    "obj": "models/hillside-stair-street/hillside-stair-street.obj",
+    "mtl": "models/hillside-stair-street/hillside-stair-street.mtl",
+    "png": "models/hillside-stair-street/hillside-stair-street.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.67,
+     4.3784,
+     10.05
+    ]
+   }
+  },
+  {
+   "slug": "fishing-boat",
+   "name_zh": "釜山渔船",
+   "name_en": "Busan Fishing Boat",
+   "category": "船只",
+   "description": "约 9 m 长的近海渔船：蓝色船壳、红色上舷和白色舷线，船头收尖；甲板上有白色驾驶舱、桅杆和顶灯、橙色与蓝色鱼箱、渔网堆，船尾插一面小旗。船头朝 glTF -Z（Blender +Y）。",
+   "dimensions": {
+    "x": 3.0,
+    "y": 5.87,
+    "z": 9.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3000.0,
+    9000.0,
+    5870.0
+   ],
+   "triangles": 454,
+   "materials": 14,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在船底中心（水线以下约 0.5 m）",
+   "nodes": [
+    "fishing-boat"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/fishing-boat/fishing-boat.glb",
+    "fbx": "models/fishing-boat/fishing-boat.fbx",
+    "obj": "models/fishing-boat/fishing-boat.obj",
+    "mtl": "models/fishing-boat/fishing-boat.mtl",
+    "png": "models/fishing-boat/fishing-boat.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.0,
+     5.87,
+     9.0
+    ]
+   }
+  },
+  {
+   "slug": "seagull",
+   "name_zh": "海鸥（带扇翅动画）",
+   "name_en": "Seagull (with wing-flap animation)",
+   "category": "动物",
+   "description": "低多边形海鸥，翼展约 2.4 m：白色身体、灰色翅面、黑色翼尖、黄色喙。左右翅膀是单独的网格节点 Wing_L / Wing_R，原点在翅膀根部；GLB 和 FBX 内含循环动画「wing_flap」（约 0.8 秒一个周期，翅膀上下扇动，身体轻微起伏）。OBJ 为静态姿态。鸟头朝 glTF -Z。",
+   "dimensions": {
+    "x": 2.189,
+    "y": 0.889,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2188.9,
+    1200.0,
+    888.7
+   ],
+   "triangles": 320,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在身体中心",
+   "nodes": [
+    "seagull",
+    "Wing_L",
+    "Wing_R"
+   ],
+   "animations": [
+    {
+     "name": "wing_flap",
+     "duration_s": 0.833,
+     "channels": 3
+    }
+   ],
+   "node_notes": {
+    "Wing_L": "左翅（单独网格节点），原点在翅膀根部",
+    "Wing_R": "右翅（单独网格节点），原点在翅膀根部"
+   },
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/seagull/seagull.glb",
+    "fbx": "models/seagull/seagull.fbx",
+    "obj": "models/seagull/seagull.obj",
+    "mtl": "models/seagull/seagull.mtl",
+    "png": "models/seagull/seagull.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.1889,
+     0.8887,
+     1.2
+    ]
+   }
+  },
+  {
+   "slug": "lighthouse",
+   "name_zh": "灯塔",
+   "name_en": "Lighthouse",
+   "category": "港口设施",
+   "description": "约 12 m 高的红白条纹灯塔，立在岩石基座上：圆形塔身向上收细，顶部是带玻璃灯室和黑色尖顶的灯笼间，外圈有栏杆走道。灯室材质名为 lh_glass，网页夜景会让它发光。",
+   "dimensions": {
+    "x": 5.2,
+    "y": 13.923,
+    "z": 5.359,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5199.6,
+    5359.1,
+    13923.1
+   ],
+   "triangles": 1128,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在基座底面中心",
+   "nodes": [
+    "lighthouse"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lighthouse/lighthouse.glb",
+    "fbx": "models/lighthouse/lighthouse.fbx",
+    "obj": "models/lighthouse/lighthouse.obj",
+    "mtl": "models/lighthouse/lighthouse.mtl",
+    "png": "models/lighthouse/lighthouse.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.1996,
+     13.9231,
+     5.3591
+    ]
+   }
+  },
+  {
+   "slug": "container-gantry-crane",
+   "name_zh": "集装箱与港口龙门吊",
+   "name_en": "Containers and Port Gantry Crane",
+   "category": "港口设施",
+   "description": "港口一角：地面上堆着两排彩色集装箱（红、蓝、绿、橙、黄、白，最高三层），旁边是一台轨道式龙门吊，蓝色门架、白色主梁横跨集装箱上方，吊具吊着一只橙色集装箱。集装箱长边沿 X 轴。",
+   "dimensions": {
+    "x": 26.0,
+    "y": 18.1,
+    "z": 18.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    26000.0,
+    18000.0,
+    18100.0
+   ],
+   "triangles": 4872,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在地面中心",
+   "nodes": [
+    "container-gantry-crane"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/container-gantry-crane/container-gantry-crane.glb",
+    "fbx": "models/container-gantry-crane/container-gantry-crane.fbx",
+    "obj": "models/container-gantry-crane/container-gantry-crane.obj",
+    "mtl": "models/container-gantry-crane/container-gantry-crane.mtl",
+    "png": "models/container-gantry-crane/container-gantry-crane.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     26.0,
+     18.1,
+     18.0
+    ]
+   }
+  },
+  {
+   "slug": "gwangan-bridge-section",
+   "name_zh": "广安大桥一段（带灯带）",
+   "name_en": "Gwangan Bridge Section (with light strips)",
+   "category": "桥梁",
+   "description": "广安大桥风格的双层悬索桥一段，长约 30 m：上下两层桥面、两侧钢桁架，中间一座 H 形桥塔，主缆和吊索从塔顶垂到桥面。桥面边缘和主缆上有灯带，材质名为 bridge_light / bridge_light2，网页夜景会让它们发光变色。桥沿 X 轴，可首尾拼接（拼接时去掉一端桥塔）。",
+   "dimensions": {
+    "x": 30.187,
+    "y": 30.085,
+    "z": 13.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    30187.2,
+    13800.0,
+    30084.7
+   ],
+   "triangles": 2364,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在下层桥面底面中心",
+   "nodes": [
+    "gwangan-bridge-section"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gwangan-bridge-section/gwangan-bridge-section.glb",
+    "fbx": "models/gwangan-bridge-section/gwangan-bridge-section.fbx",
+    "obj": "models/gwangan-bridge-section/gwangan-bridge-section.obj",
+    "mtl": "models/gwangan-bridge-section/gwangan-bridge-section.mtl",
+    "png": "models/gwangan-bridge-section/gwangan-bridge-section.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     30.1872,
+     30.0847,
+     13.8
+    ]
+   }
+  },
+  {
+   "slug": "seafood-market-stall",
+   "name_zh": "海鲜市场摊位",
+   "name_en": "Seafood Market Stall",
+   "category": "市场",
+   "description": "釜山海鲜市场风格的摊位：蓝白条纹雨棚、木支架，台面上摆着不锈钢托盘，里面铺冰、放着银色和红色的鱼，旁边有蓝色水桶、泡沫箱和一块黄色招牌（无文字）。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 5.649,
+    "y": 3.265,
+    "z": 3.69,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5649.4,
+    3690.0,
+    3265.0
+   ],
+   "triangles": 1084,
+   "materials": 16,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "seafood-market-stall"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/seafood-market-stall/seafood-market-stall.glb",
+    "fbx": "models/seafood-market-stall/seafood-market-stall.fbx",
+    "obj": "models/seafood-market-stall/seafood-market-stall.obj",
+    "mtl": "models/seafood-market-stall/seafood-market-stall.mtl",
+    "png": "models/seafood-market-stall/seafood-market-stall.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.6494,
+     3.265,
+     3.69
+    ]
+   }
+  },
+  {
+   "slug": "korean-street-lamp",
+   "name_zh": "韩式路灯",
+   "name_en": "Korean Street Lamp",
+   "category": "设施",
+   "description": "约 6 m 高的现代路灯：深灰色灯杆，顶部向一侧伸出弧形灯臂，灯头下有发光面（材质 lamp_glow，网页夜景会亮起），杆身上有一段装饰环。",
+   "dimensions": {
+    "x": 2.566,
+    "y": 6.24,
+    "z": 0.56,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2566.3,
+    560.0,
+    6239.8
+   ],
+   "triangles": 228,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在底座底面中心",
+   "nodes": [
+    "korean-street-lamp"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/korean-street-lamp/korean-street-lamp.glb",
+    "fbx": "models/korean-street-lamp/korean-street-lamp.fbx",
+    "obj": "models/korean-street-lamp/korean-street-lamp.obj",
+    "mtl": "models/korean-street-lamp/korean-street-lamp.mtl",
+    "png": "models/korean-street-lamp/korean-street-lamp.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.5663,
+     6.2398,
+     0.56
+    ]
+   }
+  },
+  {
+   "slug": "cherry-blossom-tree",
+   "name_zh": "樱花树",
+   "name_en": "Cherry Blossom Tree",
+   "category": "植物",
+   "description": "约 5 m 高的樱花树：深褐色树干分出几根斜枝，顶部是几团粉色花簇，深浅不一。釜山春天海边常见。",
+   "dimensions": {
+    "x": 5.432,
+    "y": 5.48,
+    "z": 5.24,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5431.6,
+    5239.8,
+    5480.0
+   ],
+   "triangles": 552,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在树干底部",
+   "nodes": [
+    "cherry-blossom-tree"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/cherry-blossom-tree/cherry-blossom-tree.glb",
+    "fbx": "models/cherry-blossom-tree/cherry-blossom-tree.fbx",
+    "obj": "models/cherry-blossom-tree/cherry-blossom-tree.obj",
+    "mtl": "models/cherry-blossom-tree/cherry-blossom-tree.mtl",
+    "png": "models/cherry-blossom-tree/cherry-blossom-tree.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.4316,
+     5.48,
+     5.2398
+    ]
+   }
+  },
+  {
+   "slug": "pine-tree",
+   "name_zh": "松树（海岸黑松）",
+   "name_en": "Coastal Black Pine",
+   "category": "植物",
+   "description": "约 5.5 m 高的海岸松树：弯曲的树干，枝叶分成几层扁平的伞状树冠，是韩国海边常见的黑松样子。",
+   "dimensions": {
+    "x": 4.333,
+    "y": 5.512,
+    "z": 4.267,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4333.2,
+    4267.3,
+    5512.2
+   ],
+   "triangles": 364,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在树干底部",
+   "nodes": [
+    "pine-tree"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/pine-tree/pine-tree.glb",
+    "fbx": "models/pine-tree/pine-tree.fbx",
+    "obj": "models/pine-tree/pine-tree.obj",
+    "mtl": "models/pine-tree/pine-tree.mtl",
+    "png": "models/pine-tree/pine-tree.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.3332,
+     5.5122,
+     4.2673
+    ]
+   }
+  },
+  {
+   "slug": "coastal-rocks-seawall",
+   "name_zh": "海岸礁石与护岸",
+   "name_en": "Coastal Rocks and Seawall",
+   "category": "海岸",
+   "description": "长约 12 m 的海岸段：混凝土护岸和顶部步道，靠海一侧堆着灰色消波块（四脚锥），前面是几块大小不一的礁石，礁石底部带一点海藻绿。沿 X 轴可拼接。",
+   "dimensions": {
+    "x": 12.82,
+    "y": 4.538,
+    "z": 9.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    12820.0,
+    9600.0,
+    4537.6
+   ],
+   "triangles": 1938,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色，无贴图）",
+   "pivot": "原点在护岸顶面靠岸一侧的中心",
+   "nodes": [
+    "coastal-rocks-seawall"
+   ],
+   "animations": [],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/coastal-rocks-seawall/coastal-rocks-seawall.glb",
+    "fbx": "models/coastal-rocks-seawall/coastal-rocks-seawall.fbx",
+    "obj": "models/coastal-rocks-seawall/coastal-rocks-seawall.obj",
+    "mtl": "models/coastal-rocks-seawall/coastal-rocks-seawall.mtl",
+    "png": "models/coastal-rocks-seawall/coastal-rocks-seawall.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     12.82,
+     4.5376,
+     9.6
+    ]
+   }
+  }
+ ]
+}
