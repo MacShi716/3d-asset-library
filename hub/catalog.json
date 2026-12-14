@@ -1,14 +1,14 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T00:24:57.135Z",
+  "generatedAt": "2026-12-14T00:33:46.403Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 22,
-  "modelCount": 234,
+  "packCount": 23,
+  "modelCount": 246,
   "formatTotals": {
-    "glb": 234,
-    "stl": 210,
-    "step": 180,
+    "glb": 246,
+    "stl": 222,
+    "step": 192,
     "3mf": 30
   },
   "packs": [
@@ -6108,6 +6108,433 @@
             "glb": 98204,
             "stl": 181384,
             "3mf": 234315
+          }
+        }
+      ]
+    },
+    {
+      "id": "pet-supplies-pack",
+      "name": "宠物用品 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 15124,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "pet-supplies-pack/bird-cage-feeder-bracket",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "bird-cage-feeder-bracket",
+          "name": "鸟笼食盒支架",
+          "nameEn": "Bird Cage Feeder Bracket",
+          "description": "托环内 Ø70（放 Ø75 左右食盒），环壁 5、高 14，背面 2 个挂钩挂在笼条上",
+          "category": "鸟类用品",
+          "material": "petg_white",
+          "dimensions": {
+            "x": 80,
+            "y": 127,
+            "z": 14,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1104,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.glb",
+            "stl": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.stl",
+            "step": "../pet-supplies-pack/models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 33976,
+            "stl": 55284,
+            "step": 17736
+          }
+        },
+        {
+          "id": "pet-supplies-pack/cat-scratcher-base",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "cat-scratcher-base",
+          "name": "猫抓板底座",
+          "nameEn": "Cat Scratcher Base",
+          "description": "420x220x24：底板厚 6，两端挡边高 24、厚 8，中间凹槽 404x204 放瓦楞纸抓板替换芯，底部可贴防滑垫",
+          "category": "猫用品",
+          "material": "card_brown",
+          "dimensions": {
+            "x": 420,
+            "y": 220,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 108,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.glb",
+            "stl": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.stl",
+            "step": "../pet-supplies-pack/models/cat-scratcher-base/cat-scratcher-base.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 3820,
+            "stl": 5484,
+            "step": 12049
+          }
+        },
+        {
+          "id": "pet-supplies-pack/cat-wand-toy-rack",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "cat-wand-toy-rack",
+          "name": "逗猫棒收纳架",
+          "nameEn": "Cat Wand Toy Rack",
+          "description": "240x70x150：底板厚 5，后挡板高 150，前面 5 个竖向插槽（宽 12）插逗猫棒杆，侧面挂钩挂羽毛玩具",
+          "category": "猫用品",
+          "material": "wood",
+          "dimensions": {
+            "x": 240,
+            "y": 70,
+            "z": 150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 170,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.glb",
+            "stl": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.stl",
+            "step": "../pet-supplies-pack/models/cat-wand-toy-rack/cat-wand-toy-rack.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 6760,
+            "stl": 8584,
+            "step": 33822
+          }
+        },
+        {
+          "id": "pet-supplies-pack/fish-feeding-ring",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "fish-feeding-ring",
+          "name": "鱼缸喂食圈",
+          "nameEn": "Fish Feeding Ring",
+          "description": "外 Ø90、内 Ø70，高 12，壁 10，漂浮定位饲料；侧面 8 mm 缺口便于捞取",
+          "category": "水族用品",
+          "material": "aqua",
+          "dimensions": {
+            "x": 90,
+            "y": 89.81,
+            "z": 12,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1004,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.glb",
+            "stl": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.stl",
+            "step": "../pet-supplies-pack/models/fish-feeding-ring/fish-feeding-ring.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 31200,
+            "stl": 50284,
+            "step": 7369
+          }
+        },
+        {
+          "id": "pet-supplies-pack/hamster-hideout",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "hamster-hideout",
+          "name": "仓鼠躲避屋",
+          "nameEn": "Hamster Hideout",
+          "description": "120x100x80，壁厚约 3，前面 Ø45 拱形门洞，一体式，底部开口（扣在底板上用）",
+          "category": "小宠用品",
+          "material": "wood_light",
+          "dimensions": {
+            "x": 120,
+            "y": 100,
+            "z": 80,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 308,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.glb",
+            "stl": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.stl",
+            "step": "../pet-supplies-pack/models/hamster-hideout/hamster-hideout.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 10204,
+            "stl": 15484,
+            "step": 31263
+          }
+        },
+        {
+          "id": "pet-supplies-pack/leash-wall-hook",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "leash-wall-hook",
+          "name": "牵引绳壁挂钩",
+          "nameEn": "Leash Wall Hook",
+          "description": "6 mm 背板 + 2 个 Ø4.5 螺丝孔，前伸臂 50 mm 末端上翘，臂下 45° 斜撑，可挂牵引绳/胸背带",
+          "category": "遛狗用品",
+          "material": "iron_black",
+          "dimensions": {
+            "x": 56,
+            "y": 90,
+            "z": 30,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 568,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.glb",
+            "stl": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.stl",
+            "step": "../pet-supplies-pack/models/leash-wall-hook/leash-wall-hook.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 18244,
+            "stl": 28484,
+            "step": 21176
+          }
+        },
+        {
+          "id": "pet-supplies-pack/litter-scoop-holder",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "litter-scoop-holder",
+          "name": "猫砂铲挂架",
+          "nameEn": "Litter Scoop Holder",
+          "description": "100x55x122（壁挂）：背板厚 5 + 2 个 Ø4.5 螺丝孔，前兜宽 100、深 50、高 70，兜底 6 个 Ø6 沥孔；兜底下方为整宽 45° 斜撑，斜撑上沥孔贯通",
+          "category": "猫用品",
+          "material": "litter_grey",
+          "dimensions": {
+            "x": 100,
+            "y": 55,
+            "z": 122,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1252,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.glb",
+            "stl": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.stl",
+            "step": "../pet-supplies-pack/models/litter-scoop-holder/litter-scoop-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 34288,
+            "stl": 62684,
+            "step": 28730
+          }
+        },
+        {
+          "id": "pet-supplies-pack/pet-comb-holder",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "pet-comb-holder",
+          "name": "宠物梳子挂架",
+          "nameEn": "Pet Comb Holder",
+          "description": "壁挂，6 mm 背板 + 2 个 Ø4.5 螺丝孔，前托板 3 个宽 10 的开口槽插梳子/剪刀，托板厚 6",
+          "category": "美容护理",
+          "material": "mint",
+          "dimensions": {
+            "x": 44,
+            "y": 80,
+            "z": 70,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 642,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.glb",
+            "stl": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.stl",
+            "step": "../pet-supplies-pack/models/pet-comb-holder/pet-comb-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 21016,
+            "stl": 32184,
+            "step": 38829
+          }
+        },
+        {
+          "id": "pet-supplies-pack/poop-bag-dispenser",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "poop-bag-dispenser",
+          "name": "拾便袋分配器（筒身 + 挂环盖）",
+          "nameEn": "Poop Bag Dispenser",
+          "description": "筒身外 Ø50、高 80，壁厚 2.5、底厚 2.5，底部 Ø30 开口抽出袋子；顶盖带挂环，可挂牵引绳",
+          "category": "遛狗用品",
+          "material": "green",
+          "dimensions": {
+            "x": 122,
+            "y": 54,
+            "z": 80,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2812,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.glb",
+            "stl": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.stl",
+            "step": "../pet-supplies-pack/models/poop-bag-dispenser/poop-bag-dispenser.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 72956,
+            "stl": 140684,
+            "step": 14527
+          }
+        },
+        {
+          "id": "pet-supplies-pack/raised-double-bowl-stand",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "raised-double-bowl-stand",
+          "name": "抬高双碗架",
+          "nameEn": "Raised Double Bowl Stand",
+          "description": "340x170x90：面板厚 6，两个 Ø130 碗孔（放 Ø140 左右的碗，碗沿搭在孔边），两侧支撑板厚 6、高 90",
+          "category": "喂食饮水",
+          "material": "white",
+          "dimensions": {
+            "x": 340,
+            "y": 170,
+            "z": 90,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 876,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.glb",
+            "stl": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.stl",
+            "step": "../pet-supplies-pack/models/raised-double-bowl-stand/raised-double-bowl-stand.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27540,
+            "stl": 43884,
+            "step": 27863
+          }
+        },
+        {
+          "id": "pet-supplies-pack/slow-feeder-bowl",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "slow-feeder-bowl",
+          "name": "猫狗慢食碗",
+          "nameEn": "Slow Feeder Bowl",
+          "description": "Ø180x32：碗壁厚 3、底厚 3，碗内 19 根 Ø12 圆柱障碍，减慢进食速度",
+          "category": "喂食饮水",
+          "material": "bowl_blue",
+          "dimensions": {
+            "x": 180,
+            "y": 180,
+            "z": 32,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.glb",
+            "stl": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.stl",
+            "step": "../pet-supplies-pack/models/slow-feeder-bowl/slow-feeder-bowl.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 104512,
+            "stl": 172884,
+            "step": 34289
+          }
+        },
+        {
+          "id": "pet-supplies-pack/treat-reward-box",
+          "packId": "pet-supplies-pack",
+          "packName": "宠物用品 3D 打印库",
+          "slug": "treat-reward-box",
+          "name": "零食奖励盒（盒身 + 盖）",
+          "nameEn": "Treat Reward Box",
+          "description": "盒身壁厚 3、底厚 3，盒口外侧 3 个凸扣；盖子内侧有对应卡槽，盖顶有 7 个 Ø8 出食孔",
+          "category": "训练用品",
+          "material": "treat_orange",
+          "dimensions": {
+            "x": 218,
+            "y": 104,
+            "z": 60,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2824,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.png",
+          "formats": {
+            "glb": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.glb",
+            "stl": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.stl",
+            "step": "../pet-supplies-pack/models/treat-reward-box/treat-reward-box.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 85508,
+            "stl": 141284,
+            "step": 34998
           }
         }
       ]

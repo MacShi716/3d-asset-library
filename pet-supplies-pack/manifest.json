@@ -1,0 +1,890 @@
+{
+ "name": "pet-supplies-pack",
+ "title_zh": "宠物用品 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "bird-cage-feeder-bracket",
+   "name_zh": "鸟笼食盒支架",
+   "name_en": "Bird Cage Feeder Bracket",
+   "category": "鸟类用品",
+   "default_material": "petg_white",
+   "highlights": "托环内 Ø70（放 Ø75 左右食盒），环壁 5、高 14，背面 2 个挂钩挂在笼条上",
+   "dimensions_mm": {
+    "x": 80.0,
+    "y": 127.0,
+    "z": 14.0
+   },
+   "volume_mm3": 26295.1,
+   "surface_area_mm2": 13354.6,
+   "triangles": 1104,
+   "vertices": 552,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39877,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放打印，环底朝下；0.2 mm 层高；3 圈壁、20% 填充；无悬垂",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 1878.2,
+    "filament_est_g_petg_100pct": 33.4
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.glb",
+    "step": "models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.step",
+    "stl": "models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.stl",
+    "png": "models/bird-cage-feeder-bracket/bird-cage-feeder-bracket.png"
+   },
+   "file_bytes": {
+    "glb": 33976,
+    "step": 17736,
+    "stl": 55284,
+    "png": 55921
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/bird-cage-feeder-bracket.forma",
+   "pass": true
+  },
+  {
+   "id": "cat-scratcher-base",
+   "name_zh": "猫抓板底座",
+   "name_en": "Cat Scratcher Base",
+   "category": "猫用品",
+   "default_material": "card_brown",
+   "highlights": "420x220x24：底板厚 6，两端挡边高 24、厚 8，中间凹槽 404x204 放瓦楞纸抓板替换芯，底部可贴防滑垫",
+   "dimensions_mm": {
+    "x": 420.0,
+    "y": 220.0,
+    "z": 24.0
+   },
+   "volume_mm3": 734112.0,
+   "surface_area_mm2": 237408.0,
+   "triangles": 108,
+   "vertices": 56,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；0.2 mm 层高；3 圈壁、15% 填充；大平面建议加 Brim 防翘边",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 92400.0,
+    "filament_est_g_petg_100pct": 932.3
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/cat-scratcher-base/cat-scratcher-base.glb",
+    "step": "models/cat-scratcher-base/cat-scratcher-base.step",
+    "stl": "models/cat-scratcher-base/cat-scratcher-base.stl",
+    "png": "models/cat-scratcher-base/cat-scratcher-base.png"
+   },
+   "file_bytes": {
+    "glb": 3820,
+    "step": 12049,
+    "stl": 5484,
+    "png": 60817
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cat-scratcher-base.forma",
+   "pass": true
+  },
+  {
+   "id": "cat-wand-toy-rack",
+   "name_zh": "逗猫棒收纳架",
+   "name_en": "Cat Wand Toy Rack",
+   "category": "猫用品",
+   "default_material": "wood",
+   "highlights": "240x70x150：底板厚 5，后挡板高 150，前面 5 个竖向插槽（宽 12）插逗猫棒杆，侧面挂钩挂羽毛玩具",
+   "dimensions_mm": {
+    "x": 240.0,
+    "y": 70.0,
+    "z": 150.0
+   },
+   "volume_mm3": 313500.0,
+   "surface_area_mm2": 132250.0,
+   "triangles": 170,
+   "vertices": 87,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 5.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底板朝下直立打印；0.2 mm 层高；3 圈壁、20% 填充",
+    "recommended_material": "PLA/PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 16800.0,
+    "filament_est_g_petg_100pct": 398.1
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/cat-wand-toy-rack/cat-wand-toy-rack.glb",
+    "step": "models/cat-wand-toy-rack/cat-wand-toy-rack.step",
+    "stl": "models/cat-wand-toy-rack/cat-wand-toy-rack.stl",
+    "png": "models/cat-wand-toy-rack/cat-wand-toy-rack.png"
+   },
+   "file_bytes": {
+    "glb": 6760,
+    "step": 33822,
+    "stl": 8584,
+    "png": 52431
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/cat-wand-toy-rack.forma",
+   "pass": true
+  },
+  {
+   "id": "fish-feeding-ring",
+   "name_zh": "鱼缸喂食圈",
+   "name_en": "Fish Feeding Ring",
+   "category": "水族用品",
+   "default_material": "aqua",
+   "highlights": "外 Ø90、内 Ø70，高 12，壁 10，漂浮定位饲料；侧面 8 mm 缺口便于捞取",
+   "dimensions_mm": {
+    "x": 90.0,
+    "y": 89.81,
+    "z": 12.0
+   },
+   "volume_mm3": 29185.8,
+   "surface_area_mm2": 10944.4,
+   "triangles": 1004,
+   "vertices": 504,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 10.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 38979,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放打印；0.2 mm 层高；3 圈壁、15% 填充；需漂浮，填充率可降到 10%",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 2432.2,
+    "filament_est_g_petg_100pct": 37.1
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/fish-feeding-ring/fish-feeding-ring.glb",
+    "step": "models/fish-feeding-ring/fish-feeding-ring.step",
+    "stl": "models/fish-feeding-ring/fish-feeding-ring.stl",
+    "png": "models/fish-feeding-ring/fish-feeding-ring.png"
+   },
+   "file_bytes": {
+    "glb": 31200,
+    "step": 7369,
+    "stl": 50284,
+    "png": 49246
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/fish-feeding-ring.forma",
+   "pass": true
+  },
+  {
+   "id": "hamster-hideout",
+   "name_zh": "仓鼠躲避屋",
+   "name_en": "Hamster Hideout",
+   "category": "小宠用品",
+   "default_material": "wood_light",
+   "highlights": "120x100x80，壁厚约 3，前面 Ø45 拱形门洞，一体式，底部开口（扣在底板上用）",
+   "dimensions_mm": {
+    "x": 120.0,
+    "y": 100.0,
+    "z": 80.0
+   },
+   "volume_mm3": 124064.0,
+   "surface_area_mm2": 84678.6,
+   "triangles": 308,
+   "vertices": 154,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.94,
+    "design_min_wall_mm": 1.6,
+    "samples": 39263,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下（开口朝下）打印；拱门顶部为圆弧，靠逐层收窄成型，无需支撑；3 圈壁、15% 填充",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 106.0,
+    "bed_contact_area_mm2": 11636.1,
+    "filament_est_g_petg_100pct": 157.6
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/hamster-hideout/hamster-hideout.glb",
+    "step": "models/hamster-hideout/hamster-hideout.step",
+    "stl": "models/hamster-hideout/hamster-hideout.stl",
+    "png": "models/hamster-hideout/hamster-hideout.png"
+   },
+   "file_bytes": {
+    "glb": 10204,
+    "step": 31263,
+    "stl": 15484,
+    "png": 58951
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/hamster-hideout.forma",
+   "pass": true
+  },
+  {
+   "id": "leash-wall-hook",
+   "name_zh": "牵引绳壁挂钩",
+   "name_en": "Leash Wall Hook",
+   "category": "遛狗用品",
+   "default_material": "iron_black",
+   "highlights": "6 mm 背板 + 2 个 Ø4.5 螺丝孔，前伸臂 50 mm 末端上翘，臂下 45° 斜撑，可挂牵引绳/胸背带",
+   "dimensions_mm": {
+    "x": 56.0,
+    "y": 90.0,
+    "z": 30.0
+   },
+   "volume_mm3": 40074.8,
+   "surface_area_mm2": 11712.4,
+   "triangles": 568,
+   "vertices": 282,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 28124,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：侧影轮廓贴热床；4 圈壁、40% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 60.7,
+    "bed_contact_area_mm2": 1350.0,
+    "filament_est_g_petg_100pct": 50.9
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/leash-wall-hook/leash-wall-hook.glb",
+    "step": "models/leash-wall-hook/leash-wall-hook.step",
+    "stl": "models/leash-wall-hook/leash-wall-hook.stl",
+    "png": "models/leash-wall-hook/leash-wall-hook.png"
+   },
+   "file_bytes": {
+    "glb": 18244,
+    "step": 21176,
+    "stl": 28484,
+    "png": 46009
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/leash-wall-hook.forma",
+   "pass": true
+  },
+  {
+   "id": "litter-scoop-holder",
+   "name_zh": "猫砂铲挂架",
+   "name_en": "Litter Scoop Holder",
+   "category": "猫用品",
+   "default_material": "litter_grey",
+   "highlights": "100x55x122（壁挂）：背板厚 5 + 2 个 Ø4.5 螺丝孔，前兜宽 100、深 50、高 70，兜底 6 个 Ø6 沥孔；兜底下方为整宽 45° 斜撑，斜撑上沥孔贯通",
+   "dimensions_mm": {
+    "x": 100.0,
+    "y": 55.0,
+    "z": 122.0
+   },
+   "volume_mm3": 252286.1,
+   "surface_area_mm2": 64658.2,
+   "triangles": 1252,
+   "vertices": 612,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 27716,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "直立打印，背板底边贴热床；45° 斜撑无需支撑；3 圈壁、20% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 35.3,
+    "bed_contact_area_mm2": 500.0,
+    "filament_est_g_petg_100pct": 320.4
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/litter-scoop-holder/litter-scoop-holder.glb",
+    "step": "models/litter-scoop-holder/litter-scoop-holder.step",
+    "stl": "models/litter-scoop-holder/litter-scoop-holder.stl",
+    "png": "models/litter-scoop-holder/litter-scoop-holder.png"
+   },
+   "file_bytes": {
+    "glb": 34288,
+    "step": 28730,
+    "stl": 62684,
+    "png": 50527
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/litter-scoop-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "pet-comb-holder",
+   "name_zh": "宠物梳子挂架",
+   "name_en": "Pet Comb Holder",
+   "category": "美容护理",
+   "default_material": "mint",
+   "highlights": "壁挂，6 mm 背板 + 2 个 Ø4.5 螺丝孔，前托板 3 个宽 10 的开口槽插梳子/剪刀，托板厚 6",
+   "dimensions_mm": {
+    "x": 44.0,
+    "y": 80.0,
+    "z": 70.0
+   },
+   "volume_mm3": 50994.8,
+   "surface_area_mm2": 20523.6,
+   "triangles": 642,
+   "vertices": 313,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39273,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：侧影轮廓贴热床；3 圈壁、30% 填充",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 294.7,
+    "bed_contact_area_mm2": 768.0,
+    "filament_est_g_petg_100pct": 64.8
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/pet-comb-holder/pet-comb-holder.glb",
+    "step": "models/pet-comb-holder/pet-comb-holder.step",
+    "stl": "models/pet-comb-holder/pet-comb-holder.stl",
+    "png": "models/pet-comb-holder/pet-comb-holder.png"
+   },
+   "file_bytes": {
+    "glb": 21016,
+    "step": 38829,
+    "stl": 32184,
+    "png": 52651
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/pet-comb-holder.forma",
+   "pass": true
+  },
+  {
+   "id": "poop-bag-dispenser",
+   "name_zh": "拾便袋分配器（筒身 + 挂环盖）",
+   "name_en": "Poop Bag Dispenser",
+   "category": "遛狗用品",
+   "default_material": "green",
+   "highlights": "筒身外 Ø50、高 80，壁厚 2.5、底厚 2.5，底部 Ø30 开口抽出袋子；顶盖带挂环，可挂牵引绳",
+   "dimensions_mm": {
+    "x": 122.0,
+    "y": 54.0,
+    "z": 80.0
+   },
+   "volume_mm3": 44166.4,
+   "surface_area_mm2": 36416.9,
+   "triangles": 2812,
+   "vertices": 1408,
+   "components": 3,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 3
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 39983,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "三件并排：筒身开口朝上；盖子顶面朝下；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 85.6,
+    "bed_contact_area_mm2": 3545.0,
+    "filament_est_g_petg_100pct": 56.1
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/poop-bag-dispenser/poop-bag-dispenser.glb",
+    "step": "models/poop-bag-dispenser/poop-bag-dispenser.step",
+    "stl": "models/poop-bag-dispenser/poop-bag-dispenser.stl",
+    "png": "models/poop-bag-dispenser/poop-bag-dispenser.png"
+   },
+   "file_bytes": {
+    "glb": 72956,
+    "step": 14527,
+    "stl": 140684,
+    "png": 74056
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/poop-bag-dispenser.forma",
+   "pass": true,
+   "dimensions_note": "3 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "raised-double-bowl-stand",
+   "name_zh": "抬高双碗架",
+   "name_en": "Raised Double Bowl Stand",
+   "category": "喂食饮水",
+   "default_material": "white",
+   "highlights": "340x170x90：面板厚 6，两个 Ø130 碗孔（放 Ø140 左右的碗，碗沿搭在孔边），两侧支撑板厚 6、高 90",
+   "dimensions_mm": {
+    "x": 340.0,
+    "y": 170.0,
+    "z": 90.0
+   },
+   "volume_mm3": 358610.9,
+   "surface_area_mm2": 132610.9,
+   "triangles": 876,
+   "vertices": 436,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 37814,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "倒扣打印，面板朝下贴热床；无需支撑；3 圈壁、20% 填充；大平面建议加 Brim",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 61.9,
+    "bed_contact_area_mm2": 31208.5,
+    "filament_est_g_petg_100pct": 455.4
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/raised-double-bowl-stand/raised-double-bowl-stand.glb",
+    "step": "models/raised-double-bowl-stand/raised-double-bowl-stand.step",
+    "stl": "models/raised-double-bowl-stand/raised-double-bowl-stand.stl",
+    "png": "models/raised-double-bowl-stand/raised-double-bowl-stand.png"
+   },
+   "file_bytes": {
+    "glb": 27540,
+    "step": 27863,
+    "stl": 43884,
+    "png": 52625
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/raised-double-bowl-stand.forma",
+   "pass": true
+  },
+  {
+   "id": "slow-feeder-bowl",
+   "name_zh": "猫狗慢食碗",
+   "name_en": "Slow Feeder Bowl",
+   "category": "喂食饮水",
+   "default_material": "bowl_blue",
+   "highlights": "Ø180x32：碗壁厚 3、底厚 3，碗内 19 根 Ø12 圆柱障碍，减慢进食速度",
+   "dimensions_mm": {
+    "x": 180.0,
+    "y": 180.0,
+    "z": 32.0
+   },
+   "volume_mm3": 180179.8,
+   "surface_area_mm2": 103411.5,
+   "triangles": 3456,
+   "vertices": 1730,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；0.2 mm 层高；4 圈壁、底 5 层；食品接触面建议涂食品级涂层或套硅胶内胆",
+    "recommended_material": "PETG（食品接触级）",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 25436.7,
+    "filament_est_g_petg_100pct": 228.8
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/slow-feeder-bowl/slow-feeder-bowl.glb",
+    "step": "models/slow-feeder-bowl/slow-feeder-bowl.step",
+    "stl": "models/slow-feeder-bowl/slow-feeder-bowl.stl",
+    "png": "models/slow-feeder-bowl/slow-feeder-bowl.png"
+   },
+   "file_bytes": {
+    "glb": 104512,
+    "step": 34289,
+    "stl": 172884,
+    "png": 75053
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/slow-feeder-bowl.forma",
+   "pass": true
+  },
+  {
+   "id": "treat-reward-box",
+   "name_zh": "零食奖励盒（盒身 + 盖）",
+   "name_en": "Treat Reward Box",
+   "category": "训练用品",
+   "default_material": "treat_orange",
+   "highlights": "盒身壁厚 3、底厚 3，盒口外侧 3 个凸扣；盖子内侧有对应卡槽，盖顶有 7 个 Ø8 出食孔",
+   "dimensions_mm": {
+    "x": 218.0,
+    "y": 104.0,
+    "z": 60.0
+   },
+   "volume_mm3": 110690.1,
+   "surface_area_mm2": 76211.8,
+   "triangles": 2824,
+   "vertices": 1402,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39603,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件并排：盒身开口朝上；盖子顶面朝下（倒扣）打印；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG（食品接触级）",
+    "support_free": true,
+    "overhang_over45_area_mm2": 75.5,
+    "bed_contact_area_mm2": 14788.5,
+    "filament_est_g_petg_100pct": 140.6
+   },
+   "pet_safety": "详见 README 宠物安全与清洁建议：食品接触件选食品接触级材料并做光滑涂层，去除毛刺，定期检查破损",
+   "files": {
+    "glb": "models/treat-reward-box/treat-reward-box.glb",
+    "step": "models/treat-reward-box/treat-reward-box.step",
+    "stl": "models/treat-reward-box/treat-reward-box.stl",
+    "png": "models/treat-reward-box/treat-reward-box.png"
+   },
+   "file_bytes": {
+    "glb": 85508,
+    "step": 34998,
+    "stl": 141284,
+    "png": 64316
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/treat-reward-box.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  }
+ ]
+}
