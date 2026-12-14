@@ -1,14 +1,14 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T00:33:46.403Z",
+  "generatedAt": "2026-12-14T00:39:18.917Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 23,
-  "modelCount": 246,
+  "packCount": 24,
+  "modelCount": 258,
   "formatTotals": {
-    "glb": 246,
-    "stl": 222,
-    "step": 192,
+    "glb": 258,
+    "stl": 234,
+    "step": 204,
     "3mf": 30
   },
   "packs": [
@@ -2314,6 +2314,433 @@
             "glb": 190176,
             "stl": 334884,
             "step": 5000099
+          }
+        }
+      ]
+    },
+    {
+      "id": "cycling-accessories-pack",
+      "name": "自行车骑行配件 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 5768,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "cycling-accessories-pack/bike-bell-base",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "bike-bell-base",
+          "name": "车铃底座",
+          "nameEn": "Bike Bell Base",
+          "description": "50x36x22，底面半圆槽 Ø32 扣在车把上，2 条 6x3 绑带槽，顶面中心 Ø5 孔装车铃螺丝",
+          "category": "车把配件",
+          "material": "bell_silver",
+          "dimensions": {
+            "x": 50,
+            "y": 36,
+            "z": 22,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 316,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.glb",
+            "stl": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.stl",
+            "step": "../cycling-accessories-pack/models/bike-bell-base/bike-bell-base.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 10928,
+            "stl": 15884,
+            "step": 79003
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/bike-computer-adapter",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "bike-computer-adapter",
+          "name": "码表转接座（车把夹座 + 转接盘）",
+          "nameEn": "Bike Computer Adapter",
+          "description": "夹座 60x40x24，半圆槽 Ø32，2 条绑带槽，中心 Ø5.5 螺栓孔；转接盘 Ø36x4，中央圆台 Ø22 高 3，两侧耳片外伸到 Ø32、厚 3，码表旋入卡住（1/4 转卡口，尺寸需按自己的码表核对）",
+          "category": "车把配件",
+          "material": "comp_black",
+          "dimensions": {
+            "x": 118,
+            "y": 40,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1078,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.glb",
+            "stl": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.stl",
+            "step": "../cycling-accessories-pack/models/bike-computer-adapter/bike-computer-adapter.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 33576,
+            "stl": 53984,
+            "step": 90291
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/bike-floor-stand",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "bike-floor-stand",
+          "name": "自行车立式停车架",
+          "nameEn": "Bike Floor Stand",
+          "description": "300x160x130，底板厚 10，两块立板厚 12、高 120，中间轮胎槽宽 62、深 90（适配 ≤55 宽轮胎），立板外侧 45° 斜撑",
+          "category": "停车收纳",
+          "material": "stand_grey",
+          "dimensions": {
+            "x": 300,
+            "y": 160,
+            "z": 130,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 60,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.glb",
+            "stl": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.stl",
+            "step": "../cycling-accessories-pack/models/bike-floor-stand/bike-floor-stand.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 3240,
+            "stl": 3084,
+            "step": 18185
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/bike-light-mount",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "bike-light-mount",
+          "name": "车灯支架（车把夹座式）",
+          "nameEn": "Bike Light Mount",
+          "description": "60x40x24，底面半圆槽 Ø32 扣在车把上，两侧 8x3 绑带槽穿硅胶绑带或扎带，Ø6 孔装车灯螺丝",
+          "category": "车把配件",
+          "material": "light_black",
+          "dimensions": {
+            "x": 60,
+            "y": 40,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 316,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.glb",
+            "stl": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.stl",
+            "step": "../cycling-accessories-pack/models/bike-light-mount/bike-light-mount.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 10924,
+            "stl": 15884,
+            "step": 76401
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/bottle-cage",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "bottle-cage",
+          "name": "水壶架",
+          "nameEn": "Bottle Cage",
+          "description": "背板 84x150x5，2 个 Ø5.5 水壶架螺栓孔（孔距 64），两侧挡板厚 4、高 60，底部托板与前挡边托住水壶（适配 Ø74 水壶）",
+          "category": "车架配件",
+          "material": "cage_red",
+          "dimensions": {
+            "x": 84,
+            "y": 150,
+            "z": 65,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 344,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.glb",
+            "stl": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.stl",
+            "step": "../cycling-accessories-pack/models/bottle-cage/bottle-cage.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 11724,
+            "stl": 17284,
+            "step": 25075
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/chain-brush-holder",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "chain-brush-holder",
+          "name": "链条清洁刷座",
+          "nameEn": "Chain Brush Holder",
+          "description": "150x70x40，底座厚 4，四周挡边高 36、厚 4 形成沥油盘，中间 2 道隔条把刷子架起，底部可垫纸巾接油",
+          "category": "保养工具",
+          "material": "brush_grey",
+          "dimensions": {
+            "x": 150,
+            "y": 70,
+            "z": 40,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 84,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.glb",
+            "stl": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.stl",
+            "step": "../cycling-accessories-pack/models/chain-brush-holder/chain-brush-holder.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 4064,
+            "stl": 4284,
+            "step": 20971
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/fender-clip",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "fender-clip",
+          "name": "挡泥板夹",
+          "nameEn": "Fender Clip",
+          "description": "开口 C 形卡环，内 Ø14，壁厚 4，宽 16，背面固定耳带 Ø5 孔装挡泥板螺丝",
+          "category": "车架配件",
+          "material": "fender_black",
+          "dimensions": {
+            "x": 38.01,
+            "y": 22,
+            "z": 16,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 560,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/fender-clip/fender-clip.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/fender-clip/fender-clip.glb",
+            "stl": "../cycling-accessories-pack/models/fender-clip/fender-clip.stl",
+            "step": "../cycling-accessories-pack/models/fender-clip/fender-clip.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 17684,
+            "stl": 28084,
+            "step": 131717
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/helmet-wall-hook",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "helmet-wall-hook",
+          "name": "头盔壁挂钩",
+          "nameEn": "Helmet Wall Hook",
+          "description": "8 mm 背板 + 2 个 Ø4.5 螺丝孔，前伸臂 62、末端上翘 20，臂下 45° 斜撑，挂钩宽 45",
+          "category": "停车收纳",
+          "material": "hook_blue",
+          "dimensions": {
+            "x": 70,
+            "y": 120,
+            "z": 45,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 568,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.glb",
+            "stl": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.stl",
+            "step": "../cycling-accessories-pack/models/helmet-wall-hook/helmet-wall-hook.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 18192,
+            "stl": 28484,
+            "step": 21188
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/patch-kit-box",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "patch-kit-box",
+          "name": "补胎工具盒（盒身 + 盖）",
+          "nameEn": "Patch Kit Box",
+          "description": "盒 120x75x32，壁厚 2.4、底厚 2.4，内有隔板分两格；盖 126x81x12（壁 2.6、顶 2.4）套在盒口外",
+          "category": "保养工具",
+          "material": "kit_orange",
+          "dimensions": {
+            "x": 263,
+            "y": 81,
+            "z": 32,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 72,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.glb",
+            "stl": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.stl",
+            "step": "../cycling-accessories-pack/models/patch-kit-box/patch-kit-box.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 4088,
+            "stl": 3684,
+            "step": 27520
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/phone-handlebar-mount",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "phone-handlebar-mount",
+          "name": "手机车把支架（车把夹座 + 手机托盘）",
+          "nameEn": "Phone Handlebar Mount",
+          "description": "夹座 70x44x26，底面半圆槽 Ø32（适配 Ø31.8 车把，可垫橡胶垫适配 Ø25.4），3 条扎带槽，顶面 Ø5.5 螺栓孔连托盘；托盘 92x160x16，背板 4，挡边高 12，底部让位口便于取手机",
+          "category": "车把配件",
+          "material": "mount_black",
+          "dimensions": {
+            "x": 191,
+            "y": 160,
+            "z": 26,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 578,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.glb",
+            "stl": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.stl",
+            "step": "../cycling-accessories-pack/models/phone-handlebar-mount/phone-handlebar-mount.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 19340,
+            "stl": 28984,
+            "step": 103553
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/pump-wall-mount",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "pump-wall-mount",
+          "name": "打气筒壁挂架",
+          "nameEn": "Pump Wall Mount",
+          "description": "70x56x150，背板厚 6 + 2 个 Ø4.5 螺丝孔，下部托兜深 50、内宽 60（放 Ø25~55 迷你打气筒），前挡边高 40，兜底下方整宽 45° 斜撑",
+          "category": "停车收纳",
+          "material": "pump_blue",
+          "dimensions": {
+            "x": 70,
+            "y": 56,
+            "z": 150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 336,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.glb",
+            "stl": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.stl",
+            "step": "../cycling-accessories-pack/models/pump-wall-mount/pump-wall-mount.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 11000,
+            "stl": 16884,
+            "step": 18198
+          }
+        },
+        {
+          "id": "cycling-accessories-pack/reflector-bracket",
+          "packId": "cycling-accessories-pack",
+          "packName": "自行车骑行配件 3D 打印库",
+          "slug": "reflector-bracket",
+          "name": "反光片支架（座管夹式）",
+          "nameEn": "Reflector Bracket",
+          "description": "夹环内 Ø27.6（适配 Ø27.2 座管），夹环壁厚 5、高 18，两侧夹耳带横向 Ø4.5 螺栓孔；后伸臂到末端安装板 40x30x5，板上 2 个 Ø5 孔装反光片",
+          "category": "安全配件",
+          "material": "refl_red",
+          "dimensions": {
+            "x": 40,
+            "y": 73.5,
+            "z": 30,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1456,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.png",
+          "formats": {
+            "glb": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.glb",
+            "stl": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.stl",
+            "step": "../cycling-accessories-pack/models/reflector-bracket/reflector-bracket.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 43984,
+            "stl": 72884,
+            "step": 43844
           }
         }
       ]
