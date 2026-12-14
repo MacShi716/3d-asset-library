@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>动作小关卡 · 3D 资产库演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div class="panel hp-panel">
+      <div class="label">❤ 主角血量 <span id="hpText">100 / 100</span></div>
+      <div class="bar"><div id="hpFill" class="fill hp"></div></div>
+    </div>
+    <div class="panel stats">
+      <div class="stat"><span class="ico coin-ico"></span>金币 <b id="coinCount">0</b></div>
+      <div class="stat"><span class="ico key-ico" id="keyIco"></span>钥匙 <b id="keyCount">0</b></div>
+      <div class="stat">敌人 <b id="enemyCount">0</b></div>
+    </div>
+    <div class="panel help">
+      <div class="label">操作说明</div>
+      <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 · <kbd>空格</kbd> 跳跃</div>
+      <div><kbd>鼠标左键</kbd> 或 <kbd>J</kbd> 挥剑 · <kbd>E</kbd> 开宝箱</div>
+      <div><kbd>Q</kbd><kbd>R</kbd> 或拖动鼠标 转动镜头</div>
+    </div>
+    <div id="bossBar" class="panel boss-panel" hidden>
+      <div class="label">Boss 巨魔 <span id="bossText"></span></div>
+      <div class="bar"><div id="bossFill" class="fill boss"></div></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="hurtFlash" class="hurt"></div>
+  <div id="damageLayer"></div>
+
+  <!-- 开场 -->
+  <div id="startScreen" class="overlay">
+    <div class="card">
+      <h1>动作小关卡</h1>
+      <p class="sub">用「动作游戏入门 3D 资产包」的模型搭成的 three.js 演示关卡</p>
+      <ul>
+        <li>打败史莱姆和哥布林，拿到<b>钥匙</b>打开宝箱</li>
+        <li>木箱打一下就会碎开，可能掉东西</li>
+        <li>穿过门框，挑战门后的 <b>Boss 巨魔</b></li>
+      </ul>
+      <div id="loadText" class="load">正在加载模型…</div>
+      <button id="startBtn" disabled>开始游戏</button>
+    </div>
+  </div>
+
+  <!-- 结束 -->
+  <div id="endScreen" class="overlay" hidden>
+    <div class="card">
+      <h1 id="endTitle">胜利！</h1>
+      <p id="endText" class="sub"></p>
+      <button id="restartBtn">再玩一次</button>
+    </div>
+  </div>
+
+  <!-- 手机提示 -->
+  <div id="mobileTip" class="mobile-tip" hidden>
+    <div class="card">
+      <h2>请用电脑玩</h2>
+      <p>这个演示需要键盘（WASD、空格、J）和鼠标操作，手机上只能观看画面。</p>
+      <button id="mobileOk">知道了，先看看画面</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

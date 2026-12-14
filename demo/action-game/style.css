@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0e1117; color: #eef1f6;
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+#app { position: relative; width: 100vw; height: 100vh; }
+#c { display: block; width: 100%; height: 100%; }
+
+#hud { position: absolute; inset: 0; pointer-events: none; }
+.panel { position: absolute; background: rgba(14, 18, 28, 0.72); border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px; padding: 8px 12px; backdrop-filter: blur(4px); font-size: 14px; }
+.label { font-size: 12px; opacity: 0.85; margin-bottom: 4px; display: flex; justify-content: space-between; gap: 12px; }
+.hp-panel { left: 14px; top: 14px; width: 240px; }
+.bar { height: 14px; background: rgba(255,255,255,0.12); border-radius: 7px; overflow: hidden; }
+.fill { height: 100%; width: 100%; transition: width 0.18s ease-out; }
+.fill.hp { background: linear-gradient(90deg, #e8413a, #ff7a59); }
+.fill.hp.low { background: linear-gradient(90deg, #b01010, #e8413a); animation: pulse 0.8s infinite; }
+@keyframes pulse { 50% { filter: brightness(1.5); } }
+.stats { left: 14px; top: 78px; display: flex; gap: 14px; }
+.stat { display: flex; align-items: center; gap: 5px; }
+.stat b { font-size: 17px; min-width: 14px; display: inline-block; transition: transform 0.15s; }
+.stat b.pop { transform: scale(1.6); color: #ffd75a; }
+.ico { width: 14px; height: 14px; display: inline-block; }
+.coin-ico { border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ffe58a, #d9a21b); border: 1px solid #a8740a; }
+.key-ico { border-radius: 50%; border: 3px solid #555; background: transparent; opacity: 0.5; }
+.key-ico.have { border-color: #f0c040; opacity: 1; box-shadow: 0 0 8px #f0c040; }
+.help { right: 14px; top: 14px; line-height: 1.7; font-size: 13px; }
+kbd { display: inline-block; padding: 0 6px; margin: 0 1px; border-radius: 4px; background: #2a3142; border: 1px solid #4a5468;
+  border-bottom-width: 2px; font-family: inherit; font-size: 12px; }
+.boss-panel { left: 50%; transform: translateX(-50%); top: 14px; width: min(420px, 60vw); }
+.fill.boss { background: linear-gradient(90deg, #8e2bd6, #e04fd0); }
+
+.toast { position: absolute; left: 50%; top: 22%; transform: translateX(-50%); padding: 10px 18px; border-radius: 10px;
+  background: rgba(10, 12, 20, 0.82); border: 1px solid rgba(255,255,255,0.18); font-size: 17px; pointer-events: none;
+  animation: toastIn 0.2s ease-out; text-align: center; }
+.toast.bad { border-color: #ff6b6b; }
+.toast.good { border-color: #7be07b; }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, 8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+.hurt { position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse at center, rgba(255,0,0,0) 45%, rgba(220, 20, 20, 0.75) 100%); }
+.hurt.on { animation: hurt 0.45s ease-out; }
+@keyframes hurt { 0% { opacity: 1; } 100% { opacity: 0; } }
+
+.dmg { position: absolute; transform: translate(-50%, -50%); font-weight: 700; font-size: 20px; pointer-events: none;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8); animation: dmgUp 0.8s ease-out forwards; }
+.dmg.enemy { color: #ffe27a; }
+.dmg.player { color: #ff6b6b; }
+.dmg.heal { color: #7be07b; }
+@keyframes dmgUp { from { opacity: 1; margin-top: 0; } to { opacity: 0; margin-top: -46px; } }
+
+.overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: rgba(6, 8, 14, 0.62); }
+.overlay[hidden], [hidden] { display: none !important; }
+.card { background: #161b27; border: 1px solid #2e3648; border-radius: 14px; padding: 24px 28px; width: min(460px, 90vw);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+.card h1 { margin: 0 0 6px; font-size: 28px; }
+.card h2 { margin: 0 0 8px; }
+.sub { margin: 0 0 12px; opacity: 0.8; }
+.card ul { margin: 0 0 14px; padding-left: 20px; line-height: 1.8; }
+.load { font-size: 13px; opacity: 0.75; margin-bottom: 12px; }
+button { font: inherit; font-size: 17px; padding: 10px 26px; border-radius: 10px; border: 0; cursor: pointer;
+  background: linear-gradient(90deg, #3b82f6, #6366f1); color: white; transition: transform 0.1s, filter 0.15s; }
+button:hover { filter: brightness(1.12); }
+button:active { transform: scale(0.96); }
+button:disabled { filter: grayscale(0.7); cursor: wait; }
+.mobile-tip { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(6,8,14,0.7); }
+
+@media (max-width: 700px) {
+  .help { display: none; }
+  .hp-panel { width: 170px; }
+  .stats { top: 74px; gap: 8px; font-size: 12px; }
+}
