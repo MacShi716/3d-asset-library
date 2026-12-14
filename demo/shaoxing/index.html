@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>绍兴·水乡 · 3D 场景</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="title" class="panel">
+    <h1>绍兴<span>·</span>水乡</h1>
+    <p>白墙黛瓦、石拱桥、乌篷船，拼成一段江南水乡的小河街景。</p>
+    <ul>
+      <li>民居两端常有高出屋面的马头墙（也叫封火墙）。</li>
+      <li>乌篷船因船上黑色的半圆形竹篷得名，船尾有人摇橹。</li>
+      <li>临河的小酒馆门口挂着招牌和「酒」字旗，门前摆着酒坛。</li>
+    </ul>
+    <button id="infoToggle" class="linkbtn" aria-expanded="true">收起介绍</button>
+  </header>
+
+  <div id="controls" class="panel">
+    <div class="seg" role="group" aria-label="时间切换">
+      <button id="btnDay" class="segbtn active" aria-pressed="true">☀ 白天</button>
+      <button id="btnDusk" class="segbtn" aria-pressed="false">🏮 傍晚 · 灯笼亮起</button>
+    </div>
+    <div class="row">
+      <button id="btnBoat" class="btn" aria-pressed="true">⏸ 暂停乌篷船</button>
+      <button id="btnReset" class="btn">↺ 复位视角</button>
+    </div>
+    <div id="modeText" class="mode">当前：白天</div>
+  </div>
+
+  <div id="hint" class="hint">拖动旋转 · 滚轮或双指缩放 · 点一下模型查看名称</div>
+
+  <div id="label" class="label" hidden>
+    <div class="label-name" id="labelName"></div>
+    <div class="label-sub" id="labelSub"></div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <div id="loading" class="loading">
+    <div class="loading-card">
+      <div>正在加载绍兴水乡…</div>
+      <div class="bar"><div id="loadFill"></div></div>
+      <div id="loadText">0 / 11</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>

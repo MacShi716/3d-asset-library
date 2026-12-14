@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; background: #bcd3e6; }
+#app { position: relative; width: 100%; height: 100%; }
+#c { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+#c.dragging { cursor: grabbing; }
+#c.hover { cursor: pointer; }
+.panel { position: absolute; background: rgba(255, 252, 246, 0.88); color: #2b2b2b; border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,.18); backdrop-filter: blur(6px); transition: background .8s, color .8s; }
+body.dusk .panel { background: rgba(28, 26, 40, 0.82); color: #f3e9dc; }
+#title { left: 16px; top: 16px; max-width: 330px; padding: 14px 18px 10px; }
+#title h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: 4px; font-family: "Noto Serif CJK SC", "Songti SC", serif; }
+#title h1 span { color: #b23a2e; margin: 0 2px; }
+#title p { margin: 0 0 6px; font-size: 14px; line-height: 1.5; }
+#title ul { margin: 0 0 4px; padding-left: 18px; font-size: 13px; line-height: 1.55; }
+#title.collapsed ul, #title.collapsed p { display: none; }
+.linkbtn { border: 0; background: none; color: #8a5a2b; cursor: pointer; font-size: 12px; padding: 2px 0; }
+body.dusk .linkbtn { color: #f0c27a; }
+#controls { right: 16px; top: 16px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.seg { display: flex; background: rgba(0,0,0,.07); border-radius: 10px; padding: 3px; gap: 3px; }
+body.dusk .seg { background: rgba(255,255,255,.1); }
+.segbtn, .btn { border: 0; border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer; background: transparent; color: inherit; transition: transform .08s, background .25s, box-shadow .25s, color .25s; }
+.segbtn:active, .btn:active { transform: scale(.94); }
+.segbtn.active { background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.18); font-weight: 600; }
+body.dusk .segbtn.active { background: #d9532b; color: #fff; box-shadow: 0 0 14px rgba(255, 120, 60, .7); }
+.row { display: flex; gap: 6px; }
+.btn { flex: 1; background: rgba(0,0,0,.07); white-space: nowrap; }
+body.dusk .btn { background: rgba(255,255,255,.12); }
+.btn:hover, .segbtn:hover { filter: brightness(1.06); }
+.btn.flash { animation: flash .5s; }
+@keyframes flash { 0% { box-shadow: 0 0 0 0 rgba(210, 90, 40, .8); } 100% { box-shadow: 0 0 0 12px rgba(210, 90, 40, 0); } }
+.mode { font-size: 12px; opacity: .8; text-align: center; }
+.hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); font-size: 13px; color: #fff; background: rgba(0,0,0,.38); padding: 6px 12px; border-radius: 20px; pointer-events: none; white-space: nowrap; }
+.label { position: absolute; pointer-events: none; transform: translate(-50%, -120%); background: rgba(178, 58, 46, .94); color: #fff; padding: 6px 12px; border-radius: 8px; box-shadow: 0 3px 12px rgba(0,0,0,.3); text-align: center; transition: opacity .15s; white-space: nowrap; }
+.label::after { content: ""; position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); border: 6px solid transparent; border-bottom: 0; border-top-color: rgba(178, 58, 46, .94); }
+.label-name { font-size: 15px; font-weight: 600; }
+.label-sub { font-size: 11px; opacity: .85; }
+.toast { position: absolute; left: 50%; top: 22%; transform: translateX(-50%); background: rgba(0,0,0,.7); color: #fff; padding: 8px 16px; border-radius: 20px; font-size: 14px; pointer-events: none; animation: pop .3s; }
+@keyframes pop { from { opacity: 0; transform: translate(-50%, 8px);} to { opacity: 1; transform: translate(-50%, 0);} }
+.loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #d9e4ec; transition: opacity .5s; z-index: 5; }
+.loading.done { opacity: 0; pointer-events: none; }
+.loading-card { background: #fff; padding: 20px 28px; border-radius: 12px; text-align: center; min-width: 240px; box-shadow: 0 4px 18px rgba(0,0,0,.15); }
+.bar { height: 8px; background: #e6e6e6; border-radius: 4px; margin: 12px 0 6px; overflow: hidden; }
+#loadFill { height: 100%; width: 0; background: #b23a2e; transition: width .2s; }
+#loadText { font-size: 12px; color: #666; }
+@media (max-width: 640px) {
+  #title { left: 8px; top: 8px; max-width: 58vw; padding: 8px 12px 6px; }
+  #title h1 { font-size: 22px; }
+  #title p, #title ul { font-size: 12px; }
+  #controls { right: 8px; top: 8px; padding: 6px; max-width: 40vw; }
+  .seg { flex-direction: column; }
+  .segbtn, .btn { font-size: 12px; padding: 7px 8px; }
+  .row { flex-direction: column; }
+  .hint { font-size: 11px; bottom: 8px; }
+}

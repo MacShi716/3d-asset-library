@@ -1,3 +1,5 @@
+// 非 3D 打印件（游戏资产、场景展示资产）：水密一栏显示「不适用」
+const NOT_PRINT_PACKS = new Set(['action-game-starter-pack', 'shaoxing-water-town-pack']);
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
@@ -278,7 +280,7 @@ function select(m, opts = {}) {
   $('#pDesc').textContent = m.description || (m.nameEn || '');
   $('#pDims').textContent = fmtDims(m.dimensions);
   $('#pTris').textContent = fmtNum(m.triangles);
-  $('#pWt').innerHTML = m.watertight === true ? '<span class="badge ok">✓ 水密</span>' : '<span class="badge warn">待检</span>';
+  $('#pWt').innerHTML = m.watertight === true ? '<span class="badge ok">✓ 水密</span>' : (NOT_PRINT_PACKS.has(m.packId) ? '<span class="badge">不适用</span>' : '<span class="badge warn">待检</span>');
   $('#pCat').textContent = m.category;
   $('#pFmtCount').textContent = m.formatCount + ' 种';
   $('#capTitle').textContent = m.name + ' — ' + packLabel(m._pack);

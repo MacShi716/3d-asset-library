@@ -1,0 +1,58 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1430; font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif; color: #fff; user-select: none; }
+#app { position: fixed; inset: 0; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.speed-lines { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .15s;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,.0) 0deg 5deg, rgba(255,240,220,.55) 5.4deg 5.9deg, rgba(255,255,255,0) 6.3deg 12deg);
+  -webkit-mask: radial-gradient(circle at 50% 50%, transparent 0 32%, #000 62%); mask: radial-gradient(circle at 50% 50%, transparent 0 32%, #000 62%); }
+.hit-flash { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle, rgba(255,230,150,.0) 40%, rgba(255,200,90,.55)); opacity: 0; }
+.hit-flash.on { animation: flash .35s ease-out; }
+@keyframes flash { 0% { opacity: 1; } 100% { opacity: 0; } }
+#hud { position: absolute; inset: 0; pointer-events: none; }
+.panel { position: absolute; background: rgba(30, 12, 36, .55); border: 1px solid rgba(255, 200, 140, .35); border-radius: 12px; padding: 8px 12px; backdrop-filter: blur(4px); font-size: 14px; }
+.score-panel { top: 12px; left: 12px; min-width: 150px; }
+.speed-panel { top: 12px; right: 12px; min-width: 140px; }
+.help { left: 12px; bottom: 12px; line-height: 1.8; font-size: 13px; }
+.help .label { color: #ffd7a0; font-weight: 700; }
+.row { display: flex; align-items: baseline; gap: 8px; }
+.row span { color: #ffd7a0; }
+.row b { margin-left: auto; font-variant-numeric: tabular-nums; font-size: 18px; }
+.row.small b { font-size: 14px; }
+.row.best b { font-size: 14px; }
+small { opacity: .7; }
+.bar { height: 6px; background: rgba(255,255,255,.15); border-radius: 3px; margin: 4px 0; overflow: hidden; }
+.fill { height: 100%; width: 0; background: linear-gradient(90deg, #ffd27a, #ff6a4d); transition: width .1s linear; }
+kbd { display: inline-block; padding: 0 6px; border-radius: 5px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); font: inherit; font-size: 12px; }
+.state-tag { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); padding: 4px 14px; border-radius: 999px; background: rgba(30,12,36,.55); border: 1px solid rgba(255,200,140,.35); font-size: 14px; transition: background .15s, transform .15s; }
+.state-tag.swing { background: rgba(220, 80, 60, .75); transform: translateX(-50%) scale(1.06); }
+.aim-mark { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border: 2px solid rgba(255, 240, 200, .9); border-radius: 50%; pointer-events: none; box-shadow: 0 0 10px rgba(255, 200, 120, .8); }
+.aim-mark::after { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #fff3d0; }
+.pop { position: absolute; transform: translate(-50%, -50%); font-weight: 800; font-size: 26px; color: #ffe08a; text-shadow: 0 2px 6px rgba(0,0,0,.6); pointer-events: none; animation: popUp 1.8s ease-out forwards; white-space: nowrap; }
+.pop.miss { color: #ffb0a0; font-size: 18px; }
+@keyframes popUp { 0% { opacity: 0; transform: translate(-50%, -30%) scale(.6); } 12% { opacity: 1; transform: translate(-50%, -60%) scale(1.2); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -180%) scale(1); } }
+.toast { position: absolute; left: 50%; top: 22%; transform: translateX(-50%); padding: 8px 18px; border-radius: 10px; background: rgba(30,12,36,.75); border: 1px solid rgba(255,200,140,.4); font-size: 16px; pointer-events: none; }
+.toast.show { animation: toastIn .25s ease-out; }
+@keyframes toastIn { from { opacity: 0; transform: translate(-50%, 10px); } to { opacity: 1; transform: translateX(-50%); } }
+.touch { position: absolute; inset: 0; pointer-events: none; }
+.joy { position: absolute; left: 24px; bottom: 28px; width: 130px; height: 130px; border-radius: 50%; background: rgba(255,255,255,.12); border: 2px solid rgba(255,255,255,.35); pointer-events: auto; touch-action: none; }
+.joy.active { background: rgba(255, 200, 140, .22); border-color: #ffd7a0; }
+.joy .knob { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: rgba(255,255,255,.55); transition: background .1s; }
+.joy.active .knob { background: #ffe0b0; }
+.tbtn { position: absolute; border-radius: 50%; border: 2px solid rgba(255,255,255,.45); color: #fff; font: inherit; font-weight: 700; pointer-events: auto; touch-action: none; transition: transform .08s, background .08s, box-shadow .08s; }
+.tbtn.web { right: 24px; bottom: 40px; width: 104px; height: 104px; font-size: 18px; background: rgba(220, 70, 60, .55); }
+.tbtn.jump { right: 140px; bottom: 96px; width: 72px; height: 72px; font-size: 18px; background: rgba(70, 120, 220, .55); }
+.tbtn.pressed { transform: scale(.9); box-shadow: 0 0 0 6px rgba(255, 230, 170, .35), 0 0 24px rgba(255, 200, 120, .8); }
+.tbtn.web.pressed { background: rgba(255, 110, 80, .9); }
+.tbtn.jump.pressed { background: rgba(110, 160, 255, .9); }
+.overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(20, 8, 26, .55); }
+.overlay[hidden] { display: none; }
+.card { width: min(460px, 90vw); background: rgba(36, 16, 42, .92); border: 1px solid rgba(255, 200, 140, .4); border-radius: 16px; padding: 22px 26px; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.card h1 { margin: 0 0 6px; font-size: 30px; color: #ffd7a0; }
+.card .sub { margin: 0 0 10px; opacity: .85; }
+.card ul { text-align: left; line-height: 1.7; padding-left: 20px; }
+.card button { margin-top: 8px; padding: 10px 30px; font: inherit; font-size: 18px; font-weight: 700; color: #3a1420; background: linear-gradient(180deg, #ffe0a0, #ff9a5a); border: none; border-radius: 999px; cursor: pointer; transition: transform .08s, filter .08s; }
+.card button:active { transform: scale(.94); filter: brightness(.9); }
+.card button:disabled { opacity: .5; cursor: default; }
+.load { margin-top: 6px; font-size: 13px; opacity: .8; }
+.tip { font-size: 12px; opacity: .65; margin: 10px 0 0; }
+@media (pointer: coarse), (max-width: 760px) { .help { display: none; } .score-panel, .speed-panel { font-size: 12px; padding: 6px 9px; min-width: 110px; } .row b { font-size: 15px; } }

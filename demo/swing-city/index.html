@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>蛛丝摆荡 · 黄昏城市</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="speedLines" class="speed-lines"></div>
+  <div id="hitFlash" class="hit-flash"></div>
+
+  <div id="hud">
+    <div class="panel score-panel">
+      <div class="row"><span>光环</span><b id="scoreText">0 / 0</b></div>
+      <div class="row"><span>计时</span><b id="timeText">00:00.0</b></div>
+      <div class="row best"><span>最佳</span><b id="bestText">—</b></div>
+    </div>
+    <div class="panel speed-panel">
+      <div class="row"><span>速度</span><b id="speedText">0</b><small> m/s</small></div>
+      <div class="bar"><div id="speedFill" class="fill"></div></div>
+      <div class="row small"><span>高度</span><b id="heightText">0</b><small> m</small></div>
+    </div>
+    <div class="panel help" id="helpPanel">
+      <div class="label">操作说明</div>
+      <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 跑动 · <kbd>J</kbd> 跳跃</div>
+      <div><kbd>鼠标左键</kbd> 或 <kbd>空格</kbd> 按住发射蛛丝摆荡，松开脱绳飞出</div>
+      <div><kbd>R</kbd> 回到楼顶 · 穿过空中光环得分</div>
+    </div>
+    <div id="stateTag" class="state-tag">在楼顶</div>
+  </div>
+
+  <div id="aimMark" class="aim-mark" hidden></div>
+  <div id="popLayer"></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <div id="touch" class="touch" hidden>
+    <div id="joy" class="joy"><div id="joyKnob" class="knob"></div></div>
+    <button id="btnWeb" class="tbtn web">发射<br>蛛丝</button>
+    <button id="btnJump" class="tbtn jump">跳</button>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <div class="card">
+      <h1>蛛丝摆荡</h1>
+      <p class="sub">黄昏城市里的第三人称网页 3D 摆荡小游戏</p>
+      <ul>
+        <li>在楼顶或空中<b>按住鼠标左键或空格</b>，向前上方最近的楼发射蛛丝</li>
+        <li>摆到弧线前上方时<b>松开</b>，借惯性飞出去</li>
+        <li>穿过空中的<b>光环</b>得分，穿完全部光环用时越短越好</li>
+      </ul>
+      <div id="loadText" class="load">正在加载主角模型…</div>
+      <button id="startBtn" disabled>开始摆荡</button>
+      <p class="tip" id="qualityTip"></p>
+    </div>
+  </div>
+
+  <div id="endScreen" class="overlay" hidden>
+    <div class="card">
+      <h1>全部光环穿完！</h1>
+      <p id="endText" class="sub"></p>
+      <button id="restartBtn">再来一局</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

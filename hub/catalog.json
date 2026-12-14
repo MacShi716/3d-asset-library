@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T02:59:45.160Z",
+  "generatedAt": "2026-12-14T04:44:46.189Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 27,
-  "modelCount": 303,
+  "packCount": 28,
+  "modelCount": 314,
   "formatTotals": {
-    "glb": 303,
+    "glb": 314,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 21,
-    "obj": 21
+    "fbx": 32,
+    "obj": 32
   },
   "packs": [
     {
@@ -10596,6 +10596,443 @@
       ]
     },
     {
+      "id": "shaoxing-water-town-pack",
+      "name": "绍兴水乡 3D 场景包",
+      "nameEn": "Shaoxing Water Town 3D Scene Pack",
+      "version": "1.0",
+      "generated": "2026-12-14 12:23 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 11,
+      "watertightCount": 0,
+      "triangleTotal": 9214,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "shaoxing-water-town-pack/house-matou-a",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "house-matou-a",
+          "name": "白墙黛瓦民居 A（单层马头墙）",
+          "nameEn": "Jiangnan House A (single-storey, horse-head gables)",
+          "description": "单层三开间江南民居：白墙、黛瓦双坡屋面，两端是两级阶梯的马头墙（封火墙），正面木格窗和木板门，底部石砌墙裙。正面朝 glTF +Z。",
+          "category": "民居",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 7780,
+            "y": 5785.3,
+            "z": 4990,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1084,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/house-matou-a/house-matou-a.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/house-matou-a/house-matou-a.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/house-matou-a/house-matou-a.fbx",
+            "obj": "../shaoxing-water-town-pack/models/house-matou-a/house-matou-a.obj",
+            "mtl": "../shaoxing-water-town-pack/models/house-matou-a/house-matou-a.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 63388,
+            "fbx": 30444,
+            "obj": 37587,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/house-matou-b",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "house-matou-b",
+          "name": "白墙黛瓦民居 B（两层临河）",
+          "nameEn": "Jiangnan House B (two-storey, riverside)",
+          "description": "两层临河民居：上层向外挑出并带木栏杆，下层临水面开木格窗，两端是三级马头墙，屋面黛瓦。正面朝 glTF +Z。",
+          "category": "民居",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 6980,
+            "y": 6280,
+            "z": 7890,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/house-matou-b/house-matou-b.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/house-matou-b/house-matou-b.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/house-matou-b/house-matou-b.fbx",
+            "obj": "../shaoxing-water-town-pack/models/house-matou-b/house-matou-b.obj",
+            "mtl": "../shaoxing-water-town-pack/models/house-matou-b/house-matou-b.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 79688,
+            "fbx": 32684,
+            "obj": 47795,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/house-riverside-c",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "house-riverside-c",
+          "name": "白墙黛瓦民居 C（临河石阶）",
+          "nameEn": "Jiangnan House C (riverside stone steps)",
+          "description": "临河民居：侧面是一级马头墙，临河一面开侧门，门前石阶（河埠头）一级级下到水面，可供船停靠上下。石阶朝 glTF +Z。",
+          "category": "民居",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 7050,
+            "y": 8092.2,
+            "z": 6000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/house-riverside-c/house-riverside-c.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/house-riverside-c/house-riverside-c.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/house-riverside-c/house-riverside-c.fbx",
+            "obj": "../shaoxing-water-town-pack/models/house-riverside-c/house-riverside-c.obj",
+            "mtl": "../shaoxing-water-town-pack/models/house-riverside-c/house-riverside-c.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 51124,
+            "fbx": 31004,
+            "obj": 28844,
+            "mtl": 1866
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/stone-arch-bridge",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "stone-arch-bridge",
+          "name": "单孔石拱桥",
+          "nameEn": "Single-arch Stone Bridge",
+          "description": "单孔石拱桥：半圆形石拱、两侧石阶桥面和石栏杆，桥堍有石砌护岸。造型取江南水乡常见的单孔石拱桥样式，不是某一座桥的精确复原。桥身沿 X 轴跨越河道。",
+          "category": "桥梁",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 11600,
+            "y": 3500,
+            "z": 6600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1296,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/stone-arch-bridge/stone-arch-bridge.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/stone-arch-bridge/stone-arch-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/stone-arch-bridge/stone-arch-bridge.fbx",
+            "obj": "../shaoxing-water-town-pack/models/stone-arch-bridge/stone-arch-bridge.obj",
+            "mtl": "../shaoxing-water-town-pack/models/stone-arch-bridge/stone-arch-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 69836,
+            "fbx": 29228,
+            "obj": 47936,
+            "mtl": 595
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/wupeng-boat",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "wupeng-boat",
+          "name": "乌篷船（船尾船夫摇橹）",
+          "nameEn": "Black-awning Boat (Wupeng) with Boatman",
+          "description": "绍兴乌篷船：深色木船体，船头船尾上翘，中间是黑色半圆形竹篷；船尾坐着一位戴乌毡帽的船夫，手握船橹。船橹是单独节点 Oar，原点在橹销处，可以绕橹销摆动做摇橹动画。船头朝 glTF -X。",
+          "category": "船只",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 6390.5,
+            "y": 3100.5,
+            "z": 2552,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 784,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/wupeng-boat/wupeng-boat.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/wupeng-boat/wupeng-boat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/wupeng-boat/wupeng-boat.fbx",
+            "obj": "../shaoxing-water-town-pack/models/wupeng-boat/wupeng-boat.obj",
+            "mtl": "../shaoxing-water-town-pack/models/wupeng-boat/wupeng-boat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 50480,
+            "fbx": 37964,
+            "obj": 32704,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/riverside-tavern",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "riverside-tavern",
+          "name": "临河小酒馆（招牌与酒旗）",
+          "nameEn": "Riverside Tavern with Signboard and Wine Flag",
+          "description": "临河小酒馆：白墙黛瓦、敞开的木柜台门面，门口挂竖式黑底金字招牌和一面白色「酒」字旗，门前摆着条凳和酒坛。招牌和酒旗上的字是本机用字体渲染的贴图，仿的是江南老酒馆常见的样式，不是任何真实店铺的标识。正面朝 glTF +Z。",
+          "category": "酒馆",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌和酒旗为本机渲染的文字贴图",
+          "dimensions": {
+            "x": 7975,
+            "y": 6995.8,
+            "z": 5090,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1262,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/riverside-tavern/riverside-tavern.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/riverside-tavern/riverside-tavern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/riverside-tavern/riverside-tavern.fbx",
+            "obj": "../shaoxing-water-town-pack/models/riverside-tavern/riverside-tavern.obj",
+            "mtl": "../shaoxing-water-town-pack/models/riverside-tavern/riverside-tavern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 121860,
+            "fbx": 54204,
+            "obj": 42870,
+            "mtl": 2400
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/canal-section",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "canal-section",
+          "name": "河道一段（含两侧石砌驳岸）",
+          "nameEn": "Canal Section with Stone Embankments",
+          "description": "长 12 m 的河道段，水面宽约 7 m，两侧是石砌驳岸，驳岸顶与沿河路齐平；沿 X 轴首尾拼接。水面是单独材质，网页里会让它流动反光。",
+          "category": "河道",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 12000,
+            "y": 8300,
+            "z": 1690,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/canal-section/canal-section.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/canal-section/canal-section.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/canal-section/canal-section.fbx",
+            "obj": "../shaoxing-water-town-pack/models/canal-section/canal-section.obj",
+            "mtl": "../shaoxing-water-town-pack/models/canal-section/canal-section.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 24972,
+            "fbx": 21164,
+            "obj": 14417,
+            "mtl": 774
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/stone-slab-path",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "stone-slab-path",
+          "name": "石板沿河路",
+          "nameEn": "Stone Slab Riverside Path",
+          "description": "宽 3 m、长 6 m 的石板路，路面由大小不一的青石板铺成，临河一侧有石栏柱；可沿 X 轴拼接。",
+          "category": "道路",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 6000,
+            "y": 3000,
+            "z": 1150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/stone-slab-path/stone-slab-path.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/stone-slab-path/stone-slab-path.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/stone-slab-path/stone-slab-path.fbx",
+            "obj": "../shaoxing-water-town-pack/models/stone-slab-path/stone-slab-path.obj",
+            "mtl": "../shaoxing-water-town-pack/models/stone-slab-path/stone-slab-path.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 22760,
+            "fbx": 20716,
+            "obj": 12694,
+            "mtl": 778
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/weeping-willow",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "weeping-willow",
+          "name": "垂柳",
+          "nameEn": "Weeping Willow",
+          "description": "约 5.5 m 高的垂柳：弯曲的树干，顶部枝条向四周散开，柳条一束束垂下来。",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 4854.4,
+            "y": 5057.6,
+            "z": 4669.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/weeping-willow/weeping-willow.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/weeping-willow/weeping-willow.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/weeping-willow/weeping-willow.fbx",
+            "obj": "../shaoxing-water-town-pack/models/weeping-willow/weeping-willow.obj",
+            "mtl": "../shaoxing-water-town-pack/models/weeping-willow/weeping-willow.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 61544,
+            "fbx": 39100,
+            "obj": 50786,
+            "mtl": 786
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/red-lantern",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "red-lantern",
+          "name": "红灯笼",
+          "nameEn": "Red Lantern",
+          "description": "直径约 0.5 m 的红灯笼，上下有金色盖，下面垂着穗子，顶部有挂钩，可挂在屋檐下。灯笼材质名为 lantern_red，网页傍晚模式会让它发光。",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 526.5,
+            "y": 526.5,
+            "z": 1330,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 300,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/red-lantern/red-lantern.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/red-lantern/red-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/red-lantern/red-lantern.fbx",
+            "obj": "../shaoxing-water-town-pack/models/red-lantern/red-lantern.obj",
+            "mtl": "../shaoxing-water-town-pack/models/red-lantern/red-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 19076,
+            "fbx": 21820,
+            "obj": 12833,
+            "mtl": 772
+          }
+        },
+        {
+          "id": "shaoxing-water-town-pack/yellow-wine-jars",
+          "packId": "shaoxing-water-town-pack",
+          "packName": "绍兴水乡 3D 场景包",
+          "slug": "yellow-wine-jars",
+          "name": "黄酒坛（一组三坛）",
+          "nameEn": "Yellow Rice Wine Jars (set of three)",
+          "description": "三只深褐色陶酒坛，坛口封着红褐色泥头或盖子，是江南常见的酒坛样式。",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1172.1,
+            "y": 1326.5,
+            "z": 741.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shaoxing-water-town-pack/models/yellow-wine-jars/yellow-wine-jars.png",
+          "formats": {
+            "glb": "../shaoxing-water-town-pack/models/yellow-wine-jars/yellow-wine-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shaoxing-water-town-pack/models/yellow-wine-jars/yellow-wine-jars.fbx",
+            "obj": "../shaoxing-water-town-pack/models/yellow-wine-jars/yellow-wine-jars.obj",
+            "mtl": "../shaoxing-water-town-pack/models/yellow-wine-jars/yellow-wine-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 21748,
+            "fbx": 20476,
+            "obj": 13914,
+            "mtl": 408
+          }
+        }
+      ]
+    },
+    {
       "id": "study-daily-pack",
       "name": "书桌学习与日常随身收纳 3D 打印包",
       "nameEn": null,
@@ -11426,8 +11863,5 @@
       ]
     }
   ],
-  "warnings": [
-    "skip demo: no manifest.json (未完工或非资产包)",
-    "skip shaoxing-water-town-pack: no manifest.json (未完工或非资产包)"
-  ]
+  "warnings": []
 }

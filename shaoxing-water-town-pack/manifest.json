@@ -1,0 +1,560 @@
+{
+ "name": "shaoxing-water-town-pack",
+ "title_zh": "绍兴水乡 3D 场景包",
+ "title_en": "Shaoxing Water Town 3D Scene Pack",
+ "version": "1.0",
+ "generated": "2026-12-14 12:23 KST",
+ "asset_type": "场景展示资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型、材质和招牌贴图为本机程序化生成的原创内容，未下载外部模型或图片。招牌文字「水乡酒家」「太白酒坊」「酒」为虚构店名和通用字样。",
+ "demo": "../../demo/shaoxing/index.html（计划发布地址 https://macshi716.github.io/3d-asset-library/demo/shaoxing/）",
+ "count": 11,
+ "triangles_total": 9214,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "house-matou-a",
+   "name_zh": "白墙黛瓦民居 A（单层马头墙）",
+   "name_en": "Jiangnan House A (single-storey, horse-head gables)",
+   "category": "民居",
+   "description": "单层三开间江南民居：白墙、黛瓦双坡屋面，两端是两级阶梯的马头墙（封火墙），正面木格窗和木板门，底部石砌墙裙。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 7.78,
+    "y": 4.99,
+    "z": 5.785,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    7780.0,
+    5785.3,
+    4990.0
+   ],
+   "triangles": 1084,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "house-matou-a"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/house-matou-a/house-matou-a.glb",
+    "fbx": "models/house-matou-a/house-matou-a.fbx",
+    "obj": "models/house-matou-a/house-matou-a.obj",
+    "mtl": "models/house-matou-a/house-matou-a.mtl",
+    "png": "models/house-matou-a/house-matou-a.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     7.78,
+     4.99,
+     5.7853
+    ]
+   }
+  },
+  {
+   "slug": "house-matou-b",
+   "name_zh": "白墙黛瓦民居 B（两层临河）",
+   "name_en": "Jiangnan House B (two-storey, riverside)",
+   "category": "民居",
+   "description": "两层临河民居：上层向外挑出并带木栏杆，下层临水面开木格窗，两端是三级马头墙，屋面黛瓦。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 6.98,
+    "y": 7.89,
+    "z": 6.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6980.0,
+    6280.0,
+    7890.0
+   ],
+   "triangles": 1392,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "house-matou-b"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/house-matou-b/house-matou-b.glb",
+    "fbx": "models/house-matou-b/house-matou-b.fbx",
+    "obj": "models/house-matou-b/house-matou-b.obj",
+    "mtl": "models/house-matou-b/house-matou-b.mtl",
+    "png": "models/house-matou-b/house-matou-b.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.98,
+     7.89,
+     6.28
+    ]
+   }
+  },
+  {
+   "slug": "house-riverside-c",
+   "name_zh": "白墙黛瓦民居 C（临河石阶）",
+   "name_en": "Jiangnan House C (riverside stone steps)",
+   "category": "民居",
+   "description": "临河民居：侧面是一级马头墙，临河一面开侧门，门前石阶（河埠头）一级级下到水面，可供船停靠上下。石阶朝 glTF +Z。",
+   "dimensions": {
+    "x": 7.05,
+    "y": 6.0,
+    "z": 8.092,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    7050.0,
+    8092.2,
+    6000.0
+   ],
+   "triangles": 824,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在房屋底面中心；石阶向下延伸到 z≈-1.2 m",
+   "nodes": [
+    "house-riverside-c"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/house-riverside-c/house-riverside-c.glb",
+    "fbx": "models/house-riverside-c/house-riverside-c.fbx",
+    "obj": "models/house-riverside-c/house-riverside-c.obj",
+    "mtl": "models/house-riverside-c/house-riverside-c.mtl",
+    "png": "models/house-riverside-c/house-riverside-c.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     7.05,
+     6.0,
+     8.0922
+    ]
+   }
+  },
+  {
+   "slug": "stone-arch-bridge",
+   "name_zh": "单孔石拱桥",
+   "name_en": "Single-arch Stone Bridge",
+   "category": "桥梁",
+   "description": "单孔石拱桥：半圆形石拱、两侧石阶桥面和石栏杆，桥堍有石砌护岸。造型取江南水乡常见的单孔石拱桥样式，不是某一座桥的精确复原。桥身沿 X 轴跨越河道。",
+   "dimensions": {
+    "x": 11.6,
+    "y": 6.6,
+    "z": 3.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    11600.0,
+    3500.0,
+    6600.0
+   ],
+   "triangles": 1296,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在桥底中心（水面附近）",
+   "nodes": [
+    "stone-arch-bridge"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stone-arch-bridge/stone-arch-bridge.glb",
+    "fbx": "models/stone-arch-bridge/stone-arch-bridge.fbx",
+    "obj": "models/stone-arch-bridge/stone-arch-bridge.obj",
+    "mtl": "models/stone-arch-bridge/stone-arch-bridge.mtl",
+    "png": "models/stone-arch-bridge/stone-arch-bridge.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     11.6,
+     6.6,
+     3.5
+    ]
+   }
+  },
+  {
+   "slug": "wupeng-boat",
+   "name_zh": "乌篷船（船尾船夫摇橹）",
+   "name_en": "Black-awning Boat (Wupeng) with Boatman",
+   "category": "船只",
+   "description": "绍兴乌篷船：深色木船体，船头船尾上翘，中间是黑色半圆形竹篷；船尾坐着一位戴乌毡帽的船夫，手握船橹。船橹是单独节点 Oar，原点在橹销处，可以绕橹销摆动做摇橹动画。船头朝 glTF -X。",
+   "dimensions": {
+    "x": 6.391,
+    "y": 2.552,
+    "z": 3.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6390.5,
+    3100.5,
+    2552.0
+   ],
+   "triangles": 784,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在船底中心水面处",
+   "nodes": [
+    "wupeng-boat",
+    "Arms",
+    "Oar"
+   ],
+   "node_notes": {
+    "Oar": "船橹（单独网格节点），原点在橹销处，绕橹销摆动可做摇橹动画",
+    "Arms": "船夫手臂（单独网格节点）"
+   },
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/wupeng-boat/wupeng-boat.glb",
+    "fbx": "models/wupeng-boat/wupeng-boat.fbx",
+    "obj": "models/wupeng-boat/wupeng-boat.obj",
+    "mtl": "models/wupeng-boat/wupeng-boat.mtl",
+    "png": "models/wupeng-boat/wupeng-boat.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.3905,
+     2.552,
+     3.1005
+    ]
+   }
+  },
+  {
+   "slug": "riverside-tavern",
+   "name_zh": "临河小酒馆（招牌与酒旗）",
+   "name_en": "Riverside Tavern with Signboard and Wine Flag",
+   "category": "酒馆",
+   "description": "临河小酒馆：白墙黛瓦、敞开的木柜台门面，门口挂竖式黑底金字招牌和一面白色「酒」字旗，门前摆着条凳和酒坛。招牌和酒旗上的字是本机用字体渲染的贴图，仿的是江南老酒馆常见的样式，不是任何真实店铺的标识。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 7.975,
+    "y": 5.09,
+    "z": 6.996,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    7975.0,
+    6995.8,
+    5090.0
+   ],
+   "triangles": 1262,
+   "materials": 13,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌和酒旗为本机渲染的文字贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "riverside-tavern",
+    "Signboard",
+    "SignboardVertical",
+    "SignBracket",
+    "WineFlag"
+   ],
+   "node_notes": {
+    "Signboard": "门楣横匾（贴图「水乡酒家」）",
+    "SignboardVertical": "竖式招牌（贴图「太白酒坊」）",
+    "SignBracket": "竖招牌的支架",
+    "WineFlag": "「酒」字酒旗"
+   },
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/riverside-tavern/riverside-tavern.glb",
+    "fbx": "models/riverside-tavern/riverside-tavern.fbx",
+    "obj": "models/riverside-tavern/riverside-tavern.obj",
+    "mtl": "models/riverside-tavern/riverside-tavern.mtl",
+    "png": "models/riverside-tavern/riverside-tavern.png",
+    "textures": [
+     "models/riverside-tavern/sign_heng.png",
+     "models/riverside-tavern/sign_vertical.png",
+     "models/riverside-tavern/flag_jiu.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     7.975,
+     5.09,
+     6.9958
+    ]
+   }
+  },
+  {
+   "slug": "canal-section",
+   "name_zh": "河道一段（含两侧石砌驳岸）",
+   "name_en": "Canal Section with Stone Embankments",
+   "category": "河道",
+   "description": "长 12 m 的河道段，水面宽约 7 m，两侧是石砌驳岸，驳岸顶与沿河路齐平；沿 X 轴首尾拼接。水面是单独材质，网页里会让它流动反光。",
+   "dimensions": {
+    "x": 12.0,
+    "y": 1.69,
+    "z": 8.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    12000.0,
+    8300.0,
+    1690.0
+   ],
+   "triangles": 408,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在水面中心",
+   "nodes": [
+    "canal-section"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/canal-section/canal-section.glb",
+    "fbx": "models/canal-section/canal-section.fbx",
+    "obj": "models/canal-section/canal-section.obj",
+    "mtl": "models/canal-section/canal-section.mtl",
+    "png": "models/canal-section/canal-section.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     12.0,
+     1.69,
+     8.3
+    ]
+   }
+  },
+  {
+   "slug": "stone-slab-path",
+   "name_zh": "石板沿河路",
+   "name_en": "Stone Slab Riverside Path",
+   "category": "道路",
+   "description": "宽 3 m、长 6 m 的石板路，路面由大小不一的青石板铺成，临河一侧有石栏柱；可沿 X 轴拼接。",
+   "dimensions": {
+    "x": 6.0,
+    "y": 1.15,
+    "z": 3.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6000.0,
+    3000.0,
+    1150.0
+   ],
+   "triangles": 360,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在路面顶面中心",
+   "nodes": [
+    "stone-slab-path"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stone-slab-path/stone-slab-path.glb",
+    "fbx": "models/stone-slab-path/stone-slab-path.fbx",
+    "obj": "models/stone-slab-path/stone-slab-path.obj",
+    "mtl": "models/stone-slab-path/stone-slab-path.mtl",
+    "png": "models/stone-slab-path/stone-slab-path.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.0,
+     1.15,
+     3.0
+    ]
+   }
+  },
+  {
+   "slug": "weeping-willow",
+   "name_zh": "垂柳",
+   "name_en": "Weeping Willow",
+   "category": "植物",
+   "description": "约 5.5 m 高的垂柳：弯曲的树干，顶部枝条向四周散开，柳条一束束垂下来。",
+   "dimensions": {
+    "x": 4.854,
+    "y": 4.67,
+    "z": 5.058,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4854.4,
+    5057.6,
+    4669.5
+   ],
+   "triangles": 1072,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在树干底部",
+   "nodes": [
+    "weeping-willow"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/weeping-willow/weeping-willow.glb",
+    "fbx": "models/weeping-willow/weeping-willow.fbx",
+    "obj": "models/weeping-willow/weeping-willow.obj",
+    "mtl": "models/weeping-willow/weeping-willow.mtl",
+    "png": "models/weeping-willow/weeping-willow.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.8544,
+     4.6695,
+     5.0576
+    ]
+   }
+  },
+  {
+   "slug": "red-lantern",
+   "name_zh": "红灯笼",
+   "name_en": "Red Lantern",
+   "category": "装饰",
+   "description": "直径约 0.5 m 的红灯笼，上下有金色盖，下面垂着穗子，顶部有挂钩，可挂在屋檐下。灯笼材质名为 lantern_red，网页傍晚模式会让它发光。",
+   "dimensions": {
+    "x": 0.526,
+    "y": 1.33,
+    "z": 0.526,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    526.5,
+    526.5,
+    1330.0
+   ],
+   "triangles": 300,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在顶部挂钩处，灯笼向下悬挂",
+   "nodes": [
+    "red-lantern"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/red-lantern/red-lantern.glb",
+    "fbx": "models/red-lantern/red-lantern.fbx",
+    "obj": "models/red-lantern/red-lantern.obj",
+    "mtl": "models/red-lantern/red-lantern.mtl",
+    "png": "models/red-lantern/red-lantern.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     0.5265,
+     1.33,
+     0.5265
+    ]
+   }
+  },
+  {
+   "slug": "yellow-wine-jars",
+   "name_zh": "黄酒坛（一组三坛）",
+   "name_en": "Yellow Rice Wine Jars (set of three)",
+   "category": "道具",
+   "description": "三只深褐色陶酒坛，坛口封着红褐色泥头或盖子，是江南常见的酒坛样式。",
+   "dimensions": {
+    "x": 1.172,
+    "y": 0.742,
+    "z": 1.327,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1172.1,
+    1326.5,
+    741.8
+   ],
+   "triangles": 432,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "yellow-wine-jars"
+   ],
+   "node_notes": {},
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/yellow-wine-jars/yellow-wine-jars.glb",
+    "fbx": "models/yellow-wine-jars/yellow-wine-jars.fbx",
+    "obj": "models/yellow-wine-jars/yellow-wine-jars.obj",
+    "mtl": "models/yellow-wine-jars/yellow-wine-jars.mtl",
+    "png": "models/yellow-wine-jars/yellow-wine-jars.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.1721,
+     0.7418,
+     1.3265
+    ]
+   }
+  }
+ ]
+}
