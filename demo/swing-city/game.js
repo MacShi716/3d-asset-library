@@ -1,6 +1,7 @@
 // 蛛丝摆荡 · 黄昏城市：three.js 网页 3D 小游戏（核心代码自行编写；玩法思路参考开源项目 earthtojake/swing，MIT，详见 README）
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { sfx } from './audio.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -242,7 +243,7 @@ const P = {
 };
 const S = {
   state: 'loading', score: 0, time: 0, webHeld: false, attached: false, anchor: new THREE.Vector3(), ropeLen: 0,
-  swings: 0, shots: 0, misses: 0, releases: 0, landings: 0, launchT: 0, wallHits: 0, best: null, finished: false,
+  swings: 0, shots: 0, misses: 0, releases: 0, landings: 0, launchT: 0, wallHits: 0, rescues: 0, streetRescues: 0, boundaryHits: 0, idleRescues: 0, wallBounces: 0, wallKicks: 0, releaseBoosts: 0, chainSwings: 0, best: null, finished: false,
 };
 try { const b = localStorage.getItem('swing-city-best'); if (b) S.best = parseFloat(b); } catch (e) { /* 本地存储不可用时忽略 */ }
 
@@ -253,6 +254,7 @@ function groundHeightAt(x, z, feetY) {
 }
 let camYaw = Math.PI, shake = 0;
 const camPos = new THREE.Vector3(), camTarget = new THREE.Vector3();
+const pCam = new THREE.Vector3(); let pCamInit = false;
 function resetPlayer() {
   // 出生在出发楼顶朝向最近街道交叉口的那个角，面向交叉口
   const sgx = Math.sign(PITCH / 2 - 0.01), sgz = sgx;
@@ -281,6 +283,10 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'KeyJ') jump(); // 空格改为按住发射蛛丝（键盘跳跃用 J）
   if (e.code === 'KeyR') { resetPlayer(); toast('已回到出发楼顶'); }
   if (e.code === 'Enter' && S.state === 'ready') startGame();
+  if (e.code === 'Space') {
+    if (S.state === 'ready') { startGame(); spaceStarted = true; } // 开始后继续按住空格就直接发射蛛丝
+    else if (S.state === 'finished') restartGame();
+  }
 });
 window.addEventListener('keyup', (e) => keys.delete(e.code));
 window.addEventListener('blur', () => { keys.clear(); S.webHeld = false; });
@@ -319,7 +325,13 @@ if (isTouch || params.get('touch') === '1') touchUI.hidden = false;
 
 function jump() {
   if (S.state !== 'playing') return;
-  if (S.attached) { detach(true); P.vel.y += 4; return; }
+  if (S.attached) {
+    detach(true);
+    if (P.wall) { // 摆荡中贴墙：蹬墙跳，向离墙方向蹬出
+      P.vel.x += P.wall.x * 12; P.vel.z += P.wall.z * 12; P.vel.y = Math.max(P.vel.y, 0) + 9; P.wall = null; S.wallKicks++; sfx.wall(10); popText('蹬墙！');
+    } else P.vel.y += 4;
+    return;
+  }
   if (P.onGround) { P.vel.y = 10.5; P.onGround = false; playAnim('Jump', { loop: false, fade: 0.08, timeScale: 1.3 }); }
   else if (P.wall) { P.vel.x += P.wall.x * 9; P.vel.z += P.wall.z * 9; P.vel.y = 9; P.wall = null; }
 }
@@ -348,8 +360,8 @@ function findAnchor() {
   if (hv > 3) _f.set(P.vel.x / hv, 0, P.vel.z / hv);
   else _f.set(-Math.sin(camYaw), 0, -Math.cos(camYaw));
   _o.copy(P.pos); _o.y += 1.4;
-  let best = null, bestScore = -Infinity;
-  const yaws = [0, -12, 12, -24, 24, -36, 36, -50, 50];
+  const cands = [];
+  const yaws = [0, -12, 12, -24, 24, -36, 36, -50, 50, -64, 64];
   const pitches = [18, 30, 42, 54, 8, 64];
   for (const yd of yaws) for (const pd of pitches) {
     const y = THREE.MathUtils.degToRad(yd), p = THREE.MathUtils.degToRad(pd);
@@ -361,19 +373,29 @@ function findAnchor() {
     if (pt.y < P.pos.y + 5) continue;
     const dist = pt.distanceTo(_o);
     if (dist < 7) continue;
-    const score = -Math.abs(yd) * 0.05 - Math.abs(pd - 36) * 0.035 - dist * 0.012 + (pt.y - P.pos.y) * 0.02;
-    if (score > bestScore) { bestScore = score; best = pt.clone(); }
+    // 挂点相对前进方向的夹角：大于 90° 说明在身后，会把主角往回拉
+    const hx = pt.x - _o.x, hz = pt.z - _o.z, hl = Math.hypot(hx, hz) || 1;
+    const fwdDot = (hx * _f.x + hz * _f.z) / hl;
+    const score = -Math.abs(yd) * 0.05 - Math.abs(pd - 36) * 0.035 - dist * 0.012 + (pt.y - P.pos.y) * 0.02 + fwdDot * 0.6;
+    cands.push({ pt: pt.clone(), score, fwdDot });
   }
-  return best;
+  if (!cands.length) return null;
+  const ahead = cands.filter((c) => c.fwdDot > 0.15); // 有前方挂点时绝不选身后的
+  const pool = ahead.length ? ahead : cands;
+  pool.sort((a, b) => b.score - a.score);
+  return pool[0].pt;
 }
 let shootCooldown = 0;
 let webMissed = false;
+let missRetryT = 0;
 let stuckT = 0;
+let spaceStarted = false;
 function tryAttach() {
   S.shots++;
+  sfx.shoot();
   const a = findAnchor();
   shootCooldown = 0.18;
-  if (!a) { S.misses++; webMissed = true; popText('没挂上', true); return; }
+  if (!a) { S.misses++; webMissed = true; sfx.miss(); popText('没挂上', true); return; }
   S.anchor.copy(a);
   const chest = P.pos.clone(); chest.y += 1.3;
   const dist0 = chest.distanceTo(a);
@@ -381,26 +403,62 @@ function tryAttach() {
   // 地面/低处发射时收短蛛丝，把主角拉起来
   if (P.pos.y < 12) S.ropeLen = Math.max(6, dist0 * 0.72);
   S.launchT = P.pos.y < 12 ? 0.9 : 0;
-  S.attached = true; S.swings++; stuckT = 0;
+  S.attached = true; S.swings++; stuckT = 0; sfx.attach();
+  if (!P.onGround && S.swings > 1) S.chainSwings++; // 空中接力换丝
   P.onGround = false; P.wall = null;
-  const hv = Math.hypot(P.vel.x, P.vel.z);
-  if (hv < 6) { _f.set(-Math.sin(camYaw), 0, -Math.cos(camYaw)); P.vel.x += _f.x * 4; P.vel.z += _f.z * 4; }
+  {
+    const chest2 = P.pos.clone(); chest2.y += 1.3;
+    const n = chest2.sub(a).normalize(); // 从挂点指向主角
+    const hv2 = Math.hypot(P.vel.x, P.vel.z);
+    const fw = hv2 > 3 ? new THREE.Vector3(P.vel.x / hv2, 0, P.vel.z / hv2) : new THREE.Vector3(-Math.sin(camYaw), 0, -Math.cos(camYaw));
+    if (hv2 < 6) {
+      // 站在楼顶/地面起步：水平向前冲出去，离开楼顶后自然下摆，不给向下的速度
+      const h = Math.hypot(a.x - P.pos.x, a.z - P.pos.z) || 1;
+      const dx = (a.x - P.pos.x) / h, dz = (a.z - P.pos.z) / h;
+      const vh = P.vel.x * dx + P.vel.z * dz;
+      if (vh < 11) { P.vel.x += dx * (11 - vh); P.vel.z += dz * (11 - vh); }
+    } else {
+      // 空中接力：沿弧线切向补一点速度，保持连贯
+      const tang = fw.clone().addScaledVector(n, -fw.dot(n));
+      if (tang.lengthSq() > 1e-4) {
+        tang.normalize();
+        const vt = P.vel.dot(tang);
+        const want = Math.min(12, P.vel.length() * 0.6);
+        if (vt < want) P.vel.addScaledVector(tang, (want - vt) * 0.5);
+      }
+    }
+  }
   hitGlow.position.copy(a); hitGlow.visible = true; hitGlowT = 0.35; hitGlow.scale.setScalar(1);
   webLine.visible = webTube.visible = true;
 }
 function detach(count) {
-  if (S.attached && count !== false) S.releases++;
+  if (S.attached && count === true) {
+    // 松手：沿当前摆荡方向给一点向前上方的加成，甩出去有冲劲；越接近最低点（速度越快、越水平）加成越明显
+    const sp = P.vel.length();
+    if (sp > 4) {
+      const horiz = Math.hypot(P.vel.x, P.vel.z) / sp; // 最低点附近接近 1
+      const boost = Math.min(7, sp * 0.16) * (0.55 + 0.45 * horiz);
+      P.vel.x += P.vel.x / sp * boost; P.vel.z += P.vel.z / sp * boost;
+      P.vel.y += 2.2 + boost * 0.45;
+      S.releaseBoosts++;
+    }
+  }
+  if (S.attached && count !== false) { S.releases++; if (count === true) sfx.release(); }
   S.attached = false;
   webLine.visible = webTube.visible = false;
 }
 
 // ---------------- 碰撞 ----------------
+let wallBounceCd = 0;
+let landSlideT = 0;
 function resolveBuildings() {
   let grounded = false;
   P.wall = null;
   for (const b of buildings) {
     if (P.pos.x < b.minX - HERO_R || P.pos.x > b.maxX + HERO_R || P.pos.z < b.minZ - HERO_R || P.pos.z > b.maxZ + HERO_R) continue;
     if (P.pos.y >= b.h - 0.01) continue;
+    // 刚从楼顶边缘离开、脚还在楼顶附近：不算撞墙，避免起步时被楼顶边缘弹偏方向
+    if (P.prev.y >= b.h - 0.05 && P.pos.y >= b.h - 1.2) continue;
     if (P.prev.y >= b.h - 0.6 && P.pos.y < b.h && P.vel.y <= 0 && P.pos.x > b.minX - 0.1 && P.pos.x < b.maxX + 0.1 && P.pos.z > b.minZ - 0.1 && P.pos.z < b.maxZ + 0.1) {
       P.pos.y = b.h; P.vel.y = 0; grounded = true; continue;
     }
@@ -413,58 +471,218 @@ function resolveBuildings() {
     else if (m === pzL) { P.pos.z = b.minZ - HERO_R; nz = -1; }
     else { P.pos.z = b.maxZ + HERO_R; nz = 1; }
     const vn = P.vel.x * nx + P.vel.z * nz;
+    const vnIn = P.vel.clone();
     if (vn < 0) {
       P.vel.x -= vn * nx; P.vel.z -= vn * nz;
       if (vn < -14) { S.wallHits++; shake = Math.min(0.6, -vn / 40); }
       P.vel.x *= 0.92; P.vel.z *= 0.92;
     }
-    if (!grounded && !S.attached) { P.wall = { x: nx, z: nz }; if (P.vel.y < -3) P.vel.y = Math.max(P.vel.y, -3.0); }
+    if (!grounded && !S.attached) {
+      P.wall = { x: nx, z: nz };
+      // 空中撞墙：不贴墙停住，按入射速度的一部分弹开，保留切向速度
+      const impact = Math.max(0, -(vnIn.x * nx + vnIn.z * nz));
+      if (impact > 2) { const out = Math.max(6, impact * 0.72); /* 空中撞墙反弹保留更多速度 */ const vnNow = P.vel.x * nx + P.vel.z * nz; P.vel.x += (out - vnNow) * nx; P.vel.z += (out - vnNow) * nz; S.wallBounces++; if (wallBounceCd <= 0) { wallBounceCd = 0.25; sfx.wall(impact); } }
+      if (P.vel.y < -3) P.vel.y = Math.max(P.vel.y, -3.0);
+    }
     else if (!grounded) {
       P.wall = { x: nx, z: nz };
-      // 摆荡中擦墙：保留较多切向速度，并稍微弹离墙面，方便顺着街道继续摆
-      P.vel.x = P.vel.x / 0.92 * 0.985 + nx * 1.5; P.vel.z = P.vel.z / 0.92 * 0.985 + nz * 1.5;
+      // 摆荡中碰墙：不再顺着墙滑，而是把撞墙前的法向速度反弹回来（至少 7 m/s 离墙），并给一点向上的速度
+      const impact = Math.max(0, -(vnIn.x * nx + vnIn.z * nz));
+      const beforeSp = vnIn.length();
+      // 沿墙切向，取撞墙前速度在墙面上的分量方向（保持前进方向，不反弹回头）
+      let tx = -nz, tz = nx;
+      let vt = vnIn.x * tx + vnIn.z * tz;
+      if (Math.abs(vt) < 0.5) { vt = P.vel.x * tx + P.vel.z * tz; }
+      const sgn = vt >= 0 ? 1 : -1;
+      const out = Math.max(9, impact * 0.6);
+      // 速度大小基本保留：按撞墙前的三维速度补足切向分量，撞墙只损失约 10%
+      const keep = Math.max(Math.abs(vt), Math.sqrt(Math.max(0, (beforeSp * 0.9) ** 2 - out * out)), 8);
+      P.vel.x = tx * sgn * keep + nx * out;
+      P.vel.z = tz * sgn * keep + nz * out;
+      P.vel.y = Math.max(P.vel.y, 1.5);
+      S.wallBounces++;
+      if (wallBounceCd <= 0) { wallBounceCd = 0.25; sfx.wall(impact); popText('反弹！', true); }
+      shake = Math.max(shake, Math.min(0.5, 0.15 + impact / 50));
     }
   }
   const g = groundHeightAt(P.pos.x, P.pos.z, P.pos.y);
   if (P.pos.y <= g) {
     if (!P.onGround && P.vel.y < -12) shake = Math.min(0.5, -P.vel.y / 50);
-    P.pos.y = g; if (P.vel.y < 0) P.vel.y = 0; grounded = true;
+    if (!P.onGround && P.vel.y < -3) sfx.land(-P.vel.y); // 落地闷响
+    const fall = -P.vel.y;
+    P.pos.y = g;
+    if (P.vel.y < 0) P.vel.y = 0;
+    // 高速落地不停死：保留水平速度，只损失一小部分，之后靠地面摩擦慢慢减速
+    if (fall > 6) { P.vel.x *= 0.97; P.vel.z *= 0.97; landSlideT = 0.9; }
+    grounded = true;
   }
   if (grounded && !P.onGround) S.landings++;
   P.onGround = grounded;
   const lim = HALF + STREET;
-  if (Math.abs(P.pos.x) > lim) { P.pos.x = Math.sign(P.pos.x) * lim; P.vel.x *= -0.3; }
-  if (Math.abs(P.pos.z) > lim) { P.pos.z = Math.sign(P.pos.z) * lim; P.vel.z *= -0.3; }
+  let hitEdge = false;
+  if (Math.abs(P.pos.x) > lim) { P.pos.x = Math.sign(P.pos.x) * lim; if (Math.abs(P.vel.x) > 0) { P.vel.x = -Math.sign(P.pos.x) * Math.abs(P.vel.x) * 0.9; } hitEdge = true; }
+  if (Math.abs(P.pos.z) > lim) { P.pos.z = Math.sign(P.pos.z) * lim; if (Math.abs(P.vel.z) > 0) { P.vel.z = -Math.sign(P.pos.z) * Math.abs(P.vel.z) * 0.9; } hitEdge = true; }
+  if (hitEdge && S.state === 'playing') { S.boundaryHits++; rescue('飞出城市边界，已送回最近的楼顶', nearestRoof()); }
+}
+
+// ---------------- 防卡死：落到街上 / 撞到城市边界时自动送回楼顶 ----------------
+let streetT = 0, idleT = 0, lastMovePos = new THREE.Vector3();
+let roofMissT = 0, roofHintCd = 0;
+function nearestRoof() {
+  let best = null, bd = Infinity;
+  for (const b of buildings) {
+    const d = Math.hypot(b.cx - P.pos.x, b.cz - P.pos.z) - Math.max(0, b.h - 40) * 0.15;
+    if (d < bd) { bd = d; best = b; }
+  }
+  return best || startB;
+}
+function placeOnRoof(b) {
+  // 站到楼顶上朝向下一个光环的一侧
+  const nr = nextRing();
+  let dx = nr ? nr.pos.x - b.cx : 1, dz = nr ? nr.pos.z - b.cz : 1;
+  const l = Math.hypot(dx, dz) || 1; dx /= l; dz /= l;
+  const ox = Math.min(b.w / 2 - 2, 6), oz = Math.min(b.d / 2 - 2, 6);
+  P.pos.set(b.cx + dx * ox, b.h, b.cz + dz * oz);
+  P.vel.set(0, 0, 0); P.prev.copy(P.pos);
+  P.onGround = true; P.wall = null; P.facing = Math.atan2(dx, dz);
+  detach(false);
+  camYaw = P.facing + Math.PI;
+  camPos.set(P.pos.x - dx * 8, P.pos.y + 4, P.pos.z - dz * 8);
+  streetT = 0; idleT = 0; lastMovePos.copy(P.pos);
+}
+function rescue(msg, roof) {
+  if (S.state !== 'playing') return;
+  placeOnRoof(roof);
+  S.rescues++;
+  toast(msg);
+  sfx.miss && sfx.miss();
+}
+function antiStuck(dt) {
+  if (S.state !== 'playing') { streetT = 0; idleT = 0; return; }
+  // 落到街道（地面）上：约 1.2 秒后送回最近楼顶
+  if (P.onGround && P.pos.y < 1.0) streetT += dt; else streetT = 0;
+  if (streetT > 1.2) { S.streetRescues++; rescue('落到街上了，已送回最近的楼顶', nearestRoof()); return; }
+  // 站在楼顶上按住发射键却一直挂不上蛛丝：超过约 4 秒给出提示，不移动主角，不影响正常站立或走动
+  const tryingWeb = S.webHeld || keys.has('Space') || keys.has('ShiftLeft') || keys.has('ShiftRight') || input.webTouch;
+  roofHintCd = Math.max(0, roofHintCd - dt);
+  if (P.onGround && P.pos.y >= 1.0 && !S.attached && tryingWeb) roofMissT += dt; else roofMissT = 0;
+  if (roofMissT > 4.0 && roofHintCd <= 0) {
+    roofHintCd = 3.0; S.roofHints = (S.roofHints || 0) + 1;
+    toast('这里挂不上蛛丝：向光环方向走到楼边再发射，或按 R 回到出发楼顶');
+  }
+  // 兜底：超过 4 秒几乎没有移动（任何卡住的情况）也送回楼顶
+  if (P.onGround && P.pos.y >= 1.0) { idleT = 0; lastMovePos.copy(P.pos); } // 站在楼顶上不动不算卡住
+  else if (P.pos.distanceTo(lastMovePos) > 1.5) { lastMovePos.copy(P.pos); idleT = 0; } else idleT += dt;
+  if (idleT > 4.0) { S.idleRescues++; rescue('好像卡住了，已送回最近的楼顶', nearestRoof()); }
 }
 
 // ---------------- 镜头 ----------------
 const CAM_DIST = 6.4, CAM_HEIGHT = 2.8; // 镜头拉近，主角在画面里更大
+let camDistSm = CAM_DIST;
+let portraitLookUp = 2.2;
+function isPortrait() { return camera.aspect < 0.85; }
+const camLook = new THREE.Vector3();
 function updateCamera(dt) {
+  const portrait = isPortrait();
   const hv = Math.hypot(P.vel.x, P.vel.z);
   if (hv > 2.5) {
     const want = Math.atan2(-P.vel.x, -P.vel.z);
     let d = want - camYaw; d = Math.atan2(Math.sin(d), Math.cos(d));
-    camYaw += d * Math.min(1, dt * (S.attached ? 3.2 : 2.2));
+    camYaw += d * Math.min(1, dt * (S.attached ? 2.4 : 1.8));
   } else if (P.onGround) {
     let d = P.facing + Math.PI - camYaw; d = Math.atan2(Math.sin(d), Math.cos(d));
     camYaw += d * Math.min(1, dt * 1.5);
   }
   const back = new THREE.Vector3(Math.sin(camYaw), 0, Math.cos(camYaw));
   const speed = P.vel.length();
-  const dist = CAM_DIST + Math.min(3, speed * 0.06);
-  const desired = P.pos.clone().addScaledVector(back, dist); desired.y += CAM_HEIGHT + (S.attached ? 0.6 : 0);
+  // 竖屏：镜头拉远、抬高，从斜上方往下看，视野角加大，主角和前方挂点都能看到
+  // 竖屏：镜头拉近、放低，在主角后上方斜看，主角清楚可见，挂点尽量留在画面里
+  const baseDist = portrait ? 9 : CAM_DIST, baseH = portrait ? 5.5 : CAM_HEIGHT;
+  const wantDist = baseDist + Math.min(portrait ? 3 : 3.5, speed * (portrait ? 0.06 : 0.08));
+  camDistSm += (wantDist - camDistSm) * (1 - Math.exp(-dt * 2.5)); // 距离平滑变化，不突跳
+  const dist = camDistSm;
+  const desired = P.pos.clone().addScaledVector(back, dist); desired.y += baseH + (S.attached ? 0.6 : 0);
+  if (portrait) {
+    // 竖屏：镜头几乎在主角正上方偏后，高度至少高过附近楼顶 6 m，从高处俯看，主角不会被楼挡住
+    let top = 0;
+    for (const b of buildings) if (Math.hypot(b.cx - P.pos.x, b.cz - P.pos.z) < 45) top = Math.max(top, b.h);
+    desired.y = Math.max(desired.y, P.pos.y + 5.5);
+  }
+  // 竖屏：镜头向侧面偏一点，斜着看街道，减少正后方正对楼面时整屏是墙
+  // 竖屏不再向侧面偏：侧偏会把镜头推进旁边的楼，整屏变成墙面
   const chest = P.pos.clone(); chest.y += 1.5;
   const dir = desired.clone().sub(chest); const len = dir.length(); dir.normalize();
   const hit = castBuildings(chest, dir, len + 0.5);
-  if (hit && hit.distance < len) desired.copy(chest).addScaledVector(dir, Math.max(1.2, hit.distance - 0.6));
+  if (hit && hit.distance < len) {
+    if (portrait) {
+      // 竖屏被楼挡住时优先抬高镜头越过楼顶，而不是贴到墙上
+      // 保持后退距离，只抬到刚好越过身后的楼顶一点，避免镜头升得太高变成俯视楼顶
+      // 身后是高楼时抬到楼顶之上，从斜上方俯看，不再贴着墙面
+      desired.copy(chest).addScaledVector(back, dist);
+      desired.y = Math.max(desired.y, hit.point.y + 4.0);
+    } else desired.copy(chest).addScaledVector(dir, Math.max(1.2, hit.distance - 0.6));
+  }
   if (desired.y < 0.8) desired.y = 0.8;
-  camPos.lerp(desired, 1 - Math.exp(-dt * 7));
+  camPos.lerp(desired, 1 - Math.exp(-dt * 5.5));
+  if (portrait) {
+    // 竖屏：镜头平滑后仍可能扫进楼里或贴着墙，发现离墙太近就立刻抬到该楼楼顶之上
+    for (const b of buildings) {
+      if (camPos.x > b.minX - 1.2 && camPos.x < b.maxX + 1.2 && camPos.z > b.minZ - 1.2 && camPos.z < b.maxZ + 1.2 && camPos.y < b.h + 2.5) {
+        camPos.y = b.h + 3.0;
+      }
+    }
+  }
+  if (portrait) {
+    // 竖屏：主角和镜头之间如果隔着楼（镜头在楼的另一侧），画面会被墙占满；把镜头沿连线拉回到楼的近侧
+    const hc = P.pos.clone(); hc.y += 1.5;
+    const cd = camPos.clone().sub(hc); const cl = cd.length();
+    if (cl > 1) {
+      cd.multiplyScalar(1 / cl);
+      const hb = castBuildings(hc, cd, cl);
+      if (hb && hb.distance < cl - 0.5) camPos.copy(hc).addScaledVector(cd, Math.max(2.5, hb.distance - 1.0));
+    }
+  }
+  if (portrait) {
+    // 竖屏专用机位：挂丝时站在「挂点→主角」连线的延长线上、主角后上方，主角和挂点都在镜头前方；
+    // 距离随主角到挂点的距离拉开，保证两者都落在竖屏较窄的视野里
+    const chest = P.pos.clone(); chest.y += 1.2;
+    let bx = back.x, bz = back.z, span = 12;
+    if (S.attached) {
+      bx = chest.x - S.anchor.x; bz = chest.z - S.anchor.z;
+      const bl = Math.hypot(bx, bz);
+      if (bl > 0.5) { bx /= bl; bz /= bl; } else { bx = back.x; bz = back.z; }
+      span = chest.distanceTo(S.anchor);
+    } else if (hv > 2.5) { bx = -P.vel.x / hv; bz = -P.vel.z / hv; }
+    const d = Math.max(9, Math.min(26, span * 0.75 + 4));
+    const want = new THREE.Vector3(chest.x + bx * d, chest.y + 3.5 + d * 0.12, chest.z + bz * d);
+    // 机位若落在楼里，沿连线往主角方向收回
+    const cd = want.clone().sub(chest); const cl = cd.length(); cd.multiplyScalar(1 / cl);
+    const hb = castBuildings(chest, cd, cl);
+    if (hb && hb.distance < cl - 0.5) want.copy(chest).addScaledVector(cd, Math.max(3, hb.distance - 1.0));
+    if (!pCamInit) { pCam.copy(want); pCamInit = true; }
+    pCam.lerp(want, 1 - Math.exp(-dt * 4.0));
+    camPos.copy(pCam);
+  }
   camera.position.copy(camPos);
-  if (shake > 0) { camera.position.x += (Math.random() - 0.5) * shake; camera.position.y += (Math.random() - 0.5) * shake; shake = Math.max(0, shake - dt * 2); }
+  shake = 0; // 镜头不再抖动
   camTarget.copy(P.pos); camTarget.y += 1.6; camTarget.addScaledVector(P.vel, 0.08);
-  camera.lookAt(camTarget);
+  camLook.copy(camTarget);
+  if (portrait) {
+    // 竖屏：看向主角上方一点，主角落在画面偏下，前方挂点/光环在上方，两者同时可见
+    // 竖屏高空俯视：看向主角本身（略微朝挂点方向偏一点），主角在画面中间偏下，蛛丝和挂点方向都看得到
+    if (S.attached) {
+      // 看向主角与挂点之间偏主角一侧，两者都尽量在画面里
+      camLook.copy(P.pos); camLook.y += 1.2;
+      camLook.lerp(S.anchor, 0.26);
+    } else {
+      camLook.set(P.pos.x, P.pos.y + 1.2, P.pos.z);
+      if (hv > 2) { camLook.x += P.vel.x / hv * 4; camLook.z += P.vel.z / hv * 4; }
+    }
+  }
+  camera.lookAt(camLook);
   sky.position.copy(camera.position);
-  const fov = BASE_FOV + Math.min(18, Math.max(0, speed - 8) * 0.55);
+  const baseFov = portrait ? 74 : BASE_FOV;
+  const fov = baseFov + Math.min(portrait ? 8 : 18, Math.max(0, speed - 8) * 0.55);
   camera.fov += (fov - camera.fov) * Math.min(1, dt * 4);
   camera.updateProjectionMatrix();
   sun.target.position.copy(P.pos); sun.position.copy(P.pos).add(new THREE.Vector3(-90, 60, -130));
@@ -504,6 +722,7 @@ function checkRings() {
         r.torus.material.color.setHex(0x7dffb0); r.torus.material.emissive.setHex(0x2fdc80); r.glow.visible = false;
         popText('+1 光环 ' + S.score + '/' + rings.length, false, r.pos.clone());
         flashScreen();
+        sfx.ring();
         updateHud();
         if (S.score >= rings.length) finish();
       }
@@ -517,8 +736,14 @@ function finish() {
   if (S.best == null || t < S.best) { S.best = t; rec = true; try { localStorage.setItem('swing-city-best', String(t)); } catch (e) {} }
   updateHud();
   $('endText').textContent = '用时 ' + fmtTime(t) + '，摆荡 ' + S.swings + ' 次' + (rec ? '，新纪录！' : '，最佳 ' + fmtTime(S.best));
+  $('endTime').textContent = fmtTime(t);
+  $('endBest').textContent = fmtTime(S.best);
+  $('endRecord').hidden = !rec;
+  $('endSwings').textContent = String(S.swings);
   $('endScreen').hidden = false;
+  sfx.finish();
 }
+function restartGame() { $('endScreen').hidden = true; resetGame(); S.state = 'playing'; }
 
 // ---------------- 主循环 ----------------
 const GRAV = 24, RUN_SPEED = 9, AIR_ACC = 10;
@@ -541,32 +766,36 @@ function step(dt) {
   P.prev.copy(P.pos);
   const wantWeb = S.webHeld || keys.has('Space') || keys.has('ShiftLeft') || keys.has('ShiftRight') || input.webTouch;
   shootCooldown -= dt;
-  if (!wantWeb) webMissed = false; // 松开后才能再次尝试，避免按住时反复提示「没挂上」
+  if (!wantWeb) { webMissed = false; missRetryT = 0; }
+  // 按住不放时如果上次没挂上，每 0.4 秒自动再试一次：在楼顶按住也不会一直挂不上而卡住
+  if (wantWeb && webMissed && !S.attached) { missRetryT += dt; if (missRetryT >= 0.4) { webMissed = false; missRetryT = 0; } }
   if (wantWeb && !S.attached && !webMissed && shootCooldown <= 0) tryAttach();
   if (!wantWeb && S.attached) detach(true);
 
   const mv = moveInput();
   if (P.onGround && !S.attached) {
     const tx = mv.x * RUN_SPEED, tz = mv.z * RUN_SPEED;
-    const k = Math.min(1, dt * (mv.len > 0.05 ? 10 : 8));
+    landSlideT = Math.max(0, landSlideT - dt);
+    const k = Math.min(1, dt * (mv.len > 0.05 ? 10 : (landSlideT > 0 ? 1.6 : 8)));
     P.vel.x += (tx - P.vel.x) * k; P.vel.z += (tz - P.vel.z) * k;
     if (mv.len > 0.05) P.facing = Math.atan2(mv.x, mv.z);
   } else {
     P.vel.y -= GRAV * dt;
-    if (!S.attached) { P.vel.x += mv.x * AIR_ACC * dt; P.vel.z += mv.z * AIR_ACC * dt; }
+    if (!S.attached) { P.vel.x += mv.x * AIR_ACC * 1.5 * dt; P.vel.z += mv.z * AIR_ACC * 1.5 * dt; }
     else {
-      P.vel.x += mv.x * 6 * dt; P.vel.z += mv.z * 6 * dt;
+      // 摆荡中转向力度加大，能在撞墙反弹后拐向下一个光环
+      P.vel.x += mv.x * 16 * dt; P.vel.z += mv.z * 16 * dt;
       const chest = P.pos.clone(); chest.y += 1.3;
       const toA = S.anchor.clone().sub(chest).normalize();
-      P.vel.addScaledVector(toA, 5 * dt);
+      void toA; // 不再额外往挂点拉，弧线完全由重力和绳长约束决定，最低点自然最快
       // 只在还有摆动速度时缓慢收绳，停住时不收，避免被一直拉到挂点
       if (S.launchT > 0) { S.launchT -= dt; S.ropeLen = Math.max(5, S.ropeLen - 16 * dt); P.vel.y += 30 * dt; }
-      else if (P.vel.length() > 3 && !P.wall) S.ropeLen = Math.max(5, S.ropeLen - 1.0 * dt);
+      else if (P.vel.length() > 3 && !P.wall) S.ropeLen = Math.max(5, S.ropeLen - 0.6 * dt);
       stuckT = P.vel.length() < 1.2 ? stuckT + dt : 0;
       if (stuckT > 1.0) { detach(true); stuckT = 0; popText('蛛丝松开', true); }
     }
-    P.vel.x *= 1 - 0.04 * dt; P.vel.z *= 1 - 0.04 * dt;
-    const sp = P.vel.length(); if (sp > 55) P.vel.multiplyScalar(55 / sp);
+    P.vel.x *= 1 - 0.015 * dt; P.vel.z *= 1 - 0.015 * dt;
+    const sp = P.vel.length(); if (sp > 60) P.vel.multiplyScalar(60 / sp);
   }
   P.pos.addScaledVector(P.vel, dt);
 
@@ -577,7 +806,13 @@ function step(dt) {
       const n = d.multiplyScalar(1 / dist);
       P.pos.addScaledVector(n, -(dist - S.ropeLen));
       const radial = P.vel.dot(n);
-      if (radial > 0) P.vel.addScaledVector(n, -radial);
+      if (radial > 0) {
+        // 绷紧瞬间：径向速度转为切向，保留大部分总速度（绳子有一点弹性），避免速度骤降
+        const before = P.vel.length();
+        P.vel.addScaledVector(n, -radial);
+        const after = P.vel.length();
+        if (after > 0.5 && before > after) P.vel.multiplyScalar(1 + (before / after - 1) * 0.75);
+      }
     }
   }
   resolveBuildings();
@@ -588,7 +823,9 @@ function step(dt) {
     else { P.onGround = false; P.vel.y = Math.max(P.vel.y, 3.5); }
   }
   if (P.pos.y < -5) resetPlayer();
+  antiStuck(dt);
   checkRings();
+  $('muteHud').hidden = S.state !== 'playing';
 
   const hv = Math.hypot(P.vel.x, P.vel.z);
   if (!P.onGround && hv > 1.5) P.facing = Math.atan2(P.vel.x, P.vel.z);
@@ -620,6 +857,46 @@ function frame() {
   renderer.render(scene, camera);
 }
 const handPos = new THREE.Vector3();
+// ---------------- 下一个光环指引 ----------------
+function nextRing() {
+  for (const r of rings) if (!r.done) return r;
+  return null;
+}
+function nextRingPos() { const r = nextRing(); return r ? r.pos : null; }
+const guideWorld = new THREE.Vector3(), guideCam = new THREE.Vector3();
+function updateGuide() {
+  const el = $('ringGuide'), r = nextRing();
+  if (!el) return;
+  if (S.state !== 'playing' || !r) { el.hidden = true; return; }
+  el.hidden = false;
+  guideWorld.copy(r.pos);
+  guideCam.copy(guideWorld).applyMatrix4(camera.matrixWorldInverse);
+  const behind = guideCam.z > 0;
+  _proj.copy(guideWorld).project(camera);
+  let sx = _proj.x, sy = _proj.y;
+  if (behind) { sx = -sx; sy = -sy; if (Math.abs(sx) + Math.abs(sy) < 1e-3) sy = -1; }
+  const W = window.innerWidth, H = window.innerHeight;
+  let px = (sx * 0.5 + 0.5) * W, py = (-sy * 0.5 + 0.5) * H;
+  const mx = Math.min(70, W * 0.12), myTop = 130, myBot = isPortrait() ? 250 : 150;
+  const onScreen = !behind && px > mx && px < W - mx && py > myTop && py < H - myBot;
+  let ang;
+  if (onScreen) { py -= 46; ang = Math.PI; el.classList.remove('edge'); }
+  else {
+    el.classList.add('edge');
+    const cx = W / 2, cy = H / 2;
+    let dx = px - cx, dy = py - cy;
+    if (Math.abs(dx) + Math.abs(dy) < 1e-3) dy = 1;
+    const kx = dx !== 0 ? (W / 2 - mx) / Math.abs(dx) : Infinity;
+    const ky = dy !== 0 ? (dy > 0 ? H - myBot - cy : cy - myTop) / Math.abs(dy) : Infinity;
+    const k = Math.min(kx, ky);
+    px = cx + dx * k; py = cy + dy * k;
+    ang = Math.atan2(dx, -dy);
+  }
+  el.style.transform = 'translate(' + px.toFixed(1) + 'px,' + py.toFixed(1) + 'px)';
+  $('ringGuideArrow').style.transform = 'rotate(' + ang.toFixed(3) + 'rad)';
+  $('ringGuideDist').textContent = Math.round(P.pos.distanceTo(r.pos)) + ' m';
+}
+
 function updateVisuals(dt) {
   if (S.attached) {
     if (handBone) handBone.getWorldPosition(handPos); else { handPos.copy(P.pos); handPos.y += 1.4; }
@@ -654,13 +931,23 @@ function updateVisuals(dt) {
   const label = S.attached ? '摆荡中' : P.onGround ? (P.pos.y > 1 ? '在楼顶' : '在地面') : P.wall ? '贴墙下滑' : '空中';
   if (tag.textContent !== label) tag.textContent = label;
   tag.classList.toggle('swing', S.attached);
+  sfx.wind(sp, S.state === 'playing');
+  wallBounceCd -= dt;
+  updateGuide();
   $('speedLines').style.opacity = String(Math.min(0.85, Math.max(0, (sp - 16) / 26)));
   if (toastTimer > 0) { toastTimer -= dt; if (toastTimer <= 0) $('toast').hidden = true; }
 }
 
+['pointerdown', 'keydown', 'touchstart'].forEach((ev) => window.addEventListener(ev, () => sfx.unlock(), { passive: true }));
+function updateMuteButtons() {
+  const m = sfx.isMuted();
+  for (const id of ['muteBtn', 'muteHud']) { const b = $(id); if (!b) continue; b.textContent = m ? '🔇 已静音' : '🔊 声音开'; b.setAttribute('aria-pressed', String(m)); b.classList.toggle('muted', m); }
+}
+for (const id of ['muteBtn', 'muteHud']) $(id).addEventListener('click', (e) => { e.stopPropagation(); sfx.toggleMute(); updateMuteButtons(); });
+updateMuteButtons();
 function startGame() { if (S.state !== 'ready') return; S.state = 'playing'; $('startScreen').hidden = true; }
 $('startBtn').addEventListener('click', startGame);
-$('restartBtn').addEventListener('click', () => { $('endScreen').hidden = true; resetGame(); S.state = 'playing'; });
+$('restartBtn').addEventListener('click', restartGame);
 
 loadHero().then((names) => {
   resetGame();
@@ -683,7 +970,16 @@ window.__swing = {
     ringList: rings.map((r) => ({ p: r.pos.toArray().map((v) => +v.toFixed(1)), n: r.normal.toArray().map((v) => +v.toFixed(2)), done: r.done })),
     bList: buildings.map((b) => [b.minX, b.maxX, b.minZ, b.maxZ, b.h].map((v) => +v.toFixed(1))),
     start: { x: startB.cx, z: startB.cz, h: startB.h }, handBone: handBone ? handBone.name : null, camYaw: +camYaw.toFixed(3), facing: +P.facing.toFixed(3),
+    releaseBoosts: S.releaseBoosts, chainSwings: S.chainSwings,
+    wallBounces: S.wallBounces, rescues: S.rescues, streetRescues: S.streetRescues, boundaryHits: S.boundaryHits, idleRescues: S.idleRescues, roofHints: S.roofHints || 0, wallKicks: S.wallKicks, wall: P.wall, portrait: isPortrait(), aspect: +camera.aspect.toFixed(3),
+    camPos: camera.position.toArray().map((v) => +v.toFixed(2)), best: S.best, nextRing: (() => { const r = nextRing(); return r ? r.pos.toArray() : null; })(),
+    audio: sfx.debug(),
+    screen: (() => { const pr = (v) => { const q = new THREE.Vector3().fromArray(v).project(camera); return [Math.round((q.x * 0.5 + 0.5) * window.innerWidth), Math.round((-q.y * 0.5 + 0.5) * window.innerHeight), +q.z.toFixed(3)]; }; const nr = nextRing(); return { hero: pr([P.pos.x, P.pos.y + 1.2, P.pos.z]), anchor: S.attached ? pr(S.anchor.toArray()) : null, next: nr ? pr(nr.pos.toArray()) : null }; })(),
     drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
   }),
+  // 仅测试用：把主角放到指定位置并给速度（?test=1 时测试脚本调用），用来逐个验证每个光环都能被穿过得分
+  debugPlace: (x, y, z, vx, vy, vz) => { detach(false); P.pos.set(x, y, z); P.prev.copy(P.pos); P.vel.set(vx, vy, vz); P.onGround = false; P.wall = null; streetT = 0; idleT = 0; lastMovePos.copy(P.pos); return true; },
+  debugReset: () => { restartGame(); return true; },
+  debugPassRing: (idx) => { const r = rings[idx]; if (!r || r.done) return false; r.done = true; S.score++; sfx.ring(); updateHud(); if (S.score >= rings.length) finish(); return true; },
   ropeDist: () => { const c = P.pos.clone(); c.y += 1.3; return +c.distanceTo(S.anchor).toFixed(3); },
 };

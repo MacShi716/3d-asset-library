@@ -56,3 +56,26 @@ kbd { display: inline-block; padding: 0 6px; border-radius: 5px; background: rgb
 .load { margin-top: 6px; font-size: 13px; opacity: .8; }
 .tip { font-size: 12px; opacity: .65; margin: 10px 0 0; }
 @media (pointer: coarse), (max-width: 760px) { .help { display: none; } .score-panel, .speed-panel { font-size: 12px; padding: 6px 9px; min-width: 110px; } .row b { font-size: 15px; } }
+/* 静音按钮 */
+.mute-btn { font: inherit; font-size: 14px; color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,200,140,.45); border-radius: 999px; padding: 6px 16px; cursor: pointer; transition: transform .08s, background .15s; }
+.card .mute-btn { display: block; margin: 12px auto 0; font-size: 15px; font-weight: 600; color: #fff; background: rgba(255,255,255,.12); padding: 6px 18px; }
+.mute-btn:active { transform: scale(.92); }
+.mute-btn.muted { background: rgba(120,120,140,.35); color: #ddd; }
+.hud-mute { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); pointer-events: auto; background: rgba(30,12,36,.6); z-index: 3; }
+.hud-mute:active { transform: translateX(-50%) scale(.92); }
+/* 下一个光环指引 */
+.ring-guide { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 2; width: 0; height: 0; transition: opacity .15s; }
+.ring-guide[hidden] { display: none; }
+.rg-arrow { position: absolute; left: -17px; top: -20px; width: 34px; height: 40px; background: #7dffb0; clip-path: polygon(50% 0, 100% 55%, 70% 55%, 70% 100%, 30% 100%, 30% 55%, 0 55%); filter: drop-shadow(0 0 6px rgba(80,255,150,.9)); animation: rgPulse 1s ease-in-out infinite; transform-origin: 50% 50%; }
+.ring-guide.edge .rg-arrow { background: #ffe08a; filter: drop-shadow(0 0 6px rgba(255,200,90,.9)); }
+.rg-dist { position: absolute; left: 0; top: 24px; transform: translateX(-50%); white-space: nowrap; font-size: 13px; font-weight: 700; color: #eafff2; text-shadow: 0 1px 4px #000; background: rgba(20,8,26,.5); padding: 1px 7px; border-radius: 8px; }
+@keyframes rgPulse { 0%,100% { opacity: .8; } 50% { opacity: 1; } }
+/* 成绩结算 */
+.result-rows { margin: 12px 0 6px; display: flex; flex-direction: column; gap: 6px; }
+.result-row { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 14px; border-radius: 10px; background: rgba(255,255,255,.07); font-size: 16px; }
+.result-row span { color: #ffd7a0; }
+.result-row b { font-size: 24px; font-variant-numeric: tabular-nums; }
+.record { margin: 6px 0; color: #7dffb0; font-weight: 800; font-size: 20px; animation: rgPulse .8s ease-in-out infinite; }
+.record[hidden] { display: none; }
+@media (pointer: coarse), (max-width: 760px) { .hud-mute { bottom: auto; top: 96px; font-size: 12px; padding: 4px 12px; } }
+@media (max-height: 760px) and (orientation: portrait) { .card { padding: 16px 18px; } .card h1 { font-size: 26px; } }

@@ -36,6 +36,9 @@
     <div id="stateTag" class="state-tag">在楼顶</div>
   </div>
 
+  <div id="ringGuide" class="ring-guide" hidden><div id="ringGuideArrow" class="rg-arrow"></div><span id="ringGuideDist" class="rg-dist"></span></div>
+  <button id="muteHud" hidden class="mute-btn hud-mute" type="button" aria-pressed="false">🔊 声音开</button>
+
   <div id="aimMark" class="aim-mark" hidden></div>
   <div id="popLayer"></div>
   <div id="toast" class="toast" hidden></div>
@@ -57,15 +60,25 @@
       </ul>
       <div id="loadText" class="load">正在加载主角模型…</div>
       <button id="startBtn" disabled>开始摆荡</button>
+      <button id="muteBtn" class="mute-btn" type="button" aria-pressed="false">🔊 声音开</button>
+      <p class="tip">按 <kbd>空格</kbd> 也可以直接开始</p>
       <p class="tip" id="qualityTip"></p>
     </div>
   </div>
 
   <div id="endScreen" class="overlay" hidden>
     <div class="card">
-      <h1>全部光环穿完！</h1>
-      <p id="endText" class="sub"></p>
-      <button id="restartBtn">再来一局</button>
+      <h1>成绩结算</h1>
+      <p class="sub">全部光环穿完！</p>
+      <div class="result-rows">
+        <div class="result-row"><span>用时</span><b id="endTime">—</b></div>
+        <div class="result-row"><span>最佳</span><b id="endBest">—</b></div>
+        <div class="result-row"><span>摆荡次数</span><b id="endSwings">—</b></div>
+      </div>
+      <p id="endRecord" class="record" hidden>新纪录！</p>
+      <p id="endText" class="sub" hidden></p>
+      <button id="restartBtn">重来</button>
+      <p class="tip">按 <kbd>空格</kbd> 也可以重来</p>
     </div>
   </div>
 </div>
