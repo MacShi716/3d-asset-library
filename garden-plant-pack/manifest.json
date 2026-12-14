@@ -1,0 +1,893 @@
+{
+ "name": "garden-plant-pack",
+ "title_zh": "园艺与室内种植 3D 打印库",
+ "unit": "mm",
+ "up_axis_source": "Z",
+ "generator": "forma 0.4.6 (仅离线导出；不含 forma 源码/WASM)",
+ "count": 12,
+ "all_pass": true,
+ "license_note": "模型源码（src/*.forma）与导出的 STL/GLB/STEP/PNG 为原创；forma 为 GPL-3.0，仅作离线建模工具，其源码与 WASM 未随本包分发。",
+ "parts": [
+  {
+   "id": "flower-pot-with-saucer",
+   "name_zh": "花盆 + 托盘（两件套）",
+   "name_en": "Flower Pot with Saucer",
+   "category": "花盆容器",
+   "default_material": "terracotta",
+   "highlights": "花盆上口 Ø110、底 Ø80、高 95，壁厚 ≥2.5、底厚 3，底部 5 个 Ø6 排水孔；托盘 Ø124、高 18，壁厚 2.5",
+   "dimensions_mm": {
+    "x": 242.0,
+    "y": 124.0,
+    "z": 95.0
+   },
+   "volume_mm3": 164945.0,
+   "surface_area_mm2": 99936.7,
+   "triangles": 3832,
+   "vertices": 1910,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 38747,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件并排、底面朝下平放；0.2 mm 层高；3 圈壁、15% 填充；口沿外挑下沿是短悬垂，可不开支撑",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 1170.6,
+    "bed_contact_area_mm2": 16956.2,
+    "filament_est_g_petg_100pct": 209.5
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/flower-pot-with-saucer/flower-pot-with-saucer.glb",
+    "step": "models/flower-pot-with-saucer/flower-pot-with-saucer.step",
+    "stl": "models/flower-pot-with-saucer/flower-pot-with-saucer.stl",
+    "png": "models/flower-pot-with-saucer/flower-pot-with-saucer.png"
+   },
+   "file_bytes": {
+    "glb": 112248,
+    "step": 19815,
+    "stl": 191684,
+    "png": 104234
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/flower-pot-with-saucer.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "self-watering-planter",
+   "name_zh": "自吸水花盆（储水外盆 + 种植内盆）",
+   "name_en": "Self-watering Planter",
+   "category": "花盆容器",
+   "default_material": "pp_green",
+   "highlights": "外盆 Ø120x80（壁 2.5、底 3，侧面水位观察窗）；内盆上口 Ø108，底部 8 个 Ø4 渗水孔 + 3 个 Ø12 吸水绳孔，口沿外翻边搭在外盆口沿上",
+   "dimensions_mm": {
+    "x": 255.0,
+    "y": 120.0,
+    "z": 119.0
+   },
+   "volume_mm3": 250445.4,
+   "surface_area_mm2": 173382.1,
+   "triangles": 4324,
+   "vertices": 2142,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 37612,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "两件并排、底面朝下；内盆翻边下侧为 45° 斜面，无需支撑；3 圈壁、20% 填充；吸水绳孔可穿棉绳",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 40.1,
+    "bed_contact_area_mm2": 18719.5,
+    "filament_est_g_petg_100pct": 318.1
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/self-watering-planter/self-watering-planter.glb",
+    "step": "models/self-watering-planter/self-watering-planter.step",
+    "stl": "models/self-watering-planter/self-watering-planter.stl",
+    "png": "models/self-watering-planter/self-watering-planter.png"
+   },
+   "file_bytes": {
+    "glb": 123624,
+    "step": 34423,
+    "stl": 216284,
+    "png": 80752
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/self-watering-planter.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "seedling-tray-6cell",
+   "name_zh": "育苗盘 6 格",
+   "name_en": "Seedling Tray 6-cell",
+   "category": "育苗播种",
+   "default_material": "pp_black",
+   "highlights": "170x116x46，每格 48x48、深 40，格壁 6、外壁 ≥3，底厚 6，每格底部 1 个 Ø5 排水孔",
+   "dimensions_mm": {
+    "x": 170.0,
+    "y": 116.0,
+    "z": 46.0
+   },
+   "volume_mm3": 351805.2,
+   "surface_area_mm2": 111597.4,
+   "triangles": 762,
+   "vertices": 371,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 6.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39163,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放，开口朝上；0.2 mm 层高；3 圈壁、15% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 19567.5,
+    "filament_est_g_petg_100pct": 446.8
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/seedling-tray-6cell/seedling-tray-6cell.glb",
+    "step": "models/seedling-tray-6cell/seedling-tray-6cell.step",
+    "stl": "models/seedling-tray-6cell/seedling-tray-6cell.stl",
+    "png": "models/seedling-tray-6cell/seedling-tray-6cell.png"
+   },
+   "file_bytes": {
+    "glb": 24240,
+    "step": 49195,
+    "stl": 38184,
+    "png": 65596
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/seedling-tray-6cell.forma",
+   "pass": true
+  },
+  {
+   "id": "succulent-shallow-pot",
+   "name_zh": "多肉浅盆",
+   "name_en": "Succulent Shallow Pot",
+   "category": "花盆容器",
+   "default_material": "clay_pink",
+   "highlights": "上口 Ø130、底 Ø110，高 47，壁厚 2.5、底厚 3，底部 5 个 Ø5 排水孔",
+   "dimensions_mm": {
+    "x": 130.0,
+    "y": 130.0,
+    "z": 47.0
+   },
+   "volume_mm3": 80101.3,
+   "surface_area_mm2": 53730.6,
+   "triangles": 1776,
+   "vertices": 880,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 37909,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下平放；0.2 mm 层高；3 圈壁、15% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9402.4,
+    "filament_est_g_petg_100pct": 101.7
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/succulent-shallow-pot/succulent-shallow-pot.glb",
+    "step": "models/succulent-shallow-pot/succulent-shallow-pot.step",
+    "stl": "models/succulent-shallow-pot/succulent-shallow-pot.stl",
+    "png": "models/succulent-shallow-pot/succulent-shallow-pot.png"
+   },
+   "file_bytes": {
+    "glb": 50612,
+    "step": 13284,
+    "stl": 88884,
+    "png": 120976
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/succulent-shallow-pot.forma",
+   "pass": true
+  },
+  {
+   "id": "hanging-planter-hook",
+   "name_zh": "悬挂花盆挂钩（壁挂）",
+   "name_en": "Hanging Planter Hook",
+   "category": "悬挂配件",
+   "default_material": "iron_black",
+   "highlights": "6 mm 背板 + 2 个 Ø4.5 螺丝孔，前伸臂 60 mm，末端上翘防滑落，臂下 45° 斜撑",
+   "dimensions_mm": {
+    "x": 66.0,
+    "y": 90.0,
+    "z": 24.0
+   },
+   "volume_mm3": 33126.8,
+   "surface_area_mm2": 10425.8,
+   "triangles": 568,
+   "vertices": 282,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 29139,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "侧躺打印：侧影轮廓贴热床，沿厚度方向（24 mm）堆叠；4 圈壁、40% 填充",
+    "recommended_material": "PETG/ASA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 60.7,
+    "bed_contact_area_mm2": 1398.0,
+    "filament_est_g_petg_100pct": 42.1
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/hanging-planter-hook/hanging-planter-hook.glb",
+    "step": "models/hanging-planter-hook/hanging-planter-hook.step",
+    "stl": "models/hanging-planter-hook/hanging-planter-hook.stl",
+    "png": "models/hanging-planter-hook/hanging-planter-hook.png"
+   },
+   "file_bytes": {
+    "glb": 18196,
+    "step": 21176,
+    "stl": 28484,
+    "png": 46935
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/hanging-planter-hook.forma",
+   "pass": true
+  },
+  {
+   "id": "plant-label-stakes-5",
+   "name_zh": "植物标签牌 5 片",
+   "name_en": "Plant Label Stakes (5)",
+   "category": "标识",
+   "default_material": "label_white",
+   "highlights": "每片 30x86x2.4，上部书写面 30x60，下部尖脚插入土中，顶部 Ø4 挂孔可系绳",
+   "dimensions_mm": {
+    "x": 190.0,
+    "y": 86.0,
+    "z": 2.4
+   },
+   "volume_mm3": 23214.9,
+   "surface_area_mm2": 22088.2,
+   "triangles": 872,
+   "vertices": 436,
+   "components": 5,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 5
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 5
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.4,
+    "design_min_wall_mm": 1.6,
+    "samples": 37981,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放打印；0.16~0.2 mm 层高；100% 填充；可用记号笔书写或贴标签",
+    "recommended_material": "PETG/ASA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 9672.9,
+    "filament_est_g_petg_100pct": 29.5
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/plant-label-stakes-5/plant-label-stakes-5.glb",
+    "step": "models/plant-label-stakes-5/plant-label-stakes-5.step",
+    "stl": "models/plant-label-stakes-5/plant-label-stakes-5.stl",
+    "png": "models/plant-label-stakes-5/plant-label-stakes-5.png"
+   },
+   "file_bytes": {
+    "glb": 27548,
+    "step": 86726,
+    "stl": 43684,
+    "png": 62635
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/plant-label-stakes-5.forma",
+   "pass": true,
+   "dimensions_note": "5 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "watering-can-spout",
+   "name_zh": "浇水壶嘴（莲蓬头替换嘴）",
+   "name_en": "Watering Can Spout",
+   "category": "浇水工具",
+   "default_material": "can_green",
+   "highlights": "长 122，入口 Ø26 套筒 + 锥形长嘴 + 莲蓬头 Ø40（19 个 Ø2.5 出水孔）",
+   "dimensions_mm": {
+    "x": 40.0,
+    "y": 40.0,
+    "z": 122.0
+   },
+   "volume_mm3": 41087.7,
+   "surface_area_mm2": 13214.7,
+   "triangles": 2624,
+   "vertices": 1314,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.5,
+    "design_min_wall_mm": 1.6,
+    "samples": 30356,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "大口朝下直立打印；莲蓬头下侧为 45° 锥面，无需支撑；3 圈壁、20% 填充；入口套筒可缠生料带或涂防水胶与壶身配合",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 530.6,
+    "filament_est_g_petg_100pct": 52.2
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/watering-can-spout/watering-can-spout.glb",
+    "step": "models/watering-can-spout/watering-can-spout.step",
+    "stl": "models/watering-can-spout/watering-can-spout.stl",
+    "png": "models/watering-can-spout/watering-can-spout.png"
+   },
+   "file_bytes": {
+    "glb": 79576,
+    "step": 719470,
+    "stl": 131284,
+    "png": 80084
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/watering-can-spout.forma",
+   "pass": true
+  },
+  {
+   "id": "vine-clips-6",
+   "name_zh": "藤蔓固定夹 6 只",
+   "name_en": "Vine Clips (6)",
+   "category": "攀爬固定",
+   "default_material": "vine_green",
+   "highlights": "每只为开口圆环（外 Ø22.4、内 Ø13.6，壁 4.4），外侧开口 7 mm 卡入藤蔓",
+   "dimensions_mm": {
+    "x": 172.4,
+    "y": 21.83,
+    "z": 4.4
+   },
+   "volume_mm3": 5721.9,
+   "surface_area_mm2": 5456.9,
+   "triangles": 2712,
+   "vertices": 1368,
+   "components": 6,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 6
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 6
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.39,
+    "design_min_wall_mm": 1.6,
+    "samples": 37107,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放打印；0.2 mm 层高；100% 填充以保持弹性；开口需轻微弹性，建议 PETG",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 1300.4,
+    "filament_est_g_petg_100pct": 7.3
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/vine-clips-6/vine-clips-6.glb",
+    "step": "models/vine-clips-6/vine-clips-6.step",
+    "stl": "models/vine-clips-6/vine-clips-6.stl",
+    "png": "models/vine-clips-6/vine-clips-6.png"
+   },
+   "file_bytes": {
+    "glb": 83912,
+    "step": 38665,
+    "stl": 135684,
+    "png": 52167
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/vine-clips-6.forma",
+   "pass": true,
+   "dimensions_note": "6 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "climbing-trellis-panel",
+   "name_zh": "爬藤网格片",
+   "name_en": "Climbing Trellis Panel",
+   "category": "攀爬固定",
+   "default_material": "trellis_wood",
+   "highlights": "180x164x6，横竖栅条各 3 mm 厚、宽 4，网格间距 20，四角 Ø4 固定孔",
+   "dimensions_mm": {
+    "x": 180.0,
+    "y": 164.0,
+    "z": 6.0
+   },
+   "volume_mm3": 38448.0,
+   "surface_area_mm2": 42576.0,
+   "triangles": 1316,
+   "vertices": 516,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 3.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 40000,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "平放打印；上层栅条跨过下层栅条之间的空隙（跨距约 16 mm）靠桥接成型，开启桥接风扇；3 圈壁、30% 填充",
+    "recommended_material": "PETG/ASA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 4608.0,
+    "bed_contact_area_mm2": 7056.0,
+    "filament_est_g_petg_100pct": 48.8
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/climbing-trellis-panel/climbing-trellis-panel.glb",
+    "step": "models/climbing-trellis-panel/climbing-trellis-panel.step",
+    "stl": "models/climbing-trellis-panel/climbing-trellis-panel.stl",
+    "png": "models/climbing-trellis-panel/climbing-trellis-panel.png"
+   },
+   "file_bytes": {
+    "glb": 49096,
+    "step": 273741,
+    "stl": 65884,
+    "png": 180182
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/climbing-trellis-panel.forma",
+   "pass": true
+  },
+  {
+   "id": "seed-storage-box",
+   "name_zh": "种子收纳盒（6 格 + 盖）",
+   "name_en": "Seed Storage Box",
+   "category": "种子收纳",
+   "default_material": "seed_kraft",
+   "highlights": "盒 160x110x40，壁厚 2.4、底厚 2.4，内分 3x2 共 6 格（隔板 2.4）；平盖 160x110，盖沿插入盒口",
+   "dimensions_mm": {
+    "x": 160.0,
+    "y": 245.0,
+    "z": 40.0
+   },
+   "volume_mm3": 264467.0,
+   "surface_area_mm2": 136351.7,
+   "triangles": 336,
+   "vertices": 172,
+   "components": 2,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 2
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.32,
+    "design_min_wall_mm": 1.6,
+    "samples": 39741,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "盒开口朝上；盖子盖沿朝上打印，打完翻转盖上；0.2 mm 层高；3 圈壁",
+    "recommended_material": "PETG/PLA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 0.0,
+    "bed_contact_area_mm2": 35128.0,
+    "filament_est_g_petg_100pct": 335.9
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/seed-storage-box/seed-storage-box.glb",
+    "step": "models/seed-storage-box/seed-storage-box.step",
+    "stl": "models/seed-storage-box/seed-storage-box.stl",
+    "png": "models/seed-storage-box/seed-storage-box.png"
+   },
+   "file_bytes": {
+    "glb": 11916,
+    "step": 70170,
+    "stl": 16884,
+    "png": 64691
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/seed-storage-box.forma",
+   "pass": true,
+   "dimensions_note": "2 件并排摆放的打印布局外形尺寸"
+  },
+  {
+   "id": "windowsill-plant-shelf",
+   "name_zh": "窗台花架",
+   "name_en": "Windowsill Plant Shelf",
+   "category": "花架",
+   "default_material": "shelf_white",
+   "highlights": "300x100x80，搁板厚 4，两端侧板厚 4、高 80，后挡板高 30 带 2 个 Ø4.5 螺丝孔",
+   "dimensions_mm": {
+    "x": 300.0,
+    "y": 100.0,
+    "z": 80.0
+   },
+   "volume_mm3": 211042.2,
+   "surface_area_mm2": 109841.9,
+   "triangles": 326,
+   "vertices": 161,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 4.0,
+    "design_min_wall_mm": 1.6,
+    "samples": 39932,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "搁板底面朝下平放；0.2 mm 层高；3 圈壁、20% 填充；大平面建议加 Brim 防翘边",
+    "recommended_material": "PETG/ASA",
+    "support_free": true,
+    "overhang_over45_area_mm2": 28.2,
+    "bed_contact_area_mm2": 30000.0,
+    "filament_est_g_petg_100pct": 268.0
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/windowsill-plant-shelf/windowsill-plant-shelf.glb",
+    "step": "models/windowsill-plant-shelf/windowsill-plant-shelf.step",
+    "stl": "models/windowsill-plant-shelf/windowsill-plant-shelf.stl",
+    "png": "models/windowsill-plant-shelf/windowsill-plant-shelf.png"
+   },
+   "file_bytes": {
+    "glb": 10048,
+    "step": 16793,
+    "stl": 16384,
+    "png": 46854
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/windowsill-plant-shelf.forma",
+   "pass": true
+  },
+  {
+   "id": "kenzan-flower-frog",
+   "name_zh": "插花剑山座",
+   "name_en": "Kenzan Flower Frog",
+   "category": "插花工具",
+   "default_material": "brass",
+   "highlights": "Ø90 圆盘厚 6 + 9x9 针阵（针高 20，针根 Ø4.4、针尖 Ø2.2）",
+   "dimensions_mm": {
+    "x": 90.0,
+    "y": 90.0,
+    "z": 26.0
+   },
+   "volume_mm3": 51066.4,
+   "surface_area_mm2": 29846.4,
+   "triangles": 4430,
+   "vertices": 2217,
+   "components": 1,
+   "inspect": {
+    "stl": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 0,
+     "components": 1
+    },
+    "glb": {
+     "watertight": true,
+     "boundary_edges": 0,
+     "non_manifold_edges": 0,
+     "consistent_winding": true,
+     "degenerate_faces": 1,
+     "components": 1
+    },
+    "glb_extents_match_stl": true
+   },
+   "wall_check": {
+    "min_wall_mm": 2.13,
+    "design_min_wall_mm": 1.6,
+    "samples": 38703,
+    "samples_below_1_6": 0,
+    "method": "trimesh 表面随机采样 40000 点，沿内法线射线求对面平行壁（法线夹角 >165°）距离"
+   },
+   "print": {
+    "orientation_and_settings": "底面朝下、针尖朝上打印；针为上细下粗的锥形，无需支撑；0.16 mm 层高使针尖更完整；4 圈壁、30% 填充",
+    "recommended_material": "PETG",
+    "support_free": true,
+    "overhang_over45_area_mm2": 33.8,
+    "bed_contact_area_mm2": 6359.2,
+    "filament_est_g_petg_100pct": 64.9
+   },
+   "durability": "潮湿/户外使用建议 PETG 或 ASA；详见 README 耐水与户外耐候建议",
+   "files": {
+    "glb": "models/kenzan-flower-frog/kenzan-flower-frog.glb",
+    "step": "models/kenzan-flower-frog/kenzan-flower-frog.step",
+    "stl": "models/kenzan-flower-frog/kenzan-flower-frog.stl",
+    "png": "models/kenzan-flower-frog/kenzan-flower-frog.png"
+   },
+   "file_bytes": {
+    "glb": 134172,
+    "step": 1252311,
+    "stl": 221584,
+    "png": 199271
+   },
+   "file_valid": {
+    "glb": true,
+    "step": true,
+    "stl": true,
+    "png": true
+   },
+   "source": "src/kenzan-flower-frog.forma",
+   "pass": true
+  }
+ ]
+}

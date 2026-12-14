@@ -1,14 +1,14 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T00:05:34.934Z",
+  "generatedAt": "2026-12-14T00:24:57.135Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 21,
-  "modelCount": 222,
+  "packCount": 22,
+  "modelCount": 234,
   "formatTotals": {
-    "glb": 222,
-    "stl": 198,
-    "step": 168,
+    "glb": 234,
+    "stl": 210,
+    "step": 180,
     "3mf": 30
   },
   "packs": [
@@ -3032,6 +3032,433 @@
             "glb": 38440,
             "stl": 61684,
             "step": 662603
+          }
+        }
+      ]
+    },
+    {
+      "id": "garden-plant-pack",
+      "name": "园艺与室内种植 3D 打印库",
+      "nameEn": null,
+      "version": null,
+      "generated": null,
+      "unit": "mm",
+      "manifestKey": "parts",
+      "modelCount": 12,
+      "watertightCount": 12,
+      "triangleTotal": 23878,
+      "formatsAvailable": [
+        "glb",
+        "stl",
+        "step"
+      ],
+      "models": [
+        {
+          "id": "garden-plant-pack/flower-pot-with-saucer",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "flower-pot-with-saucer",
+          "name": "花盆 + 托盘（两件套）",
+          "nameEn": "Flower Pot with Saucer",
+          "description": "花盆上口 Ø110、底 Ø80、高 95，壁厚 ≥2.5、底厚 3，底部 5 个 Ø6 排水孔；托盘 Ø124、高 18，壁厚 2.5",
+          "category": "花盆容器",
+          "material": "terracotta",
+          "dimensions": {
+            "x": 242,
+            "y": 124,
+            "z": 95,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3832,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.glb",
+            "stl": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.stl",
+            "step": "../garden-plant-pack/models/flower-pot-with-saucer/flower-pot-with-saucer.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112248,
+            "stl": 191684,
+            "step": 19815
+          }
+        },
+        {
+          "id": "garden-plant-pack/self-watering-planter",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "self-watering-planter",
+          "name": "自吸水花盆（储水外盆 + 种植内盆）",
+          "nameEn": "Self-watering Planter",
+          "description": "外盆 Ø120x80（壁 2.5、底 3，侧面水位观察窗）；内盆上口 Ø108，底部 8 个 Ø4 渗水孔 + 3 个 Ø12 吸水绳孔，口沿外翻边搭在外盆口沿上",
+          "category": "花盆容器",
+          "material": "pp_green",
+          "dimensions": {
+            "x": 255,
+            "y": 120,
+            "z": 119,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4324,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.glb",
+            "stl": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.stl",
+            "step": "../garden-plant-pack/models/self-watering-planter/self-watering-planter.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 123624,
+            "stl": 216284,
+            "step": 34423
+          }
+        },
+        {
+          "id": "garden-plant-pack/seedling-tray-6cell",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "seedling-tray-6cell",
+          "name": "育苗盘 6 格",
+          "nameEn": "Seedling Tray 6-cell",
+          "description": "170x116x46，每格 48x48、深 40，格壁 6、外壁 ≥3，底厚 6，每格底部 1 个 Ø5 排水孔",
+          "category": "育苗播种",
+          "material": "pp_black",
+          "dimensions": {
+            "x": 170,
+            "y": 116,
+            "z": 46,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 762,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.glb",
+            "stl": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.stl",
+            "step": "../garden-plant-pack/models/seedling-tray-6cell/seedling-tray-6cell.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 24240,
+            "stl": 38184,
+            "step": 49195
+          }
+        },
+        {
+          "id": "garden-plant-pack/succulent-shallow-pot",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "succulent-shallow-pot",
+          "name": "多肉浅盆",
+          "nameEn": "Succulent Shallow Pot",
+          "description": "上口 Ø130、底 Ø110，高 47，壁厚 2.5、底厚 3，底部 5 个 Ø5 排水孔",
+          "category": "花盆容器",
+          "material": "clay_pink",
+          "dimensions": {
+            "x": 130,
+            "y": 130,
+            "z": 47,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1776,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.glb",
+            "stl": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.stl",
+            "step": "../garden-plant-pack/models/succulent-shallow-pot/succulent-shallow-pot.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 50612,
+            "stl": 88884,
+            "step": 13284
+          }
+        },
+        {
+          "id": "garden-plant-pack/hanging-planter-hook",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "hanging-planter-hook",
+          "name": "悬挂花盆挂钩（壁挂）",
+          "nameEn": "Hanging Planter Hook",
+          "description": "6 mm 背板 + 2 个 Ø4.5 螺丝孔，前伸臂 60 mm，末端上翘防滑落，臂下 45° 斜撑",
+          "category": "悬挂配件",
+          "material": "iron_black",
+          "dimensions": {
+            "x": 66,
+            "y": 90,
+            "z": 24,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 568,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.glb",
+            "stl": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.stl",
+            "step": "../garden-plant-pack/models/hanging-planter-hook/hanging-planter-hook.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 18196,
+            "stl": 28484,
+            "step": 21176
+          }
+        },
+        {
+          "id": "garden-plant-pack/plant-label-stakes-5",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "plant-label-stakes-5",
+          "name": "植物标签牌 5 片",
+          "nameEn": "Plant Label Stakes (5)",
+          "description": "每片 30x86x2.4，上部书写面 30x60，下部尖脚插入土中，顶部 Ø4 挂孔可系绳",
+          "category": "标识",
+          "material": "label_white",
+          "dimensions": {
+            "x": 190,
+            "y": 86,
+            "z": 2.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 872,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.glb",
+            "stl": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.stl",
+            "step": "../garden-plant-pack/models/plant-label-stakes-5/plant-label-stakes-5.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27548,
+            "stl": 43684,
+            "step": 86726
+          }
+        },
+        {
+          "id": "garden-plant-pack/watering-can-spout",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "watering-can-spout",
+          "name": "浇水壶嘴（莲蓬头替换嘴）",
+          "nameEn": "Watering Can Spout",
+          "description": "长 122，入口 Ø26 套筒 + 锥形长嘴 + 莲蓬头 Ø40（19 个 Ø2.5 出水孔）",
+          "category": "浇水工具",
+          "material": "can_green",
+          "dimensions": {
+            "x": 40,
+            "y": 40,
+            "z": 122,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2624,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.glb",
+            "stl": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.stl",
+            "step": "../garden-plant-pack/models/watering-can-spout/watering-can-spout.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 79576,
+            "stl": 131284,
+            "step": 719470
+          }
+        },
+        {
+          "id": "garden-plant-pack/vine-clips-6",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "vine-clips-6",
+          "name": "藤蔓固定夹 6 只",
+          "nameEn": "Vine Clips (6)",
+          "description": "每只为开口圆环（外 Ø22.4、内 Ø13.6，壁 4.4），外侧开口 7 mm 卡入藤蔓",
+          "category": "攀爬固定",
+          "material": "vine_green",
+          "dimensions": {
+            "x": 172.4,
+            "y": 21.83,
+            "z": 4.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2712,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.glb",
+            "stl": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.stl",
+            "step": "../garden-plant-pack/models/vine-clips-6/vine-clips-6.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 83912,
+            "stl": 135684,
+            "step": 38665
+          }
+        },
+        {
+          "id": "garden-plant-pack/climbing-trellis-panel",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "climbing-trellis-panel",
+          "name": "爬藤网格片",
+          "nameEn": "Climbing Trellis Panel",
+          "description": "180x164x6，横竖栅条各 3 mm 厚、宽 4，网格间距 20，四角 Ø4 固定孔",
+          "category": "攀爬固定",
+          "material": "trellis_wood",
+          "dimensions": {
+            "x": 180,
+            "y": 164,
+            "z": 6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1316,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.glb",
+            "stl": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.stl",
+            "step": "../garden-plant-pack/models/climbing-trellis-panel/climbing-trellis-panel.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 49096,
+            "stl": 65884,
+            "step": 273741
+          }
+        },
+        {
+          "id": "garden-plant-pack/seed-storage-box",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "seed-storage-box",
+          "name": "种子收纳盒（6 格 + 盖）",
+          "nameEn": "Seed Storage Box",
+          "description": "盒 160x110x40，壁厚 2.4、底厚 2.4，内分 3x2 共 6 格（隔板 2.4）；平盖 160x110，盖沿插入盒口",
+          "category": "种子收纳",
+          "material": "seed_kraft",
+          "dimensions": {
+            "x": 160,
+            "y": 245,
+            "z": 40,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 336,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.glb",
+            "stl": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.stl",
+            "step": "../garden-plant-pack/models/seed-storage-box/seed-storage-box.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 11916,
+            "stl": 16884,
+            "step": 70170
+          }
+        },
+        {
+          "id": "garden-plant-pack/windowsill-plant-shelf",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "windowsill-plant-shelf",
+          "name": "窗台花架",
+          "nameEn": "Windowsill Plant Shelf",
+          "description": "300x100x80，搁板厚 4，两端侧板厚 4、高 80，后挡板高 30 带 2 个 Ø4.5 螺丝孔",
+          "category": "花架",
+          "material": "shelf_white",
+          "dimensions": {
+            "x": 300,
+            "y": 100,
+            "z": 80,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 326,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.glb",
+            "stl": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.stl",
+            "step": "../garden-plant-pack/models/windowsill-plant-shelf/windowsill-plant-shelf.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 10048,
+            "stl": 16384,
+            "step": 16793
+          }
+        },
+        {
+          "id": "garden-plant-pack/kenzan-flower-frog",
+          "packId": "garden-plant-pack",
+          "packName": "园艺与室内种植 3D 打印库",
+          "slug": "kenzan-flower-frog",
+          "name": "插花剑山座",
+          "nameEn": "Kenzan Flower Frog",
+          "description": "Ø90 圆盘厚 6 + 9x9 针阵（针高 20，针根 Ø4.4、针尖 Ø2.2）",
+          "category": "插花工具",
+          "material": "brass",
+          "dimensions": {
+            "x": 90,
+            "y": 90,
+            "z": 26,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4430,
+          "trianglesSource": "manifest",
+          "watertight": true,
+          "preview": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.png",
+          "formats": {
+            "glb": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.glb",
+            "stl": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.stl",
+            "step": "../garden-plant-pack/models/kenzan-flower-frog/kenzan-flower-frog.step",
+            "3mf": null
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134172,
+            "stl": 221584,
+            "step": 1252311
           }
         }
       ]
