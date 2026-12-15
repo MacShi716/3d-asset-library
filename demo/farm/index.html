@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>农场南瓜丰收 · farm-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🚜</span><h1>农场南瓜丰收</h1></div>
+    <div class="stats">
+      <div class="chip" id="eggChip">🎃 <span id="eggCount">0</span>/8</div>
+      <div class="chip" id="heartChip">🧺 <span id="hearts">0</span></div>
+      <div class="chip" id="timeChip">⏱ <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>农场正在准备… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🚜 农场南瓜丰收</h2>
+      <p class="lead">开着<b>拖拉机</b>在农场里收南瓜！收满 <b>4 个</b>就开回谷仓卸货，把 <b>8 个南瓜</b>全部送进谷仓就算丰收。</p>
+      <ul class="rules">
+        <li>🎃 开过南瓜就能收进车斗，车斗最多装 4 个</li>
+        <li>🏚️ 装满后按提示开回谷仓前的卸货区，南瓜会自动卸下</li>
+        <li>🐄 别撞上牛、猪、羊、鸡：会减速并弹开，还会掉分</li>
+        <li>⚡ 按「加速」短时间提速，有冷却</li>
+        <li>📯 按「喇叭」把附近的动物吓开，给拖拉机让路</li>
+      </ul>
+      <p class="keys">电脑：W / ↑ 前进，S / ↓ 倒车，A D / ← → 转向，Shift 加速，空格 / H 喇叭<br>手机：左下摇杆驾驶，右下「加速」「喇叭」按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始收南瓜</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🎉 救援成功！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnRoar" class="tbtn roar" type="button">📣<span>喇叭</span></button>
+    <button id="btnDash" class="tbtn dash" type="button">⚡<span>加速</span><i id="dashCd"></i></button>
+  </div>
+
+  <div id="dashBar" class="dashBar"><span>⚡ 加速</span><div class="track"><i id="dashFill"></i></div></div>
+  <div id="carry" class="carry hidden">🧺 车斗满了！开回谷仓卸货</div>
+  <div id="alert" class="alert hidden">🏚️ 卸货区</div>
+  <div id="arrow" class="arrow hidden"><div class="arrowBody">▲</div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">W/↑ 前进 · S/↓ 倒车 · A/D 转向 · Shift 加速 · 空格 喇叭</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
