@@ -95,3 +95,13 @@ button.big { font-size: 20px; padding: 12px 28px; }
   .slot .seal { width: 44px; height: 44px; font-size: 20px; }
   .act { width: 92px; height: 92px; right: 18px; }
 }
+
+/* 窄屏顶栏修复（2026-12-15）：标题和按钮放第一行，印章和时间 chip 放第二行，避免 chip 盖住标题 */
+@media (max-width: 600px), (pointer: coarse) {
+  #topbar { flex-wrap: wrap; row-gap: 4px; }
+  .brand { flex: 1 1 auto; min-width: 0; }
+  .brand h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: clamp(13px, 4.2vw, 16px); }
+  .topbtns { margin-left: auto; flex: 0 0 auto; }
+  .stats { order: 3; width: 100%; margin-left: 0; justify-content: flex-start; gap: 6px; }
+  .stats .chip { flex: 0 0 auto; white-space: nowrap; }
+}
