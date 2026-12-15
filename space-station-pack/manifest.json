@@ -1,0 +1,1154 @@
+{
+ "name": "space-station-pack",
+ "title_zh": "太空站低多边形模型包",
+ "title_en": "Space Station Low-poly Pack",
+ "version": "1.0",
+ "generated": "2026-12-15 23:50 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、按部件绑定骨骼与关键帧动画",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/space-station/index.html（太空站维修无人机小游戏；发布地址 https://macshi716.github.io/3d-asset-library/demo/space-station/）",
+ "count": 15,
+ "triangles_total": 8778,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "loop_seams_ok": true,
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "core-module",
+   "name_zh": "空间站核心舱",
+   "name_en": "Station Core Module",
+   "category": "站体模块",
+   "description": "空间站核心舱（Station Core Module）：白色圆柱承压舱，两端灰色对接锥，橙色环带，两侧金色隔热箔，顶部舷窗和红色航行灯，下方支架。1 根骨骼；动画 Idle 静止",
+   "appearance": "白色圆柱承压舱，两端灰色对接锥，橙色环带，两侧金色隔热箔，顶部舷窗和红色航行灯，下方支架",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 4.0,
+    "y": 3.62,
+    "z": 8.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    4000.0,
+    8800.0,
+    3620.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 980,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "CoreModule",
+    "CoreModuleRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/core-module/core-module.glb",
+    "fbx": "models/core-module/core-module.fbx",
+    "obj": "models/core-module/core-module.obj",
+    "mtl": "models/core-module/core-module.mtl",
+    "png": "models/core-module/core-module.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1708,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "solar-truss-array",
+   "name_zh": "桁架太阳能帆板",
+   "name_en": "Truss Solar Array",
+   "category": "能源设备",
+   "description": "桁架太阳能帆板（Truss Solar Array）：中央橙色转轴连接左右两组蓝色太阳能帆板，帆板带浅色电池格线，下方立柱和底座。3 根骨骼；动画 Track 两组帆板绕桁架轴同步转一整圈追踪太阳，循环闭合",
+   "appearance": "中央橙色转轴连接左右两组蓝色太阳能帆板，帆板带浅色电池格线，下方立柱和底座",
+   "animation_notes": "Track 两组帆板绕桁架轴同步转一整圈追踪太阳，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 12.4,
+    "y": 3.723,
+    "z": 6.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    12400.0,
+    6000.0,
+    3723.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 428,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "WingL",
+    "WingR",
+    "Root",
+    "SolarTruss",
+    "SolarTrussRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/solar-truss-array/solar-truss-array.glb",
+    "fbx": "models/solar-truss-array/solar-truss-array.fbx",
+    "obj": "models/solar-truss-array/solar-truss-array.obj",
+    "mtl": "models/solar-truss-array/solar-truss-array.mtl",
+    "png": "models/solar-truss-array/solar-truss-array.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 3,
+    "joints": [
+     "Root",
+     "WingL",
+     "WingR"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 828,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Track",
+     "name_zh": "追踪",
+     "duration_s": 4.033,
+     "channels": 9,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Track"
+   ]
+  },
+  {
+   "slug": "docking-port",
+   "name_zh": "花瓣对接口",
+   "name_en": "Petal Docking Port",
+   "category": "站体模块",
+   "description": "花瓣对接口（Petal Docking Port）：圆柱舱段前端是圆形对接环，外圈 6 片白色导向花瓣，中间四片滑门，周围绿色指示灯。5 根骨骼；动画 Open 四片滑门向外滑开再合拢，循环闭合",
+   "appearance": "圆柱舱段前端是圆形对接环，外圈 6 片白色导向花瓣，中间四片滑门，周围绿色指示灯",
+   "animation_notes": "Open 四片滑门向外滑开再合拢，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 4.442,
+    "y": 3.914,
+    "z": 3.383,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    4442.2,
+    3383.2,
+    3913.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 856,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Door0",
+    "Door1",
+    "Door2",
+    "Door3",
+    "Root",
+    "DockingPort",
+    "DockingPortRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/docking-port/docking-port.glb",
+    "fbx": "models/docking-port/docking-port.fbx",
+    "obj": "models/docking-port/docking-port.obj",
+    "mtl": "models/docking-port/docking-port.mtl",
+    "png": "models/docking-port/docking-port.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 5,
+    "joints": [
+     "Root",
+     "Door0",
+     "Door1",
+     "Door2",
+     "Door3"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1688,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Open",
+     "name_zh": "打开",
+     "duration_s": 3.033,
+     "channels": 15,
+     "loop": false,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Open"
+   ]
+  },
+  {
+   "slug": "robot-arm",
+   "name_zh": "站外机械臂",
+   "name_en": "Station Robotic Arm",
+   "category": "维修设备",
+   "description": "站外机械臂（Station Robotic Arm）：底座转台上的两节白色机械臂，橙色关节，末端双指抓手和青色指示灯。5 根骨骼；动画 Work 底座左右回转、大小臂摆动、腕部转一整圈，循环闭合",
+   "appearance": "底座转台上的两节白色机械臂，橙色关节，末端双指抓手和青色指示灯",
+   "animation_notes": "Work 底座左右回转、大小臂摆动、腕部转一整圈，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.0,
+    "y": 3.62,
+    "z": 3.508,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2000.0,
+    3507.8,
+    3620.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 402,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Wrist",
+    "Fore",
+    "Upper",
+    "Yaw",
+    "Root",
+    "RobotArm",
+    "RobotArmRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/robot-arm/robot-arm.glb",
+    "fbx": "models/robot-arm/robot-arm.fbx",
+    "obj": "models/robot-arm/robot-arm.obj",
+    "mtl": "models/robot-arm/robot-arm.mtl",
+    "png": "models/robot-arm/robot-arm.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 5,
+    "joints": [
+     "Root",
+     "Yaw",
+     "Upper",
+     "Fore",
+     "Wrist"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 772,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Work",
+     "name_zh": "作业",
+     "duration_s": 4.033,
+     "channels": 15,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Work"
+   ]
+  },
+  {
+   "slug": "repair-drone",
+   "name_zh": "维修无人机",
+   "name_en": "Repair Drone",
+   "category": "维修设备",
+   "description": "维修无人机（Repair Drone）：白色方盒机体，正面蓝色舷窗，四角姿态推进喷口喷出蓝色火焰，前方两条橙色关节机械爪，顶部天线。5 根骨骼；动画 Hover 机体上下浮动并轻微倾斜，双爪开合，喷焰伸缩，循环闭合",
+   "appearance": "白色方盒机体，正面蓝色舷窗，四角姿态推进喷口喷出蓝色火焰，前方两条橙色关节机械爪，顶部天线",
+   "animation_notes": "Hover 机体上下浮动并轻微倾斜，双爪开合，喷焰伸缩，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.8,
+    "y": 1.39,
+    "z": 2.207,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1800.0,
+    2207.4,
+    1390.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 392,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "ClawL",
+    "ClawR",
+    "Thr",
+    "Body",
+    "Root",
+    "RepairDrone",
+    "RepairDroneRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/repair-drone/repair-drone.glb",
+    "fbx": "models/repair-drone/repair-drone.fbx",
+    "obj": "models/repair-drone/repair-drone.obj",
+    "mtl": "models/repair-drone/repair-drone.mtl",
+    "png": "models/repair-drone/repair-drone.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 5,
+    "joints": [
+     "Root",
+     "Body",
+     "ClawL",
+     "ClawR",
+     "Thr"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 816,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Hover",
+     "name_zh": "悬浮",
+     "duration_s": 2.033,
+     "channels": 15,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Hover"
+   ]
+  },
+  {
+   "slug": "astronaut",
+   "name_zh": "宇航员",
+   "name_en": "Astronaut",
+   "category": "角色",
+   "description": "宇航员（Astronaut）：白色舱外宇航服，金色面罩头盔，背后生命保障背包，胸前控制板，灰色手套和靴子。8 根骨骼；动画 Float 失重漂浮：身体缓慢起伏摇摆，四肢轻轻摆动，循环闭合",
+   "appearance": "白色舱外宇航服，金色面罩头盔，背后生命保障背包，胸前控制板，灰色手套和靴子",
+   "animation_notes": "Float 失重漂浮：身体缓慢起伏摇摆，四肢轻轻摆动，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.23,
+    "y": 2.0,
+    "z": 0.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1230.5,
+    820.0,
+    2000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 712,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "Astronaut",
+    "AstronautRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/astronaut/astronaut.glb",
+    "fbx": "models/astronaut/astronaut.fbx",
+    "obj": "models/astronaut/astronaut.obj",
+    "mtl": "models/astronaut/astronaut.mtl",
+    "png": "models/astronaut/astronaut.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1488,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Float",
+     "name_zh": "漂浮",
+     "duration_s": 3.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Float"
+   ]
+  },
+  {
+   "slug": "helix-antenna",
+   "name_zh": "螺旋通信天线",
+   "name_en": "Helix Communications Antenna",
+   "category": "通信设备",
+   "description": "螺旋通信天线（Helix Communications Antenna）：底座转台上的白色反射盘，盘上竖起金色螺旋线天线，顶端红色指示灯。2 根骨骼；动画 Scan 天线绕竖直轴转一整圈扫描，循环闭合",
+   "appearance": "底座转台上的白色反射盘，盘上竖起金色螺旋线天线，顶端红色指示灯",
+   "animation_notes": "Scan 天线绕竖直轴转一整圈扫描，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.8,
+    "y": 3.59,
+    "z": 1.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1800.0,
+    1800.0,
+    3590.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 932,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Head",
+    "Root",
+    "HelixAntenna",
+    "HelixAntennaRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/helix-antenna/helix-antenna.glb",
+    "fbx": "models/helix-antenna/helix-antenna.fbx",
+    "obj": "models/helix-antenna/helix-antenna.obj",
+    "mtl": "models/helix-antenna/helix-antenna.mtl",
+    "png": "models/helix-antenna/helix-antenna.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1820,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Scan",
+     "name_zh": "扫描",
+     "duration_s": 4.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Scan"
+   ]
+  },
+  {
+   "slug": "fuel-tank-cluster",
+   "name_zh": "球形燃料罐组",
+   "name_en": "Spherical Fuel Tank Cluster",
+   "category": "能源设备",
+   "description": "球形燃料罐组（Spherical Fuel Tank Cluster）：支架上并排固定的四个球形储罐（白、橙、蓝），顶部管路相连，中央红色阀门和黄色手轮。1 根骨骼；动画 Idle 静止",
+   "appearance": "支架上并排固定的四个球形储罐（白、橙、蓝），顶部管路相连，中央红色阀门和黄色手轮",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.6,
+    "y": 2.33,
+    "z": 2.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2600.0,
+    2600.0,
+    2330.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 1040,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "FuelTanks",
+    "FuelTanksRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/fuel-tank-cluster/fuel-tank-cluster.glb",
+    "fbx": "models/fuel-tank-cluster/fuel-tank-cluster.fbx",
+    "obj": "models/fuel-tank-cluster/fuel-tank-cluster.obj",
+    "mtl": "models/fuel-tank-cluster/fuel-tank-cluster.mtl",
+    "png": "models/fuel-tank-cluster/fuel-tank-cluster.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 2130,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "comet",
+   "name_zh": "彗星",
+   "name_en": "Comet",
+   "category": "太空天体",
+   "description": "彗星（Comet）：不规则冰质彗核，表面嵌着深色岩石，外围一圈淡蓝彗发光环，后方拖着四条渐细的冰白彗尾。2 根骨骼；动画 Float 整体缓慢上下浮动，彗尾轻轻摆动伸缩，循环闭合",
+   "appearance": "不规则冰质彗核，表面嵌着深色岩石，外围一圈淡蓝彗发光环，后方拖着四条渐细的冰白彗尾",
+   "animation_notes": "Float 整体缓慢上下浮动，彗尾轻轻摆动伸缩，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.157,
+    "y": 3.499,
+    "z": 7.249,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2156.8,
+    7249.4,
+    3498.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 472,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Tail",
+    "Root",
+    "Comet",
+    "CometRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/comet/comet.glb",
+    "fbx": "models/comet/comet.fbx",
+    "obj": "models/comet/comet.obj",
+    "mtl": "models/comet/comet.mtl",
+    "png": "models/comet/comet.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Tail"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 968,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Float",
+     "name_zh": "漂浮",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Float"
+   ]
+  },
+  {
+   "slug": "lunar-rover",
+   "name_zh": "月球车",
+   "name_en": "Lunar Rover",
+   "category": "探测车辆",
+   "description": "月球车（Lunar Rover）：金色车体，四个灰色网状车轮，两张座椅，前方仪表台和操纵杆，后方高增益小天线。6 根骨骼；动画 Drive 四个车轮滚动两圈，天线转动一圈，车身轻微颠簸，循环闭合",
+   "appearance": "金色车体，四个灰色网状车轮，两张座椅，前方仪表台和操纵杆，后方高增益小天线",
+   "animation_notes": "Drive 四个车轮滚动两圈，天线转动一圈，车身轻微颠簸，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.26,
+    "y": 1.79,
+    "z": 2.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2260.0,
+    2900.0,
+    1790.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 516,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Dish",
+    "WBL",
+    "WBR",
+    "WFL",
+    "WFR",
+    "Root",
+    "LunarRover",
+    "LunarRoverRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lunar-rover/lunar-rover.glb",
+    "fbx": "models/lunar-rover/lunar-rover.fbx",
+    "obj": "models/lunar-rover/lunar-rover.obj",
+    "mtl": "models/lunar-rover/lunar-rover.mtl",
+    "png": "models/lunar-rover/lunar-rover.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 6,
+    "joints": [
+     "Root",
+     "Dish",
+     "WBL",
+     "WBR",
+     "WFL",
+     "WFR"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 926,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Drive",
+     "name_zh": "行驶",
+     "duration_s": 2.033,
+     "channels": 18,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Drive"
+   ]
+  },
+  {
+   "slug": "supply-canister",
+   "name_zh": "圆柱补给筒",
+   "name_en": "Supply Canister",
+   "category": "补给物资",
+   "description": "圆柱补给筒（Supply Canister）：白色圆柱密封补给筒，两道橙色环带，灰色端盖，顶部提手，侧面蓝色标签和绿色状态灯。1 根骨骼；动画 Idle 静止",
+   "appearance": "白色圆柱密封补给筒，两道橙色环带，灰色端盖，顶部提手，侧面蓝色标签和绿色状态灯",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.053,
+    "y": 1.898,
+    "z": 1.119,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1052.9,
+    1119.0,
+    1897.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 412,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SupplyCanister",
+    "SupplyCanisterRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/supply-canister/supply-canister.glb",
+    "fbx": "models/supply-canister/supply-canister.fbx",
+    "obj": "models/supply-canister/supply-canister.obj",
+    "mtl": "models/supply-canister/supply-canister.mtl",
+    "png": "models/supply-canister/supply-canister.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 734,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "control-console",
+   "name_zh": "控制台",
+   "name_en": "Control Console",
+   "category": "舱内设备",
+   "description": "控制台（Control Console）：灰色斜面操作台，后方三块发光屏幕，台面上 8 个彩色按钮，前面一把蓝色座椅。2 根骨骼；动画 Blink 屏幕轻微起伏闪烁，循环闭合",
+   "appearance": "灰色斜面操作台，后方三块发光屏幕，台面上 8 个彩色按钮，前面一把蓝色座椅",
+   "animation_notes": "Blink 屏幕轻微起伏闪烁，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.3,
+    "y": 1.727,
+    "z": 1.85,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2300.0,
+    1850.0,
+    1727.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 312,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Screen",
+    "Root",
+    "ControlConsole",
+    "ControlConsoleRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/control-console/control-console.glb",
+    "fbx": "models/control-console/control-console.fbx",
+    "obj": "models/control-console/control-console.obj",
+    "mtl": "models/control-console/control-console.mtl",
+    "png": "models/control-console/control-console.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Screen"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 588,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Blink",
+     "name_zh": "闪烁",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Blink"
+   ]
+  },
+  {
+   "slug": "observation-cupola",
+   "name_zh": "观察穹窗舱",
+   "name_en": "Observation Cupola",
+   "category": "站体模块",
+   "description": "观察穹窗舱（Observation Cupola）：白色环形底座上的半球形淡蓝透明穹顶，灰色经线和纬线圈，橙色环带。1 根骨骼；动画 Idle 静止",
+   "appearance": "白色环形底座上的半球形淡蓝透明穹顶，灰色经线和纬线圈，橙色环带",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 3.1,
+    "y": 2.064,
+    "z": 3.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    3100.0,
+    3100.0,
+    2064.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 796,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "Cupola",
+    "CupolaRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/observation-cupola/observation-cupola.glb",
+    "fbx": "models/observation-cupola/observation-cupola.fbx",
+    "obj": "models/observation-cupola/observation-cupola.obj",
+    "mtl": "models/observation-cupola/observation-cupola.mtl",
+    "png": "models/observation-cupola/observation-cupola.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1548,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "radiator-wing",
+   "name_zh": "折叠散热器翼",
+   "name_en": "Folding Radiator Wing",
+   "category": "散热设备",
+   "description": "折叠散热器翼（Folding Radiator Wing）：深色基座和转轴上伸出两节白色散热板，板面有浅色散热管线。3 根骨骼；动画 Unfold 外节散热板折叠再展开，循环闭合",
+   "appearance": "深色基座和转轴上伸出两节白色散热板，板面有浅色散热管线",
+   "animation_notes": "Unfold 外节散热板折叠再展开，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 5.119,
+    "y": 1.35,
+    "z": 1.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    5119.3,
+    1400.0,
+    1350.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 236,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "P2",
+    "P1",
+    "Root",
+    "RadiatorWing",
+    "RadiatorWingRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/radiator-wing/radiator-wing.glb",
+    "fbx": "models/radiator-wing/radiator-wing.fbx",
+    "obj": "models/radiator-wing/radiator-wing.obj",
+    "mtl": "models/radiator-wing/radiator-wing.mtl",
+    "png": "models/radiator-wing/radiator-wing.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 3,
+    "joints": [
+     "Root",
+     "P1",
+     "P2"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 456,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Unfold",
+     "name_zh": "折叠",
+     "duration_s": 4.033,
+     "channels": 9,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Unfold"
+   ]
+  },
+  {
+   "slug": "navigation-beacon",
+   "name_zh": "导航信标灯",
+   "name_en": "Navigation Beacon",
+   "category": "导航设备",
+   "description": "导航信标灯（Navigation Beacon）：白橙相间立柱，侧面一块小太阳能片，顶部红色旋转警示灯。2 根骨骼；动画 Spin 警示灯绕竖直轴转一整圈，循环闭合",
+   "appearance": "白橙相间立柱，侧面一块小太阳能片，顶部红色旋转警示灯",
+   "animation_notes": "Spin 警示灯绕竖直轴转一整圈，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.371,
+    "y": 2.72,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1370.6,
+    1200.0,
+    2720.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 292,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Lamp",
+    "Root",
+    "Beacon",
+    "BeaconRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/navigation-beacon/navigation-beacon.glb",
+    "fbx": "models/navigation-beacon/navigation-beacon.fbx",
+    "obj": "models/navigation-beacon/navigation-beacon.obj",
+    "mtl": "models/navigation-beacon/navigation-beacon.mtl",
+    "png": "models/navigation-beacon/navigation-beacon.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Lamp"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 540,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Spin",
+     "name_zh": "旋转",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Spin"
+   ]
+  }
+ ]
+}

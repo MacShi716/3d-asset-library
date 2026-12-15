@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>厨房出餐大挑战 · kitchen-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🍳</span><h1>厨房出餐大挑战</h1></div>
+    <div class="stats">
+      <div class="chip" id="orderChip">🍽 <span id="served">0</span>/8</div>
+      <div class="chip" id="scoreChip">⭐ <span id="score">0</span></div>
+      <div class="chip" id="timeChip">⏱ <span id="time">2:30</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>厨房正在备料… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <section id="orders" class="orders" aria-label="订单"></section>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>🍳 厨房出餐大挑战</h2>
+      <p class="lead">你是主厨！在 <b>2 分 30 秒</b>内按订单做好 <b>8 道菜</b>并出餐。订单会不断刷新，最多同时 3 张。</p>
+      <ul class="rules">
+        <li>🍅🥬🥕 炒菜：点食材 → 点砧板<b>连点切菜</b> → 点炒锅下锅 → 熟了（变绿）就点锅<b>装盘</b>，别烧糊</li>
+        <li>🥟 蒸饺：点饺子盘 → 点蒸笼 → 蒸好后点蒸笼取出</li>
+        <li>🍚 米饭：点电饭煲 → 煮好后点电饭煲盛饭</li>
+        <li>🛎 把做好的盘子点到<b>出餐口</b>；送错菜会被退回并扣分</li>
+        <li>🔥 连击出餐加分，订单等太久会生气离开</li>
+      </ul>
+      <p class="keys">电脑：鼠标点击各个工位，空格 = 切菜<br>手机：直接点工位，或用底部按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始营业</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🎉 营业完成！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hand" class="hand">🙌 手里：<span id="handText">空</span></div>
+  <div id="actions" class="actions">
+    <button class="abtn" data-act="tomato" type="button">🍅 番茄</button>
+    <button class="abtn" data-act="cabbage" type="button">🥬 白菜</button>
+    <button class="abtn" data-act="carrot" type="button">🥕 胡萝卜</button>
+    <button class="abtn" data-act="dumplings" type="button">🥟 饺子</button>
+    <button class="abtn" data-act="board" type="button">🔪 切菜</button>
+    <button class="abtn" data-act="wok" type="button">🍳 炒锅</button>
+    <button class="abtn" data-act="steamer" type="button">♨ 蒸笼</button>
+    <button class="abtn" data-act="rice" type="button">🍚 电饭煲</button>
+    <button class="abtn serve" data-act="serve" type="button">🛎 出餐</button>
+    <button class="abtn trash" data-act="trash" type="button">🗑 倒掉</button>
+  </div>
+  <div id="hint" class="hint">点击工位操作 · 空格切菜 · 熟了尽快装盘，放久会烧糊</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
