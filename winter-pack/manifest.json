@@ -1,0 +1,1139 @@
+{
+ "name": "winter-pack",
+ "title_zh": "冰雪小镇低多边形模型包",
+ "title_en": "Winter Town Low-poly Pack",
+ "version": "1.0",
+ "generated": "2026-12-16 00:17 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、按部件绑定骨骼与关键帧动画",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/winter/index.html（冰雪小镇堆雪人小游戏；发布地址 https://macshi716.github.io/3d-asset-library/demo/winter/）",
+ "count": 15,
+ "triangles_total": 7666,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "loop_seams_ok": true,
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "snowman",
+   "name_zh": "雪人",
+   "name_en": "Snowman",
+   "category": "冬季角色",
+   "description": "雪人（Snowman）：三层雪球堆成的雪人，煤球眼睛和纽扣，胡萝卜鼻子，两侧树枝手臂，红围巾，黑色礼帽带红帽带，站在雪地底座上。5 根骨骼；动画 Wobble 身体左右摇晃，头和手臂反向摆动，循环闭合",
+   "appearance": "三层雪球堆成的雪人，煤球眼睛和纽扣，胡萝卜鼻子，两侧树枝手臂，红围巾，黑色礼帽带红帽带，站在雪地底座上",
+   "animation_notes": "Wobble 身体左右摇晃，头和手臂反向摆动，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.059,
+    "y": 2.7,
+    "z": 1.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2058.8,
+    1900.0,
+    2700.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 764,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Body",
+    "Root",
+    "Snowman",
+    "SnowmanRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snowman/snowman.glb",
+    "fbx": "models/snowman/snowman.fbx",
+    "obj": "models/snowman/snowman.obj",
+    "mtl": "models/snowman/snowman.mtl",
+    "png": "models/snowman/snowman.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 5,
+    "joints": [
+     "Root",
+     "Body",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1581,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Wobble",
+     "name_zh": "摇晃",
+     "duration_s": 2.033,
+     "channels": 15,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Wobble"
+   ]
+  },
+  {
+   "slug": "sled",
+   "name_zh": "木雪橇",
+   "name_en": "Wooden Sled",
+   "category": "冬季载具",
+   "description": "木雪橇（Wooden Sled）：两根红色木滑轨，前端向上弯翘，木撑托起两块木条座面，前面系着拉绳。1 根骨骼；动画 Idle 静止",
+   "appearance": "两根红色木滑轨，前端向上弯翘，木撑托起两块木条座面，前面系着拉绳",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.74,
+    "y": 0.442,
+    "z": 2.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    740.0,
+    2360.0,
+    442.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 292,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "Sled",
+    "SledRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/sled/sled.glb",
+    "fbx": "models/sled/sled.fbx",
+    "obj": "models/sled/sled.obj",
+    "mtl": "models/sled/sled.mtl",
+    "png": "models/sled/sled.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 578,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "log-cabin",
+   "name_zh": "雪顶木屋",
+   "name_en": "Snowy Log Cabin",
+   "category": "冬季建筑",
+   "description": "雪顶木屋（Snowy Log Cabin）：圆木叠成的木屋，端面露出浅色木芯，双坡屋顶覆着厚雪，石烟囱冒出白烟，暖黄窗户，木门和石台阶，屋旁堆着柴火。2 根骨骼；动画 Smoke 烟囱的烟团升起、变大再回到起点，循环闭合",
+   "appearance": "圆木叠成的木屋，端面露出浅色木芯，双坡屋顶覆着厚雪，石烟囱冒出白烟，暖黄窗户，木门和石台阶，屋旁堆着柴火",
+   "animation_notes": "Smoke 烟囱的烟团升起、变大再回到起点，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 5.62,
+    "y": 6.53,
+    "z": 4.35,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    5620.0,
+    4350.0,
+    6530.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 2060,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Smoke",
+    "Root",
+    "LogCabin",
+    "LogCabinRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/log-cabin/log-cabin.glb",
+    "fbx": "models/log-cabin/log-cabin.fbx",
+    "obj": "models/log-cabin/log-cabin.obj",
+    "mtl": "models/log-cabin/log-cabin.mtl",
+    "png": "models/log-cabin/log-cabin.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Smoke"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 3686,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Smoke",
+     "name_zh": "冒烟",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Smoke"
+   ]
+  },
+  {
+   "slug": "igloo",
+   "name_zh": "冰屋",
+   "name_en": "Igloo",
+   "category": "冬季建筑",
+   "description": "冰屋（Igloo）：雪砖交错砌成的半球穹顶，前面接一段拱形入口隧道，洞口透出淡蓝冰色，坐在雪地底座上。1 根骨骼；动画 Idle 静止",
+   "appearance": "雪砖交错砌成的半球穹顶，前面接一段拱形入口隧道，洞口透出淡蓝冰色，坐在雪地底座上",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 5.2,
+    "y": 2.241,
+    "z": 5.25,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    5200.0,
+    5250.0,
+    2241.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 564,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "Igloo",
+    "IglooRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/igloo/igloo.glb",
+    "fbx": "models/igloo/igloo.fbx",
+    "obj": "models/igloo/igloo.obj",
+    "mtl": "models/igloo/igloo.mtl",
+    "png": "models/igloo/igloo.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1120,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "skier",
+   "name_zh": "滑雪者",
+   "name_en": "Skier",
+   "category": "角色",
+   "description": "滑雪者（Skier）：红色滑雪服配蓝色滑雪裤，蓝色毛线帽和黄色围巾，黑色护目镜，双手拿雪杖，脚踩一对橙色滑雪板。10 根骨骼；动画 Idle 待机轻微起伏；Walk 左右蹬雪滑行，手脚交替摆动，循环闭合",
+   "appearance": "红色滑雪服配蓝色滑雪裤，蓝色毛线帽和黄色围巾，黑色护目镜，双手拿雪杖，脚踩一对橙色滑雪板",
+   "animation_notes": "Idle 待机轻微起伏；Walk 左右蹬雪滑行，手脚交替摆动，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.944,
+    "y": 1.79,
+    "z": 1.881,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    943.9,
+    1880.7,
+    1790.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 732,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "SkiL",
+    "LegL",
+    "SkiR",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "Skier",
+    "SkierRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/skier/skier.glb",
+    "fbx": "models/skier/skier.fbx",
+    "obj": "models/skier/skier.obj",
+    "mtl": "models/skier/skier.mtl",
+    "png": "models/skier/skier.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 10,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "SkiL",
+     "LegR",
+     "SkiR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1546,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 30,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "横行",
+     "duration_s": 1.033,
+     "channels": 30,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "ice-lantern",
+   "name_zh": "冰灯",
+   "name_en": "Ice Lantern",
+   "category": "冬季装饰",
+   "description": "冰灯（Ice Lantern）：六棱冰柱雕成的冰灯，棱边是深蓝色冰条，顶部冰锥，内部暖黄色光芯，透过六个面的冰窗发光。2 根骨骼；动画 Glow 内部光芯周期性变大变小，循环闭合",
+   "appearance": "六棱冰柱雕成的冰灯，棱边是深蓝色冰条，顶部冰锥，内部暖黄色光芯，透过六个面的冰窗发光",
+   "animation_notes": "Glow 内部光芯周期性变大变小，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.074,
+    "y": 1.83,
+    "z": 1.24,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1073.9,
+    1240.0,
+    1830.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 270,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Glow",
+    "Root",
+    "IceLantern",
+    "IceLanternRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ice-lantern/ice-lantern.glb",
+    "fbx": "models/ice-lantern/ice-lantern.fbx",
+    "obj": "models/ice-lantern/ice-lantern.obj",
+    "mtl": "models/ice-lantern/ice-lantern.mtl",
+    "png": "models/ice-lantern/ice-lantern.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Glow"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 546,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Glow",
+     "name_zh": "发光",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Glow"
+   ]
+  },
+  {
+   "slug": "snow-fir",
+   "name_zh": "雪松",
+   "name_en": "Snow-covered Fir",
+   "category": "冬季植物",
+   "description": "雪松（Snow-covered Fir）：四层塔形针叶叠成的雪松，每层顶上覆着积雪，底部树干插在雪堆里。2 根骨骼；动画 Sway 树冠随风轻轻前后左右摇晃，循环闭合",
+   "appearance": "四层塔形针叶叠成的雪松，每层顶上覆着积雪，底部树干插在雪堆里",
+   "animation_notes": "Sway 树冠随风轻轻前后左右摇晃，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.462,
+    "y": 3.5,
+    "z": 2.425,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2462.0,
+    2424.6,
+    3500.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 260,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Crown",
+    "Root",
+    "SnowFir",
+    "SnowFirRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snow-fir/snow-fir.glb",
+    "fbx": "models/snow-fir/snow-fir.fbx",
+    "obj": "models/snow-fir/snow-fir.obj",
+    "mtl": "models/snow-fir/snow-fir.mtl",
+    "png": "models/snow-fir/snow-fir.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Crown"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 474,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Sway",
+     "name_zh": "摇曳",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Sway"
+   ]
+  },
+  {
+   "slug": "lamp-post",
+   "name_zh": "雪镇路灯",
+   "name_en": "Snowy Street Lamp",
+   "category": "冬季装饰",
+   "description": "雪镇路灯（Snowy Street Lamp）：黑色铁艺立柱，顶部弯臂挂着暖光灯罩，灯罩顶和柱顶都积着雪。2 根骨骼；动画 Flicker 灯光轻微闪烁，循环闭合",
+   "appearance": "黑色铁艺立柱，顶部弯臂挂着暖光灯罩，灯罩顶和柱顶都积着雪",
+   "animation_notes": "Flicker 灯光轻微闪烁，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.17,
+    "y": 3.539,
+    "z": 0.64,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1170.0,
+    640.0,
+    3539.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 272,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Light",
+    "Root",
+    "LampPost",
+    "LampPostRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lamp-post/lamp-post.glb",
+    "fbx": "models/lamp-post/lamp-post.fbx",
+    "obj": "models/lamp-post/lamp-post.obj",
+    "mtl": "models/lamp-post/lamp-post.mtl",
+    "png": "models/lamp-post/lamp-post.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Light"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 522,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Flicker",
+     "name_zh": "闪烁",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Flicker"
+   ]
+  },
+  {
+   "slug": "ice-swan",
+   "name_zh": "冰雕天鹅",
+   "name_en": "Ice Swan Sculpture",
+   "category": "冰雕",
+   "description": "冰雕天鹅（Ice Swan Sculpture）：淡蓝冰块底座上的冰雕天鹅，椭圆身体，两侧翅膀，S 形长颈，橙色喙。1 根骨骼；动画 Idle 静止",
+   "appearance": "淡蓝冰块底座上的冰雕天鹅，椭圆身体，两侧翅膀，S 形长颈，橙色喙",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.6,
+    "y": 1.726,
+    "z": 1.601,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1600.0,
+    1600.7,
+    1726.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 390,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "IceSwan",
+    "IceSwanRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ice-swan/ice-swan.glb",
+    "fbx": "models/ice-swan/ice-swan.fbx",
+    "obj": "models/ice-swan/ice-swan.obj",
+    "mtl": "models/ice-swan/ice-swan.mtl",
+    "png": "models/ice-swan/ice-swan.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 842,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "gondola",
+   "name_zh": "滑雪缆车吊厢",
+   "name_en": "Ski Lift Gondola",
+   "category": "冬季载具",
+   "description": "滑雪缆车吊厢（Ski Lift Gondola）：红色封闭吊厢，四周暖黄窗，白色顶棚积雪，上方吊臂连着缆绳夹和一段缆绳。2 根骨骼；动画 Swing 吊厢前后左右轻轻摆动，循环闭合",
+   "appearance": "红色封闭吊厢，四周暖黄窗，白色顶棚积雪，上方吊臂连着缆绳夹和一段缆绳",
+   "animation_notes": "Swing 吊厢前后左右轻轻摆动，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.6,
+    "y": 2.853,
+    "z": 1.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1600.0,
+    1320.0,
+    2853.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 240,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Cab",
+    "Root",
+    "Gondola",
+    "GondolaRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gondola/gondola.glb",
+    "fbx": "models/gondola/gondola.fbx",
+    "obj": "models/gondola/gondola.obj",
+    "mtl": "models/gondola/gondola.mtl",
+    "png": "models/gondola/gondola.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Cab"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 484,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Swing",
+     "name_zh": "摆动",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Swing"
+   ]
+  },
+  {
+   "slug": "cocoa-stand",
+   "name_zh": "可可热饮摊",
+   "name_en": "Hot Cocoa Stand",
+   "category": "冬季摊位",
+   "description": "可可热饮摊（Hot Cocoa Stand）：木屋小亭，红白条纹遮阳棚，红色柜台，雪顶，绿色招牌，柜台上摆着冒热气的热可可杯。2 根骨骼；动画 Steam 杯子上的热气上升、变大再回到起点，循环闭合",
+   "appearance": "木屋小亭，红白条纹遮阳棚，红色柜台，雪顶，绿色招牌，柜台上摆着冒热气的热可可杯",
+   "animation_notes": "Steam 杯子上的热气上升、变大再回到起点，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 3.2,
+    "y": 3.15,
+    "z": 2.785,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    3200.0,
+    2784.8,
+    3150.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 516,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Steam",
+    "Root",
+    "CocoaStand",
+    "CocoaStandRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/cocoa-stand/cocoa-stand.glb",
+    "fbx": "models/cocoa-stand/cocoa-stand.fbx",
+    "obj": "models/cocoa-stand/cocoa-stand.obj",
+    "mtl": "models/cocoa-stand/cocoa-stand.mtl",
+    "png": "models/cocoa-stand/cocoa-stand.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Steam"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1044,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Steam",
+     "name_zh": "冒热气",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Steam"
+   ]
+  },
+  {
+   "slug": "ice-hut",
+   "name_zh": "冰钓小屋",
+   "name_en": "Ice Fishing Hut",
+   "category": "冬季建筑",
+   "description": "冰钓小屋（Ice Fishing Hut）：蓝色小木屋配雪顶和细烟囱，门前冰面上凿了一个冰洞，旁边插着钓竿，放着红色工具箱。1 根骨骼；动画 Idle 静止",
+   "appearance": "蓝色小木屋配雪顶和细烟囱，门前冰面上凿了一个冰洞，旁边插着钓竿，放着红色工具箱",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 3.2,
+    "y": 3.4,
+    "z": 3.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    3200.0,
+    3600.0,
+    3400.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 228,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "IceHut",
+    "IceHutRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ice-hut/ice-hut.glb",
+    "fbx": "models/ice-hut/ice-hut.fbx",
+    "obj": "models/ice-hut/ice-hut.obj",
+    "mtl": "models/ice-hut/ice-hut.mtl",
+    "png": "models/ice-hut/ice-hut.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 438,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "snowmobile",
+   "name_zh": "雪地摩托",
+   "name_en": "Snowmobile",
+   "category": "冬季载具",
+   "description": "雪地摩托（Snowmobile）：红色车身，后方黑色履带带防滑条，前方两块蓝色滑雪板，黑色座椅，车把和淡蓝挡风玻璃，车头暖光灯。2 根骨骼；动画 Rumble 车身原地轻微震动，循环闭合",
+   "appearance": "红色车身，后方黑色履带带防滑条，前方两块蓝色滑雪板，黑色座椅，车把和淡蓝挡风玻璃，车头暖光灯",
+   "animation_notes": "Rumble 车身原地轻微震动，循环闭合",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.06,
+    "y": 1.37,
+    "z": 3.173,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1060.0,
+    3173.1,
+    1370.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 380,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Track",
+    "Root",
+    "Snowmobile",
+    "SnowmobileRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snowmobile/snowmobile.glb",
+    "fbx": "models/snowmobile/snowmobile.fbx",
+    "obj": "models/snowmobile/snowmobile.obj",
+    "mtl": "models/snowmobile/snowmobile.mtl",
+    "png": "models/snowmobile/snowmobile.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Track"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 750,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Rumble",
+     "name_zh": "震动",
+     "duration_s": 1.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Rumble"
+   ]
+  },
+  {
+   "slug": "gift-pile",
+   "name_zh": "礼物堆",
+   "name_en": "Gift Pile",
+   "category": "节日道具",
+   "description": "礼物堆（Gift Pile）：三个系着丝带和蝴蝶结的礼盒叠在一起：红色配黄丝带、绿色配红丝带、蓝色配白丝带，放在雪地上。1 根骨骼；动画 Idle 静止",
+   "appearance": "三个系着丝带和蝴蝶结的礼盒叠在一起：红色配黄丝带、绿色配红丝带、蓝色配白丝带，放在雪地上",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.2,
+    "y": 1.27,
+    "z": 2.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2200.0,
+    2200.0,
+    1270.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 428,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "GiftPile",
+    "GiftPileRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/gift-pile/gift-pile.glb",
+    "fbx": "models/gift-pile/gift-pile.fbx",
+    "obj": "models/gift-pile/gift-pile.obj",
+    "mtl": "models/gift-pile/gift-pile.mtl",
+    "png": "models/gift-pile/gift-pile.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 942,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "snowball-pile",
+   "name_zh": "雪球堆",
+   "name_en": "Snowball Pile",
+   "category": "冬季道具",
+   "description": "雪球堆（Snowball Pile）：雪地上堆着三团大小不同的雪球，可以用来堆雪人。1 根骨骼；动画 Idle 静止",
+   "appearance": "雪地上堆着三团大小不同的雪球，可以用来堆雪人",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.576,
+    "y": 1.38,
+    "z": 1.552,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1575.7,
+    1551.8,
+    1380.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 270,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SnowballPile",
+    "SnowballPileRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snowball-pile/snowball-pile.glb",
+    "fbx": "models/snowball-pile/snowball-pile.fbx",
+    "obj": "models/snowball-pile/snowball-pile.obj",
+    "mtl": "models/snowball-pile/snowball-pile.mtl",
+    "png": "models/snowball-pile/snowball-pile.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 604,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  }
+ ]
+}
