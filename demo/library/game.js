@@ -101,7 +101,7 @@ function buildTown() {
   carpet.rotation.x = -Math.PI / 2; carpet.position.y = -0.06; scene.add(carpet);
   // 中央偏北：借书台（颜色书架围绕中间开阔区域）
   put('lending-desk', 0, 0, -1, 0, 1.0); obstacles.push({ x: 0, z: -1, r: 1.8 });
-  put('reading-table', 0, 0, 9, 0, 1.0); obstacles.push({ x: 0, z: 9, r: 1.6 });
+  put('reading-table', 11, 0, 8, 0, 1.0); obstacles.push({ x: 11, z: 8, r: 1.6 });
   put('window-seat', -24, 0, -26, 0.3, 1.0); obstacles.push({ x: -24, z: -26, r: 1.6 });
   put('window-seat', 24, 0, -26, -0.3, 1.0); obstacles.push({ x: 24, z: -26, r: 1.6 });
   put('card-catalog', -30, 0, -10, Math.PI / 2, 1.1); obstacles.push({ x: -30, z: -10, r: 1.2 });
