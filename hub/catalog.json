@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-15T15:23:53.705Z",
+  "generatedAt": "2026-12-15T15:59:00.136Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 52,
-  "modelCount": 652,
+  "packCount": 54,
+  "modelCount": 682,
   "formatTotals": {
-    "glb": 652,
+    "glb": 682,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 370,
-    "obj": 370
+    "fbx": 400,
+    "obj": 400
   },
   "packs": [
     {
@@ -5355,6 +5355,595 @@
             "glb": 190176,
             "stl": 334884,
             "step": 5000099
+          }
+        }
+      ]
+    },
+    {
+      "id": "camping-pack",
+      "name": "露营低多边形模型包",
+      "nameEn": "Camping Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-16 00:54 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 5758,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "camping-pack/hiker",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "hiker",
+          "name": "背包客",
+          "nameEn": "Hiker",
+          "description": "背包客（Hiker）：红色格子衬衫、卡其裤、棕色登山靴、遮阳帽，背着绿色大登山包，手里拿登山杖。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢交替摆动行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 681.9,
+            "y": 780,
+            "z": 1820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 554,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/hiker/hiker.png",
+          "formats": {
+            "glb": "../camping-pack/models/hiker/hiker.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/hiker/hiker.fbx",
+            "obj": "../camping-pack/models/hiker/hiker.obj",
+            "mtl": "../camping-pack/models/hiker/hiker.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 85796,
+            "fbx": 145772,
+            "obj": 25655,
+            "mtl": 2223
+          }
+        },
+        {
+          "id": "camping-pack/dome-tent",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "dome-tent",
+          "name": "圆顶帐篷",
+          "nameEn": "Dome Tent",
+          "description": "圆顶帐篷（Dome Tent）：橙色半球形圆顶帐篷，两条灰色交叉撑杆，深色地面衬底，正面深色门帘，四角拉绳和地钉。1 根骨骼；动画 Idle 静止",
+          "category": "露营装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 4457.1,
+            "y": 4854.3,
+            "z": 1554.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/dome-tent/dome-tent.png",
+          "formats": {
+            "glb": "../camping-pack/models/dome-tent/dome-tent.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/dome-tent/dome-tent.fbx",
+            "obj": "../camping-pack/models/dome-tent/dome-tent.obj",
+            "mtl": "../camping-pack/models/dome-tent/dome-tent.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 55344,
+            "fbx": 44860,
+            "obj": 29706,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "camping-pack/campfire",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "campfire",
+          "name": "篝火",
+          "nameEn": "Campfire",
+          "description": "篝火（Campfire）：一圈灰色石头围成的火塘，中间交叉架着木柴，红色余烬上燃着橙色外焰和黄色内焰。3 根骨骼；动画 Flicker 火焰左右摇曳、内外焰伸缩跳动，循环闭合",
+          "category": "露营设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1995.1,
+            "y": 2074.2,
+            "z": 1120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 462,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/campfire/campfire.png",
+          "formats": {
+            "glb": "../camping-pack/models/campfire/campfire.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/campfire/campfire.fbx",
+            "obj": "../camping-pack/models/campfire/campfire.obj",
+            "mtl": "../camping-pack/models/campfire/campfire.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 58148,
+            "fbx": 58556,
+            "obj": 18047,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "camping-pack/sleeping-bag",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "sleeping-bag",
+          "name": "睡袋",
+          "nameEn": "Sleeping Bag",
+          "description": "睡袋（Sleeping Bag）：紫色防潮垫上的蓝色木乃伊式睡袋，头部开口露出黄色内衬和白色枕头，袋身有横向缝线。1 根骨骼；动画 Idle 静止",
+          "category": "露营装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 850,
+            "y": 2100,
+            "z": 429,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/sleeping-bag/sleeping-bag.png",
+          "formats": {
+            "glb": "../camping-pack/models/sleeping-bag/sleeping-bag.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/sleeping-bag/sleeping-bag.fbx",
+            "obj": "../camping-pack/models/sleeping-bag/sleeping-bag.obj",
+            "mtl": "../camping-pack/models/sleeping-bag/sleeping-bag.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 38692,
+            "fbx": 38716,
+            "obj": 15451,
+            "mtl": 782
+          }
+        },
+        {
+          "id": "camping-pack/camper-van",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "camper-van",
+          "name": "露营车",
+          "nameEn": "Camper Van",
+          "description": "露营车（Camper Van）：奶白与青绿色复古面包车改装的露营车，车顶行李架绑着橙色行李，侧面撑开橙色遮阳篷，四个黑色车轮。1 根骨骼；动画 Idle 静止",
+          "category": "露营车辆",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3967.4,
+            "y": 4830,
+            "z": 2870,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/camper-van/camper-van.png",
+          "formats": {
+            "glb": "../camping-pack/models/camper-van/camper-van.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/camper-van/camper-van.fbx",
+            "obj": "../camping-pack/models/camper-van/camper-van.obj",
+            "mtl": "../camping-pack/models/camper-van/camper-van.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 60576,
+            "fbx": 45036,
+            "obj": 19493,
+            "mtl": 1686
+          }
+        },
+        {
+          "id": "camping-pack/folding-chair",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "folding-chair",
+          "name": "折叠露营椅",
+          "nameEn": "Folding Camp Chair",
+          "description": "折叠露营椅（Folding Camp Chair）：红色布面座椅和靠背，靠背中间一块蓝色补丁，银色交叉金属支架，黑色扶手带杯架。1 根骨骼；动画 Idle 静止",
+          "category": "露营家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 820,
+            "y": 744.9,
+            "z": 1066.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/folding-chair/folding-chair.png",
+          "formats": {
+            "glb": "../camping-pack/models/folding-chair/folding-chair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/folding-chair/folding-chair.fbx",
+            "obj": "../camping-pack/models/folding-chair/folding-chair.obj",
+            "mtl": "../camping-pack/models/folding-chair/folding-chair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 22216,
+            "fbx": 35948,
+            "obj": 7212,
+            "mtl": 777
+          }
+        },
+        {
+          "id": "camping-pack/camp-lantern",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "camp-lantern",
+          "name": "露营提灯",
+          "nameEn": "Camp Lantern",
+          "description": "露营提灯（Camp Lantern）：绿色底座和顶盖的马灯，中间是发光的黄色玻璃罩，四周金属护栏，顶部弧形提手。2 根骨骼；动画 Glow 玻璃罩和火焰轻微胀缩，像灯光呼吸闪烁，循环闭合",
+          "category": "照明装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 380.4,
+            "y": 400,
+            "z": 851.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/camp-lantern/camp-lantern.png",
+          "formats": {
+            "glb": "../camping-pack/models/camp-lantern/camp-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/camp-lantern/camp-lantern.fbx",
+            "obj": "../camping-pack/models/camp-lantern/camp-lantern.obj",
+            "mtl": "../camping-pack/models/camp-lantern/camp-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 38944,
+            "fbx": 46684,
+            "obj": 14689,
+            "mtl": 784
+          }
+        },
+        {
+          "id": "camping-pack/canoe",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "canoe",
+          "name": "独木舟",
+          "nameEn": "Canoe",
+          "description": "独木舟（Canoe）：红色尖头独木舟，木色内舱，两块横座板，船上斜放一支双头木桨。1 根骨骼；动画 Idle 静止",
+          "category": "水上装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1000,
+            "y": 4200,
+            "z": 525,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/canoe/canoe.png",
+          "formats": {
+            "glb": "../camping-pack/models/canoe/canoe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/canoe/canoe.fbx",
+            "obj": "../camping-pack/models/canoe/canoe.obj",
+            "mtl": "../camping-pack/models/canoe/canoe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 22496,
+            "fbx": 35164,
+            "obj": 7957,
+            "mtl": 596
+          }
+        },
+        {
+          "id": "camping-pack/cooler",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "cooler",
+          "name": "保温箱",
+          "nameEn": "Cooler Box",
+          "description": "保温箱（Cooler Box）：蓝色箱体、白色箱盖的保温箱，两侧白色提手，正面白色标签。2 根骨骼；动画 Open 箱盖绕后沿掀起再合上，循环闭合",
+          "category": "露营装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1330,
+            "y": 690,
+            "z": 760,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 132,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/cooler/cooler.png",
+          "formats": {
+            "glb": "../camping-pack/models/cooler/cooler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/cooler/cooler.fbx",
+            "obj": "../camping-pack/models/cooler/cooler.obj",
+            "mtl": "../camping-pack/models/cooler/cooler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 18436,
+            "fbx": 40748,
+            "obj": 5096,
+            "mtl": 418
+          }
+        },
+        {
+          "id": "camping-pack/picnic-table",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "picnic-table",
+          "name": "野餐桌",
+          "nameEn": "Picnic Table",
+          "description": "野餐桌（Picnic Table）：木条拼成的桌面，两侧连体长凳，两端 A 字形木支架和横撑。1 根骨骼；动画 Idle 静止",
+          "category": "露营家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1800,
+            "y": 2020,
+            "z": 812.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/picnic-table/picnic-table.png",
+          "formats": {
+            "glb": "../camping-pack/models/picnic-table/picnic-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/picnic-table/picnic-table.fbx",
+            "obj": "../camping-pack/models/picnic-table/picnic-table.obj",
+            "mtl": "../camping-pack/models/picnic-table/picnic-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 23768,
+            "fbx": 33900,
+            "obj": 8110,
+            "mtl": 410
+          }
+        },
+        {
+          "id": "camping-pack/hammock",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "hammock",
+          "name": "吊床",
+          "nameEn": "Hammock",
+          "description": "吊床（Hammock）：两根树桩之间用绳子挂起的红、黄、绿条纹吊床，中间下垂成弧形。2 根骨骼；动画 Sway 吊床前后轻轻摇晃，循环闭合",
+          "category": "露营家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 4312,
+            "y": 1000,
+            "z": 2200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/hammock/hammock.png",
+          "formats": {
+            "glb": "../camping-pack/models/hammock/hammock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/hammock/hammock.fbx",
+            "obj": "../camping-pack/models/hammock/hammock.obj",
+            "mtl": "../camping-pack/models/hammock/hammock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 69916,
+            "fbx": 48316,
+            "obj": 24340,
+            "mtl": 951
+          }
+        },
+        {
+          "id": "camping-pack/camp-stove",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "camp-stove",
+          "name": "露营炉与水壶",
+          "nameEn": "Camp Stove and Kettle",
+          "description": "露营炉与水壶（Camp Stove and Kettle）：便携气炉，三脚支架，旁边绿色气罐用软管连接，炉上放着银色水壶，壶嘴和提手齐全。2 根骨骼；动画 Flicker 炉火火苗伸缩跳动，循环闭合",
+          "category": "炊具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 873.6,
+            "y": 614.6,
+            "z": 665,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/camp-stove/camp-stove.png",
+          "formats": {
+            "glb": "../camping-pack/models/camp-stove/camp-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/camp-stove/camp-stove.fbx",
+            "obj": "../camping-pack/models/camp-stove/camp-stove.obj",
+            "mtl": "../camping-pack/models/camp-stove/camp-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 46088,
+            "fbx": 49580,
+            "obj": 18359,
+            "mtl": 956
+          }
+        },
+        {
+          "id": "camping-pack/trail-sign",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "trail-sign",
+          "name": "营地路牌",
+          "nameEn": "Trail Signpost",
+          "description": "营地路牌（Trail Signpost）：石座上的木柱，柱上两块指向不同方向的箭头木牌，一浅一深。2 根骨骼；动画 Sway 木牌绕木柱轻微左右摆动，循环闭合",
+          "category": "营地设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1678.4,
+            "y": 572.3,
+            "z": 2400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 76,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/trail-sign/trail-sign.png",
+          "formats": {
+            "glb": "../camping-pack/models/trail-sign/trail-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/trail-sign/trail-sign.fbx",
+            "obj": "../camping-pack/models/trail-sign/trail-sign.obj",
+            "mtl": "../camping-pack/models/trail-sign/trail-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 15192,
+            "fbx": 42284,
+            "obj": 3152,
+            "mtl": 772
+          }
+        },
+        {
+          "id": "camping-pack/hiking-backpack",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "hiking-backpack",
+          "name": "登山背包",
+          "nameEn": "Hiking Backpack",
+          "description": "登山背包（Hiking Backpack）：绿色大登山包，橙色顶盖和前袋，两侧橙色侧袋，顶部横向绑着紫色防潮垫，背面两条肩带。1 根骨骼；动画 Idle 静止",
+          "category": "露营装备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 825.5,
+            "y": 575,
+            "z": 1250,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 346,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/hiking-backpack/hiking-backpack.png",
+          "formats": {
+            "glb": "../camping-pack/models/hiking-backpack/hiking-backpack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/hiking-backpack/hiking-backpack.fbx",
+            "obj": "../camping-pack/models/hiking-backpack/hiking-backpack.obj",
+            "mtl": "../camping-pack/models/hiking-backpack/hiking-backpack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 40588,
+            "fbx": 38908,
+            "obj": 15483,
+            "mtl": 782
+          }
+        },
+        {
+          "id": "camping-pack/firewood-stack",
+          "packId": "camping-pack",
+          "packName": "露营低多边形模型包",
+          "slug": "firewood-stack",
+          "name": "柴火堆",
+          "nameEn": "Firewood Stack",
+          "description": "柴火堆（Firewood Stack）：两侧木板夹住的劈柴堆，四层圆木端面朝外，顶上盖一块木板，旁边斜靠一把斧头。1 根骨骼；动画 Idle 静止",
+          "category": "露营设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1830,
+            "y": 1000,
+            "z": 975.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../camping-pack/models/firewood-stack/firewood-stack.png",
+          "formats": {
+            "glb": "../camping-pack/models/firewood-stack/firewood-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../camping-pack/models/firewood-stack/firewood-stack.fbx",
+            "obj": "../camping-pack/models/firewood-stack/firewood-stack.obj",
+            "mtl": "../camping-pack/models/firewood-stack/firewood-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 72088,
+            "fbx": 43996,
+            "obj": 24023,
+            "mtl": 1130
           }
         }
       ]
@@ -24251,6 +24840,595 @@
       ]
     },
     {
+      "id": "train-station-pack",
+      "name": "火车站低多边形模型包",
+      "nameEn": "Train Station Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-16 00:54 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 7300,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "train-station-pack/platform-segment",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "platform-segment",
+          "name": "站台段",
+          "nameEn": "Platform Segment",
+          "description": "站台段（Platform Segment）：一段 8 米长的高站台，台面靠轨道一侧有黄色安全线和黄色盲道，侧面是灰色混凝土，旁边是碎石道砟、枕木和两条钢轨。1 根骨骼；动画 Idle 静止",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 9900,
+            "y": 8000,
+            "z": 1131,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/platform-segment/platform-segment.png",
+          "formats": {
+            "glb": "../train-station-pack/models/platform-segment/platform-segment.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/platform-segment/platform-segment.fbx",
+            "obj": "../train-station-pack/models/platform-segment/platform-segment.obj",
+            "mtl": "../train-station-pack/models/platform-segment/platform-segment.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 47244,
+            "fbx": 41356,
+            "obj": 14446,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "train-station-pack/canopy",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "canopy",
+          "name": "站台雨棚",
+          "nameEn": "Platform Canopy",
+          "description": "站台雨棚（Platform Canopy）：两排钢立柱撑起的弧形绿色顶棚，柱间有斜撑，顶棚下吊着两盏暖光灯，侧面挂着站名牌。2 根骨骼；动画 Glow 吊灯灯光轻微明暗变化，循环闭合",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 6048.3,
+            "y": 8600,
+            "z": 4470,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/canopy/canopy.png",
+          "formats": {
+            "glb": "../train-station-pack/models/canopy/canopy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/canopy/canopy.fbx",
+            "obj": "../train-station-pack/models/canopy/canopy.obj",
+            "mtl": "../train-station-pack/models/canopy/canopy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 65016,
+            "fbx": 51452,
+            "obj": 22654,
+            "mtl": 1132
+          }
+        },
+        {
+          "id": "train-station-pack/ticket-gate",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "ticket-gate",
+          "name": "检票闸机",
+          "nameEn": "Ticket Gate Turnstile",
+          "description": "检票闸机（Ticket Gate Turnstile）：两侧灰色机箱夹着中间通道，机箱顶面有刷卡区和绿色指示灯，中间是三杆旋转栅门。2 根骨骼；动画 Turn 三杆栅门绕斜轴持续转动，循环闭合",
+          "category": "检票设备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1580,
+            "y": 1620,
+            "z": 1341.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 208,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/ticket-gate/ticket-gate.png",
+          "formats": {
+            "glb": "../train-station-pack/models/ticket-gate/ticket-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/ticket-gate/ticket-gate.fbx",
+            "obj": "../train-station-pack/models/ticket-gate/ticket-gate.obj",
+            "mtl": "../train-station-pack/models/ticket-gate/ticket-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27752,
+            "fbx": 44876,
+            "obj": 7824,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "train-station-pack/departure-board",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "departure-board",
+          "name": "时刻表屏",
+          "nameEn": "Departure Board",
+          "description": "时刻表屏（Departure Board）：两根吊杆挂着的双面黑色显示屏，顶部深蓝边框，屏上是琥珀色和绿色的车次信息条。2 根骨骼；动画 Blink 屏幕文字轻微明暗闪烁，循环闭合",
+          "category": "站内信息",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3500,
+            "y": 260,
+            "z": 2100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/departure-board/departure-board.png",
+          "formats": {
+            "glb": "../train-station-pack/models/departure-board/departure-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/departure-board/departure-board.fbx",
+            "obj": "../train-station-pack/models/departure-board/departure-board.obj",
+            "mtl": "../train-station-pack/models/departure-board/departure-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 40244,
+            "fbx": 46108,
+            "obj": 11450,
+            "mtl": 1132
+          }
+        },
+        {
+          "id": "train-station-pack/station-attendant",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "station-attendant",
+          "name": "站务员",
+          "nameEn": "Station Attendant",
+          "description": "站务员（Station Attendant）：深蓝色制服配金色纽扣和领带，白色手套，大檐帽带金色帽徽，右手拿红色信号旗。8 根骨骼；动画 Idle 待机时左右张望；Walk 摆臂迈步行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 694.4,
+            "y": 740,
+            "z": 1820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 656,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/station-attendant/station-attendant.png",
+          "formats": {
+            "glb": "../train-station-pack/models/station-attendant/station-attendant.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/station-attendant/station-attendant.fbx",
+            "obj": "../train-station-pack/models/station-attendant/station-attendant.obj",
+            "mtl": "../train-station-pack/models/station-attendant/station-attendant.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 91944,
+            "fbx": 142940,
+            "obj": 29673,
+            "mtl": 1475
+          }
+        },
+        {
+          "id": "train-station-pack/freight-boxcar",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "freight-boxcar",
+          "name": "货运棚车",
+          "nameEn": "Freight Boxcar",
+          "description": "货运棚车（Freight Boxcar）：红棕色棚车，两侧有浅色推拉门和竖向加强筋，深色车顶，底部两副转向架和车轮，两端有车钩。2 根骨骼；动画 Roll 车轮连续滚动两圈，循环闭合",
+          "category": "铁路车辆",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2700,
+            "y": 8100,
+            "z": 3800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/freight-boxcar/freight-boxcar.png",
+          "formats": {
+            "glb": "../train-station-pack/models/freight-boxcar/freight-boxcar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/freight-boxcar/freight-boxcar.fbx",
+            "obj": "../train-station-pack/models/freight-boxcar/freight-boxcar.obj",
+            "mtl": "../train-station-pack/models/freight-boxcar/freight-boxcar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 90448,
+            "fbx": 52220,
+            "obj": 30784,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "train-station-pack/locomotive",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "locomotive",
+          "name": "柴油机车",
+          "nameEn": "Diesel Locomotive",
+          "description": "柴油机车（Diesel Locomotive）：蓝色柴油机车，流线斜面车头，前窗和侧窗，侧面黄色腰带和散热格栅，车头两盏灯，黄黑相间的排障器，两副转向架。3 根骨骼；动画 Roll 车轮连续滚动两圈，车灯轻微明暗变化，循环闭合",
+          "category": "铁路车辆",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2760,
+            "y": 9100,
+            "z": 3700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/locomotive/locomotive.png",
+          "formats": {
+            "glb": "../train-station-pack/models/locomotive/locomotive.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/locomotive/locomotive.fbx",
+            "obj": "../train-station-pack/models/locomotive/locomotive.obj",
+            "mtl": "../train-station-pack/models/locomotive/locomotive.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 107240,
+            "fbx": 66828,
+            "obj": 35487,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "train-station-pack/passenger-coach",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "passenger-coach",
+          "name": "客运车厢",
+          "nameEn": "Passenger Coach",
+          "description": "客运车厢（Passenger Coach）：白色客运车厢，侧面蓝色腰带，一排浅蓝色车窗，两端蓝色车门，深色车顶，两副转向架。2 根骨骼；动画 Roll 车轮连续滚动两圈，循环闭合",
+          "category": "铁路车辆",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2770,
+            "y": 10100,
+            "z": 3700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 996,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/passenger-coach/passenger-coach.png",
+          "formats": {
+            "glb": "../train-station-pack/models/passenger-coach/passenger-coach.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/passenger-coach/passenger-coach.fbx",
+            "obj": "../train-station-pack/models/passenger-coach/passenger-coach.obj",
+            "mtl": "../train-station-pack/models/passenger-coach/passenger-coach.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 97152,
+            "fbx": 54748,
+            "obj": 32491,
+            "mtl": 1484
+          }
+        },
+        {
+          "id": "train-station-pack/railway-signal",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "railway-signal",
+          "name": "铁路信号机",
+          "nameEn": "Railway Signal",
+          "description": "铁路信号机（Railway Signal）：灰色立柱侧面有爬梯踏步，顶部黑色信号头里竖排红、黄、绿三盏灯，每盏灯上方有遮檐。2 根骨骼；动画 Blink 信号灯轻微明暗闪烁，循环闭合",
+          "category": "信号设备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 900,
+            "y": 910,
+            "z": 5340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/railway-signal/railway-signal.png",
+          "formats": {
+            "glb": "../train-station-pack/models/railway-signal/railway-signal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/railway-signal/railway-signal.fbx",
+            "obj": "../train-station-pack/models/railway-signal/railway-signal.obj",
+            "mtl": "../train-station-pack/models/railway-signal/railway-signal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 34416,
+            "fbx": 48172,
+            "obj": 9166,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "train-station-pack/luggage-trolley",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "luggage-trolley",
+          "name": "行李推车",
+          "nameEn": "Luggage Trolley",
+          "description": "行李推车（Luggage Trolley）：灰色平板推车，四个黑色轮子，后方有推把，车上放着红色和蓝色两个行李箱。2 根骨骼；动画 Roll 四个轮子滚动一圈，循环闭合",
+          "category": "站内设备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 900,
+            "y": 1680,
+            "z": 1472.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/luggage-trolley/luggage-trolley.png",
+          "formats": {
+            "glb": "../train-station-pack/models/luggage-trolley/luggage-trolley.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/luggage-trolley/luggage-trolley.fbx",
+            "obj": "../train-station-pack/models/luggage-trolley/luggage-trolley.obj",
+            "mtl": "../train-station-pack/models/luggage-trolley/luggage-trolley.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35840,
+            "fbx": 47340,
+            "obj": 9735,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "train-station-pack/ticket-machine",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "ticket-machine",
+          "name": "自动售票机",
+          "nameEn": "Ticket Vending Machine",
+          "description": "自动售票机（Ticket Vending Machine）：蓝色立式售票机，上方斜面绿色触摸屏，下面有投币口、出票口和黄色按钮，顶部白色标牌。2 根骨骼；动画 Blink 屏幕轻微明暗闪烁，循环闭合",
+          "category": "售票设备",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1000,
+            "y": 800,
+            "z": 2072.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/ticket-machine/ticket-machine.png",
+          "formats": {
+            "glb": "../train-station-pack/models/ticket-machine/ticket-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/ticket-machine/ticket-machine.fbx",
+            "obj": "../train-station-pack/models/ticket-machine/ticket-machine.obj",
+            "mtl": "../train-station-pack/models/ticket-machine/ticket-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 31636,
+            "fbx": 47852,
+            "obj": 7955,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "train-station-pack/station-clock",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "station-clock",
+          "name": "站台双面钟",
+          "nameEn": "Platform Double-sided Clock",
+          "description": "站台双面钟（Platform Double-sided Clock）：黑色立柱顶端的双面圆形时钟，深蓝钟框，白色表盘和黑色刻度，黑色时针和红色分针。3 根骨骼；动画 Tick 两面的指针各转一整圈，循环闭合",
+          "category": "站内设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1100,
+            "y": 700,
+            "z": 4150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/station-clock/station-clock.png",
+          "formats": {
+            "glb": "../train-station-pack/models/station-clock/station-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/station-clock/station-clock.fbx",
+            "obj": "../train-station-pack/models/station-clock/station-clock.obj",
+            "mtl": "../train-station-pack/models/station-clock/station-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 62912,
+            "fbx": 56780,
+            "obj": 19897,
+            "mtl": 947
+          }
+        },
+        {
+          "id": "train-station-pack/buffer-stop",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "buffer-stop",
+          "name": "车挡",
+          "nameEn": "Buffer Stop",
+          "description": "车挡（Buffer Stop）：轨道尽头的红色斜撑车挡，横梁是红白相间条纹，两个黑色缓冲头，横梁上方一盏红灯，下面是道砟、枕木和钢轨。1 根骨骼；动画 Idle 静止",
+          "category": "轨道设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3000,
+            "y": 3200,
+            "z": 1650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 316,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/buffer-stop/buffer-stop.png",
+          "formats": {
+            "glb": "../train-station-pack/models/buffer-stop/buffer-stop.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/buffer-stop/buffer-stop.fbx",
+            "obj": "../train-station-pack/models/buffer-stop/buffer-stop.obj",
+            "mtl": "../train-station-pack/models/buffer-stop/buffer-stop.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 37972,
+            "fbx": 40636,
+            "obj": 11851,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "train-station-pack/crossing-barrier",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "crossing-barrier",
+          "name": "道口栏杆",
+          "nameEn": "Level Crossing Barrier",
+          "description": "道口栏杆（Level Crossing Barrier）：黄色立柱上伸出红白相间的栏杆臂，柱顶立杆上有两盏红色警示灯和白色标牌。3 根骨骼；动画 Lift 栏杆臂抬起再落下，警示灯闪烁，循环闭合",
+          "category": "道口设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 4510,
+            "y": 900,
+            "z": 3150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/crossing-barrier/crossing-barrier.png",
+          "formats": {
+            "glb": "../train-station-pack/models/crossing-barrier/crossing-barrier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/crossing-barrier/crossing-barrier.fbx",
+            "obj": "../train-station-pack/models/crossing-barrier/crossing-barrier.obj",
+            "mtl": "../train-station-pack/models/crossing-barrier/crossing-barrier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 38908,
+            "fbx": 56892,
+            "obj": 9457,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "train-station-pack/waiting-bench",
+          "packId": "train-station-pack",
+          "packName": "火车站低多边形模型包",
+          "slug": "waiting-bench",
+          "name": "候车长椅",
+          "nameEn": "Waiting Bench",
+          "description": "候车长椅（Waiting Bench）：木条座面和靠背的长椅，两侧黑色铁艺支架和扶手。1 根骨骼；动画 Idle 静止",
+          "category": "站内设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2000,
+            "y": 630,
+            "z": 1050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../train-station-pack/models/waiting-bench/waiting-bench.png",
+          "formats": {
+            "glb": "../train-station-pack/models/waiting-bench/waiting-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../train-station-pack/models/waiting-bench/waiting-bench.fbx",
+            "obj": "../train-station-pack/models/waiting-bench/waiting-bench.obj",
+            "mtl": "../train-station-pack/models/waiting-bench/waiting-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 20012,
+            "fbx": 33068,
+            "obj": 6139,
+            "mtl": 406
+          }
+        }
+      ]
+    },
+    {
       "id": "vehicle-pack",
       "name": "可动载具模型包",
       "nameEn": "Drivable Vehicle Pack",
@@ -25164,6 +26342,6 @@
     }
   ],
   "warnings": [
-    "skip train-station-pack: no manifest.json (未完工或非资产包)"
+    "skip construction-pack: no manifest.json (未完工或非资产包)"
   ]
 }
