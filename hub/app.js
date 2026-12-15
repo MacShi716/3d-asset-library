@@ -1,5 +1,5 @@
 // 非 3D 打印件（游戏资产、场景展示资产）：水密一栏显示「不适用」。与 build-catalog.mjs 的 GAME_FORMAT_PACKS 保持一致。
-const NOT_PRINT_PACKS = new Set(['action-game-starter-pack', 'shaoxing-water-town-pack', 'busan-harbor-pack', 'toy-revolver-pack', 'enemy-character-pack', 'vehicle-pack', 'animal-pack', 'furniture-pack', 'nature-pack', 'spaceship-pack', 'fantasy-weapon-pack', 'medieval-building-pack', 'food-kitchen-pack', 'shanhaijing-creature-pack', 'seoul-street-pack']);
+const NOT_PRINT_PACKS = new Set(['action-game-starter-pack', 'shaoxing-water-town-pack', 'busan-harbor-pack', 'toy-revolver-pack', 'enemy-character-pack', 'vehicle-pack', 'animal-pack', 'furniture-pack', 'nature-pack', 'spaceship-pack', 'fantasy-weapon-pack', 'medieval-building-pack', 'food-kitchen-pack', 'shanhaijing-creature-pack', 'seoul-street-pack', 'ocean-pack', 'hanok-palace-pack']);
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';

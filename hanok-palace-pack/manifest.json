@@ -1,0 +1,857 @@
+{
+ "name": "hanok-palace-pack",
+ "title_zh": "韩屋与宫殿 3D 场景包",
+ "title_en": "Hanok and Palace 3D Scene Pack",
+ "version": "1.0",
+ "generated": "2026-12-15 20:52 KST",
+ "asset_type": "场景展示资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型、材质和招牌贴图为本机程序化生成的原创内容，未下载外部模型或图片。牌匾文字（勤政殿、光化門、韓屋、경복궁）为本机字体渲染，是真实古迹或建筑类型的名称，不是品牌标识。",
+ "demo": "../../demo/hanok/index.html（发布地址 https://macshi716.github.io/3d-asset-library/demo/hanok/）",
+ "count": 18,
+ "triangles_total": 16156,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "palace-main-hall",
+   "name_zh": "勤政殿式正殿（重檐庑殿顶）",
+   "name_en": "Royal Throne Hall (double-eaved hip roof)",
+   "category": "宫殿",
+   "description": "参考景福宫勤政殿形制的宫殿正殿：两层石砌月台，正面三道石阶；朱红立柱、青绿彩绘梁枋，格扇门窗；上层重檐庑殿顶，下层周匝副阶，屋角起翘，正脊两端鸱吻。正面檐下悬挂「勤政殿」汉字牌匾（本机字体渲染）。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 24.0,
+    "y": 15.04,
+    "z": 17.242,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    24000.0,
+    17242.1,
+    15040.0
+   ],
+   "triangles": 2850,
+   "materials": 14,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "palace-main-hall",
+    "sign_geunjeong"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/palace-main-hall/palace-main-hall.glb",
+    "fbx": "models/palace-main-hall/palace-main-hall.fbx",
+    "obj": "models/palace-main-hall/palace-main-hall.obj",
+    "mtl": "models/palace-main-hall/palace-main-hall.mtl",
+    "png": "models/palace-main-hall/palace-main-hall.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     24.0,
+     15.04,
+     17.2421
+    ]
+   }
+  },
+  {
+   "slug": "palace-gate",
+   "name_zh": "光化门式宫城正门（石台三拱门洞）",
+   "name_en": "Palace Main Gate (stone base, three arches)",
+   "category": "宫殿",
+   "description": "参考景福宫光化门形制的宫城正门：灰色石砌城台，正面三个圆拱门洞（中间大、两侧小），台上是两层木构城楼，朱红立柱、彩绘梁枋，重檐庑殿顶，上层正面悬挂「光化門」牌匾。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 24.6,
+    "y": 17.18,
+    "z": 9.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    24600.0,
+    9600.0,
+    17180.0
+   ],
+   "triangles": 2802,
+   "materials": 14,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "palace-gate",
+    "sign_gwanghwa"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/palace-gate/palace-gate.glb",
+    "fbx": "models/palace-gate/palace-gate.fbx",
+    "obj": "models/palace-gate/palace-gate.obj",
+    "mtl": "models/palace-gate/palace-gate.mtl",
+    "png": "models/palace-gate/palace-gate.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     24.6,
+     17.18,
+     9.6
+    ]
+   }
+  },
+  {
+   "slug": "hanok-main-house",
+   "name_zh": "韩屋主屋（瓦顶）",
+   "name_en": "Hanok Main House (tiled roof)",
+   "category": "韩屋",
+   "description": "传统韩屋主屋：石砌台基，木柱与横梁，正面推拉格子门糊韩纸，侧面土墙；悬山式灰瓦屋顶，屋檐深远、檐角微翘，屋脊两端有装饰。门楣挂「韓屋」木匾。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 11.1,
+    "y": 6.28,
+    "z": 7.733,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    11100.0,
+    7733.0,
+    6280.0
+   ],
+   "triangles": 602,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "hanok-main-house",
+    "sign_hanok"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/hanok-main-house/hanok-main-house.glb",
+    "fbx": "models/hanok-main-house/hanok-main-house.fbx",
+    "obj": "models/hanok-main-house/hanok-main-house.obj",
+    "mtl": "models/hanok-main-house/hanok-main-house.mtl",
+    "png": "models/hanok-main-house/hanok-main-house.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     11.1,
+     6.28,
+     7.733
+    ]
+   }
+  },
+  {
+   "slug": "tiled-wall",
+   "name_zh": "韩屋瓦墙（一段）",
+   "name_en": "Tiled-roof Wall Segment",
+   "category": "韩屋",
+   "description": "韩屋院落围墙一段：下部石砌墙基，中部白色灰泥墙面，顶部覆盖灰瓦小屋顶，瓦片排列成条，两端有收头。可沿直线拼接。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 4.5,
+    "y": 2.48,
+    "z": 1.174,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4500.0,
+    1174.0,
+    2480.0
+   ],
+   "triangles": 560,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "tiled-wall"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/tiled-wall/tiled-wall.glb",
+    "fbx": "models/tiled-wall/tiled-wall.fbx",
+    "obj": "models/tiled-wall/tiled-wall.obj",
+    "mtl": "models/tiled-wall/tiled-wall.mtl",
+    "png": "models/tiled-wall/tiled-wall.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.5,
+     2.48,
+     1.174
+    ]
+   }
+  },
+  {
+   "slug": "stone-lantern",
+   "name_zh": "石灯",
+   "name_en": "Stone Lantern",
+   "category": "庭院",
+   "description": "庭院石灯：方形基座，八角形灯柱，中间是四面开窗的灯室，上方是四角起翘的石宝盖和宝珠顶。",
+   "dimensions": {
+    "x": 1.238,
+    "y": 2.77,
+    "z": 1.238,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1238.0,
+    1238.0,
+    2770.0
+   ],
+   "triangles": 308,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "stone-lantern"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stone-lantern/stone-lantern.glb",
+    "fbx": "models/stone-lantern/stone-lantern.fbx",
+    "obj": "models/stone-lantern/stone-lantern.obj",
+    "mtl": "models/stone-lantern/stone-lantern.mtl",
+    "png": "models/stone-lantern/stone-lantern.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.238,
+     2.77,
+     1.238
+    ]
+   }
+  },
+  {
+   "slug": "jangdokdae",
+   "name_zh": "酱缸台（一组酱缸）",
+   "name_en": "Jangdokdae (fermentation jar terrace)",
+   "category": "韩屋",
+   "description": "韩屋后院的酱缸台：石砌平台上摆放大小不一的褐色陶酱缸，缸上有盖，旁边有一个小缸和一个陶盆。",
+   "dimensions": {
+    "x": 3.6,
+    "y": 1.071,
+    "z": 2.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3600.0,
+    2600.0,
+    1070.8
+   ],
+   "triangles": 1544,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "jangdokdae"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/jangdokdae/jangdokdae.glb",
+    "fbx": "models/jangdokdae/jangdokdae.fbx",
+    "obj": "models/jangdokdae/jangdokdae.obj",
+    "mtl": "models/jangdokdae/jangdokdae.mtl",
+    "png": "models/jangdokdae/jangdokdae.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.6,
+     1.0708,
+     2.6
+    ]
+   }
+  },
+  {
+   "slug": "wooden-bridge",
+   "name_zh": "庭院木桥（拱形）",
+   "name_en": "Garden Wooden Bridge (arched)",
+   "category": "庭院",
+   "description": "跨越莲池的拱形木桥：桥面由木板铺成，微微拱起，两侧有木栏杆和望柱，桥头有石阶。",
+   "dimensions": {
+    "x": 8.2,
+    "y": 2.27,
+    "z": 2.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8200.0,
+    2200.0,
+    2270.0
+   ],
+   "triangles": 1032,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "wooden-bridge"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/wooden-bridge/wooden-bridge.glb",
+    "fbx": "models/wooden-bridge/wooden-bridge.fbx",
+    "obj": "models/wooden-bridge/wooden-bridge.obj",
+    "mtl": "models/wooden-bridge/wooden-bridge.mtl",
+    "png": "models/wooden-bridge/wooden-bridge.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.2,
+     2.27,
+     2.2
+    ]
+   }
+  },
+  {
+   "slug": "lotus-pond",
+   "name_zh": "莲池（方形石岸）",
+   "name_en": "Lotus Pond (square stone bank)",
+   "category": "庭院",
+   "description": "方形莲池：四周石砌池岸，池中水面，漂着荷叶，点缀粉色荷花。",
+   "dimensions": {
+    "x": 8.0,
+    "y": 0.73,
+    "z": 8.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8000.0,
+    8000.0,
+    730.0
+   ],
+   "triangles": 1072,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "lotus-pond"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lotus-pond/lotus-pond.glb",
+    "fbx": "models/lotus-pond/lotus-pond.fbx",
+    "obj": "models/lotus-pond/lotus-pond.obj",
+    "mtl": "models/lotus-pond/lotus-pond.mtl",
+    "png": "models/lotus-pond/lotus-pond.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.0,
+     0.73,
+     8.0
+    ]
+   }
+  },
+  {
+   "slug": "lotus-pavilion",
+   "name_zh": "莲池六角亭",
+   "name_en": "Hexagonal Lotus Pavilion",
+   "category": "宫殿",
+   "description": "池边六角亭：石台基，六根朱红立柱，彩绘额枋，栏杆座椅（美人靠），六角攒尖顶，屋角起翘，顶部宝珠。",
+   "dimensions": {
+    "x": 6.3,
+    "y": 6.2,
+    "z": 7.065,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6300.0,
+    7065.4,
+    6200.0
+   ],
+   "triangles": 1010,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "lotus-pavilion"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lotus-pavilion/lotus-pavilion.glb",
+    "fbx": "models/lotus-pavilion/lotus-pavilion.fbx",
+    "obj": "models/lotus-pavilion/lotus-pavilion.obj",
+    "mtl": "models/lotus-pavilion/lotus-pavilion.mtl",
+    "png": "models/lotus-pavilion/lotus-pavilion.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.3,
+     6.2,
+     7.0654
+    ]
+   }
+  },
+  {
+   "slug": "palace-lantern",
+   "name_zh": "立式宫灯",
+   "name_en": "Standing Palace Lantern",
+   "category": "庭院",
+   "description": "立在庭院里的宫灯：木柱底座，柱顶挑出横臂，悬挂六角宫灯，灯身为暖色纱面，上下有红色边框和流苏。",
+   "dimensions": {
+    "x": 1.485,
+    "y": 3.18,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1485.0,
+    700.0,
+    3180.0
+   ],
+   "triangles": 256,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "palace-lantern"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/palace-lantern/palace-lantern.glb",
+    "fbx": "models/palace-lantern/palace-lantern.fbx",
+    "obj": "models/palace-lantern/palace-lantern.obj",
+    "mtl": "models/palace-lantern/palace-lantern.mtl",
+    "png": "models/palace-lantern/palace-lantern.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.485,
+     3.18,
+     0.7
+    ]
+   }
+  },
+  {
+   "slug": "pine-tree",
+   "name_zh": "宫苑松树",
+   "name_en": "Palace Pine Tree",
+   "category": "植物",
+   "description": "宫苑里常见的松树：弯曲的树干和分枝，层层平展的松针云片，树下有石块点缀。",
+   "dimensions": {
+    "x": 5.6,
+    "y": 4.545,
+    "z": 4.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5600.0,
+    4200.0,
+    4545.0
+   ],
+   "triangles": 684,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "pine-tree"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/pine-tree/pine-tree.glb",
+    "fbx": "models/pine-tree/pine-tree.fbx",
+    "obj": "models/pine-tree/pine-tree.obj",
+    "mtl": "models/pine-tree/pine-tree.mtl",
+    "png": "models/pine-tree/pine-tree.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.6,
+     4.545,
+     4.2
+    ]
+   }
+  },
+  {
+   "slug": "stone-steps",
+   "name_zh": "宫殿石阶（带御道）",
+   "name_en": "Palace Stone Steps with Royal Path",
+   "category": "宫殿",
+   "description": "宫殿月台前的石阶：左右两段台阶，中间是斜铺的御道石，两侧有石栏杆。",
+   "dimensions": {
+    "x": 6.5,
+    "y": 2.083,
+    "z": 3.96,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6500.0,
+    3960.0,
+    2083.3
+   ],
+   "triangles": 312,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "stone-steps"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stone-steps/stone-steps.glb",
+    "fbx": "models/stone-steps/stone-steps.fbx",
+    "obj": "models/stone-steps/stone-steps.obj",
+    "mtl": "models/stone-steps/stone-steps.mtl",
+    "png": "models/stone-steps/stone-steps.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.5,
+     2.0833,
+     3.96
+    ]
+   }
+  },
+  {
+   "slug": "taegeukgi-flagpole",
+   "name_zh": "太极旗旗杆",
+   "name_en": "Taegeukgi Flagpole",
+   "category": "宫殿",
+   "description": "石砌基座上的金属旗杆，顶端有金色圆球，悬挂韩国国旗太极旗：白底，中央红蓝太极，四角为黑色卦象。旗帜微微飘动。",
+   "dimensions": {
+    "x": 3.68,
+    "y": 9.83,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3680.0,
+    1200.0,
+    9830.0
+   ],
+   "triangles": 1116,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "taegeukgi-flagpole"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/taegeukgi-flagpole/taegeukgi-flagpole.glb",
+    "fbx": "models/taegeukgi-flagpole/taegeukgi-flagpole.fbx",
+    "obj": "models/taegeukgi-flagpole/taegeukgi-flagpole.obj",
+    "mtl": "models/taegeukgi-flagpole/taegeukgi-flagpole.mtl",
+    "png": "models/taegeukgi-flagpole/taegeukgi-flagpole.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.68,
+     9.83,
+     1.2
+    ]
+   }
+  },
+  {
+   "slug": "hanok-gate",
+   "name_zh": "韩屋院门（솟을대문 式高门）",
+   "name_en": "Hanok Courtyard Gate",
+   "category": "韩屋",
+   "description": "韩屋院落的大门：两侧石柱础上立木柱，中间两扇木板门，门上有门环；门楼屋顶高于两侧瓦墙，屋脊两端装饰。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 8.3,
+    "y": 5.03,
+    "z": 2.571,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8300.0,
+    2570.7,
+    5030.0
+   ],
+   "triangles": 516,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "hanok-gate"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/hanok-gate/hanok-gate.glb",
+    "fbx": "models/hanok-gate/hanok-gate.fbx",
+    "obj": "models/hanok-gate/hanok-gate.obj",
+    "mtl": "models/hanok-gate/hanok-gate.mtl",
+    "png": "models/hanok-gate/hanok-gate.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.3,
+     5.03,
+     2.5707
+    ]
+   }
+  },
+  {
+   "slug": "courtyard-paving",
+   "name_zh": "宫殿庭院石板地（4×4 m）",
+   "name_en": "Palace Courtyard Paving (4×4 m)",
+   "category": "地面",
+   "description": "宫殿庭院的石板铺地模块：大小不一的灰色花岗岩石板，缝隙间有细沙，边缘整齐，可平铺拼接。",
+   "dimensions": {
+    "x": 4.0,
+    "y": 0.13,
+    "z": 4.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4000.0,
+    4000.0,
+    130.0
+   ],
+   "triangles": 228,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "courtyard-paving"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/courtyard-paving/courtyard-paving.glb",
+    "fbx": "models/courtyard-paving/courtyard-paving.fbx",
+    "obj": "models/courtyard-paving/courtyard-paving.obj",
+    "mtl": "models/courtyard-paving/courtyard-paving.mtl",
+    "png": "models/courtyard-paving/courtyard-paving.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.0,
+     0.13,
+     4.0
+    ]
+   }
+  },
+  {
+   "slug": "palace-wall",
+   "name_zh": "宫墙（石砌，一段）",
+   "name_en": "Palace Wall Segment (stone)",
+   "category": "宫殿",
+   "description": "宫殿外围的宫墙一段：下部为不规则石块砌成的墙身，上部是白色墙面，顶部覆盖灰瓦墙帽，两端可拼接。",
+   "dimensions": {
+    "x": 6.3,
+    "y": 3.44,
+    "z": 1.16,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6300.0,
+    1160.0,
+    3440.0
+   ],
+   "triangles": 960,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "palace-wall"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/palace-wall/palace-wall.glb",
+    "fbx": "models/palace-wall/palace-wall.fbx",
+    "obj": "models/palace-wall/palace-wall.obj",
+    "mtl": "models/palace-wall/palace-wall.mtl",
+    "png": "models/palace-wall/palace-wall.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.3,
+     3.44,
+     1.16
+    ]
+   }
+  },
+  {
+   "slug": "stone-balustrade",
+   "name_zh": "宫殿石栏杆（一段）",
+   "name_en": "Palace Stone Balustrade",
+   "category": "宫殿",
+   "description": "宫殿月台边缘的石栏杆一段：两端和中间有望柱，柱头为莲花苞形，中间是栏板和横枋。",
+   "dimensions": {
+    "x": 3.3,
+    "y": 1.316,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3300.0,
+    400.0,
+    1316.0
+   ],
+   "triangles": 228,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "stone-balustrade"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/stone-balustrade/stone-balustrade.glb",
+    "fbx": "models/stone-balustrade/stone-balustrade.fbx",
+    "obj": "models/stone-balustrade/stone-balustrade.obj",
+    "mtl": "models/stone-balustrade/stone-balustrade.mtl",
+    "png": "models/stone-balustrade/stone-balustrade.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.3,
+     1.316,
+     0.4
+    ]
+   }
+  },
+  {
+   "slug": "guide-sign",
+   "name_zh": "宫苑入口导览牌",
+   "name_en": "Palace Guide Sign",
+   "category": "道具",
+   "description": "宫苑入口的木制导览牌：两根木柱支撑木框牌面，牌面写着「경복궁」（韩文，本机毛笔字体渲染），下方有小顶盖。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 2.6,
+    "y": 2.2,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2600.0,
+    600.0,
+    2200.0
+   ],
+   "triangles": 76,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "guide-sign",
+    "sign_gyeongbok_b",
+    "sign_gyeongbok_f"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/guide-sign/guide-sign.glb",
+    "fbx": "models/guide-sign/guide-sign.fbx",
+    "obj": "models/guide-sign/guide-sign.obj",
+    "mtl": "models/guide-sign/guide-sign.mtl",
+    "png": "models/guide-sign/guide-sign.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.6,
+     2.2,
+     0.6
+    ]
+   }
+  }
+ ]
+}

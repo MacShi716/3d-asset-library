@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>韩屋与宫殿漫游 · 集印章 · hanok-palace-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🏯</span><h1>韩屋与宫殿漫游</h1></div>
+    <div class="stats">
+      <div class="chip" id="stampChip">🔖 <span id="stampCount">0</span>/6</div>
+      <div class="chip" id="timeChip">⏱ <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnBook" class="iconbtn" type="button" title="印章册">📖</button>
+      <button id="btnPhoto" class="iconbtn" type="button" title="拍照模式">📷</button>
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在布置宫苑… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🏯 韩屋与宫殿漫游 · 集印章</h2>
+      <p class="lead">在宫苑里自由漫游，找到 <b>6 个景点</b>，每个景点盖一枚印章。集齐后可以拍照留念。</p>
+      <ul class="rules">
+        <li>🔖 走近发光的印章台，按「盖章」（电脑按 E 或空格）</li>
+        <li>📖 印章册记录已收集的景点</li>
+        <li>📷 拍照模式：隐藏界面，按快门截图保存</li>
+        <li>🖱 拖动画面可以转动视角，滚轮缩放</li>
+      </ul>
+      <p class="keys">电脑：WASD / 方向键 行走，Shift 小跑，E 盖章<br>手机：左下摇杆行走，右下按钮互动</p>
+      <p class="best">🏆 最快集齐：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始游览</button></div>
+    </div>
+  </div>
+
+  <div id="book" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>📖 印章册 <span id="bookCount" class="small"></span></h2>
+      <div id="bookGrid" class="bookGrid"></div>
+      <div class="ovBtns"><button id="bookClose" class="primary" type="button">继续游览</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🎉 集齐印章！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovPhoto" class="primary" type="button">📷 拍张纪念照</button>
+        <button id="ovClose" type="button">继续漫游</button>
+        <button id="ovRestart" type="button">🔄 重新开始</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="btnAct" class="act hidden" type="button">🔖<span>盖章</span></button>
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+  </div>
+
+  <div id="photoBar" class="photoBar hidden">
+    <button id="btnShot" class="primary" type="button">📸 快门</button>
+    <button id="btnPhotoExit" type="button">✖ 退出拍照</button>
+  </div>
+  <div id="photoFlash"></div>
+
+  <div id="arrow" class="arrow hidden"><div class="arrowBody">▲</div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">WASD / 方向键 行走 · Shift 小跑 · E 盖章 · 拖动画面转视角</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>海底潜水探索 · ocean-pack</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <div id="hud">
+    <div class="hud-left panel">
+      <div class="row"><span>宝物</span><b id="hudLoot">0 / 12</b></div>
+      <div class="row"><span>得分</span><b id="hudScore">0</b></div>
+      <div class="row"><span>时间</span><b id="hudTime">0:00</b></div>
+      <div class="oxy"><div class="oxy-label"><span>氧气</span><b id="hudOxy">100%</b></div><div class="bar"><i id="oxyBar"></i></div></div>
+      <div class="hearts" id="hudHearts">♥♥♥</div>
+    </div>
+    <div class="hud-right">
+      <button id="btnMute" class="iconbtn" type="button">🔔 声音</button>
+      <button id="btnQuit" class="iconbtn" type="button">↩ 结束</button>
+    </div>
+    <div id="depthTag" class="depth">深度 <b id="hudDepth">0</b> m</div>
+    <div id="warn" class="warn" hidden>⚠ 鲨鱼靠近！</div>
+  </div>
+
+  <div id="touch" hidden>
+    <div id="stick" class="stick"><div id="knob" class="knob"></div></div>
+    <div class="vbtns">
+      <button id="btnUp" class="vbtn" type="button">▲<small>上浮</small></button>
+      <button id="btnDown" class="vbtn" type="button">▼<small>下潜</small></button>
+    </div>
+  </div>
+
+  <div id="loading" class="panel loading">
+    <div class="seal">海</div>
+    <div>正在潜入海底… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay" hidden>
+    <div class="dialog panel">
+      <div class="seal big">潜</div>
+      <h1>海底潜水探索</h1>
+      <p class="sub">ocean-pack · 海底世界低多边形模型包</p>
+      <ul>
+        <li>收集 <b>12 件宝物</b>：金币、珍珠，打开宝箱和珍珠贝</li>
+        <li>氧气会不断减少，碰到<b>氧气泡</b>补充；上浮到<b>水面换气站</b>可以快速补氧</li>
+        <li>小心<b>鲨鱼</b>和水母：被碰到会受伤，共 3 颗心</li>
+        <li>电脑：WASD / 方向键游动，空格上浮，Shift 下潜 · 手机：左侧摇杆，右侧上下按钮</li>
+      </ul>
+      <p class="best">最佳得分：<b id="bestScore">—</b></p>
+      <button id="btnStart" class="bigbtn" type="button">开始潜水</button>
+    </div>
+  </div>
+
+  <div id="endScreen" class="overlay" hidden>
+    <div class="dialog panel">
+      <div id="endSeal" class="seal big">胜</div>
+      <h2 id="endTitle">探索完成！</h2>
+      <p id="endText"></p>
+      <div class="stats">
+        <div><span>得分</span><b id="endScore">0</b></div>
+        <div><span>宝物</span><b id="endLoot">0</b></div>
+        <div><span>用时</span><b id="endTime">0:00</b></div>
+      </div>
+      <p class="best">最佳得分：<b id="endBest">—</b></p>
+      <button id="btnAgain" class="bigbtn" type="button">再潜一次</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash" class="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
