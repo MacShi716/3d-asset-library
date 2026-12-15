@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>营业前分拣包裹 · post-office-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">📮</span><h1>营业前分拣包裹</h1></div>
+    <div class="stats">
+      <div class="chip" id="eggChip">📦 <span id="eggCount">0</span>/9</div>
+      <div class="chip" id="heartChip">📦 <span id="hearts">0</span>/1</div>
+      <div class="chip" id="timeChip">⏱ <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>邮局正在准备… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>📮 营业前分拣包裹</h2>
+      <p class="lead">扮演<b>邮递员</b>，拿起发光的<b>彩色包裹</b>，按目的地颜色送进中央对应颜色的<b>分拣格口</b>：<b>红色、蓝色、黄色</b>包裹各送各的格口。营业（100 秒）之前分拣完 <b>9 件包裹</b>就完成任务。</p>
+      <ul class="rules">
+        <li>📦 走过包裹就能拿起来，一次只能拿 1 件；包裹的颜色和格口光圈的颜色对应</li>
+        <li>🎯 拿着包裹走进对应颜色格口前面的同色光圈就会自动投递；送错格口不会投递，要换到对的格口；一个格口装满（3 件）后，剩下的同色包裹会消失，不会再被拿起来</li>
+        <li>🛺 大厅里有巡逻的电动三轮快递车，碰到会掉下包裹，还会扣分，绕开就好</li>
+        <li>⚡ 按「冲刺」短时间加速，有冷却</li>
+        <li>🧲 按「磁吸」吸来附近的包裹，并让快递车停一下</li>
+      </ul>
+      <p class="keys">电脑：W A S D / 方向键 走动，Shift 冲刺，空格 / P 磁吸<br>手机：左下摇杆走动，右下「冲刺」「磁吸」按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始分拣</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🎉 包裹都分拣好了！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnRoar" class="tbtn roar" type="button">🧲<span>磁吸</span></button>
+    <button id="btnDash" class="tbtn dash" type="button">⚡<span>冲刺</span><i id="dashCd"></i></button>
+  </div>
+
+  <div id="dashBar" class="dashBar"><span>⚡ 冲刺</span><div class="track"><i id="dashFill"></i></div></div>
+  <div id="carry" class="carry hidden"></div>
+  <div id="alert" class="alert hidden"></div>
+  <div id="arrow" class="arrow hidden"><div class="arrowBody">▲</div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">W A S D / 方向键 走动 · Shift 冲刺 · 空格 磁吸</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
