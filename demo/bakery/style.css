@@ -184,3 +184,7 @@ html, body { background: #2a2233; color: #fff; }
   7.5px 0 0 #fff3cf, -7.5px 0 0 #fff3cf, 0 7.5px 0 #fff3cf, 0 -7.5px 0 #fff3cf, 5.5px 5.5px 0 #fff3cf, -5.5px -5.5px 0 #fff3cf, 5.5px -5.5px 0 #fff3cf, -5.5px 5.5px 0 #fff3cf,
   7px 3px 0 #fff3cf, 7px -3px 0 #fff3cf, -7px 3px 0 #fff3cf, -7px -3px 0 #fff3cf, 3px 7px 0 #fff3cf, -3px 7px 0 #fff3cf, 3px -7px 0 #fff3cf, -3px -7px 0 #fff3cf,
   5px 0 0 #fff3cf, -5px 0 0 #fff3cf, 0 5px 0 #fff3cf, 0 -5px 0 #fff3cf, 3.5px 3.5px 0 #fff3cf, -3.5px -3.5px 0 #fff3cf, 3.5px -3.5px 0 #fff3cf, -3.5px 3.5px 0 #fff3cf; }
+
+/* 对比度补丁（2026-12-16）：冲刺提示和标题在浅色木地板上加不透明深色底 */
+.toast { background: rgba(28,14,4,.92); padding: 4px 16px; border-radius: 12px; }
+.brand h1 { color: #fff; background: rgba(28,14,4,.88); padding: 3px 10px; border-radius: 10px; text-shadow: 0 1px 2px #000; }
