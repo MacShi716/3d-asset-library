@@ -243,7 +243,7 @@ function updateHud() {
   const arrow = $('arrow');
   if (state !== 'playing') { arrow.classList.add('hidden'); return; }
   let tgt = null;
-  if (carried === 0) { const a = balls.filter((c) => c.alive); if (a.length) tgt = a.reduce((p, q) => Math.hypot(q.x - D.x, q.z - D.z) < Math.hypot(p.x - D.x, p.z - D.z) ? q : p); }
+  if (carried === 0) { const a = balls.filter((c) => c.alive && !sites[c.color].done); if (a.length) tgt = a.reduce((p, q) => Math.hypot(q.x - D.x, q.z - D.z) < Math.hypot(p.x - D.x, p.z - D.z) ? q : p); }
   if (!tgt) { const a = sites.filter((p) => !p.done && (heldColor < 0 || p.color === heldColor)); if (a.length) tgt = a.reduce((p, q) => Math.hypot(q.x - D.x, q.z - D.z) < Math.hypot(p.x - D.x, p.z - D.z) ? q : p); }
   if (!tgt) { arrow.classList.add('hidden'); return; }
   const p0 = new THREE.Vector3(D.x, 1.2, D.z).project(camera), p1 = new THREE.Vector3(tgt.x, 1.2, tgt.z).project(camera);
@@ -448,6 +448,8 @@ function updateSkier(dt) {
       if (c.respawn <= 0 && built < GOAL) { c.alive = true; c.m.visible = true; c.glow.visible = true; burst(c.x, 0.5, c.z, 0xbfe6ff, 6, 2); }
       continue;
     }
+    const need = !sites[c.color].done; c.m.visible = need; c.glow.visible = need;
+    if (!need) continue;
     c.m.rotation.y += dt * 0.8; c.m.position.y = 0.32 + Math.sin(clock * 3 + c.i) * 0.08;
     c.glow.material.opacity = 0.45 + 0.25 * Math.sin(clock * 4 + c.i);
     if (carried < CAP && Math.hypot(c.x - D.x, c.z - D.z) < 1.5) collectBall(c);
