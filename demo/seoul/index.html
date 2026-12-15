@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>首尔街头送外卖 · seoul-street-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🛵</span><div><h1>首尔街头送外卖</h1><p>seoul-street-pack 演示</p></div></div>
+    <div class="stats">
+      <div class="chip" id="scoreChip">🪙 <span id="score">0</span></div>
+      <div class="chip" id="timeChip">⏱ <span id="time">180</span></div>
+      <div class="chip" id="comboChip">🔥 ×<span id="combo">0</span></div>
+      <div class="chip" id="doneChip">📦 <span id="done">0</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnPause" class="iconbtn" type="button" title="暂停">⏸</button>
+      <button id="btnCam" class="iconbtn" type="button" title="切换视角">🎥</button>
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="orderCard" class="panel hidden">
+    <div class="orderHead"><span id="orderPhase">去取餐</span><span id="orderDist" class="small"></span></div>
+    <div id="orderText">—</div>
+    <div class="obar"><i id="orderBar"></i></div>
+    <div id="orderTimer" class="small"></div>
+  </div>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在布置首尔街头… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🛵 首尔街头送外卖</h2>
+      <p class="lead">3 分钟内尽量多送外卖！先到发光的店铺<b>取餐</b>，再送到发光的顾客门口。</p>
+      <ul class="rules">
+        <li>🟢 绿色光柱 = 取餐点（便利店 / 小吃摊）</li>
+        <li>🟠 橙色光柱 = 送达点</li>
+        <li>⏱ 每单有倒计时，超时扣分；连续准时送达有连击加成</li>
+        <li>🚕 撞上出租车或障碍物会减速并扣时间</li>
+        <li>⚡ 加速消耗加速条，停下会自动恢复</li>
+      </ul>
+      <p class="keys">电脑：WASD / 方向键 驾驶，空格或 Shift 加速，P 暂停<br>手机：左下摇杆驾驶，右下「加速」按钮</p>
+      <p class="best">🏆 最高分：<span id="bestStart">0</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始送餐</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">已暂停</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovResume" class="primary" type="button">▶ 继续</button>
+        <button id="ovRestart" type="button">🔄 再来一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnBoost" class="boost" type="button">⚡<span>加速</span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" id="boostRing"/></svg></button>
+  </div>
+  <div id="boostMeter" class="boostMeter"><i id="boostFill"></i></div>
+
+  <div id="arrow" class="arrow hidden"><div class="arrowBody">▲</div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">WASD / 方向键 驾驶 · 空格 加速 · P 暂停</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-15T10:20:11.593Z",
+  "generatedAt": "2026-12-15T10:31:03.921Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 40,
-  "modelCount": 460,
+  "packCount": 41,
+  "modelCount": 481,
   "formatTotals": {
-    "glb": 460,
+    "glb": 481,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 178,
-    "obj": 178
+    "fbx": 199,
+    "obj": 199
   },
   "packs": [
     {
@@ -14966,6 +14966,823 @@
       ]
     },
     {
+      "id": "seoul-street-pack",
+      "name": "首尔街头 3D 场景包",
+      "nameEn": "Seoul Street 3D Scene Pack",
+      "version": "1.0",
+      "generated": "2026-12-15 19:30 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 21,
+      "watertightCount": 0,
+      "triangleTotal": 14396,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "seoul-street-pack/convenience-store",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "convenience-store",
+          "name": "24 小时便利店（门面）",
+          "nameEn": "24h Convenience Store Front",
+          "description": "韩式街角便利店门面：大面积落地玻璃、自动玻璃门，门楣是绿色招牌配橙色条纹和「24시 편의점」字样，室内可见货架、饮料冰柜和收银台，屋顶有空调外机和招牌灯。招牌文字为本机字体渲染的虚构店名。正面朝 glTF +Z。",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 8300,
+            "y": 7000,
+            "z": 4640,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1350,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/convenience-store/convenience-store.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/convenience-store/convenience-store.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/convenience-store/convenience-store.fbx",
+            "obj": "../seoul-street-pack/models/convenience-store/convenience-store.obj",
+            "mtl": "../seoul-street-pack/models/convenience-store/convenience-store.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 94752,
+            "fbx": 61932,
+            "obj": 46172,
+            "mtl": 3490
+          }
+        },
+        {
+          "id": "seoul-street-pack/store-shelf",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "store-shelf",
+          "name": "便利店货架（双面 gondola）",
+          "nameEn": "Convenience Store Gondola Shelf",
+          "description": "便利店常见的双面货架：中间背板、两侧各四层搁板，摆满各种颜色的零食、饮料和日用品包装盒，顶部有价签条。",
+          "category": "店内道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1800,
+            "y": 920,
+            "z": 1980,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/store-shelf/store-shelf.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/store-shelf/store-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/store-shelf/store-shelf.fbx",
+            "obj": "../seoul-street-pack/models/store-shelf/store-shelf.obj",
+            "mtl": "../seoul-street-pack/models/store-shelf/store-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 67944,
+            "fbx": 35308,
+            "obj": 38723,
+            "mtl": 2041
+          }
+        },
+        {
+          "id": "seoul-street-pack/drink-cooler",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "drink-cooler",
+          "name": "便利店饮料冰柜（三门）",
+          "nameEn": "Convenience Store Drink Cooler (3 doors)",
+          "description": "靠墙的三门玻璃饮料冰柜，白色柜体，三扇玻璃门带把手，柜内四层搁板上摆着瓶装和罐装饮料，顶部是灯箱。",
+          "category": "店内道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2400,
+            "y": 875,
+            "z": 2100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/drink-cooler/drink-cooler.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/drink-cooler/drink-cooler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/drink-cooler/drink-cooler.fbx",
+            "obj": "../seoul-street-pack/models/drink-cooler/drink-cooler.obj",
+            "mtl": "../seoul-street-pack/models/drink-cooler/drink-cooler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 89992,
+            "fbx": 41116,
+            "obj": 52346,
+            "mtl": 2217
+          }
+        },
+        {
+          "id": "seoul-street-pack/checkout-counter",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "checkout-counter",
+          "name": "便利店收银台",
+          "nameEn": "Convenience Store Checkout Counter",
+          "description": "L 形便利店收银台：白色台身配绿色台面边，台上有收银机、顾客显示屏、扫码枪和关东煮小柜，侧面挂着塑料袋架，台前地上有一块防滑垫。",
+          "category": "店内道具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2510,
+            "y": 2375,
+            "z": 1461.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/checkout-counter/checkout-counter.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/checkout-counter/checkout-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/checkout-counter/checkout-counter.fbx",
+            "obj": "../seoul-street-pack/models/checkout-counter/checkout-counter.obj",
+            "mtl": "../seoul-street-pack/models/checkout-counter/checkout-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 20812,
+            "fbx": 26124,
+            "obj": 9517,
+            "mtl": 1678
+          }
+        },
+        {
+          "id": "seoul-street-pack/subway-entrance",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "subway-entrance",
+          "name": "地铁站出入口（带雨棚）",
+          "nameEn": "Subway Station Entrance with Canopy",
+          "description": "首尔地铁常见的地面出入口：向下的楼梯、两侧矮墙，上方是弧形玻璃雨棚和钢架，入口立柱上有绿色圆形「2」号线标志和「지하철 3번 출구」出口牌。正面朝 glTF +Z。",
+          "category": "交通设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 5885.8,
+            "y": 7600,
+            "z": 6239.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 908,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/subway-entrance/subway-entrance.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/subway-entrance/subway-entrance.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/subway-entrance/subway-entrance.fbx",
+            "obj": "../seoul-street-pack/models/subway-entrance/subway-entrance.obj",
+            "mtl": "../seoul-street-pack/models/subway-entrance/subway-entrance.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 68720,
+            "fbx": 54844,
+            "obj": 33747,
+            "mtl": 2041
+          }
+        },
+        {
+          "id": "seoul-street-pack/bus-stop",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "bus-stop",
+          "name": "公交站候车亭",
+          "nameEn": "Bus Stop Shelter",
+          "description": "路边公交站：玻璃候车亭配金属顶棚和长凳，旁边立着蓝色线路牌（「간선 402」）和站名牌，地上有黄色候车线。正面朝 glTF +Z。",
+          "category": "交通设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 6150,
+            "y": 2600.6,
+            "z": 3100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 258,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/bus-stop/bus-stop.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/bus-stop/bus-stop.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/bus-stop/bus-stop.fbx",
+            "obj": "../seoul-street-pack/models/bus-stop/bus-stop.obj",
+            "mtl": "../seoul-street-pack/models/bus-stop/bus-stop.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27684,
+            "fbx": 38652,
+            "obj": 9522,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "seoul-street-pack/street-snack-stall",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "street-snack-stall",
+          "name": "路边小吃摊（炒年糕、鱼饼）",
+          "nameEn": "Street Snack Stall (Tteokbokki & Eomuk)",
+          "description": "韩式路边帐篷小吃摊（포장마차）：红色与米色条纹雨棚、透明塑料围挡，摊台上摆着炒年糕锅、鱼饼汤桶和串好的鱼饼，旁边有红色塑料凳和调料瓶，招牌写「떡볶이 · 어묵」。正面朝 glTF +Z。",
+          "category": "小吃摊",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 4220,
+            "y": 3965,
+            "z": 2994,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1386,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/street-snack-stall/street-snack-stall.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/street-snack-stall/street-snack-stall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/street-snack-stall/street-snack-stall.fbx",
+            "obj": "../seoul-street-pack/models/street-snack-stall/street-snack-stall.obj",
+            "mtl": "../seoul-street-pack/models/street-snack-stall/street-snack-stall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 90880,
+            "fbx": 56540,
+            "obj": 47692,
+            "mtl": 2748
+          }
+        },
+        {
+          "id": "seoul-street-pack/neon-sign-stack",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "neon-sign-stack",
+          "name": "霓虹竖式招牌组（三块）",
+          "nameEn": "Neon Vertical Sign Stack (three signs)",
+          "description": "挂在小楼外墙上的三块竖式霓虹招牌，分别是粉色「노래방」、青色「치킨호프」和黄色「PC방」，每块招牌四周有发光边框，背后是金属支架。招牌文字为本机字体渲染的通用业态名称。正面朝 glTF +Z。",
+          "category": "招牌",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 3340,
+            "y": 545,
+            "z": 6000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 270,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/neon-sign-stack/neon-sign-stack.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/neon-sign-stack/neon-sign-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/neon-sign-stack/neon-sign-stack.fbx",
+            "obj": "../seoul-street-pack/models/neon-sign-stack/neon-sign-stack.obj",
+            "mtl": "../seoul-street-pack/models/neon-sign-stack/neon-sign-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112040,
+            "fbx": 128716,
+            "obj": 10142,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "seoul-street-pack/vending-machine",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "vending-machine",
+          "name": "饮料自动售货机",
+          "nameEn": "Drink Vending Machine",
+          "description": "路边饮料自动售货机：白色机身，上部是带灯的展示窗，里面三排罐装和瓶装饮料，下部有取货口、投币口和按钮面板，顶部灯箱写「자판기」。正面朝 glTF +Z。",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 1120,
+            "y": 850,
+            "z": 1900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 650,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/vending-machine/vending-machine.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/vending-machine/vending-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/vending-machine/vending-machine.fbx",
+            "obj": "../seoul-street-pack/models/vending-machine/vending-machine.obj",
+            "mtl": "../seoul-street-pack/models/vending-machine/vending-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 49312,
+            "fbx": 47372,
+            "obj": 21272,
+            "mtl": 2935
+          }
+        },
+        {
+          "id": "seoul-street-pack/street-bench",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "street-bench",
+          "name": "街道长椅",
+          "nameEn": "Street Bench",
+          "description": "公园和人行道常见的木条长椅：座面和靠背各三根木条，两侧是黑色铸铁支架，带扶手。",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1800,
+            "y": 586.5,
+            "z": 1020.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/street-bench/street-bench.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/street-bench/street-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/street-bench/street-bench.fbx",
+            "obj": "../seoul-street-pack/models/street-bench/street-bench.obj",
+            "mtl": "../seoul-street-pack/models/street-bench/street-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 13512,
+            "fbx": 17740,
+            "obj": 7621,
+            "mtl": 407
+          }
+        },
+        {
+          "id": "seoul-street-pack/street-lamp",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "street-lamp",
+          "name": "城市路灯（双臂）",
+          "nameEn": "City Street Lamp (twin arm)",
+          "description": "城市道路路灯：锥形灯杆带底座，顶部两根弧形支臂各挂一盏 LED 灯头，杆上有检修门和一面小挂旗支架。",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 3300,
+            "y": 360,
+            "z": 6989.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 368,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/street-lamp/street-lamp.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/street-lamp/street-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/street-lamp/street-lamp.fbx",
+            "obj": "../seoul-street-pack/models/street-lamp/street-lamp.obj",
+            "mtl": "../seoul-street-pack/models/street-lamp/street-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 21848,
+            "fbx": 22764,
+            "obj": 14145,
+            "mtl": 771
+          }
+        },
+        {
+          "id": "seoul-street-pack/traffic-light",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "traffic-light",
+          "name": "路口红绿灯（车辆 + 行人）",
+          "nameEn": "Intersection Traffic Light (vehicle + pedestrian)",
+          "description": "路口信号灯：立杆带底座，横臂伸出车辆信号灯（红、黄、绿、左转箭头位四灯横排），杆中部有行人信号灯（红人、绿人）和按钮盒。车辆灯朝 glTF +Z。",
+          "category": "交通设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 4209.2,
+            "y": 520,
+            "z": 6000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 560,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/traffic-light/traffic-light.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/traffic-light/traffic-light.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/traffic-light/traffic-light.fbx",
+            "obj": "../seoul-street-pack/models/traffic-light/traffic-light.obj",
+            "mtl": "../seoul-street-pack/models/traffic-light/traffic-light.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 33700,
+            "fbx": 27644,
+            "obj": 18200,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "seoul-street-pack/recycling-bins",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "recycling-bins",
+          "name": "街头分类垃圾桶（一组三个）",
+          "nameEn": "Street Recycling Bins (set of three)",
+          "description": "人行道上的三个分类垃圾桶：绿色（一般垃圾）、蓝色（可回收）和灰色，每个带投放口和盖子，旁边立着一块小告示牌。",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2640,
+            "y": 600,
+            "z": 1300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/recycling-bins/recycling-bins.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/recycling-bins/recycling-bins.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/recycling-bins/recycling-bins.fbx",
+            "obj": "../seoul-street-pack/models/recycling-bins/recycling-bins.obj",
+            "mtl": "../seoul-street-pack/models/recycling-bins/recycling-bins.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 16636,
+            "fbx": 23116,
+            "obj": 7450,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "seoul-street-pack/shared-bicycle",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "shared-bicycle",
+          "name": "共享单车",
+          "nameEn": "Shared Bicycle",
+          "description": "城市共享单车：黄色车架、前后挡泥板、前车筐、车座、脚踏和链条罩，后轮上方有车锁装置。车头朝 glTF -X？车身沿 X 轴摆放，车头朝 glTF -X。",
+          "category": "交通工具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1803.2,
+            "y": 520,
+            "z": 1082.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/shared-bicycle/shared-bicycle.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/shared-bicycle/shared-bicycle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/shared-bicycle/shared-bicycle.fbx",
+            "obj": "../seoul-street-pack/models/shared-bicycle/shared-bicycle.obj",
+            "mtl": "../seoul-street-pack/models/shared-bicycle/shared-bicycle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 60364,
+            "fbx": 33820,
+            "obj": 40221,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "seoul-street-pack/delivery-scooter",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "delivery-scooter",
+          "name": "外卖摩托车（带保温箱）",
+          "nameEn": "Delivery Scooter with Insulated Box",
+          "description": "送外卖用的踏板摩托车：蓝色车身、前挡风板和前灯、后视镜、座垫，车尾架上固定着绿色保温外卖箱，箱两侧贴「배달」字样。车身沿 X 轴，车头朝 Blender +X。",
+          "category": "交通工具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 2010,
+            "y": 820,
+            "z": 1390,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 458,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/delivery-scooter/delivery-scooter.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/delivery-scooter/delivery-scooter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/delivery-scooter/delivery-scooter.fbx",
+            "obj": "../seoul-street-pack/models/delivery-scooter/delivery-scooter.obj",
+            "mtl": "../seoul-street-pack/models/delivery-scooter/delivery-scooter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35608,
+            "fbx": 47260,
+            "obj": 17127,
+            "mtl": 2218
+          }
+        },
+        {
+          "id": "seoul-street-pack/korean-building-front",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "korean-building-front",
+          "name": "韩式沿街小楼正面（三层）",
+          "nameEn": "Korean Street Building Front (3 floors)",
+          "description": "首尔街边常见的三层商住小楼正面：一层是玻璃店面和黄色「서울분식」招牌，二三层是住宅窗和空调外机，外墙贴米色瓷砖，侧面挂粉色竖式「미용실」招牌，屋顶有水箱和护栏。正面朝 glTF +Z。",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 8100,
+            "y": 6670,
+            "z": 10900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/korean-building-front/korean-building-front.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/korean-building-front/korean-building-front.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/korean-building-front/korean-building-front.fbx",
+            "obj": "../seoul-street-pack/models/korean-building-front/korean-building-front.obj",
+            "mtl": "../seoul-street-pack/models/korean-building-front/korean-building-front.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 85604,
+            "fbx": 67676,
+            "obj": 36663,
+            "mtl": 2947
+          }
+        },
+        {
+          "id": "seoul-street-pack/sidewalk-tile",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "sidewalk-tile",
+          "name": "人行道地砖（4×4 m，含盲道）",
+          "nameEn": "Sidewalk Tile 4x4 m with Tactile Paving",
+          "description": "4×4 米人行道模块：灰色方形地砖拼缝，中间一条黄色盲道（凸点），一侧是路缘石。可沿街道拼接。",
+          "category": "地面",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 4000,
+            "y": 4000,
+            "z": 150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/sidewalk-tile/sidewalk-tile.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/sidewalk-tile/sidewalk-tile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/sidewalk-tile/sidewalk-tile.fbx",
+            "obj": "../seoul-street-pack/models/sidewalk-tile/sidewalk-tile.obj",
+            "mtl": "../seoul-street-pack/models/sidewalk-tile/sidewalk-tile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35164,
+            "fbx": 24172,
+            "obj": 20453,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "seoul-street-pack/road-tile",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "road-tile",
+          "name": "城市道路模块（8×4 m，含斑马线）",
+          "nameEn": "City Road Tile 8x4 m with Crosswalk",
+          "description": "8×4 米双车道道路模块：沥青路面、中间黄色虚线、两侧白色边线，一端有白色斑马线，可与人行道模块拼接。",
+          "category": "地面",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 8000,
+            "y": 4000,
+            "z": 45,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/road-tile/road-tile.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/road-tile/road-tile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/road-tile/road-tile.fbx",
+            "obj": "../seoul-street-pack/models/road-tile/road-tile.obj",
+            "mtl": "../seoul-street-pack/models/road-tile/road-tile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 12260,
+            "fbx": 18364,
+            "obj": 6228,
+            "mtl": 601
+          }
+        },
+        {
+          "id": "seoul-street-pack/seoul-taxi",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "seoul-taxi",
+          "name": "橙色出租车",
+          "nameEn": "Orange Taxi",
+          "description": "城市橙色出租车：三厢轿车车身、深色车窗、前后灯、后视镜，车顶有黄色「택시」顶灯。车身沿 X 轴，车头朝 Blender +X。",
+          "category": "交通工具",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+          "dimensions": {
+            "x": 4445,
+            "y": 2060,
+            "z": 1620,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 616,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/seoul-taxi/seoul-taxi.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/seoul-taxi/seoul-taxi.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/seoul-taxi/seoul-taxi.fbx",
+            "obj": "../seoul-street-pack/models/seoul-taxi/seoul-taxi.obj",
+            "mtl": "../seoul-street-pack/models/seoul-taxi/seoul-taxi.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 42820,
+            "fbx": 44652,
+            "obj": 20735,
+            "mtl": 2218
+          }
+        },
+        {
+          "id": "seoul-street-pack/utility-pole",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "utility-pole",
+          "name": "街头电线杆（带变压器）",
+          "nameEn": "Street Utility Pole with Transformer",
+          "description": "混凝土电线杆：顶部两组横担和绝缘子，杆中部挂着圆柱形变压器和配电箱，杆身下部有黄黑警示条。",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 1000,
+            "y": 2320,
+            "z": 9000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 620,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/utility-pole/utility-pole.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/utility-pole/utility-pole.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/utility-pole/utility-pole.fbx",
+            "obj": "../seoul-street-pack/models/utility-pole/utility-pole.obj",
+            "mtl": "../seoul-street-pack/models/utility-pole/utility-pole.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 35684,
+            "fbx": 26988,
+            "obj": 20721,
+            "mtl": 1312
+          }
+        },
+        {
+          "id": "seoul-street-pack/street-tree",
+          "packId": "seoul-street-pack",
+          "packName": "首尔街头 3D 场景包",
+          "slug": "street-tree",
+          "name": "行道树（带树池护栏）",
+          "nameEn": "Street Tree with Guard",
+          "description": "人行道上的行道树：树干刷白，树冠由几团低多边形树叶组成，底部是方形树池和金属护栏。",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，平面着色）",
+          "dimensions": {
+            "x": 2729.9,
+            "y": 2383.9,
+            "z": 5080,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../seoul-street-pack/models/street-tree/street-tree.png",
+          "formats": {
+            "glb": "../seoul-street-pack/models/street-tree/street-tree.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../seoul-street-pack/models/street-tree/street-tree.fbx",
+            "obj": "../seoul-street-pack/models/street-tree/street-tree.obj",
+            "mtl": "../seoul-street-pack/models/street-tree/street-tree.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27584,
+            "fbx": 25772,
+            "obj": 14860,
+            "mtl": 1118
+          }
+        }
+      ]
+    },
+    {
       "id": "shanhaijing-creature-pack",
       "name": "山海经异兽动画模型包",
       "nameEn": "Shanhaijing Mythical Creature Animated Pack",
@@ -17639,7 +18456,5 @@
       ]
     }
   ],
-  "warnings": [
-    "skip seoul-street-pack: no manifest.json (未完工或非资产包)"
-  ]
+  "warnings": []
 }

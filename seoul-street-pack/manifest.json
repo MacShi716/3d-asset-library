@@ -1,0 +1,1037 @@
+{
+ "name": "seoul-street-pack",
+ "title_zh": "首尔街头 3D 场景包",
+ "title_en": "Seoul Street 3D Scene Pack",
+ "version": "1.0",
+ "generated": "2026-12-15 19:30 KST",
+ "asset_type": "场景展示资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模；未使用 forma",
+ "license_note": "全部模型、材质和招牌贴图为本机程序化生成的原创内容，未下载外部模型或图片。招牌上的韩文（편의점、떡볶이、노래방 等）为通用业态名称或虚构店名，不是任何真实品牌的标识。",
+ "demo": "../../demo/seoul/index.html（发布地址 https://macshi716.github.io/3d-asset-library/demo/seoul/）",
+ "count": 21,
+ "triangles_total": 14396,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "convenience-store",
+   "name_zh": "24 小时便利店（门面）",
+   "name_en": "24h Convenience Store Front",
+   "category": "店铺",
+   "description": "韩式街角便利店门面：大面积落地玻璃、自动玻璃门，门楣是绿色招牌配橙色条纹和「24시 편의점」字样，室内可见货架、饮料冰柜和收银台，屋顶有空调外机和招牌灯。招牌文字为本机字体渲染的虚构店名。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 8.3,
+    "y": 4.64,
+    "z": 7.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8300.0,
+    7000.0,
+    4640.0
+   ],
+   "triangles": 1350,
+   "materials": 19,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "convenience-store",
+    "SignFront"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/convenience-store/convenience-store.glb",
+    "fbx": "models/convenience-store/convenience-store.fbx",
+    "obj": "models/convenience-store/convenience-store.obj",
+    "mtl": "models/convenience-store/convenience-store.mtl",
+    "png": "models/convenience-store/convenience-store.png",
+    "textures": [
+     "models/convenience-store/store_main.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.3,
+     4.64,
+     7.0
+    ]
+   }
+  },
+  {
+   "slug": "store-shelf",
+   "name_zh": "便利店货架（双面 gondola）",
+   "name_en": "Convenience Store Gondola Shelf",
+   "category": "店内道具",
+   "description": "便利店常见的双面货架：中间背板、两侧各四层搁板，摆满各种颜色的零食、饮料和日用品包装盒，顶部有价签条。",
+   "dimensions": {
+    "x": 1.8,
+    "y": 1.98,
+    "z": 0.92,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1800.0,
+    920.0,
+    1980.0
+   ],
+   "triangles": 1148,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "store-shelf"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/store-shelf/store-shelf.glb",
+    "fbx": "models/store-shelf/store-shelf.fbx",
+    "obj": "models/store-shelf/store-shelf.obj",
+    "mtl": "models/store-shelf/store-shelf.mtl",
+    "png": "models/store-shelf/store-shelf.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.8,
+     1.98,
+     0.92
+    ]
+   }
+  },
+  {
+   "slug": "drink-cooler",
+   "name_zh": "便利店饮料冰柜（三门）",
+   "name_en": "Convenience Store Drink Cooler (3 doors)",
+   "category": "店内道具",
+   "description": "靠墙的三门玻璃饮料冰柜，白色柜体，三扇玻璃门带把手，柜内四层搁板上摆着瓶装和罐装饮料，顶部是灯箱。",
+   "dimensions": {
+    "x": 2.4,
+    "y": 2.1,
+    "z": 0.875,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2400.0,
+    875.0,
+    2100.0
+   ],
+   "triangles": 1692,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "drink-cooler"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/drink-cooler/drink-cooler.glb",
+    "fbx": "models/drink-cooler/drink-cooler.fbx",
+    "obj": "models/drink-cooler/drink-cooler.obj",
+    "mtl": "models/drink-cooler/drink-cooler.mtl",
+    "png": "models/drink-cooler/drink-cooler.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.4,
+     2.1,
+     0.875
+    ]
+   }
+  },
+  {
+   "slug": "checkout-counter",
+   "name_zh": "便利店收银台",
+   "name_en": "Convenience Store Checkout Counter",
+   "category": "店内道具",
+   "description": "L 形便利店收银台：白色台身配绿色台面边，台上有收银机、顾客显示屏、扫码枪和关东煮小柜，侧面挂着塑料袋架，台前地上有一块防滑垫。",
+   "dimensions": {
+    "x": 2.51,
+    "y": 1.462,
+    "z": 2.375,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2510.0,
+    2375.0,
+    1461.7
+   ],
+   "triangles": 264,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "checkout-counter"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/checkout-counter/checkout-counter.glb",
+    "fbx": "models/checkout-counter/checkout-counter.fbx",
+    "obj": "models/checkout-counter/checkout-counter.obj",
+    "mtl": "models/checkout-counter/checkout-counter.mtl",
+    "png": "models/checkout-counter/checkout-counter.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.51,
+     1.4617,
+     2.375
+    ]
+   }
+  },
+  {
+   "slug": "subway-entrance",
+   "name_zh": "地铁站出入口（带雨棚）",
+   "name_en": "Subway Station Entrance with Canopy",
+   "category": "交通设施",
+   "description": "首尔地铁常见的地面出入口：向下的楼梯、两侧矮墙，上方是弧形玻璃雨棚和钢架，入口立柱上有绿色圆形「2」号线标志和「지하철 3번 출구」出口牌。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 5.886,
+    "y": 6.24,
+    "z": 7.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5885.8,
+    7600.0,
+    6239.9
+   ],
+   "triangles": 908,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "subway-entrance",
+    "ExitSign",
+    "LineBadge"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/subway-entrance/subway-entrance.glb",
+    "fbx": "models/subway-entrance/subway-entrance.fbx",
+    "obj": "models/subway-entrance/subway-entrance.obj",
+    "mtl": "models/subway-entrance/subway-entrance.mtl",
+    "png": "models/subway-entrance/subway-entrance.png",
+    "textures": [
+     "models/subway-entrance/metro_exit.png",
+     "models/subway-entrance/subway_sign.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     5.8858,
+     6.2399,
+     7.6
+    ]
+   }
+  },
+  {
+   "slug": "bus-stop",
+   "name_zh": "公交站候车亭",
+   "name_en": "Bus Stop Shelter",
+   "category": "交通设施",
+   "description": "路边公交站：玻璃候车亭配金属顶棚和长凳，旁边立着蓝色线路牌（「간선 402」）和站名牌，地上有黄色候车线。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 6.15,
+    "y": 3.1,
+    "z": 2.601,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6150.0,
+    2600.6,
+    3100.0
+   ],
+   "triangles": 258,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "bus-stop",
+    "RouteSign"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/bus-stop/bus-stop.glb",
+    "fbx": "models/bus-stop/bus-stop.fbx",
+    "obj": "models/bus-stop/bus-stop.obj",
+    "mtl": "models/bus-stop/bus-stop.mtl",
+    "png": "models/bus-stop/bus-stop.png",
+    "textures": [
+     "models/bus-stop/bus_route.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     6.15,
+     3.1,
+     2.6006
+    ]
+   }
+  },
+  {
+   "slug": "street-snack-stall",
+   "name_zh": "路边小吃摊（炒年糕、鱼饼）",
+   "name_en": "Street Snack Stall (Tteokbokki & Eomuk)",
+   "category": "小吃摊",
+   "description": "韩式路边帐篷小吃摊（포장마차）：红色与米色条纹雨棚、透明塑料围挡，摊台上摆着炒年糕锅、鱼饼汤桶和串好的鱼饼，旁边有红色塑料凳和调料瓶，招牌写「떡볶이 · 어묵」。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 4.22,
+    "y": 2.994,
+    "z": 3.965,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4220.0,
+    3965.0,
+    2994.0
+   ],
+   "triangles": 1386,
+   "materials": 15,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "street-snack-stall",
+    "StallSign"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/street-snack-stall/street-snack-stall.glb",
+    "fbx": "models/street-snack-stall/street-snack-stall.fbx",
+    "obj": "models/street-snack-stall/street-snack-stall.obj",
+    "mtl": "models/street-snack-stall/street-snack-stall.mtl",
+    "png": "models/street-snack-stall/street-snack-stall.png",
+    "textures": [
+     "models/street-snack-stall/snack_main.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.22,
+     2.994,
+     3.965
+    ]
+   }
+  },
+  {
+   "slug": "neon-sign-stack",
+   "name_zh": "霓虹竖式招牌组（三块）",
+   "name_en": "Neon Vertical Sign Stack (three signs)",
+   "category": "招牌",
+   "description": "挂在小楼外墙上的三块竖式霓虹招牌，分别是粉色「노래방」、青色「치킨호프」和黄色「PC방」，每块招牌四周有发光边框，背后是金属支架。招牌文字为本机字体渲染的通用业态名称。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 3.34,
+    "y": 6.0,
+    "z": 0.545,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3340.0,
+    545.0,
+    6000.0
+   ],
+   "triangles": 270,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "neon-sign-stack",
+    "Neon_neon_cyan",
+    "Neon_neon_pink",
+    "Neon_neon_yellow"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/neon-sign-stack/neon-sign-stack.glb",
+    "fbx": "models/neon-sign-stack/neon-sign-stack.fbx",
+    "obj": "models/neon-sign-stack/neon-sign-stack.obj",
+    "mtl": "models/neon-sign-stack/neon-sign-stack.mtl",
+    "png": "models/neon-sign-stack/neon-sign-stack.png",
+    "textures": [
+     "models/neon-sign-stack/neon_cyan.png",
+     "models/neon-sign-stack/neon_pink.png",
+     "models/neon-sign-stack/neon_yellow.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.34,
+     6.0,
+     0.545
+    ]
+   }
+  },
+  {
+   "slug": "vending-machine",
+   "name_zh": "饮料自动售货机",
+   "name_en": "Drink Vending Machine",
+   "category": "街道设施",
+   "description": "路边饮料自动售货机：白色机身，上部是带灯的展示窗，里面三排罐装和瓶装饮料，下部有取货口、投币口和按钮面板，顶部灯箱写「자판기」。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 1.12,
+    "y": 1.9,
+    "z": 0.85,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1120.0,
+    850.0,
+    1900.0
+   ],
+   "triangles": 650,
+   "materials": 16,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "vending-machine",
+    "VendingLabel"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/vending-machine/vending-machine.glb",
+    "fbx": "models/vending-machine/vending-machine.fbx",
+    "obj": "models/vending-machine/vending-machine.obj",
+    "mtl": "models/vending-machine/vending-machine.mtl",
+    "png": "models/vending-machine/vending-machine.png",
+    "textures": [
+     "models/vending-machine/vending.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.12,
+     1.9,
+     0.85
+    ]
+   }
+  },
+  {
+   "slug": "street-bench",
+   "name_zh": "街道长椅",
+   "name_en": "Street Bench",
+   "category": "街道设施",
+   "description": "公园和人行道常见的木条长椅：座面和靠背各三根木条，两侧是黑色铸铁支架，带扶手。",
+   "dimensions": {
+    "x": 1.8,
+    "y": 1.021,
+    "z": 0.587,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1800.0,
+    586.5,
+    1020.6
+   ],
+   "triangles": 216,
+   "materials": 2,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "street-bench"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/street-bench/street-bench.glb",
+    "fbx": "models/street-bench/street-bench.fbx",
+    "obj": "models/street-bench/street-bench.obj",
+    "mtl": "models/street-bench/street-bench.mtl",
+    "png": "models/street-bench/street-bench.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.8,
+     1.0206,
+     0.5865
+    ]
+   }
+  },
+  {
+   "slug": "street-lamp",
+   "name_zh": "城市路灯（双臂）",
+   "name_en": "City Street Lamp (twin arm)",
+   "category": "街道设施",
+   "description": "城市道路路灯：锥形灯杆带底座，顶部两根弧形支臂各挂一盏 LED 灯头，杆上有检修门和一面小挂旗支架。",
+   "dimensions": {
+    "x": 3.3,
+    "y": 6.99,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3300.0,
+    360.0,
+    6989.8
+   ],
+   "triangles": 368,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "street-lamp"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/street-lamp/street-lamp.glb",
+    "fbx": "models/street-lamp/street-lamp.fbx",
+    "obj": "models/street-lamp/street-lamp.obj",
+    "mtl": "models/street-lamp/street-lamp.mtl",
+    "png": "models/street-lamp/street-lamp.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     3.3,
+     6.9898,
+     0.36
+    ]
+   }
+  },
+  {
+   "slug": "traffic-light",
+   "name_zh": "路口红绿灯（车辆 + 行人）",
+   "name_en": "Intersection Traffic Light (vehicle + pedestrian)",
+   "category": "交通设施",
+   "description": "路口信号灯：立杆带底座，横臂伸出车辆信号灯（红、黄、绿、左转箭头位四灯横排），杆中部有行人信号灯（红人、绿人）和按钮盒。车辆灯朝 glTF +Z。",
+   "dimensions": {
+    "x": 4.209,
+    "y": 6.0,
+    "z": 0.52,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4209.2,
+    520.0,
+    6000.0
+   ],
+   "triangles": 560,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "traffic-light"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/traffic-light/traffic-light.glb",
+    "fbx": "models/traffic-light/traffic-light.fbx",
+    "obj": "models/traffic-light/traffic-light.obj",
+    "mtl": "models/traffic-light/traffic-light.mtl",
+    "png": "models/traffic-light/traffic-light.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.2092,
+     6.0,
+     0.52
+    ]
+   }
+  },
+  {
+   "slug": "recycling-bins",
+   "name_zh": "街头分类垃圾桶（一组三个）",
+   "name_en": "Street Recycling Bins (set of three)",
+   "category": "街道设施",
+   "description": "人行道上的三个分类垃圾桶：绿色（一般垃圾）、蓝色（可回收）和灰色，每个带投放口和盖子，旁边立着一块小告示牌。",
+   "dimensions": {
+    "x": 2.64,
+    "y": 1.3,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2640.0,
+    600.0,
+    1300.0
+   ],
+   "triangles": 212,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "recycling-bins"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/recycling-bins/recycling-bins.glb",
+    "fbx": "models/recycling-bins/recycling-bins.fbx",
+    "obj": "models/recycling-bins/recycling-bins.obj",
+    "mtl": "models/recycling-bins/recycling-bins.mtl",
+    "png": "models/recycling-bins/recycling-bins.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.64,
+     1.3,
+     0.6
+    ]
+   }
+  },
+  {
+   "slug": "shared-bicycle",
+   "name_zh": "共享单车",
+   "name_en": "Shared Bicycle",
+   "category": "交通工具",
+   "description": "城市共享单车：黄色车架、前后挡泥板、前车筐、车座、脚踏和链条罩，后轮上方有车锁装置。车头朝 glTF -X？车身沿 X 轴摆放，车头朝 glTF -X。",
+   "dimensions": {
+    "x": 1.803,
+    "y": 1.083,
+    "z": 0.52,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1803.2,
+    520.0,
+    1082.5
+   ],
+   "triangles": 1152,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "shared-bicycle"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/shared-bicycle/shared-bicycle.glb",
+    "fbx": "models/shared-bicycle/shared-bicycle.fbx",
+    "obj": "models/shared-bicycle/shared-bicycle.obj",
+    "mtl": "models/shared-bicycle/shared-bicycle.mtl",
+    "png": "models/shared-bicycle/shared-bicycle.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.8032,
+     1.0825,
+     0.52
+    ]
+   }
+  },
+  {
+   "slug": "delivery-scooter",
+   "name_zh": "外卖摩托车（带保温箱）",
+   "name_en": "Delivery Scooter with Insulated Box",
+   "category": "交通工具",
+   "description": "送外卖用的踏板摩托车：蓝色车身、前挡风板和前灯、后视镜、座垫，车尾架上固定着绿色保温外卖箱，箱两侧贴「배달」字样。车身沿 X 轴，车头朝 Blender +X。",
+   "dimensions": {
+    "x": 2.01,
+    "y": 1.39,
+    "z": 0.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2010.0,
+    820.0,
+    1390.0
+   ],
+   "triangles": 458,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "delivery-scooter",
+    "BoxLabelB",
+    "BoxLabelL",
+    "BoxLabelR"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/delivery-scooter/delivery-scooter.glb",
+    "fbx": "models/delivery-scooter/delivery-scooter.fbx",
+    "obj": "models/delivery-scooter/delivery-scooter.obj",
+    "mtl": "models/delivery-scooter/delivery-scooter.mtl",
+    "png": "models/delivery-scooter/delivery-scooter.png",
+    "textures": [
+     "models/delivery-scooter/delivery_box.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.01,
+     1.39,
+     0.82
+    ]
+   }
+  },
+  {
+   "slug": "korean-building-front",
+   "name_zh": "韩式沿街小楼正面（三层）",
+   "name_en": "Korean Street Building Front (3 floors)",
+   "category": "建筑",
+   "description": "首尔街边常见的三层商住小楼正面：一层是玻璃店面和黄色「서울분식」招牌，二三层是住宅窗和空调外机，外墙贴米色瓷砖，侧面挂粉色竖式「미용실」招牌，屋顶有水箱和护栏。正面朝 glTF +Z。",
+   "dimensions": {
+    "x": 8.1,
+    "y": 10.9,
+    "z": 6.67,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8100.0,
+    6670.0,
+    10900.0
+   ],
+   "triangles": 1064,
+   "materials": 16,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "korean-building-front",
+    "BeautySign",
+    "ShopSign"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/korean-building-front/korean-building-front.glb",
+    "fbx": "models/korean-building-front/korean-building-front.fbx",
+    "obj": "models/korean-building-front/korean-building-front.obj",
+    "mtl": "models/korean-building-front/korean-building-front.mtl",
+    "png": "models/korean-building-front/korean-building-front.png",
+    "textures": [
+     "models/korean-building-front/building_sign.png",
+     "models/korean-building-front/building_sign2.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.1,
+     10.9,
+     6.67
+    ]
+   }
+  },
+  {
+   "slug": "sidewalk-tile",
+   "name_zh": "人行道地砖（4×4 m，含盲道）",
+   "name_en": "Sidewalk Tile 4x4 m with Tactile Paving",
+   "category": "地面",
+   "description": "4×4 米人行道模块：灰色方形地砖拼缝，中间一条黄色盲道（凸点），一侧是路缘石。可沿街道拼接。",
+   "dimensions": {
+    "x": 4.0,
+    "y": 0.15,
+    "z": 4.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4000.0,
+    4000.0,
+    150.0
+   ],
+   "triangles": 628,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "sidewalk-tile"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/sidewalk-tile/sidewalk-tile.glb",
+    "fbx": "models/sidewalk-tile/sidewalk-tile.fbx",
+    "obj": "models/sidewalk-tile/sidewalk-tile.obj",
+    "mtl": "models/sidewalk-tile/sidewalk-tile.mtl",
+    "png": "models/sidewalk-tile/sidewalk-tile.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.0,
+     0.15,
+     4.0
+    ]
+   }
+  },
+  {
+   "slug": "road-tile",
+   "name_zh": "城市道路模块（8×4 m，含斑马线）",
+   "name_en": "City Road Tile 8x4 m with Crosswalk",
+   "category": "地面",
+   "description": "8×4 米双车道道路模块：沥青路面、中间黄色虚线、两侧白色边线，一端有白色斑马线，可与人行道模块拼接。",
+   "dimensions": {
+    "x": 8.0,
+    "y": 0.045,
+    "z": 4.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8000.0,
+    4000.0,
+    45.0
+   ],
+   "triangles": 180,
+   "materials": 3,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "road-tile"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/road-tile/road-tile.glb",
+    "fbx": "models/road-tile/road-tile.fbx",
+    "obj": "models/road-tile/road-tile.obj",
+    "mtl": "models/road-tile/road-tile.mtl",
+    "png": "models/road-tile/road-tile.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     8.0,
+     0.045,
+     4.0
+    ]
+   }
+  },
+  {
+   "slug": "seoul-taxi",
+   "name_zh": "橙色出租车",
+   "name_en": "Orange Taxi",
+   "category": "交通工具",
+   "description": "城市橙色出租车：三厢轿车车身、深色车窗、前后灯、后视镜，车顶有黄色「택시」顶灯。车身沿 X 轴，车头朝 Blender +X。",
+   "dimensions": {
+    "x": 4.445,
+    "y": 1.62,
+    "z": 2.06,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4445.0,
+    2060.0,
+    1620.0
+   ],
+   "triangles": 616,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）；招牌文字为本机字体渲染并嵌入 GLB 的贴图",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "seoul-taxi",
+    "TaxiRoofB",
+    "TaxiRoofF"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/seoul-taxi/seoul-taxi.glb",
+    "fbx": "models/seoul-taxi/seoul-taxi.fbx",
+    "obj": "models/seoul-taxi/seoul-taxi.obj",
+    "mtl": "models/seoul-taxi/seoul-taxi.mtl",
+    "png": "models/seoul-taxi/seoul-taxi.png",
+    "textures": [
+     "models/seoul-taxi/taxi_roof.png"
+    ]
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     4.445,
+     1.62,
+     2.06
+    ]
+   }
+  },
+  {
+   "slug": "utility-pole",
+   "name_zh": "街头电线杆（带变压器）",
+   "name_en": "Street Utility Pole with Transformer",
+   "category": "街道设施",
+   "description": "混凝土电线杆：顶部两组横担和绝缘子，杆中部挂着圆柱形变压器和配电箱，杆身下部有黄黑警示条。",
+   "dimensions": {
+    "x": 1.0,
+    "y": 9.0,
+    "z": 2.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1000.0,
+    2320.0,
+    9000.0
+   ],
+   "triangles": 620,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "utility-pole"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/utility-pole/utility-pole.glb",
+    "fbx": "models/utility-pole/utility-pole.fbx",
+    "obj": "models/utility-pole/utility-pole.obj",
+    "mtl": "models/utility-pole/utility-pole.mtl",
+    "png": "models/utility-pole/utility-pole.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     1.0,
+     9.0,
+     2.32
+    ]
+   }
+  },
+  {
+   "slug": "street-tree",
+   "name_zh": "行道树（带树池护栏）",
+   "name_en": "Street Tree with Guard",
+   "category": "植物",
+   "description": "人行道上的行道树：树干刷白，树冠由几团低多边形树叶组成，底部是方形树池和金属护栏。",
+   "dimensions": {
+    "x": 2.73,
+    "y": 5.08,
+    "z": 2.384,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2729.9,
+    2383.9,
+    5080.0
+   ],
+   "triangles": 396,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽，平面着色）",
+   "pivot": "原点在底面中心",
+   "nodes": [
+    "street-tree"
+   ],
+   "watertight": null,
+   "watertight_note": "场景展示资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/street-tree/street-tree.glb",
+    "fbx": "models/street-tree/street-tree.fbx",
+    "obj": "models/street-tree/street-tree.obj",
+    "mtl": "models/street-tree/street-tree.mtl",
+    "png": "models/street-tree/street-tree.png"
+   },
+   "verify": {
+    "glb_pygltflib": true,
+    "glb_trimesh": true,
+    "obj_trimesh": true,
+    "fbx_blender_reimport": true,
+    "trimesh_extents_m": [
+     2.7299,
+     5.08,
+     2.3839
+    ]
+   }
+  }
+ ]
+}
