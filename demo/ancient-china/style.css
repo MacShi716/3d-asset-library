@@ -70,3 +70,8 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #1a1018; col
   .stats { order: 3; width: 100%; margin-left: 0; justify-content: flex-start; gap: 6px; }
   .stats .chip { flex: 0 0 auto; white-space: nowrap; }
 }
+
+/* 对比度修复 v2（2026-12-16）：照 hot-spring / night-market 做法，标题与 HUD 用不透明深色底；手机「疾跑」按钮改浅底深字 */
+#topbar .brand h1 { background: #1c1210; padding: 2px 8px; border-radius: 8px; }
+.chip { background: #1c1210; }
+.dashbtn { background: #f2a24a; color: #2a1405; }

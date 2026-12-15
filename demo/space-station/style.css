@@ -124,3 +124,19 @@ html, body { background: #050814; }
 .toast { text-shadow: 0 3px 0 #0a3a7a, 0 0 14px rgba(0,0,0,.6); }
 .float { color: #9fe8ff; text-shadow: 0 2px 0 #0a3a7a; }
 
+
+/* 对比度修复 v2（2026-12-16）：照 hot-spring / night-market 已验证做法——#arrowDist、标题、HUD 用不透明深色底；箭头加深色描边外加浅色光晕；手机冲刺/喊话按钮改浅底深字 */
+#topbar .brand h1 { background: #1c1210; padding: 2px 8px; border-radius: 8px; color: #fff; }
+.chip { background: #1c1210; color: #fff; }
+#hint, .hint { background: #1c1210; color: #fff; }
+.dashBar { background: #1c1210; color: #fff; }
+#arrowDist, .arrow span { background: #1c1210; color: #fff; border-radius: 6px; padding: 1px 0; text-shadow: none; }
+.arrowBody { text-shadow: 0 0 1px #1a0e06, 2px 0 0 #1a0e06, -2px 0 0 #1a0e06, 0 2px 0 #1a0e06, 0 -2px 0 #1a0e06, 1.5px 1.5px 0 #1a0e06, -1.5px -1.5px 0 #1a0e06, 1.5px -1.5px 0 #1a0e06, -1.5px 1.5px 0 #1a0e06, 3px 0 0 #1a0e06, -3px 0 0 #1a0e06, 0 3px 0 #1a0e06, 0 -3px 0 #1a0e06, 2.2px 2.2px 0 #1a0e06, -2.2px -2.2px 0 #1a0e06, 2.2px -2.2px 0 #1a0e06, -2.2px 2.2px 0 #1a0e06,
+  6px 0 0 #fff3cf, -6px 0 0 #fff3cf, 0 6px 0 #fff3cf, 0 -6px 0 #fff3cf, 4.5px 4.5px 0 #fff3cf, -4.5px -4.5px 0 #fff3cf, 4.5px -4.5px 0 #fff3cf, -4.5px 4.5px 0 #fff3cf,
+  7.5px 0 0 #fff3cf, -7.5px 0 0 #fff3cf, 0 7.5px 0 #fff3cf, 0 -7.5px 0 #fff3cf, 5.5px 5.5px 0 #fff3cf, -5.5px -5.5px 0 #fff3cf, 5.5px -5.5px 0 #fff3cf, -5.5px 5.5px 0 #fff3cf,
+  7px 3px 0 #fff3cf, 7px -3px 0 #fff3cf, -7px 3px 0 #fff3cf, -7px -3px 0 #fff3cf, 3px 7px 0 #fff3cf, -3px 7px 0 #fff3cf, 3px -7px 0 #fff3cf, -3px -7px 0 #fff3cf,
+  5px 0 0 #fff3cf, -5px 0 0 #fff3cf, 0 5px 0 #fff3cf, 0 -5px 0 #fff3cf, 3.5px 3.5px 0 #fff3cf, -3.5px -3.5px 0 #fff3cf, 3.5px -3.5px 0 #fff3cf, -3.5px 3.5px 0 #fff3cf; }
+.arrowBody { -webkit-text-stroke: 0; }
+.tbtn.dash { background: #f2a24a; color: #2a1405; box-shadow: none; }
+.tbtn.roar { background: #f4b8c0; color: #2a0a10; box-shadow: none; }
+.tbtn.dash span, .tbtn.roar span { font-weight: 700; color: inherit; }
