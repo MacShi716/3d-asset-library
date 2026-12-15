@@ -106,3 +106,15 @@ button.big { font-size: 20px; padding: 12px 28px; }
   .joy { width: 110px; height: 110px; }
   .boost { width: 88px; height: 88px; }
 }
+
+/* 窄屏顶栏修复（2026-12-15）：标题和按钮放第一行，四个数据 chip 放第二行，避免横向溢出和标题竖排 */
+@media (max-width: 600px), (pointer: coarse) {
+  #topbar { flex-wrap: wrap; row-gap: 4px; }
+  .brand { flex: 1 1 auto; min-width: 0; }
+  .brand h1 { white-space: nowrap; font-size: clamp(12px, 4vw, 15px); }
+  .topbtns { margin-left: auto; flex: 0 0 auto; }
+  .iconbtn { padding: 6px 9px; }
+  .stats { order: 3; width: 100%; margin-left: 0; justify-content: space-between; gap: 5px; }
+  .stats .chip { flex: 1 1 0; min-width: 0; white-space: nowrap; }
+  #orderCard { top: 92px; }
+}
