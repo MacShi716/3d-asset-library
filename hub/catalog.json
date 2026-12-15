@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-15T11:53:18.840Z",
+  "generatedAt": "2026-12-15T13:29:41.619Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 43,
-  "modelCount": 515,
+  "packCount": 45,
+  "modelCount": 546,
   "formatTotals": {
-    "glb": 515,
+    "glb": 546,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 233,
-    "obj": 233
+    "fbx": 264,
+    "obj": 264
   },
   "packs": [
     {
@@ -5046,6 +5046,595 @@
       ]
     },
     {
+      "id": "dino-world-pack",
+      "name": "恐龙世界 3D 模型包",
+      "nameEn": "Dinosaur World 3D Pack",
+      "version": "1.0",
+      "generated": "2026-12-15 21:21 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 15966,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "dino-world-pack/tyrannosaurus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "tyrannosaurus",
+          "name": "霸王龙",
+          "nameEn": "Tyrannosaurus Rex",
+          "description": "大型肉食两足恐龙：大头、短小前肢、粗壮后腿和长尾巴，背部有浅色条纹，嘴里有尖牙。骨骼绑定，含 Idle / Walk / Roar 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·两足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1918.9,
+            "y": 6619.1,
+            "z": 3700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1018,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/tyrannosaurus/tyrannosaurus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/tyrannosaurus/tyrannosaurus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/tyrannosaurus/tyrannosaurus.fbx",
+            "obj": "../dino-world-pack/models/tyrannosaurus/tyrannosaurus.obj",
+            "mtl": "../dino-world-pack/models/tyrannosaurus/tyrannosaurus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172468,
+            "fbx": 407132,
+            "obj": 48001,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "dino-world-pack/triceratops",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "triceratops",
+          "name": "三角龙",
+          "nameEn": "Triceratops",
+          "description": "四足植食恐龙：大脑袋后面是宽大的颈盾，额头两根长角、鼻上一根短角，嘴像鹦鹉喙。含 Idle / Walk / Attack 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·四足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1971.2,
+            "y": 6005.7,
+            "z": 2609.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1098,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/triceratops/triceratops.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/triceratops/triceratops.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/triceratops/triceratops.fbx",
+            "obj": "../dino-world-pack/models/triceratops/triceratops.obj",
+            "mtl": "../dino-world-pack/models/triceratops/triceratops.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 176468,
+            "fbx": 457740,
+            "obj": 49472,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "dino-world-pack/stegosaurus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "stegosaurus",
+          "name": "剑龙",
+          "nameEn": "Stegosaurus",
+          "description": "背上有两排交错的骨板，尾巴末端有四根尾刺，前腿短后腿长，头小。含 Idle / Walk / Attack 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·四足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1722.4,
+            "y": 6478.5,
+            "z": 3235.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1126,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/stegosaurus/stegosaurus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/stegosaurus/stegosaurus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/stegosaurus/stegosaurus.fbx",
+            "obj": "../dino-world-pack/models/stegosaurus/stegosaurus.obj",
+            "mtl": "../dino-world-pack/models/stegosaurus/stegosaurus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181044,
+            "fbx": 458508,
+            "obj": 51245,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "dino-world-pack/velociraptor",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "velociraptor",
+          "name": "迅猛龙",
+          "nameEn": "Velociraptor",
+          "description": "小型敏捷的两足肉食恐龙：身体前倾，长尾巴末端有尾羽，脚上有镰刀状爪，背部有深色条纹。含 Idle / Walk / Attack 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·两足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 673,
+            "y": 3470.3,
+            "z": 1560,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1042,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/velociraptor/velociraptor.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/velociraptor/velociraptor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/velociraptor/velociraptor.fbx",
+            "obj": "../dino-world-pack/models/velociraptor/velociraptor.obj",
+            "mtl": "../dino-world-pack/models/velociraptor/velociraptor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175372,
+            "fbx": 407932,
+            "obj": 48907,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "dino-world-pack/brachiosaurus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "brachiosaurus",
+          "name": "腕龙",
+          "nameEn": "Brachiosaurus",
+          "description": "长脖子的巨型蜥脚类恐龙，前腿比后腿长，背部向前上方倾斜，身上有深色斑点。含 Idle / Walk / Roar 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·四足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2821.2,
+            "y": 9307.7,
+            "z": 9072,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1130,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/brachiosaurus/brachiosaurus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/brachiosaurus/brachiosaurus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/brachiosaurus/brachiosaurus.fbx",
+            "obj": "../dino-world-pack/models/brachiosaurus/brachiosaurus.obj",
+            "mtl": "../dino-world-pack/models/brachiosaurus/brachiosaurus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 183008,
+            "fbx": 454684,
+            "obj": 52236,
+            "mtl": 958
+          }
+        },
+        {
+          "id": "dino-world-pack/pterosaur",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "pterosaur",
+          "name": "翼龙",
+          "nameEn": "Pteranodon-like Pterosaur",
+          "description": "会飞的翼龙：展开的皮膜翅膀分三段骨骼，长喙，头后有红色头冠。模型悬在空中，翅膀水平展开。含 Idle（悬停扇翅）、Walk（飞行扑翼循环）、Roar 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·飞行",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 4202.3,
+            "y": 2071.7,
+            "z": 662.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 592,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/pterosaur/pterosaur.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/pterosaur/pterosaur.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/pterosaur/pterosaur.fbx",
+            "obj": "../dino-world-pack/models/pterosaur/pterosaur.obj",
+            "mtl": "../dino-world-pack/models/pterosaur/pterosaur.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 113196,
+            "fbx": 330012,
+            "obj": 28754,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "dino-world-pack/ankylosaurus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "ankylosaurus",
+          "name": "甲龙",
+          "nameEn": "Ankylosaurus",
+          "description": "全身覆盖骨甲和骨刺的四足恐龙，身体宽扁低矮，尾巴末端有骨锤。含 Idle / Walk / Attack 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·四足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2601.1,
+            "y": 5846.9,
+            "z": 1665,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/ankylosaurus/ankylosaurus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/ankylosaurus/ankylosaurus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/ankylosaurus/ankylosaurus.fbx",
+            "obj": "../dino-world-pack/models/ankylosaurus/ankylosaurus.obj",
+            "mtl": "../dino-world-pack/models/ankylosaurus/ankylosaurus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 198848,
+            "fbx": 460444,
+            "obj": 58452,
+            "mtl": 950
+          }
+        },
+        {
+          "id": "dino-world-pack/parasaurolophus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "parasaurolophus",
+          "name": "副栉龙",
+          "nameEn": "Parasaurolophus",
+          "description": "鸭嘴类恐龙：头后有一根向后上方伸出的长冠，鸭嘴状口部，可两足或四足行走。含 Idle / Walk / Roar 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·两足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1524,
+            "y": 5482.8,
+            "z": 3443.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 906,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/parasaurolophus/parasaurolophus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/parasaurolophus/parasaurolophus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/parasaurolophus/parasaurolophus.fbx",
+            "obj": "../dino-world-pack/models/parasaurolophus/parasaurolophus.obj",
+            "mtl": "../dino-world-pack/models/parasaurolophus/parasaurolophus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 160792,
+            "fbx": 405644,
+            "obj": 43321,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "dino-world-pack/spinosaurus",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "spinosaurus",
+          "name": "棘龙",
+          "nameEn": "Spinosaurus",
+          "description": "背上长着高大帆状棘突的大型肉食恐龙，口鼻细长像鳄鱼，前肢较长。含 Idle / Walk / Roar 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·两足",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1740.9,
+            "y": 7576.2,
+            "z": 4340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1114,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/spinosaurus/spinosaurus.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/spinosaurus/spinosaurus.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/spinosaurus/spinosaurus.fbx",
+            "obj": "../dino-world-pack/models/spinosaurus/spinosaurus.obj",
+            "mtl": "../dino-world-pack/models/spinosaurus/spinosaurus.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182844,
+            "fbx": 409228,
+            "obj": 52258,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "dino-world-pack/plesiosaur",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "plesiosaur",
+          "name": "蛇颈龙",
+          "nameEn": "Plesiosaur",
+          "description": "长脖子的水生爬行动物：四个桨状鳍肢，小脑袋尖嘴。模型悬在身体中心高度（适合放在水面下）。含 Idle（漂浮）、Walk（划水前进循环）、Attack 三段循环动画。面朝 glTF +Z。",
+          "category": "恐龙·水生",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3200,
+            "y": 4341.8,
+            "z": 1400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/plesiosaur/plesiosaur.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/plesiosaur/plesiosaur.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/plesiosaur/plesiosaur.fbx",
+            "obj": "../dino-world-pack/models/plesiosaur/plesiosaur.obj",
+            "mtl": "../dino-world-pack/models/plesiosaur/plesiosaur.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 123040,
+            "fbx": 306108,
+            "obj": 32977,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "dino-world-pack/fern",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "fern",
+          "name": "蕨类植物",
+          "nameEn": "Fern",
+          "description": "史前蕨类植物丛：9 片弯曲的羽状叶片从低矮根部向四周展开。静态场景件，原点在底部中心。",
+          "category": "场景件·植物",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1669.5,
+            "y": 1635.7,
+            "z": 779.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1536,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/fern/fern.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/fern/fern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/fern/fern.fbx",
+            "obj": "../dino-world-pack/models/fern/fern.obj",
+            "mtl": "../dino-world-pack/models/fern/fern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 91084,
+            "fbx": 46652,
+            "obj": 84320,
+            "mtl": 590
+          }
+        },
+        {
+          "id": "dino-world-pack/cycad",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "cycad",
+          "name": "苏铁",
+          "nameEn": "Cycad",
+          "description": "苏铁：粗短的鳞片树干，顶部一圈羽状叶片，中央有橙色球果。静态场景件，原点在底部中心。",
+          "category": "场景件·植物",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2381.6,
+            "y": 2298.6,
+            "z": 1274,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1582,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/cycad/cycad.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/cycad/cycad.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/cycad/cycad.fbx",
+            "obj": "../dino-world-pack/models/cycad/cycad.obj",
+            "mtl": "../dino-world-pack/models/cycad/cycad.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 93016,
+            "fbx": 42012,
+            "obj": 81111,
+            "mtl": 767
+          }
+        },
+        {
+          "id": "dino-world-pack/volcanic-rock",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "volcanic-rock",
+          "name": "火山岩",
+          "nameEn": "Volcanic Rock",
+          "description": "低多边形火山口岩石：深色锥形山体，顶部熔岩池发光，侧面有岩浆流，周围散落碎石。静态场景件，原点在底部中心。",
+          "category": "场景件·地形",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；火山岩的岩浆为自发光材质）",
+          "dimensions": {
+            "x": 3501.9,
+            "y": 3213.7,
+            "z": 1490.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/volcanic-rock/volcanic-rock.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/volcanic-rock/volcanic-rock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/volcanic-rock/volcanic-rock.fbx",
+            "obj": "../dino-world-pack/models/volcanic-rock/volcanic-rock.obj",
+            "mtl": "../dino-world-pack/models/volcanic-rock/volcanic-rock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 22944,
+            "fbx": 22268,
+            "obj": 14156,
+            "mtl": 585
+          }
+        },
+        {
+          "id": "dino-world-pack/egg-nest",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "egg-nest",
+          "name": "恐龙蛋巢",
+          "nameEn": "Dinosaur Egg Nest",
+          "description": "沙土堆成的恐龙蛋巢，里面有 6 枚带斑点的恐龙蛋，边缘有泥团。静态场景件，原点在底部中心。",
+          "category": "场景件·道具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2237.7,
+            "y": 2200,
+            "z": 666,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 852,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/egg-nest/egg-nest.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/egg-nest/egg-nest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/egg-nest/egg-nest.fbx",
+            "obj": "../dino-world-pack/models/egg-nest/egg-nest.obj",
+            "mtl": "../dino-world-pack/models/egg-nest/egg-nest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 54240,
+            "fbx": 29660,
+            "obj": 33066,
+            "mtl": 763
+          }
+        },
+        {
+          "id": "dino-world-pack/fossil-skeleton",
+          "packId": "dino-world-pack",
+          "packName": "恐龙世界 3D 模型包",
+          "slug": "fossil-skeleton",
+          "name": "化石骨架",
+          "nameEn": "Fossil Skeleton",
+          "description": "嵌在石板中的恐龙化石骨架：头骨带牙、弯曲的颈椎、脊柱与肋骨、四肢和长尾。静态场景件，原点在底部中心。",
+          "category": "场景件·道具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 4306,
+            "y": 2210.5,
+            "z": 340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1590,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dino-world-pack/models/fossil-skeleton/fossil-skeleton.png",
+          "formats": {
+            "glb": "../dino-world-pack/models/fossil-skeleton/fossil-skeleton.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dino-world-pack/models/fossil-skeleton/fossil-skeleton.fbx",
+            "obj": "../dino-world-pack/models/fossil-skeleton/fossil-skeleton.obj",
+            "mtl": "../dino-world-pack/models/fossil-skeleton/fossil-skeleton.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 94008,
+            "fbx": 44540,
+            "obj": 64600,
+            "mtl": 938
+          }
+        }
+      ]
+    },
+    {
       "id": "electronics-enclosures-pack",
       "name": "electronics-enclosures-pack",
       "nameEn": null,
@@ -9945,6 +10534,633 @@
             "glb": 8332,
             "stl": 10884,
             "step": 29930
+          }
+        }
+      ]
+    },
+    {
+      "id": "jiangnan-water-town-pack",
+      "name": "江南水乡低多边形模型包",
+      "nameEn": "Jiangnan Water Town Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-15 21:43 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 12432,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "jiangnan-water-town-pack/cargo-wupeng-boat",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "cargo-wupeng-boat",
+          "name": "货运乌篷船",
+          "nameEn": "Cargo Black-awning Boat",
+          "description": "货运乌篷船（Cargo Black-awning Boat）：无船夫的货运乌篷船：黑色半圆竹编船篷，船头堆着货箱，船尾放着酒坛，船尾斜插一支橹，旗杆上挂小旗。4 根骨骼；动画 Idle 船身随水轻浮、橹轻摆；Float 起伏更大的漂浮；Row 橹大幅左右摇动推进，船身随之轻晃",
+          "category": "船只",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2007.6,
+            "y": 8327,
+            "z": 2421.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/cargo-wupeng-boat/cargo-wupeng-boat.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/cargo-wupeng-boat/cargo-wupeng-boat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/cargo-wupeng-boat/cargo-wupeng-boat.fbx",
+            "obj": "../jiangnan-water-town-pack/models/cargo-wupeng-boat/cargo-wupeng-boat.obj",
+            "mtl": "../jiangnan-water-town-pack/models/cargo-wupeng-boat/cargo-wupeng-boat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 84616,
+            "fbx": 128940,
+            "obj": 22626,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/painted-barge",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "painted-barge",
+          "name": "双层画舫",
+          "nameEn": "Two-storey Painted Pleasure Barge",
+          "description": "双层画舫（Two-storey Painted Pleasure Barge）：朱漆船身的双层画舫：一层木格窗船舱，二层小舱带攒尖式顶，船舷挂红灯笼。2 根骨骼；动画 Idle 在水面轻轻起伏摇摆；Float 漂浮",
+          "category": "船只",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2900,
+            "y": 8400,
+            "z": 4550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 980,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/painted-barge/painted-barge.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/painted-barge/painted-barge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/painted-barge/painted-barge.fbx",
+            "obj": "../jiangnan-water-town-pack/models/painted-barge/painted-barge.obj",
+            "mtl": "../jiangnan-water-town-pack/models/painted-barge/painted-barge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 114692,
+            "fbx": 77292,
+            "obj": 37238,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/vendor-boat",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "vendor-boat",
+          "name": "售货小船",
+          "nameEn": "Vendor Boat",
+          "description": "售货小船（Vendor Boat）：小木船，中间支着蓝白条纹布棚，船上有竹篮和糕点盒，船尾插小红旗和船桨。3 根骨骼；动画 Idle 随水轻晃、布棚轻摆；Float 漂浮",
+          "category": "船只",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1858.7,
+            "y": 5015.2,
+            "z": 2520.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/vendor-boat/vendor-boat.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/vendor-boat/vendor-boat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/vendor-boat/vendor-boat.fbx",
+            "obj": "../jiangnan-water-town-pack/models/vendor-boat/vendor-boat.obj",
+            "mtl": "../jiangnan-water-town-pack/models/vendor-boat/vendor-boat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 51752,
+            "fbx": 81468,
+            "obj": 12765,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/triple-arch-bridge",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "triple-arch-bridge",
+          "name": "三孔石拱桥",
+          "nameEn": "Triple-arch Stone Bridge",
+          "description": "三孔石拱桥（Triple-arch Stone Bridge）：三孔石拱桥，中间拱大、两侧拱小，拱券石、桥墩分水尖，两侧石栏杆和望柱，两端石阶。1 根骨骼；动画 Idle 静止",
+          "category": "桥梁",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 20760,
+            "y": 3940,
+            "z": 6700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/triple-arch-bridge/triple-arch-bridge.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/triple-arch-bridge/triple-arch-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/triple-arch-bridge/triple-arch-bridge.fbx",
+            "obj": "../jiangnan-water-town-pack/models/triple-arch-bridge/triple-arch-bridge.obj",
+            "mtl": "../jiangnan-water-town-pack/models/triple-arch-bridge/triple-arch-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172156,
+            "fbx": 49724,
+            "obj": 64445,
+            "mtl": 593
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/covered-bridge",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "covered-bridge",
+          "name": "廊桥",
+          "nameEn": "Covered Bridge",
+          "description": "廊桥（Covered Bridge）：单孔石拱桥上架木廊：朱红廊柱、坐凳栏杆和黛瓦双坡廊顶。1 根骨骼；动画 Idle 静止",
+          "category": "桥梁",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 12700,
+            "y": 4400,
+            "z": 8224.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/covered-bridge/covered-bridge.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/covered-bridge/covered-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/covered-bridge/covered-bridge.fbx",
+            "obj": "../jiangnan-water-town-pack/models/covered-bridge/covered-bridge.obj",
+            "mtl": "../jiangnan-water-town-pack/models/covered-bridge/covered-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 122276,
+            "fbx": 48140,
+            "obj": 43857,
+            "mtl": 1313
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/riverside-teahouse",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "riverside-teahouse",
+          "name": "临河茶馆",
+          "nameEn": "Riverside Teahouse",
+          "description": "临河茶馆（Riverside Teahouse）：两层白墙黛瓦茶馆，两端马头墙，临河一面开敞，二层挑出栏杆，门前木平台架在木桩上，摆着茶桌茶凳，屋角挂蓝色茶幌。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 8000,
+            "y": 8900,
+            "z": 8910,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1422,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/riverside-teahouse/riverside-teahouse.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/riverside-teahouse/riverside-teahouse.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/riverside-teahouse/riverside-teahouse.fbx",
+            "obj": "../jiangnan-water-town-pack/models/riverside-teahouse/riverside-teahouse.obj",
+            "mtl": "../jiangnan-water-town-pack/models/riverside-teahouse/riverside-teahouse.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 146160,
+            "fbx": 55260,
+            "obj": 50193,
+            "mtl": 2033
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/waterside-attic",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "waterside-attic",
+          "name": "临水水阁",
+          "nameEn": "Waterside Attic",
+          "description": "临水水阁（Waterside Attic）：架在木桩上的两层临水楼阁：下层木板墙，上层白墙，两端马头墙，前廊栏杆挂红灯笼，侧面石阶下到水面。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 6600,
+            "y": 6310,
+            "z": 8540,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1136,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/waterside-attic/waterside-attic.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/waterside-attic/waterside-attic.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/waterside-attic/waterside-attic.fbx",
+            "obj": "../jiangnan-water-town-pack/models/waterside-attic/waterside-attic.obj",
+            "mtl": "../jiangnan-water-town-pack/models/waterside-attic/waterside-attic.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 118924,
+            "fbx": 50796,
+            "obj": 40576,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/covered-arcade",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "covered-arcade",
+          "name": "沿河廊棚",
+          "nameEn": "Riverside Covered Arcade",
+          "description": "沿河廊棚（Riverside Covered Arcade）：沿河街道上的廊棚：一排木柱撑起单坡黛瓦顶，背后是店铺白墙和木柜台，廊柱间挂红灯笼，设长凳。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 12400,
+            "y": 4600,
+            "z": 4500,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/covered-arcade/covered-arcade.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/covered-arcade/covered-arcade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/covered-arcade/covered-arcade.fbx",
+            "obj": "../jiangnan-water-town-pack/models/covered-arcade/covered-arcade.obj",
+            "mtl": "../jiangnan-water-town-pack/models/covered-arcade/covered-arcade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 72424,
+            "fbx": 46300,
+            "obj": 23306,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/public-wharf",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "public-wharf",
+          "name": "公共河埠头",
+          "nameEn": "Public Wharf",
+          "description": "公共河埠头（Public Wharf）：石砌公共河埠头：中间平台，左右两侧台阶分别下到水面（双落水），正面也有下水台阶，两侧有系船石。1 根骨骼；动画 Idle 静止",
+          "category": "驳岸",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 7100,
+            "y": 5130,
+            "z": 2600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/public-wharf/public-wharf.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/public-wharf/public-wharf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/public-wharf/public-wharf.fbx",
+            "obj": "../jiangnan-water-town-pack/models/public-wharf/public-wharf.obj",
+            "mtl": "../jiangnan-water-town-pack/models/public-wharf/public-wharf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 29588,
+            "fbx": 35212,
+            "obj": 9434,
+            "mtl": 593
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/memorial-archway",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "memorial-archway",
+          "name": "石牌坊",
+          "nameEn": "Stone Memorial Archway",
+          "description": "石牌坊（Stone Memorial Archway）：四柱三间石牌坊：柱脚抱鼓石，额枋，中间高两侧低的三座黛瓦小屋顶。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 6100,
+            "y": 1500,
+            "z": 6690,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/memorial-archway/memorial-archway.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/memorial-archway/memorial-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/memorial-archway/memorial-archway.fbx",
+            "obj": "../jiangnan-water-town-pack/models/memorial-archway/memorial-archway.obj",
+            "mtl": "../jiangnan-water-town-pack/models/memorial-archway/memorial-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 56776,
+            "fbx": 40316,
+            "obj": 19040,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/waterside-stage",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "waterside-stage",
+          "name": "临水戏台",
+          "nameEn": "Waterside Stage",
+          "description": "临水戏台（Waterside Stage）：石台基上的临水戏台：朱红柱子、木地板、木板后壁和隔扇，横梁下挂落，歇山顶，台前挂灯笼，正面石阶。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 8200,
+            "y": 7710,
+            "z": 8057.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 620,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/waterside-stage/waterside-stage.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/waterside-stage/waterside-stage.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/waterside-stage/waterside-stage.fbx",
+            "obj": "../jiangnan-water-town-pack/models/waterside-stage/waterside-stage.obj",
+            "mtl": "../jiangnan-water-town-pack/models/waterside-stage/waterside-stage.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 70384,
+            "fbx": 46652,
+            "obj": 22633,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/waterside-pavilion",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "waterside-pavilion",
+          "name": "临水亭",
+          "nameEn": "Waterside Pavilion",
+          "description": "临水亭（Waterside Pavilion）：方形石台上的四角亭：朱红柱、美人靠坐凳、黛瓦攒尖顶，亭中石桌。1 根骨骼；动画 Idle 静止",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 5800,
+            "y": 5800,
+            "z": 5530,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 334,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/waterside-pavilion/waterside-pavilion.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/waterside-pavilion/waterside-pavilion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/waterside-pavilion/waterside-pavilion.fbx",
+            "obj": "../jiangnan-water-town-pack/models/waterside-pavilion/waterside-pavilion.obj",
+            "mtl": "../jiangnan-water-town-pack/models/waterside-pavilion/waterside-pavilion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 40220,
+            "fbx": 41804,
+            "obj": 12202,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/waterwheel",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "waterwheel",
+          "name": "水车",
+          "nameEn": "Waterwheel",
+          "description": "水车（Waterwheel）：两座石墩之间的木水车：轮辐、叶片和一圈竹水筒。2 根骨骼；动画 Idle 水车缓慢转动；Turn 水车转动",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2000,
+            "y": 4642,
+            "z": 5121,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/waterwheel/waterwheel.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/waterwheel/waterwheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/waterwheel/waterwheel.fbx",
+            "obj": "../jiangnan-water-town-pack/models/waterwheel/waterwheel.obj",
+            "mtl": "../jiangnan-water-town-pack/models/waterwheel/waterwheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 92928,
+            "fbx": 71164,
+            "obj": 34992,
+            "mtl": 950
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/peach-tree",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "peach-tree",
+          "name": "桃花树",
+          "nameEn": "Peach Blossom Tree",
+          "description": "桃花树（Peach Blossom Tree）：褐色树干分出几枝，树冠是一团团粉色桃花。2 根骨骼；动画 Idle 花冠随风轻摆；Sway 风大时摆动更明显",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3458.6,
+            "y": 3265.8,
+            "z": 4172,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/peach-tree/peach-tree.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/peach-tree/peach-tree.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/peach-tree/peach-tree.fbx",
+            "obj": "../jiangnan-water-town-pack/models/peach-tree/peach-tree.obj",
+            "mtl": "../jiangnan-water-town-pack/models/peach-tree/peach-tree.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 44520,
+            "fbx": 64556,
+            "obj": 13525,
+            "mtl": 597
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/lantern-string",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "lantern-string",
+          "name": "灯笼串",
+          "nameEn": "Lantern String",
+          "description": "灯笼串（Lantern String）：两根木杆之间的横杆上悬挂五个红灯笼，灯笼下有穗子。2 根骨骼；动画 Idle 灯笼轻轻摆动；Sway 较大幅度摆动",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 6400,
+            "y": 570.6,
+            "z": 3802,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 784,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/lantern-string/lantern-string.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/lantern-string/lantern-string.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/lantern-string/lantern-string.fbx",
+            "obj": "../jiangnan-water-town-pack/models/lantern-string/lantern-string.obj",
+            "mtl": "../jiangnan-water-town-pack/models/lantern-string/lantern-string.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 88264,
+            "fbx": 68348,
+            "obj": 30213,
+            "mtl": 951
+          }
+        },
+        {
+          "id": "jiangnan-water-town-pack/lotus-vat",
+          "packId": "jiangnan-water-town-pack",
+          "packName": "江南水乡低多边形模型包",
+          "slug": "lotus-vat",
+          "name": "荷花缸",
+          "nameEn": "Lotus Vat",
+          "description": "荷花缸（Lotus Vat）：石缸里盛水，浮着荷叶，伸出两支粉色荷花。2 根骨骼；动画 Idle 荷叶荷花轻轻摇动",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1860,
+            "y": 1800,
+            "z": 1640,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jiangnan-water-town-pack/models/lotus-vat/lotus-vat.png",
+          "formats": {
+            "glb": "../jiangnan-water-town-pack/models/lotus-vat/lotus-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jiangnan-water-town-pack/models/lotus-vat/lotus-vat.fbx",
+            "obj": "../jiangnan-water-town-pack/models/lotus-vat/lotus-vat.obj",
+            "mtl": "../jiangnan-water-town-pack/models/lotus-vat/lotus-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 69216,
+            "fbx": 54508,
+            "obj": 22733,
+            "mtl": 1497
           }
         }
       ]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>摇乌篷船送货 · jiangnan-water-town-pack</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="hud">
+    <div class="hud-left panel">
+      <div class="row"><span>送达</span><b id="hudDone">0 / 6</b></div>
+      <div class="row"><span>得分</span><b id="hudScore">0</b></div>
+      <div class="row"><span>时间</span><b id="hudTime">0:00</b></div>
+      <div class="oxy"><div class="oxy-label"><span>船上货物</span><b id="hudCargo">6 件</b></div><div class="bar"><i id="cargoBar"></i></div></div>
+    </div>
+    <div class="hud-right">
+      <button id="btnMute" class="iconbtn" type="button">🔔 声音</button>
+      <button id="btnQuit" class="iconbtn" type="button">↩ 结束</button>
+    </div>
+    <div id="task" class="panel">下一站：<b id="taskName">—</b> <span id="taskDist"></span></div>
+    <canvas id="map" width="150" height="150"></canvas>
+    <div id="hint" class="panel">W / ↑ 摇橹前进 · S / ↓ 倒退 · A D / ← → 转向 · 靠近河埠头减速后按 空格 或「停靠」送货</div>
+  </div>
+  <div id="arrow"></div>
+  <div id="touch" hidden>
+    <div id="stick" class="stick"><div id="knob" class="knob"></div></div>
+  </div>
+  <button id="btnDock" type="button">停靠<small>送货 / 打卡</small></button>
+
+  <div id="loading" class="panel loading">
+    <div class="seal">舟</div>
+    <div>正在撑船进水乡… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay" hidden>
+    <div class="dialog panel">
+      <div class="seal big">舟</div>
+      <h1>摇乌篷船送货</h1>
+      <p class="sub">jiangnan-water-town-pack · 江南水乡低多边形模型包</p>
+      <ul>
+        <li>摇着<b>货运乌篷船</b>在水乡河道里送货，船上有 6 件货</li>
+        <li>开到发光的<b>河埠头</b>，减速停稳后按「停靠」把货送到，顺便<b>打卡</b>当地景点</li>
+        <li>送完 6 站即完成；撞到石岸会减速扣分，开得越快、用时越短得分越高</li>
+        <li>电脑：W/↑ 前进，S/↓ 倒退，A D/← → 转向，空格停靠 · 手机：左侧摇杆，靠近埠头时点「停靠」</li>
+      </ul>
+      <p class="best">最佳得分：<b id="bestScore">—</b></p>
+      <button id="btnStart" class="bigbtn" type="button">开船</button>
+    </div>
+  </div>
+
+  <div id="endScreen" class="overlay" hidden>
+    <div class="dialog panel">
+      <div id="endSeal" class="seal big">胜</div>
+      <h2 id="endTitle">送货完成！</h2>
+      <p id="endText"></p>
+      <div class="stats">
+        <div><span>得分</span><b id="endScore">0</b></div>
+        <div><span>送达</span><b id="endLoot">0</b></div>
+        <div><span>用时</span><b id="endTime">0:00</b></div>
+      </div>
+      <p class="best">最佳得分：<b id="endBest">—</b></p>
+      <button id="btnAgain" class="bigbtn" type="button">再送一趟</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <div id="stamp" class="stamp">打卡</div>
+  <div id="fx"></div>
+  <div id="flash" class="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
