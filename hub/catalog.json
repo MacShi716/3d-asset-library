@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-14T11:52:10.209Z",
+  "generatedAt": "2026-12-15T10:20:11.593Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 39,
-  "modelCount": 448,
+  "packCount": 40,
+  "modelCount": 460,
   "formatTotals": {
-    "glb": 448,
+    "glb": 460,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 166,
-    "obj": 166
+    "fbx": 178,
+    "obj": 178
   },
   "packs": [
     {
@@ -14966,6 +14966,481 @@
       ]
     },
     {
+      "id": "shanhaijing-creature-pack",
+      "name": "山海经异兽动画模型包",
+      "nameEn": "Shanhaijing Mythical Creature Animated Pack",
+      "version": "1.0",
+      "generated": "2026-12-15 18:14 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 12,
+      "watertightCount": 0,
+      "triangleTotal": 14978,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "shanhaijing-creature-pack/nine-tailed-fox",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "nine-tailed-fox",
+          "name": "九尾狐",
+          "nameEn": "Nine-tailed Fox",
+          "description": "九尾狐（Nine-tailed Fox）：橙色狐身、奶油色胸脯与尾尖，背后扇形展开九条尾巴。出处《山海经·南山经·青丘之山》，原文：「有兽焉，其状如狐而九尾，其音如婴儿，能食人；食者不蛊。」47 根骨骼；动画 Idle 呼吸、九尾轻摆；Walk 四足行走、尾巴起伏；Attack 下蹲蓄力后向前扑咬",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1132.6,
+            "y": 1460,
+            "z": 986.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1406,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/nine-tailed-fox/nine-tailed-fox.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/nine-tailed-fox/nine-tailed-fox.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/nine-tailed-fox/nine-tailed-fox.fbx",
+            "obj": "../shanhaijing-creature-pack/models/nine-tailed-fox/nine-tailed-fox.obj",
+            "mtl": "../shanhaijing-creature-pack/models/nine-tailed-fox/nine-tailed-fox.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 290384,
+            "fbx": 918124,
+            "obj": 63524,
+            "mtl": 943
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/zhulong",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "zhulong",
+          "name": "烛龙",
+          "nameEn": "Zhulong (Torch Dragon)",
+          "description": "烛龙（Zhulong (Torch Dragon)）：红色蛇身盘在地上、前段竖起，人面、竖着的直目（发光）、头顶双角、背上小鳍。出处《山海经·大荒北经·章尾山》，原文：「有神，人面蛇身而赤，直目正乘，其暝乃晦，其视乃明，不食不寝不息，风雨是谒。是烛九阴，是谓烛龙。」11 根骨骼；动画 Idle 蛇身缓慢波动；Move 蛇身左右摆动前行；Attack 后仰蓄力后前冲凝视、左右扫视",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 990.9,
+            "y": 1152.7,
+            "z": 1432.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/zhulong/zhulong.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/zhulong/zhulong.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/zhulong/zhulong.fbx",
+            "obj": "../shanhaijing-creature-pack/models/zhulong/zhulong.obj",
+            "mtl": "../shanhaijing-creature-pack/models/zhulong/zhulong.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 113212,
+            "fbx": 264188,
+            "obj": 30586,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/bifang",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "bifang",
+          "name": "毕方",
+          "nameEn": "Bifang",
+          "description": "毕方（Bifang）：青色鹤形鸟身、身上红色斑纹（赤文青质）、白色长喙、只有一条腿。出处《山海经·西山经·章莪之山》，原文：「有鸟焉，其状如鹤，一足，赤文青质而白喙，名曰毕方，其鸣自叫也，见则其邑有譌火。」12 根骨骼；动画 Idle 转头、翅膀轻摆；Move 单足跳跃前进并振翅；Attack 展开双翅、白喙向前啄",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1539.7,
+            "y": 912.3,
+            "z": 1270,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 630,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/bifang/bifang.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/bifang/bifang.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/bifang/bifang.fbx",
+            "obj": "../shanhaijing-creature-pack/models/bifang/bifang.obj",
+            "mtl": "../shanhaijing-creature-pack/models/bifang/bifang.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 105428,
+            "fbx": 258220,
+            "obj": 29857,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/qiongqi",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "qiongqi",
+          "name": "穷奇",
+          "nameEn": "Qiongqi",
+          "description": "穷奇（Qiongqi）：灰褐色虎形身体、虎纹、獠牙，背上有一对翅膀。出处《山海经·海内北经》，原文：「穷奇状如虎，有翼，食人从首始，所食被发，在蜪犬北。一曰从足。」27 根骨骼；动画 Idle 呼吸、翅膀轻扇、尾巴摆动；Walk 四足行走；Attack 振翅向前扑咬",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 2591.2,
+            "y": 2287.1,
+            "z": 1271.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1102,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/qiongqi/qiongqi.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/qiongqi/qiongqi.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/qiongqi/qiongqi.fbx",
+            "obj": "../shanhaijing-creature-pack/models/qiongqi/qiongqi.obj",
+            "mtl": "../shanhaijing-creature-pack/models/qiongqi/qiongqi.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 185880,
+            "fbx": 524396,
+            "obj": 51636,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/dijiang",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "dijiang",
+          "name": "帝江",
+          "nameEn": "Dijiang",
+          "description": "帝江（Dijiang）：黄色囊状身体、前腹泛红（赤如丹火），六条腿、四只翅膀，没有面目。出处《山海经·西山经·天山》，原文：「有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。」18 根骨骼；动画 Idle 身体鼓缩、翅膀轻拍；Move 振翅漂浮前行、六足划动；Dance 识歌舞：原地旋转、四翼交替舞动",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 2117.3,
+            "y": 1100.2,
+            "z": 1140,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 784,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/dijiang/dijiang.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/dijiang/dijiang.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/dijiang/dijiang.fbx",
+            "obj": "../shanhaijing-creature-pack/models/dijiang/dijiang.obj",
+            "mtl": "../shanhaijing-creature-pack/models/dijiang/dijiang.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 147892,
+            "fbx": 375148,
+            "obj": 37058,
+            "mtl": 595
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/jingwei",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "jingwei",
+          "name": "精卫",
+          "nameEn": "Jingwei",
+          "description": "精卫（Jingwei）：黑色乌鸦形小鸟、头上浅色斑纹（文首）、白喙衔着小木枝、红色双足。出处《山海经·北山经·发鸠之山》，原文：「有鸟焉，其状如乌，文首、白喙、赤足，名曰精卫，其鸣自詨。是炎帝之少女，名曰女娃，女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。」14 根骨骼；动画 Idle 转头、尾巴轻翘；Fly 振翅飞行、双腿收起；Attack 俯冲投下木石",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1099.8,
+            "y": 780.3,
+            "z": 712.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 714,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/jingwei/jingwei.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/jingwei/jingwei.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/jingwei/jingwei.fbx",
+            "obj": "../shanhaijing-creature-pack/models/jingwei/jingwei.obj",
+            "mtl": "../shanhaijing-creature-pack/models/jingwei/jingwei.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116224,
+            "fbx": 291372,
+            "obj": 32894,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/zheng",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "zheng",
+          "name": "狰",
+          "nameEn": "Zheng",
+          "description": "狰（Zheng）：红色豹身带深色斑点，头上一只角，身后五条尾巴。出处《山海经·西山经·章莪之山》，原文：「有兽焉，其状如赤豹，五尾一角，其音如击石，其名如狰。」35 根骨骼；动画 Idle 呼吸、五尾轻摆；Walk 四足行走；Attack 下蹲后向前扑击",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1325.6,
+            "y": 2175,
+            "z": 1200.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/zheng/zheng.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/zheng/zheng.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/zheng/zheng.fbx",
+            "obj": "../shanhaijing-creature-pack/models/zheng/zheng.obj",
+            "mtl": "../shanhaijing-creature-pack/models/zheng/zheng.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235304,
+            "fbx": 679436,
+            "obj": 54974,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/luwu",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "luwu",
+          "name": "陆吾",
+          "nameEn": "Luwu",
+          "description": "陆吾（Luwu）：橙色虎身带虎纹、人的面孔与发髻，身后九条尾巴。出处《山海经·西山经·昆仑之丘》，原文：「神陆吾司之。其神状虎身而九尾，人面而虎爪；是神也，司天之九部及帝之囿时。」45 根骨骼；动画 Idle 呼吸、九尾轻摆；Walk 四足行走；Attack 下蹲后向前扑击",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1761.2,
+            "y": 2417.7,
+            "z": 1429.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1510,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/luwu/luwu.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/luwu/luwu.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/luwu/luwu.fbx",
+            "obj": "../shanhaijing-creature-pack/models/luwu/luwu.obj",
+            "mtl": "../shanhaijing-creature-pack/models/luwu/luwu.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299704,
+            "fbx": 870044,
+            "obj": 67637,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/chenghuang",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "chenghuang",
+          "name": "乘黄",
+          "nameEn": "Chenghuang",
+          "description": "乘黄（Chenghuang）：白色狐形身体，背上竖直长着一只金色的角，金色蹄。出处《山海经·海外西经·白民之国》，原文：「有乘黄，其状如狐，其背上有角，乘之寿二千岁。」23 根骨骼；动画 Idle 呼吸、尾巴轻摆；Walk 四足行走；Attack 下蹲后向前扑跃",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 315.1,
+            "y": 2019.3,
+            "z": 1080.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/chenghuang/chenghuang.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/chenghuang/chenghuang.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/chenghuang/chenghuang.fbx",
+            "obj": "../shanhaijing-creature-pack/models/chenghuang/chenghuang.obj",
+            "mtl": "../shanhaijing-creature-pack/models/chenghuang/chenghuang.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 141100,
+            "fbx": 447276,
+            "obj": 34887,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/kaiming-beast",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "kaiming-beast",
+          "name": "开明兽",
+          "nameEn": "Kaiming Beast",
+          "description": "开明兽（Kaiming Beast）：巨大的虎形身体，颈上分三层共九个脑袋，每个都是人面。出处《山海经·海内西经·海内昆仑之虚》，原文：「开明兽身大类虎而九首，皆人面，东向立昆仑上。」30 根骨骼；动画 Idle 呼吸、尾巴轻摆；Walk 四足行走；Attack 下蹲后向前扑击",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 860,
+            "y": 2622.3,
+            "z": 1960,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2474,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/kaiming-beast/kaiming-beast.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/kaiming-beast/kaiming-beast.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/kaiming-beast/kaiming-beast.fbx",
+            "obj": "../shanhaijing-creature-pack/models/kaiming-beast/kaiming-beast.obj",
+            "mtl": "../shanhaijing-creature-pack/models/kaiming-beast/kaiming-beast.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331956,
+            "fbx": 584460,
+            "obj": 101870,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/kui",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "kui",
+          "name": "夔",
+          "nameEn": "Kui",
+          "description": "夔（Kui）：苍青色牛形身体、没有角、发光的眼睛、只有一条腿。出处《山海经·大荒东经·流波山》，原文：「其上有兽，状如牛，苍身而无角，一足，出入水则必风雨，其光如日月，其声如雷，其名曰夔。」13 根骨骼；动画 Idle 呼吸、耳朵和尾巴轻动；Move 单足跳跃前进；Attack 仰头雷吼并踏地",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 724.4,
+            "y": 1885.5,
+            "z": 1420,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/kui/kui.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/kui/kui.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/kui/kui.fbx",
+            "obj": "../shanhaijing-creature-pack/models/kui/kui.obj",
+            "mtl": "../shanhaijing-creature-pack/models/kui/kui.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 109016,
+            "fbx": 274700,
+            "obj": 31192,
+            "mtl": 777
+          }
+        },
+        {
+          "id": "shanhaijing-creature-pack/tianwu",
+          "packId": "shanhaijing-creature-pack",
+          "packName": "山海经异兽动画模型包",
+          "slug": "tianwu",
+          "name": "天吴",
+          "nameEn": "Tianwu (Water Earl)",
+          "description": "天吴（Tianwu (Water Earl)）：青色身体、背上黄色（背青黄），八个脖子上各有一张人面，八条腿、八条尾巴。出处《山海经·海外东经·朝阳之谷》，原文：「朝阳之谷，神曰天吴，是为水伯。在𧈫𧈫北两水间。其为兽也，八首人面，八足八尾，背青黄。」52 根骨骼；动画 Idle 八首各自轻摆、八尾波动；Walk 八足行走；Attack 水伯兴浪：八首齐昂、前足抬起踏下",
+          "category": "山海经异兽",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；发光眼睛用 emissive）",
+          "dimensions": {
+            "x": 1590.7,
+            "y": 1897.1,
+            "z": 1510,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3050,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../shanhaijing-creature-pack/models/tianwu/tianwu.png",
+          "formats": {
+            "glb": "../shanhaijing-creature-pack/models/tianwu/tianwu.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../shanhaijing-creature-pack/models/tianwu/tianwu.fbx",
+            "obj": "../shanhaijing-creature-pack/models/tianwu/tianwu.obj",
+            "mtl": "../shanhaijing-creature-pack/models/tianwu/tianwu.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 477900,
+            "fbx": 1018188,
+            "obj": 130471,
+            "mtl": 949
+          }
+        }
+      ]
+    },
+    {
       "id": "shaoxing-water-town-pack",
       "name": "绍兴水乡 3D 场景包",
       "nameEn": "Shaoxing Water Town 3D Scene Pack",
@@ -17164,5 +17639,7 @@
       ]
     }
   ],
-  "warnings": []
+  "warnings": [
+    "skip seoul-street-pack: no manifest.json (未完工或非资产包)"
+  ]
 }

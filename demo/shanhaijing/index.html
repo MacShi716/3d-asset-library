@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>山海经异兽图鉴 · 识文寻踪</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="seal">山海</span><div><h1>山海经异兽图鉴</h1><p>12 只异兽 · 带骨骼动画 · shanhaijing-creature-pack</p></div></div>
+    <nav class="modes" role="tablist">
+      <button id="modeAtlas" class="modebtn active" type="button" role="tab">📜 图鉴</button>
+      <button id="modeGame" class="modebtn" type="button" role="tab">🔍 识文寻踪</button>
+    </nav>
+    <div class="topbtns">
+      <button id="btnQuality" class="iconbtn" type="button" title="切换画质">画质：高</button>
+      <button id="btnMute" class="iconbtn" type="button" aria-pressed="false">🔔 声音</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>正在展开图卷… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <!-- 图鉴 -->
+  <nav id="roster" aria-label="异兽列表"></nav>
+  <aside id="card" class="panel" aria-live="polite">
+    <div class="cardhead">
+      <span id="cardSeal" class="seal small">异兽</span>
+      <div><h2 id="cardName">—</h2><div id="cardEn" class="en"></div></div>
+    </div>
+    <div id="cardChapter" class="chapter"></div>
+    <blockquote id="cardQuote" class="quote"></blockquote>
+    <p id="cardLook" class="look"></p>
+    <dl class="stats">
+      <div><dt>尺寸</dt><dd id="cardSize">—</dd></div>
+      <div><dt>三角面</dt><dd id="cardTris">—</dd></div>
+      <div><dt>骨骼</dt><dd id="cardBones">—</dd></div>
+    </dl>
+    <div class="animbtns" id="animBtns"></div>
+    <div class="cardfoot">
+      <button id="btnPrev" class="smallbtn" type="button">‹ 上一只</button>
+      <button id="btnNext" class="smallbtn" type="button">下一只 ›</button>
+    </div>
+  </aside>
+
+  <!-- 游戏 HUD -->
+  <div id="hud" hidden>
+    <div class="panel hudbox">
+      <div class="hudrow"><span>回合</span><b id="hudRound">1 / 12</b></div>
+      <div class="hudrow"><span>得分</span><b id="hudScore">0</b></div>
+      <div class="hudrow"><span>连对</span><b id="hudCombo">0</b></div>
+      <div class="hudrow"><span>生命</span><b id="hudLives">❤❤❤</b></div>
+      <div class="hudrow"><span>本回</span><b id="hudTimer">20.0</b></div>
+      <div class="bar timer"><i id="timerBar"></i></div>
+    </div>
+  </div>
+  <div id="scroll" class="scroll" hidden>
+    <div class="scroll-title">竹简 · 找出原文描述的异兽</div>
+    <div id="scrollChapter" class="chapter"></div>
+    <blockquote id="scrollQuote" class="quote"></blockquote>
+    <div class="scroll-actions">
+      <button id="btnHint" class="smallbtn" type="button">💡 提示（-30 分）</button>
+      <button id="btnQuit" class="smallbtn" type="button">↩ 返回图鉴</button>
+    </div>
+  </div>
+
+  <div id="startScreen" class="overlay" hidden>
+    <div class="dialog">
+      <div class="seal big">寻踪</div>
+      <h2>识文寻踪</h2>
+      <p>每回给出一句《山海经》原文，场上有若干只异兽，点中原文描述的那一只。</p>
+      <ul>
+        <li>共 12 回，每回 20 秒；答对得分，连对有加成</li>
+        <li>点错或超时扣一条生命，共 3 条</li>
+        <li>提示会去掉一半错误选项，扣 30 分</li>
+      </ul>
+      <p class="best">最佳得分：<b id="bestScore">—</b></p>
+      <button id="btnStart" class="bigbtn" type="button">开始寻踪</button>
+    </div>
+  </div>
+
+  <div id="endScreen" class="overlay" hidden>
+    <div class="dialog">
+      <div id="endSeal" class="seal big">完</div>
+      <h2 id="endTitle">寻踪结束</h2>
+      <p id="endText"></p>
+      <div class="endstats">
+        <div><span>得分</span><b id="endScore">0</b></div>
+        <div><span>答对</span><b id="endCorrect">0</b></div>
+        <div><span>最高连对</span><b id="endCombo">0</b></div>
+      </div>
+      <p class="best">最佳得分：<b id="endBest">—</b></p>
+      <div class="scroll-actions center">
+        <button id="btnAgain" class="bigbtn" type="button">再来一局</button>
+        <button id="btnBack" class="smallbtn" type="button">返回图鉴</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="hint" class="hint">拖动旋转 · 滚轮/双指缩放 · 点异兽查看</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash" class="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
