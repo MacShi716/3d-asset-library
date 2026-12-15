@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-15T22:02:43.471Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 68,
-  "modelCount": 892,
+  "packCount": 69,
+  "modelCount": 907,
   "formatTotals": {
-    "glb": 892,
+    "glb": 907,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 610,
-    "obj": 610
+    "fbx": 625,
+    "obj": 625
   },
   "packs": [
     {
@@ -22039,6 +22039,595 @@
             "glb": 95820,
             "stl": 99084,
             "step": 697637
+          }
+        }
+      ]
+    },
+    {
+      "id": "museum-pack",
+      "name": "博物馆低多边形模型包",
+      "nameEn": "Museum Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-16 06:27 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 5604,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "museum-pack/dino-skeleton-stand",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "dino-skeleton-stand",
+          "name": "恐龙骨架展台",
+          "nameEn": "Dinosaur Skeleton Stand",
+          "description": "恐龙骨架展台（Dinosaur Skeleton Stand）：深灰色长方形展台上用金属支架撑起一具站立的恐龙骨架（头骨、肋骨、四肢、长尾），展台四周是黄铜立柱和红色围绳（区别于恐龙世界包地上的化石骨架）。4 根骨骼；动画 Sway 尾巴上下轻摆，头骨左右轻转，循环闭合",
+          "category": "展品",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 3600,
+            "y": 1600,
+            "z": 2510,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1076,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/dino-skeleton-stand/dino-skeleton-stand.png",
+          "formats": {
+            "glb": "../museum-pack/models/dino-skeleton-stand/dino-skeleton-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/dino-skeleton-stand/dino-skeleton-stand.fbx",
+            "obj": "../museum-pack/models/dino-skeleton-stand/dino-skeleton-stand.obj",
+            "mtl": "../museum-pack/models/dino-skeleton-stand/dino-skeleton-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 115748,
+            "fbx": 77084,
+            "obj": 41925,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "museum-pack/bronze-ding-case",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "bronze-ding-case",
+          "name": "青铜鼎展柜",
+          "nameEn": "Bronze Ding Display Case",
+          "description": "青铜鼎展柜（Bronze Ding Display Case）：深色木底座上的玻璃展柜，黄铜框，柜内摆着三足两耳的青铜鼎，鼎身有绿锈纹饰。2 根骨骼；动画 Turn 青铜鼎在柜内缓慢旋转展示，循环闭合",
+          "category": "展柜",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1260,
+            "y": 960,
+            "z": 2120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/bronze-ding-case/bronze-ding-case.png",
+          "formats": {
+            "glb": "../museum-pack/models/bronze-ding-case/bronze-ding-case.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/bronze-ding-case/bronze-ding-case.fbx",
+            "obj": "../museum-pack/models/bronze-ding-case/bronze-ding-case.obj",
+            "mtl": "../museum-pack/models/bronze-ding-case/bronze-ding-case.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 61320,
+            "fbx": 52364,
+            "obj": 20476,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "museum-pack/oil-painting",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "oil-painting",
+          "name": "油画画框",
+          "nameEn": "Oil Painting",
+          "description": "油画画框（Oil Painting）：金色雕花画框里的风景油画：蓝天、远山、水面和太阳，画框上方装有黄铜画灯。3 根骨骼；动画 Glow 画灯亮度轻微变化，画框轻微前后倾斜，循环闭合",
+          "category": "展品",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1800,
+            "y": 490,
+            "z": 1490,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/oil-painting/oil-painting.png",
+          "formats": {
+            "glb": "../museum-pack/models/oil-painting/oil-painting.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/oil-painting/oil-painting.fbx",
+            "obj": "../museum-pack/models/oil-painting/oil-painting.obj",
+            "mtl": "../museum-pack/models/oil-painting/oil-painting.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 28752,
+            "fbx": 53708,
+            "obj": 7072,
+            "mtl": 1330
+          }
+        },
+        {
+          "id": "museum-pack/sculpture-pedestal",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "sculpture-pedestal",
+          "name": "雕塑基座",
+          "nameEn": "Sculpture Pedestal",
+          "description": "雕塑基座（Sculpture Pedestal）：白色大理石方形基座，正面贴说明牌，上面立着青铜抽象雕塑。2 根骨骼；动画 Turn 雕塑在基座上缓慢旋转，循环闭合",
+          "category": "展品",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1100,
+            "y": 1100,
+            "z": 2115.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 256,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/sculpture-pedestal/sculpture-pedestal.png",
+          "formats": {
+            "glb": "../museum-pack/models/sculpture-pedestal/sculpture-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/sculpture-pedestal/sculpture-pedestal.fbx",
+            "obj": "../museum-pack/models/sculpture-pedestal/sculpture-pedestal.obj",
+            "mtl": "../museum-pack/models/sculpture-pedestal/sculpture-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 36500,
+            "fbx": 47420,
+            "obj": 11634,
+            "mtl": 951
+          }
+        },
+        {
+          "id": "museum-pack/stanchion-rope",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "stanchion-rope",
+          "name": "隔离栏",
+          "nameEn": "Stanchion Rope",
+          "description": "隔离栏（Stanchion Rope）：两根圆形底座的黄铜立柱，柱顶圆球，中间挂着下垂的红色丝绒绳。2 根骨骼；动画 Sway 丝绒绳轻微上下起伏，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2190,
+            "y": 400,
+            "z": 1015,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/stanchion-rope/stanchion-rope.png",
+          "formats": {
+            "glb": "../museum-pack/models/stanchion-rope/stanchion-rope.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/stanchion-rope/stanchion-rope.fbx",
+            "obj": "../museum-pack/models/stanchion-rope/stanchion-rope.obj",
+            "mtl": "../museum-pack/models/stanchion-rope/stanchion-rope.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 41984,
+            "fbx": 44476,
+            "obj": 15386,
+            "mtl": 409
+          }
+        },
+        {
+          "id": "museum-pack/docent",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "docent",
+          "name": "讲解员",
+          "nameEn": "Docent",
+          "description": "讲解员（Docent）：穿白衬衫和酒红色马甲、胸前挂工牌的博物馆讲解员，手持指示笔（区别于水族馆包的讲解员）。9 根骨骼；动画 Idle 抬手用指示笔指向展品、头部张望；Walk 双腿交替迈步行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 611.2,
+            "y": 894.9,
+            "z": 1808.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/docent/docent.png",
+          "formats": {
+            "glb": "../museum-pack/models/docent/docent.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/docent/docent.fbx",
+            "obj": "../museum-pack/models/docent/docent.obj",
+            "mtl": "../museum-pack/models/docent/docent.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 72728,
+            "fbx": 153308,
+            "obj": 20266,
+            "mtl": 1651
+          }
+        },
+        {
+          "id": "museum-pack/security-guard",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "security-guard",
+          "name": "保安",
+          "nameEn": "Security Guard",
+          "description": "保安（Security Guard）：穿深蓝色制服、戴大檐帽、系黑色腰带的博物馆保安。8 根骨骼；动画 Idle 站立时头部左右巡视；Walk 双腿和双臂交替摆动巡逻，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 636.5,
+            "y": 455.9,
+            "z": 1820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/security-guard/security-guard.png",
+          "formats": {
+            "glb": "../museum-pack/models/security-guard/security-guard.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/security-guard/security-guard.fbx",
+            "obj": "../museum-pack/models/security-guard/security-guard.obj",
+            "mtl": "../museum-pack/models/security-guard/security-guard.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 71400,
+            "fbx": 139068,
+            "obj": 20912,
+            "mtl": 1476
+          }
+        },
+        {
+          "id": "museum-pack/visitor",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "visitor",
+          "name": "游客",
+          "nameEn": "Visitor",
+          "description": "游客（Visitor）：穿橙色 T 恤和牛仔裤、背绿色双肩包、脖子上挂相机的成年游客（区别于水族馆包的游客小孩）。9 根骨骼；动画 Idle 双手举起相机拍照；Walk 行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 601.4,
+            "y": 645,
+            "z": 1808.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/visitor/visitor.png",
+          "formats": {
+            "glb": "../museum-pack/models/visitor/visitor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/visitor/visitor.fbx",
+            "obj": "../museum-pack/models/visitor/visitor.obj",
+            "mtl": "../museum-pack/models/visitor/visitor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 77004,
+            "fbx": 154156,
+            "obj": 21135,
+            "mtl": 1841
+          }
+        },
+        {
+          "id": "museum-pack/guide-screen",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "guide-screen",
+          "name": "导览屏",
+          "nameEn": "Guide Screen",
+          "description": "导览屏（Guide Screen）：黑色立柱上斜放的触摸导览屏，屏幕显示蓝色地图和一个红色定位点。3 根骨骼；动画 Pulse 定位点在屏幕上来回移动并缩放闪烁，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 900,
+            "y": 500,
+            "z": 1597.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 72,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/guide-screen/guide-screen.png",
+          "formats": {
+            "glb": "../museum-pack/models/guide-screen/guide-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/guide-screen/guide-screen.fbx",
+            "obj": "../museum-pack/models/guide-screen/guide-screen.obj",
+            "mtl": "../museum-pack/models/guide-screen/guide-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 16896,
+            "fbx": 51756,
+            "obj": 2768,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "museum-pack/souvenir-counter",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "souvenir-counter",
+          "name": "纪念品柜台",
+          "nameEn": "Souvenir Counter",
+          "description": "纪念品柜台（Souvenir Counter）：木质柜台，上方是玻璃罩，罩内摆着彩色小商品，台面上有小恐龙模型和三层明信片架（区别于水族馆包的纪念品架和图书馆包的借书台）。2 根骨骼；动画 Bounce 小恐龙模型左右转动并轻微跳动，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2300,
+            "y": 900,
+            "z": 1920,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/souvenir-counter/souvenir-counter.png",
+          "formats": {
+            "glb": "../museum-pack/models/souvenir-counter/souvenir-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/souvenir-counter/souvenir-counter.fbx",
+            "obj": "../museum-pack/models/souvenir-counter/souvenir-counter.obj",
+            "mtl": "../museum-pack/models/souvenir-counter/souvenir-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 38684,
+            "fbx": 49356,
+            "obj": 11178,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "museum-pack/restoration-table",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "restoration-table",
+          "name": "文物修复台",
+          "nameEn": "Restoration Table",
+          "description": "文物修复台（Restoration Table）：木工作台，铺白布，布上放着待修复的陶罐，旁边有修复笔刷和颜料盒，台后装着带放大镜的台灯。3 根骨骼；动画 Work 放大镜台灯左右摆动，笔刷前后移动，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2000,
+            "y": 1000,
+            "z": 1619.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/restoration-table/restoration-table.png",
+          "formats": {
+            "glb": "../museum-pack/models/restoration-table/restoration-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/restoration-table/restoration-table.fbx",
+            "obj": "../museum-pack/models/restoration-table/restoration-table.obj",
+            "mtl": "../museum-pack/models/restoration-table/restoration-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 51796,
+            "fbx": 59660,
+            "obj": 16947,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "museum-pack/glass-display-case",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "glass-display-case",
+          "name": "玻璃展柜",
+          "nameEn": "Glass Display Case",
+          "description": "玻璃展柜（Glass Display Case）：黑色底座和深色木柜身上方的方形玻璃展柜，黑框，柜内放着带蓝色花纹的白瓷瓶。2 根骨骼；动画 Spin 瓷瓶在柜内缓慢旋转，循环闭合",
+          "category": "展柜",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1100,
+            "y": 1100,
+            "z": 2135,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/glass-display-case/glass-display-case.png",
+          "formats": {
+            "glb": "../museum-pack/models/glass-display-case/glass-display-case.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/glass-display-case/glass-display-case.fbx",
+            "obj": "../museum-pack/models/glass-display-case/glass-display-case.obj",
+            "mtl": "../museum-pack/models/glass-display-case/glass-display-case.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 44132,
+            "fbx": 47916,
+            "obj": 13095,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "museum-pack/museum-bench",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "museum-bench",
+          "name": "长椅",
+          "nameEn": "Museum Bench",
+          "description": "长椅（Museum Bench）：无靠背的博物馆长凳，深色木腿带黄铜脚，上面是蓝色软垫，垫上有一排铜扣（区别于水族馆、医院、街道、车站包的长椅）。2 根骨骼；动画 Press 软垫轻微下压再回弹，循环闭合",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1900,
+            "y": 560,
+            "z": 593,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 172,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/museum-bench/museum-bench.png",
+          "formats": {
+            "glb": "../museum-pack/models/museum-bench/museum-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/museum-bench/museum-bench.fbx",
+            "obj": "../museum-pack/models/museum-bench/museum-bench.obj",
+            "mtl": "../museum-pack/models/museum-bench/museum-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 24948,
+            "fbx": 42140,
+            "obj": 6678,
+            "mtl": 589
+          }
+        },
+        {
+          "id": "museum-pack/track-spotlight",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "track-spotlight",
+          "name": "聚光灯轨道",
+          "nameEn": "Track Spotlight",
+          "description": "聚光灯轨道（Track Spotlight）：白色轨道上吊着两个黑色圆筒聚光灯，灯口发出暖光。3 根骨骼；动画 Pan 两个聚光灯左右摆头扫光，循环闭合",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2400,
+            "y": 366.1,
+            "z": 499.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/track-spotlight/track-spotlight.png",
+          "formats": {
+            "glb": "../museum-pack/models/track-spotlight/track-spotlight.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/track-spotlight/track-spotlight.fbx",
+            "obj": "../museum-pack/models/track-spotlight/track-spotlight.obj",
+            "mtl": "../museum-pack/models/track-spotlight/track-spotlight.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 33588,
+            "fbx": 55500,
+            "obj": 10102,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "museum-pack/direction-sign",
+          "packId": "museum-pack",
+          "packName": "博物馆低多边形模型包",
+          "slug": "direction-sign",
+          "name": "指示牌",
+          "nameEn": "Direction Sign",
+          "description": "指示牌（Direction Sign）：黑色立杆上的双箭头展厅指示牌，上箭头向右、下箭头向左，顶部是金色三角山墙博物馆标志（区别于水族馆、医院、温泉包的指示牌）。3 根骨骼；动画 Swing 两块箭头牌左右轻微摆动，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1440,
+            "y": 560,
+            "z": 2180,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../museum-pack/models/direction-sign/direction-sign.png",
+          "formats": {
+            "glb": "../museum-pack/models/direction-sign/direction-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../museum-pack/models/direction-sign/direction-sign.fbx",
+            "obj": "../museum-pack/models/direction-sign/direction-sign.obj",
+            "mtl": "../museum-pack/models/direction-sign/direction-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 29548,
+            "fbx": 53100,
+            "obj": 7195,
+            "mtl": 945
           }
         }
       ]
