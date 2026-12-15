@@ -85,7 +85,8 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #1d2a30; fon
 .stamp.go { animation: stamp 1.1s forwards; }
 @keyframes stamp { 0% { opacity: 0; transform: translate(-50%, -50%) scale(2.4) rotate(-18deg);} 25% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(-10deg);} 75% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -60%) scale(1) rotate(-10deg);} }
 @media (max-width: 760px), (max-aspect-ratio: 3/4) {
-  #task { top: 96px; font-size: 13px; padding: 5px 10px; }
+  /* 小屏：提示条移到左侧面板下方并靠左，避免压住面板底部的货物进度条，也不碰右侧小地图 */
+  #task { top: 132px; left: 8px; transform: none; font-size: 13px; padding: 5px 10px; }
   #map { width: 104px; height: 104px; right: 8px; bottom: auto; top: 140px; }
   #btnDock { right: 14px; bottom: 176px; width: 84px; height: 84px; }
   #hint { display: none; }
