@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#11172b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>拧螺丝 · 拧开螺丝，让板子掉下去</title>
+<style>
+:root{--ink:#11172b;--panel:#1d2745;--panel2:#2a3760;--text:#ffffff;--sub:#c9d2ee;--gold:#ffd23f;--green:#3ddc84;--red:#ff6b6b;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#0a0e1c;color:var(--text);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-user-select:none;user-select:none;overscroll-behavior:none}
+#app{position:relative;margin:0 auto;width:min(100vw,520px);height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--ink);overflow:hidden;padding-top:env(safe-area-inset-top)}
+#hud{flex:none;background:var(--ink);padding:8px 12px 6px;display:flex;flex-direction:column;gap:6px}
+.row1{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.title{margin:0;font-size:22px;font-weight:900;letter-spacing:2px;color:var(--gold);background:var(--ink)}
+.lvl{font-size:17px;font-weight:800;color:var(--text);background:var(--panel);border-radius:14px;padding:4px 14px}
+.lvl b{color:var(--gold);font-size:20px}
+.trapTag{display:none;margin-left:6px;font-size:13px;color:#ffffff;background:#a8322f;border-radius:8px;padding:1px 7px;vertical-align:2px}
+.trapTag.on{display:inline-block}
+.row2{display:flex;gap:8px}
+.chip{flex:1;background:var(--panel);border-radius:12px;padding:5px 8px;display:flex;flex-direction:column;align-items:center;min-width:0;border:2px solid var(--panel)}
+.chip small{font-size:12px;color:var(--sub);line-height:1.2}
+.chip b{font-size:18px;line-height:1.2;font-weight:900;color:var(--text);white-space:nowrap}
+.chip.warn{border-color:var(--red)}
+#stage{position:relative;flex:1 1 auto;min-height:0;background:#161e38}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#toast{position:absolute;left:50%;bottom:10px;transform:translate(-50%,8px);background:#0c1020;color:#fff;border:2px solid var(--gold);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:700;max-width:92%;text-align:center;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#bar{flex:none;background:var(--ink);display:flex;gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+.btn{position:relative;flex:1;min-width:0;min-height:58px;border:0;border-radius:14px;background:var(--panel2);color:#fff;font:inherit;font-size:12px;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;touch-action:manipulation;transition:transform .08s,background .12s}
+.btn:active,.btn.pressed{transform:scale(.92);background:#46578f}
+.btn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn.hint{background:var(--gold);color:#1a1405}
+.btn.hint:active{background:#ffe27a}
+.btn .badge{position:absolute;top:2px;right:4px;min-width:18px;height:18px;border-radius:9px;background:#0c1020;color:var(--gold);font-size:12px;line-height:18px;text-align:center;padding:0 4px;font-weight:900}
+.btn.hint .badge{background:#1a1405;color:var(--gold)}
+.btn[disabled]{background:#1d2745;color:#a9b4da;cursor:default}
+.btn[disabled] .badge{color:#a9b4da}
+.overlay{position:absolute;inset:0;background:rgba(6,9,20,.82);display:flex;align-items:center;justify-content:center;padding:16px;z-index:10}
+.overlay[hidden]{display:none}
+.card{width:100%;max-width:360px;max-height:100%;overflow:auto;background:#1b2340;border:3px solid var(--gold);border-radius:22px;padding:18px 16px;text-align:center;animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.card h2{margin:0 0 6px;font-size:30px;color:var(--gold);background:#1b2340}
+.card.bad{border-color:var(--red)}.card.bad h2{color:#ff9a9a}
+.card p{margin:4px 0;color:var(--text);font-size:16px}
+.stats{display:flex;gap:8px;margin:12px 0}
+.stat{flex:1;background:#232c4a;border-radius:12px;padding:8px 4px}
+.stat b{display:block;font-size:22px;color:var(--gold)}.stat small{font-size:12px;color:var(--sub)}
+.btns{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.big{min-height:48px;border:0;border-radius:14px;font:inherit;font-size:17px;font-weight:900;cursor:pointer;touch-action:manipulation;background:var(--panel2);color:#fff}
+.big.primary{background:var(--gold);color:#1a1405}
+.big:active{transform:scale(.97)}
+#grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0 4px}
+.lvbtn{position:relative;aspect-ratio:1;border:2px solid #3d4b7c;border-radius:12px;background:#232c4a;color:#fff;font:inherit;font-size:17px;font-weight:900;cursor:pointer;touch-action:manipulation;padding:0}
+.lvbtn.done{background:#1c4a38;border-color:var(--green)}
+.lvbtn.cur{border-color:var(--gold)}
+.lvbtn.trap{border-style:dashed}
+.lvbtn[disabled]{background:#171d35;color:#a9b4da;border-color:#2a3358;cursor:default}
+.lvbtn i{position:absolute;right:3px;bottom:1px;font-size:11px;font-style:normal;color:var(--green)}
+.lvbtn.cur i{color:var(--gold)}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="hud">
+    <div class="row1"><h1 class="title">拧螺丝</h1><div class="lvl">第 <b id="lv">1</b> 关<span class="trapTag" id="trapTag">陷阱关</span></div></div>
+    <div class="row2">
+      <div class="chip"><small>剩余螺丝</small><b id="cLeft">0</b></div>
+      <div class="chip" id="chipTray"><small>备用槽</small><b id="cTray">0/5</b></div>
+      <div class="chip"><small>工具箱</small><b id="cBox">0/0</b></div>
+    </div>
+  </div>
+  <div id="stage"><canvas id="cv" aria-label="拧螺丝游戏画面"></canvas><div id="toast" role="status"></div>
+    <div class="overlay" id="ovWin" hidden><div class="card"><h2>通关啦！</h2><p id="winTxt"></p>
+      <div class="stats"><div class="stat"><b id="wMoves">0</b><small>拧了几颗</small></div><div class="stat"><b id="wTray">0</b><small>用了备用槽</small></div><div class="stat"><b id="wCombo">0</b><small>最高连击</small></div></div>
+      <div class="btns"><button class="big primary" id="bNext">下一关</button><button class="big" id="bAgain">再玩一次</button><button class="big" id="bSel2">选关</button></div></div></div>
+    <div class="overlay" id="ovLose" hidden><div class="card bad"><h2>备用槽满了</h2><p>螺丝没地方放了，换个顺序再试试。</p>
+      <div class="btns"><button class="big primary" id="bUndo2">撤销上一步</button><button class="big" id="bSlot2">加一格继续</button><button class="big" id="bRetry">重新开始</button><button class="big" id="bSel3">选关</button></div></div></div>
+    <div class="overlay" id="ovSel" hidden><div class="card"><h2>选关</h2><p id="selTxt"></p><div id="grid"></div><div class="btns"><button class="big primary" id="bCloseSel">继续玩</button></div></div></div>
+  </div>
+  <div id="bar">
+    <button class="btn" id="bUndo" aria-label="撤销"><svg viewBox="0 0 24 24"><path d="M9 7 4 12l5 5"/><path d="M4 12h10a6 6 0 0 1 0 12" transform="translate(0 -6)"/></svg>撤销<span class="badge" id="gUndo">1</span></button>
+    <button class="btn" id="bSlot" aria-label="加一格"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="3"/><path d="M12 10v6M9 13h6"/></svg>加一格<span class="badge" id="gSlot">1</span></button>
+    <button class="btn hint" id="bHint" aria-label="提示"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>提示<span class="badge" id="gHint">3</span></button>
+    <button class="btn" id="bRestart" aria-label="重开"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>重开</button>
+    <button class="btn" id="bLevels" aria-label="选关"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>选关</button>
+    <button class="btn" id="bSound" aria-label="静音"><svg viewBox="0 0 24 24" id="icoSound"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><span id="soundTxt">声音</span></button>
+  </div>
+</div>
+<script src="levels-data.js"></script>
+<script src="logic.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
