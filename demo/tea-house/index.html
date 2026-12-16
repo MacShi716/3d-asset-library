@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>开张前按颜色送茶罐 · tea-house-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🍵</span><h1>开张前按颜色送茶罐</h1></div>
+    <div class="stats">
+      <div class="chip" id="eggChip">摆好 <span id="eggCount">0</span>/5</div>
+      <div class="chip" id="heartChip">手持 <span id="hearts">0</span>/1</div>
+      <div class="chip" id="timeChip">剩余 <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>茶馆准备中… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🍵 开张前按颜色送茶罐</h2>
+      <p class="lead">你是<b>茶博士</b>！老茶馆一早要开张，新进的<b>茶叶罐</b>堆了一地，罐身分红、蓝、绿、黄、紫五种颜色。中间排着 5 张空<b>茶桌</b>，桌布和立牌的颜色就是它要的茶罐颜色。把茶叶罐一个个送上同颜色的茶桌，在<b>开张</b>（70 秒）前摆好 <b>5 张茶桌</b>。</p>
+      <ul class="rules">
+        <li>🍵 走过茶叶罐就会拿起来，一次只能拿 1 个；已摆好颜色的茶叶罐会收起来，不能再拿</li>
+        <li>🎨 拿着茶叶罐走进同颜色茶桌的光圈就摆好了；颜色不对摆不上去</li>
+        <li>🚶 小心外圈走动的茶客：撞上会摔一跤、茶叶罐掉落、扣 30 分</li>
+        <li>⚡ 按「冲刺」短时间加速，有冷却</li>
+        <li>📜 按「说书」请说书先生开讲，12 米内的茶客会停下来听 3 秒，每吸引一位加 20 分</li>
+      </ul>
+      <p class="keys">电脑：W A S D / 方向键 移动，Shift 冲刺，空格 / J 说书<br>手机：左下摇杆移动，右下「冲刺」「说书」按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始摆放</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🍵 茶叶罐都摆好了！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnRoar" class="tbtn roar" type="button">📜<span>说书</span></button>
+    <button id="btnDash" class="tbtn dash" type="button">⚡<span>冲刺</span><i id="dashCd"></i></button>
+  </div>
+
+  <div id="dashBar" class="dashBar"><span>⚡ 冲刺</span><div class="track"><i id="dashFill"></i></div></div>
+  <div id="carry" class="carry hidden">手上没有茶叶罐！去拿茶桌要的颜色</div>
+  <div id="alert" class="alert hidden"></div>
+  <div id="arrow" class="arrow hidden"><div class="arrowBody"><svg viewBox="0 0 36 36" aria-hidden="true"><polygon points="18,3 33,31 18,24 3,31" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><polygon points="18,3 33,31 18,24 3,31" fill="#f0d890" stroke="#14120c" stroke-width="4" stroke-linejoin="round"/></svg></div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">W A S D / 方向键 移动 · Shift 冲刺 · 空格 说书</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
