@@ -1,0 +1,1171 @@
+{
+ "name": "ferry-terminal-pack",
+ "title_zh": "渡轮码头低多边形模型包",
+ "title_en": "Ferry Terminal Low-poly Pack",
+ "version": "1.0",
+ "generated": "2026-12-16 15:47 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、按部件绑定骨骼与关键帧动画",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/ferry-terminal/index.html（开船前把行李送上同色登船口小游戏；发布地址 https://macshi716.github.io/3d-asset-library/demo/ferry-terminal/）",
+ "count": 15,
+ "triangles_total": 7478,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "loop_seams_ok": true,
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "ferry-boat",
+   "name_zh": "客渡轮",
+   "name_en": "Passenger Ferry",
+   "category": "船舶",
+   "description": "客渡轮（Passenger Ferry）：蓝白船身红色水线，两层白色客舱和驾驶台，红色烟囱，雷达桅杆，甲板栏杆和两侧救生圈。2 根骨骼；动画 Bob 船身起伏摇晃（循环）",
+   "appearance": "蓝白船身红色水线，两层白色客舱和驾驶台，红色烟囱，雷达桅杆，甲板栏杆和两侧救生圈",
+   "animation_notes": "Bob 船身起伏摇晃（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.6,
+    "y": 4.28,
+    "z": 7.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2600.0,
+    7800.0,
+    4280.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 996,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Boat",
+    "Root",
+    "FerryBoat",
+    "FerryBoatRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ferry-boat/ferry-boat.glb",
+    "fbx": "models/ferry-boat/ferry-boat.fbx",
+    "obj": "models/ferry-boat/ferry-boat.obj",
+    "mtl": "models/ferry-boat/ferry-boat.mtl",
+    "png": "models/ferry-boat/ferry-boat.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Boat"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1878,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Bob",
+     "name_zh": "Bob",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Bob"
+   ]
+  },
+  {
+   "slug": "boarding-gangway",
+   "name_zh": "登船舷梯",
+   "name_en": "Boarding Gangway",
+   "category": "设施",
+   "description": "登船舷梯（Boarding Gangway）：略带坡度的铝合金踏板，防滑横条，两侧黄色扶手，下面两个小轮。1 根骨骼；动画 Idle 静止",
+   "appearance": "略带坡度的铝合金踏板，防滑横条，两侧黄色扶手，下面两个小轮",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.32,
+    "y": 1.418,
+    "z": 4.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1320.0,
+    4200.0,
+    1417.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 592,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 4,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "BoardingGangway",
+    "BoardingGangwayRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/boarding-gangway/boarding-gangway.glb",
+    "fbx": "models/boarding-gangway/boarding-gangway.fbx",
+    "obj": "models/boarding-gangway/boarding-gangway.obj",
+    "mtl": "models/boarding-gangway/boarding-gangway.mtl",
+    "png": "models/boarding-gangway/boarding-gangway.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1104,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "ticket-booth",
+   "name_zh": "售票亭",
+   "name_en": "Ticket Booth",
+   "category": "建筑",
+   "description": "售票亭（Ticket Booth）：下蓝上白的小亭，开着售票窗，红白条纹遮阳篷，窗台一小叠船票，顶上蓝色船形标志。1 根骨骼；动画 Idle 静止",
+   "appearance": "下蓝上白的小亭，开着售票窗，红白条纹遮阳篷，窗台一小叠船票，顶上蓝色船形标志",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.8,
+    "y": 3.0,
+    "z": 2.036,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1800.0,
+    2035.6,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 216,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "TicketBooth",
+    "TicketBoothRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ticket-booth/ticket-booth.glb",
+    "fbx": "models/ticket-booth/ticket-booth.fbx",
+    "obj": "models/ticket-booth/ticket-booth.obj",
+    "mtl": "models/ticket-booth/ticket-booth.mtl",
+    "png": "models/ticket-booth/ticket-booth.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 432,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "terminal-hall",
+   "name_zh": "候船厅",
+   "name_en": "Terminal Hall",
+   "category": "建筑",
+   "description": "候船厅（Terminal Hall）：低矮长条白色建筑，蓝色双坡屋顶，正面大玻璃窗和双开门，门头船形招牌。1 根骨骼；动画 Idle 静止",
+   "appearance": "低矮长条白色建筑，蓝色双坡屋顶，正面大玻璃窗和双开门，门头船形招牌",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 5.5,
+    "y": 3.72,
+    "z": 3.65,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    5500.0,
+    3650.0,
+    3720.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 292,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "TerminalHall",
+    "TerminalHallRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/terminal-hall/terminal-hall.glb",
+    "fbx": "models/terminal-hall/terminal-hall.fbx",
+    "obj": "models/terminal-hall/terminal-hall.obj",
+    "mtl": "models/terminal-hall/terminal-hall.mtl",
+    "png": "models/terminal-hall/terminal-hall.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 570,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "route-map-sign",
+   "name_zh": "航线图牌",
+   "name_en": "Route Map Sign",
+   "category": "标识",
+   "description": "航线图牌（Route Map Sign）：两根木柱撑着蓝色海面图板，白色航线连着三个红色码头点，两座绿色小岛和指北针。1 根骨骼；动画 Idle 静止",
+   "appearance": "两根木柱撑着蓝色海面图板，白色航线连着三个红色码头点，两座绿色小岛和指北针",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.1,
+    "y": 2.01,
+    "z": 0.165,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2100.0,
+    165.0,
+    2010.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 304,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "RouteMapSign",
+    "RouteMapSignRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/route-map-sign/route-map-sign.glb",
+    "fbx": "models/route-map-sign/route-map-sign.fbx",
+    "obj": "models/route-map-sign/route-map-sign.obj",
+    "mtl": "models/route-map-sign/route-map-sign.mtl",
+    "png": "models/route-map-sign/route-map-sign.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 552,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "deck-chair-row",
+   "name_zh": "甲板躺椅",
+   "name_en": "Deck Chair Row",
+   "category": "设施",
+   "description": "甲板躺椅（Deck Chair Row）：三把折叠木框躺椅，蓝白、红白、黄白条纹帆布。1 根骨骼；动画 Idle 静止",
+   "appearance": "三把折叠木框躺椅，蓝白、红白、黄白条纹帆布",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.088,
+    "y": 0.929,
+    "z": 1.006,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2087.6,
+    1005.9,
+    929.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 684,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "DeckChairRow",
+    "DeckChairRowRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/deck-chair-row/deck-chair-row.glb",
+    "fbx": "models/deck-chair-row/deck-chair-row.fbx",
+    "obj": "models/deck-chair-row/deck-chair-row.obj",
+    "mtl": "models/deck-chair-row/deck-chair-row.mtl",
+    "png": "models/deck-chair-row/deck-chair-row.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1332,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "souvenir-stand",
+   "name_zh": "纪念品摊",
+   "name_en": "Souvenir Stand",
+   "category": "设施",
+   "description": "纪念品摊（Souvenir Stand）：木头小摊带红白条纹篷，台面摆马克杯，侧面一个明信片旋转架。1 根骨骼；动画 Idle 静止",
+   "appearance": "木头小摊带红白条纹篷，台面摆马克杯，侧面一个明信片旋转架",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.68,
+    "y": 2.358,
+    "z": 1.034,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2680.0,
+    1034.2,
+    2358.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 632,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SouvenirStand",
+    "SouvenirStandRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/souvenir-stand/souvenir-stand.glb",
+    "fbx": "models/souvenir-stand/souvenir-stand.fbx",
+    "obj": "models/souvenir-stand/souvenir-stand.obj",
+    "mtl": "models/souvenir-stand/souvenir-stand.mtl",
+    "png": "models/souvenir-stand/souvenir-stand.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1266,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "ferry-captain",
+   "name_zh": "渡轮船长",
+   "name_en": "Ferry Captain",
+   "category": "角色",
+   "description": "渡轮船长（Ferry Captain）：深蓝制服胸前金扣，白色船长帽配金色帽徽，脖子上挂着望远镜。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "appearance": "深蓝制服胸前金扣，白色船长帽配金色帽徽，脖子上挂着望远镜",
+   "animation_notes": "Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.66,
+    "y": 1.82,
+    "z": 0.47,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    660.0,
+    470.0,
+    1820.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 638,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "FerryCaptain",
+    "FerryCaptainRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ferry-captain/ferry-captain.glb",
+    "fbx": "models/ferry-captain/ferry-captain.fbx",
+    "obj": "models/ferry-captain/ferry-captain.obj",
+    "mtl": "models/ferry-captain/ferry-captain.mtl",
+    "png": "models/ferry-captain/ferry-captain.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1354,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "行走",
+     "duration_s": 1.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "deckhand",
+   "name_zh": "水手",
+   "name_en": "Deckhand",
+   "category": "角色",
+   "description": "水手（Deckhand）：橙色反光背心，蓝色鸭舌帽，右手举着橙色圆形指挥牌。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "appearance": "橙色反光背心，蓝色鸭舌帽，右手举着橙色圆形指挥牌",
+   "animation_notes": "Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.76,
+    "y": 1.91,
+    "z": 0.456,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    760.0,
+    456.4,
+    1910.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 650,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "Deckhand",
+    "DeckhandRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/deckhand/deckhand.glb",
+    "fbx": "models/deckhand/deckhand.fbx",
+    "obj": "models/deckhand/deckhand.obj",
+    "mtl": "models/deckhand/deckhand.mtl",
+    "png": "models/deckhand/deckhand.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1364,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "行走",
+     "duration_s": 1.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "backpacker",
+   "name_zh": "背包客",
+   "name_en": "Backpacker",
+   "category": "角色",
+   "description": "背包客（Backpacker）：青绿色连帽衫，草帽，背着橙色大登山包并卷着睡垫，左手拿一张船票。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "appearance": "青绿色连帽衫，草帽，背着橙色大登山包并卷着睡垫，左手拿一张船票",
+   "animation_notes": "Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.68,
+    "y": 1.86,
+    "z": 0.71,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    680.0,
+    710.0,
+    1860.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 638,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 12,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "Backpacker",
+    "BackpackerRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/backpacker/backpacker.glb",
+    "fbx": "models/backpacker/backpacker.fbx",
+    "obj": "models/backpacker/backpacker.obj",
+    "mtl": "models/backpacker/backpacker.mtl",
+    "png": "models/backpacker/backpacker.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1288,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "行走",
+     "duration_s": 1.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "car-loading-ramp",
+   "name_zh": "车辆登船坡道",
+   "name_en": "Car Loading Ramp",
+   "category": "设施",
+   "description": "车辆登船坡道（Car Loading Ramp）：钢制斜坡板，边上黄黑警示条，两侧黄色护栏，上端两个合页座。1 根骨骼；动画 Idle 静止",
+   "appearance": "钢制斜坡板，边上黄黑警示条，两侧黄色护栏，上端两个合页座",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 3.157,
+    "y": 1.229,
+    "z": 3.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    3157.1,
+    3800.0,
+    1229.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 464,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "CarLoadingRamp",
+    "CarLoadingRampRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/car-loading-ramp/car-loading-ramp.glb",
+    "fbx": "models/car-loading-ramp/car-loading-ramp.fbx",
+    "obj": "models/car-loading-ramp/car-loading-ramp.obj",
+    "mtl": "models/car-loading-ramp/car-loading-ramp.mtl",
+    "png": "models/car-loading-ramp/car-loading-ramp.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 918,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "life-jacket-rack",
+   "name_zh": "救生衣架",
+   "name_en": "Life Jacket Rack",
+   "category": "安全",
+   "description": "救生衣架（Life Jacket Rack）：挂墙木框，两排共六件橙色救生衣挂在挂钩上，顶上白底绿十字小牌。1 根骨骼；动画 Idle 静止",
+   "appearance": "挂墙木框，两排共六件橙色救生衣挂在挂钩上，顶上白底绿十字小牌",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 0.33,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2000.0,
+    330.0,
+    2000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 600,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "LifeJacketRack",
+    "LifeJacketRackRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/life-jacket-rack/life-jacket-rack.glb",
+    "fbx": "models/life-jacket-rack/life-jacket-rack.fbx",
+    "obj": "models/life-jacket-rack/life-jacket-rack.obj",
+    "mtl": "models/life-jacket-rack/life-jacket-rack.mtl",
+    "png": "models/life-jacket-rack/life-jacket-rack.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1200,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "ship-bell",
+   "name_zh": "船钟",
+   "name_en": "Ship Bell",
+   "category": "设施",
+   "description": "船钟（Ship Bell）：两根木立柱撑着横梁，横梁下吊着黄铜船钟、钟舌和红色拉绳。2 根骨骼；动画 Swing 船钟左右摆动（循环）",
+   "appearance": "两根木立柱撑着横梁，横梁下吊着黄铜船钟、钟舌和红色拉绳",
+   "animation_notes": "Swing 船钟左右摆动（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.3,
+    "y": 2.117,
+    "z": 0.54,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1300.0,
+    540.0,
+    2117.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 360,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Bell",
+    "Root",
+    "ShipBell",
+    "ShipBellRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ship-bell/ship-bell.glb",
+    "fbx": "models/ship-bell/ship-bell.fbx",
+    "obj": "models/ship-bell/ship-bell.obj",
+    "mtl": "models/ship-bell/ship-bell.mtl",
+    "png": "models/ship-bell/ship-bell.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Bell"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 696,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Swing",
+     "name_zh": "摆动",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Swing"
+   ]
+  },
+  {
+   "slug": "pennant-pole",
+   "name_zh": "彩旗旗杆",
+   "name_en": "Pennant Pole",
+   "category": "标识",
+   "description": "彩旗旗杆（Pennant Pole）：白色旗杆顶上金球，一面蓝白红三段旗在风里波动，石头底座。4 根骨骼；动画 Wave 旗面波动（循环）",
+   "appearance": "白色旗杆顶上金球，一面蓝白红三段旗在风里波动，石头底座",
+   "animation_notes": "Wave 旗面波动（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.873,
+    "y": 4.36,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1872.9,
+    700.0,
+    4360.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 164,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "F3",
+    "F2",
+    "F1",
+    "Root",
+    "PennantPole",
+    "PennantPoleRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/pennant-pole/pennant-pole.glb",
+    "fbx": "models/pennant-pole/pennant-pole.fbx",
+    "obj": "models/pennant-pole/pennant-pole.obj",
+    "mtl": "models/pennant-pole/pennant-pole.mtl",
+    "png": "models/pennant-pole/pennant-pole.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 4,
+    "joints": [
+     "Root",
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 324,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Wave",
+     "name_zh": "Wave",
+     "duration_s": 2.033,
+     "channels": 12,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Wave"
+   ]
+  },
+  {
+   "slug": "lifeboat-davit",
+   "name_zh": "救生艇吊架",
+   "name_en": "Lifeboat Davit",
+   "category": "安全",
+   "description": "救生艇吊架（Lifeboat Davit）：甲板上一对黑色吊臂吊着橙色救生艇，艇内白色内衬和三块座板，在风里轻轻摇晃。2 根骨骼；动画 Sway 救生艇摇晃（循环）",
+   "appearance": "甲板上一对黑色吊臂吊着橙色救生艇，艇内白色内衬和三块座板，在风里轻轻摇晃",
+   "animation_notes": "Sway 救生艇摇晃（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.6,
+    "y": 3.16,
+    "z": 3.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2600.0,
+    3000.0,
+    3160.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 248,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Sway",
+    "Root",
+    "LifeboatDavit",
+    "LifeboatDavitRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lifeboat-davit/lifeboat-davit.glb",
+    "fbx": "models/lifeboat-davit/lifeboat-davit.fbx",
+    "obj": "models/lifeboat-davit/lifeboat-davit.obj",
+    "mtl": "models/lifeboat-davit/lifeboat-davit.mtl",
+    "png": "models/lifeboat-davit/lifeboat-davit.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Sway"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 468,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Sway",
+     "name_zh": "摇曳",
+     "duration_s": 3.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Sway"
+   ]
+  }
+ ]
+}
