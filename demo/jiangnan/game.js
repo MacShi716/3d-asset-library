@@ -248,6 +248,9 @@ addEventListener('keydown', (e) => { keys[e.code] = true; if (['Space', 'ArrowUp
   if (e.code === 'Space' && !e.repeat) tryDock(); });
 addEventListener('keyup', (e) => { keys[e.code] = false; });
 const stick = { x: 0, y: 0, id: null };
+const touchCtl = { active: false, ref: 0, lastAng: 0 };
+const _camDir = new THREE.Vector3();
+function cameraYaw() { camera.getWorldDirection(_camDir); return Math.atan2(_camDir.x, _camDir.z); }
 {
   const el = $('#stick'), knob = $('#knob');
   const upd = (e) => {
@@ -367,23 +370,47 @@ function updateBoat(dt) {
   if (keys['KeyS'] || keys['ArrowDown']) fwd -= 1;
   if (keys['KeyA'] || keys['ArrowLeft']) turn += 1;
   if (keys['KeyD'] || keys['ArrowRight']) turn -= 1;
+  const maxV = 8.5;
+  let capV = maxV;
   if (isTouch) {
-    fwd += -stick.y;
-    turn += -stick.x;
+    // 摇杆按方向控制：摇杆方向 = 目标朝向（屏幕上方 = 相机正前方），船一边转向一边前进，推得越远越快
+    const mag = Math.hypot(stick.x, stick.y);
+    if (mag > 0.15) {
+      const ang = Math.atan2(-stick.x, -stick.y); // 上 0，左 +90°，右 -90°，下 ±180°
+      const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+      // 参照朝向 = 开始推摇杆（或摇杆方向明显变化）时相机的朝向；之后保持不变，避免相机跟着船转导致原地打圈
+      if (!touchCtl.active || Math.abs(wrap(ang - touchCtl.lastAng)) > 0.35) { touchCtl.ref = cameraYaw(); touchCtl.lastAng = ang; touchCtl.active = true; }
+      const err = wrap(touchCtl.ref + ang - boat.h);
+      turn = THREE.MathUtils.clamp(err * 2.5, -1, 1);
+      fwd = 1;
+      capV = 2 + 6.5 * THREE.MathUtils.clamp((mag - 0.15) / 0.7, 0, 1);
+      if (boat.v > capV) fwd = 0;
+    } else {
+      touchCtl.active = false;
+    }
   }
   fwd = THREE.MathUtils.clamp(fwd, -1, 1); turn = THREE.MathUtils.clamp(turn, -1, 1);
-  const maxV = 8.5;
   if (fwd > 0.05) boat.v += fwd * 5.5 * dt;
   else if (fwd < -0.05) boat.v += fwd * 4.0 * dt;
   else boat.v *= Math.exp(-dt * 1.2);
   boat.v = THREE.MathUtils.clamp(boat.v, -3, maxV);
   const turnRate = 1.5 * (0.35 + 0.65 * Math.min(1, Math.abs(boat.v) / 3 + 0.3));
+  // 船体用前后两点检测（h 为朝向）
+  const okAt = (x, z, h) => inWater(x + Math.sin(h) * 3.2, z + Math.cos(h) * 3.2, 0.6) && inWater(x - Math.sin(h) * 3.0, z - Math.cos(h) * 3.0, 0.6) && inWater(x, z, 0.9) && inWorld(x, z);
   boat.h += turn * turnRate * dt * (boat.v < -0.2 ? -1 : 1);
   const nx = boat.x + Math.sin(boat.h) * boat.v * dt;
   const nz = boat.z + Math.cos(boat.h) * boat.v * dt;
-  // 船体用前后两点检测
   const fx = Math.sin(boat.h), fz = Math.cos(boat.h);
-  const ok = (x, z) => inWater(x + fx * 3.2, z + fz * 3.2, 0.6) && inWater(x - fx * 3.0, z - fz * 3.0, 0.6) && inWater(x, z, 0.9) && inWorld(x, z);
+  const ok = (x, z) => okAt(x, z, boat.h);
+  if (!ok(boat.x, boat.z) && !ok(nx, nz) && !ok(nx, boat.z) && !ok(boat.x, nz)) {
+    // 兜底：原地转向可能让船头/船尾探出河岸，之后前进、后退、侧滑都被判撞岸，船会永远卡死（速度 0）。
+    // 此时顺着最近的河道中线轻轻推回水里
+    const tz = Math.abs(boat.z) <= Math.abs(boat.x) ? 1 : 0;
+    const step = 4 * dt;
+    if (tz) boat.z -= Math.sign(boat.z || 1) * Math.min(step, Math.abs(boat.z));
+    else boat.x -= Math.sign(boat.x || 1) * Math.min(step, Math.abs(boat.x));
+    boat.v *= 0.9;
+  } else
   if (ok(nx, nz)) { boat.x = nx; boat.z = nz; }
   else if (ok(nx, boat.z)) { boat.x = nx; boat.v *= 0.9; sideBump(); }
   else if (ok(boat.x, nz)) { boat.z = nz; boat.v *= 0.9; sideBump(); }
