@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-16T09:00:33.062Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 92,
-  "modelCount": 1252,
+  "packCount": 93,
+  "modelCount": 1267,
   "formatTotals": {
-    "glb": 1252,
+    "glb": 1267,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 970,
-    "obj": 970
+    "fbx": 985,
+    "obj": 985
   },
   "packs": [
     {
@@ -44349,6 +44349,595 @@
             "fbx": 53564,
             "obj": 18362,
             "mtl": 1835
+          }
+        }
+      ]
+    },
+    {
+      "id": "tailor-pack",
+      "name": "裁缝铺低多边形模型包",
+      "nameEn": "Tailor Shop Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-16 17:10 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 12300,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "tailor-pack/sewing-machine",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "sewing-machine",
+          "name": "缝纫机",
+          "nameEn": "Sewing Machine",
+          "description": "缝纫机（Sewing Machine）：青绿色台式缝纫机：手轮、线轴、压脚和一块粉色布，针杆上下动、手轮转。3 根骨骼；动画 Stitch 针杆上下缝两针、手轮转两圈，循环闭合",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 950,
+            "y": 420,
+            "z": 721,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 596,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/sewing-machine/sewing-machine.png",
+          "formats": {
+            "glb": "../tailor-pack/models/sewing-machine/sewing-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/sewing-machine/sewing-machine.fbx",
+            "obj": "../tailor-pack/models/sewing-machine/sewing-machine.obj",
+            "mtl": "../tailor-pack/models/sewing-machine/sewing-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 70168,
+            "fbx": 64732,
+            "obj": 20753,
+            "mtl": 2375
+          }
+        },
+        {
+          "id": "tailor-pack/dress-form",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "dress-form",
+          "name": "人台",
+          "nameEn": "Dress Form",
+          "description": "人台（Dress Form）：木三脚架上的亚麻色躯干，腰间黄色软尺、肩上勃艮第布片和红色大头针。2 根骨骼；动画 Turn 人台绕立杆转一圈，循环闭合",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 649.4,
+            "y": 586.8,
+            "z": 1665,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/dress-form/dress-form.png",
+          "formats": {
+            "glb": "../tailor-pack/models/dress-form/dress-form.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/dress-form/dress-form.fbx",
+            "obj": "../tailor-pack/models/dress-form/dress-form.obj",
+            "mtl": "../tailor-pack/models/dress-form/dress-form.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 58780,
+            "fbx": 52092,
+            "obj": 19108,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "tailor-pack/cutting-table",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "cutting-table",
+          "name": "裁剪台",
+          "nameEn": "Cutting Table",
+          "description": "裁剪台（Cutting Table）：木头裁剪台，台面铺布和画粉线、前沿软尺，红柄大剪刀、针插和划粉。2 根骨骼；动画 Snip 剪刀咔嚓开合两下，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1700,
+            "y": 880,
+            "z": 980.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/cutting-table/cutting-table.png",
+          "formats": {
+            "glb": "../tailor-pack/models/cutting-table/cutting-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/cutting-table/cutting-table.fbx",
+            "obj": "../tailor-pack/models/cutting-table/cutting-table.obj",
+            "mtl": "../tailor-pack/models/cutting-table/cutting-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 83948,
+            "fbx": 58172,
+            "obj": 26997,
+            "mtl": 2195
+          }
+        },
+        {
+          "id": "tailor-pack/fabric-bolt-rack",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "fabric-bolt-rack",
+          "name": "布匹架",
+          "nameEn": "Fabric Bolt Rack",
+          "description": "布匹架（Fabric Bolt Rack）：三层木架摆 12 卷七种颜色的布卷，顶上一卷黄布会放下一段。2 根骨骼；动画 Unroll 黄布放下再收回，循环闭合",
+          "category": "货架",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1950,
+            "y": 660,
+            "z": 1930,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 984,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/fabric-bolt-rack/fabric-bolt-rack.png",
+          "formats": {
+            "glb": "../tailor-pack/models/fabric-bolt-rack/fabric-bolt-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/fabric-bolt-rack/fabric-bolt-rack.fbx",
+            "obj": "../tailor-pack/models/fabric-bolt-rack/fabric-bolt-rack.obj",
+            "mtl": "../tailor-pack/models/fabric-bolt-rack/fabric-bolt-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 96784,
+            "fbx": 59612,
+            "obj": 31117,
+            "mtl": 2192
+          }
+        },
+        {
+          "id": "tailor-pack/thread-carousel",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "thread-carousel",
+          "name": "线团旋转架",
+          "nameEn": "Thread Carousel",
+          "description": "线团旋转架（Thread Carousel）：三层圆盘旋转塔，24 个彩色线轴，顶上金球（区别于固定的线轴架）。2 根骨骼；动画 Spin 整座塔旋转一圈，循环闭合",
+          "category": "货架",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 818.9,
+            "y": 840,
+            "z": 1850,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/thread-carousel/thread-carousel.png",
+          "formats": {
+            "glb": "../tailor-pack/models/thread-carousel/thread-carousel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/thread-carousel/thread-carousel.fbx",
+            "obj": "../tailor-pack/models/thread-carousel/thread-carousel.obj",
+            "mtl": "../tailor-pack/models/thread-carousel/thread-carousel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 212560,
+            "fbx": 73692,
+            "obj": 75215,
+            "mtl": 2550
+          }
+        },
+        {
+          "id": "tailor-pack/fitting-booth",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "fitting-booth",
+          "name": "试衣间",
+          "nameEn": "Fitting Booth",
+          "description": "试衣间（Fitting Booth）：木框小隔间：镜子、红凳子、挂衣钩和深蓝外套，红粉条纹窗帘挂在左半边。2 根骨骼；动画 Sway 窗帘前后轻晃，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1400,
+            "y": 1246,
+            "z": 2380,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/fitting-booth/fitting-booth.png",
+          "formats": {
+            "glb": "../tailor-pack/models/fitting-booth/fitting-booth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/fitting-booth/fitting-booth.fbx",
+            "obj": "../tailor-pack/models/fitting-booth/fitting-booth.obj",
+            "mtl": "../tailor-pack/models/fitting-booth/fitting-booth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 68548,
+            "fbx": 52060,
+            "obj": 20508,
+            "mtl": 1480
+          }
+        },
+        {
+          "id": "tailor-pack/triple-mirror",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "triple-mirror",
+          "name": "三面镜",
+          "nameEn": "Tri-fold Mirror",
+          "description": "三面镜（Tri-fold Mirror）：三折叠试衣镜加圆形试衣台，金色顶牌，两侧镜扇可开合。3 根骨骼；动画 Fold 两侧镜扇开合，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1540,
+            "y": 1370,
+            "z": 1840,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/triple-mirror/triple-mirror.png",
+          "formats": {
+            "glb": "../tailor-pack/models/triple-mirror/triple-mirror.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/triple-mirror/triple-mirror.fbx",
+            "obj": "../tailor-pack/models/triple-mirror/triple-mirror.obj",
+            "mtl": "../tailor-pack/models/triple-mirror/triple-mirror.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 30308,
+            "fbx": 53212,
+            "obj": 7090,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "tailor-pack/garment-steamer",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "garment-steamer",
+          "name": "挂烫机",
+          "nameEn": "Garment Steamer",
+          "description": "挂烫机（Garment Steamer）：五轮底座立杆、天蓝水箱带水位窗、软管和蒸汽头，衣架上挂一件深蓝外套。2 根骨骼；动画 Puff 蒸汽头冒白色蒸汽团，循环闭合",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 900,
+            "y": 1056.1,
+            "z": 1700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 884,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/garment-steamer/garment-steamer.png",
+          "formats": {
+            "glb": "../tailor-pack/models/garment-steamer/garment-steamer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/garment-steamer/garment-steamer.fbx",
+            "obj": "../tailor-pack/models/garment-steamer/garment-steamer.obj",
+            "mtl": "../tailor-pack/models/garment-steamer/garment-steamer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 96696,
+            "fbx": 58620,
+            "obj": 35542,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "tailor-pack/sewing-basket",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "sewing-basket",
+          "name": "针线篮",
+          "nameEn": "Sewing Basket",
+          "description": "针线篮（Sewing Basket）：带盖编织小篮：红针插插着大头针、彩色线轴、天蓝布片和剪刀，盖子上红丝带。2 根骨骼；动画 Lid 盖子翻开再合上，循环闭合",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 684,
+            "y": 733.4,
+            "z": 462,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/sewing-basket/sewing-basket.png",
+          "formats": {
+            "glb": "../tailor-pack/models/sewing-basket/sewing-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/sewing-basket/sewing-basket.fbx",
+            "obj": "../tailor-pack/models/sewing-basket/sewing-basket.obj",
+            "mtl": "../tailor-pack/models/sewing-basket/sewing-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 85808,
+            "fbx": 58076,
+            "obj": 28920,
+            "mtl": 1834
+          }
+        },
+        {
+          "id": "tailor-pack/tailor",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "tailor",
+          "name": "裁缝师傅",
+          "nameEn": "Tailor",
+          "description": "裁缝师傅（Tailor）：白衬衫深蓝背心、软尺挂脖子、圆眼镜、手腕红针插，右手拿一支划粉。8 根骨骼；动画 Idle 举划粉点头；Walk 行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 640.6,
+            "y": 525.9,
+            "z": 1781,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/tailor/tailor.png",
+          "formats": {
+            "glb": "../tailor-pack/models/tailor/tailor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/tailor/tailor.fbx",
+            "obj": "../tailor-pack/models/tailor/tailor.obj",
+            "mtl": "../tailor-pack/models/tailor/tailor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 111456,
+            "fbx": 148700,
+            "obj": 34882,
+            "mtl": 2189
+          }
+        },
+        {
+          "id": "tailor-pack/fitting-customer",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "fitting-customer",
+          "name": "试衣顾客",
+          "nameEn": "Fitting Customer",
+          "description": "试衣顾客（Fitting Customer）：勃艮第半成品外套（别着大头针和软尺）、花呢报童帽、紫裤子，手臂微抬等着量尺寸。8 根骨骼；动画 Idle 抬手点头；Walk 行走，循环闭合",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 626.8,
+            "y": 499.7,
+            "z": 1798,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/fitting-customer/fitting-customer.png",
+          "formats": {
+            "glb": "../tailor-pack/models/fitting-customer/fitting-customer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/fitting-customer/fitting-customer.fbx",
+            "obj": "../tailor-pack/models/fitting-customer/fitting-customer.obj",
+            "mtl": "../tailor-pack/models/fitting-customer/fitting-customer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 91212,
+            "fbx": 144940,
+            "obj": 26934,
+            "mtl": 2011
+          }
+        },
+        {
+          "id": "tailor-pack/pattern-board",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "pattern-board",
+          "name": "纸样挂板",
+          "nameEn": "Pattern Board",
+          "description": "纸样挂板（Pattern Board）：软木板挂四张纸样（白、牛皮纸、蓝），一张会晃，旁边靠着一把黄色码尺，深蓝顶牌。2 根骨骼；动画 Sway 一张纸样前后晃，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1375,
+            "y": 400,
+            "z": 1810,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 504,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/pattern-board/pattern-board.png",
+          "formats": {
+            "glb": "../tailor-pack/models/pattern-board/pattern-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/pattern-board/pattern-board.fbx",
+            "obj": "../tailor-pack/models/pattern-board/pattern-board.obj",
+            "mtl": "../tailor-pack/models/pattern-board/pattern-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 65596,
+            "fbx": 56044,
+            "obj": 18733,
+            "mtl": 2194
+          }
+        },
+        {
+          "id": "tailor-pack/scissors-sign",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "scissors-sign",
+          "name": "剪刀招牌",
+          "nameEn": "Scissors Sign",
+          "description": "剪刀招牌（Scissors Sign）：深蓝立杆，横臂下吊着圆形深蓝金边招牌，上面一把红柄大剪刀和一根线。2 根骨骼；动画 Swing 招牌左右摆动，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1450,
+            "y": 600,
+            "z": 2570,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/scissors-sign/scissors-sign.png",
+          "formats": {
+            "glb": "../tailor-pack/models/scissors-sign/scissors-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/scissors-sign/scissors-sign.fbx",
+            "obj": "../tailor-pack/models/scissors-sign/scissors-sign.obj",
+            "mtl": "../tailor-pack/models/scissors-sign/scissors-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 71948,
+            "fbx": 53020,
+            "obj": 27306,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "tailor-pack/alteration-counter",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "alteration-counter",
+          "name": "收衣柜台",
+          "nameEn": "Alteration Counter",
+          "description": "收衣柜台（Alteration Counter）：深蓝柜台、金色缝线装饰、前沿软尺，台面纽扣展示盒和线轴灯，后面软木板挂三张取衣吊牌。2 根骨骼；动画 Flutter 吊牌飘动，循环闭合",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1900,
+            "y": 755,
+            "z": 1760,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/alteration-counter/alteration-counter.png",
+          "formats": {
+            "glb": "../tailor-pack/models/alteration-counter/alteration-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/alteration-counter/alteration-counter.fbx",
+            "obj": "../tailor-pack/models/alteration-counter/alteration-counter.obj",
+            "mtl": "../tailor-pack/models/alteration-counter/alteration-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 131336,
+            "fbx": 67820,
+            "obj": 41862,
+            "mtl": 3266
+          }
+        },
+        {
+          "id": "tailor-pack/hat-stand",
+          "packId": "tailor-pack",
+          "packName": "裁缝铺低多边形模型包",
+          "slug": "hat-stand",
+          "name": "帽架",
+          "nameEn": "Hat Stand",
+          "description": "帽架（Hat Stand）：木三脚立架四根横杆，挂着礼帽、草帽、红贝雷帽和报童帽，一条勃艮第围巾。2 根骨骼；动画 Wobble 帽架轻轻晃动，循环闭合",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 913.8,
+            "y": 970,
+            "z": 2050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tailor-pack/models/hat-stand/hat-stand.png",
+          "formats": {
+            "glb": "../tailor-pack/models/hat-stand/hat-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tailor-pack/models/hat-stand/hat-stand.fbx",
+            "obj": "../tailor-pack/models/hat-stand/hat-stand.obj",
+            "mtl": "../tailor-pack/models/hat-stand/hat-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 96072,
+            "fbx": 59980,
+            "obj": 37659,
+            "mtl": 1478
           }
         }
       ]
