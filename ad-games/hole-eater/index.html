@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>黑洞吞噬 · 拖一拖，吞掉整座城市</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <canvas id="fx"></canvas>
+  <div id="labels"></div>
+
+  <header id="topbar">
+    <div class="row1">
+      <div class="chip title" id="mapChip">🏙️ 第 1 关 · 小镇街区</div>
+      <div class="chip time" id="timeChip">⏱ <span id="time">1:20</span></div>
+      <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+      <button id="btnRestart" class="iconbtn" type="button" aria-label="重开本关">🔄</button>
+    </div>
+    <div class="row2">
+      <div class="goal"><div class="goalBar"><i id="goalFill"></i></div><span id="goalText">0 / 300</span></div>
+      <div class="chip size" id="sizeChip">大小 <b id="sizeNum">1.1</b></div>
+    </div>
+  </header>
+
+  <div id="comboPop" class="comboPop hidden"></div>
+  <div id="toast" class="toast"></div>
+  <div id="flash"></div>
+  <div id="joyRing" class="joyRing hidden"><i id="joyKnob"></i></div>
+  <div id="hint" class="hint">拖动手指或按 W A S D / 方向键，移动黑洞，吞掉比洞小的东西</div>
+
+  <div id="loading" class="panel loading">
+    <div class="spinner"></div>
+    <div>城市准备中… <span id="loadPct">0%</span></div>
+  </div>
+
+  <div id="readyScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h1 class="gameTitle">🕳️ 黑洞吞噬</h1>
+      <p class="lead" id="readyLead">拖动手指移动黑洞，吞掉比洞口小的东西，洞会越吞越大！在时间用完前吃够分数。小心比你大的对手洞。</p>
+      <div id="mapGrid" class="mapGrid"></div>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始吞</button></div>
+      <p class="keys">手机：拖动屏幕任意位置　电脑：鼠标拖动或 W A S D / 方向键</p>
+    </div>
+  </div>
+
+  <div id="resultScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="resTitle">🎉 过关！</h2>
+      <div id="resStars" class="stars">★★★</div>
+      <p id="resText"></p>
+      <div id="resStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">🔄 再玩一局</button>
+        <button id="btnMenu" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
