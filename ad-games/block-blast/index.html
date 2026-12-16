@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>方块爆破 · 拖方块填满整行整列就消除</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="菜单">☰</button>
+    <h1 class="title">🧱 方块爆破</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <div class="stats">
+      <div class="chip" id="chipScore">分数 <b id="score">0</b></div>
+      <div class="chip" id="chipBest">最高 <b id="best">0</b></div>
+      <div class="chip hidden" id="chipLevel">第 <b id="levelNo">1</b> 关</div>
+      <div class="chip moves hidden" id="chipMoves">步数 <b id="movesLeft">0</b></div>
+      <div class="chip wide hidden" id="chipGoal">🎯 <span id="goalText"></span></div>
+    </div>
+  </header>
+
+  <main id="stage">
+    <canvas id="c" aria-label="方块爆破游戏区：把下面的方块拖到棋盘上"></canvas>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="hint" class="hint hidden">👆 按住方块，拖到棋盘上松手</div>
+  </main>
+
+  <footer id="bar">
+    <button id="btnUndo" class="tool" type="button"><span class="ico">↩️</span><span class="lab">撤销</span><i id="undoBadge" class="badge">1</i></button>
+    <button id="btnReroll" class="tool" type="button"><span class="ico">🎲</span><span class="lab">换一组</span><i id="rerollBadge" class="badge">1</i></button>
+    <button id="btnRestart" class="tool" type="button"><span class="ico">🔄</span><span class="lab">重来</span></button>
+  </footer>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>🧱 方块爆破</h2>
+      <p class="lead">按住下面的方块，<b>拖到棋盘</b>上松手。把<b>整行或整列</b>填满就会爆破消除！</p>
+      <ul class="rules">
+        <li>👆 方块会浮在手指上方，棋盘上有<b>虚影</b>提示落点</li>
+        <li>🔥 连着消除有<b>连击加分</b>，一次消得越多越高</li>
+        <li>💎 冒险模式有 <b>20 关</b>：消除行列收集宝石、冲目标分</li>
+        <li>💀 三个方块都放不下，游戏结束</li>
+      </ul>
+      <div class="ovBtns col">
+        <button id="btnClassic" class="primary big" type="button">▶ 经典模式 <small id="bestClassic"></small></button>
+        <button id="btnAdv" class="big" type="button">🗺️ 冒险模式 <small id="advInfo"></small></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="levelScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🗺️ 选择关卡</h2>
+      <div class="lvGrid" id="lvGrid"></div>
+      <div class="ovBtns"><button id="btnLvBack" type="button">← 返回</button></div>
+    </div>
+  </div>
+
+  <div id="goalScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="goalTitle">第 1 关</h2>
+      <ul class="goalList" id="goalList"></ul>
+      <div class="ovBtns"><button id="btnGoalGo" class="primary big" type="button">▶ 开始</button></div>
+    </div>
+  </div>
+
+  <div id="overScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="overTitle">游戏结束</h2>
+      <div class="bigScore"><span id="overScore">0</span></div>
+      <p id="overText"></p>
+      <div class="ovBtns">
+        <button id="btnAgain" class="primary" type="button">🔄 再来一局</button>
+        <button id="btnOverMenu" type="button">换模式</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="winTitle">🎉 过关！</h2>
+      <div class="stars" id="winStars" aria-label="星级">★★★</div>
+      <p id="winText"></p>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">▶ 下一关</button>
+        <button id="btnWinAgain" type="button">🔄 重玩</button>
+        <button id="btnWinMenu" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="./core.js"></script>
+<script src="./sound.js"></script>
+<script src="./game.js"></script>
+</body>
+</html>
