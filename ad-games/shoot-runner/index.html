@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>射击跑酷 · 小队自动开火，拖动选门</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+  <canvas id="c" aria-label="射击跑酷游戏画面"></canvas>
+  <div id="hud" hidden>
+    <div id="topbar">
+      <button id="bBack" class="chip btn" type="button" aria-label="返回选关">‹ 选关</button>
+      <div id="lvName" class="chip title">第 1 关</div>
+      <div id="coinChip" class="chip">🪙 <span id="coinN">0</span></div>
+      <button id="bMute" class="chip btn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    </div>
+    <div id="bossBar" hidden><div id="bossFill"></div><span id="bossTxt">Boss</span></div>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <div id="hint">按住屏幕左右拖动，小队自动开火</div>
+  </div>
+  <section id="menu" class="screen">
+    <h1>🔫 射击跑酷</h1>
+    <p class="sub">小队自动开火，拖动选门，打爆箱子和敌人，击败 Boss 冲终点倍率线</p>
+    <div class="summary" id="menuSummary"></div>
+    <button id="bPlay" class="big" type="button">▶ 开始游戏</button>
+    <button id="bLevels" class="big alt" type="button">选择关卡</button>
+    <button id="bEndless" class="big alt" type="button">♾ 无尽模式</button>
+    <button id="bMute2" class="chip btn" type="button" aria-pressed="false">🔊 声音：开</button>
+  </section>
+  <section id="levels" class="screen" hidden>
+    <h2>选择关卡</h2>
+    <div id="grid"></div>
+    <button id="bLvBack" class="big alt" type="button">返回</button>
+  </section>
+  <section id="result" class="screen" hidden>
+    <div class="card">
+      <h2 id="rTitle">通关！</h2>
+      <div id="rStars" class="stars" aria-label="星级"></div>
+      <p id="rText"></p>
+      <div id="rStats" class="stats"></div>
+      <button id="bNext" class="big" type="button">下一关 ▶</button>
+      <button id="bRetry" class="big alt" type="button">再玩一次</button>
+      <button id="bToLevels" class="big alt" type="button">选关</button>
+    </div>
+  </section>
+</div>
+<script src="core.js"></script>
+<script src="levels-data.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body></html>
