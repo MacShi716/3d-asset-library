@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>水果大合成 · 两个一样的水果碰一起就变大</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="菜单">☰</button>
+    <h1 class="title">🍉 水果大合成</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <div class="stats">
+      <div class="chip" id="chipScore">分数 <b id="score">0</b></div>
+      <div class="chip" id="chipBest">最高 <b id="best">0</b></div>
+      <div class="chip next" id="chipNext"><canvas id="nextC" width="72" height="72" aria-label="下一个水果"></canvas><span>下一个</span></div>
+      <div class="chip goal hidden" id="chipGoal">🎯 合成 <b id="goalName">苹果</b> <span id="goalState"></span></div>
+    </div>
+  </header>
+
+  <main id="stage">
+    <canvas id="c" aria-label="水果游戏区，点击或拖动瞄准，松手落下"></canvas>
+    <div id="warn" class="warn hidden" role="alert">⚠️ 水果堆太高了！<b id="warnN">3</b></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer id="bar">
+    <button id="btnShake" class="tool" type="button"><span class="ico">🌀</span><span class="lab">摇一摇</span><i id="shakeBadge" class="badge">1</i></button>
+    <button id="btnRemove" class="tool" type="button"><span class="ico">🧹</span><span class="lab">清最小</span><i id="removeBadge" class="badge">1</i></button>
+    <button id="btnRestart" class="tool" type="button"><span class="ico">🔄</span><span class="lab">重来</span></button>
+  </footer>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>🍉 水果大合成</h2>
+      <p class="lead">按住屏幕左右拖动瞄准，<b>松手</b>让水果掉下去。两个<b>一模一样</b>的水果碰在一起，就会合成更大的水果！</p>
+      <div class="ladder" id="ladder" aria-label="合成顺序"></div>
+      <ul class="rules">
+        <li>⚠️ 水果堆超过红色虚线 <b>3 秒</b>就输了</li>
+        <li>🌀 「摇一摇」把堆震松，每局 1 次；🧹 「清最小」清掉最小的一种，每局 1 次</li>
+        <li>🔥 一次落下接连合成有<b>连击加分</b></li>
+      </ul>
+      <div class="ovBtns col">
+        <button id="btnClassic" class="primary big" type="button">▶ 经典模式 <small id="bestClassic"></small></button>
+        <button id="btnDaily" class="big" type="button">📅 每日目标 <small id="dailyInfo"></small></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="overScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="overTitle">游戏结束</h2>
+      <div class="bigScore"><span id="overScore">0</span></div>
+      <p id="overText"></p>
+      <div class="ovBtns">
+        <button id="btnAgain" class="primary" type="button">🔄 再来一局</button>
+        <button id="btnOverMenu" type="button">换模式</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🎯 今日目标达成！</h2>
+      <p id="winText"></p>
+      <div class="ovBtns">
+        <button id="btnKeep" class="primary" type="button">▶ 继续玩</button>
+        <button id="btnWinAgain" type="button">🔄 再来一局</button>
+        <button id="btnWinMenu" type="button">菜单</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="./physics.js"></script>
+<script src="./sound.js"></script>
+<script src="./game.js"></script>
+</body>
+</html>
