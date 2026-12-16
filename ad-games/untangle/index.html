@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>解开缠绕的绳 · 广告风小游戏</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c" aria-label="解开缠绕的绳游戏画面"></canvas>
+
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关"><b>☰</b><span>选关</span></button>
+    <button id="btnHint" class="iconbtn" type="button" aria-label="提示"><b>💡</b><span>提示</span></button>
+    <button id="btnUndo" class="iconbtn" type="button" aria-label="撤销"><b>↩</b><span>撤销</span></button>
+    <button id="btnRestart" class="iconbtn" type="button" aria-label="重来"><b>↻</b><span>重来</span></button>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false"><b>🔊</b><span>声音</span></button>
+  </header>
+
+  <div id="hud">
+    <div class="chip"><small>关卡</small><h1 id="title">第 1 关</h1></div>
+    <div class="chip"><small>步数 · 三星 ≤<span id="s3">2</span></small><b id="movesN">0</b></div>
+    <div class="chip" id="crossChip"><small>交叉</small><b id="crossN">0</b></div>
+  </div>
+
+  <div id="pop" class="pop" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="hint" class="hint">👆 把绳头拖到空钉子上，让绳子不再交叉</div>
+
+  <div id="levels" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>选择关卡</h2>
+      <p class="sub">已通关 <span id="doneCount">0</span> / <span id="allCount">0</span> 关 · 每关都验证过能解开</p>
+      <div id="grid" class="grid"></div>
+      <div class="ovBtns"><button id="lvClose" class="primary" type="button">继续玩</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">解开啦！</h2>
+      <div id="ovStars" class="stars" aria-hidden="true"></div>
+      <p id="ovText"></p>
+      <div class="ovBtns">
+        <button id="ovNext" class="primary" type="button">下一关 ▶</button>
+        <button id="ovRetry" type="button">再玩一次</button>
+        <button id="ovMenu" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
