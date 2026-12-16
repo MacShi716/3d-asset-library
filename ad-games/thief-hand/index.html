@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>伸手神偷 · 画条路，把宝贝顺走</title>
+<style>
+/* 伸手神偷：深紫蓝底 + 白字 + 暖黄高亮。所有文字都在不透明深色底上；不使用 text-shadow / drop-shadow / 多层 box-shadow。 */
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: #0f1b27; color: #fff; font-family: -apple-system, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; overflow: hidden; overscroll-behavior: none; }
+#app { height: 100dvh; width: 100%; display: grid; grid-template-rows: auto 1fr auto; background: #0f1b27; position: relative; overflow: hidden; }
+.hidden { display: none !important; }
+#topbar { position: relative; z-index: 20; background: #0f1b27; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: calc(8px + env(safe-area-inset-top)) 12px 4px; }
+.title { flex: 1 1 auto; margin: 0; font-size: 20px; font-weight: 800; background: #0a131c; color: #fff; padding: 4px 12px; border-radius: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.iconbtn { width: 42px; height: 42px; border-radius: 12px; border: 2px solid #7fb2e5; background: #0a131c; color: #fff; font-size: 20px; cursor: pointer; padding: 0; flex: 0 0 auto; }
+.iconbtn:active { background: #24456a; transform: scale(0.92); }
+#btnMenu { order: 0; } .title { order: 1; } #btnMute { order: 2; }
+.stats { order: 3; width: 100%; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { background: #0a131c; color: #fff; border: 2px solid #4a7aa8; border-radius: 999px; padding: 3px 12px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 6px; min-height: 36px; }
+.chip b { color: #ffd86a; font-variant-numeric: tabular-nums; }
+.chip.wide { flex: 1 1 100%; justify-content: center; white-space: normal; text-align: center; }
+.chip.pop { animation: pop 0.3s ease-out; }
+.chip.hot { border-color: #ffd86a; }
+@keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 100% { transform: scale(1); } }
+#stage { position: relative; min-height: 0; overflow: hidden; background: #0f1b27; }
+#c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.toast { position: absolute; left: 50%; top: 18%; transform: translate(-50%, 0); max-width: calc(100vw - 28px); width: max-content; background: #0a131c; color: #fff; border: 2px solid #ffd86a; border-radius: 14px; padding: 8px 16px; font-size: 17px; font-weight: 700; text-align: center; opacity: 0; pointer-events: none; transition: opacity 0.18s; z-index: 5; }
+.toast.show { opacity: 1; }
+.overlay { position: absolute; inset: var(--tb, 0px) 0 0 0; background: rgba(5, 10, 16, 0.78); display: flex; align-items: center; justify-content: center; padding: 12px; z-index: 10; }
+.panel { background: #12263a; border: 3px solid #7fb2e5; border-radius: 22px; color: #fff; }
+.dialog { width: min(460px, 100%); max-height: 100%; overflow: auto; padding: 16px 16px 14px; text-align: center; }
+.dialog h2 { margin: 0 0 6px; font-size: 25px; }
+.dialog p, .dialog li { font-size: 16px; line-height: 1.45; color: #fff; }
+.lead { margin: 6px 0 8px; }
+.lead b, .rules b { color: #ffd86a; }
+.rules { list-style: none; margin: 8px 0 10px; padding: 0; text-align: left; }
+.rules li { margin: 4px 0; }
+.ovBtns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+.ovBtns.col { flex-direction: column; align-items: stretch; }
+.ovBtns button { min-height: 48px; padding: 8px 18px; border-radius: 14px; border: 2px solid #7fb2e5; background: #0a131c; color: #fff; font-size: 17px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.ovBtns button small { display: block; font-size: 13px; font-weight: 600; color: #c3d3e6; margin-top: 1px; }
+.ovBtns button:active { background: #24456a; transform: scale(0.97); }
+.ovBtns button.primary { background: #ffd86a; border-color: #fff3c4; color: #2a1c02; }
+.ovBtns button.primary:active { background: #ffe9a0; }
+.ovBtns button.big { font-size: 20px; padding: 10px 26px; }
+.lvGrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 8px 0 10px; }
+.lv { position: relative; min-height: 78px; border-radius: 14px; border: 2px solid #7fb2e5; background: #0a131c; color: #fff; font-family: inherit; font-size: 20px; font-weight: 800; cursor: pointer; padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.2; }
+.lv small { font-size: 13px; font-weight: 700; color: #c3d3e6; }
+.lv .st { font-size: 16px; color: #ffd86a; letter-spacing: 2px; min-height: 19px; }
+.lv:active { background: #24456a; transform: scale(0.95); }
+.lv.cur { border-color: #ffd86a; background: #3a2c08; }
+.lv:disabled { background: #101e2c; color: #b9cbe0; border-color: #4a6a8c; cursor: default; }
+.lv:disabled small, .lv:disabled .st { color: #b9cbe0; }
+.stars { font-size: 34px; letter-spacing: 6px; color: #ffd86a; background: #0a131c; border-radius: 14px; display: inline-block; padding: 2px 18px; margin: 2px 0 6px; }
+.resBox { background: #0a131c; border-radius: 14px; padding: 8px 12px; margin: 4px 0 8px; text-align: left; }
+.resBox div { font-size: 16px; line-height: 1.5; }
+.resBox b { color: #ffd86a; }
+.goalList { list-style: none; margin: 6px 0 8px; padding: 0; text-align: left; }
+.goalList li { background: #0a131c; border-radius: 12px; padding: 5px 12px; margin: 4px 0; font-size: 16px; font-weight: 700; }
+.goalList li.ok b { color: #8ff0a4; }
+.goalList li b { color: #ffd86a; }
+.coinsRow { font-size: 18px; font-weight: 800; margin: 6px 0; background: #0a131c; border-radius: 12px; padding: 4px 10px; display: inline-block; }
+.coinsRow b { color: #ffd86a; font-variant-numeric: tabular-nums; }
+.ups { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 4px; }
+.up { display: flex; align-items: center; gap: 10px; min-height: 60px; width: 100%; padding: 6px 10px; border-radius: 14px; border: 2px solid #7fb2e5; background: #0a131c; color: #fff; font-family: inherit; cursor: pointer; text-align: left; }
+.up .ico { font-size: 26px; flex: none; width: 34px; text-align: center; }
+.up .mid { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.up .mid b { font-size: 16px; }
+.up .mid small { font-size: 14px; color: #c3d3e6; }
+.up .cost { flex: none; background: #ffd86a; color: #2a1c02; border-radius: 999px; padding: 6px 12px; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; }
+.up:active { background: #24456a; transform: scale(0.97); }
+.up.poor { border-color: #4a6a8c; }
+.up.poor .cost { background: #3a4a5e; color: #ffffff; }
+.up.max .cost { background: #3a4a5e; color: #ffffff; }
+.up.bought { animation: pop 0.35s ease-out; border-color: #8ff0a4; }
+.up.deny { animation: shake 0.3s; border-color: #ff8a8a; }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
+@media (max-width: 380px) { .title { font-size: 18px; } .chip { font-size: 14px; padding: 3px 10px; } .dialog h2 { font-size: 22px; } .dialog p, .dialog li { font-size: 15px; } .up { min-height: 54px; } }
+@media (max-height: 700px) { .up { min-height: 52px; padding: 4px 10px; } .lv { min-height: 64px; } .dialog { padding: 12px 14px; } }
+
+.ovBtns button.primary small { color: #4a3200; }
+
+#bar { position: relative; z-index: 20; background: #0f1b27; display: flex; gap: 10px; padding: 6px 12px calc(8px + env(safe-area-inset-bottom)); justify-content: center; }
+#bar button { flex: 1 1 0; max-width: 220px; min-height: 46px; border-radius: 14px; border: 2px solid #7fb2e5; background: #0a131c; color: #fff; font-size: 17px; font-weight: 800; font-family: inherit; cursor: pointer; }
+#bar button:active { background: #24456a; transform: scale(0.95); }
+#bar button.press { background: #24456a; transform: scale(0.95); }
+.inkbar { display: inline-block; width: 54px; height: 10px; border-radius: 6px; background: #24456a; overflow: hidden; vertical-align: middle; }
+.inkbar i { display: block; height: 100%; width: 100%; background: #ffd86a; }
+.lv { min-height: 56px; font-size: 18px; border-radius: 12px; }
+.lv .st { font-size: 12px; letter-spacing: 0; min-height: 15px; }
+.lvGrid { gap: 6px; }
+#lvGrid .lv small { font-size: 12px; }
+.toast { top: 12%; }
+.stars.zero { color: #8aa0b8; }
+@media (max-height: 700px) { .lv { min-height: 50px; } #bar button { min-height: 42px; } }
+#inkTxt { display: inline-block; min-width: 2.9em; text-align: right; font-variant-numeric: tabular-nums; }
+#chipLv b, #starTot { display: inline-block; min-width: 1.2em; text-align: center; }
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关菜单">☰</button>
+    <h1 class="title">🖐 伸手神偷</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <div class="stats">
+      <div class="chip" id="chipLv">第 <b id="lvNo">1</b> / <span id="lvTot">30</span> 关</div>
+      <div class="chip" id="chipStars">★ <b id="starTot">0</b></div>
+      <div class="chip" id="chipInk">墨水 <b id="inkTxt">100%</b><span class="inkbar" aria-hidden="true"><i id="inkFill"></i></span></div>
+      <div class="chip wide" id="chipGoal">🎯 <span id="goalText"></span></div>
+    </div>
+  </header>
+
+  <main id="stage">
+    <canvas id="c" aria-label="伸手神偷游戏区：从小手开始按住画路径，松手后手顺着路径伸出去拿宝贝"></canvas>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <div id="bar">
+    <button id="btnRetry" type="button">🔄 重来</button>
+    <button id="btnHint" type="button">💡 提示</button>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>🖐 伸手神偷</h2>
+      <p class="lead">按住<b>小手</b>画出一条路，<b>松手</b>后手就顺着路径伸出去拿宝贝，再缩回来！</p>
+      <ul class="rules">
+        <li>🔴 <b>激光</b>一闪一灭，🐶 <b>狗</b>在巡逻，📷 <b>摄像头</b>来回扫</li>
+        <li>🌵 <b>尖刺</b>别碰；🚪 有的门要先拿<b>钥匙</b>或踩<b>按钮</b></li>
+        <li>⏱ 按住不松，<b>等机关让路</b>再松手</li>
+        <li>⭐ 路线越短星星越多，30 关难度递增</li>
+      </ul>
+      <div class="ovBtns col"><button id="btnStart" class="primary big" type="button">▶ 开始偷 <small id="startInfo"></small></button></div>
+    </div>
+  </div>
+
+  <div id="levelScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>选择关卡</h2>
+      <div class="coinsRow">⭐ <b id="lvStars">0</b> / 90</div>
+      <div class="lvGrid" id="lvGrid"></div>
+      <p class="lead">通过一关解锁下一关，星星多少看路线长短</p>
+      <div class="ovBtns"><button id="btnLvBack" type="button">← 返回</button></div>
+    </div>
+  </div>
+
+  <div id="resultScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="rTitle">得手啦！</h2>
+      <div class="stars" id="rStars" aria-label="星级">★★★</div>
+      <p class="lead" id="rText"></p>
+      <div class="resBox" id="rStats"></div>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary big" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">再来一次</button>
+        <button id="btnRLevels" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+/* 伸手神偷 核心：几何、机关、手臂模拟。浏览器与 node（生成器/验证器）共用，纯数据 + 固定步长，结果完全确定。 */
+(function (root) {
+'use strict';
+var W = 360, H = 640, ARM_R = 6, V_OUT = 330, V_BACK = 430, STEP = 1 / 90, CYC = 4, ITEM_R = 17, TIP_R = 9, WALL_T = 5, SW_R = 17, PS = 4;
+var BOUND = { x0: 12, x1: 348, y0: 44, y1: 626 };
+function dist(ax, ay, bx, by) { var dx = ax - bx, dy = ay - by; return Math.sqrt(dx * dx + dy * dy); }
+function segDist(px, py, x1, y1, x2, y2) {
+  var dx = x2 - x1, dy = y2 - y1, l2 = dx * dx + dy * dy, t = l2 ? ((px - x1) * dx + (py - y1) * dy) / l2 : 0; t = t < 0 ? 0 : t > 1 ? 1 : t;
+  return dist(px, py, x1 + dx * t, y1 + dy * t);
+}
+function mod(a, m) { return ((a % m) + m) % m; }
+function laserOn(L, t) { return mod(t + L.ph, L.on + L.off) < L.on; }
+function dogPos(D, t) {
+  if (D.sleep) return { x: D.x1, y: D.y1 };
+  var u = mod((t + D.ph) * 2 / D.T, 2); if (u > 1) u = 2 - u; return { x: D.x1 + (D.x2 - D.x1) * u, y: D.y1 + (D.y2 - D.y1) * u };
+}
+function camAng(C, t) { return C.a + C.amp * Math.sin(2 * Math.PI * (t + C.ph) / C.T); }
+function angDiff(a, b) { var d = mod(a - b + Math.PI, 2 * Math.PI) - Math.PI; return d; }
+function blockedDraw(lv, x, y) {
+  if (x < BOUND.x0 || x > BOUND.x1 || y < BOUND.y0 || y > BOUND.y1) return true;
+  var w = lv.walls, i; for (i = 0; i < w.length; i++) if (segDist(x, y, w[i][0], w[i][1], w[i][2], w[i][3]) < WALL_T + ARM_R + 1) return true;
+  return false;
+}
+function resample(path, step) {
+  var xs = [path[0][0]], ys = [path[0][1]], cum = [0], i, acc = 0, carry = 0;
+  for (i = 1; i < path.length; i++) {
+    var ax = path[i - 1][0], ay = path[i - 1][1], bx = path[i][0], by = path[i][1], d = dist(ax, ay, bx, by); if (d < 1e-6) continue;
+    var pos = step - carry;
+    while (pos <= d + 1e-9) { var u = pos / d; xs.push(ax + (bx - ax) * u); ys.push(ay + (by - ay) * u); cum.push(cum[cum.length - 1] + step); pos += step; }
+    carry = d - (pos - step);
+  }
+  var lx = path[path.length - 1][0], ly = path[path.length - 1][1], last = xs.length - 1;
+  if (dist(xs[last], ys[last], lx, ly) > 0.5) { cum.push(cum[last] + dist(xs[last], ys[last], lx, ly)); xs.push(lx); ys.push(ly); }
+  return { xs: xs, ys: ys, cum: cum, L: cum[cum.length - 1] };
+}
+function pathLen(path) { var s = 0, i; for (i = 1; i < path.length; i++) s += dist(path[i - 1][0], path[i - 1][1], path[i][0], path[i][1]); return s; }
+function hitTest(lv, t, xs, ys, n, tx, ty) {
+  var i, j, p, px, py, d, a, dg = [], cm = [], ls = [];
+  for (j = 0; j < lv.dogs.length; j++) dg.push(dogPos(lv.dogs[j], t));
+  for (j = 0; j < lv.lasers.length; j++) ls.push(laserOn(lv.lasers[j], t));
+  for (j = 0; j < lv.cams.length; j++) cm.push(camAng(lv.cams[j], t));
+  for (i = n; i >= 0; i--) {
+    if (i === n) { px = tx; py = ty; } else { px = xs[i]; py = ys[i]; }
+    for (j = 0; j < lv.spikes.length; j++) { p = lv.spikes[j]; if (dist(px, py, p.x, p.y) < p.r + ARM_R - 1) return { k: 'spike', x: px, y: py, i: j }; }
+    for (j = 0; j < dg.length; j++) { if (dist(px, py, dg[j].x, dg[j].y) < lv.dogs[j].r + ARM_R - 2) return { k: 'dog', x: px, y: py, i: j }; }
+    for (j = 0; j < lv.lasers.length; j++) { if (ls[j]) { p = lv.lasers[j]; if (segDist(px, py, p.x1, p.y1, p.x2, p.y2) < ARM_R + 2) return { k: 'laser', x: px, y: py, i: j }; } }
+    for (j = 0; j < lv.cams.length; j++) { p = lv.cams[j]; d = dist(px, py, p.x, p.y); if (d < p.R && d > 8) { a = Math.atan2(py - p.y, px - p.x); if (Math.abs(angDiff(a, cm[j])) < p.hw) return { k: 'cam', x: px, y: py, i: j }; } }
+  }
+  return null;
+}
+function Sim(lv, path, t0) {
+  var r = resample(path, PS); this.lv = lv; this.xs = r.xs; this.ys = r.ys; this.cum = r.cum; this.L = r.L; this.s = 0; this.dir = 1; this.t = t0; this.t0 = t0;
+  this.state = this.L < 1 ? 'miss' : 'out'; this.got = lv.items.map(function () { return false; }); this.nGot = 0; this.opened = lv.doors.map(function () { return false; }); this.hit = null; this.events = []; this.empty = false;
+  this.tx = this.xs[0]; this.ty = this.ys[0]; this.k = 0; this.reason = '';
+}
+Sim.prototype.at = function (s) {
+  var xs = this.xs, cum = this.cum, k = Math.min(xs.length - 2, Math.max(0, Math.floor(s / PS))); if (xs.length < 2) return { x: xs[0], y: this.ys[0], k: 0 };
+  while (k + 1 < cum.length - 1 && cum[k + 1] <= s) k++; while (k > 0 && cum[k] > s) k--;
+  var seg = cum[k + 1] - cum[k], u = seg > 0 ? (s - cum[k]) / seg : 0; if (u > 1) u = 1; if (u < 0) u = 0;
+  return { x: xs[k] + (xs[k + 1] - xs[k]) * u, y: this.ys[k] + (this.ys[k + 1] - this.ys[k]) * u, k: k };
+};
+Sim.prototype.step = function (dt) {
+  if (this.state !== 'out' && this.state !== 'back') return;
+  var lv = this.lv, i, p;
+  this.t += dt; this.s += this.dir * (this.dir > 0 ? V_OUT : V_BACK) * dt;
+  if (this.s >= this.L && this.dir > 0) { this.s = this.L; this.dir = -1; this.empty = this.nGot < lv.items.length; this.events.push({ type: 'turn', empty: this.empty }); }
+  if (this.s <= 0) { this.s = 0; this.k = 0; this.state = this.empty ? 'miss' : 'won'; var q0 = this.at(0); this.tx = q0.x; this.ty = q0.y; return; }
+  p = this.at(this.s); this.tx = p.x; this.ty = p.y; this.k = p.k;
+  if (this.dir > 0) {
+    for (i = 0; i < lv.items.length; i++) if (!this.got[i] && dist(p.x, p.y, lv.items[i].x, lv.items[i].y) < ITEM_R + TIP_R - 3) { this.got[i] = true; this.nGot++; this.events.push({ type: 'item', i: i }); }
+    for (i = 0; i < lv.switches.length; i++) { var sw = lv.switches[i]; if (!this.opened[sw.door] && dist(p.x, p.y, sw.x, sw.y) < SW_R + TIP_R - 3) { this.opened[sw.door] = true; this.events.push({ type: 'switch', i: i, door: sw.door }); } }
+    for (i = 0; i < lv.doors.length; i++) { var dr = lv.doors[i]; if (!this.opened[i] && segDist(p.x, p.y, dr.x1, dr.y1, dr.x2, dr.y2) < TIP_R + 2) { this.state = 'fail'; this.reason = 'door'; this.hit = { k: 'door', x: p.x, y: p.y, i: i }; return; } }
+    if (this.nGot === lv.items.length && lv.items.length) { this.dir = -1; this.events.push({ type: 'all' }); }
+  }
+  var h = hitTest(lv, this.t, this.xs, this.ys, this.k, p.x, p.y);
+  if (h) { this.state = 'fail'; this.reason = h.k; this.hit = h; }
+};
+function run(lv, path, t0) { var sim = new Sim(lv, path, t0), n = 0; while ((sim.state === 'out' || sim.state === 'back') && n++ < 12000) sim.step(STEP); return sim; }
+function stars(lv, drawn) { var r = drawn / lv.par; return r <= 1.5 ? 3 : r <= 2.3 ? 2 : 1; }
+root.THCore = { W: W, H: H, ARM_R: ARM_R, V_OUT: V_OUT, V_BACK: V_BACK, STEP: STEP, CYC: CYC, ITEM_R: ITEM_R, TIP_R: TIP_R, WALL_T: WALL_T, SW_R: SW_R, PS: PS, BOUND: BOUND, dist: dist, segDist: segDist, mod: mod, laserOn: laserOn, dogPos: dogPos, camAng: camAng, blockedDraw: blockedDraw, resample: resample, pathLen: pathLen, hitTest: hitTest, Sim: Sim, run: run, stars: stars };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+/* 由 tools/gen.js 生成：30 关数据 + 每关预置解路径(sol)，勿手改 */
+window.TH_LEVELS = [{"id":1,"name":"新手上路","theme":0,"walls":[],"doors":[],"switches":[],"items":[{"x":304,"y":135,"k":"gem"}],"lasers":[],"dogs":[],"spikes":[],"cams":[],"base":{"x":91,"y":598},"tip":"按住小手往宝贝那边画，松手手就伸出去","par":510,"ink":1446,"sol":{"path":[[91,598],[304,135]],"t0":0,"win":1,"run":4}},{"id":2,"name":"隔墙有手","theme":0,"walls":[[0,343,173,343],[243,343,360,343]],"doors":[],"switches":[],"items":[{"x":94,"y":186,"k":"bag"}],"lasers":[],"dogs":[],"spikes":[],"cams":[],"base":{"x":135,"y":598},"tip":"墙挡着了？从缺口绕过去","par":447,"ink":1282,"sol":{"path":[[135,598],[188,348],[188,324],[94,186]],"t0":0,"win":1,"run":4}},{"id":3,"name":"小心扎手","theme":0,"walls":[[0,343,241.5,343],[310.5,343,360,343]],"doors":[],"switches":[],"items":[{"x":134,"y":147,"k":"bar"}],"lasers":[],"dogs":[],"spikes":[{"x":189,"y":234,"r":18},{"x":237,"y":440,"r":18}],"cams":[],"base":{"x":214,"y":598},"tip":"别碰尖刺，画条弯路","par":531,"ink":1501,"sol":{"path":[[214,598],[204,428],[260,348],[252,324],[132,236],[134,147]],"t0":0,"win":1,"run":4}},{"id":4,"name":"拐个弯","theme":0,"walls":[[0,249,212.5,249],[281.5,249,360,249],[0,437,41.5,437],[110.5,437,360,437]],"doors":[],"switches":[],"items":[{"x":302,"y":190,"k":"cake"}],"lasers":[],"dogs":[],"spikes":[{"x":150,"y":365,"r":17},{"x":199,"y":301,"r":18}],"cams":[],"base":{"x":155,"y":598},"tip":"","par":523,"ink":1480,"sol":{"path":[[155,598],[92,436],[124,332],[180,268],[228,268],[302,190]],"t0":0,"win":1,"run":4}},{"id":5,"name":"闪烁的红线","theme":0,"walls":[[0,343,72,343],[140,343,360,343]],"doors":[],"switches":[],"items":[{"x":235,"y":173,"k":"crown"}],"lasers":[{"x1":72,"y1":343,"x2":140,"y2":343,"on":1,"off":3,"ph":2.5}],"dogs":[],"spikes":[],"cams":[],"base":{"x":279,"y":598},"tip":"红线一闪一闪：按住不松，等它灭了再松手","par":506,"ink":1436,"sol":{"path":[[279,598],[124,348],[124,324],[235,173]],"t0":2.6,"win":0.47,"run":1.9}},{"id":6,"name":"看门狗","theme":1,"walls":[[0,343,106,343],[174,343,360,343]],"doors":[],"switches":[],"items":[{"x":290,"y":184,"k":"phone"}],"lasers":[],"dogs":[{"x1":103,"y1":207,"x2":267,"y2":207,"T":2,"ph":1,"r":15}],"spikes":[],"cams":[],"base":{"x":210,"y":598},"tip":"狗在巡逻：看准时机再松手","par":471,"ink":1345,"sol":{"path":[[210,598],[156,332],[290,184]],"t0":1.65,"win":0.8,"run":1.6}},{"id":7,"name":"狗狗巡逻","theme":1,"walls":[[0,249,159,249],[227,249,360,249],[0,437,39,437],[107,437,360,437]],"doors":[],"switches":[],"items":[{"x":286,"y":141,"k":"gem"}],"lasers":[],"dogs":[{"x1":104,"y1":344,"x2":282,"y2":344,"T":4,"ph":1,"r":15}],"spikes":[{"x":236,"y":198,"r":16}],"cams":[],"base":{"x":135,"y":598},"tip":"","par":553,"ink":1558,"sol":{"path":[[135,598],[92,444],[92,364],[204,220],[204,180],[286,141]],"t0":3.45,"win":0.5,"run":2}},{"id":8,"name":"电子眼","theme":1,"walls":[[0,343,84.5,343],[151.5,343,360,343]],"doors":[],"switches":[],"items":[{"x":238,"y":252,"k":"bag"}],"lasers":[],"dogs":[],"spikes":[],"cams":[{"x":346,"y":363,"a":2.44,"amp":0.85,"T":4,"ph":1.5,"hw":0.3,"R":191}],"base":{"x":179,"y":598},"tip":"电子眼扫到手就被拍：等它转开","par":403,"ink":1168,"sol":{"path":[[179,598],[132,332],[238,252]],"t0":0.35,"win":0.7,"run":2.8}},{"id":9,"name":"两件宝贝","theme":1,"walls":[[0,343,208.5,343],[275.5,343,360,343]],"doors":[],"switches":[],"items":[{"x":68,"y":186,"k":"bar"},{"x":301,"y":584,"k":"cake"}],"lasers":[],"dogs":[],"spikes":[],"cams":[],"base":{"x":112,"y":598},"tip":"宝贝有两件，一笔画过去都拿到","par":667,"ink":1854,"sol":{"path":[[112,598],[301,584],[220,324],[68,186]],"t0":0,"win":1,"run":4}},{"id":10,"name":"红线加尖刺","theme":1,"walls":[[0,249,153,249],[219,249,360,249],[0,437,39,437],[105,437,360,437]],"doors":[],"switches":[],"items":[{"x":285,"y":189,"k":"cake"}],"lasers":[{"x1":39,"y1":437,"x2":105,"y2":437,"on":1,"off":3,"ph":1}],"dogs":[{"x1":113,"y1":506,"x2":113,"y2":506,"T":4,"ph":0,"r":16,"sleep":true}],"spikes":[{"x":151,"y":329,"r":18}],"cams":[],"base":{"x":144,"y":598},"tip":"","par":525,"ink":1485,"sol":{"path":[[144,598],[76,508],[100,356],[132,292],[276,188],[285,189]],"t0":0.1,"win":0.33,"run":1.3}},{"id":11,"name":"开门有道","theme":2,"walls":[[0,343,101,343],[167,343,360,343]],"doors":[{"x1":101,"y1":343,"x2":167,"y2":343}],"switches":[{"x":64,"y":468,"door":0,"k":"btn"}],"items":[{"x":132,"y":268,"k":"crown"}],"lasers":[],"dogs":[],"spikes":[],"cams":[],"base":{"x":221,"y":598},"tip":"先踩绿色按钮开门，再去拿宝贝","par":416,"ink":1202,"sol":{"path":[[221,598],[64,468],[116,348],[132,268]],"t0":0,"win":1,"run":4}},{"id":12,"name":"狗和激光","theme":2,"walls":[[0,249,242.5,249],[307.5,249,360,249],[0,437,105.5,437],[170.5,437,360,437]],"doors":[],"switches":[],"items":[{"x":130,"y":206,"k":"phone"}],"lasers":[{"x1":242.5,"y1":249,"x2":307.5,"y2":249,"on":1,"off":3,"ph":1}],"dogs":[{"x1":82,"y1":158,"x2":274,"y2":158,"T":4,"ph":1,"r":15}],"spikes":[],"cams":[],"base":{"x":257,"y":598},"tip":"","par":560,"ink":1576,"sol":{"path":[[257,598],[148,436],[260,252],[252,228],[130,206]],"t0":3.9,"win":0.57,"run":2.3}},{"id":13,"name":"摄像头与刺","theme":2,"walls":[[0,249,221.5,249],[286.5,249,360,249],[0,437,69.5,437],[134.5,437,360,437]],"doors":[],"switches":[],"items":[{"x":213,"y":164,"k":"gem"}],"lasers":[],"dogs":[{"x1":182,"y1":324,"x2":182,"y2":324,"T":4,"ph":0,"r":16,"sleep":true}],"spikes":[{"x":187,"y":518,"r":16},{"x":136,"y":378,"r":16}],"cams":[{"x":346,"y":269,"a":2.63,"amp":0.69,"T":4,"ph":3,"hw":0.3,"R":175}],"base":{"x":261,"y":598},"tip":"","par":596,"ink":1670,"sol":{"path":[[261,598],[148,532],[100,380],[116,340],[132,340],[180,276],[244,260],[213,164]],"t0":2.3,"win":0.33,"run":1.3}},{"id":14,"name":"带狗取宝","theme":2,"walls":[[0,343,162.5,343],[227.5,343,360,343]],"doors":[],"switches":[],"items":[{"x":170,"y":103,"k":"bag"},{"x":313,"y":501,"k":"bar"}],"lasers":[],"dogs":[{"x1":87,"y1":207,"x2":264,"y2":207,"T":4,"ph":2,"r":15}],"spikes":[],"cams":[],"base":{"x":84,"y":598},"tip":"","par":683,"ink":1896,"sol":{"path":[[84,598],[313,501],[196,324],[170,103]],"t0":0,"win":0.55,"run":1.3}},{"id":15,"name":"钥匙与刺","theme":2,"walls":[[0,249,245,249],[309,249,360,249],[0,437,135,437],[199,437,360,437]],"doors":[{"x1":245,"y1":249,"x2":309,"y2":249}],"switches":[{"x":315,"y":306,"door":0,"k":"btn"}],"items":[{"x":308,"y":165,"k":"bar"}],"lasers":[],"dogs":[],"spikes":[{"x":215,"y":391,"r":19}],"cams":[],"base":{"x":82,"y":598},"tip":"","par":544,"ink":1534,"sol":{"path":[[82,598],[188,364],[315,306],[292,252],[308,165]],"t0":0,"win":1,"run":4}},{"id":16,"name":"电子眼加激光","theme":3,"walls":[[0,249,56,249],[120,249,360,249],[0,437,186,437],[250,437,360,437]],"doors":[],"switches":[],"items":[{"x":249,"y":132,"k":"cake"}],"lasers":[{"x1":56,"y1":249,"x2":120,"y2":249,"on":1,"off":3,"ph":3}],"dogs":[],"spikes":[],"cams":[{"x":346,"y":269,"a":2.63,"amp":0.73,"T":4,"ph":4,"hw":0.3,"R":187}],"base":{"x":88,"y":598},"tip":"","par":848,"ink":2325,"sol":{"path":[[88,598],[332,588],[100,252],[132,204],[249,132]],"t0":1.05,"win":0.5,"run":2}},{"id":17,"name":"三道关卡","theme":3,"walls":[[0,203,225.5,203],[288.5,203,360,203],[0,343,42.5,343],[105.5,343,360,343],[0,484,187.5,484],[250.5,484,360,484]],"doors":[],"switches":[],"items":[{"x":204,"y":105,"k":"crown"}],"lasers":[],"dogs":[{"x1":176,"y1":437,"x2":176,"y2":437,"T":4,"ph":0,"r":16,"sleep":true},{"x1":119,"y1":279,"x2":280,"y2":279,"T":2,"ph":1.5,"r":15}],"spikes":[{"x":115,"y":297,"r":18}],"cams":[],"base":{"x":99,"y":598},"tip":"","par":727,"ink":2010,"sol":{"path":[[99,598],[204,492],[204,468],[156,468],[84,340],[76,276],[244,212],[236,180],[204,105]],"t0":1.45,"win":0.4,"run":0.8}},{"id":18,"name":"双宝与红线","theme":3,"walls":[[0,249,178.5,249],[241.5,249,360,249],[0,437,49.5,437],[112.5,437,360,437]],"doors":[],"switches":[],"items":[{"x":203,"y":106,"k":"phone"},{"x":190,"y":359,"k":"gem"}],"lasers":[{"x1":49.5,"y1":437,"x2":112.5,"y2":437,"on":1,"off":3,"ph":0.5}],"dogs":[],"spikes":[],"cams":[],"base":{"x":199,"y":598},"tip":"","par":579,"ink":1625,"sol":{"path":[[199,598],[92,436],[172,356],[190,359],[203,106]],"t0":0.45,"win":0.25,"run":1}},{"id":19,"name":"狗守大门","theme":3,"walls":[[0,249,113.5,249],[176.5,249,360,249],[0,437,244.5,437],[307.5,437,360,437]],"doors":[{"x1":113.5,"y1":249,"x2":176.5,"y2":249}],"switches":[{"x":149,"y":305,"door":0,"k":"btn"}],"items":[{"x":176,"y":93,"k":"gem"}],"lasers":[],"dogs":[{"x1":50,"y1":532,"x2":267,"y2":532,"T":4,"ph":3.5,"r":15}],"spikes":[],"cams":[],"base":{"x":170,"y":598},"tip":"","par":637,"ink":1776,"sol":{"path":[[170,598],[300,532],[252,412],[149,305],[176,93]],"t0":2.8,"win":0.28,"run":1.1}},{"id":20,"name":"双重红线","theme":3,"walls":[[0,203,123,203],[185,203,360,203],[0,343,246,343],[308,343,360,343],[0,484,64,484],[126,484,360,484]],"doors":[],"switches":[],"items":[{"x":284,"y":142,"k":"bag"}],"lasers":[{"x1":123,"y1":203,"x2":185,"y2":203,"on":2,"off":2,"ph":0.5},{"x1":246,"y1":343,"x2":308,"y2":343,"on":1,"off":3,"ph":0}],"dogs":[],"spikes":[],"cams":[],"base":{"x":254,"y":598},"tip":"","par":729,"ink":2015,"sol":{"path":[[254,598],[108,492],[116,460],[268,348],[188,236],[164,204],[220,140],[284,142]],"t0":0.4,"win":0.33,"run":1.3}},{"id":21,"name":"双眼监控","theme":4,"walls":[[0,249,232,249],[294,249,360,249],[0,437,116,437],[178,437,360,437]],"doors":[],"switches":[],"items":[{"x":228,"y":174,"k":"bar"}],"lasers":[],"dogs":[{"x1":66,"y1":154,"x2":289,"y2":154,"T":4,"ph":2.5,"r":15}],"spikes":[],"cams":[{"x":346,"y":82,"a":2.63,"amp":0.7,"T":4,"ph":1.5,"hw":0.3,"R":198},{"x":346,"y":457,"a":2.63,"amp":0.65,"T":4,"ph":4,"hw":0.3,"R":199}],"base":{"x":86,"y":598},"tip":"","par":465,"ink":1329,"sol":{"path":[[86,598],[236,276],[252,244],[228,174]],"t0":1.75,"win":0.2,"run":0.8}},{"id":22,"name":"一箭三雕","theme":4,"walls":[[0,203,81.5,203],[142.5,203,360,203],[0,343,257.5,343],[318.5,343,360,343],[0,484,78.5,484],[139.5,484,360,484]],"doors":[],"switches":[],"items":[{"x":118,"y":141,"k":"cake"},{"x":53,"y":273,"k":"crown"}],"lasers":[],"dogs":[{"x1":177,"y1":258,"x2":177,"y2":258,"T":4,"ph":0,"r":16,"sleep":true},{"x1":41,"y1":407,"x2":266,"y2":407,"T":4,"ph":1,"r":15}],"spikes":[{"x":242,"y":302,"r":15}],"cams":[],"base":{"x":195,"y":598},"tip":"","par":884,"ink":2418,"sol":{"path":[[195,598],[124,492],[124,468],[260,436],[276,324],[268,276],[228,268],[204,292],[156,292],[116,172],[118,141],[84,244],[53,273]],"t0":0.6,"win":0.17,"run":0.7}},{"id":23,"name":"红线之门","theme":4,"walls":[[0,203,229.5,203],[290.5,203,360,203],[0,343,89.5,343],[150.5,343,360,343],[0,484,234.5,484],[295.5,484,360,484]],"doors":[{"x1":229.5,"y1":203,"x2":290.5,"y2":203}],"switches":[{"x":186,"y":290,"door":0,"k":"btn"}],"items":[{"x":267,"y":123,"k":"crown"}],"lasers":[{"x1":89.5,"y1":343,"x2":150.5,"y2":343,"on":1,"off":3,"ph":0.5}],"dogs":[],"spikes":[],"cams":[],"base":{"x":157,"y":598},"tip":"","par":607,"ink":1698,"sol":{"path":[[157,598],[252,492],[244,460],[132,348],[140,324],[186,290],[252,204],[267,123]],"t0":0.35,"win":0.4,"run":1.6}},{"id":24,"name":"全员出动","theme":4,"walls":[[0,203,61,203],[121,203,360,203],[0,343,257,343],[317,343,360,343],[0,484,67,484],[127,484,360,484]],"doors":[],"switches":[],"items":[{"x":191,"y":122,"k":"phone"}],"lasers":[{"x1":61,"y1":203,"x2":121,"y2":203,"on":2,"off":2,"ph":3}],"dogs":[{"x1":103,"y1":124,"x2":294,"y2":124,"T":4,"ph":4,"r":15}],"spikes":[],"cams":[{"x":346,"y":82,"a":2.74,"amp":0.55,"T":2,"ph":3.5,"hw":0.3,"R":221}],"base":{"x":166,"y":598},"tip":"","par":773,"ink":2130,"sol":{"path":[[166,598],[108,484],[140,436],[276,356],[268,324],[60,180],[191,122]],"t0":1.75,"win":0.15,"run":0.6}},{"id":25,"name":"三件套","theme":4,"walls":[[0,249,73,249],[133,249,360,249],[0,437,194,437],[254,437,360,437]],"doors":[],"switches":[],"items":[{"x":235,"y":184,"k":"gem"},{"x":126,"y":361,"k":"bag"},{"x":40,"y":524,"k":"bar"}],"lasers":[],"dogs":[],"spikes":[],"cams":[{"x":346,"y":82,"a":2.63,"amp":0.55,"T":4,"ph":2,"hw":0.3,"R":198}],"base":{"x":162,"y":598},"tip":"","par":721,"ink":1995,"sol":{"path":[[162,598],[40,524],[212,452],[212,420],[126,361],[116,236],[235,184]],"t0":0.9,"win":0.53,"run":1.5}},{"id":26,"name":"大盗的考验","theme":5,"walls":[[0,203,37,203],[97,203,360,203],[0,343,163,343],[223,343,360,343],[0,484,51,484],[111,484,360,484]],"doors":[{"x1":37,"y1":203,"x2":97,"y2":203}],"switches":[{"x":187,"y":245,"door":0,"k":"key"}],"items":[{"x":123,"y":123,"k":"bag"}],"lasers":[],"dogs":[{"x1":120,"y1":125,"x2":287,"y2":125,"T":4,"ph":0,"r":15}],"spikes":[{"x":132,"y":408,"r":19}],"cams":[{"x":14,"y":82,"a":0.4,"amp":0.83,"T":4,"ph":3.5,"hw":0.3,"R":216}],"base":{"x":205,"y":598},"tip":"","par":673,"ink":1870,"sol":{"path":[[205,598],[92,492],[100,460],[172,428],[187,245],[84,220],[76,172],[123,123]],"t0":1.45,"win":0.28,"run":1}},{"id":27,"name":"激光走廊","theme":5,"walls":[[0,203,54.5,203],[113.5,203,360,203],[0,343,178.5,343],[237.5,343,360,343],[0,484,55.5,484],[114.5,484,360,484]],"doors":[],"switches":[],"items":[{"x":101,"y":140,"k":"bar"},{"x":119,"y":293,"k":"cake"}],"lasers":[{"x1":55.5,"y1":484,"x2":114.5,"y2":484,"on":1,"off":3,"ph":0},{"x1":54.5,"y1":203,"x2":113.5,"y2":203,"on":1,"off":3,"ph":4}],"dogs":[{"x1":115,"y1":129,"x2":255,"y2":129,"T":4,"ph":2,"r":15}],"spikes":[],"cams":[],"base":{"x":241,"y":598},"tip":"","par":624,"ink":1742,"sol":{"path":[[241,598],[92,492],[140,412],[196,348],[188,316],[119,293],[92,180],[101,140]],"t0":0.85,"win":0.2,"run":0.8}},{"id":28,"name":"终极保险库","theme":5,"walls":[[0,203,107.5,203],[166.5,203,360,203],[0,343,247.5,343],[306.5,343,360,343],[0,484,129.5,484],[188.5,484,360,484]],"doors":[{"x1":107.5,"y1":203,"x2":166.5,"y2":203}],"switches":[{"x":139,"y":290,"door":0,"k":"key"}],"items":[{"x":120,"y":110,"k":"cake"},{"x":103,"y":301,"k":"crown"}],"lasers":[{"x1":247.5,"y1":343,"x2":306.5,"y2":343,"on":1,"off":3,"ph":2.5}],"dogs":[],"spikes":[],"cams":[{"x":346,"y":82,"a":2.74,"amp":0.75,"T":4,"ph":4,"hw":0.3,"R":204}],"base":{"x":84,"y":598},"tip":"","par":695,"ink":1927,"sol":{"path":[[84,598],[268,348],[244,308],[139,290],[103,301],[124,204],[120,110]],"t0":2.1,"win":0.28,"run":1.1}},{"id":29,"name":"地狱看家狗","theme":5,"walls":[[0,203,42,203],[100,203,360,203],[0,343,190,343],[248,343,360,343],[0,484,55,484],[113,484,360,484]],"doors":[],"switches":[],"items":[{"x":149,"y":120,"k":"crown"}],"lasers":[{"x1":190,"y1":343,"x2":248,"y2":343,"on":1,"off":3,"ph":2.5}],"dogs":[{"x1":121,"y1":250,"x2":121,"y2":250,"T":4,"ph":0,"r":16,"sleep":true},{"x1":58,"y1":126,"x2":267,"y2":126,"T":4,"ph":0,"r":15},{"x1":66,"y1":130,"x2":310,"y2":130,"T":2,"ph":1,"r":15}],"spikes":[{"x":156,"y":406,"r":16}],"cams":[{"x":346,"y":223,"a":2.74,"amp":0.77,"T":4,"ph":3.5,"hw":0.3,"R":175}],"base":{"x":163,"y":598},"tip":"","par":664,"ink":1846,"sol":{"path":[[163,598],[92,484],[116,420],[132,380],[212,356],[196,316],[92,276],[84,196],[149,120]],"t0":2.05,"win":0.3,"run":1.2}},{"id":30,"name":"传奇神偷","theme":5,"walls":[[0,203,220,203],[278,203,360,203],[0,343,66,343],[124,343,360,343],[0,484,184,484],[242,484,360,484]],"doors":[],"switches":[],"items":[{"x":79,"y":150,"k":"phone"},{"x":69,"y":538,"k":"gem"}],"lasers":[{"x1":66,"y1":343,"x2":124,"y2":343,"on":1,"off":3,"ph":4}],"dogs":[{"x1":103,"y1":404,"x2":241,"y2":404,"T":4,"ph":3.5,"r":15}],"spikes":[],"cams":[{"x":346,"y":82,"a":2.74,"amp":0.82,"T":4,"ph":2,"hw":0.3,"R":199}],"base":{"x":115,"y":598},"tip":"","par":897,"ink":2452,"sol":{"path":[[115,598],[69,538],[204,500],[196,460],[36,420],[188,244],[236,212],[236,188],[79,150]],"t0":0.2,"win":0.17,"run":0.7}}];
+</script>
+<script>
+/* 伸手神偷 音效：全部 WebAudio 现场合成。 */
+(function () {
+'use strict';
+var AC = window.AudioContext || window.webkitAudioContext, ctx = null, master = null, muted = false;
+try { muted = localStorage.getItem('th-muted') === '1'; } catch (e) {}
+var counts = { press: 0, tick: 0, go: 0, laser: 0, bark: 0, spike: 0, shutter: 0, bonk: 0, item: 0, sw: 0, win: 0, fail: 0, star: 0, click: 0, deny: 0, miss: 0, vib: 0, open: 0 };
+function ensure() { if (!AC) return null; if (!ctx) { try { ctx = new AC(); master = ctx.createGain(); master.gain.value = 0.5; master.connect(ctx.destination); } catch (e) { ctx = null; return null; } } if (ctx.state === 'suspended') { try { ctx.resume(); } catch (e) {} } return ctx; }
+function tone(f, dur, type, vol, when, slide) {
+  if (muted) return; var c = ensure(); if (!c) return; var t = c.currentTime + (when || 0), o = c.createOscillator(), g = c.createGain();
+  o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(30, slide), t + dur);
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || 0.2, t + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g); g.connect(master); o.start(t); o.stop(t + dur + 0.02);
+}
+function noise(dur, vol, when, hp) {
+  if (muted) return; var c = ensure(); if (!c) return; var t = c.currentTime + (when || 0), n = Math.floor(c.sampleRate * dur), buf = c.createBuffer(1, n, c.sampleRate), d = buf.getChannelData(0);
+  for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / n);
+  var s = c.createBufferSource(), g = c.createGain(), f = c.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = hp || 800; s.buffer = buf; g.gain.value = vol || 0.15; s.connect(f); f.connect(g); g.connect(master); s.start(t);
+}
+var SC = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24];
+function hz(b, s) { return b * Math.pow(2, s / 12); }
+var SFX = {
+  unlock: function () { ensure(); },
+  press: function () { counts.press++; tone(420, 0.07, 'triangle', 0.16, 0, 640); },
+  tick: function (n) { counts.tick++; tone(hz(500, SC[(n || 0) % SC.length]), 0.04, 'square', 0.035, 0); },
+  go: function () { counts.go++; noise(0.22, 0.12, 0, 1800); tone(300, 0.2, 'sawtooth', 0.08, 0, 900); },
+  laser: function () { counts.laser++; noise(0.35, 0.18, 0, 1200); tone(1100, 0.3, 'sawtooth', 0.12, 0, 90); tone(120, 0.35, 'square', 0.08, 0.05, 60); },
+  bark: function () { counts.bark++; noise(0.1, 0.12, 0, 600); tone(330, 0.12, 'sawtooth', 0.18, 0, 190); tone(300, 0.14, 'sawtooth', 0.16, 0.16, 170); },
+  spike: function () { counts.spike++; tone(900, 0.05, 'square', 0.14, 0, 300); noise(0.12, 0.14, 0, 2500); tone(180, 0.2, 'triangle', 0.14, 0.06, 90); },
+  shutter: function () { counts.shutter++; noise(0.05, 0.2, 0, 3000); noise(0.06, 0.16, 0.09, 2000); tone(1800, 0.05, 'square', 0.06, 0.02); },
+  bonk: function () { counts.bonk++; tone(200, 0.16, 'sine', 0.25, 0, 70); noise(0.08, 0.12, 0, 400); },
+  item: function () { counts.item++; [784, 988, 1175, 1568].forEach(function (f, i) { tone(f, 0.14, 'triangle', 0.16, i * 0.055); }); },
+  sw: function () { counts.sw++; tone(500, 0.06, 'square', 0.1, 0, 800); tone(900, 0.1, 'triangle', 0.12, 0.06); },
+  open: function () { counts.open++; tone(180, 0.35, 'sawtooth', 0.08, 0, 420); noise(0.3, 0.07, 0, 500); },
+  miss: function () { counts.miss++; tone(300, 0.2, 'triangle', 0.14, 0, 200); tone(220, 0.25, 'triangle', 0.12, 0.18, 150); },
+  fail: function () { counts.fail++; [392, 349, 311, 262].forEach(function (f, i) { tone(f, 0.22, 'sawtooth', 0.1, 0.05 + i * 0.16, f * 0.94); }); },
+  win: function () { counts.win++; [523, 659, 784, 1047, 1319].forEach(function (f, i) { tone(f, 0.18, 'triangle', 0.17, i * 0.08); }); },
+  star: function (n) { counts.star++; for (var i = 0; i < n; i++) tone(hz(784, i * 4), 0.28, 'triangle', 0.18, i * 0.14); },
+  click: function () { counts.click++; tone(660, 0.05, 'triangle', 0.12, 0, 880); },
+  deny: function () { counts.deny++; tone(150, 0.2, 'sawtooth', 0.12, 0, 90); },
+  vib: function (p) { counts.vib++; try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} }
+};
+window.THSound = { SFX: SFX, counts: counts, isMuted: function () { return muted; }, setMuted: function (m) { muted = !!m; try { localStorage.setItem('th-muted', muted ? '1' : '0'); } catch (e) {} if (!muted) ensure(); } };
+})();
+</script>
+<script>
+/* 伸手神偷 主程序：渲染、画线输入、结算、关卡选择、存档、测试钩子 window.__th */
+(function () {
+'use strict';
+var C = window.THCore, SFX = window.THSound.SFX, LV = window.TH_LEVELS, N = LV.length, W = C.W, H = C.H, TAU = Math.PI * 2;
+function $(id) { return document.getElementById(id); }
+var cv = $('c'), cx = cv.getContext('2d');
+var qs = new URLSearchParams(location.search), TS = parseFloat(qs.get('ts')) || 1;
+var lsGet = function (k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } };
+var lsSet = function (k, v) { try { localStorage.setItem(k, String(v)); } catch (e) {} };
+function loadSave() { var o = null; try { o = JSON.parse(lsGet('th-save', '')); } catch (e) {} if (!o || !o.stars) o = { stars: {}, unlocked: 1 }; return o; }
+function store() { lsSet('th-save', JSON.stringify(G.save)); }
+var THEMES = [
+  { a: '#fff1de', b: '#ffe4c4', w: '#ff7a59', wt: '#ffb199' }, { a: '#e3f4ff', b: '#cfeaff', w: '#2f9ee8', wt: '#8fd0ff' }, { a: '#f1e6ff', b: '#e4d3fa', w: '#9b5de5', wt: '#caa6f5' },
+  { a: '#dcfaf4', b: '#c6f1e8', w: '#00a892', wt: '#6fe0cf' }, { a: '#ffe3f0', b: '#ffd0e5', w: '#e63c88', wt: '#ff9cc8' }, { a: '#fff6d6', b: '#ffeba8', w: '#e69a00', wt: '#ffd45e' }
+];
+var FUNNY = {
+  laser: ['滋滋！手被电成爆炸头啦', '红线：此路不通，还电你一下', '手变成烤香肠了…'], dog: ['汪！狗狗把你的手当骨头啦', '狗：这根“棒棒糖”归我了', '被狗狗舔了一手口水…'],
+  spike: ['扎！手变成小刺猬啦', '哎哟，这只手像仙人掌', '尖刺：欢迎光临，扎一下'], cam: ['咔嚓！你的手上了通缉令', '摄像头：我拍到你的手啦', '手被拍成了大头贴'],
+  door: ['咚！门还锁着呢', '手撞在门上，起了个包', '先拿钥匙或踩按钮开门哦'], miss: ['空手而归：宝贝还在那儿', '手伸过去了，可惜没碰到']
+};
+var G = { state: 'menu', level: 1, lv: LV[0], save: loadSave(), clock: 0, path: [], drawLen: 0, blocked: false, sim: null, acc: 0, time: 0, parts: [], texts: [], door: [], fx: null, fxT: 0, shake: 0, flash: 0, hintT: 0, pointer: null, tickAt: 0, res: null, pulse: 0, endAt: 0 };
+var cw = 360, ch = 640, S = 1, ox = 0, oy = 0, dpr = 1, fps = 60, lastT = 0;
+function resize() {
+  try { document.getElementById('app').style.setProperty('--tb', (document.getElementById('topbar').offsetHeight || 0) + 'px'); } catch (e) {}
+  var rc = cv.parentElement.getBoundingClientRect(); cw = Math.max(200, rc.width); ch = Math.max(200, rc.height); dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); S = Math.min(cw / W, ch / H); ox = (cw - W * S) / 2; oy = (ch - H * S) / 2;
+}
+function c2w(x, y) { var rc = cv.getBoundingClientRect(); return { x: (x - rc.left - ox) / S, y: (y - rc.top - oy) / S }; }
+function w2c(x, y) { var rc = cv.getBoundingClientRect(); return { x: rc.left + ox + x * S, y: rc.top + oy + y * S }; }
+function totalStars() { var n = 0, k; for (k in G.save.stars) n += G.save.stars[k]; return n; }
+var toastT = 0;
+function toast(msg, ms) { var t = $('toast'); t.textContent = msg; t.classList.add('show'); toastT = (ms || 1800) / 1000; }
+function showOnly(id) { ['startScreen', 'levelScreen', 'resultScreen'].forEach(function (k) { $(k).classList.toggle('hidden', k !== id); }); }
+function inkLeft() { return Math.max(0, 1 - G.drawLen / G.lv.ink); }
+var hudCache = '';
+function updateHud() {
+  var key = [G.level, totalStars(), Math.round(inkLeft() * 100), G.state].join('|'); if (key === hudCache) return; hudCache = key;
+  $('lvNo').textContent = G.level; $('lvTot').textContent = N; $('starTot').textContent = totalStars(); $('inkTxt').textContent = Math.round(inkLeft() * 100) + '%'; $('inkFill').style.width = Math.round(inkLeft() * 100) + '%';
+  $('goalText').textContent = G.lv.name + (G.lv.tip ? '：' + G.lv.tip : '：画条路拿到宝贝再缩回来');
+}
+function syncMute() { var m = window.THSound.isMuted(); $('btnMute').textContent = m ? '🔇' : '🔊'; $('btnMute').setAttribute('aria-pressed', m ? 'true' : 'false'); }
+/* ---------- 粒子 / 飘字 ---------- */
+function burst(x, y, n, cols, sp, life, r) { for (var i = 0; i < n; i++) { var a = Math.random() * TAU, v = (0.4 + Math.random()) * sp; G.parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - sp * 0.3, life: life * (0.6 + Math.random() * 0.6), t: 0, c: cols[i % cols.length], r: r * (0.6 + Math.random() * 0.8), g: 260 }); } }
+function floatText(x, y, s, col, size) { G.texts.push({ x: x, y: y, s: s, c: col || '#fff', size: size || 22, t: 0, life: 1.1 }); }
+/* ---------- 关卡流程 ---------- */
+function startLevel(n) {
+  n = Math.max(1, Math.min(N, n)); G.level = n; G.lv = LV[n - 1]; G.state = 'aim'; G.path = []; G.drawLen = 0; G.sim = null; G.parts.length = 0; G.texts.length = 0; G.fx = null; G.shake = 0; G.flash = 0; G.hintT = 0; G.res = null; G.blocked = false;
+  G.door = G.lv.doors.map(function () { return 0; }); showOnly(''); hudCache = ''; updateHud(); SFX.click(); toast(G.lv.tip || (n === 1 ? '从小手开始按住，画到宝贝那里' : '第 ' + n + ' 关：' + G.lv.name), 2200);
+}
+function showStart() { G.state = 'menu'; var n = 0, k; for (k in G.save.stars) n++; $('startInfo').textContent = '已通过 ' + n + ' / ' + N + ' 关 · ⭐ ' + totalStars(); showOnly('startScreen'); }
+function showLevels() {
+  G.state = 'menu'; var grid = $('lvGrid'); grid.innerHTML = ''; $('lvStars').textContent = totalStars();
+  LV.forEach(function (L) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'lv' + (L.id === G.save.unlocked ? ' cur' : ''); b.setAttribute('data-n', L.id); var st = G.save.stars[L.id] || 0, locked = L.id > G.save.unlocked; b.disabled = locked;
+    b.innerHTML = locked ? '<span>🔒</span><small>' + L.id + '</small>' : '<span>' + L.id + '</span><span class="st">' + (st ? '★★★'.slice(0, st) + '☆☆☆'.slice(0, 3 - st) : '☆☆☆') + '</span>';
+    b.setAttribute('aria-label', '第 ' + L.id + ' 关' + (locked ? ' 未解锁' : ' ' + st + ' 星')); b.addEventListener('click', function () { startLevel(L.id); }); grid.appendChild(b);
+  });
+  showOnly('levelScreen');
+}
+function showResult(win) {
+  var L = G.lv, r = G.res || {}; $('rTitle').textContent = win ? '得手啦！' : '被抓住啦！';
+  var st = $('rStars'); st.classList.toggle('hidden', !win); st.textContent = '★★★'.slice(0, r.stars || 0) + '☆☆☆'.slice(0, 3 - (r.stars || 0));
+  var lines = FUNNY[r.reason] || FUNNY.miss; $('rText').textContent = win ? (r.stars === 3 ? '神偷！路线又短又漂亮' : r.stars === 2 ? '不错！再走短一点能拿 3 星' : '拿到啦，但绕了远路，再短一点有 3 星') : lines[Math.floor(Math.random() * lines.length)];
+  $('rStats').innerHTML = win ? '<div>路线长度 <b>' + Math.round(G.drawLen) + '</b>（3 星 ≤ ' + Math.round(L.par * 1.5) + '，2 星 ≤ ' + Math.round(L.par * 2.3) + '）</div><div>第 <b>' + L.id + '</b> 关 · ' + L.name + '</div>' : '<div>第 <b>' + L.id + '</b> 关 · ' + L.name + '</div><div>换个时机或绕条路再试一次</div>';
+  $('btnNext').classList.toggle('hidden', !(win && G.level < N)); $('btnAgain').textContent = win ? '再来一次' : '▶ 再试一次'; showOnly('resultScreen'); G.state = win ? 'won' : 'failed';
+}
+function release() {
+  if (G.drawLen < 24) { G.state = 'aim'; G.path = []; G.drawLen = 0; toast('再画长一点，要画到宝贝那里', 1400); SFX.deny(); return; }
+  G.sim = new C.Sim(G.lv, G.path, G.clock); G.acc = 0; G.state = 'run'; SFX.go(); SFX.vib(12); G.pulse = 1; burst(G.lv.base.x, G.lv.base.y, 8, ['#fff', '#ffd86a'], 90, 0.4, 3);
+}
+function endRun() {
+  var s = G.sim, L = G.lv;
+  if (s.state === 'fail') {
+    var h = s.hit; G.state = 'fail'; G.fx = { k: h.k, x: h.x, y: h.y, i: h.i }; G.fxT = 0; G.shake = 0.5; G.res = { reason: h.k };
+    if (h.k === 'laser') { SFX.laser(); floatText(h.x, h.y - 24, '滋滋！', '#ffe14d', 28); burst(h.x, h.y, 16, ['#ffe14d', '#fff', '#ff5252'], 200, 0.7, 3); }
+    else if (h.k === 'dog') { SFX.bark(); floatText(h.x, h.y - 26, '汪！', '#ffb36b', 30); burst(h.x, h.y, 10, ['#c98b4a', '#fff'], 160, 0.6, 3); }
+    else if (h.k === 'spike') { SFX.spike(); floatText(h.x, h.y - 24, '扎！', '#ff8080', 30); burst(h.x, h.y, 12, ['#ff8080', '#fff'], 170, 0.6, 3); }
+    else if (h.k === 'cam') { SFX.shutter(); G.flash = 1; floatText(h.x, h.y - 24, '咔嚓！', '#fff', 28); }
+    else { SFX.bonk(); floatText(h.x, h.y - 22, '咚！', '#ffd86a', 30); burst(h.x, h.y, 8, ['#ffd86a', '#fff'], 120, 0.6, 3); }
+    SFX.vib([40, 30, 60]); G.endAt = 1.35;
+  } else if (s.state === 'won') {
+    var stars = C.stars(L, G.drawLen), prev = G.save.stars[L.id] || 0; if (stars > prev) G.save.stars[L.id] = stars; if (G.save.unlocked < L.id + 1 && L.id < N) G.save.unlocked = L.id + 1; store();
+    G.res = { stars: stars, reason: 'win' }; G.state = 'win'; G.fxT = 0; SFX.win(); SFX.vib([20, 40, 20, 40, 60]); G.endAt = 1.1; hudCache = ''; var b = L.base;
+    burst(b.x, b.y - 40, 26, ['#ffd86a', '#fff', '#ff8ac0', '#7fe8d8'], 260, 1.1, 4); floatText(b.x, b.y - 70, '得手！', '#ffd86a', 30); setTimeout(function () { SFX.star(stars); }, 350);
+  } else { SFX.miss(); G.res = { reason: 'miss' }; G.state = 'miss'; G.endAt = 0.6; toast(FUNNY.miss[Math.floor(Math.random() * 2)], 1500); }
+}
+function handleEvents(s) {
+  var L = G.lv, e;
+  while (s.events.length) {
+    e = s.events.shift();
+    if (e.type === 'item') { var it = L.items[e.i]; SFX.item(); SFX.vib(25); burst(it.x, it.y, 16, ['#ffd86a', '#fff', '#7fe8d8'], 200, 0.7, 3.5); floatText(it.x, it.y - 22, '到手！', '#ffd86a', 22); G.shake = Math.max(G.shake, 0.12); }
+    else if (e.type === 'switch') { var sw = L.switches[e.i]; SFX.sw(); setTimeout(function () { SFX.open(); }, 90); SFX.vib(20); burst(sw.x, sw.y, 12, ['#8ff0a4', '#fff'], 150, 0.5, 3); floatText(sw.x, sw.y - 22, sw.k === 'key' ? '钥匙！' : '咔哒！', '#8ff0a4', 22); }
+    else if (e.type === 'turn') { if (!e.empty) {} }
+  }
+}
+/* ---------- 输入 ---------- */
+function onDown(ev) {
+  SFX.unlock(); if (G.state !== 'aim') return; var p = c2w(ev.clientX, ev.clientY), b = G.lv.base;
+  if (C.dist(p.x, p.y, b.x, b.y) > 70) { toast('从底部的小手开始按住画', 1300); SFX.deny(); G.pulse = 1; return; }
+  G.state = 'draw'; G.path = [[b.x, b.y]]; G.drawLen = 0; G.pointer = p; G.blocked = false; G.hintT = 0; try { cv.setPointerCapture(ev.pointerId); } catch (e) {}
+  SFX.press(); SFX.vib(8); G.pulse = 1; burst(b.x, b.y, 6, ['#fff', '#ffd86a'], 70, 0.35, 2.5); ev.preventDefault();
+}
+function extendTo(p) {
+  var path = G.path, last = path[path.length - 1], d = C.dist(last[0], last[1], p.x, p.y), n = Math.floor(d / 4), L = G.lv;
+  if (n < 1) return; var ux = (p.x - last[0]) / d, uy = (p.y - last[1]) / d;
+  for (var i = 1; i <= n; i++) {
+    if (G.drawLen + 4 > L.ink) { G.blocked = 'ink'; return; }
+    var nx = last[0] + ux * 4 * i, ny = last[1] + uy * 4 * i; if (C.blockedDraw(L, nx, ny)) { G.blocked = 'wall'; return; }
+    path.push([nx, ny]); G.drawLen += 4; G.blocked = false; if (Math.floor(G.drawLen / 36) !== Math.floor((G.drawLen - 4) / 36)) SFX.tick(Math.floor(G.drawLen / 36));
+  }
+}
+function onMove(ev) { if (G.state !== 'draw') return; var p = c2w(ev.clientX, ev.clientY); G.pointer = p; extendTo(p); ev.preventDefault(); }
+function onUp(ev) { if (G.state !== 'draw') return; try { cv.releasePointerCapture(ev.pointerId); } catch (e) {} release(); }
+function bind() {
+  cv.addEventListener('pointerdown', onDown); cv.addEventListener('pointermove', onMove); cv.addEventListener('pointerup', onUp); cv.addEventListener('pointercancel', onUp);
+  $('btnStart').addEventListener('click', function () { SFX.unlock(); SFX.click(); showLevels(); });
+  $('btnMenu').addEventListener('click', function () { SFX.click(); showLevels(); });
+  $('btnLvBack').addEventListener('click', function () { SFX.click(); if (G.state === 'menu' && G.sim === null && G.level === 1 && !G.save.stars[1]) showStart(); else startLevel(G.level); });
+  $('btnMute').addEventListener('click', function () { var m = !window.THSound.isMuted(); window.THSound.setMuted(m); syncMute(); SFX.click(); });
+  function press(b) { b.classList.add('press'); setTimeout(function () { b.classList.remove('press'); }, 180); }
+  $('btnRetry').addEventListener('click', function () { press(this); SFX.click(); SFX.vib(8); startLevel(G.level); });
+  $('btnHint').addEventListener('click', function () { press(this); SFX.click(); SFX.vib(8); if (G.state === 'aim' || G.state === 'draw') { G.hintT = 4.5; toast('沿虚线画。有红线/狗/摄像头：按住等它让路，再松手', 3200); } });
+  $('btnNext').addEventListener('click', function () { SFX.click(); startLevel(G.level + 1); });
+  $('btnAgain').addEventListener('click', function () { SFX.click(); startLevel(G.level); });
+  $('btnRLevels').addEventListener('click', function () { SFX.click(); showLevels(); });
+  window.addEventListener('resize', resize); window.addEventListener('orientationchange', function () { setTimeout(resize, 120); });
+}
+/* ---------- 更新 ---------- */
+function update(dt) {
+  G.time += dt; G.pulse = Math.max(0, G.pulse - dt * 2.2); G.shake = Math.max(0, G.shake - dt); G.flash = Math.max(0, G.flash - dt * 2.2); G.hintT = Math.max(0, G.hintT - dt);
+  if (toastT > 0) { toastT -= dt; if (toastT <= 0) $('toast').classList.remove('show'); }
+  var i, p; for (i = G.parts.length - 1; i >= 0; i--) { p = G.parts[i]; p.t += dt; p.vy += p.g * dt; p.x += p.vx * dt; p.y += p.vy * dt; if (p.t > p.life) G.parts.splice(i, 1); }
+  for (i = G.texts.length - 1; i >= 0; i--) { G.texts[i].t += dt; G.texts[i].y -= 26 * dt; if (G.texts[i].t > G.texts[i].life) G.texts.splice(i, 1); }
+  if (G.sim) for (i = 0; i < G.door.length; i++) G.door[i] = Math.min(1, Math.max(0, G.door[i] + (G.sim.opened[i] ? dt * 2.5 : 0)));
+  if (G.state === 'run') {
+    G.acc += dt; var s = G.sim;
+    while (G.acc >= C.STEP) { G.acc -= C.STEP; s.step(C.STEP); handleEvents(s); if (s.state !== 'out' && s.state !== 'back') { endRun(); break; } }
+    G.clock = s.t;
+  } else if (G.state === 'fail' || G.state === 'win' || G.state === 'miss') {
+    G.fxT += dt; G.endAt -= dt; if (G.state === 'win') G.sim && G.door.length && (G.door[0] = Math.min(1, G.door[0] + dt));
+    if (G.endAt <= 0) { if (G.state === 'miss') { G.state = 'aim'; G.path = []; G.drawLen = 0; G.sim = null; G.door = G.lv.doors.map(function () { return 0; }); } else showResult(G.state === 'win'); }
+    if (G.state !== 'fail') G.clock += dt;
+  } else G.clock += dt;
+  updateHud();
+}
+/* ---------- 绘制 ---------- */
+function rrect(x, y, w, h, r) { cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + w, y, x + w, y + h, r); cx.arcTo(x + w, y + h, x, y + h, r); cx.arcTo(x, y + h, x, y, r); cx.arcTo(x, y, x + w, y, r); cx.closePath(); }
+function circ(x, y, r, fill, stroke, lw) { cx.beginPath(); cx.arc(x, y, r, 0, TAU); if (fill) { cx.fillStyle = fill; cx.fill(); } if (stroke) { cx.lineWidth = lw || 2; cx.strokeStyle = stroke; cx.stroke(); } }
+function pill(txt, x, y, size, col) { cx.font = '800 ' + size + 'px sans-serif'; var w = cx.measureText(txt).width + 18; cx.fillStyle = '#0a131c'; rrect(x - w / 2, y - size * 0.8, w, size * 1.6, size * 0.5); cx.fill(); cx.fillStyle = col || '#fff'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(txt, x, y); }
+function line(pts, w, col, cap) { cx.beginPath(); for (var i = 0; i < pts.length; i++) { if (i) cx.lineTo(pts[i][0], pts[i][1]); else cx.moveTo(pts[i][0], pts[i][1]); } cx.lineWidth = w; cx.strokeStyle = col; cx.lineCap = cap || 'round'; cx.lineJoin = 'round'; cx.stroke(); }
+function drawBg(th, t) {
+  var B = C.BOUND; cx.fillStyle = '#241b3d'; cx.fillRect(-W, -H, W * 3, H * 3);
+  cx.fillStyle = th.a; cx.fillRect(B.x0 - 6, B.y0 - 6, B.x1 - B.x0 + 12, B.y1 - B.y0 + 12);
+  cx.fillStyle = th.b; for (var y = 0, r = 0; y < H; y += 32, r++) for (var x = (r % 2) * 32; x < W; x += 64) cx.fillRect(Math.max(x, B.x0 - 6), y, Math.min(32, B.x1 + 6 - Math.max(x, B.x0 - 6)), 32);
+  cx.fillStyle = '#241b3d'; cx.fillRect(0, B.y1 + 6, W, H); cx.fillRect(0, 0, W, B.y0 - 6);
+  cx.lineWidth = 8; cx.strokeStyle = th.w; rrect(B.x0 - 8, B.y0 - 8, B.x1 - B.x0 + 16, B.y1 - B.y0 + 16, 10); cx.stroke();
+}
+function drawWalls(th) { G.lv.walls.forEach(function (w) { line([[w[0], w[1] + 2], [w[2], w[3] + 2]], 12, '#241b3d', 'butt'); line([[w[0], w[1]], [w[2], w[3]]], 10, th.w, 'butt'); line([[w[0], w[1] - 2], [w[2], w[3] - 2]], 3, th.wt, 'butt'); }); }
+function drawDoors(t) {
+  G.lv.doors.forEach(function (d, i) {
+    var o = G.door[i] || 0, w = d.x2 - d.x1, h = 12; if (o >= 1) return; var cy = d.y1, hh = h * (1 - o);
+    cx.fillStyle = '#8a5a2b'; rrect(d.x1, cy - hh / 2, w, hh, 4); cx.fill(); cx.strokeStyle = '#4a2c10'; cx.lineWidth = 2; cx.stroke();
+    if (o < 0.5) { circ((d.x1 + d.x2) / 2, cy, 8, '#ffd86a', '#4a2c10', 2); cx.fillStyle = '#4a2c10'; cx.fillRect((d.x1 + d.x2) / 2 - 1.5, cy - 3, 3, 6); }
+  });
+}
+function drawItem(it, t, got, x, y) {
+  var px = x === undefined ? it.x : x, py = y === undefined ? it.y : y + 0, bob = got ? 0 : Math.sin(t * 3 + px) * 2.5; py += bob; var k = it.k;
+  if (!got) { circ(px, py, 22 + Math.sin(t * 4) * 1.5, 'rgba(255,255,255,0.55)'); }
+  if (k === 'gem') { cx.fillStyle = '#35e0ff'; cx.strokeStyle = '#0b6a8a'; cx.lineWidth = 2.5; cx.beginPath(); cx.moveTo(px - 13, py - 4); cx.lineTo(px - 7, py - 12); cx.lineTo(px + 7, py - 12); cx.lineTo(px + 13, py - 4); cx.lineTo(px, py + 14); cx.closePath(); cx.fill(); cx.stroke(); cx.fillStyle = '#c8f6ff'; cx.beginPath(); cx.moveTo(px - 7, py - 12); cx.lineTo(px - 3, py - 4); cx.lineTo(px - 13, py - 4); cx.closePath(); cx.fill(); }
+  else if (k === 'bag') { circ(px, py + 3, 12, '#f2c14e', '#7a5200', 2.5); cx.fillStyle = '#f2c14e'; cx.beginPath(); cx.moveTo(px - 6, py - 8); cx.lineTo(px + 6, py - 8); cx.lineTo(px + 3, py - 13); cx.lineTo(px - 3, py - 13); cx.closePath(); cx.fill(); cx.stroke(); cx.fillStyle = '#7a5200'; cx.font = '800 14px sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText('$', px, py + 4); }
+  else if (k === 'bar') { cx.fillStyle = '#ffcf33'; cx.strokeStyle = '#8a5a00'; cx.lineWidth = 2.5; cx.beginPath(); cx.moveTo(px - 14, py + 8); cx.lineTo(px - 9, py - 8); cx.lineTo(px + 9, py - 8); cx.lineTo(px + 14, py + 8); cx.closePath(); cx.fill(); cx.stroke(); cx.fillStyle = '#fff3a6'; cx.fillRect(px - 6, py - 5, 12, 4); }
+  else if (k === 'cake') { cx.fillStyle = '#ff9cc8'; cx.strokeStyle = '#a03c72'; cx.lineWidth = 2.5; rrect(px - 13, py - 2, 26, 14, 4); cx.fill(); cx.stroke(); cx.fillStyle = '#fff'; rrect(px - 13, py - 8, 26, 8, 4); cx.fill(); cx.stroke(); circ(px, py - 13, 4.5, '#ff3d5a', '#7a0a22', 1.5); }
+  else if (k === 'crown') { cx.fillStyle = '#ffd23f'; cx.strokeStyle = '#8a5a00'; cx.lineWidth = 2.5; cx.beginPath(); cx.moveTo(px - 14, py + 9); cx.lineTo(px - 14, py - 8); cx.lineTo(px - 6, py); cx.lineTo(px, py - 11); cx.lineTo(px + 6, py); cx.lineTo(px + 14, py - 8); cx.lineTo(px + 14, py + 9); cx.closePath(); cx.fill(); cx.stroke(); circ(px, py + 3, 3, '#ff3d5a'); }
+  else { cx.fillStyle = '#4a78ff'; cx.strokeStyle = '#14246e'; cx.lineWidth = 2.5; rrect(px - 8, py - 13, 16, 26, 4); cx.fill(); cx.stroke(); cx.fillStyle = '#bfe0ff'; cx.fillRect(px - 5, py - 9, 10, 15); circ(px, py + 10, 1.8, '#fff'); }
+  if (!got) { var a = (Math.sin(t * 5 + px) + 1) / 2; cx.fillStyle = 'rgba(255,255,255,' + (0.5 + a * 0.5) + ')'; cx.fillRect(px + 12, py - 14 - a * 3, 3, 3); cx.fillRect(px - 15, py + 6, 2, 2); }
+}
+function drawSpike(s, t) {
+  cx.fillStyle = '#9aa3b2'; var n = 10, i; for (i = 0; i < n; i++) { var a = i / n * TAU + 0.15; cx.beginPath(); cx.moveTo(s.x + Math.cos(a - 0.2) * (s.r - 3), s.y + Math.sin(a - 0.2) * (s.r - 3)); cx.lineTo(s.x + Math.cos(a) * (s.r + 6), s.y + Math.sin(a) * (s.r + 6)); cx.lineTo(s.x + Math.cos(a + 0.2) * (s.r - 3), s.y + Math.sin(a + 0.2) * (s.r - 3)); cx.closePath(); cx.fill(); }
+  circ(s.x, s.y, s.r - 3, '#6b7385', '#2c3140', 2.5); circ(s.x - 3, s.y - 4, 4, '#aeb7c8');
+}
+function drawDog(d, p, t, angry, dirx) {
+  var r = d.r, x = p.x, y = p.y + (d.sleep ? 0 : Math.sin(t * 14) * 1.2);
+  circ(x - r * 0.9, y - r * 0.3, r * 0.5, '#7a4a22', '#3d230d', 2); circ(x + r * 0.9, y - r * 0.3, r * 0.5, '#7a4a22', '#3d230d', 2);
+  circ(x, y, r, '#c98b4a', '#3d230d', 2.5); circ(x, y + r * 0.35, r * 0.5, '#f1d2a4');
+  if (d.sleep) { cx.strokeStyle = '#3d230d'; cx.lineWidth = 2; cx.beginPath(); cx.arc(x - 5, y - 3, 3, 0.1, Math.PI - 0.1); cx.stroke(); cx.beginPath(); cx.arc(x + 5, y - 3, 3, 0.1, Math.PI - 0.1); cx.stroke(); cx.fillStyle = '#3d230d'; cx.font = '800 13px sans-serif'; cx.textAlign = 'left'; cx.textBaseline = 'middle'; cx.fillText('Zzz', x + r * 0.7, y - r - 2 - Math.sin(t * 2) * 2); }
+  else { circ(x - 5, y - 3, 3.6, '#fff', '#3d230d', 1.5); circ(x + 5, y - 3, 3.6, '#fff', '#3d230d', 1.5); circ(x - 5 + (dirx || 0) * 1.3, y - 3, 1.8, '#111'); circ(x + 5 + (dirx || 0) * 1.3, y - 3, 1.8, '#111'); if (angry) { cx.strokeStyle = '#3d230d'; cx.lineWidth = 2; cx.beginPath(); cx.moveTo(x - 9, y - 9); cx.lineTo(x - 2, y - 6); cx.moveTo(x + 9, y - 9); cx.lineTo(x + 2, y - 6); cx.stroke(); } }
+  circ(x, y + 2, 2.8, '#2b1a0c'); if (!d.sleep) { cx.fillStyle = '#ff6a8a'; rrect(x - 2.5, y + 5, 5, 6 + (angry ? 3 : 0), 2.5); cx.fill(); }
+}
+function drawLaser(l, t) {
+  var on = C.laserOn(l, t), warn = !on && C.mod(l.on + l.off - C.mod(t + l.ph, l.on + l.off), l.on + l.off) < 0.45 && true;
+  var left = C.mod(t + l.ph, l.on + l.off), toOn = (l.on + l.off) - left, near = !on && toOn < 0.5;
+  if (on) { line([[l.x1, l.y1], [l.x2, l.y2]], 12, 'rgba(255,60,60,0.35)'); line([[l.x1, l.y1], [l.x2, l.y2]], 6, '#ff2d2d'); line([[l.x1, l.y1], [l.x2, l.y2]], 2, '#fff'); }
+  else { cx.setLineDash([5, 7]); line([[l.x1, l.y1], [l.x2, l.y2]], near && Math.floor(t * 14) % 2 ? 4 : 2, near ? '#ff2d2d' : 'rgba(180,40,60,0.55)', 'butt'); cx.setLineDash([]); }
+  [[l.x1, l.y1], [l.x2, l.y2]].forEach(function (p) { cx.fillStyle = '#2b2f4a'; rrect(p[0] - 8, p[1] - 8, 16, 16, 4); cx.fill(); cx.strokeStyle = '#111'; cx.lineWidth = 2; cx.stroke(); circ(p[0], p[1], 3.5, on ? '#ff2d2d' : '#7a2030'); });
+}
+function drawCam(c, t, hot) {
+  var a = C.camAng(c, t), x = c.x, y = c.y;
+  cx.beginPath(); cx.moveTo(x, y); cx.arc(x, y, c.R, a - c.hw, a + c.hw); cx.closePath(); cx.fillStyle = hot ? 'rgba(255,60,60,0.38)' : 'rgba(255,235,80,0.30)'; cx.fill(); cx.lineWidth = 2; cx.strokeStyle = hot ? 'rgba(255,60,60,0.9)' : 'rgba(255,200,0,0.75)'; cx.stroke();
+  cx.save(); cx.translate(x, y); cx.rotate(a); cx.fillStyle = '#4b5068'; rrect(-12, -9, 24, 18, 5); cx.fill(); cx.strokeStyle = '#14172a'; cx.lineWidth = 2.5; cx.stroke(); circ(9, 0, 5.5, '#d6e6ff', '#14172a', 2); circ(10, 0, 2.4, hot ? '#ff2d2d' : '#2d6bff'); cx.restore();
+  circ(x, y, 4, '#14172a');
+}
+function drawSwitch(sw, used, t) {
+  if (sw.k === 'key') { if (used && G.state === 'run') return; var bob = Math.sin(t * 3) * 2; circ(sw.x, sw.y + bob, 19, 'rgba(255,255,255,0.55)'); cx.strokeStyle = '#8a5a00'; cx.lineWidth = 2.5; circ(sw.x - 6, sw.y + bob, 6, '#ffd23f', '#8a5a00', 2.5); cx.fillStyle = '#ffd23f'; cx.fillRect(sw.x - 1, sw.y + bob - 2.5, 16, 5); cx.strokeRect(sw.x - 1, sw.y + bob - 2.5, 16, 5); cx.fillRect(sw.x + 9, sw.y + bob, 3.5, 7); cx.fillRect(sw.x + 3, sw.y + bob, 3.5, 6); }
+  else { circ(sw.x, sw.y, 19, used ? '#2a7a45' : '#38c46a', '#14502b', 3); circ(sw.x, sw.y + (used ? 1 : -1), 12, used ? '#8ff0a4' : '#c8ffd8', '#14502b', 2); cx.fillStyle = '#14502b'; cx.font = '800 11px sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(used ? 'ON' : '踩', sw.x, sw.y + (used ? 1 : -1)); }
+}
+function armPts() {
+  var s = G.sim, xs = [], ys = [], i;
+  if (G.state === 'draw' || (G.state === 'aim' && G.path.length)) { for (i = 0; i < G.path.length; i++) { xs.push(G.path[i][0]); ys.push(G.path[i][1]); } return { xs: xs, ys: ys }; }
+  if (s) { for (i = 0; i <= s.k && i < s.xs.length; i++) { xs.push(s.xs[i]); ys.push(s.ys[i]); } xs.push(s.tx); ys.push(s.ty); return { xs: xs, ys: ys }; }
+  return null;
+}
+function drawHand(x, y, ang, fist, col, t) {
+  cx.save(); cx.translate(x, y); cx.rotate(ang);
+  if (fist) { circ(0, 0, 12, col, '#5a3418', 2.5); circ(5, -4, 3.5, col, '#5a3418', 1.5); circ(5, 4, 3.5, col, '#5a3418', 1.5); }
+  else { for (var i = -1.5; i <= 1.5; i += 1) { var fx = 11 + (Math.abs(i) < 1 ? 3 : 0), fy = i * 5.5; cx.fillStyle = col; rrect(2, fy - 2.6, fx, 5.2, 2.6); cx.fill(); cx.strokeStyle = '#5a3418'; cx.lineWidth = 1.5; cx.stroke(); } circ(0, 0, 10, col, '#5a3418', 2.5); circ(-2, 11, 4, col, '#5a3418', 1.5); }
+  cx.restore();
+}
+function drawArm(t, burn) {
+  var a = armPts(); if (!a || a.xs.length < 1) return; var pts = [], i; for (i = 0; i < a.xs.length; i++) pts.push([a.xs[i], a.ys[i]]);
+  var skin = burn === 'laser' ? '#4a4a55' : burn === 'spike' ? '#ffb3b3' : '#ffcf9e';
+  if (pts.length > 1) { line(pts, 17, '#5a3418'); line(pts, 11, skin); var cut = 0, k = 1, d = 0; while (k < pts.length && d < 34) { d += C.dist(pts[k - 1][0], pts[k - 1][1], pts[k][0], pts[k][1]); k++; } var sl = pts.slice(0, Math.max(2, k)); line(sl, 16, '#2b2b4a'); cx.setLineDash([5, 5]); line(sl, 16, '#fff', 'butt'); cx.setLineDash([]); }
+  var n = pts.length, tip = pts[n - 1], prev = pts[Math.max(0, n - 4)], ang = Math.atan2(tip[1] - prev[1], tip[0] - prev[0]); if (n < 3) ang = -Math.PI / 2;
+  var has = G.sim && G.sim.nGot > 0; drawHand(tip[0], tip[1], ang, G.sim && (G.sim.dir < 0), skin, t);
+  if (G.sim) G.lv.items.forEach(function (it, i) { if (G.sim.got[i]) { var off = (i - (G.sim.nGot - 1) / 2) * 6; drawItem(it, t, true, tip[0] + Math.cos(ang) * 6 + off, tip[1] + Math.sin(ang) * 6 - 10); } });
+}
+function drawBase(t) {
+  var b = G.lv.base; cx.fillStyle = '#14102a'; cx.fillRect(0, b.y + 16, W, H - b.y); var pr = 1 + G.pulse * 0.3;
+  rrect(b.x - 26, b.y + 6, 52, 40, 10); cx.fillStyle = '#2b2b4a'; cx.fill(); cx.strokeStyle = '#8a8ad6'; cx.lineWidth = 3; cx.stroke(); circ(b.x, b.y + 4, 15 * pr, '#14102a', '#ffd86a', 3);
+  if (G.state === 'aim' && !G.path.length) { var pu = (Math.sin(G.time * 5) + 1) / 2; circ(b.x, b.y, 24 + pu * 8, null, 'rgba(255,216,106,' + (0.9 - pu * 0.5) + ')', 3); if (G.level <= 3) { pill('按住这里，画到宝贝', b.x, b.y + 38, 14, '#ffd86a'); } }
+}
+function drawHint(t) {
+  if (G.hintT <= 0 || !G.lv.sol) return; var p = G.lv.sol.path, a = Math.min(1, G.hintT); cx.setLineDash([2, 9]); cx.globalAlpha = 0.5 + 0.5 * Math.abs(Math.sin(t * 5)) * a; var pts = p.map(function (q) { return [q[0], q[1]]; }); line(pts, 5, '#ff2f92', 'round'); cx.setLineDash([]); cx.globalAlpha = 1;
+  pill('释放时机：看机关，等它让路再松手', W / 2, 62, 13, '#ffd86a');
+}
+function drawFx(t) {
+  var f = G.fx; if (!f) return; var u = G.fxT;
+  if (f.k === 'dog') { var d = G.lv.dogs[f.i]; if (d) drawDog(d, C.dogPos(d, G.sim.t), G.sim.t, true, 0); }
+  if (f.k === 'laser') { cx.strokeStyle = '#ffe14d'; cx.lineWidth = 3; for (var j = 0; j < 4; j++) { cx.beginPath(); var ang = j * 1.6 + u * 18; cx.moveTo(f.x, f.y); cx.lineTo(f.x + Math.cos(ang) * 14, f.y + Math.sin(ang) * 14); cx.lineTo(f.x + Math.cos(ang + 0.4) * 24, f.y + Math.sin(ang + 0.4) * 24); cx.stroke(); } }
+  if (f.k === 'door' || f.k === 'spike' || f.k === 'dog') { for (var q = 0; q < 3; q++) { var aa = u * 7 + q * 2.1; circ(f.x + Math.cos(aa) * 20, f.y - 18 + Math.sin(aa) * 6, 3.5, '#ffd86a', '#8a5a00', 1.5); } }
+  if (f.k === 'cam') { rrect(f.x - 24, f.y - 24, 48, 48, 6); cx.strokeStyle = '#fff'; cx.lineWidth = 4; cx.stroke(); pill('通缉', f.x, f.y - 34, 14, '#ff8080'); }
+}
+function render() {
+  cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height); cx.fillStyle = '#241b3d'; cx.fillRect(0, 0, cv.width, cv.height);
+  var sh = G.shake > 0 ? Math.sin(G.time * 70) * 4 * Math.min(1, G.shake * 3) : 0, L = G.lv, th = THEMES[L.theme % THEMES.length]; cx.setTransform(dpr * S, 0, 0, dpr * S, dpr * (ox + sh), dpr * oy);
+  var t = (G.sim && (G.state === 'run' || G.state === 'fail')) ? G.sim.t : G.clock, i;
+  drawBg(th, t); drawWalls(th); drawDoors(t);
+  var seen = G.sim ? G.sim.opened : [];
+  L.switches.forEach(function (sw) { drawSwitch(sw, !!seen[sw.door], t); });
+  L.spikes.forEach(function (s) { drawSpike(s, t); });
+  L.lasers.forEach(function (l) { drawLaser(l, t); });
+  L.cams.forEach(function (c, ci) { drawCam(c, t, G.fx && G.fx.k === 'cam' && G.fx.i === ci); });
+  L.dogs.forEach(function (d, di) { if (G.fx && G.fx.k === 'dog' && G.fx.i === di) return; var p = C.dogPos(d, t), p2 = C.dogPos(d, t + 0.05); drawDog(d, p, t, false, p2.x > p.x ? 1 : p2.x < p.x ? -1 : 0); });
+  L.items.forEach(function (it, ii) { if (!(G.sim && G.sim.got[ii])) drawItem(it, G.time, false); });
+  drawBase(t); drawHint(G.time);
+  drawArm(G.time, G.fx && G.state === 'fail' ? G.fx.k : null);
+  if (G.state === 'draw' && G.pointer) { var tp = G.path[G.path.length - 1]; circ(tp[0], tp[1], 13, null, G.blocked ? '#ff4d4d' : '#fff', 3); if (G.blocked) pill(G.blocked === 'ink' ? '墨水用完了' : '被墙挡住了', tp[0], tp[1] - 26, 13, '#ff8080'); }
+  drawFx(t);
+  for (i = 0; i < G.parts.length; i++) { var p = G.parts[i], a = 1 - p.t / p.life; cx.globalAlpha = Math.max(0, a); cx.fillStyle = p.c; cx.fillRect(p.x - p.r, p.y - p.r, p.r * 2, p.r * 2); } cx.globalAlpha = 1;
+  for (i = 0; i < G.texts.length; i++) { var tx = G.texts[i]; cx.globalAlpha = Math.max(0, 1 - tx.t / tx.life); cx.font = '900 ' + tx.size + 'px sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.lineWidth = 5; cx.strokeStyle = '#1a1230'; cx.lineJoin = 'round'; cx.strokeText(tx.s, tx.x, tx.y); cx.fillStyle = tx.c; cx.fillText(tx.s, tx.x, tx.y); } cx.globalAlpha = 1;
+  if (G.flash > 0) { cx.fillStyle = 'rgba(255,255,255,' + Math.min(0.9, G.flash) + ')'; cx.fillRect(-W, -H, W * 3, H * 3); }
+}
+function frame(now) { var dt = Math.min(0.05, (now - lastT) / 1000) * TS; if (now - lastT > 0) fps = fps * 0.9 + (1000 / (now - lastT)) * 0.1; lastT = now; update(dt); render(); requestAnimationFrame(frame); }
+/* ---------- 测试钩子 ---------- */
+window.__th = {
+  state: function () { var s = G.sim; return { state: G.state, level: G.level, clock: G.clock, phase: C.mod(G.clock, C.CYC), drawLen: G.drawLen, ink: G.lv.ink, par: G.lv.par, simState: s ? s.state : null, simT: s ? s.t : 0, tip: s ? [s.tx, s.ty] : null, nGot: s ? s.nGot : 0, items: G.lv.items.length, res: G.res, unlocked: G.save.unlocked, stars: G.save.stars, hint: G.hintT, fps: Math.round(fps), S: S, pathN: G.path.length }; },
+  geometry: function () { var rc = cv.getBoundingClientRect(); return { left: rc.left, top: rc.top, cw: cw, ch: ch, S: S, ox: ox, oy: oy }; },
+  w2c: w2c, c2w: c2w, sol: function () { return G.lv.sol; }, level: function () { return G.lv; }, start: startLevel, levels: showLevels, menu: showStart, fastForward: function (sec) { var n = Math.round(sec * 60); for (var i = 0; i < n; i++) update(1 / 60); },
+  setSave: function (o) { G.save = o; store(); hudCache = ''; updateHud(); }, sfx: function () { return JSON.parse(JSON.stringify(window.THSound.counts)); }, core: C, levelsData: LV, renderNow: render, hint: function () { G.hintT = 4.5; }, setTS: function (v) { TS = v; }
+};
+resize(); bind(); syncMute(); showStart(); G.lv = LV[0]; hudCache = ''; updateHud(); requestAnimationFrame(frame); setTimeout(resize, 60);
+if (window.ResizeObserver) { try { var ro = new ResizeObserver(resize); ro.observe(cv.parentElement); ro.observe($('topbar')); } catch (e) {} }
+})();
+</script>
+</body>
+</html>
