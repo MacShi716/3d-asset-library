@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>叠叠乐 · 广告风小游戏</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c" aria-label="叠叠乐游戏画面"></canvas>
+
+  <header id="topbar">
+    <button id="btnRestart" class="iconbtn" type="button" aria-label="重来"><b>↻</b><span>重来</span></button>
+    <h1 id="title">叠叠乐</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false"><b>🔊</b><span>声音</span></button>
+  </header>
+
+  <div id="hud">
+    <div class="chip" id="scoreChip"><small>层数</small><b id="scoreN">0</b></div>
+    <div class="chip" id="bestChip"><small>最高</small><b id="bestN">0</b></div>
+  </div>
+
+  <div id="pop" class="pop" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="hint" class="hint">👆 点一下，放下方块</div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">手滑啦！</h2>
+      <p id="ovScore" class="big"></p>
+      <p id="ovRecord" class="record"></p>
+      <p id="ovText" class="sub"></p>
+      <div class="ovBtns"><button id="ovRetry" class="primary" type="button">再来一局 ▶</button></div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
