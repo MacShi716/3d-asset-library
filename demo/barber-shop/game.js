@@ -17,7 +17,7 @@ const SITE_DEFS = [['barber-chair', -6, -9.2, 0, 1.0], ['barber-chair', 6, -9.2,
 const sites = [];
 let heldType = -1, wrongT = 0;
 const LIMIT = 100;             // 营业倒计时（秒）
-const DESK_SPOTS = [[-9, -3, 0.2], [-5, 1, -0.3], [-9, 6, 0.4], [-3, 7, 0.1], [3, 7, -0.2], [9, 6, 0.3], [5, 1, 0.5], [9, -3, -0.4], [0, 3, 0], [-6, -6, 0], [6, -6, 0], [0, 8.5, 0]]
+const DESK_SPOTS = [[-9, -3, 0.2], [-5, 1, -0.3], [-9, 6, 0.4], [-3, 7, 0.1], [3, 7, -0.2], [9, 6, 0.3], [5, 1, 0.5], [9, -3, -0.4], [0, 3, 0], [-6, -6, 0], [6, -6, 0], [0, 5.5, 0]]
 const BALL_DEFS = [[-12, 0, 1.8, 1.4], [12, 1, -1.6, 1.5], [10, 14, -1.6, -1.0]]
 
 // ---------- 渲染器 / 场景 ----------
@@ -89,7 +89,7 @@ let state = 'loading';
 let delivered = 0, carried = 0, score = 0, elapsed = 0, hits = 0, picked = 0, combo = 0, comboT = 0, trips = 0;
 let best = null;
 try { best = JSON.parse(localStorage.getItem('barber-shop-pack-best') || 'null'); } catch (e) { best = null; }
-const P = { x: 0, z: 17, vx: 0, vz: 0, yaw: Math.PI, dashT: 0, dashCd: 0, callCd: 0, hitT: 0 };
+const P = { x: 0, z: 9, vx: 0, vz: 0, yaw: Math.PI, dashT: 0, dashCd: 0, callCd: 0, hitT: 0 };
 let player = null, stack = [], magnetRing = null, fireLight = null;
 const desks = [], papers = [], balls = [], obstacles = [], particles = [];
 const PODIUM = { x: 0, z: -9.5 };
@@ -316,7 +316,7 @@ function blocked(x, z, r) {
 // ---------- 流程 ----------
 function resetRound() {
   delivered = 0; carried = 0; score = 0; elapsed = 0; hits = 0; picked = 0; combo = 0; comboT = 0; trips = 0;
-  Object.assign(P, { x: 0, z: 11.5, vx: 0, vz: 0, yaw: Math.PI, dashT: 0, dashCd: 0, callCd: 0, hitT: 0 });
+  Object.assign(P, { x: 0, z: 9, vx: 0, vz: 0, yaw: Math.PI, dashT: 0, dashCd: 0, callCd: 0, hitT: 0 });
   for (const p of papers) { p.alive = true; p.obj.visible = true; }
   for (const q of sites) { q.fed = 0; q.done = false; q.ring.visible = true; q.ring.material.color.set(FOOD_COLORS[q.i]); }
   heldType = -1;
