@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#141a2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>挖沙引水 · 挖一条路救口渴的小家伙</title>
+<style>
+:root{--ink:#141a2e;--panel:#232c4a;--panel2:#2f3a60;--text:#ffffff;--sub:#c9d2ee;--gold:#ffd23f;--green:#3ddc84;--fill:#ffd23f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:#0c1020;color:var(--text);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-user-select:none;user-select:none;overscroll-behavior:none}
+#app{position:relative;margin:0 auto;width:min(100vw,520px);height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--ink);overflow:hidden;padding-top:env(safe-area-inset-top)}
+#hud{flex:none;background:var(--ink);padding:8px 12px;display:flex;flex-direction:column;gap:6px}
+.row1{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.title{font-size:20px;font-weight:900;letter-spacing:1px;color:var(--gold);background:var(--ink)}
+.pcount{font-size:14px;font-weight:800;color:var(--text);background:var(--panel);border-radius:12px;padding:4px 10px}
+.row2{display:flex;gap:8px}
+.chip{flex:1;background:var(--panel);border-radius:12px;padding:6px 8px;display:flex;flex-direction:column;align-items:center;min-width:0}
+.chip small{font-size:12px;color:var(--sub);line-height:1.2}
+.chip b{font-size:20px;line-height:1.2;font-weight:900;white-space:nowrap}
+#stars .on{color:var(--gold)}#stars .off{color:#8e9ac4}
+#track{height:14px;background:#0c1020;border:2px solid #8e9ac4;border-radius:9px;overflow:hidden}
+#fill{height:100%;width:0;background:var(--fill);border-radius:7px;transition:width .18s ease-out}
+#stage{position:relative;flex:1 1 auto;min-height:0;background:#0c1020}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#toast{position:absolute;left:50%;top:10px;transform:translate(-50%,-8px);background:#0c1020;color:#fff;border:2px solid var(--gold);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:700;max-width:92%;text-align:center;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#bar{flex:none;background:var(--ink);display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+.btn{flex:1;min-height:56px;border:0;border-radius:14px;background:var(--panel2);color:#fff;font:inherit;font-size:13px;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;touch-action:manipulation;transition:transform .08s,background .12s}
+.btn:active,.btn.pressed{transform:scale(.92);background:#47568a}
+.btn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn.hint{background:var(--gold);color:var(--ink)}
+.btn.hint:active{background:#ffe27a}
+.btn[disabled]{background:#232c4a;color:#9aa6cc}
+.overlay{position:absolute;inset:0;background:rgba(8,11,22,.78);display:flex;align-items:center;justify-content:center;padding:16px;z-index:10}
+.overlay[hidden]{display:none}
+.card{width:100%;max-width:360px;background:#1b2340;border:3px solid var(--gold);border-radius:22px;padding:18px 16px;text-align:center;animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.card h2{margin:0 0 6px;font-size:30px;color:var(--gold);background:#1b2340}
+.card p{margin:4px 0;color:var(--text);font-size:16px}
+.card .sub{color:var(--sub);font-size:14px}
+.bigstars{font-size:46px;letter-spacing:6px;margin:6px 0}
+.bigstars span{display:inline-block;color:#8e9ac4;transform:scale(.3);opacity:0}
+.bigstars span.on{color:var(--gold);animation:starin .5s forwards cubic-bezier(.2,1.6,.4,1)}
+@keyframes starin{to{transform:scale(1);opacity:1}}
+.bigstars span.off{transform:scale(1);opacity:1}
+.btns{display:flex;gap:8px;margin-top:12px}
+.btns .btn{min-height:50px;flex-direction:row;font-size:16px}
+.btn.go{background:var(--green);color:var(--ink);flex:2}
+.btn.go:active{background:#7ff0b0}
+#intro{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:#0c1020;color:#fff;border:2px solid var(--gold);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:700;max-width:92%;text-align:center;pointer-events:none;transition:opacity .3s}
+#intro.off{opacity:0}
+#lvgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px;max-height:50vh;overflow:auto}
+.lv{border:0;border-radius:12px;min-height:56px;background:var(--panel2);color:#fff;font:inherit;font-weight:900;font-size:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;touch-action:manipulation}
+.lv small{font-size:11px;color:var(--gold);letter-spacing:1px;min-height:13px}
+.lv.cur{outline:3px solid #fff}
+.lv[disabled]{background:#232c4a;color:#9aa6cc;cursor:default}
+.lv[disabled] small{color:#9aa6cc}
+.lv:active:not([disabled]){transform:scale(.93)}
+@media (max-height:700px){.title{font-size:17px}.chip b{font-size:17px}.btn{min-height:48px}.bigstars{font-size:36px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="row1"><div class="title">挖沙引水</div><div class="pcount" id="pcount">水位 0%</div></div>
+    <div class="row2">
+      <div class="chip"><small>关卡</small><b id="lvl">1</b></div>
+      <div class="chip"><small>墨水</small><b id="ink">100%</b></div>
+      <div class="chip"><small>星级</small><b id="stars"></b></div>
+    </div>
+    <div id="track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="装水进度"><div id="fill"></div></div>
+  </header>
+  <main id="stage"><canvas id="cv" aria-label="沙地剖面，拖动手指挖沙"></canvas><div id="toast" role="status" aria-live="polite"></div><div id="intro">拖动手指挖沙，引水流向目标</div></main>
+  <footer id="bar">
+    <button class="btn" id="bUndo" aria-label="撤销"><svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>撤销</button>
+    <button class="btn hint" id="bHint" aria-label="提示"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>提示</button>
+    <button class="btn" id="bRestart" aria-label="重来"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>重来</button>
+    <button class="btn" id="bLevels" aria-label="选关"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>选关</button>
+    <button class="btn" id="bSound" aria-label="声音"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path id="wave" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span id="lblSound">声音</span></button>
+  </footer>
+  <section id="win" class="overlay" hidden><div class="card">
+    <h2 id="winTitle">得救啦！</h2>
+    <div class="bigstars" id="winStars"></div>
+    <p id="winMoves"></p><p class="sub" id="winSub"></p>
+    <div class="btns"><button class="btn" id="wRetry">再玩一次</button><button class="btn" id="wLevels">选关</button><button class="btn go" id="wNext">下一关</button></div>
+  </div></section>
+  <section id="lose" class="overlay" hidden><div class="card">
+    <h2 id="loseTitle">水没引到</h2>
+    <p id="loseMsg"></p><p class="sub">点「撤销」改最后一笔，或「重来」重新挖</p>
+    <div class="btns"><button class="btn" id="lUndo">撤销</button><button class="btn go" id="lRetry">重来</button></div>
+  </div></section>
+  <section id="levels" class="overlay" hidden><div class="card">
+    <h2>选择关卡</h2><p class="sub" id="lvInfo"></p>
+    <div id="lvgrid"></div>
+    <div class="btns"><button class="btn go" id="lvClose">继续游戏</button></div>
+  </div></section>
+</div>
+<script src="dig-core.js"></script>
+<script src="levels-data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
