@@ -162,8 +162,9 @@ function buildCampus() {
     const glow = new THREE.Mesh(new THREE.RingGeometry(0.55, 0.75, 28), new THREE.MeshBasicMaterial({ color: FOOD_COLORS[type], transparent: true, opacity: 0.85, side: THREE.DoubleSide }));
     glow.rotation.x = -Math.PI / 2; glow.position.y = -0.72;
     g.add(glow);
-    const beam = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.45, 2.2, 10, 1, true), new THREE.MeshBasicMaterial({ color: 0xfff6c8, transparent: true, opacity: 0.25, side: THREE.DoubleSide, depthWrite: false }));
-    beam.position.y = 0.3; g.add(beam);
+    // 头顶半透明光环（替换原来的光柱，光柱双面叠加后看起来像实心柱子）
+    const beam = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.045, 6, 28), new THREE.MeshBasicMaterial({ color: FOOD_COLORS[type], transparent: true, opacity: 0.55, depthWrite: false }));
+    beam.rotation.x = Math.PI / 2; beam.position.y = 0.75; g.add(beam);
     g.position.set(x, 0.78, z); g.rotation.y = ry; scene.add(g);
     papers.push({ i, x, z, obj: g, glow, alive: true, type });
   });

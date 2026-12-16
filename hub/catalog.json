@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-16T03:59:20.222Z",
+  "generatedAt": "2026-12-16T04:18:24.416Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 78,
-  "modelCount": 1042,
+  "packCount": 79,
+  "modelCount": 1057,
   "formatTotals": {
-    "glb": 1042,
+    "glb": 1057,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 760,
-    "obj": 760
+    "fbx": 775,
+    "obj": 775
   },
   "packs": [
     {
@@ -26751,6 +26751,595 @@
             "fbx": 53100,
             "obj": 7195,
             "mtl": 945
+          }
+        }
+      ]
+    },
+    {
+      "id": "music-room-pack",
+      "name": "音乐教室低多边形模型包",
+      "nameEn": "Music Room Low-poly Pack",
+      "version": "1.0",
+      "generated": "2026-12-16 12:34 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 15,
+      "watertightCount": 0,
+      "triangleTotal": 5424,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "music-room-pack/upright-piano",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "upright-piano",
+          "name": "立式钢琴",
+          "nameEn": "Upright Piano",
+          "description": "立式钢琴（Upright Piano）：黑色亮面立式钢琴，琴盖掀开露出黑白琴键，上方谱架放着一页乐谱，下面两个铜踏板。1 根骨骼；动画 Idle 静止",
+          "category": "键盘",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1550,
+            "y": 770,
+            "z": 1340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/upright-piano/upright-piano.png",
+          "formats": {
+            "glb": "../music-room-pack/models/upright-piano/upright-piano.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/upright-piano/upright-piano.fbx",
+            "obj": "../music-room-pack/models/upright-piano/upright-piano.obj",
+            "mtl": "../music-room-pack/models/upright-piano/upright-piano.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 26136,
+            "fbx": 35612,
+            "obj": 7579,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "music-room-pack/drum-kit",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "drum-kit",
+          "name": "架子鼓",
+          "nameEn": "Drum Kit",
+          "description": "架子鼓（Drum Kit）：红色底鼓配军鼓和两个嗵鼓，左边踩镲、右后方吊镲，前面一个圆鼓凳。1 根骨骼；动画 Idle 静止",
+          "category": "打击乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1272.4,
+            "y": 1170,
+            "z": 1262.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 656,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/drum-kit/drum-kit.png",
+          "formats": {
+            "glb": "../music-room-pack/models/drum-kit/drum-kit.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/drum-kit/drum-kit.fbx",
+            "obj": "../music-room-pack/models/drum-kit/drum-kit.obj",
+            "mtl": "../music-room-pack/models/drum-kit/drum-kit.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 58676,
+            "fbx": 42492,
+            "obj": 21915,
+            "mtl": 948
+          }
+        },
+        {
+          "id": "music-room-pack/guitar-stand",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "guitar-stand",
+          "name": "吉他架",
+          "nameEn": "Guitar Stand",
+          "description": "吉他架（Guitar Stand）：A 字形黑色吉他架，上面靠着一把原木色木吉他。1 根骨骼；动画 Idle 静止",
+          "category": "弦乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 417,
+            "y": 522.7,
+            "z": 1455.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/guitar-stand/guitar-stand.png",
+          "formats": {
+            "glb": "../music-room-pack/models/guitar-stand/guitar-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/guitar-stand/guitar-stand.fbx",
+            "obj": "../music-room-pack/models/guitar-stand/guitar-stand.obj",
+            "mtl": "../music-room-pack/models/guitar-stand/guitar-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 41312,
+            "fbx": 39340,
+            "obj": 17659,
+            "mtl": 589
+          }
+        },
+        {
+          "id": "music-room-pack/violin-case",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "violin-case",
+          "name": "小提琴",
+          "nameEn": "Violin in Case",
+          "description": "小提琴（Violin in Case）：打开的黑色琴盒，深蓝绒里躺着一把几乎填满琴盒的枫木色小提琴和一根琴弓。1 根骨骼；动画 Idle 静止",
+          "category": "弦乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 496.9,
+            "y": 825,
+            "z": 436.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/violin-case/violin-case.png",
+          "formats": {
+            "glb": "../music-room-pack/models/violin-case/violin-case.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/violin-case/violin-case.fbx",
+            "obj": "../music-room-pack/models/violin-case/violin-case.obj",
+            "mtl": "../music-room-pack/models/violin-case/violin-case.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 39688,
+            "fbx": 39676,
+            "obj": 15366,
+            "mtl": 947
+          }
+        },
+        {
+          "id": "music-room-pack/xylophone",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "xylophone",
+          "name": "木琴",
+          "nameEn": "Xylophone",
+          "description": "木琴（Xylophone）：带小轮子的木架，上面一排由长到短的彩虹色琴键，旁边放两根红头琴槌。1 根骨骼；动画 Idle 静止",
+          "category": "打击乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1100,
+            "y": 615.8,
+            "z": 681,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/xylophone/xylophone.png",
+          "formats": {
+            "glb": "../music-room-pack/models/xylophone/xylophone.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/xylophone/xylophone.fbx",
+            "obj": "../music-room-pack/models/xylophone/xylophone.obj",
+            "mtl": "../music-room-pack/models/xylophone/xylophone.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 44960,
+            "fbx": 45340,
+            "obj": 12801,
+            "mtl": 2016
+          }
+        },
+        {
+          "id": "music-room-pack/music-stand",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "music-stand",
+          "name": "谱架",
+          "nameEn": "Music Stand",
+          "description": "谱架（Music Stand）：三脚折叠谱架，立杆顶上倾斜的镂空托板放着一页乐谱。1 根骨骼；动画 Idle 静止",
+          "category": "教具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 564.8,
+            "y": 501.1,
+            "z": 1371,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/music-stand/music-stand.png",
+          "formats": {
+            "glb": "../music-room-pack/models/music-stand/music-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/music-stand/music-stand.fbx",
+            "obj": "../music-room-pack/models/music-stand/music-stand.obj",
+            "mtl": "../music-room-pack/models/music-stand/music-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 16364,
+            "fbx": 34460,
+            "obj": 5144,
+            "mtl": 589
+          }
+        },
+        {
+          "id": "music-room-pack/metronome",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "metronome",
+          "name": "节拍器",
+          "nameEn": "Metronome",
+          "description": "节拍器（Metronome）：木质金字塔形节拍器，前面开口露出刻度板，金属摆杆带铜滑块。2 根骨骼；动画 Swing 摆杆左右摆动（循环）",
+          "category": "教具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 220,
+            "y": 170,
+            "z": 320,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 60,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/metronome/metronome.png",
+          "formats": {
+            "glb": "../music-room-pack/models/metronome/metronome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/metronome/metronome.fbx",
+            "obj": "../music-room-pack/models/metronome/metronome.obj",
+            "mtl": "../music-room-pack/models/metronome/metronome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 14368,
+            "fbx": 43164,
+            "obj": 2470,
+            "mtl": 944
+          }
+        },
+        {
+          "id": "music-room-pack/staff-board",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "staff-board",
+          "name": "五线谱黑板",
+          "nameEn": "Music Staff Board",
+          "description": "五线谱黑板（Music Staff Board）：挂墙的宽幅绿板，木边框和粉笔槽，板上画着两行白色五线谱、谱号和音符。1 根骨骼；动画 Idle 静止",
+          "category": "教具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 2400,
+            "y": 145,
+            "z": 1215,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/staff-board/staff-board.png",
+          "formats": {
+            "glb": "../music-room-pack/models/staff-board/staff-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/staff-board/staff-board.fbx",
+            "obj": "../music-room-pack/models/staff-board/staff-board.obj",
+            "mtl": "../music-room-pack/models/staff-board/staff-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 79416,
+            "fbx": 42236,
+            "obj": 26824,
+            "mtl": 765
+          }
+        },
+        {
+          "id": "music-room-pack/music-teacher",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "music-teacher",
+          "name": "音乐老师",
+          "nameEn": "Music Teacher",
+          "description": "音乐老师（Music Teacher）：紫色开衫配白衬衫，戴黑框眼镜，右手拿着指挥棒。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 660,
+            "y": 557.2,
+            "z": 1781.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 502,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/music-teacher/music-teacher.png",
+          "formats": {
+            "glb": "../music-room-pack/models/music-teacher/music-teacher.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/music-teacher/music-teacher.fbx",
+            "obj": "../music-room-pack/models/music-teacher/music-teacher.obj",
+            "mtl": "../music-room-pack/models/music-teacher/music-teacher.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 78368,
+            "fbx": 142076,
+            "obj": 23123,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "music-room-pack/music-student",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "music-student",
+          "name": "学生",
+          "nameEn": "Music Student",
+          "description": "学生（Music Student）：橙色毛衣配灰裤子，头戴青色耳机，左手拿着一支竖笛。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+          "category": "角色",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 660,
+            "y": 502.3,
+            "z": 1835,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 538,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/music-student/music-student.png",
+          "formats": {
+            "glb": "../music-room-pack/models/music-student/music-student.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/music-student/music-student.fbx",
+            "obj": "../music-room-pack/models/music-student/music-student.obj",
+            "mtl": "../music-room-pack/models/music-student/music-student.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 81212,
+            "fbx": 142524,
+            "obj": 24779,
+            "mtl": 1657
+          }
+        },
+        {
+          "id": "music-room-pack/guitar-amp",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "guitar-amp",
+          "name": "吉他音箱",
+          "nameEn": "Guitar Amp",
+          "description": "吉他音箱（Guitar Amp）：黑色皮面箱体，浅色格栅布中间露出喇叭，顶部金色控制面板带一排旋钮，上面有提手。1 根骨骼；动画 Idle 静止",
+          "category": "电声",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 600,
+            "y": 325,
+            "z": 635,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/guitar-amp/guitar-amp.png",
+          "formats": {
+            "glb": "../music-room-pack/models/guitar-amp/guitar-amp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/guitar-amp/guitar-amp.fbx",
+            "obj": "../music-room-pack/models/guitar-amp/guitar-amp.obj",
+            "mtl": "../music-room-pack/models/guitar-amp/guitar-amp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 28832,
+            "fbx": 37308,
+            "obj": 8753,
+            "mtl": 947
+          }
+        },
+        {
+          "id": "music-room-pack/sheet-cabinet",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "sheet-cabinet",
+          "name": "乐谱柜",
+          "nameEn": "Sheet Music Cabinet",
+          "description": "乐谱柜（Sheet Music Cabinet）：浅木色扁抽屉柜，六层薄抽屉带铜拉手和标签卡，柜顶放着一摞乐谱。1 根骨骼；动画 Idle 静止",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1000,
+            "y": 616,
+            "z": 1061,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/sheet-cabinet/sheet-cabinet.png",
+          "formats": {
+            "glb": "../music-room-pack/models/sheet-cabinet/sheet-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/sheet-cabinet/sheet-cabinet.fbx",
+            "obj": "../music-room-pack/models/sheet-cabinet/sheet-cabinet.obj",
+            "mtl": "../music-room-pack/models/sheet-cabinet/sheet-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 32228,
+            "fbx": 37340,
+            "obj": 9915,
+            "mtl": 945
+          }
+        },
+        {
+          "id": "music-room-pack/piano-bench",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "piano-bench",
+          "name": "琴凳",
+          "nameEn": "Piano Bench",
+          "description": "琴凳（Piano Bench）：可调高的双人琴凳，黑色拉扣皮面坐垫，两侧铜旋钮，四条黑色亮面腿。1 根骨骼；动画 Idle 静止",
+          "category": "键盘",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 940,
+            "y": 360,
+            "z": 535,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 204,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/piano-bench/piano-bench.png",
+          "formats": {
+            "glb": "../music-room-pack/models/piano-bench/piano-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/piano-bench/piano-bench.fbx",
+            "obj": "../music-room-pack/models/piano-bench/piano-bench.obj",
+            "mtl": "../music-room-pack/models/piano-bench/piano-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 25316,
+            "fbx": 36028,
+            "obj": 7485,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "music-room-pack/percussion-shelf",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "percussion-shelf",
+          "name": "小打击乐器架",
+          "nameEn": "Percussion Shelf",
+          "description": "小打击乐器架（Percussion Shelf）：两层木架，上层前面挂一个粗钢条三角铁、放铃鼓，下层放一对红黄沙锤和一个小手鼓。1 根骨骼；动画 Idle 静止",
+          "category": "打击乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 1040,
+            "y": 350,
+            "z": 1000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 596,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/percussion-shelf/percussion-shelf.png",
+          "formats": {
+            "glb": "../music-room-pack/models/percussion-shelf/percussion-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/percussion-shelf/percussion-shelf.fbx",
+            "obj": "../music-room-pack/models/percussion-shelf/percussion-shelf.obj",
+            "mtl": "../music-room-pack/models/percussion-shelf/percussion-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 64724,
+            "fbx": 47452,
+            "obj": 21655,
+            "mtl": 1841
+          }
+        },
+        {
+          "id": "music-room-pack/floor-harp",
+          "packId": "music-room-pack",
+          "packName": "音乐教室低多边形模型包",
+          "slug": "floor-harp",
+          "name": "竖琴",
+          "nameEn": "Floor Harp",
+          "description": "竖琴（Floor Harp）：落地小竖琴，弯弧形枫木琴颈和斜琴柱，十二根浅色琴弦（每三根一根红弦）。1 根骨骼；动画 Idle 静止",
+          "category": "弦乐",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+          "dimensions": {
+            "x": 672,
+            "y": 300,
+            "z": 1454.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../music-room-pack/models/floor-harp/floor-harp.png",
+          "formats": {
+            "glb": "../music-room-pack/models/floor-harp/floor-harp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../music-room-pack/models/floor-harp/floor-harp.fbx",
+            "obj": "../music-room-pack/models/floor-harp/floor-harp.obj",
+            "mtl": "../music-room-pack/models/floor-harp/floor-harp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 27276,
+            "fbx": 38140,
+            "obj": 10828,
+            "mtl": 769
           }
         }
       ]
