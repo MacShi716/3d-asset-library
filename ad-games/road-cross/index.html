@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#14202e">
+<title>小鸡过马路 · 广告小游戏</title>
+<script>window.__errs=[];window.addEventListener("error",function(e){window.__errs.push((e.message||"")+" @"+(e.filename||"").split("/").pop()+":"+e.lineno)});</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="cv" aria-label="游戏画面：点一下往前跳，左右滑动换车道，往下滑后退"></canvas>
+  <header id="hud">
+    <button id="btnMenu" class="hbtn" aria-label="选择关卡">☰ 选关</button>
+    <div id="lvTitle">第 1 关</div>
+    <div id="coinPill" aria-label="本关金币"><span class="coin" aria-hidden="true"></span><b id="coinNum">0</b></div>
+    <button id="btnRestart" class="hbtn" aria-label="重新开始本关">↻ 重来</button>
+  </header>
+  <footer id="bar">
+    <div id="tip">点一下屏幕，小鸡往前跳一格！</div>
+    <button id="btnSound" class="hbtn" aria-label="声音开关">声音 开</button>
+  </footer>
+
+  <section id="start" class="overlay show">
+    <div class="panel">
+      <div class="logo">小鸡过马路</div>
+      <p class="sub">点一下往前跳，左右滑动换车道，往下滑后退。<br>躲开汽车和火车，踩着木头过河！</p>
+      <button id="btnPlay" class="big primary">开始游戏</button>
+      <button id="btnSelect" class="big secondary">选择关卡</button>
+      <a class="back" href="../index.html">← 返回小游戏合集</a>
+    </div>
+  </section>
+
+  <section id="select" class="overlay">
+    <div class="panel wide">
+      <h2>选择关卡</h2>
+      <p class="sub" id="selStat">已获得 0 颗星</p>
+      <div id="grid"></div>
+      <button id="btnSelClose" class="big secondary">返回</button>
+    </div>
+  </section>
+
+  <section id="win" class="overlay">
+    <div class="panel">
+      <h2 id="winTitle">过关啦！</h2>
+      <div class="stars"><span class="star" id="s1">★</span><span class="star" id="s2">★</span><span class="star" id="s3">★</span></div>
+      <p class="sub" id="winInfo">金币 0</p>
+      <button id="btnNext" class="big primary">下一关 ▶</button>
+      <div class="row"><button id="btnWinRetry" class="big secondary">重玩</button><button id="btnWinSel" class="big secondary">选关</button></div>
+    </div>
+  </section>
+
+  <section id="lose" class="overlay">
+    <div class="panel">
+      <h2 id="loseTitle">哎呀！</h2>
+      <p class="sub" id="loseInfo">再试一次吧</p>
+      <button id="btnRetry" class="big primary">再来一次</button>
+      <div class="row"><button id="btnLoseSel" class="big secondary">选关</button></div>
+    </div>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="js/core.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
