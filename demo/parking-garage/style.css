@@ -1,0 +1,209 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1d14; font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; color: #fff; user-select: none; -webkit-user-select: none; touch-action: none; }
+#app { position: fixed; inset: 0; overflow: hidden; }
+canvas#c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.hidden { display: none !important; }
+#topbar { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) 14px 8px; background: linear-gradient(rgba(30,18,10,.75), rgba(30,18,10,0)); pointer-events: none; z-index: 5; }
+.brand { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.brand .logo { font-size: 26px; }
+.brand h1 { margin: 0; font-size: 20px; white-space: nowrap; text-shadow: 0 2px 4px rgba(0,0,0,.5); }
+.stats { display: flex; gap: 6px; margin-left: auto; }
+.chip { background: rgba(40,24,12,.7); border: 1px solid rgba(255,220,160,.35); border-radius: 999px; padding: 5px 10px; font-size: 15px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.topbtns { display: flex; gap: 6px; pointer-events: auto; }
+.iconbtn { width: 40px; height: 40px; border-radius: 12px; border: 1px solid rgba(255,220,160,.4); background: rgba(40,24,12,.75); color: #fff; font-size: 20px; cursor: pointer; }
+.iconbtn:hover { background: rgba(90,55,25,.85); }
+.panel { background: rgba(48,30,16,.92); border: 2px solid rgba(255,200,120,.45); border-radius: 18px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+#loading { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); padding: 22px 30px; text-align: center; z-index: 20; }
+.spinner { width: 36px; height: 36px; margin: 0 auto 10px; border: 4px solid rgba(255,255,255,.2); border-top-color: #ffb347; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.bar { width: 200px; height: 8px; background: rgba(255,255,255,.15); border-radius: 4px; margin-top: 10px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: #ffb347; }
+.overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(20,10,5,.55); z-index: 15; padding: 12px; }
+.dialog { width: min(520px, 100%); max-height: calc(100% - 8px); overflow: auto; padding: 22px 24px; }
+.dialog h2 { margin: 0 0 10px; font-size: 24px; }
+.lead { margin: 6px 0 10px; line-height: 1.6; }
+.rules { margin: 6px 0 10px; padding-left: 4px; list-style: none; line-height: 1.8; font-size: 15px; }
+.keys { font-size: 14px; color: #ffd9a0; line-height: 1.6; }
+.best { font-size: 15px; color: #ffe08a; }
+.ovBtns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
+button { font-family: inherit; }
+.ovBtns button { padding: 10px 18px; border-radius: 12px; border: 1px solid rgba(255,220,160,.5); background: rgba(255,255,255,.08); color: #fff; font-size: 16px; cursor: pointer; }
+.ovBtns button.primary { background: linear-gradient(#ffb347, #e07b1a); border-color: #ffd08a; color: #3a1e05; font-weight: 700; }
+.ovBtns button.primary:hover { filter: brightness(1.08); }
+.ovBtns button.big { font-size: 20px; padding: 12px 30px; }
+.ovStats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
+.ovStats div { background: rgba(255,255,255,.08); border-radius: 10px; padding: 8px; text-align: center; font-size: 14px; }
+.ovStats b { display: block; font-size: 20px; color: #ffe08a; }
+#touch { position: absolute; inset: 0; pointer-events: none; z-index: 6; }
+.joy { position: absolute; left: 22px; bottom: calc(26px + env(safe-area-inset-bottom)); width: 130px; height: 130px; border-radius: 50%; background: rgba(255,255,255,.12); border: 2px solid rgba(255,255,255,.3); pointer-events: auto; }
+.knob { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: rgba(255,200,120,.75); border: 2px solid rgba(255,255,255,.6); }
+.tbtn { position: absolute; pointer-events: auto; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); color: #fff; font-size: 26px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; cursor: pointer; overflow: hidden; }
+.tbtn span { font-size: 13px; margin-top: 3px; }
+.tbtn.dash { right: 20px; bottom: calc(30px + env(safe-area-inset-bottom)); width: 92px; height: 92px; background: rgba(230,140,30,.8); }
+.tbtn.roar { right: 124px; bottom: calc(50px + env(safe-area-inset-bottom)); width: 76px; height: 76px; background: rgba(190,60,50,.8); }
+.tbtn:active { transform: scale(.94); }
+.tbtn i { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: rgba(0,0,0,.45); pointer-events: none; }
+.dashBar { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 8px; background: rgba(40,24,12,.7); border-radius: 999px; padding: 5px 12px; font-size: 14px; z-index: 5; }
+.dashBar .track { width: 120px; height: 8px; background: rgba(255,255,255,.2); border-radius: 4px; overflow: hidden; }
+.dashBar .track i { display: block; height: 100%; width: 100%; background: #ffd24a; }
+.carry { position: absolute; left: 50%; transform: translateX(-50%); top: 64px; background: rgba(255,190,60,.9); color: #3a1e05; font-weight: 700; padding: 6px 14px; border-radius: 999px; z-index: 5; white-space: nowrap; animation: bob 1s ease-in-out infinite alternate; }
+@keyframes bob { from { margin-top: 0; } to { margin-top: 5px; } }
+.alert { position: absolute; left: 50%; transform: translateX(-50%); top: 104px; background: rgba(210,40,30,.9); padding: 6px 14px; border-radius: 999px; z-index: 5; white-space: nowrap; font-weight: 700; }
+.arrow { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; z-index: 4; }
+.arrowBody { position: absolute; left: -18px; top: -150px; font-size: 34px; color: #ffe08a; text-shadow: 0 0 8px rgba(255,160,40,.9); transform-origin: 50% 150px; }
+.arrow span { position: absolute; left: -30px; top: -112px; width: 60px; text-align: center; font-size: 13px; color: #ffe9b0; }
+#hint { position: absolute; left: 14px; bottom: 12px; font-size: 13px; color: rgba(255,255,255,.85); background: rgba(40,24,12,.55); padding: 5px 10px; border-radius: 8px; z-index: 4; }
+.toast { position: absolute; left: 50%; top: 30%; transform: translateX(-50%); font-size: 30px; font-weight: 800; color: #fff; text-shadow: 0 3px 0 #7a3a00, 0 0 14px rgba(0,0,0,.6); opacity: 0; pointer-events: none; z-index: 8; white-space: nowrap; }
+.toast.show { animation: toast 1.3s; }
+@keyframes toast { 0% { opacity: 0; transform: translate(-50%, 20px) scale(.6); } 15% { opacity: 1; transform: translate(-50%, 0) scale(1.15); } 30% { transform: translate(-50%, 0) scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -30px); } }
+#fx { position: absolute; inset: 0; pointer-events: none; z-index: 7; overflow: hidden; }
+.float { position: absolute; font-size: 22px; font-weight: 800; color: #ffe08a; text-shadow: 0 2px 0 #6a3000; animation: float 1s forwards; white-space: nowrap; }
+@keyframes float { from { opacity: 1; transform: translate(-50%,0) scale(1); } to { opacity: 0; transform: translate(-50%,-70px) scale(1.2); } }
+#flash { position: absolute; inset: 0; pointer-events: none; opacity: 0; z-index: 9; }
+#flash.red { animation: flashr .45s; background: radial-gradient(circle, transparent 30%, rgba(230,30,20,.7)); }
+#flash.gold { animation: flashg .5s; background: radial-gradient(circle, transparent 40%, rgba(255,205,90,.6)); }
+#flash.green { animation: flashg .5s; background: radial-gradient(circle, transparent 40%, rgba(120,230,120,.5)); }
+@keyframes flashr { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes flashg { 0% { opacity: 1; } 100% { opacity: 0; } }
+#app.shake { animation: shake .35s; }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+.heartPop { animation: hp .4s; }
+@keyframes hp { 50% { transform: scale(1.4); } }
+
+@media (max-width: 600px), (pointer: coarse) {
+  .brand h1 { font-size: clamp(13px, 4.2vw, 16px); }
+  .brand .logo { font-size: 22px; }
+  .chip { font-size: 13px; padding: 4px 8px; }
+  #topbar { gap: 6px; padding-left: 8px; padding-right: 8px; }
+  #hint, .dashBar { display: none; }
+  .dialog { padding: 16px; }
+  .dialog h2 { font-size: 21px; }
+  .rules { font-size: 13px; line-height: 1.7; }
+  .carry { top: 58px; font-size: 14px; }
+  .alert { top: 94px; font-size: 14px; }
+  .toast { font-size: 26px; }
+}
+
+/* 窄屏顶栏修复（2026-12-15）：360 宽时蛋数 chip 压住标题最后一个字。标题和静音按钮放第一行，三个 chip 放第二行 */
+@media (max-width: 600px), (pointer: coarse) {
+  #topbar { flex-wrap: wrap; row-gap: 4px; }
+  .brand { flex: 1 1 auto; min-width: 0; }
+  .brand h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .topbtns { margin-left: auto; flex: 0 0 auto; }
+  .stats { order: 3; width: 100%; margin-left: 0; justify-content: flex-start; gap: 6px; }
+  .stats .chip { flex: 0 0 auto; white-space: nowrap; }
+  .carry { top: 96px; }
+  .alert { top: 132px; }
+}
+
+
+/* 春节庙会主题配色：中国红 + 金 */
+html, body { background: #2a0e10; }
+#topbar { background: linear-gradient(rgba(50,10,12,.82), rgba(50,10,12,0)); }
+.chip { background: rgba(70,14,16,.82); border-color: rgba(255,210,90,.55); }
+.iconbtn { border-color: rgba(255,210,90,.55); background: rgba(70,14,16,.84); }
+.iconbtn:hover { background: rgba(120,24,24,.9); }
+.panel { background: rgba(60,12,14,.95); border-color: rgba(255,200,80,.65); }
+.spinner { border-top-color: #ffc850; }
+.bar i { background: #ffc850; }
+.overlay { background: rgba(20,4,6,.55); }
+.keys { color: #ffd98a; }
+.best { color: #ffe6a8; }
+.ovStats b { color: #ffc850; }
+.knob { background: rgba(255,200,80,.88); }
+.tbtn.dash { background: rgba(230,140,30,.88); }
+.tbtn.roar { background: rgba(190,40,40,.88); }
+.dashBar { background: rgba(70,14,16,.8); }
+.dashBar .track i { background: #ffc850; }
+.carry { background: rgba(255,210,100,.94); color: #4a1a05; }
+#hint { background: rgba(70,14,16,.64); }
+.toast { text-shadow: 0 3px 0 #6a0a0a, 0 0 14px rgba(0,0,0,.6); }
+.float { color: #fff4d0; text-shadow: 0 2px 0 #6a0a0a; }
+.arrowBody { color: #ffd860; text-shadow: 0 0 8px rgba(255,180,40,.9); }
+.arrow span { color: #ffe9b0; }
+#timeChip.urgent { background: rgba(220,40,30,.9); animation: urgent 0.6s ease-in-out infinite alternate; }
+@keyframes urgent { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* 停车场主题配色：警示黄 + 水泥灰 */
+html, body { background: #0d2433; }
+#topbar { background: linear-gradient(rgba(6,22,34,.86), rgba(6,22,34,0)); }
+.chip { background: rgba(6,22,34,.86); border-color: rgba(255,214,120,.6); }
+.iconbtn { border-color: rgba(255,214,120,.6); background: rgba(6,22,34,.88); }
+.iconbtn:hover { background: rgba(16,52,76,.92); }
+.panel { background: rgba(8,26,40,.96); border-color: rgba(255,204,100,.7); }
+.spinner { border-top-color: #ffcc64; }
+.bar i { background: #ffcc64; }
+.overlay { background: rgba(2,10,16,.55); }
+.keys { color: #ffe0a0; }
+.best { color: #ffe9b8; }
+.ovStats b { color: #ffcc64; }
+.knob { background: rgba(255,204,100,.9); }
+.tbtn.dash { background: rgba(214,120,20,.9); }
+.tbtn.roar { background: rgba(20,110,90,.9); }
+.dashBar { background: rgba(6,22,34,.84); }
+.dashBar .track i { background: #ffcc64; }
+.carry { background: rgba(255,214,110,.95); color: #2a1a04; }
+#hint { background: rgba(6,22,34,.72); }
+.toast { text-shadow: 0 3px 0 #06304a, 0 0 14px rgba(0,0,0,.6); }
+.float { color: #fff4d0; text-shadow: 0 2px 0 #06304a; }
+.arrowBody { color: #ffd860; text-shadow: 0 0 8px rgba(255,180,40,.9); }
+.arrow span { color: #ffe9b0; }
+#timeChip.urgent { background: rgba(200,36,28,.92); animation: urgent 0.6s ease-in-out infinite alternate; }
+@keyframes urgent { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* 对比度（WCAG AA）：HUD 文字、距离提示、箭头、按钮、标题都垫半透明深色底 / 描边，在最亮的沙滩和天空背景上也达标 */
+.brand h1 { color: #fff; background: rgba(4,14,22,.88); padding: 3px 10px; border-radius: 10px; text-shadow: 0 1px 2px #000, 0 0 3px #000; }
+.chip { background: rgba(4,14,22,.9); color: #fff; }
+.iconbtn { background: rgba(4,14,22,.9); }
+.carry { background: rgba(4,14,22,.9); color: #ffe08a; border: 2px solid rgba(255,214,110,.9); }
+.alert { background: rgba(90,10,8,.92); color: #fff; }
+.arrowBody { color: #ffd24a; -webkit-text-stroke: 2px #04101a; paint-order: stroke fill; text-shadow: 0 0 3px #000, 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000; }
+.arrow span { color: #fff; background: rgba(4,14,22,.9); border-radius: 8px; padding: 1px 0; text-shadow: 0 1px 2px #000; }
+.tbtn { color: #fff; border-color: rgba(255,255,255,.85); text-shadow: 0 1px 2px #000, 0 0 3px #000; }
+.tbtn.dash { background: rgba(120,60,4,.92); }
+.tbtn.roar { background: rgba(6,60,50,.92); }
+.joy { background: rgba(4,14,22,.45); border-color: rgba(255,255,255,.75); }
+.knob { border-color: #04101a; }
+#hint, .dashBar { background: rgba(4,14,22,.88); color: #fff; }
+.toast { background: rgba(4,14,22,.88); padding: 4px 16px; border-radius: 14px; color: #fff; text-shadow: 0 2px 0 #000; }
+.float { color: #fff; background: rgba(4,14,22,.86); padding: 1px 8px; border-radius: 8px; text-shadow: 0 1px 2px #000; }
+.dialog, .dialog p, .dialog li, .panel { color: #fff; }
+.keys { color: #ffe6b0; }
+.best { color: #fff0c8; }
+.ovBtns button { background: rgba(4,14,22,.9); color: #fff; }
+.ovBtns button.primary { background: linear-gradient(#ffd070, #f0a030); color: #2a1a04; }
+#loading { color: #fff; }
+#timeChip.urgent { background: rgba(120,12,8,.94); color: #fff; }
+
+/* 箭头：外面套一圈深色圆底，黄色箭头与深色底对比 ≥ 3:1，深色底与白色背景对比也 ≥ 3:1 */
+.arrowBody { width: 52px; height: 52px; left: -26px; line-height: 52px; text-align: center; border-radius: 50%; background: rgba(4,14,22,.92); border: 2px solid rgba(255,214,110,.95); box-sizing: border-box; }
+
+/* 距离提示与箭头圆底之间留出空隙，避免两者深色底粘连 */
+.arrow span { top: -88px; }
+
+
+/* 箭头圆底外再加一圈深色外描边：金色圈与外侧深色圈互为对比，无论背景明暗，圆底轮廓都有 ≥3:1 的边界 */
+.arrowBody { border: 3px solid rgba(255,214,110,1); outline: 3px solid rgba(4,14,22,.96); }
+
+
+/* 收尾（2026-12-16）：照 demo/hot-spring 的做法补对比度。
+   箭头改回三角箭头 + 加粗深色描边（去掉深色圆底，圆底会让描边外侧仍是深色，边界扫描不达标）；
+   #arrowDist 用不透明深色底；手机冲刺/技能按钮改浅底加深色字；摇杆改深底浅边；主按钮改纯色浅底。 */
+.arrowBody { width: auto; height: auto; left: -18px; line-height: normal; border: 0; outline: none; background: none; border-radius: 0;
+  color: #ffe9a0; -webkit-text-stroke: 0;
+  text-shadow: 0 0 1px #1a0e06, 2px 0 0 #1a0e06, -2px 0 0 #1a0e06, 0 2px 0 #1a0e06, 0 -2px 0 #1a0e06, 1.5px 1.5px 0 #1a0e06, -1.5px -1.5px 0 #1a0e06, 1.5px -1.5px 0 #1a0e06, -1.5px 1.5px 0 #1a0e06, 3px 0 0 #1a0e06, -3px 0 0 #1a0e06, 0 3px 0 #1a0e06, 0 -3px 0 #1a0e06; }
+.arrow span { top: -112px; color: #fff; background: #04101a; border-radius: 6px; padding: 1px 0; }
+.tbtn { border: 3px solid #fff0d8; text-shadow: none; }
+.tbtn.dash { background: #f2a24a; color: #2a1405; }
+.tbtn.roar { background: #f4b8c0; color: #2a0a10; }
+.tbtn.dash span, .tbtn.roar span { font-weight: 700; }
+.joy { background: #061622; border: 3px solid #f0c890; }
+.knob { background: #f2a24a; border: 3px solid #fff0d8; }
+.ovBtns button.primary { background: #f2a24a; border-color: #ffe0b0; color: #2a1405; }
+/* 箭头外侧再加一圈浅色光晕：箭头落在深色船体上时，深色描边外侧仍有浅色边界，描边与外侧 ≥ 3:1 */
+.arrowBody { text-shadow: 0 0 1px #1a0e06, 2px 0 0 #1a0e06, -2px 0 0 #1a0e06, 0 2px 0 #1a0e06, 0 -2px 0 #1a0e06, 1.5px 1.5px 0 #1a0e06, -1.5px -1.5px 0 #1a0e06, 1.5px -1.5px 0 #1a0e06, -1.5px 1.5px 0 #1a0e06, 3px 0 0 #1a0e06, -3px 0 0 #1a0e06, 0 3px 0 #1a0e06, 0 -3px 0 #1a0e06,
+  0 0 2px #fff6dc, 5px 0 0 #fff6dc, -5px 0 0 #fff6dc, 0 5px 0 #fff6dc, 0 -5px 0 #fff6dc, 3.5px 3.5px 0 #fff6dc, -3.5px -3.5px 0 #fff6dc, 3.5px -3.5px 0 #fff6dc, -3.5px 3.5px 0 #fff6dc, 6px 0 0 #fff6dc, -6px 0 0 #fff6dc, 0 6px 0 #fff6dc, 0 -6px 0 #fff6dc, 4.5px 4.5px 0 #fff6dc, -4.5px -4.5px 0 #fff6dc, 4.5px -4.5px 0 #fff6dc, -4.5px 4.5px 0 #fff6dc, 5.5px 2px 0 #fff6dc, -5.5px 2px 0 #fff6dc, 5.5px -2px 0 #fff6dc, -5.5px -2px 0 #fff6dc, 2px 5.5px 0 #fff6dc, -2px 5.5px 0 #fff6dc, 2px -5.5px 0 #fff6dc, -2px -5.5px 0 #fff6dc; }
+
+/* 停车场：标题和 toast 用完全不透明的深色底，避免动画透明度或浅色场景让白字对比不足 */
+.brand h1 { background: #04101a; color: #fff; }
+.toast { background: #04101a; color: #fff; padding: 4px 16px; border-radius: 14px; }
