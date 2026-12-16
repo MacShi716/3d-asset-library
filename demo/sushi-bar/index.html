@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>打烊前按颜色收盘子 · sushi-bar-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">🍣</span><h1>打烊前按颜色收盘子</h1></div>
+    <div class="stats">
+      <div class="chip" id="eggChip">收满 <span id="eggCount">0</span>/5</div>
+      <div class="chip" id="heartChip">手持 <span id="hearts">0</span>/1</div>
+      <div class="chip" id="timeChip">剩余 <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>寿司店准备中… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>🍣 打烊前按颜色收盘子</h2>
+      <p class="lead">你是<b>寿司师傅</b>！回转寿司店要打烊了，客人吃完的<b>盘子</b>散落一地，分红、蓝、绿、黄、紫五种颜色（回转寿司就是按盘子颜色算价钱）。中间排着 5 个空<b>收盘桶</b>，桶沿和立牌的颜色就是它要收的颜色。把盘子一个个放进同颜色的桶，在<b>打烊</b>（150 秒）前收满 <b>5 个桶</b>。</p>
+      <ul class="rules">
+        <li>🍣 走过盘子就会拿起来，一次只能拿 1 个；已收满颜色的盘子会收起来，不能再拿</li>
+        <li>🎨 拿着盘子走进同颜色收盘桶的光圈就放好了；颜色不对放不进去</li>
+        <li>🚶 小心外圈走动的食客：撞上会摔一跤、盘子掉落、扣 30 分</li>
+        <li>⚡ 按「冲刺」短时间加速，有冷却</li>
+        <li>🐱 按「招财」让招财猫招招手，12 米内的食客会停下来看 3 秒，每逗停一位加 20 分</li>
+      </ul>
+      <p class="keys">电脑：W A S D / 方向键 移动，Shift 冲刺，空格 / J 招财<br>手机：左下摇杆移动，右下「冲刺」「招财」按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始收盘</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">🍣 盘子都收好了！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnRoar" class="tbtn roar" type="button">🐱<span>招财</span></button>
+    <button id="btnDash" class="tbtn dash" type="button">⚡<span>冲刺</span><i id="dashCd"></i></button>
+  </div>
+
+  <div id="dashBar" class="dashBar"><span>⚡ 冲刺</span><div class="track"><i id="dashFill"></i></div></div>
+  <div id="carry" class="carry hidden">手上没有盘子！去拿收盘桶要的颜色</div>
+  <div id="alert" class="alert hidden"></div>
+  <div id="arrow" class="arrow hidden"><div class="arrowBody"><svg viewBox="0 0 36 36" aria-hidden="true"><polygon points="18,3 33,31 18,24 3,31" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/><polygon points="18,3 33,31 18,24 3,31" fill="#ffd890" stroke="#1a0f0a" stroke-width="4" stroke-linejoin="round"/></svg></div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">W A S D / 方向键 移动 · Shift 冲刺 · 空格 招财</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
