@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1b2340">
+<title>找不同</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c" aria-label="游戏画面：上下两幅画"></canvas>
+  <div id="flash"></div>
+  <div id="labels"></div>
+  <div id="hud" class="hidden">
+    <div class="topRow">
+      <button id="btnMenu" class="chip" aria-label="选关">选关</button>
+      <div class="chip static" id="lvPill">第 1 关</div>
+      <button id="btnMute" class="chip" aria-label="声音">声音：开</button>
+    </div>
+    <div class="timeRow" id="timeRow">
+      <div class="chip static" id="foundPill">0 / 5</div>
+      <div class="timeTrack" role="progressbar" aria-label="剩余时间"><div class="timeFill" id="timeFill"></div></div>
+      <div class="chip static timeTxt" id="timeTxt">60 秒</div>
+    </div>
+  </div>
+  <div id="bar" class="hidden">
+    <div class="tip" id="tipLine">找出两幅画不一样的地方</div>
+    <button id="btnHint" class="btn primary hintBtn" aria-label="提示">提示 ×2</button>
+  </div>
+  <div id="toast" class="hidden"></div>
+
+  <div id="startCard" class="panel">
+    <h1>找不同</h1>
+    <p class="sub">上下两幅画有 5～7 处不一样，点出来！点错会扣时间哦。</p>
+    <button id="btnPlay" class="btn primary">开始游戏</button>
+    <div class="row">
+      <button id="btnLevels" class="btn secondary">选关</button>
+      <button id="btnMute2" class="btn secondary small">声音：开</button>
+    </div>
+    <p class="best" id="bestLine">已获得 0 / 90 颗星</p>
+  </div>
+
+  <div id="levelsPanel" class="panel hidden">
+    <h2>选择关卡</h2>
+    <p class="sub" id="levelsSub">通关后解锁下一关</p>
+    <div id="grid" class="grid"></div>
+    <button id="btnLevelsClose" class="btn secondary">返回</button>
+  </div>
+
+  <div id="winPanel" class="panel center hidden">
+    <div class="kicker" id="winKicker">第 1 关</div>
+    <h2 id="winTitle">全部找到！</h2>
+    <div class="stars" id="winStars" aria-label="星级">★★★</div>
+    <p class="sub" id="winSub">用时 20 秒</p>
+    <button id="btnNext" class="btn primary">下一关</button>
+    <div class="row">
+      <button id="btnAgain" class="btn secondary">再玩一次</button>
+      <button id="btnWinMenu" class="btn secondary">选关</button>
+    </div>
+  </div>
+
+  <div id="losePanel" class="panel center hidden">
+    <div class="loseIcon" aria-hidden="true">⏰</div>
+    <h2 class="loseTitle" id="loseTitle">时间到！</h2>
+    <p class="sub" id="loseMsg">还差 2 处没找到，再试一次吧。</p>
+    <button id="btnRetry" class="btn primary">再试一次</button>
+    <button id="btnLoseMenu" class="btn secondary">选关</button>
+  </div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
