@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>大鱼吃小鱼</title><meta name="theme-color" content="#0a2540">
+<link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<canvas id="c" aria-label="游戏画面：拖动控制小鱼"></canvas>
+<div id="hud" hidden>
+  <div id="topbar"><button id="bBack" class="chip btn" type="button">‹ 选关</button><div id="lvName" class="chip title">第 1 关</div><button id="bRestart" class="chip btn icon" type="button" aria-label="重开">⟲</button><button id="bMute" class="chip btn icon" type="button" aria-label="静音" aria-pressed="false">🔊</button></div>
+  <div id="infobar"><div id="timeChip" class="chip">⏱ <span id="timeN">30</span> 秒</div><div id="sizeChip" class="chip"><span id="sizeTxt">体型 10 / 30</span><span class="bar"><i id="sizeBar"></i></span></div></div>
+  <div id="toast" hidden></div>
+</div>
+<section id="menu" class="screen">
+  <h1>🐟 大鱼吃小鱼</h1>
+  <p class="sub">按住屏幕拖动，吃掉比你小的鱼长大；碰到比你大的鱼就会被吃掉！</p>
+  <div id="menuSummary" class="summary"></div>
+  <button id="bPlay" class="big" type="button">▶ 开始游戏</button>
+  <button id="bLevels" class="big alt" type="button">选关</button>
+  <button id="bMute2" class="big alt" type="button" aria-pressed="false">🔊 声音：开</button>
+</section>
+<section id="levels" class="screen" hidden>
+  <h2>选关</h2><div id="grid"></div>
+  <button id="bLvBack" class="big alt" type="button">返回</button>
+</section>
+<section id="result" class="screen" hidden>
+  <div class="card"><h2 id="rTitle">通关！</h2><div id="rStars" class="stars"></div><p id="rText"></p><div id="rStats" class="stats"></div>
+  <button id="bNext" class="big" type="button">下一关 ▶</button><button id="bRetry" class="big alt" type="button">再玩一次</button><button id="bToLevels" class="big alt" type="button">选关</button></div>
+</section>
+</div>
+<script src="core.js"></script>
+<script src="levels-data.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body></html>
