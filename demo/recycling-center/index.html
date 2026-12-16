@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>开站前把回收物分好类 · recycling-center-pack 演示</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+
+  <header id="topbar">
+    <div class="brand"><span class="logo">♻️</span><h1>开站前分好类</h1></div>
+    <div class="stats">
+      <div class="chip" id="eggChip">分类 <span id="eggCount">0</span>/5</div>
+      <div class="chip" id="heartChip">手持 <span id="hearts">0</span>/1</div>
+      <div class="chip" id="timeChip">剩余 <span id="time">0:00</span></div>
+    </div>
+    <div class="topbtns">
+      <button id="btnMute" class="iconbtn" type="button" title="静音开关" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <div id="loading" class="panel">
+    <div class="spinner"></div>
+    <div>回收站准备中… <span id="loadPct">0%</span></div>
+    <div class="bar"><i id="loadBar"></i></div>
+  </div>
+
+  <div id="startScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2>♻️ 开站前把回收物分好类</h2>
+      <p class="lead">你是<b>回收站员工</b>，回收站马上要开门了！场地中间有 5 个空着的回收料斗，拿起对应颜色的<b>回收袋</b>（金属、废纸、玻璃、塑料、旧衣），倒进对应颜色标记的<b>料斗</b>。在<b>开站</b>（90 秒）前分好 <b>5 类</b>。</p>
+      <ul class="rules">
+        <li>🛍️ 走过地上的回收袋就能拿起来，一次只能拿 1 袋；已装好的料斗对应颜色的回收袋会收起来</li>
+        <li>🎨 拿着回收袋走进同颜色料斗的光圈，就分好一类；颜色不对倒不进去</li>
+        <li>🛺 小心来回跑的回收三轮车：碰上会摔倒、回收袋掉在地上、扣 30 分</li>
+        <li>⚡ 按「冲刺」短时间加速，有冷却</li>
+        <li>🛑 按「停车牌」让 12 米内的三轮车停 3 秒，每停下一辆加 20 分</li>
+      </ul>
+      <p class="keys">电脑：W A S D / 方向键 移动，Shift 冲刺，空格 / J 停车牌<br>手机：左下摇杆移动，右下「冲刺」「停车牌」按钮</p>
+      <p class="best">🏆 最佳成绩：<span id="bestStart">—</span></p>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始分类</button></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="ovTitle">♻️ 回收物全部分好了！</h2>
+      <p id="ovText"></p>
+      <div id="ovStats" class="ovStats"></div>
+      <div class="ovBtns">
+        <button id="ovRestart" class="primary" type="button">🔄 再玩一局</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="touch" class="touch hidden">
+    <div id="joy" class="joy"><div id="knob" class="knob"></div></div>
+    <button id="btnRoar" class="tbtn roar" type="button">🛑<span>停车牌</span></button>
+    <button id="btnDash" class="tbtn dash" type="button">⚡<span>冲刺</span><i id="dashCd"></i></button>
+  </div>
+
+  <div id="dashBar" class="dashBar"><span>⚡ 冲刺</span><div class="track"><i id="dashFill"></i></div></div>
+  <div id="carry" class="carry hidden">手上没有回收袋！去拿料斗要的回收物</div>
+  <div id="alert" class="alert hidden"></div>
+  <div id="arrow" class="arrow hidden"><div class="arrowBody">▲</div><span id="arrowDist"></span></div>
+  <div id="hint" class="hint">W A S D / 方向键 移动 · Shift 冲刺 · 空格 停车牌</div>
+  <div id="toast" class="toast"></div>
+  <div id="fx"></div>
+  <div id="flash"></div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
