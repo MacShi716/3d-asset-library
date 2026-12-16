@@ -1,0 +1,1140 @@
+{
+ "name": "ski-lodge-pack",
+ "title_zh": "滑雪小屋低多边形模型包",
+ "title_en": "Ski Lodge Low-poly Pack",
+ "version": "1.0",
+ "generated": "2026-12-16 13:54 KST",
+ "asset_type": "游戏资产（实时渲染用，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模、按部件绑定骨骼与关键帧动画",
+ "license_note": "全部模型、材质、骨骼和动画为本机程序化生成的原创内容，未下载外部模型、贴图或动作数据。",
+ "demo": "../demo/ski-lodge/index.html（开门前把雪具放回同色架子小游戏；发布地址 https://macshi716.github.io/3d-asset-library/demo/ski-lodge/）",
+ "count": 15,
+ "triangles_total": 5872,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "loop_seams_ok": true,
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "chairlift-chair",
+   "name_zh": "双人吊椅",
+   "name_en": "Chairlift Chair",
+   "category": "缆车",
+   "description": "双人吊椅（Chairlift Chair）：顶上挂钩连着吊杆，两人座蓝色吊椅，带靠背、扶手，黄色安全杠和脚踏已放下。1 根骨骼；动画 Idle 静止",
+   "appearance": "顶上挂钩连着吊杆，两人座蓝色吊椅，带靠背、扶手，黄色安全杠和脚踏已放下",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.16,
+    "y": 2.755,
+    "z": 1.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1160.0,
+    1280.0,
+    2755.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 256,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 5,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "ChairliftChair",
+    "ChairliftChairRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/chairlift-chair/chairlift-chair.glb",
+    "fbx": "models/chairlift-chair/chairlift-chair.fbx",
+    "obj": "models/chairlift-chair/chairlift-chair.obj",
+    "mtl": "models/chairlift-chair/chairlift-chair.mtl",
+    "png": "models/chairlift-chair/chairlift-chair.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 486,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "ski-rack",
+   "name_zh": "双板架",
+   "name_en": "Ski Rack",
+   "category": "雪具",
+   "description": "双板架（Ski Rack）：A 字形木架，斜靠着红、蓝、绿三副双板和一束雪杖。1 根骨骼；动画 Idle 静止",
+   "appearance": "A 字形木架，斜靠着红、蓝、绿三副双板和一束雪杖",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.6,
+    "y": 1.614,
+    "z": 0.758,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1600.0,
+    757.6,
+    1613.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 264,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SkiRack",
+    "SkiRackRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ski-rack/ski-rack.glb",
+    "fbx": "models/ski-rack/ski-rack.fbx",
+    "obj": "models/ski-rack/ski-rack.obj",
+    "mtl": "models/ski-rack/ski-rack.mtl",
+    "png": "models/ski-rack/ski-rack.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 528,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "snowboard-rack",
+   "name_zh": "单板架",
+   "name_en": "Snowboard Rack",
+   "category": "雪具",
+   "description": "单板架（Snowboard Rack）：挂墙木板上两条横杆，挂着蓝、橙、紫三块带固定器的单板。1 根骨骼；动画 Idle 静止",
+   "appearance": "挂墙木板上两条横杆，挂着蓝、橙、紫三块带固定器的单板",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.4,
+    "y": 2.0,
+    "z": 0.17,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1400.0,
+    170.0,
+    2000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 396,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SnowboardRack",
+    "SnowboardRackRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snowboard-rack/snowboard-rack.glb",
+    "fbx": "models/snowboard-rack/snowboard-rack.fbx",
+    "obj": "models/snowboard-rack/snowboard-rack.obj",
+    "mtl": "models/snowboard-rack/snowboard-rack.mtl",
+    "png": "models/snowboard-rack/snowboard-rack.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 720,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "rental-counter",
+   "name_zh": "雪具租赁柜台",
+   "name_en": "Ski Rental Counter",
+   "category": "服务",
+   "description": "雪具租赁柜台（Ski Rental Counter）：木质柜台带红色招牌条，台面放一双蓝色雪靴，后面三排十五格雪靴柜。1 根骨骼；动画 Idle 静止",
+   "appearance": "木质柜台带红色招牌条，台面放一双蓝色雪靴，后面三排十五格雪靴柜",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.9,
+    "y": 2.2,
+    "z": 1.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1900.0,
+    1400.0,
+    2200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 468,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "RentalCounter",
+    "RentalCounterRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/rental-counter/rental-counter.glb",
+    "fbx": "models/rental-counter/rental-counter.fbx",
+    "obj": "models/rental-counter/rental-counter.obj",
+    "mtl": "models/rental-counter/rental-counter.mtl",
+    "png": "models/rental-counter/rental-counter.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 936,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "lodge-fireplace",
+   "name_zh": "卡通壁炉",
+   "name_en": "Cartoon Fireplace",
+   "category": "小屋",
+   "description": "卡通壁炉（Cartoon Fireplace）：石砌壁炉和烟囱，炉膛里两根木柴上跳着橙黄火苗，炉台上放一杯热可可。2 根骨骼；动画 Flicker 火苗摇曳（循环）",
+   "appearance": "石砌壁炉和烟囱，炉膛里两根木柴上跳着橙黄火苗，炉台上放一杯热可可",
+   "animation_notes": "Flicker 火苗摇曳（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.6,
+    "y": 2.7,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1600.0,
+    800.0,
+    2700.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 420,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Flame",
+    "Root",
+    "LodgeFireplace",
+    "LodgeFireplaceRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/lodge-fireplace/lodge-fireplace.glb",
+    "fbx": "models/lodge-fireplace/lodge-fireplace.fbx",
+    "obj": "models/lodge-fireplace/lodge-fireplace.obj",
+    "mtl": "models/lodge-fireplace/lodge-fireplace.mtl",
+    "png": "models/lodge-fireplace/lodge-fireplace.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Flame"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 852,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Flicker",
+     "name_zh": "Flicker",
+     "duration_s": 2.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Flicker"
+   ]
+  },
+  {
+   "slug": "ski-instructor",
+   "name_zh": "滑雪教练",
+   "name_en": "Ski Instructor",
+   "category": "角色",
+   "description": "滑雪教练（Ski Instructor）：红色滑雪服胸前白十字，白色头盔（顶上一道红条）上推着橙色护目镜，右手拿一根雪杖。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "appearance": "红色滑雪服胸前白十字，白色头盔（顶上一道红条）上推着橙色护目镜，右手拿一根雪杖",
+   "animation_notes": "Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.68,
+    "y": 1.815,
+    "z": 0.386,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    680.0,
+    386.4,
+    1815.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 598,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "SkiInstructor",
+    "SkiInstructorRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/ski-instructor/ski-instructor.glb",
+    "fbx": "models/ski-instructor/ski-instructor.fbx",
+    "obj": "models/ski-instructor/ski-instructor.obj",
+    "mtl": "models/ski-instructor/ski-instructor.mtl",
+    "png": "models/ski-instructor/ski-instructor.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1280,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "行走",
+     "duration_s": 1.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "snowboarder",
+   "name_zh": "单板玩家",
+   "name_en": "Snowboarder",
+   "category": "角色",
+   "description": "单板玩家（Snowboarder）：橙色滑雪服配灰色雪裤，戴青色毛线帽和蓝色护目镜，左臂夹着一块紫色单板。8 根骨骼；动画 Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "appearance": "橙色滑雪服配灰色雪裤，戴青色毛线帽和蓝色护目镜，左臂夹着一块紫色单板",
+   "animation_notes": "Idle 站立呼吸、头部左右张望；Walk 四肢摆动走路（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.73,
+    "y": 1.9,
+    "z": 0.381,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    730.0,
+    381.4,
+    1900.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 554,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 11,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "LegL",
+    "LegR",
+    "ArmL",
+    "ArmR",
+    "Head",
+    "Spine",
+    "Hips",
+    "Root",
+    "Snowboarder",
+    "SnowboarderRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snowboarder/snowboarder.glb",
+    "fbx": "models/snowboarder/snowboarder.fbx",
+    "obj": "models/snowboarder/snowboarder.obj",
+    "mtl": "models/snowboarder/snowboarder.mtl",
+    "png": "models/snowboarder/snowboarder.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 8,
+    "joints": [
+     "Root",
+     "Hips",
+     "LegL",
+     "LegR",
+     "Spine",
+     "ArmL",
+     "ArmR",
+     "Head"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1210,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    },
+    {
+     "name": "Walk",
+     "name_zh": "行走",
+     "duration_s": 1.033,
+     "channels": 24,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Idle",
+    "Walk"
+   ]
+  },
+  {
+   "slug": "snow-groomer",
+   "name_zh": "压雪车",
+   "name_en": "Snow Groomer",
+   "category": "设备",
+   "description": "压雪车（Snow Groomer）：红色驾驶室和车身，两条宽履带，前面黄色大推雪铲，后面拖着压雪滚筒。1 根骨骼；动画 Idle 静止",
+   "appearance": "红色驾驶室和车身，两条宽履带，前面黄色大推雪铲，后面拖着压雪滚筒",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 2.2,
+    "y": 1.74,
+    "z": 3.286,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    2200.0,
+    3285.6,
+    1740.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 472,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "SnowGroomer",
+    "SnowGroomerRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snow-groomer/snow-groomer.glb",
+    "fbx": "models/snow-groomer/snow-groomer.fbx",
+    "obj": "models/snow-groomer/snow-groomer.obj",
+    "mtl": "models/snow-groomer/snow-groomer.mtl",
+    "png": "models/snow-groomer/snow-groomer.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 846,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "piste-sign",
+   "name_zh": "雪道难度指示牌",
+   "name_en": "Piste Difficulty Sign",
+   "category": "标识",
+   "description": "雪道难度指示牌（Piste Difficulty Sign）：木柱上三块箭头牌，分别是绿色圆形、蓝色方形和黑色菱形难度标志，柱顶积雪。1 根骨骼；动画 Idle 静止",
+   "appearance": "木柱上三块箭头牌，分别是绿色圆形、蓝色方形和黑色菱形难度标志，柱顶积雪",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.88,
+    "y": 2.304,
+    "z": 0.176,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1880.0,
+    175.6,
+    2304.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 256,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "PisteSign",
+    "PisteSignRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/piste-sign/piste-sign.glb",
+    "fbx": "models/piste-sign/piste-sign.fbx",
+    "obj": "models/piste-sign/piste-sign.obj",
+    "mtl": "models/piste-sign/piste-sign.mtl",
+    "png": "models/piste-sign/piste-sign.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 510,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "goggles-shelf",
+   "name_zh": "护目镜展架",
+   "name_en": "Goggles Display",
+   "category": "雪具",
+   "description": "护目镜展架（Goggles Display）：三层阶梯式白色展台，摆着九副不同颜色镜片的护目镜，背板上有蓝色灯牌。1 根骨骼；动画 Idle 静止",
+   "appearance": "三层阶梯式白色展台，摆着九副不同颜色镜片的护目镜，背板上有蓝色灯牌",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.2,
+    "y": 2.0,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1200.0,
+    600.0,
+    2000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 312,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 10,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "GogglesShelf",
+    "GogglesShelfRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/goggles-shelf/goggles-shelf.glb",
+    "fbx": "models/goggles-shelf/goggles-shelf.fbx",
+    "obj": "models/goggles-shelf/goggles-shelf.obj",
+    "mtl": "models/goggles-shelf/goggles-shelf.mtl",
+    "png": "models/goggles-shelf/goggles-shelf.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 624,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "boot-dryer",
+   "name_zh": "雪靴烘干架",
+   "name_en": "Boot Dryer",
+   "category": "雪具",
+   "description": "雪靴烘干架（Boot Dryer）：木底座和金属背板，四根烘干杆上倒插着四只彩色雪靴，侧边有红色温度旋钮。1 根骨骼；动画 Idle 静止",
+   "appearance": "木底座和金属背板，四根烘干杆上倒插着四只彩色雪靴，侧边有红色温度旋钮",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.2,
+    "y": 1.1,
+    "z": 0.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1200.0,
+    500.0,
+    1100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 312,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 8,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "BootDryer",
+    "BootDryerRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/boot-dryer/boot-dryer.glb",
+    "fbx": "models/boot-dryer/boot-dryer.fbx",
+    "obj": "models/boot-dryer/boot-dryer.obj",
+    "mtl": "models/boot-dryer/boot-dryer.mtl",
+    "png": "models/boot-dryer/boot-dryer.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 612,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "helmet-rack",
+   "name_zh": "头盔架",
+   "name_en": "Helmet Rack",
+   "category": "雪具",
+   "description": "头盔架（Helmet Rack）：挂墙三层木格，放着六顶彩色滑雪头盔，其中三顶挂着橙色护目镜。1 根骨骼；动画 Idle 静止",
+   "appearance": "挂墙三层木格，放着六顶彩色滑雪头盔，其中三顶挂着橙色护目镜",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.24,
+    "y": 1.6,
+    "z": 0.33,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1240.0,
+    330.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 588,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 9,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "HelmetRack",
+    "HelmetRackRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/helmet-rack/helmet-rack.glb",
+    "fbx": "models/helmet-rack/helmet-rack.fbx",
+    "obj": "models/helmet-rack/helmet-rack.obj",
+    "mtl": "models/helmet-rack/helmet-rack.mtl",
+    "png": "models/helmet-rack/helmet-rack.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1296,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "trail-map",
+   "name_zh": "雪场地图牌",
+   "name_en": "Trail Map Board",
+   "category": "标识",
+   "description": "雪场地图牌（Trail Map Board）：两根木柱撑着蓝底地图牌，画着雪山、松树和绿、蓝、黑三条雪道，顶上有积雪雨檐。1 根骨骼；动画 Idle 静止",
+   "appearance": "两根木柱撑着蓝底地图牌，画着雪山、松树和绿、蓝、黑三条雪道，顶上有积雪雨檐",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 1.9,
+    "y": 2.4,
+    "z": 0.306,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    1900.0,
+    305.9,
+    2400.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 144,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "TrailMap",
+    "TrailMapRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/trail-map/trail-map.glb",
+    "fbx": "models/trail-map/trail-map.fbx",
+    "obj": "models/trail-map/trail-map.obj",
+    "mtl": "models/trail-map/trail-map.mtl",
+    "png": "models/trail-map/trail-map.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 294,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "rescue-toboggan",
+   "name_zh": "救援雪橇",
+   "name_en": "Rescue Toboggan",
+   "category": "设备",
+   "description": "救援雪橇（Rescue Toboggan）：橙色船形救援雪橇，前面一副拉杆，里面铺着蓝色担架垫和红色急救包。1 根骨骼；动画 Idle 静止",
+   "appearance": "橙色船形救援雪橇，前面一副拉杆，里面铺着蓝色担架垫和红色急救包",
+   "animation_notes": "Idle 静止",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.77,
+    "y": 0.69,
+    "z": 2.949,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    770.0,
+    2948.8,
+    690.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 180,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 6,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Root",
+    "RescueToboggan",
+    "RescueTobogganRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/rescue-toboggan/rescue-toboggan.glb",
+    "fbx": "models/rescue-toboggan/rescue-toboggan.fbx",
+    "obj": "models/rescue-toboggan/rescue-toboggan.obj",
+    "mtl": "models/rescue-toboggan/rescue-toboggan.mtl",
+    "png": "models/rescue-toboggan/rescue-toboggan.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 1,
+    "joints": [
+     "Root"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 354,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Idle",
+     "name_zh": "待机",
+     "duration_s": 2.033,
+     "channels": 3,
+     "loop": true,
+     "loop_seam_max_diff": 0
+    }
+   ],
+   "animation_names": [
+    "Idle"
+   ]
+  },
+  {
+   "slug": "snow-cannon",
+   "name_zh": "造雪机",
+   "name_en": "Snow Cannon",
+   "category": "设备",
+   "description": "造雪机（Snow Cannon）：带轮子的黄色支架上一个白色大圆筒风扇，前面一圈喷嘴，风扇叶片转动。2 根骨骼；动画 Spin 风扇叶片绕轴转动（循环）",
+   "appearance": "带轮子的黄色支架上一个白色大圆筒风扇，前面一圈喷嘴，风扇叶片转动",
+   "animation_notes": "Spin 风扇叶片绕轴转动（循环）",
+   "animated_locomotion": false,
+   "dimensions": {
+    "x": 0.92,
+    "y": 1.653,
+    "z": 1.117,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深（静止姿势，含鳍、触手）"
+   },
+   "dimensions_mm": [
+    920.0,
+    1117.5,
+    1652.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "triangles": 652,
+   "triangle_budget": 4000,
+   "within_budget": true,
+   "materials": 7,
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "nodes": [
+    "Spin",
+    "Root",
+    "SnowCannon",
+    "SnowCannonRig"
+   ],
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "files": {
+    "glb": "models/snow-cannon/snow-cannon.glb",
+    "fbx": "models/snow-cannon/snow-cannon.fbx",
+    "obj": "models/snow-cannon/snow-cannon.obj",
+    "mtl": "models/snow-cannon/snow-cannon.mtl",
+    "png": "models/snow-cannon/snow-cannon.png"
+   },
+   "rig": {
+    "skins": 1,
+    "joint_count": 2,
+    "joints": [
+     "Root",
+     "Spin"
+    ],
+    "pose": "静止姿势绑定",
+    "weights": {
+     "vertices": 1268,
+     "weights_not_sum_to_1": 0,
+     "max_influences_per_vertex": 1,
+     "inverse_bind_matrices": true
+    },
+    "skinning": "每个部件刚性绑定到一根骨骼"
+   },
+   "animations": [
+    {
+     "name": "Spin",
+     "name_zh": "旋转",
+     "duration_s": 4.033,
+     "channels": 6,
+     "loop": true,
+     "loop_seam_max_diff": 0.0
+    }
+   ],
+   "animation_names": [
+    "Spin"
+   ]
+  }
+ ]
+}
