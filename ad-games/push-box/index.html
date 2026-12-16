@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>推箱子搬家 · 把纸箱推到记号上</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关">☰</button>
+    <h1 class="title">📦 推箱子搬家</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <div class="stats">
+      <div class="chip" id="lvChip">第 <b id="lv">1</b> 关</div>
+      <div class="chip" id="mvChip">推箱 <b id="mv">0</b>/<b id="lim">0</b></div>
+      <div class="chip" id="flChip">📦 <b id="fl">0</b>/<b id="ft">1</b></div>
+      <div class="chip" id="bestChip">最佳 <b id="bestStars">—</b></div>
+    </div>
+  </header>
+
+  <main id="stage"><canvas id="c" aria-label="推箱子游戏区"></canvas></main>
+
+  <footer id="bar">
+    <button id="btnUndo" class="tool" type="button"><span class="ico">↩️</span><span class="lab">撤销</span></button>
+    <button id="btnRestart" class="tool" type="button"><span class="ico">🔄</span><span class="lab">重来</span></button>
+    <button id="btnHint" class="tool" type="button"><span class="ico">💡</span><span class="lab">提示</span></button>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>📦 推箱子搬家</h2>
+      <p class="lead">帮小人把<b>纸箱</b>推到地上的<b>粉色记号</b>上，每个记号都要有箱子！</p>
+      <ul class="rules">
+        <li>👆 在屏幕上<b>滑动</b>（或按方向键）：小人走一步，前面有箱子就<b>推</b>它；箱子只能推、不能拉</li>
+        <li>🚶 <b>点一下</b>空地：小人自动走过去（只走路，不会推箱子）</li>
+        <li>🧊 箱子推上<b>冰面</b>会一直滑到撞墙；➡ <b>单向门</b>只能顺着箭头过；🔘 踩下<b>开关</b>，🚪 门就永久打开</li>
+        <li>⭐ 推箱次数不超过限定就是三星；推错了随时撤销；一共 40 关</li>
+      </ul>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始游戏</button><button id="btnStartMenu" type="button">选关</button></div>
+    </div>
+  </div>
+
+  <div id="levelScreen" class="overlay hidden">
+    <div class="panel dialog wide">
+      <div class="dlgHead"><h2>选择关卡</h2><button id="btnCloseMenu" type="button" class="iconbtn" aria-label="关闭">✕</button></div>
+      <div id="levelGrid" class="levelGrid"></div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="winTitle">🎉 搬家成功！</h2>
+      <div id="winStars" class="winStars" aria-label="星级">★★★</div>
+      <p id="winText"></p>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">🔄 再玩一局</button>
+        <button id="btnWinMenu" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
