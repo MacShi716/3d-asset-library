@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#141a2b">
+<title>画线救狗 · 一笔挡住蜜蜂</title>
+<meta name="description" content="画线救狗：按住画一条线，松手后线变成会掉落的挡板，挡住蜜蜂、落石、岩浆和水，保护狗狗撑过倒计时。30 关，原创美术，纯代码合成音效。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="ibtn" aria-label="选关">☰</button>
+    <h1>画线救狗</h1>
+    <div class="tools">
+      <button id="btnHint" class="ibtn" aria-label="提示">💡</button>
+      <button id="btnRetry" class="ibtn" aria-label="重来">🔁</button>
+      <button id="btnMute" class="ibtn" aria-label="声音">🔊</button>
+    </div>
+  </header>
+  <div id="inkRow">
+    <span id="lvlChip">第 1 关</span>
+    <span class="inkLabel">墨水</span>
+    <div id="ink" role="progressbar" aria-label="剩余墨水"><div id="inkFill"></div><i class="mark m3" title="三星线"></i><i class="mark m2" title="两星线"></i></div>
+    <span id="inkPct">100%</span>
+  </div>
+  <main id="stage">
+    <canvas id="cv" aria-label="游戏画面：按住拖动画线"></canvas>
+    <div id="tip">按住拖动，画一条线保护狗狗</div>
+    <div id="ring" class="hidden" aria-label="倒计时">
+      <svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="27" class="track"/><circle cx="32" cy="32" r="27" class="prog" id="ringProg"/></svg>
+      <b id="ringNum">8</b>
+    </div>
+    <div id="toast" class="hidden" role="status"></div>
+  </main>
+
+  <section id="ovStart" class="overlay">
+    <div class="dialog">
+      <div class="logo">🐶✏️</div>
+      <h2>画线救狗</h2>
+      <p class="lead">按住屏幕<b>画一条线</b>，松手后线会掉下来变成挡板。挡住<b>蜜蜂、落石、岩浆和水</b>，让狗狗撑过倒计时！</p>
+      <ul class="rules">
+        <li>✏️ 只能画一笔，墨水用得越少星星越多</li>
+        <li>🐝 蜜蜂会一直往狗狗身上撞，线要罩稳</li>
+        <li>⏱️ 不画线等太久，危险也会自己开始</li>
+      </ul>
+      <div class="row"><button id="btnPlay" class="primary">▶ 开始游戏</button><button id="btnLevels" class="secondary">☰ 选关</button></div>
+    </div>
+  </section>
+
+  <section id="ovLevels" class="overlay hidden">
+    <div class="dialog wide">
+      <h2>选择关卡</h2>
+      <p class="sub" id="starTotal">★ 0 / 90</p>
+      <div id="grid"></div>
+      <div class="row"><button id="btnCloseLevels" class="secondary">✕ 返回</button></div>
+    </div>
+  </section>
+
+  <section id="ovResult" class="overlay hidden">
+    <div class="dialog">
+      <div class="logo" id="resEmoji">🎉</div>
+      <h2 id="resTitle">狗狗得救啦！</h2>
+      <div id="resStars"><span>★</span><span>★</span><span>★</span></div>
+      <p class="sub" id="resText">用了 40% 墨水</p>
+      <div class="row" id="resBtns">
+        <button id="btnNext" class="primary">下一关 ▶</button>
+        <button id="btnAgain" class="secondary">🔁 重玩</button>
+        <button id="btnHintAgain" class="secondary">💡 看提示</button>
+        <button id="btnResLevels" class="secondary">☰ 选关</button>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="sim.js"></script>
+<script src="levels.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
