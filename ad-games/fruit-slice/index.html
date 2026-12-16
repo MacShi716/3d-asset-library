@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#2b1d16">
+<title>切水果</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c" aria-label="游戏画面"></canvas>
+  <div id="labels"></div>
+  <div id="hud" class="hidden">
+    <div class="pill" id="levelPill">第 1 关</div>
+    <div class="pill" id="scorePill">0 / 100</div>
+    <div class="pill lives" id="lives" aria-label="生命"></div>
+  </div>
+  <div id="timebar" class="hidden"><div id="timeFill"></div></div>
+  <div id="flash"></div>
+  <div id="toast" class="hidden"></div>
+
+  <div id="startCard" class="panel">
+    <h1>切水果</h1>
+    <p class="sub">划过水果切开它，连切有加分，千万别碰炸弹！</p>
+    <div class="lvRow">
+      <button id="lvPrev" class="btn secondary round" aria-label="上一关">‹</button>
+      <div class="lvName" id="lvName">第 1 关</div>
+      <button id="lvNext" class="btn secondary round" aria-label="下一关">›</button>
+    </div>
+    <button id="btnPlay" class="btn primary">开始闯关</button>
+    <div class="row">
+      <button id="btnEndless" class="btn secondary">无尽模式</button>
+      <button id="btnMute" class="btn secondary small">声音：开</button>
+    </div>
+    <p class="best" id="bestLine">无尽最高分：0</p>
+  </div>
+
+  <div id="winPanel" class="panel center hidden">
+    <div class="kicker" id="winKicker">第 1 关</div>
+    <h2 class="winTitle" id="winTitle">过关！</h2>
+    <div class="big" id="winScore">120</div>
+    <p class="sub" id="winSub">目标 100 分</p>
+    <button id="btnNext" class="btn primary">下一关</button>
+    <button id="btnAgain" class="btn secondary">再玩一次</button>
+  </div>
+
+  <div id="losePanel" class="panel center hidden">
+    <div class="loseFruit" aria-hidden="true">🍉</div>
+    <h2 class="loseTitle" id="loseTitle">水果逃跑了！</h2>
+    <p class="sub" id="loseMsg">差一点点！再来一次？</p>
+    <div class="big small" id="loseScore">0</div>
+    <button id="btnRetry" class="btn primary">再来一次</button>
+    <button id="btnHome" class="btn secondary">回主页</button>
+  </div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
