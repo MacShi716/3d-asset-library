@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#12324a">
+<title>果冻变形穿墙 · 广告小游戏</title>
+<script>window.__errs=[];window.addEventListener("error",function(e){window.__errs.push((e.message||"")+" @"+(e.filename||"").split("/").pop()+":"+e.lineno)});</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="cv" aria-label="游戏画面：上下拖动改变果冻形状，穿过墙上的洞"></canvas>
+  <header id="hud">
+    <button id="btnMenu" class="hbtn" aria-label="选择关卡">☰ 选关</button>
+    <div id="lvTitle">第 1 关</div>
+    <div id="scorePill" aria-label="分数"><span class="gem" aria-hidden="true"></span><b id="scoreNum">0</b></div>
+    <button id="btnRestart" class="hbtn" aria-label="重新开始本关">↻ 重来</button>
+  </header>
+  <footer id="bar">
+    <div id="tip">上下拖动：往上拉变高变瘦，往下压变扁变宽！</div>
+    <button id="btnSound" class="hbtn" aria-label="声音开关">声音 开</button>
+  </footer>
+
+  <section id="start" class="overlay show">
+    <div class="panel">
+      <div class="logo">果冻变形</div>
+      <p class="sub">上下拖动屏幕，把果冻拉高或压扁，<br>穿过墙上的洞，冲到终点！</p>
+      <button id="btnPlay" class="big primary">开始游戏</button>
+      <button id="btnSelect" class="big secondary">选择关卡</button>
+      <a class="back" href="../index.html">← 返回小游戏合集</a>
+    </div>
+  </section>
+
+  <section id="select" class="overlay">
+    <div class="panel wide">
+      <h2>选择关卡</h2>
+      <p class="sub" id="selStat">已获得 0 颗星</p>
+      <div id="grid"></div>
+      <button id="btnSelClose" class="big secondary">返回</button>
+    </div>
+  </section>
+
+  <section id="win" class="overlay">
+    <div class="panel">
+      <h2 id="winTitle">冲过终点！</h2>
+      <div class="stars"><span class="star" id="s1">★</span><span class="star" id="s2">★</span><span class="star" id="s3">★</span></div>
+      <p class="sub" id="winInfo">撞墙 0 次</p>
+      <button id="btnNext" class="big primary">下一关 ▶</button>
+      <div class="row"><button id="btnWinRetry" class="big secondary">重玩</button><button id="btnWinSel" class="big secondary">选关</button></div>
+    </div>
+  </section>
+
+  <section id="lose" class="overlay">
+    <div class="panel">
+      <h2 id="loseTitle">果冻撞坏了！</h2>
+      <p class="sub" id="loseInfo">看准洞的形状，提前变形</p>
+      <button id="btnRetry" class="big primary">再来一次</button>
+      <div class="row"><button id="btnLoseSel" class="big secondary">选关</button></div>
+    </div>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="js/core.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
