@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>倒水分类 · 点一点把颜色分开</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关">☰</button>
+    <h1 class="title">💧 倒水分类</h1>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <div class="stats">
+      <div class="chip" id="lvChip">第 <b id="lv">1</b> 关</div>
+      <div class="chip" id="mvChip">步数 <b id="mv">0</b></div>
+      <div class="chip" id="bestChip">最佳 <b id="bestStars">—</b></div>
+    </div>
+  </header>
+
+  <main id="stage"><canvas id="c" aria-label="试管游戏区"></canvas></main>
+
+  <footer id="bar">
+    <button id="btnUndo" class="tool" type="button"><span class="ico">↩️</span><span class="lab">撤销</span></button>
+    <button id="btnRestart" class="tool" type="button"><span class="ico">🔄</span><span class="lab">重来</span></button>
+    <button id="btnHint" class="tool" type="button"><span class="ico">💡</span><span class="lab">提示</span></button>
+    <button id="btnAdd" class="tool" type="button"><span class="ico">➕</span><span class="lab">加管</span><i id="addBadge" class="badge">1</i></button>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel dialog">
+      <h2>💧 倒水分类</h2>
+      <p class="lead">点一根试管选中，再点另一根，把水倒过去。把每根管子都倒成<b>同一种颜色</b>就过关！</p>
+      <ul class="rules">
+        <li>🧪 只能倒进空管，或者倒在<b>同色</b>水面上，而且管子要有空位</li>
+        <li>↩️ 倒错了随时<b>撤销</b>，次数不限；🔄 也可以整关重来</li>
+        <li>➕ 每关有 1 次「加管」，多一根空管；💡 卡住了点「提示」</li>
+        <li>⭐ 步数越少星星越多，一共 50 关</li>
+      </ul>
+      <div class="ovBtns"><button id="btnStart" class="primary big" type="button">▶ 开始游戏</button><button id="btnStartMenu" type="button">选关</button></div>
+    </div>
+  </div>
+
+  <div id="levelScreen" class="overlay hidden">
+    <div class="panel dialog wide">
+      <div class="dlgHead"><h2>选择关卡</h2><button id="btnCloseMenu" type="button" class="iconbtn" aria-label="关闭">✕</button></div>
+      <div id="levelGrid" class="levelGrid"></div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="winTitle">🎉 过关啦！</h2>
+      <div id="winStars" class="winStars" aria-label="星级">★★★</div>
+      <p id="winText"></p>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">🔄 再玩一局</button>
+        <button id="btnWinMenu" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
