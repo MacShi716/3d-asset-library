@@ -18,7 +18,7 @@
 - **朝向**：GLB 和 OBJ 为 Y 向上；FBX 为 Y 向上、-Z 向前。正面朝 glTF +Z。
 - **格式**：每个模型都有 .glb（首选）、.fbx、.obj + .mtl，以及 .png 预览图。
 - **面数**：每个模型不超过 4000 三角面，合计 11368。
-- **骨骼动画**：每个模型都带骨骼；海盗船长有 Idle / Walk，鹦鹉 Flap 拍翅，藏宝箱 Open 开盖再合上，海盗船和码头小船 Bob 起伏，骷髅旗 Wave，椰子树 Sway，舵轮 Spin，沙滩螃蟹 Scuttle 横行。所有循环动画首尾闭合。木炮只是静态摆放，没有开火和爆炸效果。
+- **骨骼动画**：每个模型都带骨骼；海盗船长有 Idle / Walk，鹦鹉 Flap 拍翅，藏宝箱 Open 开盖再合上，海盗船和码头小船 Bob 起伏，骷髅旗 Wave，椰子树 Sway，舵轮 Spin，沙滩螃蟹 Scuttle 侧移。所有循环动画首尾闭合。木炮只是静态摆放，没有开火和爆炸效果。
 - **演示**：demo/pirate-island/ 涨潮前挖宝小游戏。
 
 ![总览图](previews/contact_sheet.png)

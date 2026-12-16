@@ -453,7 +453,7 @@ function updateSkier(dt) {
       else if (alertT <= 0) { alertT = 2; toast('手上没有宝箱，先去挖一个'); sfx.click(); }
     }
   }
-  // 横行的大螃蟹
+  // 侧着走的大螃蟹
   for (const mb of mobiles) {
     if (mb.stun > 0) { mb.stun -= dt; }
     else {
