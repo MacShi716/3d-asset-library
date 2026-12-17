@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-17T02:54:26.000Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 101,
-  "modelCount": 1388,
+  "packCount": 102,
+  "modelCount": 1404,
   "formatTotals": {
-    "glb": 1388,
+    "glb": 1404,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1106,
-    "obj": 1106
+    "fbx": 1122,
+    "obj": 1122
   },
   "packs": [
     {
@@ -54057,6 +54057,633 @@
             "fbx": 61548,
             "obj": 53742,
             "mtl": 769
+          }
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk-street-pack",
+      "name": "赛博朋克街景 3D 资产包",
+      "nameEn": "Cyberpunk Street 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 11:56 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 28100,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "cyberpunk-street-pack/neon-billboard",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "neon-billboard",
+          "name": "多层霓虹广告牌塔",
+          "nameEn": "Neon Billboard Tower",
+          "description": "多层霓虹广告牌塔（Neon Billboard Tower）：混凝土基座上的钢立柱，下层品红横幅屏配青色霓虹边框和黄色字块，前方检修走道与射灯，上层竖屏青色字块，侧面绿色刀牌，顶部黄色箭头，背面爬梯。静态模型，9 个部件、14 种 PBR 材质（含 7 种自发光霓虹）",
+          "category": "招牌",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 2730,
+            "y": 1360,
+            "z": 6400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/neon-billboard/neon-billboard.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/neon-billboard/neon-billboard.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/neon-billboard/neon-billboard.fbx",
+            "obj": "../cyberpunk-street-pack/models/neon-billboard/neon-billboard.obj",
+            "mtl": "../cyberpunk-street-pack/models/neon-billboard/neon-billboard.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112392,
+            "fbx": 81756,
+            "obj": 116952,
+            "mtl": 2581
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/hover-bike",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "hover-bike",
+          "name": "赛博悬浮摩托",
+          "nameEn": "Hover Bike",
+          "description": "赛博悬浮摩托（Hover Bike）：红色流线车身配碳纤维下护板，前后两个带青色发光盘的悬浮涵道，停放用四个落地支脚，黑色座垫、风挡、仪表屏、双排气口和红色尾灯。静态模型，9 个部件、14 种 PBR 材质（含 5 种自发光霓虹）",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 780,
+            "y": 2525,
+            "z": 1100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/hover-bike/hover-bike.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/hover-bike/hover-bike.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/hover-bike/hover-bike.fbx",
+            "obj": "../cyberpunk-street-pack/models/hover-bike/hover-bike.obj",
+            "mtl": "../cyberpunk-street-pack/models/hover-bike/hover-bike.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 126276,
+            "fbx": 100908,
+            "obj": 151221,
+            "mtl": 2574
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/cyber-vending-machine",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "cyber-vending-machine",
+          "name": "赛博自动贩卖机",
+          "nameEn": "Cyber Vending Machine",
+          "description": "赛博自动贩卖机（Cyber Vending Machine）：黑色机柜，半透明玻璃窗内四层货架摆满饮料罐，青色层板灯与紫色背光，右侧触摸屏、键盘、绿色付款区、出货口，品红包边和青色顶灯箱。静态模型，8 个部件、17 种 PBR 材质（含 6 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1010,
+            "y": 825,
+            "z": 2160,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/cyber-vending-machine/cyber-vending-machine.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/cyber-vending-machine/cyber-vending-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/cyber-vending-machine/cyber-vending-machine.fbx",
+            "obj": "../cyberpunk-street-pack/models/cyber-vending-machine/cyber-vending-machine.obj",
+            "mtl": "../cyberpunk-street-pack/models/cyber-vending-machine/cyber-vending-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140800,
+            "fbx": 91452,
+            "obj": 162474,
+            "mtl": 3123
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/clinic-sign",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "clinic-sign",
+          "name": "义体诊所立式霓虹招牌",
+          "nameEn": "Cyberware Clinic Sign",
+          "description": "义体诊所立式霓虹招牌（Cyberware Clinic Sign）：带警示条的混凝土底座、双立柱，双面灯箱上是绿色十字和青色机械臂图标，品红霓虹边框，顶部红色信标，下方营业时间屏。静态模型，10 个部件、13 种 PBR 材质（含 5 种自发光霓虹）",
+          "category": "招牌",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 960,
+            "y": 510,
+            "z": 3144,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/clinic-sign/clinic-sign.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/clinic-sign/clinic-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/clinic-sign/clinic-sign.fbx",
+            "obj": "../cyberpunk-street-pack/models/clinic-sign/clinic-sign.obj",
+            "mtl": "../cyberpunk-street-pack/models/clinic-sign/clinic-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 75740,
+            "fbx": 78716,
+            "obj": 88718,
+            "mtl": 2404
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/cyber-phone-booth",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "cyber-phone-booth",
+          "name": "全息赛博电话亭",
+          "nameEn": "Holo Phone Booth",
+          "description": "全息赛博电话亭（Holo Phone Booth）：三面玻璃的金属亭，紫色腰线、青色顶檐灯带和品红顶牌，后墙话机（屏幕、按键、听筒和线），地面全息投影台投出青色光锥。静态模型，8 个部件、13 种 PBR 材质（含 5 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1256,
+            "y": 1256,
+            "z": 2800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/cyber-phone-booth/cyber-phone-booth.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/cyber-phone-booth/cyber-phone-booth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/cyber-phone-booth/cyber-phone-booth.fbx",
+            "obj": "../cyberpunk-street-pack/models/cyber-phone-booth/cyber-phone-booth.obj",
+            "mtl": "../cyberpunk-street-pack/models/cyber-phone-booth/cyber-phone-booth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 84576,
+            "fbx": 74060,
+            "obj": 91104,
+            "mtl": 2401
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/street-lamp-tall",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "street-lamp-tall",
+          "name": "赛博双臂高路灯",
+          "nameEn": "Twin-arm Street Lamp",
+          "description": "赛博双臂高路灯（Twin-arm Street Lamp）：八角渐细灯杆配三道青色霓虹环，双臂各一盏白光面板灯头带品红边，顶部红色航标灯，监控摄像头和悬挂的品红广告屏旗。静态模型，7 个部件、11 种 PBR 材质（含 5 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 3500,
+            "y": 1070,
+            "z": 6800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1256,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/street-lamp-tall/street-lamp-tall.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/street-lamp-tall/street-lamp-tall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/street-lamp-tall/street-lamp-tall.fbx",
+            "obj": "../cyberpunk-street-pack/models/street-lamp-tall/street-lamp-tall.obj",
+            "mtl": "../cyberpunk-street-pack/models/street-lamp-tall/street-lamp-tall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 78348,
+            "fbx": 71292,
+            "obj": 88295,
+            "mtl": 2038
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/holo-kiosk",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "holo-kiosk",
+          "name": "街头全息信息亭",
+          "nameEn": "Holo Info Kiosk",
+          "description": "街头全息信息亭（Holo Info Kiosk）：斜面触摸屏的金属服务台，两侧品红侧灯和广告屏，顶部发射环投出半透明青色全息光锥、圆盘、信息面板和球体。静态模型，5 个部件、11 种 PBR 材质（含 6 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200,
+            "y": 814,
+            "z": 2440,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1012,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/holo-kiosk/holo-kiosk.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/holo-kiosk/holo-kiosk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/holo-kiosk/holo-kiosk.fbx",
+            "obj": "../cyberpunk-street-pack/models/holo-kiosk/holo-kiosk.obj",
+            "mtl": "../cyberpunk-street-pack/models/holo-kiosk/holo-kiosk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 55784,
+            "fbx": 60412,
+            "obj": 69260,
+            "mtl": 2041
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/steam-pipe-cluster",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "steam-pipe-cluster",
+          "name": "工业蒸汽管道与阀门组",
+          "nameEn": "Steam Pipe Cluster",
+          "description": "工业蒸汽管道与阀门组（Steam Pipe Cluster）：混凝土基座上三根锈钢/铜/深钢水平管和法兰、支座，锈色立管带排汽帽，铜立管 90° 弯头接横管，红/黄阀门手轮、压力表和黄色警示灯。静态模型，7 个部件、12 种 PBR 材质（含 2 种自发光霓虹）",
+          "category": "工业",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 2600,
+            "y": 1315.6,
+            "z": 2255,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/steam-pipe-cluster/steam-pipe-cluster.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/steam-pipe-cluster/steam-pipe-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/steam-pipe-cluster/steam-pipe-cluster.fbx",
+            "obj": "../cyberpunk-street-pack/models/steam-pipe-cluster/steam-pipe-cluster.obj",
+            "mtl": "../cyberpunk-street-pack/models/steam-pipe-cluster/steam-pipe-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171808,
+            "fbx": 117948,
+            "obj": 229390,
+            "mtl": 2213
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/drone-pad",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "drone-pad",
+          "name": "楼顶无人机停机坪",
+          "nameEn": "Rooftop Drone Pad",
+          "description": "楼顶无人机停机坪（Rooftop Drone Pad）：四腿钢架抬高的沥青停机坪，白色圆圈和黄色发光 H 标记，边缘绿色地灯与警示条，充电桩连线，停着一架白色四旋翼无人机，前方登台梯。静态模型，8 个部件、16 种 PBR 材质（含 4 种自发光霓虹）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 3000,
+            "y": 3910,
+            "z": 1479.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/drone-pad/drone-pad.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/drone-pad/drone-pad.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/drone-pad/drone-pad.fbx",
+            "obj": "../cyberpunk-street-pack/models/drone-pad/drone-pad.obj",
+            "mtl": "../cyberpunk-street-pack/models/drone-pad/drone-pad.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 207720,
+            "fbx": 124908,
+            "obj": 253139,
+            "mtl": 2939
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/street-ramen-stall",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "street-ramen-stall",
+          "name": "霓虹街边拉面摊",
+          "nameEn": "Neon Ramen Stall",
+          "description": "霓虹街边拉面摊（Neon Ramen Stall）：木质推车配红色前板和车轮，不锈钢台面带青色灯条，黑色斜雨棚、红色门帘、两只红灯笼、屋顶黄色霓虹招牌，汤锅、碗筷、菜单屏和三张红色高脚凳。静态模型，9 个部件、17 种 PBR 材质（含 5 种自发光霓虹）",
+          "category": "餐饮",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 2300,
+            "y": 1860,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/street-ramen-stall/street-ramen-stall.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/street-ramen-stall/street-ramen-stall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/street-ramen-stall/street-ramen-stall.fbx",
+            "obj": "../cyberpunk-street-pack/models/street-ramen-stall/street-ramen-stall.obj",
+            "mtl": "../cyberpunk-street-pack/models/street-ramen-stall/street-ramen-stall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184848,
+            "fbx": 128076,
+            "obj": 236264,
+            "mtl": 3116
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/security-turret",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "security-turret",
+          "name": "安保自动机甲炮塔",
+          "nameEn": "Security Turret",
+          "description": "安保自动机甲炮塔（Security Turret）：八角底座带黄黑警示块，锥形底柱和红色霓虹环，回转台和叉臂托起白色炮塔，双管枪、红色传感眼、弹药箱和天线。静态模型，8 个部件、12 种 PBR 材质（含 2 种自发光霓虹）",
+          "category": "安防",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100,
+            "y": 1450,
+            "z": 1660,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/security-turret/security-turret.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/security-turret/security-turret.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/security-turret/security-turret.fbx",
+            "obj": "../cyberpunk-street-pack/models/security-turret/security-turret.obj",
+            "mtl": "../cyberpunk-street-pack/models/security-turret/security-turret.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 89296,
+            "fbx": 79196,
+            "obj": 99781,
+            "mtl": 2219
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/data-terminal",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "data-terminal",
+          "name": "街头接入数据终端",
+          "nameEn": "Street Data Terminal",
+          "description": "街头接入数据终端（Street Data Terminal）：斜面立式终端，青色屏幕、斜置键盘，四个不同颜色发光接口，两侧品红灯条，背后线缆护管和天线。静态模型，8 个部件、13 种 PBR 材质（含 6 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 700,
+            "y": 670,
+            "z": 1920,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/data-terminal/data-terminal.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/data-terminal/data-terminal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/data-terminal/data-terminal.fbx",
+            "obj": "../cyberpunk-street-pack/models/data-terminal/data-terminal.obj",
+            "mtl": "../cyberpunk-street-pack/models/data-terminal/data-terminal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 65980,
+            "fbx": 63948,
+            "obj": 62735,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/blast-barricade",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "blast-barricade",
+          "name": "重型防爆路障",
+          "nameEn": "Blast Barricade",
+          "description": "重型防爆路障（Blast Barricade）：新泽西式混凝土墩，正面钢护板和加强筋、螺栓，底部黄黑警示带，顶部红色霓虹警示条，两个吊环、橡胶叉车护框、端面钢板。静态模型，7 个部件、10 种 PBR 材质（含 1 种自发光霓虹）",
+          "category": "安防",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 2034,
+            "y": 812,
+            "z": 1164,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/blast-barricade/blast-barricade.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/blast-barricade/blast-barricade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/blast-barricade/blast-barricade.fbx",
+            "obj": "../cyberpunk-street-pack/models/blast-barricade/blast-barricade.obj",
+            "mtl": "../cyberpunk-street-pack/models/blast-barricade/blast-barricade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 77120,
+            "fbx": 64780,
+            "obj": 81516,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/monorail-pillar",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "monorail-pillar",
+          "name": "高架单轨混凝土桥墩",
+          "nameEn": "Monorail Pillar",
+          "description": "高架单轨混凝土桥墩（Monorail Pillar）：混凝土承台和渐细墩身，墩身青色灯带，倒梯形盖梁上两个支座托起一段单轨梁（顶部钢走行面、两侧品红灯带），红色警示灯，带护笼的检修爬梯和电缆槽，紫色地灯。静态模型，9 个部件、10 种 PBR 材质（含 4 种自发光霓虹）",
+          "category": "基础设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 3620,
+            "y": 3000,
+            "z": 8100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2156,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/monorail-pillar/monorail-pillar.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/monorail-pillar/monorail-pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/monorail-pillar/monorail-pillar.fbx",
+            "obj": "../cyberpunk-street-pack/models/monorail-pillar/monorail-pillar.obj",
+            "mtl": "../cyberpunk-street-pack/models/monorail-pillar/monorail-pillar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 124028,
+            "fbx": 91356,
+            "obj": 155381,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/neon-trash-bin",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "neon-trash-bin",
+          "name": "分类霓虹垃圾桶",
+          "nameEn": "Neon Sorting Bins",
+          "description": "分类霓虹垃圾桶（Neon Sorting Bins）：金属框架里三只分类桶（白/灰/黑），各带投口、青/绿/黄霓虹条和对应图标（圆环、三角、十字）、脚踏板，顶部信息屏和两盏绿灯。静态模型，5 个部件、12 种 PBR 材质（含 4 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1620,
+            "y": 700,
+            "z": 1430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/neon-trash-bin/neon-trash-bin.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/neon-trash-bin/neon-trash-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/neon-trash-bin/neon-trash-bin.fbx",
+            "obj": "../cyberpunk-street-pack/models/neon-trash-bin/neon-trash-bin.obj",
+            "mtl": "../cyberpunk-street-pack/models/neon-trash-bin/neon-trash-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 68232,
+            "fbx": 60972,
+            "obj": 72180,
+            "mtl": 2221
+          }
+        },
+        {
+          "id": "cyberpunk-street-pack/cyber-bench",
+          "packId": "cyberpunk-street-pack",
+          "packName": "赛博朋克街景 3D 资产包",
+          "slug": "cyber-bench",
+          "name": "金属发光街头长椅",
+          "nameEn": "Glowing Cyber Bench",
+          "description": "金属发光街头长椅（Glowing Cyber Bench）：两片折线钢侧腿、钢条座面和后倾靠背，座下青色灯条、靠背顶品红灯条，扶手青色边灯和充电触点，座下线槽。静态模型，5 个部件、9 种 PBR 材质（含 3 种自发光霓虹）",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；霓虹/屏幕为自发光 KHR_materials_emissive_strength，玻璃/全息为半透明 BLEND）",
+          "dimensions": {
+            "x": 1800,
+            "y": 605,
+            "z": 890,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../cyberpunk-street-pack/models/cyber-bench/cyber-bench.png",
+          "formats": {
+            "glb": "../cyberpunk-street-pack/models/cyber-bench/cyber-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../cyberpunk-street-pack/models/cyber-bench/cyber-bench.fbx",
+            "obj": "../cyberpunk-street-pack/models/cyber-bench/cyber-bench.obj",
+            "mtl": "../cyberpunk-street-pack/models/cyber-bench/cyber-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 46008,
+            "fbx": 46300,
+            "obj": 41452,
+            "mtl": 1678
           }
         }
       ]
