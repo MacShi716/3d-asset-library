@@ -1,0 +1,1292 @@
+{
+ "name": "tuscan-vineyard-winery-pack",
+ "title_zh": "托斯卡纳庄园酒窖与葡萄园工坊 3D 资产包",
+ "title_en": "Tuscan Vineyard Estate Winery and Cellar 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 16:01 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为程序化生成的原创内容，未使用外部模型、贴图或字体；酒标、铜牌与浮雕均为纯抽象几何纹样，不含任何真实酒庄/品牌名、机构徽章、文字商标或受保护标志。",
+ "uv": "每个模型都有 UVMap（TEXCOORD_0），所有三角面 UV 面积非零",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 140238,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "oak-barrel-double-rack",
+   "name_zh": "橡木陈酿酒桶双层支架",
+   "name_en": "Oak Barrel Double Rack",
+   "category": "酒窖",
+   "description": "橡木陈酿酒桶双层支架（Oak Barrel Double Rack）：深色陈年橡木双层框架托起五只铁箍橡木桶，桶头装黄铜龙头，前方橡木托盘上放紫铜滴水盆",
+   "appearance": "深色陈年橡木双层框架托起五只铁箍橡木桶，桶头装黄铜龙头，前方橡木托盘上放紫铜滴水盆",
+   "dimensions": {
+    "x": 2.12,
+    "y": 1.6,
+    "z": 1.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2120.0,
+    1100.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 12252,
+   "vertices": 13134,
+   "materials": 9,
+   "material_names": [
+    "tu_oak_dark",
+    "tu_oak_aged",
+    "tu_iron",
+    "tu_oak_light",
+    "tu_brass",
+    "tu_linen",
+    "tu_copper",
+    "tu_copper_dark",
+    "tu_wine"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/oak-barrel-double-rack/oak-barrel-double-rack.glb",
+    "fbx": "models/oak-barrel-double-rack/oak-barrel-double-rack.fbx",
+    "obj": "models/oak-barrel-double-rack/oak-barrel-double-rack.obj",
+    "mtl": "models/oak-barrel-double-rack/oak-barrel-double-rack.mtl",
+    "png": "models/oak-barrel-double-rack/oak-barrel-double-rack.png"
+   },
+   "bytes": {
+    "glb": 502596,
+    "fbx": 270908,
+    "obj": 649132,
+    "mtl": 1702,
+    "png": 1243205
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 118,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 126.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wooden-slat-basket-wine-press",
+   "name_zh": "传统木栅螺旋葡萄压榨机",
+   "name_en": "Wooden Slat Basket Wine Press",
+   "category": "酿造",
+   "description": "传统木栅螺旋葡萄压榨机（Wooden Slat Basket Wine Press）：四腿橡木圆盘托着铁箍木栅篮，篮内紫葡萄果泥，压板与叠木块上是锻铁螺杆、棘轮与横杠，出汁口下接陶钵",
+   "appearance": "四腿橡木圆盘托着铁箍木栅篮，篮内紫葡萄果泥，压板与叠木块上是锻铁螺杆、棘轮与横杠，出汁口下接陶钵",
+   "dimensions": {
+    "x": 1.6799,
+    "y": 1.83,
+    "z": 1.622,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1679.9,
+    1622.0,
+    1830.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6808,
+   "vertices": 9062,
+   "materials": 9,
+   "material_names": [
+    "tu_oak_dark",
+    "tu_oak_aged",
+    "tu_iron",
+    "tu_wine",
+    "tu_terracotta",
+    "tu_grape_dark",
+    "tu_grape",
+    "tu_oak_light",
+    "tu_vine_stem"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wooden-slat-basket-wine-press/wooden-slat-basket-wine-press.glb",
+    "fbx": "models/wooden-slat-basket-wine-press/wooden-slat-basket-wine-press.fbx",
+    "obj": "models/wooden-slat-basket-wine-press/wooden-slat-basket-wine-press.obj",
+    "mtl": "models/wooden-slat-basket-wine-press/wooden-slat-basket-wine-press.mtl",
+    "png": "models/wooden-slat-basket-wine-press/wooden-slat-basket-wine-press.png"
+   },
+   "bytes": {
+    "glb": 339652,
+    "fbx": 192236,
+    "obj": 431438,
+    "mtl": 1708,
+    "png": 1121191
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 121,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 138.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "copper-swan-neck-alembic",
+   "name_zh": "紫铜鹅颈蒸馏釜",
+   "name_en": "Copper Swan Neck Alembic",
+   "category": "酿造",
+   "description": "紫铜鹅颈蒸馏釜（Copper Swan Neck Alembic）：砖砌圆炉开口透出炉火，抛光紫铜釜身与洋葱形盔头，鹅颈铜管弯入木桶冷凝槽的蛇形管，出口滴入玻璃壶",
+   "appearance": "砖砌圆炉开口透出炉火，抛光紫铜釜身与洋葱形盔头，鹅颈铜管弯入木桶冷凝槽的蛇形管，出口滴入玻璃壶",
+   "dimensions": {
+    "x": 2.1614,
+    "y": 1.8493,
+    "z": 1.455,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2161.4,
+    1455.0,
+    1849.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8330,
+   "vertices": 10412,
+   "materials": 13,
+   "material_names": [
+    "tu_brick_dark",
+    "tu_terracotta_dark",
+    "tu_brick",
+    "tu_fire",
+    "tu_iron",
+    "tu_oak_aged",
+    "tu_limestone",
+    "tu_copper",
+    "tu_copper_dark",
+    "tu_brass",
+    "tu_water",
+    "tu_glass",
+    "tu_oil"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/copper-swan-neck-alembic/copper-swan-neck-alembic.glb",
+    "fbx": "models/copper-swan-neck-alembic/copper-swan-neck-alembic.fbx",
+    "obj": "models/copper-swan-neck-alembic/copper-swan-neck-alembic.obj",
+    "mtl": "models/copper-swan-neck-alembic/copper-swan-neck-alembic.mtl",
+    "png": "models/copper-swan-neck-alembic/copper-swan-neck-alembic.png"
+   },
+   "bytes": {
+    "glb": 396000,
+    "fbx": 231900,
+    "obj": 535000,
+    "mtl": 2437,
+    "png": 1141689
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 157,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 138.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "stone-arch-wine-bottle-cellar",
+   "name_zh": "石砌拱形酒窖藏酒格与酒瓶阵列",
+   "name_en": "Stone Arch Wine Bottle Cellar",
+   "category": "酒窖",
+   "description": "石砌拱形酒窖藏酒格与酒瓶阵列（Stone Arch Wine Bottle Cellar）：石灰岩方墩与楔石半圆拱框出橡木方格藏酒架，格内酒瓶瓶口朝前横卧，绿瓶红瓶相间，抽象几何酒标",
+   "appearance": "石灰岩方墩与楔石半圆拱框出橡木方格藏酒架，格内酒瓶瓶口朝前横卧，绿瓶红瓶相间，抽象几何酒标",
+   "dimensions": {
+    "x": 1.96,
+    "y": 2.453,
+    "z": 0.54,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1960.0,
+    540.0,
+    2453.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 11416,
+   "vertices": 17036,
+   "materials": 7,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_oak_aged",
+    "tu_bottle_glass",
+    "tu_cork",
+    "tu_label",
+    "tu_bottle_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/stone-arch-wine-bottle-cellar/stone-arch-wine-bottle-cellar.glb",
+    "fbx": "models/stone-arch-wine-bottle-cellar/stone-arch-wine-bottle-cellar.fbx",
+    "obj": "models/stone-arch-wine-bottle-cellar/stone-arch-wine-bottle-cellar.obj",
+    "mtl": "models/stone-arch-wine-bottle-cellar/stone-arch-wine-bottle-cellar.mtl",
+    "png": "models/stone-arch-wine-bottle-cellar/stone-arch-wine-bottle-cellar.png"
+   },
+   "bytes": {
+    "glb": 620688,
+    "fbx": 209676,
+    "obj": 580679,
+    "mtl": 1348,
+    "png": 1242560
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 232,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 145.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "grapevine-stone-pergola-arch",
+   "name_zh": "葡萄藤木石廊架花门",
+   "name_en": "Grapevine Stone Pergola Arch",
+   "category": "庭院",
+   "description": "葡萄藤木石廊架花门（Grapevine Stone Pergola Arch）：四根石砌方柱托起橡木梁与椽条，前额弧形木拱，葡萄藤盘柱攀梁，绿叶间垂下深紫葡萄串",
+   "appearance": "四根石砌方柱托起橡木梁与椽条，前额弧形木拱，葡萄藤盘柱攀梁，绿叶间垂下深紫葡萄串",
+   "dimensions": {
+    "x": 2.5,
+    "y": 2.866,
+    "z": 1.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2500.0,
+    1500.0,
+    2866.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 13716,
+   "vertices": 21866,
+   "materials": 9,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_oak_aged",
+    "tu_oak_dark",
+    "tu_vine_stem",
+    "tu_vine_leaf_dark",
+    "tu_vine_leaf",
+    "tu_grape_dark",
+    "tu_grape"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/grapevine-stone-pergola-arch/grapevine-stone-pergola-arch.glb",
+    "fbx": "models/grapevine-stone-pergola-arch/grapevine-stone-pergola-arch.fbx",
+    "obj": "models/grapevine-stone-pergola-arch/grapevine-stone-pergola-arch.obj",
+    "mtl": "models/grapevine-stone-pergola-arch/grapevine-stone-pergola-arch.mtl",
+    "png": "models/grapevine-stone-pergola-arch/grapevine-stone-pergola-arch.png"
+   },
+   "bytes": {
+    "glb": 790840,
+    "fbx": 439308,
+    "obj": 1030981,
+    "mtl": 1726,
+    "png": 1192834
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 305,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 144.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "terracotta-amphora-fermenter",
+   "name_zh": "陶土双耳酿酒大发酵罐",
+   "name_en": "Terracotta Amphora Fermenter",
+   "category": "酿造",
+   "description": "陶土双耳酿酒大发酵罐（Terracotta Amphora Fermenter）：赤陶大肚双耳发酵罐，肩部压花垂饰与凸棱，坐在石灰岩环座与四块石足上，橡木盖带铁箍与提手，旁靠木长柄舀子",
+   "appearance": "赤陶大肚双耳发酵罐，肩部压花垂饰与凸棱，坐在石灰岩环座与四块石足上，橡木盖带铁箍与提手，旁靠木长柄舀子",
+   "dimensions": {
+    "x": 1.2919,
+    "y": 1.5004,
+    "z": 1.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1291.9,
+    1110.0,
+    1500.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7932,
+   "vertices": 9366,
+   "materials": 13,
+   "material_names": [
+    "tu_limestone",
+    "tu_limestone_dark",
+    "tu_terracotta",
+    "tu_terracotta_dark",
+    "tu_rope",
+    "tu_oak_aged",
+    "tu_oak_dark",
+    "tu_iron",
+    "tu_oak_light",
+    "tu_copper",
+    "tu_vine_stem",
+    "tu_grape_dark",
+    "tu_grape"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/terracotta-amphora-fermenter/terracotta-amphora-fermenter.glb",
+    "fbx": "models/terracotta-amphora-fermenter/terracotta-amphora-fermenter.fbx",
+    "obj": "models/terracotta-amphora-fermenter/terracotta-amphora-fermenter.obj",
+    "mtl": "models/terracotta-amphora-fermenter/terracotta-amphora-fermenter.mtl",
+    "png": "models/terracotta-amphora-fermenter/terracotta-amphora-fermenter.png"
+   },
+   "bytes": {
+    "glb": 359888,
+    "fbx": 228284,
+    "obj": 504481,
+    "mtl": 2455,
+    "png": 1098685
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 75,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 147.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "oak-tasting-table-decanter-set",
+   "name_zh": "庄园橡木品酒长桌与醒酒器酒杯组",
+   "name_en": "Oak Tasting Table Decanter Set",
+   "category": "家具",
+   "description": "庄园橡木品酒长桌与醒酒器酒杯组（Oak Tasting Table Decanter Set）：橡木板拼长桌配两条长凳，桌上玻璃醒酒器与六只红酒杯、两瓶抽象酒标红酒、奶酪板与葡萄串、铁烛台",
+   "appearance": "橡木板拼长桌配两条长凳，桌上玻璃醒酒器与六只红酒杯、两瓶抽象酒标红酒、奶酪板与葡萄串、铁烛台",
+   "dimensions": {
+    "x": 2.0,
+    "y": 1.0725,
+    "z": 1.54,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    1540.0,
+    1072.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5240,
+   "vertices": 6800,
+   "materials": 20,
+   "material_names": [
+    "tu_oak_light",
+    "tu_oak_aged",
+    "tu_oak_dark",
+    "tu_linen",
+    "tu_glass",
+    "tu_wine",
+    "tu_bottle_red",
+    "tu_cork",
+    "tu_label_ink",
+    "tu_label",
+    "tu_bottle_glass",
+    "tu_cheese",
+    "tu_vine_stem",
+    "tu_grape_dark",
+    "tu_grape",
+    "tu_iron",
+    "tu_candle",
+    "tu_flame",
+    "tu_terracotta",
+    "tu_olive"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/oak-tasting-table-decanter-set/oak-tasting-table-decanter-set.glb",
+    "fbx": "models/oak-tasting-table-decanter-set/oak-tasting-table-decanter-set.fbx",
+    "obj": "models/oak-tasting-table-decanter-set/oak-tasting-table-decanter-set.obj",
+    "mtl": "models/oak-tasting-table-decanter-set/oak-tasting-table-decanter-set.mtl",
+    "png": "models/oak-tasting-table-decanter-set/oak-tasting-table-decanter-set.png"
+   },
+   "bytes": {
+    "glb": 268436,
+    "fbx": 151772,
+    "obj": 312519,
+    "mtl": 3724,
+    "png": 1114916
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 95,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 140.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "grape-harvest-wooden-cart",
+   "name_zh": "木轮葡萄采收手推农车与藤筐",
+   "name_en": "Grape Harvest Wooden Cart",
+   "category": "农具",
+   "description": "木轮葡萄采收手推农车与藤筐（Grape Harvest Wooden Cart）：双辐条木轮铁箍手推车，栅栏侧板与长车把，车上与地上的藤编筐盛满深紫葡萄",
+   "appearance": "双辐条木轮铁箍手推车，栅栏侧板与长车把，车上与地上的藤编筐盛满深紫葡萄",
+   "dimensions": {
+    "x": 1.8919,
+    "y": 1.0959,
+    "z": 2.0676,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1891.9,
+    2067.6,
+    1095.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 12080,
+   "vertices": 16258,
+   "materials": 9,
+   "material_names": [
+    "tu_oak_aged",
+    "tu_iron",
+    "tu_oak_dark",
+    "tu_oak_light",
+    "tu_wicker",
+    "tu_wicker_dark",
+    "tu_grape_dark",
+    "tu_grape",
+    "tu_vine_stem"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/grape-harvest-wooden-cart/grape-harvest-wooden-cart.glb",
+    "fbx": "models/grape-harvest-wooden-cart/grape-harvest-wooden-cart.fbx",
+    "obj": "models/grape-harvest-wooden-cart/grape-harvest-wooden-cart.obj",
+    "mtl": "models/grape-harvest-wooden-cart/grape-harvest-wooden-cart.mtl",
+    "png": "models/grape-harvest-wooden-cart/grape-harvest-wooden-cart.png"
+   },
+   "bytes": {
+    "glb": 601572,
+    "fbx": 316956,
+    "obj": 715200,
+    "mtl": 1710,
+    "png": 1132286
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 185,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 139.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "tuscan-stone-well-pulley",
+   "name_zh": "托斯卡纳石砌井台与锻铁滑轮木桶",
+   "name_en": "Tuscan Stone Well Pulley",
+   "category": "庭院",
+   "description": "托斯卡纳石砌井台与锻铁滑轮木桶（Tuscan Stone Well Pulley）：石灰岩块砌圆井栏与压顶，两根石柱撑起锻铁卷草拱，拱顶挂铁滑轮，麻绳吊着铁箍木桶，井口水面",
+   "appearance": "石灰岩块砌圆井栏与压顶，两根石柱撑起锻铁卷草拱，拱顶挂铁滑轮，麻绳吊着铁箍木桶，井口水面",
+   "dimensions": {
+    "x": 1.5,
+    "y": 2.695,
+    "z": 1.38,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    1380.0,
+    2695.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7574,
+   "vertices": 11254,
+   "materials": 7,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_water",
+    "tu_iron",
+    "tu_rope",
+    "tu_oak_dark",
+    "tu_oak_aged"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/tuscan-stone-well-pulley/tuscan-stone-well-pulley.glb",
+    "fbx": "models/tuscan-stone-well-pulley/tuscan-stone-well-pulley.fbx",
+    "obj": "models/tuscan-stone-well-pulley/tuscan-stone-well-pulley.obj",
+    "mtl": "models/tuscan-stone-well-pulley/tuscan-stone-well-pulley.mtl",
+    "png": "models/tuscan-stone-well-pulley/tuscan-stone-well-pulley.png"
+   },
+   "bytes": {
+    "glb": 412520,
+    "fbx": 193580,
+    "obj": 476208,
+    "mtl": 1337,
+    "png": 1111926
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 98,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 147.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "olive-oil-stone-mill",
+   "name_zh": "橄榄油石磨碾压机与接油陶钵",
+   "name_en": "Olive Oil Stone Mill",
+   "category": "榨油",
+   "description": "橄榄油石磨碾压机与接油陶钵（Olive Oil Stone Mill）：石块砌圆形碾槽内铺橄榄，两只立式石碾轮由橡木横梁绕中心木柱转动，出油石槽流入赤陶接油钵",
+   "appearance": "石块砌圆形碾槽内铺橄榄，两只立式石碾轮由橡木横梁绕中心木柱转动，出油石槽流入赤陶接油钵",
+   "dimensions": {
+    "x": 2.8,
+    "y": 1.745,
+    "z": 2.45,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2800.0,
+    2450.0,
+    1745.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7232,
+   "vertices": 10764,
+   "materials": 10,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_oil",
+    "tu_grape_dark",
+    "tu_olive",
+    "tu_oak_aged",
+    "tu_iron",
+    "tu_oak_dark",
+    "tu_terracotta",
+    "tu_terracotta_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/olive-oil-stone-mill/olive-oil-stone-mill.glb",
+    "fbx": "models/olive-oil-stone-mill/olive-oil-stone-mill.fbx",
+    "obj": "models/olive-oil-stone-mill/olive-oil-stone-mill.obj",
+    "mtl": "models/olive-oil-stone-mill/olive-oil-stone-mill.mtl",
+    "png": "models/olive-oil-stone-mill/olive-oil-stone-mill.png"
+   },
+   "bytes": {
+    "glb": 397616,
+    "fbx": 179612,
+    "obj": 422251,
+    "mtl": 1902,
+    "png": 1102659
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 108,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "terracotta-planter-cypress-olive",
+   "name_zh": "陶土浮雕花盆与地中海丝柏橄榄树",
+   "name_en": "Terracotta Planter Cypress Olive",
+   "category": "园艺",
+   "description": "陶土浮雕花盆与地中海丝柏橄榄树（Terracotta Planter Cypress Olive）：两只赤陶浮雕花盆（垂花饰与圆花饰），一盆高耸的地中海丝柏，一盆扭干橄榄树带银绿叶团与橄榄果",
+   "appearance": "两只赤陶浮雕花盆（垂花饰与圆花饰），一盆高耸的地中海丝柏，一盆扭干橄榄树带银绿叶团与橄榄果",
+   "dimensions": {
+    "x": 1.8274,
+    "y": 2.85,
+    "z": 1.0305,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1827.4,
+    1030.5,
+    2850.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 12188,
+   "vertices": 14130,
+   "materials": 8,
+   "material_names": [
+    "tu_terracotta",
+    "tu_soil",
+    "tu_terracotta_dark",
+    "tu_vine_stem",
+    "tu_cypress",
+    "tu_vine_leaf_dark",
+    "tu_olive",
+    "tu_olive_leaf"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/terracotta-planter-cypress-olive/terracotta-planter-cypress-olive.glb",
+    "fbx": "models/terracotta-planter-cypress-olive/terracotta-planter-cypress-olive.fbx",
+    "obj": "models/terracotta-planter-cypress-olive/terracotta-planter-cypress-olive.obj",
+    "mtl": "models/terracotta-planter-cypress-olive/terracotta-planter-cypress-olive.mtl",
+    "png": "models/terracotta-planter-cypress-olive/terracotta-planter-cypress-olive.png"
+   },
+   "bytes": {
+    "glb": 533204,
+    "fbx": 327260,
+    "obj": 742745,
+    "mtl": 1535,
+    "png": 1084836
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 123,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "cooper-workbench-hoop-rack",
+   "name_zh": "箍桶匠木工长凳与铁箍工具架",
+   "name_en": "Cooper Workbench Hoop Rack",
+   "category": "工坊",
+   "description": "箍桶匠木工长凳与铁箍工具架（Cooper Workbench Hoop Rack）：厚橡木长凳带木螺杆台钳，凳上刮刀、木槌、锛子与桶板，后方立架挂多只铁箍，旁边一只正在立板的半成品酒桶",
+   "appearance": "厚橡木长凳带木螺杆台钳，凳上刮刀、木槌、锛子与桶板，后方立架挂多只铁箍，旁边一只正在立板的半成品酒桶",
+   "dimensions": {
+    "x": 3.1959,
+    "y": 1.7,
+    "z": 1.1909,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3195.9,
+    1190.9,
+    1700.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4968,
+   "vertices": 6028,
+   "materials": 4,
+   "material_names": [
+    "tu_oak_aged",
+    "tu_oak_dark",
+    "tu_oak_light",
+    "tu_iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/cooper-workbench-hoop-rack/cooper-workbench-hoop-rack.glb",
+    "fbx": "models/cooper-workbench-hoop-rack/cooper-workbench-hoop-rack.fbx",
+    "obj": "models/cooper-workbench-hoop-rack/cooper-workbench-hoop-rack.obj",
+    "mtl": "models/cooper-workbench-hoop-rack/cooper-workbench-hoop-rack.mtl",
+    "png": "models/cooper-workbench-hoop-rack/cooper-workbench-hoop-rack.png"
+   },
+   "bytes": {
+    "glb": 226804,
+    "fbx": 133164,
+    "obj": 291461,
+    "mtl": 787,
+    "png": 1170633
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 76,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 140.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "lever-cork-bottling-press",
+   "name_zh": "手动杠杆软木塞压塞装瓶机",
+   "name_en": "Lever Cork Bottling Press",
+   "category": "装瓶",
+   "description": "手动杠杆软木塞压塞装瓶机（Lever Cork Bottling Press）：锻铁三足立柱压塞机，黄铜压头与漏斗，长杠杆带木球柄，台上酒瓶待压塞，旁边木箱装瓶与一钵软木塞",
+   "appearance": "锻铁三足立柱压塞机，黄铜压头与漏斗，长杠杆带木球柄，台上酒瓶待压塞，旁边木箱装瓶与一钵软木塞",
+   "dimensions": {
+    "x": 1.3455,
+    "y": 1.395,
+    "z": 1.285,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1345.5,
+    1285.0,
+    1395.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4216,
+   "vertices": 5844,
+   "materials": 10,
+   "material_names": [
+    "tu_iron",
+    "tu_brass",
+    "tu_bottle_glass",
+    "tu_cork",
+    "tu_label_ink",
+    "tu_label",
+    "tu_oak_light",
+    "tu_oak_aged",
+    "tu_bottle_red",
+    "tu_copper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/lever-cork-bottling-press/lever-cork-bottling-press.glb",
+    "fbx": "models/lever-cork-bottling-press/lever-cork-bottling-press.fbx",
+    "obj": "models/lever-cork-bottling-press/lever-cork-bottling-press.obj",
+    "mtl": "models/lever-cork-bottling-press/lever-cork-bottling-press.mtl",
+    "png": "models/lever-cork-bottling-press/lever-cork-bottling-press.png"
+   },
+   "bytes": {
+    "glb": 222132,
+    "fbx": 119628,
+    "obj": 263948,
+    "mtl": 1891,
+    "png": 1080429
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 83,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 140.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wrought-iron-cellar-chandelier",
+   "name_zh": "锻铁滚轮酒窖吊灯与蜡烛支架",
+   "name_en": "Wrought Iron Cellar Chandelier",
+   "category": "照明",
+   "description": "锻铁滚轮酒窖吊灯与蜡烛支架（Wrought Iron Cellar Chandelier）：锤纹黑锻铁车轮形吊灯，八支蜡烛立在接蜡盘上，内圈四支高位蜡烛，卷草托架，三股铁链汇到吊顶盘",
+   "appearance": "锤纹黑锻铁车轮形吊灯，八支蜡烛立在接蜡盘上，内圈四支高位蜡烛，卷草托架，三股铁链汇到吊顶盘",
+   "dimensions": {
+    "x": 1.15,
+    "y": 1.78,
+    "z": 1.15,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1150.0,
+    1150.0,
+    1780.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 11710,
+   "vertices": 15303,
+   "materials": 4,
+   "material_names": [
+    "tu_iron",
+    "tu_candle",
+    "tu_oak_dark",
+    "tu_flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wrought-iron-cellar-chandelier/wrought-iron-cellar-chandelier.glb",
+    "fbx": "models/wrought-iron-cellar-chandelier/wrought-iron-cellar-chandelier.fbx",
+    "obj": "models/wrought-iron-cellar-chandelier/wrought-iron-cellar-chandelier.obj",
+    "mtl": "models/wrought-iron-cellar-chandelier/wrought-iron-cellar-chandelier.mtl",
+    "png": "models/wrought-iron-cellar-chandelier/wrought-iron-cellar-chandelier.png"
+   },
+   "bytes": {
+    "glb": 564232,
+    "fbx": 322796,
+    "obj": 752805,
+    "mtl": 781,
+    "png": 1154972
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 173,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 130.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "estate-gate-pillar-bell",
+   "name_zh": "庄园石柱边界门墩与锻铁铜钟",
+   "name_en": "Estate Gate Pillar Bell",
+   "category": "庭院",
+   "description": "庄园石柱边界门墩与锻铁铜钟（Estate Gate Pillar Bell）：分层石灰岩门墩带檐口与石球顶，连一段矮石墙，锻铁卷草挑臂挂青铜钟与拉绳，抽象几何铜牌，铁门枢",
+   "appearance": "分层石灰岩门墩带檐口与石球顶，连一段矮石墙，锻铁卷草挑臂挂青铜钟与拉绳，抽象几何铜牌，铁门枢",
+   "dimensions": {
+    "x": 2.507,
+    "y": 2.66,
+    "z": 0.72,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2507.0,
+    720.0,
+    2660.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4372,
+   "vertices": 6124,
+   "materials": 9,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_terracotta_dark",
+    "tu_terracotta",
+    "tu_iron",
+    "tu_bronze_bell",
+    "tu_copper_dark",
+    "tu_rope",
+    "tu_brass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/estate-gate-pillar-bell/estate-gate-pillar-bell.glb",
+    "fbx": "models/estate-gate-pillar-bell/estate-gate-pillar-bell.fbx",
+    "obj": "models/estate-gate-pillar-bell/estate-gate-pillar-bell.obj",
+    "mtl": "models/estate-gate-pillar-bell/estate-gate-pillar-bell.mtl",
+    "png": "models/estate-gate-pillar-bell/estate-gate-pillar-bell.png"
+   },
+   "bytes": {
+    "glb": 230968,
+    "fbx": 123564,
+    "obj": 280225,
+    "mtl": 1721,
+    "png": 1107990
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 66,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wrought-iron-vine-cellar-gate",
+   "name_zh": "锻铁葡萄藤纹酒窖拱门栅栏",
+   "name_en": "Wrought Iron Vine Cellar Gate",
+   "category": "建筑",
+   "description": "锻铁葡萄藤纹酒窖拱门栅栏（Wrought Iron Vine Cellar Gate）：石砌门柱与楔石半圆拱内一对锻铁拱形门扇，竖栅与卷草葡萄藤纹，青铜葡萄串与叶饰，中央锁盒与环形把手",
+   "appearance": "石砌门柱与楔石半圆拱内一对锻铁拱形门扇，竖栅与卷草葡萄藤纹，青铜葡萄串与叶饰，中央锁盒与环形把手",
+   "dimensions": {
+    "x": 2.06,
+    "y": 2.604,
+    "z": 0.39,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2060.0,
+    390.0,
+    2604.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 10204,
+   "vertices": 15226,
+   "materials": 6,
+   "material_names": [
+    "tu_limestone_dark",
+    "tu_limestone",
+    "tu_iron",
+    "tu_bronze_bell",
+    "tu_copper_dark",
+    "tu_brass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：暖米灰石灰岩、赤陶砖红、深色陈年橡木、翠绿葡萄藤叶、深紫葡萄、藤编、软木为非金属，抛光紫铜/黄铜/青铜钟/锤纹黑锻铁为金属度 0.85–1.0；宝石红酒液、酒杯玻璃与深色酒瓶为 alpha 混合；蜡烛火焰与炉火带暖黄自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wrought-iron-vine-cellar-gate/wrought-iron-vine-cellar-gate.glb",
+    "fbx": "models/wrought-iron-vine-cellar-gate/wrought-iron-vine-cellar-gate.fbx",
+    "obj": "models/wrought-iron-vine-cellar-gate/wrought-iron-vine-cellar-gate.obj",
+    "mtl": "models/wrought-iron-vine-cellar-gate/wrought-iron-vine-cellar-gate.mtl",
+    "png": "models/wrought-iron-vine-cellar-gate/wrought-iron-vine-cellar-gate.png"
+   },
+   "bytes": {
+    "glb": 554444,
+    "fbx": 285852,
+    "obj": 701431,
+    "mtl": 1165,
+    "png": 1201829
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "tris_range": true,
+     "preview_ok": true
+    },
+    "islands": 190,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.3
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}
