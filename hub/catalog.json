@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:15:44.000Z",
+  "generatedAt": "2026-12-17T07:24:57.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 123,
-  "modelCount": 1740,
+  "packCount": 124,
+  "modelCount": 1756,
   "formatTotals": {
-    "glb": 1740,
+    "glb": 1756,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1458,
-    "obj": 1458
+    "fbx": 1474,
+    "obj": 1474
   },
   "packs": [
     {
@@ -67851,6 +67851,633 @@
             "fbx": 132300,
             "obj": 279643,
             "mtl": 2021
+          }
+        }
+      ]
+    },
+    {
+      "id": "art-deco-grand-hotel-lobby-pack",
+      "name": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+      "nameEn": "Art Deco Grand Hotel Lobby & Jazz Salon 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 15:03 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 78440,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/deco-revolving-brass-door",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "deco-revolving-brass-door",
+          "name": "黄铜玻璃旋转大门与扇形几何门楣",
+          "nameEn": "Deco Revolving Brass Door",
+          "description": "黄铜玻璃旋转大门与扇形几何门楣（Deco Revolving Brass Door）：约 3 米高的黄铜框架旋转门：四扇圆弧玻璃扇叶、中央黄铜立柱与推手，上方扇形放射纹几何门楣，两侧黑金大理石门柱与黄铜踢脚。",
+          "category": "入口",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2950,
+            "y": 2460,
+            "z": 3570,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3256,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/deco-revolving-brass-door/deco-revolving-brass-door.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/deco-revolving-brass-door/deco-revolving-brass-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/deco-revolving-brass-door/deco-revolving-brass-door.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/deco-revolving-brass-door/deco-revolving-brass-door.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/deco-revolving-brass-door/deco-revolving-brass-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211060,
+            "fbx": 80124,
+            "obj": 189345,
+            "mtl": 1335
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/sunburst-reception-desk",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "sunburst-reception-desk",
+          "name": "黑金大理石前台柜台与黄铜钥匙格背墙",
+          "nameEn": "Sunburst Reception Desk",
+          "description": "黑金大理石前台柜台与黄铜钥匙格背墙（Sunburst Reception Desk）：弧形黑金大理石前台：黄铜包边与凹槽立柱，台面台灯、登记簿与服务铃，背后放射纹黄铜钥匙格墙与几何镶板。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 3450,
+            "y": 2325,
+            "z": 2600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/sunburst-reception-desk/sunburst-reception-desk.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/sunburst-reception-desk/sunburst-reception-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/sunburst-reception-desk/sunburst-reception-desk.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/sunburst-reception-desk/sunburst-reception-desk.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/sunburst-reception-desk/sunburst-reception-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238944,
+            "fbx": 76972,
+            "obj": 184191,
+            "mtl": 2073
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/vintage-elevator-portal",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "vintage-elevator-portal",
+          "name": "复古黄铜雕花电梯门与半圆形指针楼层盘",
+          "nameEn": "Vintage Elevator Portal",
+          "description": "复古黄铜雕花电梯门与半圆形指针楼层盘（Vintage Elevator Portal）：双扇黄铜雕花电梯门带几何镂空与玻璃视窗，上方半圆楼层指针盘与暖光指示，侧边呼叫按钮黄铜面板。",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2160,
+            "y": 850,
+            "z": 3550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/vintage-elevator-portal/vintage-elevator-portal.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/vintage-elevator-portal/vintage-elevator-portal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/vintage-elevator-portal/vintage-elevator-portal.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/vintage-elevator-portal/vintage-elevator-portal.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/vintage-elevator-portal/vintage-elevator-portal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 289196,
+            "fbx": 94012,
+            "obj": 231183,
+            "mtl": 1696
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/tiered-crystal-chandelier",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "tiered-crystal-chandelier",
+          "name": "多层阶梯式水晶黄铜大堂吊灯",
+          "nameEn": "Tiered Crystal Chandelier",
+          "description": "多层阶梯式水晶黄铜大堂吊灯（Tiered Crystal Chandelier）：多层阶梯黄铜骨架吊灯：环形灯臂、垂吊水晶棱柱与暖白灯芯，顶盘吊链与底部垂饰，约 2.5 米高。",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 1793,
+            "y": 1793,
+            "z": 2580,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/tiered-crystal-chandelier/tiered-crystal-chandelier.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/tiered-crystal-chandelier/tiered-crystal-chandelier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/tiered-crystal-chandelier/tiered-crystal-chandelier.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/tiered-crystal-chandelier/tiered-crystal-chandelier.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/tiered-crystal-chandelier/tiered-crystal-chandelier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 841668,
+            "fbx": 263548,
+            "obj": 765998,
+            "mtl": 1143
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/brass-bellhop-luggage-cart",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "brass-bellhop-luggage-cart",
+          "name": "黄铜鸟笼行李推车与复古皮质手提箱组",
+          "nameEn": "Brass Bellhop Luggage Cart",
+          "description": "黄铜鸟笼行李推车与复古皮质手提箱组（Brass Bellhop Luggage Cart）：黄铜鸟笼式行李推车：四轮脚轮、弧顶笼架与横杆，车上堆叠复古棕色皮质手提箱与帽盒。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 1198,
+            "y": 650,
+            "z": 1975,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/brass-bellhop-luggage-cart/brass-bellhop-luggage-cart.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/brass-bellhop-luggage-cart/brass-bellhop-luggage-cart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/brass-bellhop-luggage-cart/brass-bellhop-luggage-cart.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/brass-bellhop-luggage-cart/brass-bellhop-luggage-cart.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/brass-bellhop-luggage-cart/brass-bellhop-luggage-cart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279972,
+            "fbx": 90236,
+            "obj": 214258,
+            "mtl": 1332
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/velvet-curved-lobby-sofa",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "velvet-curved-lobby-sofa",
+          "name": "祖母绿贝壳纹弧形丝绒沙发与黄铜茶几",
+          "nameEn": "Velvet Curved Lobby Sofa",
+          "description": "祖母绿贝壳纹弧形丝绒沙发与黄铜茶几（Velvet Curved Lobby Sofa）：贝壳纹弧形祖母绿丝绒沙发：黄铜靠背框与锥形脚，配圆形黑大理石茶几与黄铜三脚底座。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2193,
+            "y": 2769,
+            "z": 1170,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/velvet-curved-lobby-sofa/velvet-curved-lobby-sofa.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/velvet-curved-lobby-sofa/velvet-curved-lobby-sofa.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/velvet-curved-lobby-sofa/velvet-curved-lobby-sofa.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/velvet-curved-lobby-sofa/velvet-curved-lobby-sofa.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/velvet-curved-lobby-sofa/velvet-curved-lobby-sofa.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 359212,
+            "fbx": 129804,
+            "obj": 325716,
+            "mtl": 1526
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/lacquered-baby-grand-piano",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "lacquered-baby-grand-piano",
+          "name": "黑漆三角爵士钢琴、掀盖撑杆与琴凳",
+          "nameEn": "Lacquered Baby Grand Piano",
+          "description": "黑漆三角爵士钢琴、掀盖撑杆与琴凳（Lacquered Baby Grand Piano）：黑漆三角钢琴：象牙/乌木琴键、掀盖与黄铜撑杆、三脚与踏板，酒红丝绒琴凳与乐谱架。",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2300,
+            "y": 1900,
+            "z": 1150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/lacquered-baby-grand-piano/lacquered-baby-grand-piano.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/lacquered-baby-grand-piano/lacquered-baby-grand-piano.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/lacquered-baby-grand-piano/lacquered-baby-grand-piano.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/lacquered-baby-grand-piano/lacquered-baby-grand-piano.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/lacquered-baby-grand-piano/lacquered-baby-grand-piano.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 296228,
+            "fbx": 96508,
+            "obj": 232348,
+            "mtl": 2056
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/deco-jazz-cocktail-bar",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "deco-jazz-cocktail-bar",
+          "name": "凹槽黄铜吧台、阶梯酒架与高脚丝绒吧凳",
+          "nameEn": "Deco Jazz Cocktail Bar",
+          "description": "凹槽黄铜吧台、阶梯酒架与高脚丝绒吧凳（Deco Jazz Cocktail Bar）：弧形凹槽黄铜吧台与黑大理石台面，背后阶梯酒架摆玻璃酒瓶，前方三只酒红丝绒高脚吧凳。",
+          "category": "酒吧",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2790,
+            "y": 3587,
+            "z": 2300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6780,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/deco-jazz-cocktail-bar/deco-jazz-cocktail-bar.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/deco-jazz-cocktail-bar/deco-jazz-cocktail-bar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/deco-jazz-cocktail-bar/deco-jazz-cocktail-bar.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/deco-jazz-cocktail-bar/deco-jazz-cocktail-bar.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/deco-jazz-cocktail-bar/deco-jazz-cocktail-bar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 450836,
+            "fbx": 145596,
+            "obj": 365909,
+            "mtl": 2073
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/vintage-wooden-phone-booth",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "vintage-wooden-phone-booth",
+          "name": "复古胡桃木玻璃折叠门大堂电话亭与拨盘电话",
+          "nameEn": "Vintage Wooden Phone Booth",
+          "description": "复古胡桃木玻璃折叠门大堂电话亭与拨盘电话（Vintage Wooden Phone Booth）：胡桃木立式电话亭：玻璃折叠门、黄铜把手、内部拨盘电话、折叠座板与暖光顶灯。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 1227,
+            "y": 1020,
+            "z": 2710,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3044,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/vintage-wooden-phone-booth/vintage-wooden-phone-booth.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/vintage-wooden-phone-booth/vintage-wooden-phone-booth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/vintage-wooden-phone-booth/vintage-wooden-phone-booth.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/vintage-wooden-phone-booth/vintage-wooden-phone-booth.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/vintage-wooden-phone-booth/vintage-wooden-phone-booth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214760,
+            "fbx": 75628,
+            "obj": 167667,
+            "mtl": 2066
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/stepped-marble-lobby-fountain",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "stepped-marble-lobby-fountain",
+          "name": "阶梯几何大理石大堂室内喷泉池",
+          "nameEn": "Stepped Marble Lobby Fountain",
+          "description": "阶梯几何大理石大堂室内喷泉池（Stepped Marble Lobby Fountain）：多层阶梯黑白几何大理石喷泉：中央水柱、环形水池与黄铜出水口装饰。",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2800,
+            "y": 2800,
+            "z": 1825,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/stepped-marble-lobby-fountain/stepped-marble-lobby-fountain.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/stepped-marble-lobby-fountain/stepped-marble-lobby-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/stepped-marble-lobby-fountain/stepped-marble-lobby-fountain.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/stepped-marble-lobby-fountain/stepped-marble-lobby-fountain.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/stepped-marble-lobby-fountain/stepped-marble-lobby-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223568,
+            "fbx": 83900,
+            "obj": 196380,
+            "mtl": 1326
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/gilded-sunburst-console",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "gilded-sunburst-console",
+          "name": "金色放射纹壁镜与黑大理石玄关条案",
+          "nameEn": "Gilded Sunburst Console",
+          "description": "金色放射纹壁镜与黑大理石玄关条案（Gilded Sunburst Console）：金色放射纹圆形壁镜配黑大理石玄关条案，黄铜锥腿与几何托架，台上装饰花瓶。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2057,
+            "y": 569,
+            "z": 2820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3772,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/gilded-sunburst-console/gilded-sunburst-console.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/gilded-sunburst-console/gilded-sunburst-console.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/gilded-sunburst-console/gilded-sunburst-console.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/gilded-sunburst-console/gilded-sunburst-console.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/gilded-sunburst-console/gilded-sunburst-console.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 272000,
+            "fbx": 105244,
+            "obj": 244424,
+            "mtl": 1873
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/brass-palm-planter-urn",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "brass-palm-planter-urn",
+          "name": "几何凹槽黄铜大花钵与室内扇叶棕榈盆栽",
+          "nameEn": "Brass Palm Planter Urn",
+          "description": "几何凹槽黄铜大花钵与室内扇叶棕榈盆栽（Brass Palm Planter Urn）：几何凹槽黄铜大花钵立在黑大理石座上，内植扇叶棕榈与深浅绿叶。",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 1751,
+            "y": 1778,
+            "z": 1773,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/brass-palm-planter-urn/brass-palm-planter-urn.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/brass-palm-planter-urn/brass-palm-planter-urn.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/brass-palm-planter-urn/brass-palm-planter-urn.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/brass-palm-planter-urn/brass-palm-planter-urn.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/brass-palm-planter-urn/brass-palm-planter-urn.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 391980,
+            "fbx": 157868,
+            "obj": 400057,
+            "mtl": 1682
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/velvet-rope-brass-stanchions",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "velvet-rope-brass-stanchions",
+          "name": "黄铜礼宾立柱与酒红丝绒隔离带组",
+          "nameEn": "Velvet Rope Brass Stanchions",
+          "description": "黄铜礼宾立柱与酒红丝绒隔离带组（Velvet Rope Brass Stanchions）：一组黄铜礼宾立柱（球形顶、凹槽柱身、圆底盘）以酒红丝绒绳相连。",
+          "category": "礼宾",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 2760,
+            "y": 1630,
+            "z": 1120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/velvet-rope-brass-stanchions/velvet-rope-brass-stanchions.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/velvet-rope-brass-stanchions/velvet-rope-brass-stanchions.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/velvet-rope-brass-stanchions/velvet-rope-brass-stanchions.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/velvet-rope-brass-stanchions/velvet-rope-brass-stanchions.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/velvet-rope-brass-stanchions/velvet-rope-brass-stanchions.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 636124,
+            "fbx": 200604,
+            "obj": 553397,
+            "mtl": 1153
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/deco-staircase-balustrade",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "deco-staircase-balustrade",
+          "name": "装饰艺术镂空几何黄铜楼梯扶手与大理石踏步段",
+          "nameEn": "Deco Staircase Balustrade",
+          "description": "装饰艺术镂空几何黄铜楼梯扶手与大理石踏步段（Deco Staircase Balustrade）：一段大理石踏步配镂空几何黄铜栏杆与扶手，放射纹与阶梯母题装饰板。",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 3350,
+            "y": 1650,
+            "z": 2410,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/deco-staircase-balustrade/deco-staircase-balustrade.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/deco-staircase-balustrade/deco-staircase-balustrade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/deco-staircase-balustrade/deco-staircase-balustrade.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/deco-staircase-balustrade/deco-staircase-balustrade.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/deco-staircase-balustrade/deco-staircase-balustrade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320512,
+            "fbx": 98460,
+            "obj": 265962,
+            "mtl": 966
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/brass-coat-umbrella-stand",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "brass-coat-umbrella-stand",
+          "name": "古典黄铜大堂衣帽伞架与复古礼帽",
+          "nameEn": "Brass Coat Umbrella Stand",
+          "description": "古典黄铜大堂衣帽伞架与复古礼帽（Brass Coat Umbrella Stand）：古典黄铜衣帽伞架：圆环挂钩、伞桶底盘，挂着黑礼帽与收纳雨伞。",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 714,
+            "y": 700,
+            "z": 1810,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3804,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/brass-coat-umbrella-stand/brass-coat-umbrella-stand.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/brass-coat-umbrella-stand/brass-coat-umbrella-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/brass-coat-umbrella-stand/brass-coat-umbrella-stand.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/brass-coat-umbrella-stand/brass-coat-umbrella-stand.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/brass-coat-umbrella-stand/brass-coat-umbrella-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265772,
+            "fbx": 97180,
+            "obj": 235979,
+            "mtl": 1529
+          }
+        },
+        {
+          "id": "art-deco-grand-hotel-lobby-pack/geometric-terrazzo-medallion",
+          "packId": "art-deco-grand-hotel-lobby-pack",
+          "packName": "装饰艺术大酒店大堂与爵士沙龙 3D 资产包",
+          "slug": "geometric-terrazzo-medallion",
+          "name": "黑金白水磨石几何放射纹大堂地花模块",
+          "nameEn": "Geometric Terrazzo Medallion",
+          "description": "黑金白水磨石几何放射纹大堂地花模块（Geometric Terrazzo Medallion）：圆形黑金白水磨石地花：放射纹几何拼花、黄铜嵌条与中央星形纹章（无文字）。",
+          "category": "地面",
+          "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；吊灯/台灯灯芯用 emissive，玻璃与水晶用半透明 BLEND）",
+          "dimensions": {
+            "x": 3200,
+            "y": 3200,
+            "z": 70,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3740,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../art-deco-grand-hotel-lobby-pack/models/geometric-terrazzo-medallion/geometric-terrazzo-medallion.png",
+          "formats": {
+            "glb": "../art-deco-grand-hotel-lobby-pack/models/geometric-terrazzo-medallion/geometric-terrazzo-medallion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../art-deco-grand-hotel-lobby-pack/models/geometric-terrazzo-medallion/geometric-terrazzo-medallion.fbx",
+            "obj": "../art-deco-grand-hotel-lobby-pack/models/geometric-terrazzo-medallion/geometric-terrazzo-medallion.obj",
+            "mtl": "../art-deco-grand-hotel-lobby-pack/models/geometric-terrazzo-medallion/geometric-terrazzo-medallion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 262296,
+            "fbx": 89660,
+            "obj": 206118,
+            "mtl": 1712
           }
         }
       ]
