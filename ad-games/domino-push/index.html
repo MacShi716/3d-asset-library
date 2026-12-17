@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>推倒多米诺 · 补上断口，一推到底</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关">☰</button>
+    <div class="chip title" id="lvlChip">第 1 关</div>
+    <div class="chip stars" id="starChip">⭐ 0</div>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <button id="btnRestart" class="iconbtn" type="button" aria-label="重来">🔄</button>
+  </header>
+  <div id="toast" class="toast"></div>
+  <div id="keysHint" class="keys">键盘：空格 推倒　R 重来　C 清空　M 静音</div>
+  <footer id="bottombar">
+    <button id="btnClear" type="button">清空</button>
+    <div class="chip" id="invChip">骨牌 0/0</div>
+    <button id="btnPush" class="primary" type="button">▶ 推倒！</button>
+  </footer>
+
+  <div id="menu" class="overlay">
+    <div class="panel dialog">
+      <h1 class="gameTitle">🁢 推倒多米诺</h1>
+      <p class="lead">点空位补上骨牌，再点一下（或按「推倒」）推倒第一块，让连锁撞响终点的铃铛！骨牌放得越省，星星越多。</p>
+      <div id="grid" class="grid"></div>
+      <p class="sum" id="sum">已拿到 0 / 84 颗星</p>
+    </div>
+  </div>
+
+  <div id="result" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="resTitle">🎉 铃铛响啦！</h2>
+      <div id="resStars" class="starsBig">★★★</div>
+      <p id="resText" class="lead"></p>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">🔄 再试一次</button>
+        <button id="btnList" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
