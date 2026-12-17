@@ -1,0 +1,1199 @@
+{
+ "name": "venetian-canal-plaza-pack",
+ "title_zh": "威尼斯水城运河广场与贡多拉 3D 资产包",
+ "title_en": "Venetian Canal Plaza & Gondola 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 14:38 KST",
+ "asset_type": "游戏/影视实时渲染静态资产（非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型、贴图或参考网格。",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 132792,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "contact_sheet": "previews/contact_sheet.png",
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "venetian-gondola-boat",
+   "name_zh": "威尼斯传统黑漆金饰贡多拉小船与船桨",
+   "name_en": "Venetian Gondola & Oar",
+   "category": "船只",
+   "description": "威尼斯传统黑漆金饰贡多拉小船与船桨（Venetian Gondola & Oar）：约 10.8 米长的不对称黑漆贡多拉：空心船壳带船底弧线，船首六齿铁梳（ferro）与船尾翘尾，金色舷线和侧饰，船首/船尾小甲板，红丝绒靠背座椅与坐垫、金色卷涡扶手饰，红色地毯与金条，胡桃木叉形桨架（forcola）搭着长桨，船首一盏琥珀小灯。",
+   "appearance": "约 10.8 米长的不对称黑漆贡多拉：空心船壳带船底弧线，船首六齿铁梳（ferro）与船尾翘尾，金色舷线和侧饰，船首/船尾小甲板，红丝绒靠背座椅与坐垫、金色卷涡扶手饰，红色地毯与金条，胡桃木叉形桨架（forcola）搭着长桨，船首一盏琥珀小灯",
+   "dimensions": {
+    "x": 12.746,
+    "y": 2.014,
+    "z": 1.862,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    12746.0,
+    1862.0,
+    2014.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 14239,
+   "triangles": 6864,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "lacquer_black",
+    "gold",
+    "wood_walnut",
+    "galvanized",
+    "velvet_red",
+    "wood_oak",
+    "wood_teak",
+    "brass",
+    "glass_amber",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/venetian-gondola-boat/venetian-gondola-boat.glb",
+    "fbx": "models/venetian-gondola-boat/venetian-gondola-boat.fbx",
+    "obj": "models/venetian-gondola-boat/venetian-gondola-boat.obj",
+    "mtl": "models/venetian-gondola-boat/venetian-gondola-boat.mtl",
+    "png": "models/venetian-gondola-boat/venetian-gondola-boat.png"
+   },
+   "bytes": {
+    "glb": 506676,
+    "fbx": 189964,
+    "obj": 479728,
+    "mtl": 1880,
+    "png": 1011453
+   }
+  },
+  {
+   "slug": "stone-canal-footbridge",
+   "name_zh": "威尼斯拱形石砌运河人行小桥",
+   "name_en": "Stone Canal Footbridge",
+   "category": "建筑",
+   "description": "威尼斯拱形石砌运河人行小桥（Stone Canal Footbridge）：约 8.3 米长、2.2 米宽的红砖拱桥：椭圆拱券，两侧伊斯特拉石拱圈楔石与拱心石，两边各 10 级台阶（石踏面与石条踏沿），桥顶平台，两侧石座、宝瓶栏杆、压顶与四根带石球的端柱，两端石桥台。",
+   "appearance": "约 8.3 米长、2.2 米宽的红砖拱桥：椭圆拱券，两侧伊斯特拉石拱圈楔石与拱心石，两边各 10 级台阶（石踏面与石条踏沿），桥顶平台，两侧石座、宝瓶栏杆、压顶与四根带石球的端柱，两端石桥台",
+   "dimensions": {
+    "x": 8.32,
+    "y": 2.99,
+    "z": 2.33,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    8320.0,
+    2330.0,
+    2990.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 24922,
+   "triangles": 12772,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 3,
+   "material_names": [
+    "brick_red",
+    "istrian_stone",
+    "istrian_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/stone-canal-footbridge/stone-canal-footbridge.glb",
+    "fbx": "models/stone-canal-footbridge/stone-canal-footbridge.fbx",
+    "obj": "models/stone-canal-footbridge/stone-canal-footbridge.obj",
+    "mtl": "models/stone-canal-footbridge/stone-canal-footbridge.mtl",
+    "png": "models/stone-canal-footbridge/stone-canal-footbridge.png"
+   },
+   "bytes": {
+    "glb": 877212,
+    "fbx": 209212,
+    "obj": 678942,
+    "mtl": 605,
+    "png": 1075906
+   }
+  },
+  {
+   "slug": "striped-mooring-pali",
+   "name_zh": "红白蓝螺旋条纹运河系船木桩组与缆绳",
+   "name_en": "Striped Mooring Poles",
+   "category": "码头",
+   "description": "红白蓝螺旋条纹运河系船木桩组与缆绳（Striped Mooring Poles）：青苔石基座上三根高低不同的系船木桩：白漆桩身缠红色或蓝色螺旋条纹，底部风化木段，彩色尖顶加金球与金箍，两道铁箍把三根桩绑在一起，一根桩缠着绳圈，缆绳垂到地面绕成绳卷，基座上一只系船铁环。",
+   "appearance": "青苔石基座上三根高低不同的系船木桩：白漆桩身缠红色或蓝色螺旋条纹，底部风化木段，彩色尖顶加金球与金箍，两道铁箍把三根桩绑在一起，一根桩缠着绳圈，缆绳垂到地面绕成绳卷，基座上一只系船铁环",
+   "dimensions": {
+    "x": 1.5,
+    "y": 4.31,
+    "z": 1.22,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    1220.0,
+    4310.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 25423,
+   "triangles": 12152,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "mossy_stone",
+    "istrian_dark",
+    "paint_white",
+    "wood_weathered",
+    "paint_red",
+    "gold",
+    "paint_blue",
+    "iron_black",
+    "rope"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/striped-mooring-pali/striped-mooring-pali.glb",
+    "fbx": "models/striped-mooring-pali/striped-mooring-pali.fbx",
+    "obj": "models/striped-mooring-pali/striped-mooring-pali.obj",
+    "mtl": "models/striped-mooring-pali/striped-mooring-pali.mtl",
+    "png": "models/striped-mooring-pali/striped-mooring-pali.png"
+   },
+   "bytes": {
+    "glb": 894936,
+    "fbx": 273052,
+    "obj": 754438,
+    "mtl": 1698,
+    "png": 1052187
+   }
+  },
+  {
+   "slug": "venetian-canal-lamp-post",
+   "name_zh": "威尼斯古典铸铁三头运河广场路灯",
+   "name_en": "Venetian Three-Head Lamp Post",
+   "category": "灯具",
+   "description": "威尼斯古典铸铁三头运河广场路灯（Venetian Three-Head Lamp Post）：约 3.7 米高的深绿铸铁路灯：伊斯特拉石方座，八角车花底座带金色叶饰，凹槽灯柱与金环，三支卷涡灯臂各吊一盏六角琥珀玻璃灯笼（铁肋、暖光灯芯、灯帽与金顶），柱顶金色尖饰。",
+   "appearance": "约 3.7 米高的深绿铸铁路灯：伊斯特拉石方座，八角车花底座带金色叶饰，凹槽灯柱与金环，三支卷涡灯臂各吊一盏六角琥珀玻璃灯笼（铁肋、暖光灯芯、灯帽与金顶），柱顶金色尖饰",
+   "dimensions": {
+    "x": 1.414,
+    "y": 3.68,
+    "z": 1.27,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1414.0,
+    1270.0,
+    3680.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 6757,
+   "triangles": 3340,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "istrian_stone",
+    "istrian_dark",
+    "iron_green",
+    "gold",
+    "glass_amber",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/venetian-canal-lamp-post/venetian-canal-lamp-post.glb",
+    "fbx": "models/venetian-canal-lamp-post/venetian-canal-lamp-post.fbx",
+    "obj": "models/venetian-canal-lamp-post/venetian-canal-lamp-post.obj",
+    "mtl": "models/venetian-canal-lamp-post/venetian-canal-lamp-post.mtl",
+    "png": "models/venetian-canal-lamp-post/venetian-canal-lamp-post.png"
+   },
+   "bytes": {
+    "glb": 242136,
+    "fbx": 93820,
+    "obj": 219485,
+    "mtl": 1153,
+    "png": 1030835
+   }
+  },
+  {
+   "slug": "marble-plaza-wellhead",
+   "name_zh": "威尼斯广场雕花大理石古井口与铁艺盖",
+   "name_en": "Marble Plaza Wellhead",
+   "category": "广场",
+   "description": "威尼斯广场雕花大理石古井口与铁艺盖（Marble Plaza Wellhead）：三级八角石台上的大理石井口：下窄上宽的方形井身，四面玫瑰色浮雕板（圆环、圆盘、卷叶）、上缘饰带与玫瑰色齿饰，四角涡卷，井口水面上盖着放射铁条与卷草的铁艺盖（中央铁环、合页），上方铁拱架挂青铜滑轮和吊绳，旁边一只紫铜水桶。",
+   "appearance": "三级八角石台上的大理石井口：下窄上宽的方形井身，四面玫瑰色浮雕板（圆环、圆盘、卷叶）、上缘饰带与玫瑰色齿饰，四角涡卷，井口水面上盖着放射铁条与卷草的铁艺盖（中央铁环、合页），上方铁拱架挂青铜滑轮和吊绳，旁边一只紫铜水桶",
+   "dimensions": {
+    "x": 2.31,
+    "y": 2.115,
+    "z": 2.31,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2310.0,
+    2310.0,
+    2115.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 12401,
+   "triangles": 6148,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "istrian_stone",
+    "istrian_dark",
+    "marble_white",
+    "water",
+    "marble_rose",
+    "iron_black",
+    "bronze",
+    "rope",
+    "copper"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/marble-plaza-wellhead/marble-plaza-wellhead.glb",
+    "fbx": "models/marble-plaza-wellhead/marble-plaza-wellhead.fbx",
+    "obj": "models/marble-plaza-wellhead/marble-plaza-wellhead.obj",
+    "mtl": "models/marble-plaza-wellhead/marble-plaza-wellhead.mtl",
+    "png": "models/marble-plaza-wellhead/marble-plaza-wellhead.png"
+   },
+   "bytes": {
+    "glb": 442488,
+    "fbx": 158604,
+    "obj": 432992,
+    "mtl": 1694,
+    "png": 1062874
+   }
+  },
+  {
+   "slug": "canal-cafe-bistro-set",
+   "name_zh": "运河畔露天咖啡馆圆桌与铁艺椅双人组",
+   "name_en": "Canal Café Bistro Set",
+   "category": "家具",
+   "description": "运河畔露天咖啡馆圆桌与铁艺椅双人组（Canal Café Bistro Set）：白大理石圆桌（黄铜包边）立在深绿铸铁三脚卷涡底座上，桌上两杯配碟的咖啡与小勺、钴蓝玻璃花瓶插红花、点心盘、糖罐和菜单夹；两把铸铁卷草椅，暗红丝绒圆坐垫带金边，弧形椅背带心形卷涡和丝绒靠垫。",
+   "appearance": "白大理石圆桌（黄铜包边）立在深绿铸铁三脚卷涡底座上，桌上两杯配碟的咖啡与小勺、钴蓝玻璃花瓶插红花、点心盘、糖罐和菜单夹；两把铸铁卷草椅，暗红丝绒圆坐垫带金边，弧形椅背带心形卷涡和丝绒靠垫",
+   "dimensions": {
+    "x": 1.747,
+    "y": 1.122,
+    "z": 0.724,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1747.0,
+    724.0,
+    1122.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 14149,
+   "triangles": 7136,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 17,
+   "material_names": [
+    "iron_green",
+    "marble_white",
+    "brass",
+    "ceramic_white",
+    "wood_walnut",
+    "galvanized",
+    "glass_cobalt",
+    "stem_green",
+    "flower_red",
+    "flower_yellow",
+    "leaf_green",
+    "ceramic_blue",
+    "cone",
+    "gelato_choc",
+    "paper_white",
+    "velvet_red",
+    "gold"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/canal-cafe-bistro-set/canal-cafe-bistro-set.glb",
+    "fbx": "models/canal-cafe-bistro-set/canal-cafe-bistro-set.fbx",
+    "obj": "models/canal-cafe-bistro-set/canal-cafe-bistro-set.obj",
+    "mtl": "models/canal-cafe-bistro-set/canal-cafe-bistro-set.mtl",
+    "png": "models/canal-cafe-bistro-set/canal-cafe-bistro-set.png"
+   },
+   "bytes": {
+    "glb": 511952,
+    "fbx": 193068,
+    "obj": 468577,
+    "mtl": 3171,
+    "png": 1100246
+   }
+  },
+  {
+   "slug": "gothic-balcony-window",
+   "name_zh": "威尼斯哥特式尖拱石雕阳台与百叶木窗",
+   "name_en": "Gothic Balcony Window",
+   "category": "建筑",
+   "description": "威尼斯哥特式尖拱石雕阳台与百叶木窗（Gothic Balcony Window）：约 3.2×4.2 米的玫瑰色灰泥墙段：三联尖拱窗（胡桃木窗框、玻璃与铁格），伊斯特拉石尖拱窗套和尖顶饰，大理石细柱，两个四叶饰圆窗，石窗框、檐口与齿饰；左右两扇打开的绿色百叶木窗，下方石阳台由四只石托架支撑，带大理石宝瓶栏杆与石压顶。",
+   "appearance": "约 3.2×4.2 米的玫瑰色灰泥墙段：三联尖拱窗（胡桃木窗框、玻璃与铁格），伊斯特拉石尖拱窗套和尖顶饰，大理石细柱，两个四叶饰圆窗，石窗框、檐口与齿饰；左右两扇打开的绿色百叶木窗，下方石阳台由四只石托架支撑，带大理石宝瓶栏杆与石压顶",
+   "dimensions": {
+    "x": 3.3,
+    "y": 4.2,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3300.0,
+    1200.0,
+    4200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 16154,
+   "triangles": 8392,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "stucco_rose",
+    "istrian_dark",
+    "wood_walnut",
+    "glass_clear",
+    "iron_black",
+    "istrian_stone",
+    "marble_white",
+    "wood_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/gothic-balcony-window/gothic-balcony-window.glb",
+    "fbx": "models/gothic-balcony-window/gothic-balcony-window.fbx",
+    "obj": "models/gothic-balcony-window/gothic-balcony-window.obj",
+    "mtl": "models/gothic-balcony-window/gothic-balcony-window.mtl",
+    "png": "models/gothic-balcony-window/gothic-balcony-window.png"
+   },
+   "bytes": {
+    "glb": 575124,
+    "fbx": 158428,
+    "obj": 470082,
+    "mtl": 1531,
+    "png": 1132247
+   }
+  },
+  {
+   "slug": "carnival-mask-display-stand",
+   "name_zh": "威尼斯狂欢节面具彩羽展示陈列架",
+   "name_en": "Carnival Mask Display Stand",
+   "category": "陈列",
+   "description": "威尼斯狂欢节面具彩羽展示陈列架（Carnival Mask Display Stand）：胡桃木展示板（暗红丝绒背板、金色横条、雕花顶冠与金球）上挂三排九只面具：金/红/蓝/白色半脸面具（黑色眼孔、金边、红紫青白羽毛）和全脸面具；前方小桌上两个丝绒人台头像戴着插羽面具，中间丝绒台上斜放一只带手柄的面具。",
+   "appearance": "胡桃木展示板（暗红丝绒背板、金色横条、雕花顶冠与金球）上挂三排九只面具：金/红/蓝/白色半脸面具（黑色眼孔、金边、红紫青白羽毛）和全脸面具；前方小桌上两个丝绒人台头像戴着插羽面具，中间丝绒台上斜放一只带手柄的面具",
+   "dimensions": {
+    "x": 1.214,
+    "y": 2.22,
+    "z": 0.83,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1214.0,
+    830.0,
+    2220.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 26910,
+   "triangles": 12716,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "wood_walnut",
+    "gold",
+    "velvet_red",
+    "brass",
+    "mask_gold",
+    "lacquer_black",
+    "feather_red",
+    "feather_white",
+    "feather_purple",
+    "feather_teal",
+    "mask_white",
+    "mask_red",
+    "mask_blue"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/carnival-mask-display-stand/carnival-mask-display-stand.glb",
+    "fbx": "models/carnival-mask-display-stand/carnival-mask-display-stand.fbx",
+    "obj": "models/carnival-mask-display-stand/carnival-mask-display-stand.obj",
+    "mtl": "models/carnival-mask-display-stand/carnival-mask-display-stand.mtl",
+    "png": "models/carnival-mask-display-stand/carnival-mask-display-stand.png"
+   },
+   "bytes": {
+    "glb": 950060,
+    "fbx": 272524,
+    "obj": 739686,
+    "mtl": 2437,
+    "png": 1131074
+   }
+  },
+  {
+   "slug": "murano-glass-chandelier",
+   "name_zh": "穆拉诺彩绘吹制玻璃吊灯",
+   "name_en": "Murano Glass Chandelier",
+   "category": "灯具",
+   "description": "穆拉诺彩绘吹制玻璃吊灯（Murano Glass Chandelier）：约 1.9 米高的吊灯：从吊顶盘垂下金色链节，中央是乳白、宝石红、透明、钴蓝玻璃节与金环叠成的玻璃柱，下坠钴蓝玻璃垂饰；上层 6 支琥珀色、下层 8 支透明玻璃 S 形灯臂，末端带玻璃灯盘、乳白蜡烛和暖光火苗；灯臂上有翠绿玻璃叶、红/琥珀/蓝玻璃花和玻璃尖垂饰。",
+   "appearance": "约 1.9 米高的吊灯：从吊顶盘垂下金色链节，中央是乳白、宝石红、透明、钴蓝玻璃节与金环叠成的玻璃柱，下坠钴蓝玻璃垂饰；上层 6 支琥珀色、下层 8 支透明玻璃 S 形灯臂，末端带玻璃灯盘、乳白蜡烛和暖光火苗；灯臂上有翠绿玻璃叶、红/琥珀/蓝玻璃花和玻璃尖垂饰",
+   "dimensions": {
+    "x": 1.19,
+    "y": 1.73,
+    "z": 1.186,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1190.0,
+    1186.0,
+    1730.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 29298,
+   "triangles": 13964,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "glass_cobalt",
+    "glass_milk",
+    "gold",
+    "glass_ruby",
+    "glass_clear",
+    "lamp_glow",
+    "galvanized",
+    "glass_emerald",
+    "glass_amber"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/murano-glass-chandelier/murano-glass-chandelier.glb",
+    "fbx": "models/murano-glass-chandelier/murano-glass-chandelier.fbx",
+    "obj": "models/murano-glass-chandelier/murano-glass-chandelier.obj",
+    "mtl": "models/murano-glass-chandelier/murano-glass-chandelier.mtl",
+    "png": "models/murano-glass-chandelier/murano-glass-chandelier.png"
+   },
+   "bytes": {
+    "glb": 1030460,
+    "fbx": 317884,
+    "obj": 901195,
+    "mtl": 1707,
+    "png": 1108393
+   }
+  },
+  {
+   "slug": "canal-stone-balustrade",
+   "name_zh": "运河沿岸雕花大理石石栏杆与阶梯段",
+   "name_en": "Canal Stone Balustrade & Steps",
+   "category": "建筑",
+   "description": "运河沿岸雕花大理石石栏杆与阶梯段（Canal Stone Balustrade & Steps）：运河岸段：红砖驳岸带伊斯特拉石护面、青苔水痕与石压顶，顶面铺深浅石板；前沿 13 根大理石宝瓶柱、石座、双层压顶和三根带石瓶顶的端柱（玫瑰色嵌板），左端栏杆转角，右侧 5 级石阶下到水边，岸壁上两只系船铁环。",
+   "appearance": "运河岸段：红砖驳岸带伊斯特拉石护面、青苔水痕与石压顶，顶面铺深浅石板；前沿 13 根大理石宝瓶柱、石座、双层压顶和三根带石瓶顶的端柱（玫瑰色嵌板），左端栏杆转角，右侧 5 级石阶下到水边，岸壁上两只系船铁环",
+   "dimensions": {
+    "x": 4.59,
+    "y": 2.1,
+    "z": 1.54,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4590.0,
+    1540.0,
+    2100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 9269,
+   "triangles": 4788,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "brick_red",
+    "istrian_dark",
+    "istrian_stone",
+    "mossy_stone",
+    "marble_white",
+    "marble_rose",
+    "iron_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/canal-stone-balustrade/canal-stone-balustrade.glb",
+    "fbx": "models/canal-stone-balustrade/canal-stone-balustrade.fbx",
+    "obj": "models/canal-stone-balustrade/canal-stone-balustrade.obj",
+    "mtl": "models/canal-stone-balustrade/canal-stone-balustrade.mtl",
+    "png": "models/canal-stone-balustrade/canal-stone-balustrade.png"
+   },
+   "bytes": {
+    "glb": 332216,
+    "fbx": 97052,
+    "obj": 243978,
+    "mtl": 1344,
+    "png": 1054343
+   }
+  },
+  {
+   "slug": "wooden-gelato-cart",
+   "name_zh": "威尼斯古典遮阳篷意式手工冰淇淋木推车",
+   "name_en": "Wooden Gelato Cart",
+   "category": "摊位",
+   "description": "威尼斯古典遮阳篷意式手工冰淇淋木推车（Wooden Gelato Cart）：奶油色木推车：薄荷绿嵌板、金色圆环饰、绿色包边，两只铁箍辐条木轮、前支腿与黄铜推把；顶部不锈钢冷柜里有六桶冰淇淋（粉、巧克力、薄荷、柠檬、香草、莓果），斜玻璃挡板，甜筒架、勺子和餐巾；四根黄铜杆撑起红白条纹拱形遮阳篷，带扇形垂边。",
+   "appearance": "奶油色木推车：薄荷绿嵌板、金色圆环饰、绿色包边，两只铁箍辐条木轮、前支腿与黄铜推把；顶部不锈钢冷柜里有六桶冰淇淋（粉、巧克力、薄荷、柠檬、香草、莓果），斜玻璃挡板，甜筒架、勺子和餐巾；四根黄铜杆撑起红白条纹拱形遮阳篷，带扇形垂边",
+   "dimensions": {
+    "x": 1.926,
+    "y": 2.128,
+    "z": 0.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1926.0,
+    900.0,
+    2128.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 17496,
+   "triangles": 8544,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 19,
+   "material_names": [
+    "paint_cream",
+    "wood_green",
+    "paint_mint",
+    "gold",
+    "wood_walnut",
+    "iron_black",
+    "brass",
+    "galvanized",
+    "gelato_pink",
+    "gelato_choc",
+    "gelato_mint",
+    "gelato_lemon",
+    "gelato_vanilla",
+    "fruit_red",
+    "glass_clear",
+    "cone",
+    "paper_white",
+    "fabric_stripe_r",
+    "fabric_stripe_w"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/wooden-gelato-cart/wooden-gelato-cart.glb",
+    "fbx": "models/wooden-gelato-cart/wooden-gelato-cart.fbx",
+    "obj": "models/wooden-gelato-cart/wooden-gelato-cart.obj",
+    "mtl": "models/wooden-gelato-cart/wooden-gelato-cart.mtl",
+    "png": "models/wooden-gelato-cart/wooden-gelato-cart.png"
+   },
+   "bytes": {
+    "glb": 629124,
+    "fbx": 188828,
+    "obj": 489831,
+    "mtl": 3543,
+    "png": 1097275
+   }
+  },
+  {
+   "slug": "canal-water-taxi-pier",
+   "name_zh": "木质水城码头登船浮台与系缆柱",
+   "name_en": "Canal Water-Taxi Pier",
+   "category": "码头",
+   "description": "木质水城码头登船浮台与系缆柱（Canal Water-Taxi Pier）：约 4×2.4 米的浮动码头：六只白色浮筒、木龙骨、深浅柚木甲板条、胡桃木边梁与橡胶护舷；五根带黄铜顶帽的木系船柱，两道下垂的绳栏，三只铸铁系缆桩和一圈缆绳；一侧斜放的登船跳板，另有红白救生圈架、铸铁码头灯和候船长凳。",
+   "appearance": "约 4×2.4 米的浮动码头：六只白色浮筒、木龙骨、深浅柚木甲板条、胡桃木边梁与橡胶护舷；五根带黄铜顶帽的木系船柱，两道下垂的绳栏，三只铸铁系缆桩和一圈缆绳；一侧斜放的登船跳板，另有红白救生圈架、铸铁码头灯和候船长凳",
+   "dimensions": {
+    "x": 5.22,
+    "y": 3.005,
+    "z": 2.54,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    5220.0,
+    2540.0,
+    3005.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 14187,
+   "triangles": 7248,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "paint_white",
+    "galvanized",
+    "wood_weathered",
+    "wood_oak",
+    "wood_teak",
+    "wood_walnut",
+    "rubber_black",
+    "brass",
+    "rope",
+    "iron_black",
+    "paint_red",
+    "iron_green",
+    "glass_amber",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/canal-water-taxi-pier/canal-water-taxi-pier.glb",
+    "fbx": "models/canal-water-taxi-pier/canal-water-taxi-pier.fbx",
+    "obj": "models/canal-water-taxi-pier/canal-water-taxi-pier.obj",
+    "mtl": "models/canal-water-taxi-pier/canal-water-taxi-pier.mtl",
+    "png": "models/canal-water-taxi-pier/canal-water-taxi-pier.png"
+   },
+   "bytes": {
+    "glb": 511124,
+    "fbx": 164796,
+    "obj": 416741,
+    "mtl": 2617,
+    "png": 1078456
+   }
+  },
+  {
+   "slug": "stone-lion-column-plinth",
+   "name_zh": "威尼斯风格石雕翼狮纹章立柱台座",
+   "name_en": "Winged Lion Column Plinth",
+   "category": "雕塑",
+   "description": "威尼斯风格石雕翼狮纹章立柱台座（Winged Lion Column Plinth）：约 5.5 米高：三级石台、方形基座四面带玫瑰色嵌板、圆环、无文字盾形或圆形纹章和卷叶，石柱础、玫瑰色石柱、叶饰柱头和顶板，顶上青铜翼狮（鬃毛、金色眼睛、双翼、上扬的尾巴，前爪按着一本无字的书）。",
+   "appearance": "约 5.5 米高：三级石台、方形基座四面带玫瑰色嵌板、圆环、无文字盾形或圆形纹章和卷叶，石柱础、玫瑰色石柱、叶饰柱头和顶板，顶上青铜翼狮（鬃毛、金色眼睛、双翼、上扬的尾巴，前爪按着一本无字的书）",
+   "dimensions": {
+    "x": 2.0,
+    "y": 5.47,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    2000.0,
+    5470.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 15338,
+   "triangles": 7144,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "istrian_stone",
+    "istrian_dark",
+    "marble_rose",
+    "bronze",
+    "iron_black",
+    "gold"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/stone-lion-column-plinth/stone-lion-column-plinth.glb",
+    "fbx": "models/stone-lion-column-plinth/stone-lion-column-plinth.fbx",
+    "obj": "models/stone-lion-column-plinth/stone-lion-column-plinth.obj",
+    "mtl": "models/stone-lion-column-plinth/stone-lion-column-plinth.mtl",
+    "png": "models/stone-lion-column-plinth/stone-lion-column-plinth.png"
+   },
+   "bytes": {
+    "glb": 539544,
+    "fbx": 177036,
+    "obj": 491950,
+    "mtl": 1150,
+    "png": 1030607
+   }
+  },
+  {
+   "slug": "terracotta-flower-balcony-box",
+   "name_zh": "窗台雕花石槽与垂吊天竺葵花箱",
+   "name_en": "Carved Stone Balcony Flower Box",
+   "category": "植物",
+   "description": "窗台雕花石槽与垂吊天竺葵花箱（Carved Stone Balcony Flower Box）：两只涡卷石托架托着伊斯特拉石托板和上宽下窄的雕花石槽（玫瑰花饰、垂花弧线、卷叶），槽里铺土，种着六丛天竺葵（深浅绿叶与红/粉/白花球），五条垂吊枝蔓从槽前沿垂下，末端开着粉花。",
+   "appearance": "两只涡卷石托架托着伊斯特拉石托板和上宽下窄的雕花石槽（玫瑰花饰、垂花弧线、卷叶），槽里铺土，种着六丛天竺葵（深浅绿叶与红/粉/白花球），五条垂吊枝蔓从槽前沿垂下，末端开着粉花",
+   "dimensions": {
+    "x": 1.3,
+    "y": 0.849,
+    "z": 0.497,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1300.0,
+    497.0,
+    849.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 22744,
+   "triangles": 10212,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "istrian_stone",
+    "istrian_dark",
+    "soil",
+    "leaf_dark",
+    "leaf_green",
+    "stem_green",
+    "flower_red",
+    "flower_yellow",
+    "flower_pink",
+    "flower_white"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/terracotta-flower-balcony-box/terracotta-flower-balcony-box.glb",
+    "fbx": "models/terracotta-flower-balcony-box/terracotta-flower-balcony-box.fbx",
+    "obj": "models/terracotta-flower-balcony-box/terracotta-flower-balcony-box.obj",
+    "mtl": "models/terracotta-flower-balcony-box/terracotta-flower-balcony-box.mtl",
+    "png": "models/terracotta-flower-balcony-box/terracotta-flower-balcony-box.png"
+   },
+   "bytes": {
+    "glb": 798852,
+    "fbx": 289084,
+    "obj": 734786,
+    "mtl": 1889,
+    "png": 1126601
+   }
+  },
+  {
+   "slug": "venetian-wooden-shutter-door",
+   "name_zh": "威尼斯拱顶实木雕花水门与铜门环",
+   "name_en": "Venetian Arched Water Door",
+   "category": "建筑",
+   "description": "威尼斯拱顶实木雕花水门与铜门环（Venetian Arched Water Door）：赭黄灰泥墙上的拱顶水门：两级青苔石台阶和石门槛，伊斯特拉石隅石门框与 15 块楔石的半圆拱券，双扇胡桃木门（三层凸起雕花板、铁钉、铁带），一对青铜狮首门环配黄铜门环圈，半圆楣窗带玻璃与铁艺放射格栅；门两侧红白和蓝白条纹系船桩，右上一盏铸铁壁灯。",
+   "appearance": "赭黄灰泥墙上的拱顶水门：两级青苔石台阶和石门槛，伊斯特拉石隅石门框与 15 块楔石的半圆拱券，双扇胡桃木门（三层凸起雕花板、铁钉、铁带），一对青铜狮首门环配黄铜门环圈，半圆楣窗带玻璃与铁艺放射格栅；门两侧红白和蓝白条纹系船桩，右上一盏铸铁壁灯",
+   "dimensions": {
+    "x": 2.8,
+    "y": 4.1,
+    "z": 1.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2800.0,
+    1300.0,
+    4100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 15167,
+   "triangles": 7188,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "mossy_stone",
+    "istrian_dark",
+    "istrian_stone",
+    "stucco_ochre",
+    "wood_walnut",
+    "wood_oak",
+    "iron_black",
+    "bronze",
+    "brass",
+    "glass_clear",
+    "paint_white",
+    "paint_blue",
+    "paint_red",
+    "glass_amber",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/venetian-wooden-shutter-door/venetian-wooden-shutter-door.glb",
+    "fbx": "models/venetian-wooden-shutter-door/venetian-wooden-shutter-door.fbx",
+    "obj": "models/venetian-wooden-shutter-door/venetian-wooden-shutter-door.obj",
+    "mtl": "models/venetian-wooden-shutter-door/venetian-wooden-shutter-door.mtl",
+    "png": "models/venetian-wooden-shutter-door/venetian-wooden-shutter-door.png"
+   },
+   "bytes": {
+    "glb": 540464,
+    "fbx": 154860,
+    "obj": 415818,
+    "mtl": 2807,
+    "png": 1110031
+   }
+  },
+  {
+   "slug": "canal-side-newspaper-kiosk",
+   "name_zh": "威尼斯广场复古绿色铸铁报刊亭",
+   "name_en": "Canal-Side Newspaper Kiosk",
+   "category": "摊位",
+   "description": "威尼斯广场复古绿色铸铁报刊亭（Canal-Side Newspaper Kiosk）：约 2.4×1.6 米的深绿铸铁报刊亭：石基座、前开柜台（胡桃木台面、金环嵌板）、三层彩色杂志架（无文字）和台面上的报刊，两侧挂杂志夹板与黄铜压条，卷帘、四根凹槽角柱、带金边和垂饰的四坡屋顶、灯笼式冠饰与小尖顶，侧挂一盏铸铁壁灯，门前放一捆报纸和一只木凳。",
+   "appearance": "约 2.4×1.6 米的深绿铸铁报刊亭：石基座、前开柜台（胡桃木台面、金环嵌板）、三层彩色杂志架（无文字）和台面上的报刊，两侧挂杂志夹板与黄铜压条，卷帘、四根凹槽角柱、带金边和垂饰的四坡屋顶、灯笼式冠饰与小尖顶，侧挂一盏铸铁壁灯，门前放一捆报纸和一只木凳",
+   "dimensions": {
+    "x": 3.08,
+    "y": 3.67,
+    "z": 2.765,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3080.0,
+    2765.0,
+    3670.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "vertices": 8709,
+   "triangles": 4184,
+   "triangle_budget": 14000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "istrian_dark",
+    "iron_green",
+    "wood_walnut",
+    "gold",
+    "paper_color1",
+    "paper_color2",
+    "paper_color3",
+    "paper_news",
+    "paper_white",
+    "brass",
+    "galvanized",
+    "glass_amber",
+    "lamp_glow",
+    "rope",
+    "wood_oak"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽平面着色，无贴图；带完整盒式 UV 可直接加贴图；路灯/吊灯/船灯灯芯用 emissive，吹制彩玻、窗玻璃与水面用半透明 BLEND）",
+   "pivot": "原点在底面中心；正面朝 glTF +Z",
+   "static": true,
+   "rig": null,
+   "animations": [],
+   "watertight": null,
+   "watertight_note": "每个部件为封闭流形网格（非流形边 0），部件之间相互嵌插，不做 3D 打印壁厚检查",
+   "qa": {
+    "grounded": true,
+    "nan": false,
+    "floating_components": 0,
+    "degenerate_tris": 0,
+    "preview_not_black": true,
+    "uv_complete": true,
+    "nonmanifold_edges": 0,
+    "tri_range_3000_14000": true,
+    "reimport_glb_fbx_obj": true,
+    "verify_pass": true
+   },
+   "files": {
+    "glb": "models/canal-side-newspaper-kiosk/canal-side-newspaper-kiosk.glb",
+    "fbx": "models/canal-side-newspaper-kiosk/canal-side-newspaper-kiosk.fbx",
+    "obj": "models/canal-side-newspaper-kiosk/canal-side-newspaper-kiosk.obj",
+    "mtl": "models/canal-side-newspaper-kiosk/canal-side-newspaper-kiosk.mtl",
+    "png": "models/canal-side-newspaper-kiosk/canal-side-newspaper-kiosk.png"
+   },
+   "bytes": {
+    "glb": 316604,
+    "fbx": 102300,
+    "obj": 242866,
+    "mtl": 2795,
+    "png": 1120243
+   }
+  }
+ ]
+}
