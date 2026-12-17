@@ -1,0 +1,854 @@
+{
+ "name": "medieval-blacksmith-pack",
+ "title_zh": "中世纪铁匠铺 3D 资产包",
+ "title_en": "Medieval Blacksmith 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 12:05 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 57616,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "几何/材质自检（顶点、面数、包围盒、NaN、贴地、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "stone-forge-furnace",
+   "name_zh": "砖石锻造炉",
+   "name_en": "Stone Forge Furnace",
+   "category": "设施",
+   "description": "砖石锻造炉（Stone Forge Furnace）：石砖砌筑的锻造炉台：正面拱形灰坑、石板炉面上的火盆里堆着发光炭火和一根烧红的铁条，后方砖砌烟囱带炉罩、木横梁和两根石柱。静态模型，14 个 PBR 材质槽",
+   "appearance": "石砖砌筑的锻造炉台：正面拱形灰坑、石板炉面上的火盆里堆着发光炭火和一根烧红的铁条，后方砖砌烟囱带炉罩、木横梁和两根石柱",
+   "dimensions": {
+    "x": 1.71,
+    "y": 3.535,
+    "z": 1.503,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1710.0,
+    1503.0,
+    3535.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 17645,
+   "triangles": 8644,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "mortar",
+    "soot",
+    "ash",
+    "brick",
+    "brick_light",
+    "brick_dark",
+    "stone_light",
+    "stone",
+    "coal",
+    "ember",
+    "hot_iron",
+    "cast_iron",
+    "oak_dark",
+    "wrought_iron"
+   ],
+   "emissive_materials": [
+    "ember",
+    "hot_iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 642,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/stone-forge-furnace/stone-forge-furnace.glb",
+    "fbx": "models/stone-forge-furnace/stone-forge-furnace.fbx",
+    "obj": "models/stone-forge-furnace/stone-forge-furnace.obj",
+    "mtl": "models/stone-forge-furnace/stone-forge-furnace.mtl",
+    "png": "models/stone-forge-furnace/stone-forge-furnace.png"
+   }
+  },
+  {
+   "slug": "leather-bellows",
+   "name_zh": "皮革大风箱",
+   "name_en": "Leather Bellows",
+   "category": "设备",
+   "description": "皮革大风箱（Leather Bellows）：泪滴形双层橡木板夹着褶皱皮革风囊，铜制出风嘴、铰链铁件、黄铜泡钉和拉环手柄，架在四腿木架上。静态模型，6 个 PBR 材质槽",
+   "appearance": "泪滴形双层橡木板夹着褶皱皮革风囊，铜制出风嘴、铰链铁件、黄铜泡钉和拉环手柄，架在四腿木架上",
+   "dimensions": {
+    "x": 1.688,
+    "y": 0.911,
+    "z": 0.598,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1688.0,
+    598.0,
+    911.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2798,
+   "triangles": 1518,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "oak_light",
+    "leather",
+    "wrought_iron",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 40,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/leather-bellows/leather-bellows.glb",
+    "fbx": "models/leather-bellows/leather-bellows.fbx",
+    "obj": "models/leather-bellows/leather-bellows.obj",
+    "mtl": "models/leather-bellows/leather-bellows.mtl",
+    "png": "models/leather-bellows/leather-bellows.png"
+   }
+  },
+  {
+   "slug": "anvil-on-stump",
+   "name_zh": "铁砧与木墩",
+   "name_en": "Anvil on Stump",
+   "category": "设备",
+   "description": "铁砧与木墩（Anvil on Stump）：伦敦式重型铸铁砧（砧角、砧尾、方孔圆孔、抛光钢面），用铁扒钉固定在带树皮和年轮的圆木墩上，砧面放着一把锻锤。静态模型，8 个 PBR 材质槽",
+   "appearance": "伦敦式重型铸铁砧（砧角、砧尾、方孔圆孔、抛光钢面），用铁扒钉固定在带树皮和年轮的圆木墩上，砧面放着一把锻锤",
+   "dimensions": {
+    "x": 0.884,
+    "y": 0.885,
+    "z": 0.811,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    884.0,
+    811.0,
+    885.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3594,
+   "triangles": 1928,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "bark",
+    "wood_end",
+    "oak_dark",
+    "wrought_iron",
+    "cast_iron",
+    "steel",
+    "soot",
+    "oak"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 44,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/anvil-on-stump/anvil-on-stump.glb",
+    "fbx": "models/anvil-on-stump/anvil-on-stump.fbx",
+    "obj": "models/anvil-on-stump/anvil-on-stump.obj",
+    "mtl": "models/anvil-on-stump/anvil-on-stump.mtl",
+    "png": "models/anvil-on-stump/anvil-on-stump.png"
+   }
+  },
+  {
+   "slug": "quench-trough",
+   "name_zh": "淬火水槽",
+   "name_en": "Quench Trough",
+   "category": "设备",
+   "description": "淬火水槽（Quench Trough）：木板拼成的长方形水槽，铁皮内衬与包边、两道铁箍加铆钉、四角包角铁，盛满水，一把铁水瓢横搭在槽沿上。静态模型，7 个 PBR 材质槽",
+   "appearance": "木板拼成的长方形水槽，铁皮内衬与包边、两道铁箍加铆钉、四角包角铁，盛满水，一把铁水瓢横搭在槽沿上",
+   "dimensions": {
+    "x": 1.22,
+    "y": 0.623,
+    "z": 0.678,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1220.0,
+    678.0,
+    623.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2388,
+   "triangles": 1252,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "steel_dark",
+    "cast_iron",
+    "wrought_iron",
+    "water"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 70,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/quench-trough/quench-trough.glb",
+    "fbx": "models/quench-trough/quench-trough.fbx",
+    "obj": "models/quench-trough/quench-trough.obj",
+    "mtl": "models/quench-trough/quench-trough.mtl",
+    "png": "models/quench-trough/quench-trough.png"
+   }
+  },
+  {
+   "slug": "weapon-rack",
+   "name_zh": "兵器展示架",
+   "name_en": "Weapon Rack",
+   "category": "展示",
+   "description": "兵器展示架（Weapon Rack）：双层橡木兵器架：上层木钉挂两把长剑（菱形剑身带血槽、十字护手、轮形剑首），下层挂两把战斧，立柱带斜撑和球形柱头。静态模型，7 个 PBR 材质槽",
+   "appearance": "双层橡木兵器架：上层木钉挂两把长剑（菱形剑身带血槽、十字护手、轮形剑首），下层挂两把战斧，立柱带斜撑和球形柱头",
+   "dimensions": {
+    "x": 1.52,
+    "y": 1.878,
+    "z": 0.534,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1520.0,
+    534.0,
+    1878.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6008,
+   "triangles": 3012,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "steel",
+    "leather",
+    "brass",
+    "steel_dark",
+    "cast_iron"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 67,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/weapon-rack/weapon-rack.glb",
+    "fbx": "models/weapon-rack/weapon-rack.fbx",
+    "obj": "models/weapon-rack/weapon-rack.obj",
+    "mtl": "models/weapon-rack/weapon-rack.mtl",
+    "png": "models/weapon-rack/weapon-rack.png"
+   }
+  },
+  {
+   "slug": "hammer-tongs-set",
+   "name_zh": "锻锤铁钳工具组",
+   "name_en": "Hammer & Tongs Set",
+   "category": "工具",
+   "description": "锻锤铁钳工具组（Hammer & Tongs Set）：带提梁的木工具箱里竖插着横头锻锤、大锤、平口钳、圆口钳和热切凿。静态模型，7 个 PBR 材质槽",
+   "appearance": "带提梁的木工具箱里竖插着横头锻锤、大锤、平口钳、圆口钳和热切凿",
+   "dimensions": {
+    "x": 0.536,
+    "y": 0.647,
+    "z": 0.272,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    536.0,
+    272.0,
+    647.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2016,
+   "triangles": 1088,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "wrought_iron",
+    "cast_iron",
+    "steel",
+    "steel_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 39,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/hammer-tongs-set/hammer-tongs-set.glb",
+    "fbx": "models/hammer-tongs-set/hammer-tongs-set.fbx",
+    "obj": "models/hammer-tongs-set/hammer-tongs-set.obj",
+    "mtl": "models/hammer-tongs-set/hammer-tongs-set.mtl",
+    "png": "models/hammer-tongs-set/hammer-tongs-set.png"
+   }
+  },
+  {
+   "slug": "armor-stand",
+   "name_zh": "板甲展示架",
+   "name_en": "Armor Stand",
+   "category": "展示",
+   "description": "板甲展示架（Armor Stand）：十字底座木架上挂一套中世纪板甲：胸甲、皮腰带、三层裙甲、腿甲片、护颈、分层肩甲、臂甲手套和带红缨的桶盔。静态模型，8 个 PBR 材质槽",
+   "appearance": "十字底座木架上挂一套中世纪板甲：胸甲、皮腰带、三层裙甲、腿甲片、护颈、分层肩甲、臂甲手套和带红缨的桶盔",
+   "dimensions": {
+    "x": 0.64,
+    "y": 1.952,
+    "z": 0.64,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    640.0,
+    640.0,
+    1952.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8605,
+   "triangles": 4376,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "steel",
+    "steel_dark",
+    "leather",
+    "brass",
+    "soot",
+    "cloth_red"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 56,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/armor-stand/armor-stand.glb",
+    "fbx": "models/armor-stand/armor-stand.fbx",
+    "obj": "models/armor-stand/armor-stand.obj",
+    "mtl": "models/armor-stand/armor-stand.mtl",
+    "png": "models/armor-stand/armor-stand.png"
+   }
+  },
+  {
+   "slug": "wall-shield-crest",
+   "name_zh": "铁边木盾墙饰",
+   "name_en": "Wall Shield Crest",
+   "category": "装饰",
+   "description": "铁边木盾墙饰（Wall Shield Crest）：拱顶橡木挂板上交叉两把长剑，前面是蓝底红竖纹的鸢尾盾，铁包边加铆钉，盾面金色铁砧与交叉锤徽记（挂墙件，背面贴墙）。静态模型，10 个 PBR 材质槽",
+   "appearance": "拱顶橡木挂板上交叉两把长剑，前面是蓝底红竖纹的鸢尾盾，铁包边加铆钉，盾面金色铁砧与交叉锤徽记（挂墙件，背面贴墙）",
+   "dimensions": {
+    "x": 0.859,
+    "y": 1.086,
+    "z": 0.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    859.0,
+    110.0,
+    1086.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7236,
+   "triangles": 3480,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "steel",
+    "leather",
+    "brass",
+    "steel_dark",
+    "paint_blue",
+    "paint_red",
+    "wrought_iron",
+    "gold_paint"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "挂墙件：原点在底边中心，背面（glTF -Z 一侧）贴墙",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 60,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wall-shield-crest/wall-shield-crest.glb",
+    "fbx": "models/wall-shield-crest/wall-shield-crest.fbx",
+    "obj": "models/wall-shield-crest/wall-shield-crest.obj",
+    "mtl": "models/wall-shield-crest/wall-shield-crest.mtl",
+    "png": "models/wall-shield-crest/wall-shield-crest.png"
+   }
+  },
+  {
+   "slug": "grindstone-wheel",
+   "name_zh": "脚踏磨刀石轮",
+   "name_en": "Treadle Grindstone",
+   "category": "设备",
+   "description": "脚踏磨刀石轮（Treadle Grindstone）：外撇四腿木架上装砂岩磨轮，铁轴铁轴承、曲柄连杆接脚踏板，轮下有盛水木槽，一端有坐板。静态模型，9 个 PBR 材质槽",
+   "appearance": "外撇四腿木架上装砂岩磨轮，铁轴铁轴承、曲柄连杆接脚踏板，轮下有盛水木槽，一端有坐板",
+   "dimensions": {
+    "x": 1.218,
+    "y": 1.047,
+    "z": 0.749,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1218.0,
+    749.0,
+    1047.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1344,
+   "triangles": 740,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "water",
+    "sandstone",
+    "cast_iron",
+    "steel_dark",
+    "steel",
+    "wrought_iron",
+    "oak_light"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 39,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/grindstone-wheel/grindstone-wheel.glb",
+    "fbx": "models/grindstone-wheel/grindstone-wheel.fbx",
+    "obj": "models/grindstone-wheel/grindstone-wheel.obj",
+    "mtl": "models/grindstone-wheel/grindstone-wheel.mtl",
+    "png": "models/grindstone-wheel/grindstone-wheel.png"
+   }
+  },
+  {
+   "slug": "coal-basket-pile",
+   "name_zh": "炭筐与煤堆",
+   "name_en": "Coal Basket & Pile",
+   "category": "材料",
+   "description": "炭筐与煤堆（Coal Basket & Pile）：编织藤筐（竖筋、编织圈、绳提手）装满冒尖的黑煤块，旁边地上一堆煤块和散落的煤，一把铁铲插在煤堆里。静态模型，7 个 PBR 材质槽",
+   "appearance": "编织藤筐（竖筋、编织圈、绳提手）装满冒尖的黑煤块，旁边地上一堆煤块和散落的煤，一把铁铲插在煤堆里",
+   "dimensions": {
+    "x": 1.431,
+    "y": 0.726,
+    "z": 1.404,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1431.0,
+    1404.0,
+    726.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 13228,
+   "triangles": 5708,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "wicker",
+    "wicker_dark",
+    "rope",
+    "coal",
+    "cast_iron",
+    "oak",
+    "oak_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 140,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/coal-basket-pile/coal-basket-pile.glb",
+    "fbx": "models/coal-basket-pile/coal-basket-pile.fbx",
+    "obj": "models/coal-basket-pile/coal-basket-pile.obj",
+    "mtl": "models/coal-basket-pile/coal-basket-pile.mtl",
+    "png": "models/coal-basket-pile/coal-basket-pile.png"
+   }
+  },
+  {
+   "slug": "iron-ingot-stack",
+   "name_zh": "铸铁锭堆垛",
+   "name_en": "Iron Ingot Stack",
+   "category": "材料",
+   "description": "铸铁锭堆垛（Iron Ingot Stack）：木托盘上纵横交错码放五层梯形铸铁锭，带锈斑，两道钢打包带和黄铜铭牌，顶上散放几块。静态模型，7 个 PBR 材质槽",
+   "appearance": "木托盘上纵横交错码放五层梯形铸铁锭，带锈斑，两道钢打包带和黄铜铭牌，顶上散放几块",
+   "dimensions": {
+    "x": 0.96,
+    "y": 0.437,
+    "z": 0.748,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    960.0,
+    748.0,
+    437.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3528,
+   "triangles": 1764,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "cast_iron",
+    "rust",
+    "steel_dark",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 147,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/iron-ingot-stack/iron-ingot-stack.glb",
+    "fbx": "models/iron-ingot-stack/iron-ingot-stack.fbx",
+    "obj": "models/iron-ingot-stack/iron-ingot-stack.obj",
+    "mtl": "models/iron-ingot-stack/iron-ingot-stack.mtl",
+    "png": "models/iron-ingot-stack/iron-ingot-stack.png"
+   }
+  },
+  {
+   "slug": "blacksmith-workbench",
+   "name_zh": "铁匠工作台",
+   "name_en": "Blacksmith Workbench",
+   "category": "家具",
+   "description": "铁匠工作台（Blacksmith Workbench）：厚橡木板台面的重型工作台：粗腿、围板、下层搁板、抽屉，前角装铸铁台虎钳（钢钳口、丝杠和 T 形手柄），台面放锉刀、小锤和铆钉罐。静态模型，8 个 PBR 材质槽",
+   "appearance": "厚橡木板台面的重型工作台：粗腿、围板、下层搁板、抽屉，前角装铸铁台虎钳（钢钳口、丝杠和 T 形手柄），台面放锉刀、小锤和铆钉罐",
+   "dimensions": {
+    "x": 1.86,
+    "y": 1.0,
+    "z": 0.845,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1860.0,
+    845.0,
+    1000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3474,
+   "triangles": 1728,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "wrought_iron",
+    "cast_iron",
+    "steel_dark",
+    "steel",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 61,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/blacksmith-workbench/blacksmith-workbench.glb",
+    "fbx": "models/blacksmith-workbench/blacksmith-workbench.fbx",
+    "obj": "models/blacksmith-workbench/blacksmith-workbench.obj",
+    "mtl": "models/blacksmith-workbench/blacksmith-workbench.mtl",
+    "png": "models/blacksmith-workbench/blacksmith-workbench.png"
+   }
+  },
+  {
+   "slug": "iron-chandelier",
+   "name_zh": "锻铁蜡烛吊灯",
+   "name_en": "Iron Chandelier",
+   "category": "照明",
+   "description": "锻铁蜡烛吊灯（Iron Chandelier）：锻铁圆环吊灯：8 盏蜡烛（烛盘、烛杯、蜡烛、烛芯、发光火苗），S 形辐条连到中心花瓶状吊柱，四根铁链汇到顶环再挂到吸顶盘（原点在最低点）。静态模型，4 个 PBR 材质槽",
+   "appearance": "锻铁圆环吊灯：8 盏蜡烛（烛盘、烛杯、蜡烛、烛芯、发光火苗），S 形辐条连到中心花瓶状吊柱，四根铁链汇到顶环再挂到吸顶盘（原点在最低点）",
+   "dimensions": {
+    "x": 0.936,
+    "y": 1.33,
+    "z": 0.936,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    936.0,
+    936.0,
+    1330.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 24682,
+   "triangles": 12558,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 4,
+   "material_names": [
+    "wrought_iron",
+    "wax",
+    "wick",
+    "flame"
+   ],
+   "emissive_materials": [
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "吊挂件：原点在最低点（底部尖饰），顶部吸顶盘贴天花板",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 177,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/iron-chandelier/iron-chandelier.glb",
+    "fbx": "models/iron-chandelier/iron-chandelier.fbx",
+    "obj": "models/iron-chandelier/iron-chandelier.obj",
+    "mtl": "models/iron-chandelier/iron-chandelier.mtl",
+    "png": "models/iron-chandelier/iron-chandelier.png"
+   }
+  },
+  {
+   "slug": "studded-wood-door",
+   "name_zh": "铁钉橡木门",
+   "name_en": "Studded Oak Door",
+   "category": "建筑",
+   "description": "铁钉橡木门（Studded Oak Door）：石门槛、深色橡木门框里的五块竖拼橡木门板，两道带花尾的长铁铰链、成排方头铁钉、铁环门把手、锁眼板和带铁栅的观察窗，背面有横档和斜撑。静态模型，5 个 PBR 材质槽",
+   "appearance": "石门槛、深色橡木门框里的五块竖拼橡木门板，两道带花尾的长铁铰链、成排方头铁钉、铁环门把手、锁眼板和带铁栅的观察窗，背面有横档和斜撑",
+   "dimensions": {
+    "x": 1.5,
+    "y": 2.41,
+    "z": 0.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    320.0,
+    2410.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3560,
+   "triangles": 1760,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 5,
+   "material_names": [
+    "stone",
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "soot"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 101,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/studded-wood-door/studded-wood-door.glb",
+    "fbx": "models/studded-wood-door/studded-wood-door.fbx",
+    "obj": "models/studded-wood-door/studded-wood-door.obj",
+    "mtl": "models/studded-wood-door/studded-wood-door.mtl",
+    "png": "models/studded-wood-door/studded-wood-door.png"
+   }
+  },
+  {
+   "slug": "horseshoe-rack",
+   "name_zh": "马蹄铁挂架",
+   "name_en": "Horseshoe Rack",
+   "category": "展示",
+   "description": "马蹄铁挂架（Horseshoe Rack）：立式木板挂架上三排木钉挂着马蹄铁（带钉孔和后跟防滑钉），底座上有装满马蹄钉的木钉盒、蹄铁锤和一只平放的马蹄铁。静态模型，6 个 PBR 材质槽",
+   "appearance": "立式木板挂架上三排木钉挂着马蹄铁（带钉孔和后跟防滑钉），底座上有装满马蹄钉的木钉盒、蹄铁锤和一只平放的马蹄铁",
+   "dimensions": {
+    "x": 1.04,
+    "y": 1.34,
+    "z": 0.44,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1040.0,
+    440.0,
+    1340.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10044,
+   "triangles": 5476,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "oak_light",
+    "wrought_iron",
+    "soot",
+    "cast_iron"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 205,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/horseshoe-rack/horseshoe-rack.glb",
+    "fbx": "models/horseshoe-rack/horseshoe-rack.fbx",
+    "obj": "models/horseshoe-rack/horseshoe-rack.obj",
+    "mtl": "models/horseshoe-rack/horseshoe-rack.mtl",
+    "png": "models/horseshoe-rack/horseshoe-rack.png"
+   }
+  },
+  {
+   "slug": "hanging-guild-sign",
+   "name_zh": "铁匠行会吊牌",
+   "name_en": "Blacksmith Guild Sign",
+   "category": "装饰",
+   "description": "铁匠行会吊牌（Blacksmith Guild Sign）：石墩上的橡木立柱伸出锻铁悬臂（斜撑和卷草花饰），两段铁链吊着绿底铁边招牌，两面都有金色铁砧与交叉锤徽记。静态模型，6 个 PBR 材质槽",
+   "appearance": "石墩上的橡木立柱伸出锻铁悬臂（斜撑和卷草花饰），两段铁链吊着绿底铁边招牌，两面都有金色铁砧与交叉锤徽记",
+   "dimensions": {
+    "x": 1.259,
+    "y": 2.96,
+    "z": 0.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1259.0,
+    500.0,
+    2960.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5130,
+   "triangles": 2584,
+   "triangle_budget": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "stone",
+    "stone_light",
+    "oak_dark",
+    "wrought_iron",
+    "paint_green",
+    "gold_paint"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 42,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/hanging-guild-sign/hanging-guild-sign.glb",
+    "fbx": "models/hanging-guild-sign/hanging-guild-sign.fbx",
+    "obj": "models/hanging-guild-sign/hanging-guild-sign.obj",
+    "mtl": "models/hanging-guild-sign/hanging-guild-sign.mtl",
+    "png": "models/hanging-guild-sign/hanging-guild-sign.png"
+   }
+  }
+ ]
+}

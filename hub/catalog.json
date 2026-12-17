@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T02:54:26.000Z",
+  "generatedAt": "2026-12-17T03:30:26.000Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 102,
-  "modelCount": 1404,
+  "packCount": 103,
+  "modelCount": 1420,
   "formatTotals": {
-    "glb": 1404,
+    "glb": 1420,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1122,
-    "obj": 1122
+    "fbx": 1138,
+    "obj": 1138
   },
   "packs": [
     {
@@ -31084,6 +31084,633 @@
             "glb": 196908,
             "stl": 330384,
             "step": 293002
+          }
+        }
+      ]
+    },
+    {
+      "id": "medieval-blacksmith-pack",
+      "name": "中世纪铁匠铺 3D 资产包",
+      "nameEn": "Medieval Blacksmith 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 12:05 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 57616,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "medieval-blacksmith-pack/stone-forge-furnace",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "stone-forge-furnace",
+          "name": "砖石锻造炉",
+          "nameEn": "Stone Forge Furnace",
+          "description": "砖石锻造炉（Stone Forge Furnace）：石砖砌筑的锻造炉台：正面拱形灰坑、石板炉面上的火盆里堆着发光炭火和一根烧红的铁条，后方砖砌烟囱带炉罩、木横梁和两根石柱。静态模型，14 个 PBR 材质槽",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1710,
+            "y": 1503,
+            "z": 3535,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8644,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/stone-forge-furnace/stone-forge-furnace.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/stone-forge-furnace/stone-forge-furnace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/stone-forge-furnace/stone-forge-furnace.fbx",
+            "obj": "../medieval-blacksmith-pack/models/stone-forge-furnace/stone-forge-furnace.obj",
+            "mtl": "../medieval-blacksmith-pack/models/stone-forge-furnace/stone-forge-furnace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 487060,
+            "fbx": 111228,
+            "obj": 343204,
+            "mtl": 2575
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/leather-bellows",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "leather-bellows",
+          "name": "皮革大风箱",
+          "nameEn": "Leather Bellows",
+          "description": "皮革大风箱（Leather Bellows）：泪滴形双层橡木板夹着褶皱皮革风囊，铜制出风嘴、铰链铁件、黄铜泡钉和拉环手柄，架在四腿木架上。静态模型，6 个 PBR 材质槽",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1688,
+            "y": 598,
+            "z": 911,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1518,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/leather-bellows/leather-bellows.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/leather-bellows/leather-bellows.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/leather-bellows/leather-bellows.fbx",
+            "obj": "../medieval-blacksmith-pack/models/leather-bellows/leather-bellows.obj",
+            "mtl": "../medieval-blacksmith-pack/models/leather-bellows/leather-bellows.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 81276,
+            "fbx": 39500,
+            "obj": 60036,
+            "mtl": 1136
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/anvil-on-stump",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "anvil-on-stump",
+          "name": "铁砧与木墩",
+          "nameEn": "Anvil on Stump",
+          "description": "铁砧与木墩（Anvil on Stump）：伦敦式重型铸铁砧（砧角、砧尾、方孔圆孔、抛光钢面），用铁扒钉固定在带树皮和年轮的圆木墩上，砧面放着一把锻锤。静态模型，8 个 PBR 材质槽",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 884,
+            "y": 811,
+            "z": 885,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/anvil-on-stump/anvil-on-stump.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/anvil-on-stump/anvil-on-stump.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/anvil-on-stump/anvil-on-stump.fbx",
+            "obj": "../medieval-blacksmith-pack/models/anvil-on-stump/anvil-on-stump.obj",
+            "mtl": "../medieval-blacksmith-pack/models/anvil-on-stump/anvil-on-stump.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 104508,
+            "fbx": 46716,
+            "obj": 75966,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/quench-trough",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "quench-trough",
+          "name": "淬火水槽",
+          "nameEn": "Quench Trough",
+          "description": "淬火水槽（Quench Trough）：木板拼成的长方形水槽，铁皮内衬与包边、两道铁箍加铆钉、四角包角铁，盛满水，一把铁水瓢横搭在槽沿上。静态模型，7 个 PBR 材质槽",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1220,
+            "y": 678,
+            "z": 623,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/quench-trough/quench-trough.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/quench-trough/quench-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/quench-trough/quench-trough.fbx",
+            "obj": "../medieval-blacksmith-pack/models/quench-trough/quench-trough.obj",
+            "mtl": "../medieval-blacksmith-pack/models/quench-trough/quench-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 70696,
+            "fbx": 33212,
+            "obj": 44831,
+            "mtl": 1322
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/weapon-rack",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "weapon-rack",
+          "name": "兵器展示架",
+          "nameEn": "Weapon Rack",
+          "description": "兵器展示架（Weapon Rack）：双层橡木兵器架：上层木钉挂两把长剑（菱形剑身带血槽、十字护手、轮形剑首），下层挂两把战斧，立柱带斜撑和球形柱头。静态模型，7 个 PBR 材质槽",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1520,
+            "y": 534,
+            "z": 1878,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3012,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/weapon-rack/weapon-rack.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/weapon-rack/weapon-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/weapon-rack/weapon-rack.fbx",
+            "obj": "../medieval-blacksmith-pack/models/weapon-rack/weapon-rack.obj",
+            "mtl": "../medieval-blacksmith-pack/models/weapon-rack/weapon-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168152,
+            "fbx": 58588,
+            "obj": 114940,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/hammer-tongs-set",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "hammer-tongs-set",
+          "name": "锻锤铁钳工具组",
+          "nameEn": "Hammer & Tongs Set",
+          "description": "锻锤铁钳工具组（Hammer & Tongs Set）：带提梁的木工具箱里竖插着横头锻锤、大锤、平口钳、圆口钳和热切凿。静态模型，7 个 PBR 材质槽",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 536,
+            "y": 272,
+            "z": 647,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/hammer-tongs-set/hammer-tongs-set.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/hammer-tongs-set/hammer-tongs-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/hammer-tongs-set/hammer-tongs-set.fbx",
+            "obj": "../medieval-blacksmith-pack/models/hammer-tongs-set/hammer-tongs-set.obj",
+            "mtl": "../medieval-blacksmith-pack/models/hammer-tongs-set/hammer-tongs-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 60832,
+            "fbx": 37308,
+            "obj": 43414,
+            "mtl": 1322
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/armor-stand",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "armor-stand",
+          "name": "板甲展示架",
+          "nameEn": "Armor Stand",
+          "description": "板甲展示架（Armor Stand）：十字底座木架上挂一套中世纪板甲：胸甲、皮腰带、三层裙甲、腿甲片、护颈、分层肩甲、臂甲手套和带红缨的桶盔。静态模型，8 个 PBR 材质槽",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 640,
+            "y": 640,
+            "z": 1952,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/armor-stand/armor-stand.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/armor-stand/armor-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/armor-stand/armor-stand.fbx",
+            "obj": "../medieval-blacksmith-pack/models/armor-stand/armor-stand.obj",
+            "mtl": "../medieval-blacksmith-pack/models/armor-stand/armor-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 239408,
+            "fbx": 81500,
+            "obj": 177788,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/wall-shield-crest",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "wall-shield-crest",
+          "name": "铁边木盾墙饰",
+          "nameEn": "Wall Shield Crest",
+          "description": "铁边木盾墙饰（Wall Shield Crest）：拱顶橡木挂板上交叉两把长剑，前面是蓝底红竖纹的鸢尾盾，铁包边加铆钉，盾面金色铁砧与交叉锤徽记（挂墙件，背面贴墙）。静态模型，10 个 PBR 材质槽",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 859,
+            "y": 110,
+            "z": 1086,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/wall-shield-crest/wall-shield-crest.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/wall-shield-crest/wall-shield-crest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/wall-shield-crest/wall-shield-crest.fbx",
+            "obj": "../medieval-blacksmith-pack/models/wall-shield-crest/wall-shield-crest.obj",
+            "mtl": "../medieval-blacksmith-pack/models/wall-shield-crest/wall-shield-crest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202356,
+            "fbx": 70060,
+            "obj": 137221,
+            "mtl": 1868
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/grindstone-wheel",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "grindstone-wheel",
+          "name": "脚踏磨刀石轮",
+          "nameEn": "Treadle Grindstone",
+          "description": "脚踏磨刀石轮（Treadle Grindstone）：外撇四腿木架上装砂岩磨轮，铁轴铁轴承、曲柄连杆接脚踏板，轮下有盛水木槽，一端有坐板。静态模型，9 个 PBR 材质槽",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1218,
+            "y": 749,
+            "z": 1047,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 740,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/grindstone-wheel/grindstone-wheel.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/grindstone-wheel/grindstone-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/grindstone-wheel/grindstone-wheel.fbx",
+            "obj": "../medieval-blacksmith-pack/models/grindstone-wheel/grindstone-wheel.obj",
+            "mtl": "../medieval-blacksmith-pack/models/grindstone-wheel/grindstone-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 44164,
+            "fbx": 31340,
+            "obj": 26961,
+            "mtl": 1682
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/coal-basket-pile",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "coal-basket-pile",
+          "name": "炭筐与煤堆",
+          "nameEn": "Coal Basket & Pile",
+          "description": "炭筐与煤堆（Coal Basket & Pile）：编织藤筐（竖筋、编织圈、绳提手）装满冒尖的黑煤块，旁边地上一堆煤块和散落的煤，一把铁铲插在煤堆里。静态模型，7 个 PBR 材质槽",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1431,
+            "y": 1404,
+            "z": 726,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/coal-basket-pile/coal-basket-pile.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/coal-basket-pile/coal-basket-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/coal-basket-pile/coal-basket-pile.fbx",
+            "obj": "../medieval-blacksmith-pack/models/coal-basket-pile/coal-basket-pile.obj",
+            "mtl": "../medieval-blacksmith-pack/models/coal-basket-pile/coal-basket-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 357628,
+            "fbx": 132236,
+            "obj": 308181,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/iron-ingot-stack",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "iron-ingot-stack",
+          "name": "铸铁锭堆垛",
+          "nameEn": "Iron Ingot Stack",
+          "description": "铸铁锭堆垛（Iron Ingot Stack）：木托盘上纵横交错码放五层梯形铸铁锭，带锈斑，两道钢打包带和黄铜铭牌，顶上散放几块。静态模型，7 个 PBR 材质槽",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 960,
+            "y": 748,
+            "z": 437,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/iron-ingot-stack/iron-ingot-stack.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/iron-ingot-stack/iron-ingot-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/iron-ingot-stack/iron-ingot-stack.fbx",
+            "obj": "../medieval-blacksmith-pack/models/iron-ingot-stack/iron-ingot-stack.obj",
+            "mtl": "../medieval-blacksmith-pack/models/iron-ingot-stack/iron-ingot-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 100412,
+            "fbx": 35500,
+            "obj": 63663,
+            "mtl": 1313
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/blacksmith-workbench",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "blacksmith-workbench",
+          "name": "铁匠工作台",
+          "nameEn": "Blacksmith Workbench",
+          "description": "铁匠工作台（Blacksmith Workbench）：厚橡木板台面的重型工作台：粗腿、围板、下层搁板、抽屉，前角装铸铁台虎钳（钢钳口、丝杠和 T 形手柄），台面放锉刀、小锤和铆钉罐。静态模型，8 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1860,
+            "y": 845,
+            "z": 1000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1728,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/blacksmith-workbench/blacksmith-workbench.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/blacksmith-workbench/blacksmith-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/blacksmith-workbench/blacksmith-workbench.fbx",
+            "obj": "../medieval-blacksmith-pack/models/blacksmith-workbench/blacksmith-workbench.obj",
+            "mtl": "../medieval-blacksmith-pack/models/blacksmith-workbench/blacksmith-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 100424,
+            "fbx": 41884,
+            "obj": 65689,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/iron-chandelier",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "iron-chandelier",
+          "name": "锻铁蜡烛吊灯",
+          "nameEn": "Iron Chandelier",
+          "description": "锻铁蜡烛吊灯（Iron Chandelier）：锻铁圆环吊灯：8 盏蜡烛（烛盘、烛杯、蜡烛、烛芯、发光火苗），S 形辐条连到中心花瓶状吊柱，四根铁链汇到顶环再挂到吸顶盘（原点在最低点）。静态模型，4 个 PBR 材质槽",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 936,
+            "y": 936,
+            "z": 1330,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12558,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/iron-chandelier/iron-chandelier.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/iron-chandelier/iron-chandelier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/iron-chandelier/iron-chandelier.fbx",
+            "obj": "../medieval-blacksmith-pack/models/iron-chandelier/iron-chandelier.obj",
+            "mtl": "../medieval-blacksmith-pack/models/iron-chandelier/iron-chandelier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 671344,
+            "fbx": 185756,
+            "obj": 475417,
+            "mtl": 770
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/studded-wood-door",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "studded-wood-door",
+          "name": "铁钉橡木门",
+          "nameEn": "Studded Oak Door",
+          "description": "铁钉橡木门（Studded Oak Door）：石门槛、深色橡木门框里的五块竖拼橡木门板，两道带花尾的长铁铰链、成排方头铁钉、铁环门把手、锁眼板和带铁栅的观察窗，背面有横档和斜撑。静态模型，5 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1500,
+            "y": 320,
+            "z": 2410,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1760,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/studded-wood-door/studded-wood-door.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/studded-wood-door/studded-wood-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/studded-wood-door/studded-wood-door.fbx",
+            "obj": "../medieval-blacksmith-pack/models/studded-wood-door/studded-wood-door.obj",
+            "mtl": "../medieval-blacksmith-pack/models/studded-wood-door/studded-wood-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 100164,
+            "fbx": 38396,
+            "obj": 65500,
+            "mtl": 948
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/horseshoe-rack",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "horseshoe-rack",
+          "name": "马蹄铁挂架",
+          "nameEn": "Horseshoe Rack",
+          "description": "马蹄铁挂架（Horseshoe Rack）：立式木板挂架上三排木钉挂着马蹄铁（带钉孔和后跟防滑钉），底座上有装满马蹄钉的木钉盒、蹄铁锤和一只平放的马蹄铁。静态模型，6 个 PBR 材质槽",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1040,
+            "y": 440,
+            "z": 1340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5476,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/horseshoe-rack/horseshoe-rack.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/horseshoe-rack/horseshoe-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/horseshoe-rack/horseshoe-rack.fbx",
+            "obj": "../medieval-blacksmith-pack/models/horseshoe-rack/horseshoe-rack.obj",
+            "mtl": "../medieval-blacksmith-pack/models/horseshoe-rack/horseshoe-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279000,
+            "fbx": 75436,
+            "obj": 191067,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "medieval-blacksmith-pack/hanging-guild-sign",
+          "packId": "medieval-blacksmith-pack",
+          "packName": "中世纪铁匠铺 3D 资产包",
+          "slug": "hanging-guild-sign",
+          "name": "铁匠行会吊牌",
+          "nameEn": "Blacksmith Guild Sign",
+          "description": "铁匠行会吊牌（Blacksmith Guild Sign）：石墩上的橡木立柱伸出锻铁悬臂（斜撑和卷草花饰），两段铁链吊着绿底铁边招牌，两面都有金色铁砧与交叉锤徽记。静态模型，6 个 PBR 材质槽",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，按石砖/铸铁/锻铁/钢/橡木/皮革/炭火等分层，无贴图）",
+          "dimensions": {
+            "x": 1259,
+            "y": 500,
+            "z": 2960,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-blacksmith-pack/models/hanging-guild-sign/hanging-guild-sign.png",
+          "formats": {
+            "glb": "../medieval-blacksmith-pack/models/hanging-guild-sign/hanging-guild-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-blacksmith-pack/models/hanging-guild-sign/hanging-guild-sign.fbx",
+            "obj": "../medieval-blacksmith-pack/models/hanging-guild-sign/hanging-guild-sign.obj",
+            "mtl": "../medieval-blacksmith-pack/models/hanging-guild-sign/hanging-guild-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 143356,
+            "fbx": 53212,
+            "obj": 101718,
+            "mtl": 1149
           }
         }
       ]
