@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T06:57:52.000Z",
+  "generatedAt": "2026-12-17T07:06:46.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 121,
-  "modelCount": 1708,
+  "packCount": 122,
+  "modelCount": 1724,
   "formatTotals": {
-    "glb": 1708,
+    "glb": 1724,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1426,
-    "obj": 1426
+    "fbx": 1442,
+    "obj": 1442
   },
   "packs": [
     {
@@ -66597,6 +66597,633 @@
             "fbx": 102300,
             "obj": 242866,
             "mtl": 2795
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-mediterranean-villa-pack",
+      "name": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+      "nameEn": "Greek Mediterranean Villa Courtyard 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:49 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 67824,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "greek-mediterranean-villa-pack/blue-dome-bell-arch",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "blue-dome-bell-arch",
+          "name": "圣托里尼风格白墙蓝顶三孔钟楼拱门",
+          "nameEn": "Blue Dome Bell Arch",
+          "description": "圣托里尼风格白墙蓝顶三孔钟楼拱门（Blue Dome Bell Arch）：白灰抹面三孔拱门、钴蓝半球穹顶、简洁球形尖顶、侧壁小龛与基座台阶，无十字架或徽章。静态模型，9 个 PBR 材质槽",
+          "category": "庭院建筑",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4800,
+            "y": 1950,
+            "z": 5310,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/blue-dome-bell-arch/blue-dome-bell-arch.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/blue-dome-bell-arch/blue-dome-bell-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/blue-dome-bell-arch/blue-dome-bell-arch.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/blue-dome-bell-arch/blue-dome-bell-arch.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/blue-dome-bell-arch/blue-dome-bell-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293360,
+            "fbx": 104412,
+            "obj": 259277,
+            "mtl": 1699
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/whitewashed-terrace-pergola",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "whitewashed-terrace-pergola",
+          "name": "白灰石柱木梁九重葛花架凉棚",
+          "nameEn": "Whitewashed Terrace Pergola",
+          "description": "白灰石柱木梁九重葛花架凉棚（Whitewashed Terrace Pergola）：四根白灰石柱、原木横梁格架、垂挂玫红九重葛花簇与绿叶、石板地面。静态模型，10 个 PBR 材质槽",
+          "category": "庭院构筑",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3800,
+            "y": 3400,
+            "z": 2620,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 754968,
+            "fbx": 197484,
+            "obj": 570313,
+            "mtl": 1884
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/aegean-wooden-fishing-boat",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "aegean-wooden-fishing-boat",
+          "name": "爱琴海白蓝涂装木质渔船与渔网",
+          "nameEn": "Aegean Wooden Fishing Boat",
+          "description": "爱琴海白蓝涂装木质渔船与渔网（Aegean Wooden Fishing Boat）：白蓝木质小渔船、船桨、船舱与桅座、盘卷渔网与浮标、干船坞垫木。静态模型，11 个 PBR 材质槽",
+          "category": "海岸船具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1842,
+            "y": 4400,
+            "z": 2140,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3636,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 266348,
+            "fbx": 94012,
+            "obj": 212428,
+            "mtl": 2055
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/cycladic-stone-staircase",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "cycladic-stone-staircase",
+          "name": "地中海弧形白灰阶梯与蓝色矮墙护栏",
+          "nameEn": "Cycladic Stone Staircase",
+          "description": "地中海弧形白灰阶梯与蓝色矮墙护栏（Cycladic Stone Staircase）：弧形白灰抹面台阶、钴蓝矮墙护栏、圆形扶手端柱与底座平台。静态模型，8 个 PBR 材质槽",
+          "category": "建筑构件",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3854,
+            "y": 2930,
+            "z": 3110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/cycladic-stone-staircase/cycladic-stone-staircase.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/cycladic-stone-staircase/cycladic-stone-staircase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/cycladic-stone-staircase/cycladic-stone-staircase.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/cycladic-stone-staircase/cycladic-stone-staircase.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/cycladic-stone-staircase/cycladic-stone-staircase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 264212,
+            "fbx": 96460,
+            "obj": 234103,
+            "mtl": 1520
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/blue-shutter-arched-window",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "blue-shutter-arched-window",
+          "name": "白墙深蓝百叶木窗与雕花窗台花盆",
+          "nameEn": "Blue Shutter Arched Window",
+          "description": "白墙深蓝百叶木窗与雕花窗台花盆（Blue Shutter Arched Window）：白墙拱形窗洞、深蓝木百叶、窗台红陶花盆与绿植、雕花窗楣。静态模型，16 个 PBR 材质槽",
+          "category": "建筑构件",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2500,
+            "y": 710,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/blue-shutter-arched-window/blue-shutter-arched-window.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/blue-shutter-arched-window/blue-shutter-arched-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/blue-shutter-arched-window/blue-shutter-arched-window.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/blue-shutter-arched-window/blue-shutter-arched-window.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/blue-shutter-arched-window/blue-shutter-arched-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265580,
+            "fbx": 98428,
+            "obj": 210258,
+            "mtl": 2986
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/terracotta-olive-tree-planter",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "terracotta-olive-tree-planter",
+          "name": "手绘红陶大花盆与地中海盆栽橄榄树",
+          "nameEn": "Terracotta Olive Tree Planter",
+          "description": "手绘红陶大花盆与地中海盆栽橄榄树（Terracotta Olive Tree Planter）：手绘几何纹红陶大盆、银绿橄榄叶树冠、扭曲树干、表土与石缘。静态模型，11 个 PBR 材质槽",
+          "category": "庭院植物",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1509,
+            "y": 1301,
+            "z": 2864,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6154,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 506996,
+            "fbx": 202268,
+            "obj": 486513,
+            "mtl": 2069
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/white-stone-courtyard-table",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "white-stone-courtyard-table",
+          "name": "地中海海景露台白蓝马赛克圆桌与木椅组",
+          "nameEn": "White Stone Courtyard Table",
+          "description": "地中海海景露台白蓝马赛克圆桌与木椅组（White Stone Courtyard Table）：白石基座圆桌、蓝白马赛克桌面、两把木条椅、桌上陶瓶与杯具。静态模型，16 个 PBR 材质槽",
+          "category": "庭院家具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2820,
+            "y": 1564,
+            "z": 1325,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/white-stone-courtyard-table/white-stone-courtyard-table.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/white-stone-courtyard-table/white-stone-courtyard-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/white-stone-courtyard-table/white-stone-courtyard-table.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/white-stone-courtyard-table/white-stone-courtyard-table.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/white-stone-courtyard-table/white-stone-courtyard-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 272524,
+            "fbx": 113916,
+            "obj": 264967,
+            "mtl": 2986
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/outdoor-clay-bread-oven",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "outdoor-clay-bread-oven",
+          "name": "白灰穹顶传统柴火红陶烤炉与木柴架",
+          "nameEn": "Outdoor Clay Bread Oven",
+          "description": "白灰穹顶传统柴火红陶烤炉与木柴架（Outdoor Clay Bread Oven）：白灰穹顶烤炉、红陶炉口与烟囱、木柴架与柴捆、灰烬铲。静态模型，17 个 PBR 材质槽",
+          "category": "庭院厨具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2750,
+            "y": 2015,
+            "z": 2480,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 232804,
+            "fbx": 95788,
+            "obj": 195076,
+            "mtl": 3134
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/coastal-wooden-windmill",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "coastal-wooden-windmill",
+          "name": "爱琴海圆柱白墙帆布叶片迷你风车塔",
+          "nameEn": "Coastal Wooden Windmill",
+          "description": "爱琴海圆柱白墙帆布叶片迷你风车塔（Coastal Wooden Windmill）：圆柱白墙风车塔、木廊台、四面帆布叶片与轮毂、木门与尖顶。静态模型，14 个 PBR 材质槽",
+          "category": "海岸地标",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2475,
+            "y": 2670,
+            "z": 5377,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3980,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/coastal-wooden-windmill/coastal-wooden-windmill.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/coastal-wooden-windmill/coastal-wooden-windmill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/coastal-wooden-windmill/coastal-wooden-windmill.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/coastal-wooden-windmill/coastal-wooden-windmill.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/coastal-wooden-windmill/coastal-wooden-windmill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268944,
+            "fbx": 103516,
+            "obj": 241343,
+            "mtl": 2598
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/mediterranean-sun-lounger-set",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "mediterranean-sun-lounger-set",
+          "name": "泳池露台白木蓝垫躺椅与亚麻遮阳伞",
+          "nameEn": "Mediterranean Sun Lounger Set",
+          "description": "泳池露台白木蓝垫躺椅与亚麻遮阳伞（Mediterranean Sun Lounger Set）：白木躺椅与钴蓝坐垫、亚麻遮阳伞与底座、矮边几与水瓶。静态模型，13 个 PBR 材质槽",
+          "category": "泳池家具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3888,
+            "y": 2457,
+            "z": 2510,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3096,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218908,
+            "fbx": 96588,
+            "obj": 220435,
+            "mtl": 2428
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/carved-limestone-wall-fountain",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "carved-limestone-wall-fountain",
+          "name": "白灰石雕弧形庭院壁泉与蓝砖水池",
+          "nameEn": "Carved Limestone Wall Fountain",
+          "description": "白灰石雕弧形庭院壁泉与蓝砖水池（Carved Limestone Wall Fountain）：白灰弧形壁龛、狮面喷口几何简化版、蓝砖浅水池、出水柱与石阶。静态模型，11 个 PBR 材质槽",
+          "category": "庭院水景",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2600,
+            "y": 1875,
+            "z": 2730,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3304,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235848,
+            "fbx": 81612,
+            "obj": 185312,
+            "mtl": 2076
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/ceramic-amphora-jar-trio",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "ceramic-amphora-jar-trio",
+          "name": "蓝白几何彩绘陶瓷大罐三件套",
+          "nameEn": "Ceramic Amphora Jar Trio",
+          "description": "蓝白几何彩绘陶瓷大罐三件套（Ceramic Amphora Jar Trio）：三只高低错落蓝白几何彩绘陶罐、底座垫石、细颈与双耳。静态模型，7 个 PBR 材质槽",
+          "category": "装饰陶器",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2250,
+            "y": 1100,
+            "z": 1360,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5122,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 319960,
+            "fbx": 117996,
+            "obj": 286770,
+            "mtl": 1339
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/wooden-taverna-sign-arch",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "wooden-taverna-sign-arch",
+          "name": "海滨小酒馆蓝白木拱门与垂挂玻璃风灯",
+          "nameEn": "Wooden Taverna Sign Arch",
+          "description": "海滨小酒馆蓝白木拱门与垂挂玻璃风灯（Wooden Taverna Sign Arch）：蓝白木拱门架、几何牌匾（无商标文字）、垂挂暖光玻璃风灯与藤蔓。静态模型，11 个 PBR 材质槽",
+          "category": "商业招牌",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2900,
+            "y": 800,
+            "z": 3430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5160,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 439520,
+            "fbx": 140300,
+            "obj": 351005,
+            "mtl": 2078
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/stone-built-in-bench-cushions",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "stone-built-in-bench-cushions",
+          "name": "白灰砌筑弧形转角石沙发与蓝白抱枕组",
+          "nameEn": "Stone Built-in Bench Cushions",
+          "description": "白灰砌筑弧形转角石沙发与蓝白抱枕组（Stone Built-in Bench Cushions）：L 形白灰砌筑石沙发、蓝白条纹坐垫与抱枕、边角花槽。静态模型，15 个 PBR 材质槽",
+          "category": "庭院家具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3650,
+            "y": 3200,
+            "z": 1313,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 297212,
+            "fbx": 102924,
+            "obj": 230437,
+            "mtl": 2811
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/wrought-iron-balcony-lantern",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "wrought-iron-balcony-lantern",
+          "name": "地中海白色铸铁雕花壁灯与门牌架",
+          "nameEn": "Wrought Iron Balcony Lantern",
+          "description": "地中海白色铸铁雕花壁灯与门牌架（Wrought Iron Balcony Lantern）：白色铸铁雕花托臂、球形玻璃暖光壁灯、门牌架与数字几何块。静态模型，8 个 PBR 材质槽",
+          "category": "建筑灯具",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1400,
+            "y": 945,
+            "z": 2200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273692,
+            "fbx": 94028,
+            "obj": 219608,
+            "mtl": 1523
+          }
+        },
+        {
+          "id": "greek-mediterranean-villa-pack/mosaic-terrace-tile-plinth",
+          "packId": "greek-mediterranean-villa-pack",
+          "packName": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+          "slug": "mosaic-terrace-tile-plinth",
+          "name": "蓝白几何拼花海景露台石栏杆与花瓶柱",
+          "nameEn": "Mosaic Terrace Tile Plinth",
+          "description": "蓝白几何拼花海景露台石栏杆与花瓶柱（Mosaic Terrace Tile Plinth）：蓝白几何马赛克矮墙栏杆、两端花瓶柱、陶瓶与盆花。静态模型，13 个 PBR 材质槽",
+          "category": "庭院构筑",
+          "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4850,
+            "y": 650,
+            "z": 2188,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-mediterranean-villa-pack/models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.png",
+          "formats": {
+            "glb": "../greek-mediterranean-villa-pack/models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-mediterranean-villa-pack/models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.fbx",
+            "obj": "../greek-mediterranean-villa-pack/models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.obj",
+            "mtl": "../greek-mediterranean-villa-pack/models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259272,
+            "fbx": 88828,
+            "obj": 198189,
+            "mtl": 2449
           }
         }
       ]

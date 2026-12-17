@@ -1,0 +1,1040 @@
+{
+ "name": "greek-mediterranean-villa-pack",
+ "title_zh": "希腊地中海白墙蓝顶海景庭院 3D 资产包",
+ "title_en": "Greek Mediterranean Villa Courtyard 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 14:49 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 67824,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 3000–14000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "blue-dome-bell-arch",
+   "name_zh": "圣托里尼风格白墙蓝顶三孔钟楼拱门",
+   "name_en": "Blue Dome Bell Arch",
+   "category": "庭院建筑",
+   "description": "圣托里尼风格白墙蓝顶三孔钟楼拱门（Blue Dome Bell Arch）：白灰抹面三孔拱门、钴蓝半球穹顶、简洁球形尖顶、侧壁小龛与基座台阶，无十字架或徽章。静态模型，9 个 PBR 材质槽",
+   "appearance": "白灰抹面三孔拱门、钴蓝半球穹顶、简洁球形尖顶、侧壁小龛与基座台阶，无十字架或徽章",
+   "dimensions": {
+    "x": 4.8,
+    "y": 5.31,
+    "z": 1.95,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4800.0,
+    1950.0,
+    5310.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8152,
+   "triangles": 3968,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "lime_plaster",
+    "whitewash",
+    "whitewash_warm",
+    "aegean_deep",
+    "aegean_blue",
+    "aegean_sky",
+    "brass",
+    "stone_light",
+    "stone"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 202,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/blue-dome-bell-arch/blue-dome-bell-arch.glb",
+    "fbx": "models/blue-dome-bell-arch/blue-dome-bell-arch.fbx",
+    "obj": "models/blue-dome-bell-arch/blue-dome-bell-arch.obj",
+    "mtl": "models/blue-dome-bell-arch/blue-dome-bell-arch.mtl",
+    "png": "models/blue-dome-bell-arch/blue-dome-bell-arch.png"
+   }
+  },
+  {
+   "slug": "whitewashed-terrace-pergola",
+   "name_zh": "白灰石柱木梁九重葛花架凉棚",
+   "name_en": "Whitewashed Terrace Pergola",
+   "category": "庭院构筑",
+   "description": "白灰石柱木梁九重葛花架凉棚（Whitewashed Terrace Pergola）：四根白灰石柱、原木横梁格架、垂挂玫红九重葛花簇与绿叶、石板地面。静态模型，10 个 PBR 材质槽",
+   "appearance": "四根白灰石柱、原木横梁格架、垂挂玫红九重葛花簇与绿叶、石板地面",
+   "dimensions": {
+    "x": 3.8,
+    "y": 2.62,
+    "z": 3.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3800.0,
+    3400.0,
+    2620.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 21672,
+   "triangles": 8628,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "stone_light",
+    "lime_plaster",
+    "stone",
+    "whitewash",
+    "whitewash_warm",
+    "oak",
+    "oak_dark",
+    "bougainvillea",
+    "bougainvillea_lite",
+    "leaf_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 359,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.glb",
+    "fbx": "models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.fbx",
+    "obj": "models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.obj",
+    "mtl": "models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.mtl",
+    "png": "models/whitewashed-terrace-pergola/whitewashed-terrace-pergola.png"
+   }
+  },
+  {
+   "slug": "aegean-wooden-fishing-boat",
+   "name_zh": "爱琴海白蓝涂装木质渔船与渔网",
+   "name_en": "Aegean Wooden Fishing Boat",
+   "category": "海岸船具",
+   "description": "爱琴海白蓝涂装木质渔船与渔网（Aegean Wooden Fishing Boat）：白蓝木质小渔船、船桨、船舱与桅座、盘卷渔网与浮标、干船坞垫木。静态模型，11 个 PBR 材质槽",
+   "appearance": "白蓝木质小渔船、船桨、船舱与桅座、盘卷渔网与浮标、干船坞垫木",
+   "dimensions": {
+    "x": 1.842,
+    "y": 2.14,
+    "z": 4.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1842.0,
+    4400.0,
+    2140.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7312,
+   "triangles": 3636,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "paint_white_wood",
+    "aegean_blue",
+    "aegean_sky",
+    "oak_light",
+    "aegean_deep",
+    "brass",
+    "canvas_sail",
+    "rope",
+    "paint_red"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 118,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.glb",
+    "fbx": "models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.fbx",
+    "obj": "models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.obj",
+    "mtl": "models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.mtl",
+    "png": "models/aegean-wooden-fishing-boat/aegean-wooden-fishing-boat.png"
+   }
+  },
+  {
+   "slug": "cycladic-stone-staircase",
+   "name_zh": "地中海弧形白灰阶梯与蓝色矮墙护栏",
+   "name_en": "Cycladic Stone Staircase",
+   "category": "建筑构件",
+   "description": "地中海弧形白灰阶梯与蓝色矮墙护栏（Cycladic Stone Staircase）：弧形白灰抹面台阶、钴蓝矮墙护栏、圆形扶手端柱与底座平台。静态模型，8 个 PBR 材质槽",
+   "appearance": "弧形白灰抹面台阶、钴蓝矮墙护栏、圆形扶手端柱与底座平台",
+   "dimensions": {
+    "x": 3.854,
+    "y": 3.11,
+    "z": 2.93,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3854.0,
+    2930.0,
+    3110.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7318,
+   "triangles": 3700,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "lime_plaster",
+    "stone_light",
+    "stone",
+    "whitewash",
+    "whitewash_warm",
+    "aegean_blue",
+    "aegean_deep",
+    "aegean_sky"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 224,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/cycladic-stone-staircase/cycladic-stone-staircase.glb",
+    "fbx": "models/cycladic-stone-staircase/cycladic-stone-staircase.fbx",
+    "obj": "models/cycladic-stone-staircase/cycladic-stone-staircase.obj",
+    "mtl": "models/cycladic-stone-staircase/cycladic-stone-staircase.mtl",
+    "png": "models/cycladic-stone-staircase/cycladic-stone-staircase.png"
+   }
+  },
+  {
+   "slug": "blue-shutter-arched-window",
+   "name_zh": "白墙深蓝百叶木窗与雕花窗台花盆",
+   "name_en": "Blue Shutter Arched Window",
+   "category": "建筑构件",
+   "description": "白墙深蓝百叶木窗与雕花窗台花盆（Blue Shutter Arched Window）：白墙拱形窗洞、深蓝木百叶、窗台红陶花盆与绿植、雕花窗楣。静态模型，16 个 PBR 材质槽",
+   "appearance": "白墙拱形窗洞、深蓝木百叶、窗台红陶花盆与绿植、雕花窗楣",
+   "dimensions": {
+    "x": 2.5,
+    "y": 3.0,
+    "z": 0.71,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2500.0,
+    710.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7212,
+   "triangles": 3260,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 16,
+   "material_names": [
+    "whitewash",
+    "lime_plaster",
+    "oak",
+    "oak_dark",
+    "aegean_blue",
+    "aegean_deep",
+    "brass",
+    "whitewash_warm",
+    "terracotta",
+    "terracotta_dark",
+    "soil",
+    "bougainvillea",
+    "bougainvillea_lite",
+    "leaf_green",
+    "aegean_sky",
+    "stone_light"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 180,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/blue-shutter-arched-window/blue-shutter-arched-window.glb",
+    "fbx": "models/blue-shutter-arched-window/blue-shutter-arched-window.fbx",
+    "obj": "models/blue-shutter-arched-window/blue-shutter-arched-window.obj",
+    "mtl": "models/blue-shutter-arched-window/blue-shutter-arched-window.mtl",
+    "png": "models/blue-shutter-arched-window/blue-shutter-arched-window.png"
+   }
+  },
+  {
+   "slug": "terracotta-olive-tree-planter",
+   "name_zh": "手绘红陶大花盆与地中海盆栽橄榄树",
+   "name_en": "Terracotta Olive Tree Planter",
+   "category": "庭院植物",
+   "description": "手绘红陶大花盆与地中海盆栽橄榄树（Terracotta Olive Tree Planter）：手绘几何纹红陶大盆、银绿橄榄叶树冠、扭曲树干、表土与石缘。静态模型，11 个 PBR 材质槽",
+   "appearance": "手绘几何纹红陶大盆、银绿橄榄叶树冠、扭曲树干、表土与石缘",
+   "dimensions": {
+    "x": 1.509,
+    "y": 2.864,
+    "z": 1.301,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1509.0,
+    1301.0,
+    2864.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 14416,
+   "triangles": 6154,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "stone",
+    "terracotta",
+    "ceramic_blue",
+    "ceramic_white",
+    "aegean_blue",
+    "aegean_sky",
+    "soil",
+    "stone_light",
+    "olive_trunk",
+    "olive_leaf",
+    "olive_leaf_lite"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 262,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.glb",
+    "fbx": "models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.fbx",
+    "obj": "models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.obj",
+    "mtl": "models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.mtl",
+    "png": "models/terracotta-olive-tree-planter/terracotta-olive-tree-planter.png"
+   }
+  },
+  {
+   "slug": "white-stone-courtyard-table",
+   "name_zh": "地中海海景露台白蓝马赛克圆桌与木椅组",
+   "name_en": "White Stone Courtyard Table",
+   "category": "庭院家具",
+   "description": "地中海海景露台白蓝马赛克圆桌与木椅组（White Stone Courtyard Table）：白石基座圆桌、蓝白马赛克桌面、两把木条椅、桌上陶瓶与杯具。静态模型，16 个 PBR 材质槽",
+   "appearance": "白石基座圆桌、蓝白马赛克桌面、两把木条椅、桌上陶瓶与杯具",
+   "dimensions": {
+    "x": 2.82,
+    "y": 1.325,
+    "z": 1.564,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2820.0,
+    1564.0,
+    1325.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7296,
+   "triangles": 3964,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 16,
+   "material_names": [
+    "lime_plaster",
+    "stone",
+    "whitewash",
+    "whitewash_warm",
+    "mosaic_blue",
+    "mosaic_white",
+    "mosaic_teal",
+    "oak",
+    "oak_dark",
+    "oak_light",
+    "cushion_blue",
+    "terracotta",
+    "aegean_blue",
+    "aegean_sky",
+    "ceramic_white",
+    "water_clear"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 195,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/white-stone-courtyard-table/white-stone-courtyard-table.glb",
+    "fbx": "models/white-stone-courtyard-table/white-stone-courtyard-table.fbx",
+    "obj": "models/white-stone-courtyard-table/white-stone-courtyard-table.obj",
+    "mtl": "models/white-stone-courtyard-table/white-stone-courtyard-table.mtl",
+    "png": "models/white-stone-courtyard-table/white-stone-courtyard-table.png"
+   }
+  },
+  {
+   "slug": "outdoor-clay-bread-oven",
+   "name_zh": "白灰穹顶传统柴火红陶烤炉与木柴架",
+   "name_en": "Outdoor Clay Bread Oven",
+   "category": "庭院厨具",
+   "description": "白灰穹顶传统柴火红陶烤炉与木柴架（Outdoor Clay Bread Oven）：白灰穹顶烤炉、红陶炉口与烟囱、木柴架与柴捆、灰烬铲。静态模型，17 个 PBR 材质槽",
+   "appearance": "白灰穹顶烤炉、红陶炉口与烟囱、木柴架与柴捆、灰烬铲",
+   "dimensions": {
+    "x": 2.75,
+    "y": 2.48,
+    "z": 2.015,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2750.0,
+    2015.0,
+    2480.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6164,
+   "triangles": 3192,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 17,
+   "material_names": [
+    "stone",
+    "stone_light",
+    "lime_plaster",
+    "whitewash",
+    "whitewash_warm",
+    "terracotta_dark",
+    "soot",
+    "terracotta",
+    "terracotta_light",
+    "oak_dark",
+    "oak",
+    "bark",
+    "oak_light",
+    "steel_dark",
+    "steel",
+    "ember",
+    "ash"
+   ],
+   "emissive_materials": [
+    "ember"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 119,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.glb",
+    "fbx": "models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.fbx",
+    "obj": "models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.obj",
+    "mtl": "models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.mtl",
+    "png": "models/outdoor-clay-bread-oven/outdoor-clay-bread-oven.png"
+   }
+  },
+  {
+   "slug": "coastal-wooden-windmill",
+   "name_zh": "爱琴海圆柱白墙帆布叶片迷你风车塔",
+   "name_en": "Coastal Wooden Windmill",
+   "category": "海岸地标",
+   "description": "爱琴海圆柱白墙帆布叶片迷你风车塔（Coastal Wooden Windmill）：圆柱白墙风车塔、木廊台、四面帆布叶片与轮毂、木门与尖顶。静态模型，14 个 PBR 材质槽",
+   "appearance": "圆柱白墙风车塔、木廊台、四面帆布叶片与轮毂、木门与尖顶",
+   "dimensions": {
+    "x": 2.475,
+    "y": 5.377,
+    "z": 2.67,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2475.0,
+    2670.0,
+    5377.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7240,
+   "triangles": 3980,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "lime_plaster",
+    "stone",
+    "whitewash",
+    "whitewash_warm",
+    "oak",
+    "oak_dark",
+    "aegean_blue",
+    "aegean_deep",
+    "brass",
+    "aegean_sky",
+    "steel_dark",
+    "canvas_sail",
+    "oak_light",
+    "rope"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 114,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/coastal-wooden-windmill/coastal-wooden-windmill.glb",
+    "fbx": "models/coastal-wooden-windmill/coastal-wooden-windmill.fbx",
+    "obj": "models/coastal-wooden-windmill/coastal-wooden-windmill.obj",
+    "mtl": "models/coastal-wooden-windmill/coastal-wooden-windmill.mtl",
+    "png": "models/coastal-wooden-windmill/coastal-wooden-windmill.png"
+   }
+  },
+  {
+   "slug": "mediterranean-sun-lounger-set",
+   "name_zh": "泳池露台白木蓝垫躺椅与亚麻遮阳伞",
+   "name_en": "Mediterranean Sun Lounger Set",
+   "category": "泳池家具",
+   "description": "泳池露台白木蓝垫躺椅与亚麻遮阳伞（Mediterranean Sun Lounger Set）：白木躺椅与钴蓝坐垫、亚麻遮阳伞与底座、矮边几与水瓶。静态模型，13 个 PBR 材质槽",
+   "appearance": "白木躺椅与钴蓝坐垫、亚麻遮阳伞与底座、矮边几与水瓶",
+   "dimensions": {
+    "x": 3.888,
+    "y": 2.51,
+    "z": 2.457,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3888.0,
+    2457.0,
+    2510.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5868,
+   "triangles": 3096,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "paint_white_wood",
+    "cushion_blue",
+    "aegean_sky",
+    "cushion_white",
+    "stone",
+    "stone_light",
+    "oak",
+    "oak_dark",
+    "oak_light",
+    "linen",
+    "canvas_sail",
+    "glass_clear",
+    "water_clear"
+   ],
+   "emissive_materials": [
+    "glass_clear"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 197,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.glb",
+    "fbx": "models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.fbx",
+    "obj": "models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.obj",
+    "mtl": "models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.mtl",
+    "png": "models/mediterranean-sun-lounger-set/mediterranean-sun-lounger-set.png"
+   }
+  },
+  {
+   "slug": "carved-limestone-wall-fountain",
+   "name_zh": "白灰石雕弧形庭院壁泉与蓝砖水池",
+   "name_en": "Carved Limestone Wall Fountain",
+   "category": "庭院水景",
+   "description": "白灰石雕弧形庭院壁泉与蓝砖水池（Carved Limestone Wall Fountain）：白灰弧形壁龛、狮面喷口几何简化版、蓝砖浅水池、出水柱与石阶。静态模型，11 个 PBR 材质槽",
+   "appearance": "白灰弧形壁龛、狮面喷口几何简化版、蓝砖浅水池、出水柱与石阶",
+   "dimensions": {
+    "x": 2.6,
+    "y": 2.73,
+    "z": 1.875,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2600.0,
+    1875.0,
+    2730.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6420,
+   "triangles": 3304,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "lime_plaster",
+    "whitewash",
+    "stone_light",
+    "stone",
+    "whitewash_warm",
+    "water_clear",
+    "mosaic_blue",
+    "mosaic_white",
+    "mosaic_teal",
+    "aegean_blue",
+    "aegean_sky"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 152,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.glb",
+    "fbx": "models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.fbx",
+    "obj": "models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.obj",
+    "mtl": "models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.mtl",
+    "png": "models/carved-limestone-wall-fountain/carved-limestone-wall-fountain.png"
+   }
+  },
+  {
+   "slug": "ceramic-amphora-jar-trio",
+   "name_zh": "蓝白几何彩绘陶瓷大罐三件套",
+   "name_en": "Ceramic Amphora Jar Trio",
+   "category": "装饰陶器",
+   "description": "蓝白几何彩绘陶瓷大罐三件套（Ceramic Amphora Jar Trio）：三只高低错落蓝白几何彩绘陶罐、底座垫石、细颈与双耳。静态模型，7 个 PBR 材质槽",
+   "appearance": "三只高低错落蓝白几何彩绘陶罐、底座垫石、细颈与双耳",
+   "dimensions": {
+    "x": 2.25,
+    "y": 1.36,
+    "z": 1.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2250.0,
+    1100.0,
+    1360.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8964,
+   "triangles": 5122,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "lime_plaster",
+    "stone_light",
+    "stone",
+    "ceramic_white",
+    "ceramic_blue",
+    "aegean_sky",
+    "aegean_deep"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 63,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.glb",
+    "fbx": "models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.fbx",
+    "obj": "models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.obj",
+    "mtl": "models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.mtl",
+    "png": "models/ceramic-amphora-jar-trio/ceramic-amphora-jar-trio.png"
+   }
+  },
+  {
+   "slug": "wooden-taverna-sign-arch",
+   "name_zh": "海滨小酒馆蓝白木拱门与垂挂玻璃风灯",
+   "name_en": "Wooden Taverna Sign Arch",
+   "category": "商业招牌",
+   "description": "海滨小酒馆蓝白木拱门与垂挂玻璃风灯（Wooden Taverna Sign Arch）：蓝白木拱门架、几何牌匾（无商标文字）、垂挂暖光玻璃风灯与藤蔓。静态模型，11 个 PBR 材质槽",
+   "appearance": "蓝白木拱门架、几何牌匾（无商标文字）、垂挂暖光玻璃风灯与藤蔓",
+   "dimensions": {
+    "x": 2.9,
+    "y": 3.43,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2900.0,
+    800.0,
+    3430.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12430,
+   "triangles": 5160,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "oak",
+    "aegean_blue",
+    "paint_white_wood",
+    "aegean_deep",
+    "aegean_sky",
+    "brass",
+    "iron_white",
+    "glass_warm",
+    "bougainvillea",
+    "bougainvillea_lite",
+    "leaf_green"
+   ],
+   "emissive_materials": [
+    "glass_warm"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 187,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.glb",
+    "fbx": "models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.fbx",
+    "obj": "models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.obj",
+    "mtl": "models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.mtl",
+    "png": "models/wooden-taverna-sign-arch/wooden-taverna-sign-arch.png"
+   }
+  },
+  {
+   "slug": "stone-built-in-bench-cushions",
+   "name_zh": "白灰砌筑弧形转角石沙发与蓝白抱枕组",
+   "name_en": "Stone Built-in Bench Cushions",
+   "category": "庭院家具",
+   "description": "白灰砌筑弧形转角石沙发与蓝白抱枕组（Stone Built-in Bench Cushions）：L 形白灰砌筑石沙发、蓝白条纹坐垫与抱枕、边角花槽。静态模型，15 个 PBR 材质槽",
+   "appearance": "L 形白灰砌筑石沙发、蓝白条纹坐垫与抱枕、边角花槽",
+   "dimensions": {
+    "x": 3.65,
+    "y": 1.313,
+    "z": 3.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3650.0,
+    3200.0,
+    1313.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8172,
+   "triangles": 3568,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "lime_plaster",
+    "stone_light",
+    "stone",
+    "whitewash",
+    "whitewash_warm",
+    "aegean_sky",
+    "cushion_blue",
+    "cushion_white",
+    "aegean_blue",
+    "soil",
+    "bougainvillea",
+    "bougainvillea_lite",
+    "leaf_green",
+    "aegean_deep",
+    "terracotta"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 216,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.glb",
+    "fbx": "models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.fbx",
+    "obj": "models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.obj",
+    "mtl": "models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.mtl",
+    "png": "models/stone-built-in-bench-cushions/stone-built-in-bench-cushions.png"
+   }
+  },
+  {
+   "slug": "wrought-iron-balcony-lantern",
+   "name_zh": "地中海白色铸铁雕花壁灯与门牌架",
+   "name_en": "Wrought Iron Balcony Lantern",
+   "category": "建筑灯具",
+   "description": "地中海白色铸铁雕花壁灯与门牌架（Wrought Iron Balcony Lantern）：白色铸铁雕花托臂、球形玻璃暖光壁灯、门牌架与数字几何块。静态模型，8 个 PBR 材质槽",
+   "appearance": "白色铸铁雕花托臂、球形玻璃暖光壁灯、门牌架与数字几何块",
+   "dimensions": {
+    "x": 1.4,
+    "y": 2.2,
+    "z": 0.945,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1400.0,
+    945.0,
+    2200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7592,
+   "triangles": 3824,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "lime_plaster",
+    "whitewash",
+    "iron_white",
+    "glass_warm",
+    "brass",
+    "aegean_blue",
+    "paint_white_wood",
+    "aegean_deep"
+   ],
+   "emissive_materials": [
+    "glass_warm"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 82,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.glb",
+    "fbx": "models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.fbx",
+    "obj": "models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.obj",
+    "mtl": "models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.mtl",
+    "png": "models/wrought-iron-balcony-lantern/wrought-iron-balcony-lantern.png"
+   }
+  },
+  {
+   "slug": "mosaic-terrace-tile-plinth",
+   "name_zh": "蓝白几何拼花海景露台石栏杆与花瓶柱",
+   "name_en": "Mosaic Terrace Tile Plinth",
+   "category": "庭院构筑",
+   "description": "蓝白几何拼花海景露台石栏杆与花瓶柱（Mosaic Terrace Tile Plinth）：蓝白几何马赛克矮墙栏杆、两端花瓶柱、陶瓶与盆花。静态模型，13 个 PBR 材质槽",
+   "appearance": "蓝白几何马赛克矮墙栏杆、两端花瓶柱、陶瓶与盆花",
+   "dimensions": {
+    "x": 4.85,
+    "y": 2.188,
+    "z": 0.65,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4850.0,
+    650.0,
+    2188.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7098,
+   "triangles": 3268,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "lime_plaster",
+    "whitewash",
+    "mosaic_blue",
+    "mosaic_white",
+    "mosaic_teal",
+    "whitewash_warm",
+    "aegean_sky",
+    "aegean_blue",
+    "terracotta",
+    "soil",
+    "bougainvillea",
+    "bougainvillea_lite",
+    "leaf_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按白灰抹面/爱琴海钴蓝漆/红陶/原木/清澈池水/九重葛花/橄榄叶/暖光玻璃等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 158,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.glb",
+    "fbx": "models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.fbx",
+    "obj": "models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.obj",
+    "mtl": "models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.mtl",
+    "png": "models/mosaic-terrace-tile-plinth/mosaic-terrace-tile-plinth.png"
+   }
+  }
+ ]
+}
