@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:35:23.000Z",
+  "generatedAt": "2026-12-17T07:45:34.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 125,
-  "modelCount": 1772,
+  "packCount": 126,
+  "modelCount": 1788,
   "formatTotals": {
-    "glb": 1772,
+    "glb": 1788,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1490,
-    "obj": 1490
+    "fbx": 1506,
+    "obj": 1506
   },
   "packs": [
     {
@@ -69105,6 +69105,633 @@
             "fbx": 215884,
             "obj": 540050,
             "mtl": 1325
+          }
+        }
+      ]
+    },
+    {
+      "id": "vintage-recording-studio-pack",
+      "name": "复古黑胶录音棚与模拟调音室 3D 资产包",
+      "nameEn": "Vintage Recording Studio 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 15:44 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 67332,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "vintage-recording-studio-pack/analog-mixing-console",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "analog-mixing-console",
+          "name": "复古胡桃木侧板24路模拟调音台",
+          "nameEn": "Analog Mixing Console",
+          "description": "复古胡桃木侧板24路模拟调音台（Analog Mixing Console）：胡桃木侧板、24路推子排、旋钮矩阵、暖光VU表桥与拉丝铝面板，无品牌标识。静态模型，10 个 PBR 材质槽",
+          "category": "调音设备",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2520,
+            "y": 1200,
+            "z": 920,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/analog-mixing-console/analog-mixing-console.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/analog-mixing-console/analog-mixing-console.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/analog-mixing-console/analog-mixing-console.fbx",
+            "obj": "../vintage-recording-studio-pack/models/analog-mixing-console/analog-mixing-console.obj",
+            "mtl": "../vintage-recording-studio-pack/models/analog-mixing-console/analog-mixing-console.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 812456,
+            "fbx": 199436,
+            "obj": 620717,
+            "mtl": 1882
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/reel-to-reel-tape-deck",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "reel-to-reel-tape-deck",
+          "name": "机架式大盘开盘磁带录音机",
+          "nameEn": "Reel-to-Reel Tape Deck",
+          "description": "机架式大盘开盘磁带录音机（Reel-to-Reel Tape Deck）：双铝卷盘、磁头桥、张力臂、木饰面板与机架脚，纯几何刻度。静态模型，10 个 PBR 材质槽",
+          "category": "录音设备",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 800,
+            "y": 677,
+            "z": 1050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.fbx",
+            "obj": "../vintage-recording-studio-pack/models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.obj",
+            "mtl": "../vintage-recording-studio-pack/models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 210928,
+            "fbx": 79420,
+            "obj": 170195,
+            "mtl": 1878
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/studio-condenser-mic-rig",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "studio-condenser-mic-rig",
+          "name": "悬臂支架大振膜电容麦与防喷罩",
+          "nameEn": "Studio Condenser Mic Rig",
+          "description": "悬臂支架大振膜电容麦与防喷罩（Studio Condenser Mic Rig）：悬臂支架、防震架、大振膜电容麦、弧形声学防喷罩与配重。静态模型，6 个 PBR 材质槽",
+          "category": "话筒设备",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1398,
+            "y": 1905,
+            "z": 1750,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/studio-condenser-mic-rig/studio-condenser-mic-rig.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/studio-condenser-mic-rig/studio-condenser-mic-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/studio-condenser-mic-rig/studio-condenser-mic-rig.fbx",
+            "obj": "../vintage-recording-studio-pack/models/studio-condenser-mic-rig/studio-condenser-mic-rig.obj",
+            "mtl": "../vintage-recording-studio-pack/models/studio-condenser-mic-rig/studio-condenser-mic-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223404,
+            "fbx": 81596,
+            "obj": 192014,
+            "mtl": 1158
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/studio-monitor-speaker-pair",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "studio-monitor-speaker-pair",
+          "name": "落地避震架双分频监听音箱对",
+          "nameEn": "Studio Monitor Speaker Pair",
+          "description": "落地避震架双分频监听音箱对（Studio Monitor Speaker Pair）：一对双分频监听箱、低音/高音单元、避震脚钉与落地架。静态模型，8 个 PBR 材质槽",
+          "category": "监听设备",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1750,
+            "y": 518,
+            "z": 1890,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.fbx",
+            "obj": "../vintage-recording-studio-pack/models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.obj",
+            "mtl": "../vintage-recording-studio-pack/models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 258968,
+            "fbx": 79644,
+            "obj": 186865,
+            "mtl": 1522
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/outboard-patchbay-rack",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "outboard-patchbay-rack",
+          "name": "19英寸木框机柜与彩色跳线束",
+          "nameEn": "Outboard Patchbay Rack",
+          "description": "19英寸木框机柜与彩色跳线束（Outboard Patchbay Rack）：木框19寸机柜、压缩器旋钮面板、跳线盘与彩色跳线束。静态模型，14 个 PBR 材质槽",
+          "category": "外置机柜",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 650,
+            "y": 807,
+            "z": 1860,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/outboard-patchbay-rack/outboard-patchbay-rack.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/outboard-patchbay-rack/outboard-patchbay-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/outboard-patchbay-rack/outboard-patchbay-rack.fbx",
+            "obj": "../vintage-recording-studio-pack/models/outboard-patchbay-rack/outboard-patchbay-rack.obj",
+            "mtl": "../vintage-recording-studio-pack/models/outboard-patchbay-rack/outboard-patchbay-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 468820,
+            "fbx": 132716,
+            "obj": 349391,
+            "mtl": 2612
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/acoustic-wood-diffuser-panel",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "acoustic-wood-diffuser-panel",
+          "name": "实木二次余数阶梯声学扩散墙板",
+          "nameEn": "Acoustic Wood Diffuser Panel",
+          "description": "实木二次余数阶梯声学扩散墙板（Acoustic Wood Diffuser Panel）：实木二次余数扩散墙板模块、阶梯格与挂点。静态模型，4 个 PBR 材质槽",
+          "category": "声学处理",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1460,
+            "y": 765,
+            "z": 1600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.fbx",
+            "obj": "../vintage-recording-studio-pack/models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.obj",
+            "mtl": "../vintage-recording-studio-pack/models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 230596,
+            "fbx": 65324,
+            "obj": 172061,
+            "mtl": 782
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/corner-bass-trap-column",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "corner-bass-trap-column",
+          "name": "织物包覆角落低频声学陷阱柱",
+          "nameEn": "Corner Bass Trap Column",
+          "description": "织物包覆角落低频声学陷阱柱（Corner Bass Trap Column）：实木框架、织物声学面、三角截面角落低频陷阱柱。静态模型，6 个 PBR 材质槽",
+          "category": "声学处理",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 953,
+            "y": 800,
+            "z": 2010,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/corner-bass-trap-column/corner-bass-trap-column.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/corner-bass-trap-column/corner-bass-trap-column.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/corner-bass-trap-column/corner-bass-trap-column.fbx",
+            "obj": "../vintage-recording-studio-pack/models/corner-bass-trap-column/corner-bass-trap-column.obj",
+            "mtl": "../vintage-recording-studio-pack/models/corner-bass-trap-column/corner-bass-trap-column.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 219364,
+            "fbx": 77660,
+            "obj": 179388,
+            "mtl": 1158
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/vintage-drum-kit-set",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "vintage-drum-kit-set",
+          "name": "原木色五件套架子鼓与铜钹架",
+          "nameEn": "Vintage Drum Kit Set",
+          "description": "原木色五件套架子鼓与铜钹架（Vintage Drum Kit Set）：底鼓/军鼓/通通鼓、踩镲与吊镲架、原木鼓腔与铜钹，无品牌。静态模型，7 个 PBR 材质槽",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2482,
+            "y": 2500,
+            "z": 1540,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3036,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/vintage-drum-kit-set/vintage-drum-kit-set.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/vintage-drum-kit-set/vintage-drum-kit-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/vintage-drum-kit-set/vintage-drum-kit-set.fbx",
+            "obj": "../vintage-recording-studio-pack/models/vintage-drum-kit-set/vintage-drum-kit-set.obj",
+            "mtl": "../vintage-recording-studio-pack/models/vintage-drum-kit-set/vintage-drum-kit-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187512,
+            "fbx": 79468,
+            "obj": 176577,
+            "mtl": 1338
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/tube-guitar-amp-stack",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "tube-guitar-amp-stack",
+          "name": "复古织网电子管吉他音箱堆叠",
+          "nameEn": "Tube Guitar Amp Stack",
+          "description": "复古织网电子管吉他音箱堆叠（Tube Guitar Amp Stack）：电子管音箱头、双箱体堆叠、织网面与旋钮面板。静态模型，11 个 PBR 材质槽",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 880,
+            "y": 555,
+            "z": 1740,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/tube-guitar-amp-stack/tube-guitar-amp-stack.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/tube-guitar-amp-stack/tube-guitar-amp-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/tube-guitar-amp-stack/tube-guitar-amp-stack.fbx",
+            "obj": "../vintage-recording-studio-pack/models/tube-guitar-amp-stack/tube-guitar-amp-stack.obj",
+            "mtl": "../vintage-recording-studio-pack/models/tube-guitar-amp-stack/tube-guitar-amp-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 228808,
+            "fbx": 77756,
+            "obj": 162641,
+            "mtl": 2062
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/dual-tier-analog-synth",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "dual-tier-analog-synth",
+          "name": "X型支架双层复古模拟合成器",
+          "nameEn": "Dual-Tier Analog Synth",
+          "description": "X型支架双层复古模拟合成器（Dual-Tier Analog Synth）：X型键盘支架、双层合成器机身、旋钮排与跳线面板。静态模型，9 个 PBR 材质槽",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1100,
+            "y": 720,
+            "z": 1550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/dual-tier-analog-synth/dual-tier-analog-synth.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/dual-tier-analog-synth/dual-tier-analog-synth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/dual-tier-analog-synth/dual-tier-analog-synth.fbx",
+            "obj": "../vintage-recording-studio-pack/models/dual-tier-analog-synth/dual-tier-analog-synth.obj",
+            "mtl": "../vintage-recording-studio-pack/models/dual-tier-analog-synth/dual-tier-analog-synth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 232248,
+            "fbx": 81388,
+            "obj": 193445,
+            "mtl": 1700
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/vinyl-mastering-turntable",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "vinyl-mastering-turntable",
+          "name": "厚重铝盘直驱黑胶唱机",
+          "nameEn": "Vinyl Mastering Turntable",
+          "description": "厚重铝盘直驱黑胶唱机（Vinyl Mastering Turntable）：厚铝转盘、S型唱臂、唱头壳、防尘罩与木底座。静态模型，10 个 PBR 材质槽",
+          "category": "母带设备",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 700,
+            "y": 550,
+            "z": 1110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/vinyl-mastering-turntable/vinyl-mastering-turntable.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/vinyl-mastering-turntable/vinyl-mastering-turntable.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/vinyl-mastering-turntable/vinyl-mastering-turntable.fbx",
+            "obj": "../vintage-recording-studio-pack/models/vinyl-mastering-turntable/vinyl-mastering-turntable.obj",
+            "mtl": "../vintage-recording-studio-pack/models/vinyl-mastering-turntable/vinyl-mastering-turntable.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217564,
+            "fbx": 80284,
+            "obj": 166176,
+            "mtl": 1887
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/acoustic-guitar-display-stand",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "acoustic-guitar-display-stand",
+          "name": "木质琴架原声民谣木吉他",
+          "nameEn": "Acoustic Guitar Display Stand",
+          "description": "木质琴架原声民谣木吉他（Acoustic Guitar Display Stand）：原声民谣木吉他、木质琴架与拨片托盘。静态模型，12 个 PBR 材质槽",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 580,
+            "y": 821,
+            "z": 1800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.fbx",
+            "obj": "../vintage-recording-studio-pack/models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.obj",
+            "mtl": "../vintage-recording-studio-pack/models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225588,
+            "fbx": 87068,
+            "obj": 192634,
+            "mtl": 2256
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/vinyl-record-credenza",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "vinyl-record-credenza",
+          "name": "橡木黑胶唱片收纳矮柜",
+          "nameEn": "Vinyl Record Credenza",
+          "description": "橡木黑胶唱片收纳矮柜（Vinyl Record Credenza）：橡木矮柜、彩色几何封套排架与柜门拉手。静态模型，9 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1830,
+            "y": 690,
+            "z": 1320,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/vinyl-record-credenza/vinyl-record-credenza.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/vinyl-record-credenza/vinyl-record-credenza.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/vinyl-record-credenza/vinyl-record-credenza.fbx",
+            "obj": "../vintage-recording-studio-pack/models/vinyl-record-credenza/vinyl-record-credenza.obj",
+            "mtl": "../vintage-recording-studio-pack/models/vinyl-record-credenza/vinyl-record-credenza.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223940,
+            "fbx": 72220,
+            "obj": 172918,
+            "mtl": 1691
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/studio-control-window-frame",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "studio-control-window-frame",
+          "name": "双层斜角隔音玻璃控制室观察窗",
+          "nameEn": "Studio Control Window Frame",
+          "description": "双层斜角隔音玻璃控制室观察窗（Studio Control Window Frame）：胡桃木窗框、双层斜角隔音玻璃与密封胶条。静态模型，8 个 PBR 材质槽",
+          "category": "建筑构件",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2400,
+            "y": 2040,
+            "z": 2160,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/studio-control-window-frame/studio-control-window-frame.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/studio-control-window-frame/studio-control-window-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/studio-control-window-frame/studio-control-window-frame.fbx",
+            "obj": "../vintage-recording-studio-pack/models/studio-control-window-frame/studio-control-window-frame.obj",
+            "mtl": "../vintage-recording-studio-pack/models/studio-control-window-frame/studio-control-window-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276216,
+            "fbx": 76252,
+            "obj": 191859,
+            "mtl": 1519
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/recording-status-light-box",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "recording-status-light-box",
+          "name": "铝框红光录音状态指示灯箱",
+          "nameEn": "Recording Status Light Box",
+          "description": "铝框红光录音状态指示灯箱（Recording Status Light Box）：铝框灯箱、纯几何红灯条与实心圆指示，无文字品牌。静态模型，7 个 PBR 材质槽",
+          "category": "棚内标识",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 800,
+            "y": 664,
+            "z": 850,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/recording-status-light-box/recording-status-light-box.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/recording-status-light-box/recording-status-light-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/recording-status-light-box/recording-status-light-box.fbx",
+            "obj": "../vintage-recording-studio-pack/models/recording-status-light-box/recording-status-light-box.obj",
+            "mtl": "../vintage-recording-studio-pack/models/recording-status-light-box/recording-status-light-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 317648,
+            "fbx": 88924,
+            "obj": 232104,
+            "mtl": 1330
+          }
+        },
+        {
+          "id": "vintage-recording-studio-pack/leather-producer-studio-sofa",
+          "packId": "vintage-recording-studio-pack",
+          "packName": "复古黑胶录音棚与模拟调音室 3D 资产包",
+          "slug": "leather-producer-studio-sofa",
+          "name": "焦糖色拉扣皮质制作人沙发",
+          "nameEn": "Leather Producer Studio Sofa",
+          "description": "焦糖色拉扣皮质制作人沙发（Leather Producer Studio Sofa）：焦糖色拉扣皮沙发、木脚与监听耳机挂架。静态模型，7 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2370,
+            "y": 1020,
+            "z": 1250,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-recording-studio-pack/models/leather-producer-studio-sofa/leather-producer-studio-sofa.png",
+          "formats": {
+            "glb": "../vintage-recording-studio-pack/models/leather-producer-studio-sofa/leather-producer-studio-sofa.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-recording-studio-pack/models/leather-producer-studio-sofa/leather-producer-studio-sofa.fbx",
+            "obj": "../vintage-recording-studio-pack/models/leather-producer-studio-sofa/leather-producer-studio-sofa.obj",
+            "mtl": "../vintage-recording-studio-pack/models/leather-producer-studio-sofa/leather-producer-studio-sofa.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238108,
+            "fbx": 78956,
+            "obj": 170587,
+            "mtl": 1337
           }
         }
       ]

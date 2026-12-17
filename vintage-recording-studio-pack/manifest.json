@@ -1,0 +1,1007 @@
+{
+ "name": "vintage-recording-studio-pack",
+ "title_zh": "复古黑胶录音棚与模拟调音室 3D 资产包",
+ "title_en": "Vintage Recording Studio 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 15:44 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 67332,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 3000–14000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "analog-mixing-console",
+   "name_zh": "复古胡桃木侧板24路模拟调音台",
+   "name_en": "Analog Mixing Console",
+   "category": "调音设备",
+   "description": "复古胡桃木侧板24路模拟调音台（Analog Mixing Console）：胡桃木侧板、24路推子排、旋钮矩阵、暖光VU表桥与拉丝铝面板，无品牌标识。静态模型，10 个 PBR 材质槽",
+   "appearance": "胡桃木侧板、24路推子排、旋钮矩阵、暖光VU表桥与拉丝铝面板，无品牌标识",
+   "dimensions": {
+    "x": 2.52,
+    "y": 0.92,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2520.0,
+    1200.0,
+    920.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 22704,
+   "triangles": 12640,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "walnut_dark",
+    "matte_black",
+    "walnut",
+    "walnut_light",
+    "brushed_alu",
+    "alu_dark",
+    "vu_glow",
+    "knob_cream",
+    "led_red",
+    "led_green"
+   ],
+   "emissive_materials": [
+    "vu_glow",
+    "led_red",
+    "led_green"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 570,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/analog-mixing-console/analog-mixing-console.glb",
+    "fbx": "models/analog-mixing-console/analog-mixing-console.fbx",
+    "obj": "models/analog-mixing-console/analog-mixing-console.obj",
+    "mtl": "models/analog-mixing-console/analog-mixing-console.mtl",
+    "png": "models/analog-mixing-console/analog-mixing-console.png"
+   }
+  },
+  {
+   "slug": "reel-to-reel-tape-deck",
+   "name_zh": "机架式大盘开盘磁带录音机",
+   "name_en": "Reel-to-Reel Tape Deck",
+   "category": "录音设备",
+   "description": "机架式大盘开盘磁带录音机（Reel-to-Reel Tape Deck）：双铝卷盘、磁头桥、张力臂、木饰面板与机架脚，纯几何刻度。静态模型，10 个 PBR 材质槽",
+   "appearance": "双铝卷盘、磁头桥、张力臂、木饰面板与机架脚，纯几何刻度",
+   "dimensions": {
+    "x": 0.8,
+    "y": 1.05,
+    "z": 0.677,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    800.0,
+    677.0,
+    1050.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5712,
+   "triangles": 3028,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "walnut",
+    "matte_black",
+    "walnut_dark",
+    "brushed_alu",
+    "chrome",
+    "alu_dark",
+    "knob_cream",
+    "led_green",
+    "led_amber",
+    "led_red"
+   ],
+   "emissive_materials": [
+    "led_green",
+    "led_amber",
+    "led_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 97,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.glb",
+    "fbx": "models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.fbx",
+    "obj": "models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.obj",
+    "mtl": "models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.mtl",
+    "png": "models/reel-to-reel-tape-deck/reel-to-reel-tape-deck.png"
+   }
+  },
+  {
+   "slug": "studio-condenser-mic-rig",
+   "name_zh": "悬臂支架大振膜电容麦与防喷罩",
+   "name_en": "Studio Condenser Mic Rig",
+   "category": "话筒设备",
+   "description": "悬臂支架大振膜电容麦与防喷罩（Studio Condenser Mic Rig）：悬臂支架、防震架、大振膜电容麦、弧形声学防喷罩与配重。静态模型，6 个 PBR 材质槽",
+   "appearance": "悬臂支架、防震架、大振膜电容麦、弧形声学防喷罩与配重",
+   "dimensions": {
+    "x": 1.398,
+    "y": 1.75,
+    "z": 1.905,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1398.0,
+    1905.0,
+    1750.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6190,
+   "triangles": 3216,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "matte_black",
+    "alu_dark",
+    "chrome",
+    "brushed_alu",
+    "matte_black_soft",
+    "fabric_charcoal"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 74,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/studio-condenser-mic-rig/studio-condenser-mic-rig.glb",
+    "fbx": "models/studio-condenser-mic-rig/studio-condenser-mic-rig.fbx",
+    "obj": "models/studio-condenser-mic-rig/studio-condenser-mic-rig.obj",
+    "mtl": "models/studio-condenser-mic-rig/studio-condenser-mic-rig.mtl",
+    "png": "models/studio-condenser-mic-rig/studio-condenser-mic-rig.png"
+   }
+  },
+  {
+   "slug": "studio-monitor-speaker-pair",
+   "name_zh": "落地避震架双分频监听音箱对",
+   "name_en": "Studio Monitor Speaker Pair",
+   "category": "监听设备",
+   "description": "落地避震架双分频监听音箱对（Studio Monitor Speaker Pair）：一对双分频监听箱、低音/高音单元、避震脚钉与落地架。静态模型，8 个 PBR 材质槽",
+   "appearance": "一对双分频监听箱、低音/高音单元、避震脚钉与落地架",
+   "dimensions": {
+    "x": 1.75,
+    "y": 1.89,
+    "z": 0.518,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1750.0,
+    518.0,
+    1890.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7176,
+   "triangles": 3576,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "matte_black",
+    "chrome",
+    "walnut",
+    "walnut_dark",
+    "foam_black",
+    "brushed_alu",
+    "matte_black_soft",
+    "walnut_light"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 110,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.glb",
+    "fbx": "models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.fbx",
+    "obj": "models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.obj",
+    "mtl": "models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.mtl",
+    "png": "models/studio-monitor-speaker-pair/studio-monitor-speaker-pair.png"
+   }
+  },
+  {
+   "slug": "outboard-patchbay-rack",
+   "name_zh": "19英寸木框机柜与彩色跳线束",
+   "name_en": "Outboard Patchbay Rack",
+   "category": "外置机柜",
+   "description": "19英寸木框机柜与彩色跳线束（Outboard Patchbay Rack）：木框19寸机柜、压缩器旋钮面板、跳线盘与彩色跳线束。静态模型，14 个 PBR 材质槽",
+   "appearance": "木框19寸机柜、压缩器旋钮面板、跳线盘与彩色跳线束",
+   "dimensions": {
+    "x": 0.65,
+    "y": 1.86,
+    "z": 0.807,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    650.0,
+    807.0,
+    1860.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12852,
+   "triangles": 7260,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "walnut_dark",
+    "matte_black",
+    "walnut",
+    "brushed_alu",
+    "alu_dark",
+    "knob_cream",
+    "led_red",
+    "led_green",
+    "led_amber",
+    "chrome",
+    "cable_red",
+    "cable_blue",
+    "cable_yellow",
+    "cable_black"
+   ],
+   "emissive_materials": [
+    "led_red",
+    "led_green",
+    "led_amber"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 327,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/outboard-patchbay-rack/outboard-patchbay-rack.glb",
+    "fbx": "models/outboard-patchbay-rack/outboard-patchbay-rack.fbx",
+    "obj": "models/outboard-patchbay-rack/outboard-patchbay-rack.obj",
+    "mtl": "models/outboard-patchbay-rack/outboard-patchbay-rack.mtl",
+    "png": "models/outboard-patchbay-rack/outboard-patchbay-rack.png"
+   }
+  },
+  {
+   "slug": "acoustic-wood-diffuser-panel",
+   "name_zh": "实木二次余数阶梯声学扩散墙板",
+   "name_en": "Acoustic Wood Diffuser Panel",
+   "category": "声学处理",
+   "description": "实木二次余数阶梯声学扩散墙板（Acoustic Wood Diffuser Panel）：实木二次余数扩散墙板模块、阶梯格与挂点。静态模型，4 个 PBR 材质槽",
+   "appearance": "实木二次余数扩散墙板模块、阶梯格与挂点",
+   "dimensions": {
+    "x": 1.46,
+    "y": 1.6,
+    "z": 0.765,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1460.0,
+    765.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6468,
+   "triangles": 3252,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 4,
+   "material_names": [
+    "walnut_dark",
+    "walnut",
+    "walnut_light",
+    "chrome"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 193,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.glb",
+    "fbx": "models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.fbx",
+    "obj": "models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.obj",
+    "mtl": "models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.mtl",
+    "png": "models/acoustic-wood-diffuser-panel/acoustic-wood-diffuser-panel.png"
+   }
+  },
+  {
+   "slug": "corner-bass-trap-column",
+   "name_zh": "织物包覆角落低频声学陷阱柱",
+   "name_en": "Corner Bass Trap Column",
+   "category": "声学处理",
+   "description": "织物包覆角落低频声学陷阱柱（Corner Bass Trap Column）：实木框架、织物声学面、三角截面角落低频陷阱柱。静态模型，6 个 PBR 材质槽",
+   "appearance": "实木框架、织物声学面、三角截面角落低频陷阱柱",
+   "dimensions": {
+    "x": 0.953,
+    "y": 2.01,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    953.0,
+    800.0,
+    2010.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6048,
+   "triangles": 3308,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "walnut_dark",
+    "walnut",
+    "walnut_light",
+    "fabric_grey",
+    "fabric_charcoal",
+    "fabric_cream"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 80,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/corner-bass-trap-column/corner-bass-trap-column.glb",
+    "fbx": "models/corner-bass-trap-column/corner-bass-trap-column.fbx",
+    "obj": "models/corner-bass-trap-column/corner-bass-trap-column.obj",
+    "mtl": "models/corner-bass-trap-column/corner-bass-trap-column.mtl",
+    "png": "models/corner-bass-trap-column/corner-bass-trap-column.png"
+   }
+  },
+  {
+   "slug": "vintage-drum-kit-set",
+   "name_zh": "原木色五件套架子鼓与铜钹架",
+   "name_en": "Vintage Drum Kit Set",
+   "category": "乐器",
+   "description": "原木色五件套架子鼓与铜钹架（Vintage Drum Kit Set）：底鼓/军鼓/通通鼓、踩镲与吊镲架、原木鼓腔与铜钹，无品牌。静态模型，7 个 PBR 材质槽",
+   "appearance": "底鼓/军鼓/通通鼓、踩镲与吊镲架、原木鼓腔与铜钹，无品牌",
+   "dimensions": {
+    "x": 2.482,
+    "y": 1.54,
+    "z": 2.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2482.0,
+    2500.0,
+    1540.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5076,
+   "triangles": 3036,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "fabric_charcoal",
+    "drum_wood",
+    "drum_head",
+    "chrome",
+    "cymbal_brass",
+    "cymbal_dark",
+    "matte_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 87,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/vintage-drum-kit-set/vintage-drum-kit-set.glb",
+    "fbx": "models/vintage-drum-kit-set/vintage-drum-kit-set.fbx",
+    "obj": "models/vintage-drum-kit-set/vintage-drum-kit-set.obj",
+    "mtl": "models/vintage-drum-kit-set/vintage-drum-kit-set.mtl",
+    "png": "models/vintage-drum-kit-set/vintage-drum-kit-set.png"
+   }
+  },
+  {
+   "slug": "tube-guitar-amp-stack",
+   "name_zh": "复古织网电子管吉他音箱堆叠",
+   "name_en": "Tube Guitar Amp Stack",
+   "category": "乐器",
+   "description": "复古织网电子管吉他音箱堆叠（Tube Guitar Amp Stack）：电子管音箱头、双箱体堆叠、织网面与旋钮面板。静态模型，11 个 PBR 材质槽",
+   "appearance": "电子管音箱头、双箱体堆叠、织网面与旋钮面板",
+   "dimensions": {
+    "x": 0.88,
+    "y": 1.74,
+    "z": 0.555,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    880.0,
+    555.0,
+    1740.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6204,
+   "triangles": 3196,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "walnut_dark",
+    "matte_black",
+    "grill_cloth",
+    "foam_black",
+    "chrome",
+    "walnut",
+    "brushed_alu",
+    "knob_cream",
+    "led_red",
+    "led_amber",
+    "led_green"
+   ],
+   "emissive_materials": [
+    "led_red",
+    "led_amber",
+    "led_green"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 107,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/tube-guitar-amp-stack/tube-guitar-amp-stack.glb",
+    "fbx": "models/tube-guitar-amp-stack/tube-guitar-amp-stack.fbx",
+    "obj": "models/tube-guitar-amp-stack/tube-guitar-amp-stack.obj",
+    "mtl": "models/tube-guitar-amp-stack/tube-guitar-amp-stack.mtl",
+    "png": "models/tube-guitar-amp-stack/tube-guitar-amp-stack.png"
+   }
+  },
+  {
+   "slug": "dual-tier-analog-synth",
+   "name_zh": "X型支架双层复古模拟合成器",
+   "name_en": "Dual-Tier Analog Synth",
+   "category": "乐器",
+   "description": "X型支架双层复古模拟合成器（Dual-Tier Analog Synth）：X型键盘支架、双层合成器机身、旋钮排与跳线面板。静态模型，9 个 PBR 材质槽",
+   "appearance": "X型键盘支架、双层合成器机身、旋钮排与跳线面板",
+   "dimensions": {
+    "x": 1.1,
+    "y": 1.55,
+    "z": 0.72,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1100.0,
+    720.0,
+    1550.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6312,
+   "triangles": 3520,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "matte_black",
+    "chrome",
+    "brushed_alu",
+    "knob_cream",
+    "led_amber",
+    "led_green",
+    "cable_red",
+    "cable_blue",
+    "cable_yellow"
+   ],
+   "emissive_materials": [
+    "led_amber",
+    "led_green"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 155,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/dual-tier-analog-synth/dual-tier-analog-synth.glb",
+    "fbx": "models/dual-tier-analog-synth/dual-tier-analog-synth.fbx",
+    "obj": "models/dual-tier-analog-synth/dual-tier-analog-synth.obj",
+    "mtl": "models/dual-tier-analog-synth/dual-tier-analog-synth.mtl",
+    "png": "models/dual-tier-analog-synth/dual-tier-analog-synth.png"
+   }
+  },
+  {
+   "slug": "vinyl-mastering-turntable",
+   "name_zh": "厚重铝盘直驱黑胶唱机",
+   "name_en": "Vinyl Mastering Turntable",
+   "category": "母带设备",
+   "description": "厚重铝盘直驱黑胶唱机（Vinyl Mastering Turntable）：厚铝转盘、S型唱臂、唱头壳、防尘罩与木底座。静态模型，10 个 PBR 材质槽",
+   "appearance": "厚铝转盘、S型唱臂、唱头壳、防尘罩与木底座",
+   "dimensions": {
+    "x": 0.7,
+    "y": 1.11,
+    "z": 0.55,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    700.0,
+    550.0,
+    1110.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5916,
+   "triangles": 3072,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "walnut",
+    "matte_black",
+    "walnut_dark",
+    "brushed_alu",
+    "alu_dark",
+    "chrome",
+    "vinyl_black",
+    "sleeve_cream",
+    "glass_smoked",
+    "knob_cream"
+   ],
+   "emissive_materials": [
+    "glass_smoked"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 80,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/vinyl-mastering-turntable/vinyl-mastering-turntable.glb",
+    "fbx": "models/vinyl-mastering-turntable/vinyl-mastering-turntable.fbx",
+    "obj": "models/vinyl-mastering-turntable/vinyl-mastering-turntable.obj",
+    "mtl": "models/vinyl-mastering-turntable/vinyl-mastering-turntable.mtl",
+    "png": "models/vinyl-mastering-turntable/vinyl-mastering-turntable.png"
+   }
+  },
+  {
+   "slug": "acoustic-guitar-display-stand",
+   "name_zh": "木质琴架原声民谣木吉他",
+   "name_en": "Acoustic Guitar Display Stand",
+   "category": "乐器",
+   "description": "木质琴架原声民谣木吉他（Acoustic Guitar Display Stand）：原声民谣木吉他、木质琴架与拨片托盘。静态模型，12 个 PBR 材质槽",
+   "appearance": "原声民谣木吉他、木质琴架与拨片托盘",
+   "dimensions": {
+    "x": 0.58,
+    "y": 1.8,
+    "z": 0.821,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    580.0,
+    821.0,
+    1800.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6108,
+   "triangles": 3180,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "walnut",
+    "walnut_dark",
+    "fabric_cream",
+    "drum_wood",
+    "walnut_light",
+    "matte_black",
+    "chrome",
+    "sleeve_red",
+    "sleeve_blue",
+    "sleeve_cream",
+    "sleeve_green",
+    "vinyl_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 90,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.glb",
+    "fbx": "models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.fbx",
+    "obj": "models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.obj",
+    "mtl": "models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.mtl",
+    "png": "models/acoustic-guitar-display-stand/acoustic-guitar-display-stand.png"
+   }
+  },
+  {
+   "slug": "vinyl-record-credenza",
+   "name_zh": "橡木黑胶唱片收纳矮柜",
+   "name_en": "Vinyl Record Credenza",
+   "category": "家具",
+   "description": "橡木黑胶唱片收纳矮柜（Vinyl Record Credenza）：橡木矮柜、彩色几何封套排架与柜门拉手。静态模型，9 个 PBR 材质槽",
+   "appearance": "橡木矮柜、彩色几何封套排架与柜门拉手",
+   "dimensions": {
+    "x": 1.83,
+    "y": 1.32,
+    "z": 0.69,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1830.0,
+    690.0,
+    1320.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6156,
+   "triangles": 3188,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "brass",
+    "sleeve_red",
+    "vinyl_black",
+    "sleeve_blue",
+    "sleeve_cream",
+    "sleeve_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 195,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/vinyl-record-credenza/vinyl-record-credenza.glb",
+    "fbx": "models/vinyl-record-credenza/vinyl-record-credenza.fbx",
+    "obj": "models/vinyl-record-credenza/vinyl-record-credenza.obj",
+    "mtl": "models/vinyl-record-credenza/vinyl-record-credenza.mtl",
+    "png": "models/vinyl-record-credenza/vinyl-record-credenza.png"
+   }
+  },
+  {
+   "slug": "studio-control-window-frame",
+   "name_zh": "双层斜角隔音玻璃控制室观察窗",
+   "name_en": "Studio Control Window Frame",
+   "category": "建筑构件",
+   "description": "双层斜角隔音玻璃控制室观察窗（Studio Control Window Frame）：胡桃木窗框、双层斜角隔音玻璃与密封胶条。静态模型，8 个 PBR 材质槽",
+   "appearance": "胡桃木窗框、双层斜角隔音玻璃与密封胶条",
+   "dimensions": {
+    "x": 2.4,
+    "y": 2.16,
+    "z": 2.04,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2400.0,
+    2040.0,
+    2160.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7656,
+   "triangles": 3948,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "walnut_dark",
+    "walnut",
+    "walnut_light",
+    "matte_black",
+    "glass_smoked",
+    "glass_clear",
+    "foam_black",
+    "chrome"
+   ],
+   "emissive_materials": [
+    "glass_smoked",
+    "glass_clear"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 169,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/studio-control-window-frame/studio-control-window-frame.glb",
+    "fbx": "models/studio-control-window-frame/studio-control-window-frame.fbx",
+    "obj": "models/studio-control-window-frame/studio-control-window-frame.obj",
+    "mtl": "models/studio-control-window-frame/studio-control-window-frame.mtl",
+    "png": "models/studio-control-window-frame/studio-control-window-frame.png"
+   }
+  },
+  {
+   "slug": "recording-status-light-box",
+   "name_zh": "铝框红光录音状态指示灯箱",
+   "name_en": "Recording Status Light Box",
+   "category": "棚内标识",
+   "description": "铝框红光录音状态指示灯箱（Recording Status Light Box）：铝框灯箱、纯几何红灯条与实心圆指示，无文字品牌。静态模型，7 个 PBR 材质槽",
+   "appearance": "铝框灯箱、纯几何红灯条与实心圆指示，无文字品牌",
+   "dimensions": {
+    "x": 0.8,
+    "y": 0.85,
+    "z": 0.664,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    800.0,
+    664.0,
+    850.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8830,
+   "triangles": 4632,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "alu_dark",
+    "matte_black",
+    "brushed_alu",
+    "led_red",
+    "led_amber",
+    "chrome",
+    "cable_black"
+   ],
+   "emissive_materials": [
+    "led_red",
+    "led_amber"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 169,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/recording-status-light-box/recording-status-light-box.glb",
+    "fbx": "models/recording-status-light-box/recording-status-light-box.fbx",
+    "obj": "models/recording-status-light-box/recording-status-light-box.obj",
+    "mtl": "models/recording-status-light-box/recording-status-light-box.mtl",
+    "png": "models/recording-status-light-box/recording-status-light-box.png"
+   }
+  },
+  {
+   "slug": "leather-producer-studio-sofa",
+   "name_zh": "焦糖色拉扣皮质制作人沙发",
+   "name_en": "Leather Producer Studio Sofa",
+   "category": "家具",
+   "description": "焦糖色拉扣皮质制作人沙发（Leather Producer Studio Sofa）：焦糖色拉扣皮沙发、木脚与监听耳机挂架。静态模型，7 个 PBR 材质槽",
+   "appearance": "焦糖色拉扣皮沙发、木脚与监听耳机挂架",
+   "dimensions": {
+    "x": 2.37,
+    "y": 1.25,
+    "z": 1.02,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2370.0,
+    1020.0,
+    1250.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6612,
+   "triangles": 3280,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "walnut_dark",
+    "walnut",
+    "walnut_light",
+    "leather_tan",
+    "leather_dark",
+    "chrome",
+    "matte_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 63,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/leather-producer-studio-sofa/leather-producer-studio-sofa.glb",
+    "fbx": "models/leather-producer-studio-sofa/leather-producer-studio-sofa.fbx",
+    "obj": "models/leather-producer-studio-sofa/leather-producer-studio-sofa.obj",
+    "mtl": "models/leather-producer-studio-sofa/leather-producer-studio-sofa.mtl",
+    "png": "models/leather-producer-studio-sofa/leather-producer-studio-sofa.png"
+   }
+  }
+ ]
+}
