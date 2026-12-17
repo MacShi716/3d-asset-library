@@ -1,0 +1,1257 @@
+{
+ "name": "steampunk-airship-pack",
+ "title_zh": "蒸汽朋克飞艇工坊 3D 资产包",
+ "title_en": "Steampunk Airship Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 13:05 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或字体；铭牌/箱体上的「字」为抽象笔画，不含真实商标。",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 137024,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "brass-airship-hull",
+   "name_zh": "黄铜蒸汽飞艇主体",
+   "name_en": "Brass Steam Airship Hull",
+   "category": "载具",
+   "description": "黄铜蒸汽飞艇主体（Brass Steam Airship Hull）：12 m 蒸汽飞艇：帆布气囊配 11 道黄铜环箍和 8 条纵向铜条、黄铜艇首艇尾、十字皮革尾翼带黄铜包边和红铜舵面；下方木质吊舱带黄铜腰线、6 个舷窗、顶部栏杆与烟囱，铁索吊挂，两侧外伸红铜发动机舱各带三叶木桨，底部铸铁滑橇",
+   "appearance": "12 m 蒸汽飞艇：帆布气囊配 11 道黄铜环箍和 8 条纵向铜条、黄铜艇首艇尾、十字皮革尾翼带黄铜包边和红铜舵面；下方木质吊舱带黄铜腰线、6 个舷窗、顶部栏杆与烟囱，铁索吊挂，两侧外伸红铜发动机舱各带三叶木桨，底部铸铁滑橇",
+   "dimensions": {
+    "x": 12.67,
+    "y": 6.4135,
+    "z": 5.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    12670.0,
+    5000.0,
+    6413.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 22224,
+   "vertices": 22566,
+   "materials": 11,
+   "material_names": [
+    "brass",
+    "canvas",
+    "brass_aged",
+    "leather_dark",
+    "copper",
+    "wood_mid",
+    "glass",
+    "wood_dark",
+    "copper_dark",
+    "iron_black",
+    "iron_cast"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/brass-airship-hull/brass-airship-hull.glb",
+    "fbx": "models/brass-airship-hull/brass-airship-hull.fbx",
+    "obj": "models/brass-airship-hull/brass-airship-hull.obj",
+    "mtl": "models/brass-airship-hull/brass-airship-hull.mtl",
+    "png": "models/brass-airship-hull/brass-airship-hull.png"
+   },
+   "bytes": {
+    "glb": 683856,
+    "fbx": 399596,
+    "obj": 958370,
+    "mtl": 2054,
+    "png": 1108866
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 140,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 145.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "gear-propeller-unit",
+   "name_zh": "齿轮联动推进螺旋桨组",
+   "name_en": "Geared Propeller Drive Unit",
+   "category": "机械",
+   "description": "齿轮联动推进螺旋桨组（Geared Propeller Drive Unit）：铆钉铸铁底座上两副 A 形支架托起钢轴：前端四叶木桨（黄铜包尖、黄铜桨毂），后端 36 齿黄铜大齿轮与红铜小齿轮啮合，曲柄连杆接小型黄铜蒸汽缸，配红铜汽管和压力表",
+   "appearance": "铆钉铸铁底座上两副 A 形支架托起钢轴：前端四叶木桨（黄铜包尖、黄铜桨毂），后端 36 齿黄铜大齿轮与红铜小齿轮啮合，曲柄连杆接小型黄铜蒸汽缸，配红铜汽管和压力表",
+   "dimensions": {
+    "x": 1.2757,
+    "y": 1.7379,
+    "z": 1.177,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1275.7,
+    1177.0,
+    1737.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5580,
+   "vertices": 6762,
+   "materials": 10,
+   "material_names": [
+    "iron_cast",
+    "brass_aged",
+    "steel",
+    "brass",
+    "wood_mid",
+    "copper",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/gear-propeller-unit/gear-propeller-unit.glb",
+    "fbx": "models/gear-propeller-unit/gear-propeller-unit.fbx",
+    "obj": "models/gear-propeller-unit/gear-propeller-unit.obj",
+    "mtl": "models/gear-propeller-unit/gear-propeller-unit.mtl",
+    "png": "models/gear-propeller-unit/gear-propeller-unit.png"
+   },
+   "bytes": {
+    "glb": 204136,
+    "fbx": 116076,
+    "obj": 234909,
+    "mtl": 1863,
+    "png": 1121264
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 118,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 137.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "riveted-steam-boiler",
+   "name_zh": "铆钉高压蒸汽锅炉",
+   "name_en": "Riveted High-pressure Steam Boiler",
+   "category": "机械",
+   "description": "铆钉高压蒸汽锅炉（Riveted High-pressure Steam Boiler）：铸铁鞍座上的卧式红铜锅筒：碟形封头、4 道黄铜铆钉箍和顶部铆钉缝，后部铸铁火箱带发光炉门格栅和灰坑，压力表、水位玻璃管、铸铁烟囱、黄铜汽包和安全阀、红铜蒸汽管",
+   "appearance": "铸铁鞍座上的卧式红铜锅筒：碟形封头、4 道黄铜铆钉箍和顶部铆钉缝，后部铸铁火箱带发光炉门格栅和灰坑，压力表、水位玻璃管、铸铁烟囱、黄铜汽包和安全阀、红铜蒸汽管",
+   "dimensions": {
+    "x": 2.695,
+    "y": 2.4,
+    "z": 1.182,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2695.0,
+    1182.0,
+    2400.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 14380,
+   "vertices": 20674,
+   "materials": 11,
+   "material_names": [
+    "iron_cast",
+    "copper",
+    "brass_aged",
+    "iron_black",
+    "fire_glow",
+    "brass",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass",
+    "copper_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/riveted-steam-boiler/riveted-steam-boiler.glb",
+    "fbx": "models/riveted-steam-boiler/riveted-steam-boiler.fbx",
+    "obj": "models/riveted-steam-boiler/riveted-steam-boiler.obj",
+    "mtl": "models/riveted-steam-boiler/riveted-steam-boiler.mtl",
+    "png": "models/riveted-steam-boiler/riveted-steam-boiler.png"
+   },
+   "bytes": {
+    "glb": 591648,
+    "fbx": 241660,
+    "obj": 586787,
+    "mtl": 2054,
+    "png": 1117190
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 229,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 130.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "pressure-gauge-console",
+   "name_zh": "气压仪表与拉杆控制台",
+   "name_en": "Pressure Gauge Lever Console",
+   "category": "设备",
+   "description": "气压仪表与拉杆控制台（Pressure Gauge Lever Console）：深色木柜配黄铜侧板与铸铁底座，斜面黄铜面板上 3 个发光压力表、4 根红黑球头拉杆、5 个拨动开关和绿色指示灯；侧面黄铜手轮，背后红铜管顶着一只小压力表",
+   "appearance": "深色木柜配黄铜侧板与铸铁底座，斜面黄铜面板上 3 个发光压力表、4 根红黑球头拉杆、5 个拨动开关和绿色指示灯；侧面黄铜手轮，背后红铜管顶着一只小压力表",
+   "dimensions": {
+    "x": 1.3082,
+    "y": 1.7208,
+    "z": 0.7179,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1308.2,
+    717.9,
+    1720.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6788,
+   "vertices": 7892,
+   "materials": 16,
+   "material_names": [
+    "wood_dark",
+    "iron_cast",
+    "brass_aged",
+    "wood_mid",
+    "brass",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass",
+    "iron_black",
+    "steel",
+    "lacquer_black",
+    "paint_red",
+    "chrome",
+    "led_green",
+    "copper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/pressure-gauge-console/pressure-gauge-console.glb",
+    "fbx": "models/pressure-gauge-console/pressure-gauge-console.fbx",
+    "obj": "models/pressure-gauge-console/pressure-gauge-console.obj",
+    "mtl": "models/pressure-gauge-console/pressure-gauge-console.mtl",
+    "png": "models/pressure-gauge-console/pressure-gauge-console.png"
+   },
+   "bytes": {
+    "glb": 240540,
+    "fbx": 152892,
+    "obj": 297955,
+    "mtl": 2962,
+    "png": 1094658
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 121,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 137.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "brass-telescope-stand",
+   "name_zh": "三脚架黄铜航海望远镜",
+   "name_en": "Brass Telescope on Tripod",
+   "category": "仪器",
+   "description": "三脚架黄铜航海望远镜（Brass Telescope on Tripod）：木质三脚架带黄铜脚套和撑环，黄铜叉架托起抬头 20° 的望远镜：皮革包覆镜筒、黄铜目镜与调焦筒、遮光罩、物镜玻璃、调焦旋钮和寻星镜",
+   "appearance": "木质三脚架带黄铜脚套和撑环，黄铜叉架托起抬头 20° 的望远镜：皮革包覆镜筒、黄铜目镜与调焦筒、遮光罩、物镜玻璃、调焦旋钮和寻星镜",
+   "dimensions": {
+    "x": 1.0046,
+    "y": 1.7373,
+    "z": 1.3474,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1004.6,
+    1347.4,
+    1737.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4016,
+   "vertices": 4010,
+   "materials": 5,
+   "material_names": [
+    "wood_mid",
+    "brass",
+    "brass_aged",
+    "leather_dark",
+    "glass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/brass-telescope-stand/brass-telescope-stand.glb",
+    "fbx": "models/brass-telescope-stand/brass-telescope-stand.fbx",
+    "obj": "models/brass-telescope-stand/brass-telescope-stand.obj",
+    "mtl": "models/brass-telescope-stand/brass-telescope-stand.mtl",
+    "png": "models/brass-telescope-stand/brass-telescope-stand.png"
+   },
+   "bytes": {
+    "glb": 124584,
+    "fbx": 92780,
+    "obj": 159905,
+    "mtl": 961,
+    "png": 1065555
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 26,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "clockwork-jetpack",
+   "name_zh": "机械折叠翼蒸汽背包",
+   "name_en": "Clockwork Winged Steam Jetpack",
+   "category": "装备",
+   "description": "机械折叠翼蒸汽背包（Clockwork Winged Steam Jetpack）：黄铜铆钉主机身外露三只齿轮与顶部压力表，两侧红铜燃料罐带黄铜箍和阀门，底部铸铁喷口内发光；左右各一副五骨折叠翼（黄铜骨架 + 皮革翼膜 + 齿轮枢轴），背面皮革肩带与黄铜扣",
+   "appearance": "黄铜铆钉主机身外露三只齿轮与顶部压力表，两侧红铜燃料罐带黄铜箍和阀门，底部铸铁喷口内发光；左右各一副五骨折叠翼（黄铜骨架 + 皮革翼膜 + 齿轮枢轴），背面皮革肩带与黄铜扣",
+   "dimensions": {
+    "x": 1.4112,
+    "y": 1.0744,
+    "z": 0.3578,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1411.2,
+    357.8,
+    1074.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 9420,
+   "vertices": 11100,
+   "materials": 12,
+   "material_names": [
+    "brass_aged",
+    "copper",
+    "brass",
+    "steel",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass",
+    "iron_black",
+    "fire_glow",
+    "leather_aged",
+    "leather_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/clockwork-jetpack/clockwork-jetpack.glb",
+    "fbx": "models/clockwork-jetpack/clockwork-jetpack.fbx",
+    "obj": "models/clockwork-jetpack/clockwork-jetpack.obj",
+    "mtl": "models/clockwork-jetpack/clockwork-jetpack.mtl",
+    "png": "models/clockwork-jetpack/clockwork-jetpack.png"
+   },
+   "bytes": {
+    "glb": 332992,
+    "fbx": 166204,
+    "obj": 376515,
+    "mtl": 2237,
+    "png": 1103902
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 152,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 136.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "steam-articulated-arm",
+   "name_zh": "蒸汽驱动重型机械臂",
+   "name_en": "Steam-driven Articulated Arm",
+   "category": "机械",
+   "description": "蒸汽驱动重型机械臂（Steam-driven Articulated Arm）：铸铁圆座与黄铜转盘、侧板配黄铜大齿轮的肩关节，双梁铆钉大臂、黄铜肘关节、单梁小臂和三指铸铁爪；两组黄铜蒸汽缸与镀铬活塞杆，红铜软管与底座压力表",
+   "appearance": "铸铁圆座与黄铜转盘、侧板配黄铜大齿轮的肩关节，双梁铆钉大臂、黄铜肘关节、单梁小臂和三指铸铁爪；两组黄铜蒸汽缸与镀铬活塞杆，红铜软管与底座压力表",
+   "dimensions": {
+    "x": 1.0,
+    "y": 1.69,
+    "z": 2.0497,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1000.0,
+    2049.7,
+    1690.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6364,
+   "vertices": 8434,
+   "materials": 11,
+   "material_names": [
+    "iron_cast",
+    "brass_aged",
+    "brass",
+    "steel",
+    "gunmetal",
+    "chrome",
+    "copper",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/steam-articulated-arm/steam-articulated-arm.glb",
+    "fbx": "models/steam-articulated-arm/steam-articulated-arm.fbx",
+    "obj": "models/steam-articulated-arm/steam-articulated-arm.obj",
+    "mtl": "models/steam-articulated-arm/steam-articulated-arm.mtl",
+    "png": "models/steam-articulated-arm/steam-articulated-arm.png"
+   },
+   "bytes": {
+    "glb": 249752,
+    "fbx": 124012,
+    "obj": 261412,
+    "mtl": 2043,
+    "png": 1104150
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 133,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 134.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "gas-street-lantern",
+   "name_zh": "维多利亚风煤气路灯柱",
+   "name_en": "Victorian Gas Street Lantern",
+   "category": "街道设施",
+   "description": "维多利亚风煤气路灯柱（Victorian Gas Street Lantern）：3.9 m 铸铁八角底座与凹槽灯柱、多道环箍、梯架横杆配黄铜球、煤气阀门、四个卷草托架；六角玻璃灯箱、发光灯罩、红铜六角灯顶与通风帽、黄铜尖顶",
+   "appearance": "3.9 m 铸铁八角底座与凹槽灯柱、多道环箍、梯架横杆配黄铜球、煤气阀门、四个卷草托架；六角玻璃灯箱、发光灯罩、红铜六角灯顶与通风帽、黄铜尖顶",
+   "dimensions": {
+    "x": 0.71,
+    "y": 3.99,
+    "z": 0.5023,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    710.0,
+    502.3,
+    3990.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 2944,
+   "vertices": 3168,
+   "materials": 6,
+   "material_names": [
+    "iron_cast",
+    "brass",
+    "copper_dark",
+    "glass",
+    "flame_glow",
+    "copper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/gas-street-lantern/gas-street-lantern.glb",
+    "fbx": "models/gas-street-lantern/gas-street-lantern.fbx",
+    "obj": "models/gas-street-lantern/gas-street-lantern.obj",
+    "mtl": "models/gas-street-lantern/gas-street-lantern.mtl",
+    "png": "models/gas-street-lantern/gas-street-lantern.png"
+   },
+   "bytes": {
+    "glb": 98816,
+    "fbx": 65260,
+    "obj": 119523,
+    "mtl": 1141,
+    "png": 1008612
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 36,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "cargo-gondola-basket",
+   "name_zh": "铁箍木制飞艇货舱吊篮",
+   "name_en": "Iron-banded Wooden Cargo Gondola",
+   "category": "载具",
+   "description": "铁箍木制飞艇货舱吊篮（Iron-banded Wooden Cargo Gondola）：1.3 m 木板吊篮：深浅相间竖板、3 道铆钉铁箍、四角铁护角、皮革包边口沿和铸铁滑轨；四根麻绳收到顶部铁环与吊钩，四周挂沙袋，篮内一只木箱和铁箍木桶",
+   "appearance": "1.3 m 木板吊篮：深浅相间竖板、3 道铆钉铁箍、四角铁护角、皮革包边口沿和铸铁滑轨；四根麻绳收到顶部铁环与吊钩，四周挂沙袋，篮内一只木箱和铁箍木桶",
+   "dimensions": {
+    "x": 1.66,
+    "y": 2.638,
+    "z": 1.06,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1660.0,
+    1060.0,
+    2638.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4432,
+   "vertices": 5340,
+   "materials": 9,
+   "material_names": [
+    "iron_cast",
+    "wood_dark",
+    "wood_light",
+    "wood_mid",
+    "brass_aged",
+    "iron_black",
+    "leather_dark",
+    "rope",
+    "sandbag"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/cargo-gondola-basket/cargo-gondola-basket.glb",
+    "fbx": "models/cargo-gondola-basket/cargo-gondola-basket.fbx",
+    "obj": "models/cargo-gondola-basket/cargo-gondola-basket.obj",
+    "mtl": "models/cargo-gondola-basket/cargo-gondola-basket.mtl",
+    "png": "models/cargo-gondola-basket/cargo-gondola-basket.png"
+   },
+   "bytes": {
+    "glb": 162080,
+    "fbx": 89548,
+    "obj": 183052,
+    "mtl": 1691,
+    "png": 1114414
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 95,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "brass-compass-pedestal",
+   "name_zh": "黄铜航海罗盘仪底座",
+   "name_en": "Brass Binnacle Compass Pedestal",
+   "category": "仪器",
+   "description": "黄铜航海罗盘仪底座（Brass Binnacle Compass Pedestal）：深色木车削立柱配黄铜环，黄铜罗盘头带玻璃罩，里面 16 角罗经花和红色北针；两侧铁球与铜绿球补偿球、前方黄铜弗林德斯棒、后部黄铜照明灯箱",
+   "appearance": "深色木车削立柱配黄铜环，黄铜罗盘头带玻璃罩，里面 16 角罗经花和红色北针；两侧铁球与铜绿球补偿球、前方黄铜弗林德斯棒、后部黄铜照明灯箱",
+   "dimensions": {
+    "x": 1.0,
+    "y": 1.335,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1000.0,
+    600.0,
+    1335.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5068,
+   "vertices": 4236,
+   "materials": 11,
+   "material_names": [
+    "wood_dark",
+    "brass",
+    "glass",
+    "gauge_face",
+    "ink_black",
+    "ink_red",
+    "brass_aged",
+    "iron_cast",
+    "verdigris",
+    "flame_glow",
+    "copper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/brass-compass-pedestal/brass-compass-pedestal.glb",
+    "fbx": "models/brass-compass-pedestal/brass-compass-pedestal.fbx",
+    "obj": "models/brass-compass-pedestal/brass-compass-pedestal.obj",
+    "mtl": "models/brass-compass-pedestal/brass-compass-pedestal.mtl",
+    "png": "models/brass-compass-pedestal/brass-compass-pedestal.png"
+   },
+   "bytes": {
+    "glb": 137848,
+    "fbx": 106012,
+    "obj": 213286,
+    "mtl": 2050,
+    "png": 1062654
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 20,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 138.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "riveted-iron-safe",
+   "name_zh": "齿轮密码铆钉保险箱",
+   "name_en": "Riveted Gear-lock Iron Safe",
+   "category": "家具",
+   "description": "齿轮密码铆钉保险箱（Riveted Gear-lock Iron Safe）：枪灰铆钉箱体与铸铁门板、黄铜爪足、两只铰链；28 齿黄铜齿圈围着带刻度的密码转盘，四辐黄铜手轮、钥匙孔板、刻字铭牌和角落联动小齿轮",
+   "appearance": "枪灰铆钉箱体与铸铁门板、黄铜爪足、两只铰链；28 齿黄铜齿圈围着带刻度的密码转盘，四辐黄铜手轮、钥匙孔板、刻字铭牌和角落联动小齿轮",
+   "dimensions": {
+    "x": 0.78,
+    "y": 1.03,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    780.0,
+    800.0,
+    1030.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7724,
+   "vertices": 10830,
+   "materials": 7,
+   "material_names": [
+    "brass_aged",
+    "gunmetal",
+    "iron_cast",
+    "iron_black",
+    "brass",
+    "ink_black",
+    "copper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/riveted-iron-safe/riveted-iron-safe.glb",
+    "fbx": "models/riveted-iron-safe/riveted-iron-safe.fbx",
+    "obj": "models/riveted-iron-safe/riveted-iron-safe.obj",
+    "mtl": "models/riveted-iron-safe/riveted-iron-safe.mtl",
+    "png": "models/riveted-iron-safe/riveted-iron-safe.png"
+   },
+   "bytes": {
+    "glb": 312076,
+    "fbx": 132300,
+    "obj": 310984,
+    "mtl": 1325,
+    "png": 1133607
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 181,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 117.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "steam-valve-pipe-wall",
+   "name_zh": "蒸汽阀门与铜管墙面模块",
+   "name_en": "Steam Valve and Copper Pipe Wall",
+   "category": "建筑模块",
+   "description": "蒸汽阀门与铜管墙面模块（Steam Valve and Copper Pipe Wall）：2×2.2 m 铆钉铁板墙：红铜主管与倒圆弯管、黄铜法兰、铸铁管卡，三只红色手轮阀门、压力表、红铜储气罐和黄铜汽笛；落地墙面模块",
+   "appearance": "2×2.2 m 铆钉铁板墙：红铜主管与倒圆弯管、黄铜法兰、铸铁管卡，三只红色手轮阀门、压力表、红铜储气罐和黄铜汽笛；落地墙面模块",
+   "dimensions": {
+    "x": 2.04,
+    "y": 2.2,
+    "z": 0.44,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2040.0,
+    440.0,
+    2200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 13064,
+   "vertices": 17238,
+   "materials": 13,
+   "material_names": [
+    "iron_black",
+    "iron_cast",
+    "brass_aged",
+    "gunmetal",
+    "copper",
+    "brass",
+    "steel",
+    "paint_red",
+    "gauge_glow",
+    "ink_black",
+    "ink_red",
+    "glass",
+    "copper_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/steam-valve-pipe-wall/steam-valve-pipe-wall.glb",
+    "fbx": "models/steam-valve-pipe-wall/steam-valve-pipe-wall.fbx",
+    "obj": "models/steam-valve-pipe-wall/steam-valve-pipe-wall.obj",
+    "mtl": "models/steam-valve-pipe-wall/steam-valve-pipe-wall.mtl",
+    "png": "models/steam-valve-pipe-wall/steam-valve-pipe-wall.png"
+   },
+   "bytes": {
+    "glb": 502808,
+    "fbx": 212700,
+    "obj": 511224,
+    "mtl": 2415,
+    "png": 1191873
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 212,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 110.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "aviator-goggles-rack",
+   "name_zh": "飞行员头盔与黄铜护目镜架",
+   "name_en": "Aviator Helmet and Goggles Rack",
+   "category": "家具",
+   "description": "飞行员头盔与黄铜护目镜架（Aviator Helmet and Goggles Rack）：深色木三层展示架：顶层两个木头模戴皮革飞行盔（护耳、黄铜扣、下巴带）与额上黄铜护目镜，中层平放两副护目镜，下方三只黄铜挂钩各挂一副",
+   "appearance": "深色木三层展示架：顶层两个木头模戴皮革飞行盔（护耳、黄铜扣、下巴带）与额上黄铜护目镜，中层平放两副护目镜，下方三只黄铜挂钩各挂一副",
+   "dimensions": {
+    "x": 1.3,
+    "y": 1.52,
+    "z": 0.469,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1300.0,
+    469.0,
+    1520.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 15552,
+   "vertices": 14698,
+   "materials": 8,
+   "material_names": [
+    "wood_dark",
+    "wood_mid",
+    "brass_aged",
+    "wood_raw",
+    "leather_aged",
+    "brass",
+    "leather_dark",
+    "glass"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/aviator-goggles-rack/aviator-goggles-rack.glb",
+    "fbx": "models/aviator-goggles-rack/aviator-goggles-rack.fbx",
+    "obj": "models/aviator-goggles-rack/aviator-goggles-rack.obj",
+    "mtl": "models/aviator-goggles-rack/aviator-goggles-rack.mtl",
+    "png": "models/aviator-goggles-rack/aviator-goggles-rack.png"
+   },
+   "bytes": {
+    "glb": 452708,
+    "fbx": 297596,
+    "obj": 622870,
+    "mtl": 1510,
+    "png": 1179406
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 85,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 135.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "clockwork-orrery-clock",
+   "name_zh": "发条黄铜天体运行仪座钟",
+   "name_en": "Clockwork Orrery Mantel Clock",
+   "category": "装饰",
+   "description": "发条黄铜天体运行仪座钟（Clockwork Orrery Mantel Clock）：深色木钟座配黄铜包边与球足，正面白色表盘和两侧外露齿轮；顶部玻璃罩内黄铜天体仪：发光太阳、5 颗行星（含带环行星）与轨道环、底部齿轮组",
+   "appearance": "深色木钟座配黄铜包边与球足，正面白色表盘和两侧外露齿轮；顶部玻璃罩内黄铜天体仪：发光太阳、5 颗行星（含带环行星）与轨道环、底部齿轮组",
+   "dimensions": {
+    "x": 0.44,
+    "y": 0.544,
+    "z": 0.33,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    440.0,
+    330.0,
+    544.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 9648,
+   "vertices": 9364,
+   "materials": 11,
+   "material_names": [
+    "brass",
+    "wood_dark",
+    "brass_aged",
+    "gauge_face",
+    "ink_black",
+    "copper",
+    "glass",
+    "fire_glow",
+    "verdigris",
+    "paint_red",
+    "gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/clockwork-orrery-clock/clockwork-orrery-clock.glb",
+    "fbx": "models/clockwork-orrery-clock/clockwork-orrery-clock.fbx",
+    "obj": "models/clockwork-orrery-clock/clockwork-orrery-clock.obj",
+    "mtl": "models/clockwork-orrery-clock/clockwork-orrery-clock.mtl",
+    "png": "models/clockwork-orrery-clock/clockwork-orrery-clock.png"
+   },
+   "bytes": {
+    "glb": 291812,
+    "fbx": 173740,
+    "obj": 384071,
+    "mtl": 2047,
+    "png": 1136307
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 146,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 148.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "airdrop-supply-crate",
+   "name_zh": "带降落伞扣件的空投木箱",
+   "name_en": "Airdrop Supply Crate with Chute Harness",
+   "category": "道具",
+   "description": "带降落伞扣件的空投木箱（Airdrop Supply Crate with Chute Harness）：木板箱带铸铁护角与铆钉、红底白十字标记和粉笔字样、底部滑木；橄榄色帆布捆扎带配黄铜扣，顶部 D 形环与快卸扣，伞包和伞绳",
+   "appearance": "木板箱带铸铁护角与铆钉、红底白十字标记和粉笔字样、底部滑木；橄榄色帆布捆扎带配黄铜扣，顶部 D 形环与快卸扣，伞包和伞绳",
+   "dimensions": {
+    "x": 0.84,
+    "y": 0.7532,
+    "z": 0.638,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    840.0,
+    638.0,
+    753.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 2388,
+   "vertices": 3442,
+   "materials": 10,
+   "material_names": [
+    "wood_dark",
+    "wood_mid",
+    "iron_cast",
+    "brass_aged",
+    "badge_navy",
+    "brass",
+    "chalk_white",
+    "canvas_olive",
+    "leather_dark",
+    "rope"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/airdrop-supply-crate/airdrop-supply-crate.glb",
+    "fbx": "models/airdrop-supply-crate/airdrop-supply-crate.fbx",
+    "obj": "models/airdrop-supply-crate/airdrop-supply-crate.obj",
+    "mtl": "models/airdrop-supply-crate/airdrop-supply-crate.mtl",
+    "png": "models/airdrop-supply-crate/airdrop-supply-crate.png"
+   },
+   "bytes": {
+    "glb": 104328,
+    "fbx": 60956,
+    "obj": 97854,
+    "mtl": 1875,
+    "png": 1131209
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 92,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 142.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "airship-mooring-tower",
+   "name_zh": "飞艇锚泊系留钢塔",
+   "name_en": "Airship Mooring Mast Tower",
+   "category": "建筑",
+   "description": "飞艇锚泊系留钢塔（Airship Mooring Mast Tower）：13.9 m 四腿收分格构钢塔（牛血红涂装）：混凝土基础、6 层 X 形斜撑、中层与顶层平台和黄铜栏杆、中央爬梯；塔顶系留头、红铜锥顶与可转吊臂缆绳、红色航标灯；塔下木质绞盘房和缆绳",
+   "appearance": "13.9 m 四腿收分格构钢塔（牛血红涂装）：混凝土基础、6 层 X 形斜撑、中层与顶层平台和黄铜栏杆、中央爬梯；塔顶系留头、红铜锥顶与可转吊臂缆绳、红色航标灯；塔下木质绞盘房和缆绳",
+   "dimensions": {
+    "x": 6.65,
+    "y": 13.88,
+    "z": 5.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6650.0,
+    5000.0,
+    13880.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7432,
+   "vertices": 11564,
+   "materials": 10,
+   "material_names": [
+    "concrete",
+    "iron_cast",
+    "paint_oxblood",
+    "brass_aged",
+    "copper",
+    "brass",
+    "iron_black",
+    "beacon_red",
+    "wood_dark",
+    "copper_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/airship-mooring-tower/airship-mooring-tower.glb",
+    "fbx": "models/airship-mooring-tower/airship-mooring-tower.fbx",
+    "obj": "models/airship-mooring-tower/airship-mooring-tower.obj",
+    "mtl": "models/airship-mooring-tower/airship-mooring-tower.mtl",
+    "png": "models/airship-mooring-tower/airship-mooring-tower.png"
+   },
+   "bytes": {
+    "glb": 330364,
+    "fbx": 118732,
+    "obj": 293883,
+    "mtl": 1880,
+    "png": 1251752
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 201,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 141.2
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}

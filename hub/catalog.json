@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T05:04:36Z",
+  "generatedAt": "2026-12-17T05:13:33.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 110,
-  "modelCount": 1532,
+  "packCount": 111,
+  "modelCount": 1548,
   "formatTotals": {
-    "glb": 1532,
+    "glb": 1548,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1250,
-    "obj": 1250
+    "fbx": 1266,
+    "obj": 1266
   },
   "packs": [
     {
@@ -59700,6 +59700,633 @@
             "fbx": 151116,
             "obj": 350596,
             "mtl": 2435
+          }
+        }
+      ]
+    },
+    {
+      "id": "steampunk-airship-pack",
+      "name": "蒸汽朋克飞艇工坊 3D 资产包",
+      "nameEn": "Steampunk Airship Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 13:05 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 137024,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "steampunk-airship-pack/brass-airship-hull",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "brass-airship-hull",
+          "name": "黄铜蒸汽飞艇主体",
+          "nameEn": "Brass Steam Airship Hull",
+          "description": "黄铜蒸汽飞艇主体（Brass Steam Airship Hull）：12 m 蒸汽飞艇：帆布气囊配 11 道黄铜环箍和 8 条纵向铜条、黄铜艇首艇尾、十字皮革尾翼带黄铜包边和红铜舵面；下方木质吊舱带黄铜腰线、6 个舷窗、顶部栏杆与烟囱，铁索吊挂，两侧外伸红铜发动机舱各带三叶木桨，底部铸铁滑橇",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 12670,
+            "y": 5000,
+            "z": 6413.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 22224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/brass-airship-hull/brass-airship-hull.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/brass-airship-hull/brass-airship-hull.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/brass-airship-hull/brass-airship-hull.fbx",
+            "obj": "../steampunk-airship-pack/models/brass-airship-hull/brass-airship-hull.obj",
+            "mtl": "../steampunk-airship-pack/models/brass-airship-hull/brass-airship-hull.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 683856,
+            "fbx": 399596,
+            "obj": 958370,
+            "mtl": 2054
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/gear-propeller-unit",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "gear-propeller-unit",
+          "name": "齿轮联动推进螺旋桨组",
+          "nameEn": "Geared Propeller Drive Unit",
+          "description": "齿轮联动推进螺旋桨组（Geared Propeller Drive Unit）：铆钉铸铁底座上两副 A 形支架托起钢轴：前端四叶木桨（黄铜包尖、黄铜桨毂），后端 36 齿黄铜大齿轮与红铜小齿轮啮合，曲柄连杆接小型黄铜蒸汽缸，配红铜汽管和压力表",
+          "category": "机械",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1275.7,
+            "y": 1177,
+            "z": 1737.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/gear-propeller-unit/gear-propeller-unit.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/gear-propeller-unit/gear-propeller-unit.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/gear-propeller-unit/gear-propeller-unit.fbx",
+            "obj": "../steampunk-airship-pack/models/gear-propeller-unit/gear-propeller-unit.obj",
+            "mtl": "../steampunk-airship-pack/models/gear-propeller-unit/gear-propeller-unit.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 204136,
+            "fbx": 116076,
+            "obj": 234909,
+            "mtl": 1863
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/riveted-steam-boiler",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "riveted-steam-boiler",
+          "name": "铆钉高压蒸汽锅炉",
+          "nameEn": "Riveted High-pressure Steam Boiler",
+          "description": "铆钉高压蒸汽锅炉（Riveted High-pressure Steam Boiler）：铸铁鞍座上的卧式红铜锅筒：碟形封头、4 道黄铜铆钉箍和顶部铆钉缝，后部铸铁火箱带发光炉门格栅和灰坑，压力表、水位玻璃管、铸铁烟囱、黄铜汽包和安全阀、红铜蒸汽管",
+          "category": "机械",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 2695,
+            "y": 1182,
+            "z": 2400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/riveted-steam-boiler/riveted-steam-boiler.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/riveted-steam-boiler/riveted-steam-boiler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/riveted-steam-boiler/riveted-steam-boiler.fbx",
+            "obj": "../steampunk-airship-pack/models/riveted-steam-boiler/riveted-steam-boiler.obj",
+            "mtl": "../steampunk-airship-pack/models/riveted-steam-boiler/riveted-steam-boiler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 591648,
+            "fbx": 241660,
+            "obj": 586787,
+            "mtl": 2054
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/pressure-gauge-console",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "pressure-gauge-console",
+          "name": "气压仪表与拉杆控制台",
+          "nameEn": "Pressure Gauge Lever Console",
+          "description": "气压仪表与拉杆控制台（Pressure Gauge Lever Console）：深色木柜配黄铜侧板与铸铁底座，斜面黄铜面板上 3 个发光压力表、4 根红黑球头拉杆、5 个拨动开关和绿色指示灯；侧面黄铜手轮，背后红铜管顶着一只小压力表",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1308.2,
+            "y": 717.9,
+            "z": 1720.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6788,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/pressure-gauge-console/pressure-gauge-console.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/pressure-gauge-console/pressure-gauge-console.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/pressure-gauge-console/pressure-gauge-console.fbx",
+            "obj": "../steampunk-airship-pack/models/pressure-gauge-console/pressure-gauge-console.obj",
+            "mtl": "../steampunk-airship-pack/models/pressure-gauge-console/pressure-gauge-console.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240540,
+            "fbx": 152892,
+            "obj": 297955,
+            "mtl": 2962
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/brass-telescope-stand",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "brass-telescope-stand",
+          "name": "三脚架黄铜航海望远镜",
+          "nameEn": "Brass Telescope on Tripod",
+          "description": "三脚架黄铜航海望远镜（Brass Telescope on Tripod）：木质三脚架带黄铜脚套和撑环，黄铜叉架托起抬头 20° 的望远镜：皮革包覆镜筒、黄铜目镜与调焦筒、遮光罩、物镜玻璃、调焦旋钮和寻星镜",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1004.6,
+            "y": 1347.4,
+            "z": 1737.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/brass-telescope-stand/brass-telescope-stand.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/brass-telescope-stand/brass-telescope-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/brass-telescope-stand/brass-telescope-stand.fbx",
+            "obj": "../steampunk-airship-pack/models/brass-telescope-stand/brass-telescope-stand.obj",
+            "mtl": "../steampunk-airship-pack/models/brass-telescope-stand/brass-telescope-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 124584,
+            "fbx": 92780,
+            "obj": 159905,
+            "mtl": 961
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/clockwork-jetpack",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "clockwork-jetpack",
+          "name": "机械折叠翼蒸汽背包",
+          "nameEn": "Clockwork Winged Steam Jetpack",
+          "description": "机械折叠翼蒸汽背包（Clockwork Winged Steam Jetpack）：黄铜铆钉主机身外露三只齿轮与顶部压力表，两侧红铜燃料罐带黄铜箍和阀门，底部铸铁喷口内发光；左右各一副五骨折叠翼（黄铜骨架 + 皮革翼膜 + 齿轮枢轴），背面皮革肩带与黄铜扣",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1411.2,
+            "y": 357.8,
+            "z": 1074.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/clockwork-jetpack/clockwork-jetpack.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/clockwork-jetpack/clockwork-jetpack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/clockwork-jetpack/clockwork-jetpack.fbx",
+            "obj": "../steampunk-airship-pack/models/clockwork-jetpack/clockwork-jetpack.obj",
+            "mtl": "../steampunk-airship-pack/models/clockwork-jetpack/clockwork-jetpack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332992,
+            "fbx": 166204,
+            "obj": 376515,
+            "mtl": 2237
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/steam-articulated-arm",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "steam-articulated-arm",
+          "name": "蒸汽驱动重型机械臂",
+          "nameEn": "Steam-driven Articulated Arm",
+          "description": "蒸汽驱动重型机械臂（Steam-driven Articulated Arm）：铸铁圆座与黄铜转盘、侧板配黄铜大齿轮的肩关节，双梁铆钉大臂、黄铜肘关节、单梁小臂和三指铸铁爪；两组黄铜蒸汽缸与镀铬活塞杆，红铜软管与底座压力表",
+          "category": "机械",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1000,
+            "y": 2049.7,
+            "z": 1690,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/steam-articulated-arm/steam-articulated-arm.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/steam-articulated-arm/steam-articulated-arm.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/steam-articulated-arm/steam-articulated-arm.fbx",
+            "obj": "../steampunk-airship-pack/models/steam-articulated-arm/steam-articulated-arm.obj",
+            "mtl": "../steampunk-airship-pack/models/steam-articulated-arm/steam-articulated-arm.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 249752,
+            "fbx": 124012,
+            "obj": 261412,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/gas-street-lantern",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "gas-street-lantern",
+          "name": "维多利亚风煤气路灯柱",
+          "nameEn": "Victorian Gas Street Lantern",
+          "description": "维多利亚风煤气路灯柱（Victorian Gas Street Lantern）：3.9 m 铸铁八角底座与凹槽灯柱、多道环箍、梯架横杆配黄铜球、煤气阀门、四个卷草托架；六角玻璃灯箱、发光灯罩、红铜六角灯顶与通风帽、黄铜尖顶",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 710,
+            "y": 502.3,
+            "z": 3990,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2944,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/gas-street-lantern/gas-street-lantern.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/gas-street-lantern/gas-street-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/gas-street-lantern/gas-street-lantern.fbx",
+            "obj": "../steampunk-airship-pack/models/gas-street-lantern/gas-street-lantern.obj",
+            "mtl": "../steampunk-airship-pack/models/gas-street-lantern/gas-street-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 98816,
+            "fbx": 65260,
+            "obj": 119523,
+            "mtl": 1141
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/cargo-gondola-basket",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "cargo-gondola-basket",
+          "name": "铁箍木制飞艇货舱吊篮",
+          "nameEn": "Iron-banded Wooden Cargo Gondola",
+          "description": "铁箍木制飞艇货舱吊篮（Iron-banded Wooden Cargo Gondola）：1.3 m 木板吊篮：深浅相间竖板、3 道铆钉铁箍、四角铁护角、皮革包边口沿和铸铁滑轨；四根麻绳收到顶部铁环与吊钩，四周挂沙袋，篮内一只木箱和铁箍木桶",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1660,
+            "y": 1060,
+            "z": 2638,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/cargo-gondola-basket/cargo-gondola-basket.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/cargo-gondola-basket/cargo-gondola-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/cargo-gondola-basket/cargo-gondola-basket.fbx",
+            "obj": "../steampunk-airship-pack/models/cargo-gondola-basket/cargo-gondola-basket.obj",
+            "mtl": "../steampunk-airship-pack/models/cargo-gondola-basket/cargo-gondola-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162080,
+            "fbx": 89548,
+            "obj": 183052,
+            "mtl": 1691
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/brass-compass-pedestal",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "brass-compass-pedestal",
+          "name": "黄铜航海罗盘仪底座",
+          "nameEn": "Brass Binnacle Compass Pedestal",
+          "description": "黄铜航海罗盘仪底座（Brass Binnacle Compass Pedestal）：深色木车削立柱配黄铜环，黄铜罗盘头带玻璃罩，里面 16 角罗经花和红色北针；两侧铁球与铜绿球补偿球、前方黄铜弗林德斯棒、后部黄铜照明灯箱",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1000,
+            "y": 600,
+            "z": 1335,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5068,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/brass-compass-pedestal/brass-compass-pedestal.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/brass-compass-pedestal/brass-compass-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/brass-compass-pedestal/brass-compass-pedestal.fbx",
+            "obj": "../steampunk-airship-pack/models/brass-compass-pedestal/brass-compass-pedestal.obj",
+            "mtl": "../steampunk-airship-pack/models/brass-compass-pedestal/brass-compass-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 137848,
+            "fbx": 106012,
+            "obj": 213286,
+            "mtl": 2050
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/riveted-iron-safe",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "riveted-iron-safe",
+          "name": "齿轮密码铆钉保险箱",
+          "nameEn": "Riveted Gear-lock Iron Safe",
+          "description": "齿轮密码铆钉保险箱（Riveted Gear-lock Iron Safe）：枪灰铆钉箱体与铸铁门板、黄铜爪足、两只铰链；28 齿黄铜齿圈围着带刻度的密码转盘，四辐黄铜手轮、钥匙孔板、刻字铭牌和角落联动小齿轮",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 780,
+            "y": 800,
+            "z": 1030,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/riveted-iron-safe/riveted-iron-safe.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/riveted-iron-safe/riveted-iron-safe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/riveted-iron-safe/riveted-iron-safe.fbx",
+            "obj": "../steampunk-airship-pack/models/riveted-iron-safe/riveted-iron-safe.obj",
+            "mtl": "../steampunk-airship-pack/models/riveted-iron-safe/riveted-iron-safe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 312076,
+            "fbx": 132300,
+            "obj": 310984,
+            "mtl": 1325
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/steam-valve-pipe-wall",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "steam-valve-pipe-wall",
+          "name": "蒸汽阀门与铜管墙面模块",
+          "nameEn": "Steam Valve and Copper Pipe Wall",
+          "description": "蒸汽阀门与铜管墙面模块（Steam Valve and Copper Pipe Wall）：2×2.2 m 铆钉铁板墙：红铜主管与倒圆弯管、黄铜法兰、铸铁管卡，三只红色手轮阀门、压力表、红铜储气罐和黄铜汽笛；落地墙面模块",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 2040,
+            "y": 440,
+            "z": 2200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/steam-valve-pipe-wall/steam-valve-pipe-wall.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/steam-valve-pipe-wall/steam-valve-pipe-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/steam-valve-pipe-wall/steam-valve-pipe-wall.fbx",
+            "obj": "../steampunk-airship-pack/models/steam-valve-pipe-wall/steam-valve-pipe-wall.obj",
+            "mtl": "../steampunk-airship-pack/models/steam-valve-pipe-wall/steam-valve-pipe-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 502808,
+            "fbx": 212700,
+            "obj": 511224,
+            "mtl": 2415
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/aviator-goggles-rack",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "aviator-goggles-rack",
+          "name": "飞行员头盔与黄铜护目镜架",
+          "nameEn": "Aviator Helmet and Goggles Rack",
+          "description": "飞行员头盔与黄铜护目镜架（Aviator Helmet and Goggles Rack）：深色木三层展示架：顶层两个木头模戴皮革飞行盔（护耳、黄铜扣、下巴带）与额上黄铜护目镜，中层平放两副护目镜，下方三只黄铜挂钩各挂一副",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 1300,
+            "y": 469,
+            "z": 1520,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 15552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/aviator-goggles-rack/aviator-goggles-rack.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/aviator-goggles-rack/aviator-goggles-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/aviator-goggles-rack/aviator-goggles-rack.fbx",
+            "obj": "../steampunk-airship-pack/models/aviator-goggles-rack/aviator-goggles-rack.obj",
+            "mtl": "../steampunk-airship-pack/models/aviator-goggles-rack/aviator-goggles-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 452708,
+            "fbx": 297596,
+            "obj": 622870,
+            "mtl": 1510
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/clockwork-orrery-clock",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "clockwork-orrery-clock",
+          "name": "发条黄铜天体运行仪座钟",
+          "nameEn": "Clockwork Orrery Mantel Clock",
+          "description": "发条黄铜天体运行仪座钟（Clockwork Orrery Mantel Clock）：深色木钟座配黄铜包边与球足，正面白色表盘和两侧外露齿轮；顶部玻璃罩内黄铜天体仪：发光太阳、5 颗行星（含带环行星）与轨道环、底部齿轮组",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 440,
+            "y": 330,
+            "z": 544,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/clockwork-orrery-clock/clockwork-orrery-clock.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/clockwork-orrery-clock/clockwork-orrery-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/clockwork-orrery-clock/clockwork-orrery-clock.fbx",
+            "obj": "../steampunk-airship-pack/models/clockwork-orrery-clock/clockwork-orrery-clock.obj",
+            "mtl": "../steampunk-airship-pack/models/clockwork-orrery-clock/clockwork-orrery-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291812,
+            "fbx": 173740,
+            "obj": 384071,
+            "mtl": 2047
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/airdrop-supply-crate",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "airdrop-supply-crate",
+          "name": "带降落伞扣件的空投木箱",
+          "nameEn": "Airdrop Supply Crate with Chute Harness",
+          "description": "带降落伞扣件的空投木箱（Airdrop Supply Crate with Chute Harness）：木板箱带铸铁护角与铆钉、红底白十字标记和粉笔字样、底部滑木；橄榄色帆布捆扎带配黄铜扣，顶部 D 形环与快卸扣，伞包和伞绳",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 840,
+            "y": 638,
+            "z": 753.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/airdrop-supply-crate/airdrop-supply-crate.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/airdrop-supply-crate/airdrop-supply-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/airdrop-supply-crate/airdrop-supply-crate.fbx",
+            "obj": "../steampunk-airship-pack/models/airdrop-supply-crate/airdrop-supply-crate.obj",
+            "mtl": "../steampunk-airship-pack/models/airdrop-supply-crate/airdrop-supply-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 104328,
+            "fbx": 60956,
+            "obj": 97854,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "steampunk-airship-pack/airship-mooring-tower",
+          "packId": "steampunk-airship-pack",
+          "packName": "蒸汽朋克飞艇工坊 3D 资产包",
+          "slug": "airship-mooring-tower",
+          "name": "飞艇锚泊系留钢塔",
+          "nameEn": "Airship Mooring Mast Tower",
+          "description": "飞艇锚泊系留钢塔（Airship Mooring Mast Tower）：13.9 m 四腿收分格构钢塔（牛血红涂装）：混凝土基础、6 层 X 形斜撑、中层与顶层平台和黄铜栏杆、中央爬梯；塔顶系留头、红铜锥顶与可转吊臂缆绳、红色航标灯；塔下木质绞盘房和缆绳",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/做旧黄铜/红铜/铜绿/铸铁/枪灰金属为金属度 0.7–1，皮革、帆布、木板为非金属；玻璃为 alpha 混合；仪表、炉火、灯焰、航标灯带自发光；无贴图）",
+          "dimensions": {
+            "x": 6650,
+            "y": 5000,
+            "z": 13880,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../steampunk-airship-pack/models/airship-mooring-tower/airship-mooring-tower.png",
+          "formats": {
+            "glb": "../steampunk-airship-pack/models/airship-mooring-tower/airship-mooring-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../steampunk-airship-pack/models/airship-mooring-tower/airship-mooring-tower.fbx",
+            "obj": "../steampunk-airship-pack/models/airship-mooring-tower/airship-mooring-tower.obj",
+            "mtl": "../steampunk-airship-pack/models/airship-mooring-tower/airship-mooring-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 330364,
+            "fbx": 118732,
+            "obj": 293883,
+            "mtl": 1880
           }
         }
       ]
