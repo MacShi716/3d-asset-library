@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T06:18:31.000Z",
+  "generatedAt": "2026-12-17T06:29:21.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 117,
-  "modelCount": 1644,
+  "packCount": 118,
+  "modelCount": 1660,
   "formatTotals": {
-    "glb": 1644,
+    "glb": 1660,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1362,
-    "obj": 1362
+    "fbx": 1378,
+    "obj": 1378
   },
   "packs": [
     {
@@ -64089,6 +64089,633 @@
             "fbx": 122172,
             "obj": 302628,
             "mtl": 1867
+          }
+        }
+      ]
+    },
+    {
+      "id": "pirate-harbor-shipyard-pack",
+      "name": "海盗港湾与木船坞 3D 资产包",
+      "nameEn": "Pirate Harbor & Shipyard 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:14 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 91906,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "pirate-harbor-shipyard-pack/wooden-galleon-helm",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "wooden-galleon-helm",
+          "name": "帆船舵轮与罗经箱操控台",
+          "nameEn": "Galleon Helm & Binnacle",
+          "description": "帆船舵轮与罗经箱操控台（Galleon Helm & Binnacle）：七块深浅相间的甲板木板，桃花心木双立柱舵轮座与铁轴，双圈舵轮配 8 根车削手柄、黄铜轮毂与铜钉，前方桃花心木罗经箱（黄铜支条、黄铜罗盘碗、十六点罗经花与指针、玻璃罩、两侧铸铁校正球），甲板上一卷麻绳。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "船具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1688,
+            "y": 1940,
+            "z": 1888.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7030,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/wooden-galleon-helm/wooden-galleon-helm.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/wooden-galleon-helm/wooden-galleon-helm.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/wooden-galleon-helm/wooden-galleon-helm.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/wooden-galleon-helm/wooden-galleon-helm.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/wooden-galleon-helm/wooden-galleon-helm.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 316180,
+            "fbx": 216124,
+            "obj": 514853,
+            "mtl": 2019
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/naval-broadside-cannon",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "naval-broadside-cannon",
+          "name": "铸铁舷侧舰炮与炮车",
+          "nameEn": "Broadside Cannon & Carriage",
+          "description": "铸铁舷侧舰炮与炮车（Broadside Cannon & Carriage）：铸铁炮管（炮口膨大、加强环、炮尾钮、火门、炮膛）与炮耳及压板，阶梯式橡木炮车两侧板、底板、铁环，前后四只木轮与铁轴，炮尾楔与驻退麻绳，木框里 14 颗铸铁炮弹金字塔堆，推弹杆与海绵刷。静态模型，6 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "武器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 2161.8,
+            "y": 2862.1,
+            "z": 930,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4988,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/naval-broadside-cannon/naval-broadside-cannon.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/naval-broadside-cannon/naval-broadside-cannon.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/naval-broadside-cannon/naval-broadside-cannon.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/naval-broadside-cannon/naval-broadside-cannon.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/naval-broadside-cannon/naval-broadside-cannon.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202148,
+            "fbx": 153724,
+            "obj": 345079,
+            "mtl": 1118
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/harbor-wooden-crane",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "harbor-wooden-crane",
+          "name": "港口木质绞盘吊臂起重机",
+          "nameEn": "Harbor Wooden Crane",
+          "description": "港口木质绞盘吊臂起重机（Harbor Wooden Crane）：十字形风化木底座与铁钉，带铁箍的方木立柱与四根斜撑，顶部滑轮，斜伸吊臂与拉杆、铁夹板、端部滑轮，A 字架双摇柄绞盘（缠绳卷筒、飞轮），麻绳经滑轮下垂到铁吊钩，四股吊索吊起一只木货箱。静态模型，6 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 3000,
+            "y": 4948,
+            "z": 5248.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3536,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/harbor-wooden-crane/harbor-wooden-crane.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/harbor-wooden-crane/harbor-wooden-crane.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/harbor-wooden-crane/harbor-wooden-crane.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/harbor-wooden-crane/harbor-wooden-crane.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/harbor-wooden-crane/harbor-wooden-crane.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190184,
+            "fbx": 123292,
+            "obj": 259499,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/shipwreck-anchor-chain",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "shipwreck-anchor-chain",
+          "name": "巨型铸铁船锚与铁链木桩组",
+          "nameEn": "Giant Anchor, Chain & Piles",
+          "description": "巨型铸铁船锚与铁链木桩组（Giant Anchor, Chain & Piles）：三根带锈铁箍的风化木桩被麻绳捆在一起，前方 2.3 m 高的海军式铸铁船锚（锥形锚杆、锚冠、弧形锚臂与三角锚爪、包铁木横杆、锚环），粗锈铁链从锚环垂落并在地面盘成一圈。静态模型，3 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 2339.2,
+            "y": 1900,
+            "z": 2440,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10908,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/shipwreck-anchor-chain/shipwreck-anchor-chain.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/shipwreck-anchor-chain/shipwreck-anchor-chain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/shipwreck-anchor-chain/shipwreck-anchor-chain.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/shipwreck-anchor-chain/shipwreck-anchor-chain.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/shipwreck-anchor-chain/shipwreck-anchor-chain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 470080,
+            "fbx": 340540,
+            "obj": 770583,
+            "mtl": 945
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/treasure-chest-hoard",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "treasure-chest-hoard",
+          "name": "包铁橡木宝箱与金币宝石堆",
+          "nameEn": "Treasure Chest Hoard",
+          "description": "包铁橡木宝箱与金币宝石堆（Treasure Chest Hoard）：橡木箱体带铁包角、铁箍、黄铜钉、金色锁扣与两侧提环，翻开的拱形箱盖（铁箍、红色衬布），箱内堆满金币与红绿蓝宝石，箱前散落一堆金币宝石，一只镶宝石金杯和一串垂落的珍珠项链。静态模型，4 个部件、11 种 PBR 材质（含 4 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1043.1,
+            "y": 1428,
+            "z": 1011.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6754,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/treasure-chest-hoard/treasure-chest-hoard.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/treasure-chest-hoard/treasure-chest-hoard.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/treasure-chest-hoard/treasure-chest-hoard.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/treasure-chest-hoard/treasure-chest-hoard.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/treasure-chest-hoard/treasure-chest-hoard.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 392792,
+            "fbx": 259676,
+            "obj": 575223,
+            "mtl": 2021
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/tavern-rum-barrel-rack",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "tavern-rum-barrel-rack",
+          "name": "双层橡木朗姆酒桶架",
+          "nameEn": "Tavern Rum Barrel Rack",
+          "description": "双层橡木朗姆酒桶架（Tavern Rum Barrel Rack）：深色橡木双层桶架与斜撑、托木，下层 3 只、上层 2 只横放橡木酒桶（四道铁箍、桶盖），每只桶前装铜龙头，顶板上摆三只铁箍木杯和一只绿色玻璃酒瓶，地上接酒木桶与木杯。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 2100,
+            "y": 1090,
+            "z": 2295,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/tavern-rum-barrel-rack/tavern-rum-barrel-rack.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/tavern-rum-barrel-rack/tavern-rum-barrel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/tavern-rum-barrel-rack/tavern-rum-barrel-rack.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/tavern-rum-barrel-rack/tavern-rum-barrel-rack.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/tavern-rum-barrel-rack/tavern-rum-barrel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 450192,
+            "fbx": 264220,
+            "obj": 648526,
+            "mtl": 1127
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/captain-navigation-table",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "captain-navigation-table",
+          "name": "船长室航海图桌",
+          "nameEn": "Captain Navigation Table",
+          "description": "船长室航海图桌（Captain Navigation Table）：桃花心木车削腿航海桌与拉档，桌面铺羊皮纸航海图（航线、罗经花、锡镇纸），带陆块的地球仪（黄铜子午圈、木地平圈），平放的黄铜六分仪，沙漏，黄铜油灯（玻璃灯罩、自发光火焰），墨水瓶与羽毛笔、三本书、黄铜分规。静态模型，7 个部件、15 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1600,
+            "y": 1000,
+            "z": 1552.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5744,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/captain-navigation-table/captain-navigation-table.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/captain-navigation-table/captain-navigation-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/captain-navigation-table/captain-navigation-table.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/captain-navigation-table/captain-navigation-table.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/captain-navigation-table/captain-navigation-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250124,
+            "fbx": 198540,
+            "obj": 432944,
+            "mtl": 2743
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/dockside-lantern-post",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "dockside-lantern-post",
+          "name": "码头木柱铁艺防风吊灯柱",
+          "nameEn": "Dockside Lantern Post",
+          "description": "码头木柱铁艺防风吊灯柱（Dockside Lantern Post）：两层石座与压顶，带铁箍和铆钉的深色方木柱，四棱铁顶，铁艺挑臂与卷草撑，吊链挂一盏六角防风灯（玻璃罩、蜡烛、自发光火焰），柱身系船铁环、木钉挂的麻绳卷，柱脚一卷缆绳。静态模型，5 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1243.4,
+            "y": 896,
+            "z": 3375,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/dockside-lantern-post/dockside-lantern-post.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/dockside-lantern-post/dockside-lantern-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/dockside-lantern-post/dockside-lantern-post.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/dockside-lantern-post/dockside-lantern-post.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/dockside-lantern-post/dockside-lantern-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 215292,
+            "fbx": 153132,
+            "obj": 319282,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/wooden-rowboat-oars",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "wooden-rowboat-oars",
+          "name": "木质划艇与双桨",
+          "nameEn": "Wooden Rowboat & Oars",
+          "description": "木质划艇与双桨（Wooden Rowboat & Oars）：空心木船体（船艏上翘、船艉方板）与深色护舷、绿色腰线、龙骨，三块坐板与撑板，底板条，两侧铁桨架，两支浅木船桨（皮革护套、桨柄），船头铁环系着落地盘绕的缆绳，船内小木桶，船底两块风化木撑。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1486.9,
+            "y": 4034.9,
+            "z": 893.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4798,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/wooden-rowboat-oars/wooden-rowboat-oars.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/wooden-rowboat-oars/wooden-rowboat-oars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/wooden-rowboat-oars/wooden-rowboat-oars.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/wooden-rowboat-oars/wooden-rowboat-oars.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/wooden-rowboat-oars/wooden-rowboat-oars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 213376,
+            "fbx": 172236,
+            "obj": 356187,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/shipyard-timber-trestle",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "shipyard-timber-trestle",
+          "name": "船坞修船木架与木工台",
+          "nameEn": "Shipyard Trestle & Workbench",
+          "description": "船坞修船木架与木工台（Shipyard Trestle & Workbench）：两只风化木 A 字锯木架托着一根 3.2 m 方木（斧痕）和一块木板，插在板上的手锯；木工台（下层木料、木台钳）上有刨子、木槌、凿子、手钻、锛子和刨花；地上木料堆、木屑堆和一桶铁钉。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 3207.8,
+            "y": 2692,
+            "z": 1507.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4246,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/shipyard-timber-trestle/shipyard-timber-trestle.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/shipyard-timber-trestle/shipyard-timber-trestle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/shipyard-timber-trestle/shipyard-timber-trestle.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/shipyard-timber-trestle/shipyard-timber-trestle.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/shipyard-timber-trestle/shipyard-timber-trestle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221324,
+            "fbx": 163116,
+            "obj": 339815,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/harbor-cargo-crate-net",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "harbor-cargo-crate-net",
+          "name": "港口麻绳吊网木货箱与桶堆",
+          "nameEn": "Cargo Crates in Net",
+          "description": "港口麻绳吊网木货箱与桶堆（Cargo Crates in Net）：木托盘上三只加框斜撑木货箱，被纵横麻绳吊网包住，四角网绳汇到顶部双铁吊环和吊绳；旁边两只立放、一只横放的铁箍木桶，三只扎口麻袋，一卷缆绳。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 2954,
+            "y": 1695.6,
+            "z": 2590,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6874,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/harbor-cargo-crate-net/harbor-cargo-crate-net.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/harbor-cargo-crate-net/harbor-cargo-crate-net.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/harbor-cargo-crate-net/harbor-cargo-crate-net.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/harbor-cargo-crate-net/harbor-cargo-crate-net.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/harbor-cargo-crate-net/harbor-cargo-crate-net.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329944,
+            "fbx": 212732,
+            "obj": 487294,
+            "mtl": 1299
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/harbor-fog-bell-stand",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "harbor-fog-bell-stand",
+          "name": "港口青铜雾钟与信号灯台",
+          "nameEn": "Harbor Fog Bell Stand",
+          "description": "港口青铜雾钟与信号灯台（Harbor Fog Bell Stand）：两层石座，风化木 A 字双侧架与横梁、铁件，双坡木板小屋顶，木钟座与铁吊带吊着一口铜绿青铜雾钟（唇沿、凸线、乳钉），铁钟舌与拉绳，屋脊上一盏自发光信号灯。静态模型，5 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1620,
+            "y": 1091.9,
+            "z": 3087,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3796,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/harbor-fog-bell-stand/harbor-fog-bell-stand.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/harbor-fog-bell-stand/harbor-fog-bell-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/harbor-fog-bell-stand/harbor-fog-bell-stand.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/harbor-fog-bell-stand/harbor-fog-bell-stand.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/harbor-fog-bell-stand/harbor-fog-bell-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182248,
+            "fbx": 135804,
+            "obj": 287763,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/harbor-tavern-signpost",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "harbor-tavern-signpost",
+          "name": "港湾铁艺悬吊木招牌柱",
+          "nameEn": "Harbor Tavern Signpost",
+          "description": "港湾铁艺悬吊木招牌柱（Harbor Tavern Signpost）：石座上的车削木柱与铁箍，铁艺挑臂与卷草撑，两条铁链吊着带框木招牌：两面都只有纯图形（金色船锚、木杯），没有任何文字或商标；柱侧另挂一盏小防风灯。静态模型，5 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1500,
+            "y": 704,
+            "z": 3110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4406,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/harbor-tavern-signpost/harbor-tavern-signpost.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/harbor-tavern-signpost/harbor-tavern-signpost.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/harbor-tavern-signpost/harbor-tavern-signpost.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/harbor-tavern-signpost/harbor-tavern-signpost.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/harbor-tavern-signpost/harbor-tavern-signpost.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 228912,
+            "fbx": 152780,
+            "obj": 322650,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/cutlass-flintlock-rack",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "cutlass-flintlock-rack",
+          "name": "船舱弯刀与燧发枪陈列柜",
+          "nameEn": "Cutlass & Flintlock Cabinet",
+          "description": "船舱弯刀与燧发枪陈列柜（Cutlass & Flintlock Cabinet）：桃花心木陈列柜（底座、侧板、山花顶、黄铜顶珠、带门下柜），红色背衬上交叉挂三把弯刀（钢刀身、黄铜护手、皮握把），两把燧发手枪（击锤、火镰、扳机护圈、通条），顶部一支燧发长枪，侧挂火药角。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 1640,
+            "y": 473,
+            "z": 2200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/cutlass-flintlock-rack/cutlass-flintlock-rack.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/cutlass-flintlock-rack/cutlass-flintlock-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/cutlass-flintlock-rack/cutlass-flintlock-rack.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/cutlass-flintlock-rack/cutlass-flintlock-rack.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/cutlass-flintlock-rack/cutlass-flintlock-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196244,
+            "fbx": 142716,
+            "obj": 305823,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/harbor-mooring-bollard",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "harbor-mooring-bollard",
+          "name": "码头石砌系船柱与粗麻缆",
+          "nameEn": "Harbor Mooring Bollard",
+          "description": "码头石砌系船柱与粗麻缆（Harbor Mooring Bollard）：四块石砌底座与压顶石（青苔、锈铁环），铸铁蘑菇头系船柱与螺栓，粗麻缆在柱颈上绕三圈后垂落，在地面盘成一大卷，另一头拖向远处。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 2130.8,
+            "y": 2512.6,
+            "z": 1173.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4426,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/harbor-mooring-bollard/harbor-mooring-bollard.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/harbor-mooring-bollard/harbor-mooring-bollard.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/harbor-mooring-bollard/harbor-mooring-bollard.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/harbor-mooring-bollard/harbor-mooring-bollard.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/harbor-mooring-bollard/harbor-mooring-bollard.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190948,
+            "fbx": 172892,
+            "obj": 348154,
+            "mtl": 1118
+          }
+        },
+        {
+          "id": "pirate-harbor-shipyard-pack/ship-crows-nest-mast",
+          "packId": "pirate-harbor-shipyard-pack",
+          "packName": "海盗港湾与木船坞 3D 资产包",
+          "slug": "ship-crows-nest-mast",
+          "name": "帆船桅杆瞭望斗与绳梯索具",
+          "nameEn": "Crow's Nest Mast Section",
+          "description": "帆船桅杆瞭望斗与绳梯索具（Crow's Nest Mast Section）：甲板与舷边木，带铁箍的锥形主桅与桅座，四柱系索栏和 10 根系索栓，横桁（铁箍端头）与卷起扎好的帆，吊索，桶形瞭望斗（铁箍、斜撑、桅顶横木），顶桅与无图案蓝色三角旗，两侧各 3 根支索（三眼滑轮）和 13 层绳梯横索。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "船具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯火、信号灯、金币和宝石为自发光 KHR_materials_emissive_strength，灯罩玻璃、酒瓶为半透明 BLEND）",
+          "dimensions": {
+            "x": 3720,
+            "y": 2400,
+            "z": 8030,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6728,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../pirate-harbor-shipyard-pack/models/ship-crows-nest-mast/ship-crows-nest-mast.png",
+          "formats": {
+            "glb": "../pirate-harbor-shipyard-pack/models/ship-crows-nest-mast/ship-crows-nest-mast.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../pirate-harbor-shipyard-pack/models/ship-crows-nest-mast/ship-crows-nest-mast.fbx",
+            "obj": "../pirate-harbor-shipyard-pack/models/ship-crows-nest-mast/ship-crows-nest-mast.obj",
+            "mtl": "../pirate-harbor-shipyard-pack/models/ship-crows-nest-mast/ship-crows-nest-mast.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 376632,
+            "fbx": 199996,
+            "obj": 497391,
+            "mtl": 1301
           }
         }
       ]
