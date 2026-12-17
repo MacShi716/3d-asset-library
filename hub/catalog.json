@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T05:13:33.000Z",
+  "generatedAt": "2026-12-17T05:22:14.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 111,
-  "modelCount": 1548,
+  "packCount": 112,
+  "modelCount": 1564,
   "formatTotals": {
-    "glb": 1548,
+    "glb": 1564,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1266,
-    "obj": 1266
+    "fbx": 1282,
+    "obj": 1282
   },
   "packs": [
     {
@@ -60327,6 +60327,633 @@
             "fbx": 118732,
             "obj": 293883,
             "mtl": 1880
+          }
+        }
+      ]
+    },
+    {
+      "id": "retro-american-diner-pack",
+      "name": "美式复古霓虹餐厅 3D 资产包",
+      "nameEn": "Retro American Neon Diner 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 13:27 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 114844,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "retro-american-diner-pack/chrome-diner-counter",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "chrome-diner-counter",
+          "name": "镀铬美式吧台与冰柜台",
+          "nameEn": "Chrome Diner Counter",
+          "description": "镀铬美式吧台与冰柜台（Chrome Diner Counter）：2.4 m 跑道形吧台：湖水绿台面配不锈钢包边、黑白格瓷砖台身（两端弧面也贴格）、不锈钢踢脚与镀铬脚踏杆；台面上两只镀铬高脚蛋糕台罩着玻璃穹顶，里面是格子派皮的樱桃派和青苹果派，另有两碟派切块、糖罐和餐巾盒",
+          "category": "吧台",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2452,
+            "y": 822,
+            "z": 1430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8620,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/chrome-diner-counter/chrome-diner-counter.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/chrome-diner-counter/chrome-diner-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/chrome-diner-counter/chrome-diner-counter.fbx",
+            "obj": "../retro-american-diner-pack/models/chrome-diner-counter/chrome-diner-counter.obj",
+            "mtl": "../retro-american-diner-pack/models/chrome-diner-counter/chrome-diner-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 414752,
+            "fbx": 213404,
+            "obj": 518051,
+            "mtl": 2244
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/vinyl-booth-table",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "vinyl-booth-table",
+          "name": "红皮卡座与镀铬餐桌",
+          "nameEn": "Cherry Vinyl Booth and Table",
+          "description": "红皮卡座与镀铬餐桌（Cherry Vinyl Booth and Table）：一对樱桃红竖条纹卡座沙发（六道坐垫与靠背条、深红底座、不锈钢踢脚、镀铬压条），中间是白色圆角台面镀铬包边的独脚餐桌；桌上番茄酱瓶、芥末瓶、餐巾盒、糖罐、盐和胡椒瓶与两只白瓷餐盘",
+          "category": "座椅",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1370,
+            "y": 2144,
+            "z": 1124.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8460,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/vinyl-booth-table/vinyl-booth-table.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/vinyl-booth-table/vinyl-booth-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/vinyl-booth-table/vinyl-booth-table.fbx",
+            "obj": "../retro-american-diner-pack/models/vinyl-booth-table/vinyl-booth-table.obj",
+            "mtl": "../retro-american-diner-pack/models/vinyl-booth-table/vinyl-booth-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 318604,
+            "fbx": 198348,
+            "obj": 472303,
+            "mtl": 2239
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/classic-jukebox",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "classic-jukebox",
+          "name": "50 年代拱顶复古点唱机",
+          "nameEn": "1950s Arched Jukebox",
+          "description": "50 年代拱顶复古点唱机（1950s Arched Jukebox）：1.6 m 木壳拱顶点唱机：镀铬拱边内嵌粉色霓虹灯管，拱形玻璃窗里是黑胶唱片、唱臂和唱片架；镀铬按钮台两排 20 个彩光按钮，下部镀铬框扬声器格栅带黄色霓虹环，两侧黄色霓虹立管与镀铬底座",
+          "category": "娱乐设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 860,
+            "y": 642,
+            "z": 1600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7144,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/classic-jukebox/classic-jukebox.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/classic-jukebox/classic-jukebox.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/classic-jukebox/classic-jukebox.fbx",
+            "obj": "../retro-american-diner-pack/models/classic-jukebox/classic-jukebox.obj",
+            "mtl": "../retro-american-diner-pack/models/classic-jukebox/classic-jukebox.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 319088,
+            "fbx": 179772,
+            "obj": 396956,
+            "mtl": 2242
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/chrome-bar-stool-pair",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "chrome-bar-stool-pair",
+          "name": "旋转镀铬高脚吧凳组",
+          "nameEn": "Chrome Swivel Bar Stool Pair",
+          "description": "旋转镀铬高脚吧凳组（Chrome Swivel Bar Stool Pair）：两只高低不同、转角错开 25° 的镀铬吧凳：圆盘底座带橡胶圈、车削立柱、三辐脚踏环、旋转托盘，樱桃红圆皮垫配镀铬包边、中心扣和八道缝线",
+          "category": "座椅",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1065.9,
+            "y": 446,
+            "z": 902,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5800,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/chrome-bar-stool-pair/chrome-bar-stool-pair.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/chrome-bar-stool-pair/chrome-bar-stool-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/chrome-bar-stool-pair/chrome-bar-stool-pair.fbx",
+            "obj": "../retro-american-diner-pack/models/chrome-bar-stool-pair/chrome-bar-stool-pair.obj",
+            "mtl": "../retro-american-diner-pack/models/chrome-bar-stool-pair/chrome-bar-stool-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231400,
+            "fbx": 161372,
+            "obj": 375900,
+            "mtl": 787
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/neon-diner-rooftop-sign",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "neon-diner-rooftop-sign",
+          "name": "复古霓虹餐厅大招牌",
+          "nameEn": "Retro Neon Diner Rooftop Sign",
+          "description": "复古霓虹餐厅大招牌（Retro Neon Diner Rooftop Sign）：4.6 m 屋顶招牌：混凝土基座上两根工字钢立柱加交叉斜撑，深蓝圆角招牌板配镀铬外框、粉色霓虹边框、6 组抽象蓝色霓虹「字」和黄色下划线，上下两排暖光灯泡；顶部红色流线箭头带黄色霓虹描边与灯泡，左侧黄色五角星（不含真实品牌名）",
+          "category": "招牌",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3600.2,
+            "y": 500,
+            "z": 4580.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.fbx",
+            "obj": "../retro-american-diner-pack/models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.obj",
+            "mtl": "../retro-american-diner-pack/models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 334188,
+            "fbx": 208812,
+            "obj": 503062,
+            "mtl": 2068
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/milkshake-mixer-station",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "milkshake-mixer-station",
+          "name": "不锈钢奶昔搅拌机台",
+          "nameEn": "Stainless Milkshake Mixer Station",
+          "description": "不锈钢奶昔搅拌机台（Stainless Milkshake Mixer Station）：不锈钢操作柜（薄荷绿柜门、镀铬拉手），台上薄荷绿三头复古奶昔机：三只电机罩、三根搅拌轴、两只不锈钢搅拌杯，旁边备用杯；两杯樱桃奶昔（草莓/巧克力），奶油花、樱桃和红白条纹吸管，另有长勺和一叠杯垫",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1040,
+            "y": 600,
+            "z": 1602.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/milkshake-mixer-station/milkshake-mixer-station.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/milkshake-mixer-station/milkshake-mixer-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/milkshake-mixer-station/milkshake-mixer-station.fbx",
+            "obj": "../retro-american-diner-pack/models/milkshake-mixer-station/milkshake-mixer-station.obj",
+            "mtl": "../retro-american-diner-pack/models/milkshake-mixer-station/milkshake-mixer-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 338524,
+            "fbx": 222572,
+            "obj": 456556,
+            "mtl": 2634
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/retro-soda-fountain",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "retro-soda-fountain",
+          "name": "复古苏打水龙头机",
+          "nameEn": "Retro Soda Fountain",
+          "description": "复古苏打水龙头机（Retro Soda Fountain）：镀铬弧形机身配樱桃红侧板与镀铬横饰条，正面深蓝铭牌上红色霓虹线；三只镀铬出液龙头配黑色电木长压杆和红球头，下方不锈钢滴水格栅；两只装可乐的高脚玻璃杯带条纹吸管，另有餐巾盒",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 800,
+            "y": 460,
+            "z": 650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/retro-soda-fountain/retro-soda-fountain.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/retro-soda-fountain/retro-soda-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/retro-soda-fountain/retro-soda-fountain.fbx",
+            "obj": "../retro-american-diner-pack/models/retro-soda-fountain/retro-soda-fountain.obj",
+            "mtl": "../retro-american-diner-pack/models/retro-soda-fountain/retro-soda-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171100,
+            "fbx": 107084,
+            "obj": 221195,
+            "mtl": 2063
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/vintage-cash-register",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "vintage-cash-register",
+          "name": "50 年代机械收银机",
+          "nameEn": "1950s Mechanical Cash Register",
+          "description": "50 年代机械收银机（1950s Mechanical Cash Register）：镀铬钱箱底座带电木拉手，薄荷绿斜面机身两侧镀铬包边；斜面上 4×8 只圆形按键（白、红、黑键帽镀铬圈），顶部金额显示窗有 5 个发光数字牌，镀铬顶饰、侧面摇柄和背后小票",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 602.5,
+            "y": 461.7,
+            "z": 635,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8446,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/vintage-cash-register/vintage-cash-register.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/vintage-cash-register/vintage-cash-register.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/vintage-cash-register/vintage-cash-register.fbx",
+            "obj": "../retro-american-diner-pack/models/vintage-cash-register/vintage-cash-register.obj",
+            "mtl": "../retro-american-diner-pack/models/vintage-cash-register/vintage-cash-register.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 418348,
+            "fbx": 207516,
+            "obj": 533451,
+            "mtl": 2067
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/chrome-coffee-urn",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "chrome-coffee-urn",
+          "name": "美式玻璃咖啡壶保温炉",
+          "nameEn": "Chrome Coffee Warmer with Glass Carafes",
+          "description": "美式玻璃咖啡壶保温炉（Chrome Coffee Warmer with Glass Carafes）：不锈钢双头咖啡机：两块保温盘带发光加热圈，上方电木滤杯，背板指示灯与开关；两只玻璃滴滤咖啡壶（黑盖与橙盖）装着咖啡，侧面一叠四只倒扣的白瓷马克杯、一杯咖啡和糖包盒",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1090.5,
+            "y": 410,
+            "z": 670,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6508,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/chrome-coffee-urn/chrome-coffee-urn.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/chrome-coffee-urn/chrome-coffee-urn.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/chrome-coffee-urn/chrome-coffee-urn.fbx",
+            "obj": "../retro-american-diner-pack/models/chrome-coffee-urn/chrome-coffee-urn.obj",
+            "mtl": "../retro-american-diner-pack/models/chrome-coffee-urn/chrome-coffee-urn.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 267372,
+            "fbx": 179868,
+            "obj": 393214,
+            "mtl": 2067
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/diner-menu-board",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "diner-menu-board",
+          "name": "墙挂复古价格菜单灯箱",
+          "nameEn": "Retro Diner Menu Lightbox",
+          "description": "墙挂复古价格菜单灯箱（Retro Diner Menu Lightbox）：1.6 m 镀铬圆角灯箱，黑底横槽菜单 7 行：粉色霓虹标题块、白色抽象菜名块、虚线引导点和黄色价格块（不含真实文字）；四周一圈暖光灯泡，顶部粉蓝两道霓虹灯管配镀铬支架；挂墙件，底边贴齐 y=0",
+          "category": "招牌",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1610.4,
+            "y": 134,
+            "z": 1168,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7760,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/diner-menu-board/diner-menu-board.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/diner-menu-board/diner-menu-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/diner-menu-board/diner-menu-board.fbx",
+            "obj": "../retro-american-diner-pack/models/diner-menu-board/diner-menu-board.obj",
+            "mtl": "../retro-american-diner-pack/models/diner-menu-board/diner-menu-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 373480,
+            "fbx": 162636,
+            "obj": 427728,
+            "mtl": 1704
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/retro-gumball-dispenser",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "retro-gumball-dispenser",
+          "name": "铸铁复古糖果扭蛋机",
+          "nameEn": "Retro Triple Gumball Dispenser",
+          "description": "铸铁复古糖果扭蛋机（Retro Triple Gumball Dispenser）：镀铬圆盘底座与立柱托起镀铬横架，三台红/薄荷绿/樱桃红铸铁扭蛋机并排：投币板、旋钮、出糖口，透明玻璃球里各装 42 颗六色糖球，顶盖与镀铬顶钮",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 960,
+            "y": 610,
+            "z": 1448,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14266,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/retro-gumball-dispenser/retro-gumball-dispenser.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/retro-gumball-dispenser/retro-gumball-dispenser.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/retro-gumball-dispenser/retro-gumball-dispenser.fbx",
+            "obj": "../retro-american-diner-pack/models/retro-gumball-dispenser/retro-gumball-dispenser.obj",
+            "mtl": "../retro-american-diner-pack/models/retro-gumball-dispenser/retro-gumball-dispenser.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 626652,
+            "fbx": 327532,
+            "obj": 824350,
+            "mtl": 2428
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/vintage-wall-clock-lamp",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "vintage-wall-clock-lamp",
+          "name": "霓虹双环挂钟与吊灯组",
+          "nameEn": "Neon Wall Clock and Pendant Lamp",
+          "description": "霓虹双环挂钟与吊灯组（Neon Wall Clock and Pendant Lamp）：镀铬墙板上装着奶油色表盘挂钟，外圈粉色、内圈蓝色双层霓虹环，电木刻度和指针、红色秒针；顶部镀铬弯臂伸出 0.6 m，挂下薄荷绿圆碟形复古吊灯和暖光灯泡；挂墙件，底边贴齐 y=0",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 490,
+            "y": 878,
+            "z": 1170,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.fbx",
+            "obj": "../retro-american-diner-pack/models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.obj",
+            "mtl": "../retro-american-diner-pack/models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 200396,
+            "fbx": 147932,
+            "obj": 318454,
+            "mtl": 1700
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/classic-payphone-booth",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "classic-payphone-booth",
+          "name": "复古镀铬投币电话亭",
+          "nameEn": "Classic Chrome Payphone Booth",
+          "description": "复古镀铬投币电话亭（Classic Chrome Payphone Booth）：2.4 m 电话亭：镀铬角柱与横档、三面玻璃加红色下护板、半开的双折玻璃门，顶部四面发光标识带抽象听筒图标和蓝色顶灯；内部镀铬投币电话（拨号盘、投币口、退币口）、电木听筒与卷曲电话线、放电话簿的搁板",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1018,
+            "y": 1018,
+            "z": 2430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/classic-payphone-booth/classic-payphone-booth.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/classic-payphone-booth/classic-payphone-booth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/classic-payphone-booth/classic-payphone-booth.fbx",
+            "obj": "../retro-american-diner-pack/models/classic-payphone-booth/classic-payphone-booth.obj",
+            "mtl": "../retro-american-diner-pack/models/classic-payphone-booth/classic-payphone-booth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 233804,
+            "fbx": 140220,
+            "obj": 310484,
+            "mtl": 2071
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/retro-fridge-cooler",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "retro-fridge-cooler",
+          "name": "圆角薄荷绿复古大冰箱",
+          "nameEn": "Rounded Mint Retro Refrigerator",
+          "description": "圆角薄荷绿复古大冰箱（Rounded Mint Retro Refrigerator）：1.7 m 圆角薄荷绿冰箱：上冷冻、下冷藏两门，粗镀铬杠杆拉手、镀铬铭牌带红色花体线、镀铬铰链与车削镀铬脚，底部通风格栅；右侧温度表（刻度与红色区），顶上三只玻璃汽水瓶",
+          "category": "餐饮设备",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 830,
+            "y": 800,
+            "z": 1958,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4536,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/retro-fridge-cooler/retro-fridge-cooler.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/retro-fridge-cooler/retro-fridge-cooler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/retro-fridge-cooler/retro-fridge-cooler.fbx",
+            "obj": "../retro-american-diner-pack/models/retro-fridge-cooler/retro-fridge-cooler.obj",
+            "mtl": "../retro-american-diner-pack/models/retro-fridge-cooler/retro-fridge-cooler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181136,
+            "fbx": 129852,
+            "obj": 283136,
+            "mtl": 2248
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/burger-fries-tray-set",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "burger-fries-tray-set",
+          "name": "经典汉堡薯条餐盘组",
+          "nameEn": "Classic Burger and Fries Tray Set",
+          "description": "经典汉堡薯条餐盘组（Classic Burger and Fries Tray Set）：不锈钢托盘铺红白条纹垫纸：双层芝士汉堡（芝麻面包、两块肉饼、融化芝士、生菜、番茄），红白竖条纹薯条盒装满薯条，三只叠放洋葱圈，红条纹奶昔杯带奶油顶和吸管，一杯番茄酱",
+          "category": "食物",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 466,
+            "y": 346,
+            "z": 281,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6960,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/burger-fries-tray-set/burger-fries-tray-set.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/burger-fries-tray-set/burger-fries-tray-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/burger-fries-tray-set/burger-fries-tray-set.fbx",
+            "obj": "../retro-american-diner-pack/models/burger-fries-tray-set/burger-fries-tray-set.obj",
+            "mtl": "../retro-american-diner-pack/models/burger-fries-tray-set/burger-fries-tray-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 338868,
+            "fbx": 219612,
+            "obj": 489965,
+            "mtl": 2774
+          }
+        },
+        {
+          "id": "retro-american-diner-pack/drive-in-speaker-post",
+          "packId": "retro-american-diner-pack",
+          "packName": "美式复古霓虹餐厅 3D 资产包",
+          "slug": "drive-in-speaker-post",
+          "name": "汽车影院点餐音箱柱",
+          "nameEn": "Drive-in Speaker Post",
+          "description": "汽车影院点餐音箱柱（Drive-in Speaker Post）：混凝土基座与不锈钢立柱，顶部红色接线盒配不锈钢遮雨小檐，两侧挂钩各挂一只镀铬点餐扬声器（格栅、音量旋钮）并带卷曲电线；立柱正面点餐面板有红色按钮、小喇叭格栅和发光显示条",
+          "category": "街道设施",
+          "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 800,
+            "y": 440,
+            "z": 1580,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../retro-american-diner-pack/models/drive-in-speaker-post/drive-in-speaker-post.png",
+          "formats": {
+            "glb": "../retro-american-diner-pack/models/drive-in-speaker-post/drive-in-speaker-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../retro-american-diner-pack/models/drive-in-speaker-post/drive-in-speaker-post.fbx",
+            "obj": "../retro-american-diner-pack/models/drive-in-speaker-post/drive-in-speaker-post.obj",
+            "mtl": "../retro-american-diner-pack/models/drive-in-speaker-post/drive-in-speaker-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294816,
+            "fbx": 177068,
+            "obj": 394996,
+            "mtl": 1881
           }
         }
       ]

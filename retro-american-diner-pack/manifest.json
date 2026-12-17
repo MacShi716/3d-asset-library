@@ -1,0 +1,1306 @@
+{
+ "name": "retro-american-diner-pack",
+ "title_zh": "美式复古霓虹餐厅 3D 资产包",
+ "title_en": "Retro American Neon Diner 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 13:27 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为程序化生成的原创内容，未使用外部模型、贴图或字体；招牌、菜单、铭牌上的「字」均为抽象霓虹线条或色块，不含真实品牌名、文字或商标，也不使用红十字等受保护标志。",
+ "uv": "每个模型都有 UVMap（TEXCOORD_0），所有三角面 UV 面积非零",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 114844,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "chrome-diner-counter",
+   "name_zh": "镀铬美式吧台与冰柜台",
+   "name_en": "Chrome Diner Counter",
+   "category": "吧台",
+   "description": "镀铬美式吧台与冰柜台（Chrome Diner Counter）：2.4 m 跑道形吧台：湖水绿台面配不锈钢包边、黑白格瓷砖台身（两端弧面也贴格）、不锈钢踢脚与镀铬脚踏杆；台面上两只镀铬高脚蛋糕台罩着玻璃穹顶，里面是格子派皮的樱桃派和青苹果派，另有两碟派切块、糖罐和餐巾盒",
+   "appearance": "2.4 m 跑道形吧台：湖水绿台面配不锈钢包边、黑白格瓷砖台身（两端弧面也贴格）、不锈钢踢脚与镀铬脚踏杆；台面上两只镀铬高脚蛋糕台罩着玻璃穹顶，里面是格子派皮的樱桃派和青苹果派，另有两碟派切块、糖罐和餐巾盒",
+   "dimensions": {
+    "x": 2.452,
+    "y": 1.43,
+    "z": 0.822,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2452.0,
+    822.0,
+    1430.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8620,
+   "vertices": 11012,
+   "materials": 12,
+   "material_names": [
+    "formica_aqua",
+    "stainless",
+    "tile_white",
+    "chrome",
+    "tile_black",
+    "pie_crust",
+    "pie_filling",
+    "glass",
+    "lettuce",
+    "formica_white",
+    "sugar",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/chrome-diner-counter/chrome-diner-counter.glb",
+    "fbx": "models/chrome-diner-counter/chrome-diner-counter.fbx",
+    "obj": "models/chrome-diner-counter/chrome-diner-counter.obj",
+    "mtl": "models/chrome-diner-counter/chrome-diner-counter.mtl",
+    "png": "models/chrome-diner-counter/chrome-diner-counter.png"
+   },
+   "bytes": {
+    "glb": 414752,
+    "fbx": 213404,
+    "obj": 518051,
+    "mtl": 2244,
+    "png": 1128618
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 155,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "vinyl-booth-table",
+   "name_zh": "红皮卡座与镀铬餐桌",
+   "name_en": "Cherry Vinyl Booth and Table",
+   "category": "座椅",
+   "description": "红皮卡座与镀铬餐桌（Cherry Vinyl Booth and Table）：一对樱桃红竖条纹卡座沙发（六道坐垫与靠背条、深红底座、不锈钢踢脚、镀铬压条），中间是白色圆角台面镀铬包边的独脚餐桌；桌上番茄酱瓶、芥末瓶、餐巾盒、糖罐、盐和胡椒瓶与两只白瓷餐盘",
+   "appearance": "一对樱桃红竖条纹卡座沙发（六道坐垫与靠背条、深红底座、不锈钢踢脚、镀铬压条），中间是白色圆角台面镀铬包边的独脚餐桌；桌上番茄酱瓶、芥末瓶、餐巾盒、糖罐、盐和胡椒瓶与两只白瓷餐盘",
+   "dimensions": {
+    "x": 1.37,
+    "y": 1.1245,
+    "z": 2.144,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1370.0,
+    2144.0,
+    1124.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8460,
+   "vertices": 8044,
+   "materials": 12,
+   "material_names": [
+    "formica_white",
+    "chrome",
+    "formica_aqua",
+    "cherry_dark",
+    "stainless",
+    "cherry_vinyl",
+    "ketchup",
+    "mustard",
+    "paper_white",
+    "glass",
+    "sugar",
+    "patty"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/vinyl-booth-table/vinyl-booth-table.glb",
+    "fbx": "models/vinyl-booth-table/vinyl-booth-table.fbx",
+    "obj": "models/vinyl-booth-table/vinyl-booth-table.obj",
+    "mtl": "models/vinyl-booth-table/vinyl-booth-table.mtl",
+    "png": "models/vinyl-booth-table/vinyl-booth-table.png"
+   },
+   "bytes": {
+    "glb": 318604,
+    "fbx": 198348,
+    "obj": 472303,
+    "mtl": 2239,
+    "png": 1076766
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 74,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 127.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "classic-jukebox",
+   "name_zh": "50 年代拱顶复古点唱机",
+   "name_en": "1950s Arched Jukebox",
+   "category": "娱乐设备",
+   "description": "50 年代拱顶复古点唱机（1950s Arched Jukebox）：1.6 m 木壳拱顶点唱机：镀铬拱边内嵌粉色霓虹灯管，拱形玻璃窗里是黑胶唱片、唱臂和唱片架；镀铬按钮台两排 20 个彩光按钮，下部镀铬框扬声器格栅带黄色霓虹环，两侧黄色霓虹立管与镀铬底座",
+   "appearance": "1.6 m 木壳拱顶点唱机：镀铬拱边内嵌粉色霓虹灯管，拱形玻璃窗里是黑胶唱片、唱臂和唱片架；镀铬按钮台两排 20 个彩光按钮，下部镀铬框扬声器格栅带黄色霓虹环，两侧黄色霓虹立管与镀铬底座",
+   "dimensions": {
+    "x": 0.86,
+    "y": 1.6,
+    "z": 0.642,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    860.0,
+    642.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7144,
+   "vertices": 8326,
+   "materials": 12,
+   "material_names": [
+    "chrome",
+    "wood_mid",
+    "wood_dark",
+    "neon_pink",
+    "grille_dark",
+    "glass",
+    "bakelite",
+    "enamel_red",
+    "neon_red",
+    "neon_yellow",
+    "neon_green",
+    "neon_blue"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/classic-jukebox/classic-jukebox.glb",
+    "fbx": "models/classic-jukebox/classic-jukebox.fbx",
+    "obj": "models/classic-jukebox/classic-jukebox.obj",
+    "mtl": "models/classic-jukebox/classic-jukebox.mtl",
+    "png": "models/classic-jukebox/classic-jukebox.png"
+   },
+   "bytes": {
+    "glb": 319088,
+    "fbx": 179772,
+    "obj": 396956,
+    "mtl": 2242,
+    "png": 1143890
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 74,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 136.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "chrome-bar-stool-pair",
+   "name_zh": "旋转镀铬高脚吧凳组",
+   "name_en": "Chrome Swivel Bar Stool Pair",
+   "category": "座椅",
+   "description": "旋转镀铬高脚吧凳组（Chrome Swivel Bar Stool Pair）：两只高低不同、转角错开 25° 的镀铬吧凳：圆盘底座带橡胶圈、车削立柱、三辐脚踏环、旋转托盘，樱桃红圆皮垫配镀铬包边、中心扣和八道缝线",
+   "appearance": "两只高低不同、转角错开 25° 的镀铬吧凳：圆盘底座带橡胶圈、车削立柱、三辐脚踏环、旋转托盘，樱桃红圆皮垫配镀铬包边、中心扣和八道缝线",
+   "dimensions": {
+    "x": 1.0659,
+    "y": 0.902,
+    "z": 0.446,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1065.9,
+    446.0,
+    902.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5800,
+   "vertices": 6016,
+   "materials": 4,
+   "material_names": [
+    "chrome",
+    "rubber_black",
+    "cherry_vinyl",
+    "cherry_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/chrome-bar-stool-pair/chrome-bar-stool-pair.glb",
+    "fbx": "models/chrome-bar-stool-pair/chrome-bar-stool-pair.fbx",
+    "obj": "models/chrome-bar-stool-pair/chrome-bar-stool-pair.obj",
+    "mtl": "models/chrome-bar-stool-pair/chrome-bar-stool-pair.mtl",
+    "png": "models/chrome-bar-stool-pair/chrome-bar-stool-pair.png"
+   },
+   "bytes": {
+    "glb": 231400,
+    "fbx": 161372,
+    "obj": 375900,
+    "mtl": 787,
+    "png": 1083984
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 38,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 137.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "neon-diner-rooftop-sign",
+   "name_zh": "复古霓虹餐厅大招牌",
+   "name_en": "Retro Neon Diner Rooftop Sign",
+   "category": "招牌",
+   "description": "复古霓虹餐厅大招牌（Retro Neon Diner Rooftop Sign）：4.6 m 屋顶招牌：混凝土基座上两根工字钢立柱加交叉斜撑，深蓝圆角招牌板配镀铬外框、粉色霓虹边框、6 组抽象蓝色霓虹「字」和黄色下划线，上下两排暖光灯泡；顶部红色流线箭头带黄色霓虹描边与灯泡，左侧黄色五角星（不含真实品牌名）",
+   "appearance": "4.6 m 屋顶招牌：混凝土基座上两根工字钢立柱加交叉斜撑，深蓝圆角招牌板配镀铬外框、粉色霓虹边框、6 组抽象蓝色霓虹「字」和黄色下划线，上下两排暖光灯泡；顶部红色流线箭头带黄色霓虹描边与灯泡，左侧黄色五角星（不含真实品牌名）",
+   "dimensions": {
+    "x": 3.6002,
+    "y": 4.5804,
+    "z": 0.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3600.2,
+    500.0,
+    4580.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8260,
+   "vertices": 8549,
+   "materials": 11,
+   "material_names": [
+    "concrete",
+    "gunmetal",
+    "iron_black",
+    "enamel_navy",
+    "chrome",
+    "neon_pink",
+    "neon_blue",
+    "neon_yellow",
+    "bulb_warm",
+    "enamel_red",
+    "enamel_yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.glb",
+    "fbx": "models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.fbx",
+    "obj": "models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.obj",
+    "mtl": "models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.mtl",
+    "png": "models/neon-diner-rooftop-sign/neon-diner-rooftop-sign.png"
+   },
+   "bytes": {
+    "glb": 334188,
+    "fbx": 208812,
+    "obj": 503062,
+    "mtl": 2068,
+    "png": 1140854
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 84,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 133.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "milkshake-mixer-station",
+   "name_zh": "不锈钢奶昔搅拌机台",
+   "name_en": "Stainless Milkshake Mixer Station",
+   "category": "餐饮设备",
+   "description": "不锈钢奶昔搅拌机台（Stainless Milkshake Mixer Station）：不锈钢操作柜（薄荷绿柜门、镀铬拉手），台上薄荷绿三头复古奶昔机：三只电机罩、三根搅拌轴、两只不锈钢搅拌杯，旁边备用杯；两杯樱桃奶昔（草莓/巧克力），奶油花、樱桃和红白条纹吸管，另有长勺和一叠杯垫",
+   "appearance": "不锈钢操作柜（薄荷绿柜门、镀铬拉手），台上薄荷绿三头复古奶昔机：三只电机罩、三根搅拌轴、两只不锈钢搅拌杯，旁边备用杯；两杯樱桃奶昔（草莓/巧克力），奶油花、樱桃和红白条纹吸管，另有长勺和一叠杯垫",
+   "dimensions": {
+    "x": 1.04,
+    "y": 1.6025,
+    "z": 0.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1040.0,
+    600.0,
+    1602.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7828,
+   "vertices": 8741,
+   "materials": 14,
+   "material_names": [
+    "stainless",
+    "rubber_black",
+    "grille_dark",
+    "mint_paint",
+    "chrome",
+    "glass",
+    "milkshake_pink",
+    "whipped_cream",
+    "cherry_fruit",
+    "herb_green",
+    "formica_white",
+    "enamel_red",
+    "milkshake_choc",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/milkshake-mixer-station/milkshake-mixer-station.glb",
+    "fbx": "models/milkshake-mixer-station/milkshake-mixer-station.fbx",
+    "obj": "models/milkshake-mixer-station/milkshake-mixer-station.obj",
+    "mtl": "models/milkshake-mixer-station/milkshake-mixer-station.mtl",
+    "png": "models/milkshake-mixer-station/milkshake-mixer-station.png"
+   },
+   "bytes": {
+    "glb": 338524,
+    "fbx": 222572,
+    "obj": 456556,
+    "mtl": 2634,
+    "png": 1052454
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 76,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 148.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "retro-soda-fountain",
+   "name_zh": "复古苏打水龙头机",
+   "name_en": "Retro Soda Fountain",
+   "category": "餐饮设备",
+   "description": "复古苏打水龙头机（Retro Soda Fountain）：镀铬弧形机身配樱桃红侧板与镀铬横饰条，正面深蓝铭牌上红色霓虹线；三只镀铬出液龙头配黑色电木长压杆和红球头，下方不锈钢滴水格栅；两只装可乐的高脚玻璃杯带条纹吸管，另有餐巾盒",
+   "appearance": "镀铬弧形机身配樱桃红侧板与镀铬横饰条，正面深蓝铭牌上红色霓虹线；三只镀铬出液龙头配黑色电木长压杆和红球头，下方不锈钢滴水格栅；两只装可乐的高脚玻璃杯带条纹吸管，另有餐巾盒",
+   "dimensions": {
+    "x": 0.8,
+    "y": 0.65,
+    "z": 0.46,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    800.0,
+    460.0,
+    650.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3640,
+   "vertices": 4326,
+   "materials": 11,
+   "material_names": [
+    "stainless",
+    "chrome",
+    "cherry_vinyl",
+    "enamel_navy",
+    "neon_red",
+    "bakelite",
+    "enamel_red",
+    "glass",
+    "coffee",
+    "formica_white",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/retro-soda-fountain/retro-soda-fountain.glb",
+    "fbx": "models/retro-soda-fountain/retro-soda-fountain.fbx",
+    "obj": "models/retro-soda-fountain/retro-soda-fountain.obj",
+    "mtl": "models/retro-soda-fountain/retro-soda-fountain.mtl",
+    "png": "models/retro-soda-fountain/retro-soda-fountain.png"
+   },
+   "bytes": {
+    "glb": 171100,
+    "fbx": 107084,
+    "obj": 221195,
+    "mtl": 2063,
+    "png": 1118000
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 66,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 136.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "vintage-cash-register",
+   "name_zh": "50 年代机械收银机",
+   "name_en": "1950s Mechanical Cash Register",
+   "category": "餐饮设备",
+   "description": "50 年代机械收银机（1950s Mechanical Cash Register）：镀铬钱箱底座带电木拉手，薄荷绿斜面机身两侧镀铬包边；斜面上 4×8 只圆形按键（白、红、黑键帽镀铬圈），顶部金额显示窗有 5 个发光数字牌，镀铬顶饰、侧面摇柄和背后小票",
+   "appearance": "镀铬钱箱底座带电木拉手，薄荷绿斜面机身两侧镀铬包边；斜面上 4×8 只圆形按键（白、红、黑键帽镀铬圈），顶部金额显示窗有 5 个发光数字牌，镀铬顶饰、侧面摇柄和背后小票",
+   "dimensions": {
+    "x": 0.6025,
+    "y": 0.635,
+    "z": 0.4617,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    602.5,
+    461.7,
+    635.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8446,
+   "vertices": 11168,
+   "materials": 11,
+   "material_names": [
+    "chrome",
+    "stainless",
+    "bakelite",
+    "mint_paint",
+    "formica_white",
+    "ink_black",
+    "enamel_red",
+    "glass",
+    "grille_dark",
+    "display_glow",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/vintage-cash-register/vintage-cash-register.glb",
+    "fbx": "models/vintage-cash-register/vintage-cash-register.fbx",
+    "obj": "models/vintage-cash-register/vintage-cash-register.obj",
+    "mtl": "models/vintage-cash-register/vintage-cash-register.mtl",
+    "png": "models/vintage-cash-register/vintage-cash-register.png"
+   },
+   "bytes": {
+    "glb": 418348,
+    "fbx": 207516,
+    "obj": 533451,
+    "mtl": 2067,
+    "png": 1112795
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 155,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 148.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "chrome-coffee-urn",
+   "name_zh": "美式玻璃咖啡壶保温炉",
+   "name_en": "Chrome Coffee Warmer with Glass Carafes",
+   "category": "餐饮设备",
+   "description": "美式玻璃咖啡壶保温炉（Chrome Coffee Warmer with Glass Carafes）：不锈钢双头咖啡机：两块保温盘带发光加热圈，上方电木滤杯，背板指示灯与开关；两只玻璃滴滤咖啡壶（黑盖与橙盖）装着咖啡，侧面一叠四只倒扣的白瓷马克杯、一杯咖啡和糖包盒",
+   "appearance": "不锈钢双头咖啡机：两块保温盘带发光加热圈，上方电木滤杯，背板指示灯与开关；两只玻璃滴滤咖啡壶（黑盖与橙盖）装着咖啡，侧面一叠四只倒扣的白瓷马克杯、一杯咖啡和糖包盒",
+   "dimensions": {
+    "x": 1.0905,
+    "y": 0.67,
+    "z": 0.41,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1090.5,
+    410.0,
+    670.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6508,
+   "vertices": 6802,
+   "materials": 11,
+   "material_names": [
+    "stainless",
+    "cherry_vinyl",
+    "bakelite",
+    "heater_glow",
+    "glass",
+    "coffee",
+    "neon_green",
+    "gum_orange",
+    "neon_red",
+    "ceramic_white",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/chrome-coffee-urn/chrome-coffee-urn.glb",
+    "fbx": "models/chrome-coffee-urn/chrome-coffee-urn.fbx",
+    "obj": "models/chrome-coffee-urn/chrome-coffee-urn.obj",
+    "mtl": "models/chrome-coffee-urn/chrome-coffee-urn.mtl",
+    "png": "models/chrome-coffee-urn/chrome-coffee-urn.png"
+   },
+   "bytes": {
+    "glb": 267372,
+    "fbx": 179868,
+    "obj": 393214,
+    "mtl": 2067,
+    "png": 1126301
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 42,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 139.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "diner-menu-board",
+   "name_zh": "墙挂复古价格菜单灯箱",
+   "name_en": "Retro Diner Menu Lightbox",
+   "category": "招牌",
+   "description": "墙挂复古价格菜单灯箱（Retro Diner Menu Lightbox）：1.6 m 镀铬圆角灯箱，黑底横槽菜单 7 行：粉色霓虹标题块、白色抽象菜名块、虚线引导点和黄色价格块（不含真实文字）；四周一圈暖光灯泡，顶部粉蓝两道霓虹灯管配镀铬支架；挂墙件，底边贴齐 y=0",
+   "appearance": "1.6 m 镀铬圆角灯箱，黑底横槽菜单 7 行：粉色霓虹标题块、白色抽象菜名块、虚线引导点和黄色价格块（不含真实文字）；四周一圈暖光灯泡，顶部粉蓝两道霓虹灯管配镀铬支架；挂墙件，底边贴齐 y=0",
+   "dimensions": {
+    "x": 1.6104,
+    "y": 1.168,
+    "z": 0.134,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1610.4,
+    134.0,
+    1168.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7760,
+   "vertices": 9932,
+   "materials": 9,
+   "material_names": [
+    "chrome",
+    "bakelite",
+    "grille_dark",
+    "neon_pink",
+    "formica_white",
+    "enamel_yellow",
+    "bulb_warm",
+    "stainless",
+    "neon_blue"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/diner-menu-board/diner-menu-board.glb",
+    "fbx": "models/diner-menu-board/diner-menu-board.fbx",
+    "obj": "models/diner-menu-board/diner-menu-board.obj",
+    "mtl": "models/diner-menu-board/diner-menu-board.mtl",
+    "png": "models/diner-menu-board/diner-menu-board.png"
+   },
+   "bytes": {
+    "glb": 373480,
+    "fbx": 162636,
+    "obj": 427728,
+    "mtl": 1704,
+    "png": 1099982
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 240,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 110.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "retro-gumball-dispenser",
+   "name_zh": "铸铁复古糖果扭蛋机",
+   "name_en": "Retro Triple Gumball Dispenser",
+   "category": "餐饮设备",
+   "description": "铸铁复古糖果扭蛋机（Retro Triple Gumball Dispenser）：镀铬圆盘底座与立柱托起镀铬横架，三台红/薄荷绿/樱桃红铸铁扭蛋机并排：投币板、旋钮、出糖口，透明玻璃球里各装 42 颗六色糖球，顶盖与镀铬顶钮",
+   "appearance": "镀铬圆盘底座与立柱托起镀铬横架，三台红/薄荷绿/樱桃红铸铁扭蛋机并排：投币板、旋钮、出糖口，透明玻璃球里各装 42 颗六色糖球，顶盖与镀铬顶钮",
+   "dimensions": {
+    "x": 0.96,
+    "y": 1.448,
+    "z": 0.61,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    960.0,
+    610.0,
+    1448.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 14266,
+   "vertices": 17439,
+   "materials": 13,
+   "material_names": [
+    "chrome",
+    "rubber_black",
+    "enamel_red",
+    "bakelite",
+    "glass",
+    "gum_red",
+    "gum_yellow",
+    "gum_blue",
+    "gum_green",
+    "gum_white",
+    "gum_orange",
+    "mint_paint",
+    "cherry_vinyl"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/retro-gumball-dispenser/retro-gumball-dispenser.glb",
+    "fbx": "models/retro-gumball-dispenser/retro-gumball-dispenser.fbx",
+    "obj": "models/retro-gumball-dispenser/retro-gumball-dispenser.obj",
+    "mtl": "models/retro-gumball-dispenser/retro-gumball-dispenser.mtl",
+    "png": "models/retro-gumball-dispenser/retro-gumball-dispenser.png"
+   },
+   "bytes": {
+    "glb": 626652,
+    "fbx": 327532,
+    "obj": 824350,
+    "mtl": 2428,
+    "png": 1117759
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 131,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 141.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "vintage-wall-clock-lamp",
+   "name_zh": "霓虹双环挂钟与吊灯组",
+   "name_en": "Neon Wall Clock and Pendant Lamp",
+   "category": "灯具",
+   "description": "霓虹双环挂钟与吊灯组（Neon Wall Clock and Pendant Lamp）：镀铬墙板上装着奶油色表盘挂钟，外圈粉色、内圈蓝色双层霓虹环，电木刻度和指针、红色秒针；顶部镀铬弯臂伸出 0.6 m，挂下薄荷绿圆碟形复古吊灯和暖光灯泡；挂墙件，底边贴齐 y=0",
+   "appearance": "镀铬墙板上装着奶油色表盘挂钟，外圈粉色、内圈蓝色双层霓虹环，电木刻度和指针、红色秒针；顶部镀铬弯臂伸出 0.6 m，挂下薄荷绿圆碟形复古吊灯和暖光灯泡；挂墙件，底边贴齐 y=0",
+   "dimensions": {
+    "x": 0.49,
+    "y": 1.17,
+    "z": 0.878,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    490.0,
+    878.0,
+    1170.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5152,
+   "vertices": 5206,
+   "materials": 9,
+   "material_names": [
+    "chrome",
+    "cream_paint",
+    "neon_pink",
+    "neon_blue",
+    "bakelite",
+    "enamel_red",
+    "rubber_black",
+    "mint_paint",
+    "bulb_warm"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.glb",
+    "fbx": "models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.fbx",
+    "obj": "models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.obj",
+    "mtl": "models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.mtl",
+    "png": "models/vintage-wall-clock-lamp/vintage-wall-clock-lamp.png"
+   },
+   "bytes": {
+    "glb": 200396,
+    "fbx": 147932,
+    "obj": 318454,
+    "mtl": 1700,
+    "png": 1035528
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 31,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 140.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "classic-payphone-booth",
+   "name_zh": "复古镀铬投币电话亭",
+   "name_en": "Classic Chrome Payphone Booth",
+   "category": "建筑模块",
+   "description": "复古镀铬投币电话亭（Classic Chrome Payphone Booth）：2.4 m 电话亭：镀铬角柱与横档、三面玻璃加红色下护板、半开的双折玻璃门，顶部四面发光标识带抽象听筒图标和蓝色顶灯；内部镀铬投币电话（拨号盘、投币口、退币口）、电木听筒与卷曲电话线、放电话簿的搁板",
+   "appearance": "2.4 m 电话亭：镀铬角柱与横档、三面玻璃加红色下护板、半开的双折玻璃门，顶部四面发光标识带抽象听筒图标和蓝色顶灯；内部镀铬投币电话（拨号盘、投币口、退币口）、电木听筒与卷曲电话线、放电话簿的搁板",
+   "dimensions": {
+    "x": 1.018,
+    "y": 2.43,
+    "z": 1.018,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1018.0,
+    1018.0,
+    2430.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5196,
+   "vertices": 5998,
+   "materials": 11,
+   "material_names": [
+    "stainless",
+    "chrome",
+    "rubber_black",
+    "enamel_red",
+    "neon_blue",
+    "display_glow",
+    "bakelite",
+    "glass",
+    "formica_white",
+    "enamel_yellow",
+    "paper_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/classic-payphone-booth/classic-payphone-booth.glb",
+    "fbx": "models/classic-payphone-booth/classic-payphone-booth.fbx",
+    "obj": "models/classic-payphone-booth/classic-payphone-booth.obj",
+    "mtl": "models/classic-payphone-booth/classic-payphone-booth.mtl",
+    "png": "models/classic-payphone-booth/classic-payphone-booth.png"
+   },
+   "bytes": {
+    "glb": 233804,
+    "fbx": 140220,
+    "obj": 310484,
+    "mtl": 2071,
+    "png": 1111200
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 99,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 141.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "retro-fridge-cooler",
+   "name_zh": "圆角薄荷绿复古大冰箱",
+   "name_en": "Rounded Mint Retro Refrigerator",
+   "category": "餐饮设备",
+   "description": "圆角薄荷绿复古大冰箱（Rounded Mint Retro Refrigerator）：1.7 m 圆角薄荷绿冰箱：上冷冻、下冷藏两门，粗镀铬杠杆拉手、镀铬铭牌带红色花体线、镀铬铰链与车削镀铬脚，底部通风格栅；右侧温度表（刻度与红色区），顶上三只玻璃汽水瓶",
+   "appearance": "1.7 m 圆角薄荷绿冰箱：上冷冻、下冷藏两门，粗镀铬杠杆拉手、镀铬铭牌带红色花体线、镀铬铰链与车削镀铬脚，底部通风格栅；右侧温度表（刻度与红色区），顶上三只玻璃汽水瓶",
+   "dimensions": {
+    "x": 0.83,
+    "y": 1.958,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    830.0,
+    800.0,
+    1958.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4536,
+   "vertices": 4467,
+   "materials": 12,
+   "material_names": [
+    "chrome",
+    "mint_paint",
+    "grille_dark",
+    "cherry_vinyl",
+    "gauge_face",
+    "ink_black",
+    "enamel_red",
+    "glass",
+    "gum_green",
+    "formica_white",
+    "ketchup",
+    "gum_blue"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/retro-fridge-cooler/retro-fridge-cooler.glb",
+    "fbx": "models/retro-fridge-cooler/retro-fridge-cooler.fbx",
+    "obj": "models/retro-fridge-cooler/retro-fridge-cooler.obj",
+    "mtl": "models/retro-fridge-cooler/retro-fridge-cooler.mtl",
+    "png": "models/retro-fridge-cooler/retro-fridge-cooler.png"
+   },
+   "bytes": {
+    "glb": 181136,
+    "fbx": 129852,
+    "obj": 283136,
+    "mtl": 2248,
+    "png": 1050702
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 54,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "burger-fries-tray-set",
+   "name_zh": "经典汉堡薯条餐盘组",
+   "name_en": "Classic Burger and Fries Tray Set",
+   "category": "食物",
+   "description": "经典汉堡薯条餐盘组（Classic Burger and Fries Tray Set）：不锈钢托盘铺红白条纹垫纸：双层芝士汉堡（芝麻面包、两块肉饼、融化芝士、生菜、番茄），红白竖条纹薯条盒装满薯条，三只叠放洋葱圈，红条纹奶昔杯带奶油顶和吸管，一杯番茄酱",
+   "appearance": "不锈钢托盘铺红白条纹垫纸：双层芝士汉堡（芝麻面包、两块肉饼、融化芝士、生菜、番茄），红白竖条纹薯条盒装满薯条，三只叠放洋葱圈，红条纹奶昔杯带奶油顶和吸管，一杯番茄酱",
+   "dimensions": {
+    "x": 0.466,
+    "y": 0.281,
+    "z": 0.346,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    466.0,
+    346.0,
+    281.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6960,
+   "vertices": 8832,
+   "materials": 15,
+   "material_names": [
+    "stainless",
+    "paper_white",
+    "enamel_red",
+    "bun",
+    "patty",
+    "cheese",
+    "lettuce",
+    "tomato",
+    "sesame",
+    "formica_white",
+    "fries",
+    "onion_ring",
+    "glass",
+    "whipped_cream",
+    "ketchup"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/burger-fries-tray-set/burger-fries-tray-set.glb",
+    "fbx": "models/burger-fries-tray-set/burger-fries-tray-set.fbx",
+    "obj": "models/burger-fries-tray-set/burger-fries-tray-set.obj",
+    "mtl": "models/burger-fries-tray-set/burger-fries-tray-set.mtl",
+    "png": "models/burger-fries-tray-set/burger-fries-tray-set.png"
+   },
+   "bytes": {
+    "glb": 338868,
+    "fbx": 219612,
+    "obj": 489965,
+    "mtl": 2774,
+    "png": 1118413
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 111,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 152.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "drive-in-speaker-post",
+   "name_zh": "汽车影院点餐音箱柱",
+   "name_en": "Drive-in Speaker Post",
+   "category": "街道设施",
+   "description": "汽车影院点餐音箱柱（Drive-in Speaker Post）：混凝土基座与不锈钢立柱，顶部红色接线盒配不锈钢遮雨小檐，两侧挂钩各挂一只镀铬点餐扬声器（格栅、音量旋钮）并带卷曲电线；立柱正面点餐面板有红色按钮、小喇叭格栅和发光显示条",
+   "appearance": "混凝土基座与不锈钢立柱，顶部红色接线盒配不锈钢遮雨小檐，两侧挂钩各挂一只镀铬点餐扬声器（格栅、音量旋钮）并带卷曲电线；立柱正面点餐面板有红色按钮、小喇叭格栅和发光显示条",
+   "dimensions": {
+    "x": 0.8,
+    "y": 1.58,
+    "z": 0.44,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    800.0,
+    440.0,
+    1580.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6268,
+   "vertices": 7724,
+   "materials": 10,
+   "material_names": [
+    "concrete",
+    "gunmetal",
+    "chrome",
+    "stainless",
+    "neon_red",
+    "enamel_red",
+    "grille_dark",
+    "display_glow",
+    "bakelite",
+    "rubber_black"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：镀铬/不锈钢/枪灰金属为金属度 0.7–1，樱桃红皮革、薄荷绿与奶油色烤漆、黑白格瓷砖、电木、美式食物为非金属；玻璃罩、杯壶、扭蛋球为 alpha 混合；霓虹灯管、灯泡、显示窗、加热圈带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/drive-in-speaker-post/drive-in-speaker-post.glb",
+    "fbx": "models/drive-in-speaker-post/drive-in-speaker-post.fbx",
+    "obj": "models/drive-in-speaker-post/drive-in-speaker-post.obj",
+    "mtl": "models/drive-in-speaker-post/drive-in-speaker-post.mtl",
+    "png": "models/drive-in-speaker-post/drive-in-speaker-post.png"
+   },
+   "bytes": {
+    "glb": 294816,
+    "fbx": 177068,
+    "obj": 394996,
+    "mtl": 1881,
+    "png": 1071742
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 76,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 141.8
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}
