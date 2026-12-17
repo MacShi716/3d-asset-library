@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>割绳子喂糖 · 划一划，把糖送进团团嘴里</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <header id="topbar">
+    <button id="btnMenu" class="iconbtn" type="button" aria-label="选关">☰</button>
+    <div class="chip title" id="lvlChip">第 1 关</div>
+    <div class="chip stars" id="starChip">⭐ 0/3</div>
+    <button id="btnMute" class="iconbtn" type="button" aria-label="静音开关" aria-pressed="false">🔊</button>
+    <button id="btnRestart" class="iconbtn" type="button" aria-label="重来">🔄</button>
+  </header>
+  <div id="toast" class="toast"></div>
+  <div id="keysHint" class="keys">键盘：1/2/3 割绳　B 戳泡泡　Z/X 吹气　R 重来</div>
+
+  <div id="menu" class="overlay">
+    <div class="panel dialog">
+      <h1 class="gameTitle">🍬 割绳子喂糖</h1>
+      <p class="lead">用手指划过绳子把它割断，让糖掉进团团的嘴里。路上的星星能吃就吃，最多 3 颗！</p>
+      <div id="grid" class="grid"></div>
+      <p class="sum" id="sum">已拿到 0 / 75 颗星</p>
+    </div>
+  </div>
+
+  <div id="result" class="overlay hidden">
+    <div class="panel dialog">
+      <h2 id="resTitle">🎉 吃到啦！</h2>
+      <div id="resStars" class="starsBig">★★★</div>
+      <p id="resText" class="lead"></p>
+      <div class="ovBtns">
+        <button id="btnNext" class="primary" type="button">下一关 ▶</button>
+        <button id="btnAgain" type="button">🔄 再玩一次</button>
+        <button id="btnList" type="button">选关</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
