@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T05:53:35.000Z",
+  "generatedAt": "2026-12-17T06:04:50.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 115,
-  "modelCount": 1612,
+  "packCount": 116,
+  "modelCount": 1628,
   "formatTotals": {
-    "glb": 1612,
+    "glb": 1628,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1330,
-    "obj": 1330
+    "fbx": 1346,
+    "obj": 1346
   },
   "packs": [
     {
@@ -62835,6 +62835,633 @@
             "fbx": 103804,
             "obj": 227180,
             "mtl": 2401
+          }
+        }
+      ]
+    },
+    {
+      "id": "arctic-polar-expedition-pack",
+      "name": "极地冰原科考营地 3D 资产包",
+      "nameEn": "Arctic Polar Expedition Camp 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:04 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 88846,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "arctic-polar-expedition-pack/geodesic-arctic-dome",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "geodesic-arctic-dome",
+          "name": "极地抗风测地线穹顶科考帐篷",
+          "nameEn": "Geodesic Arctic Research Dome",
+          "description": "极地抗风测地线穹顶科考帐篷（Geodesic Arctic Research Dome）：直径 4.8 m 测地线穹顶帐篷：铝管三角网架与镀锌节点球，橙白两色防风篷布面板，前方椭圆拱门斗带拉链门，两侧圆形透明观察窗，侧面炉烟囱与防雨帽，顶部通风口，四周积雪裙边和黄色防风拉绳地锚",
+          "category": "营地建筑",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 7419.1,
+            "y": 7019.7,
+            "z": 2741.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/geodesic-arctic-dome/geodesic-arctic-dome.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/geodesic-arctic-dome/geodesic-arctic-dome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/geodesic-arctic-dome/geodesic-arctic-dome.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/geodesic-arctic-dome/geodesic-arctic-dome.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/geodesic-arctic-dome/geodesic-arctic-dome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 593076,
+            "fbx": 295756,
+            "obj": 736655,
+            "mtl": 2052
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/tracked-snowcat-vehicle",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "tracked-snowcat-vehicle",
+          "name": "履带式极地雪地科考车",
+          "nameEn": "Tracked Polar Snowcat",
+          "description": "履带式极地雪地科考车（Tracked Polar Snowcat）：4.8 m 双履带雪地车：橡胶履带带金属防滑齿、四对负重轮、驱动齿轮与诱导轮，红色车身与白顶驾驶室，前风挡与侧窗、后视镜、车顶行李架、六灯灯排和琥珀色警示灯，竖排气管，前置黄色推雪铲，后货台载两只科研仪器箱",
+          "category": "车辆",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2950,
+            "y": 4915,
+            "z": 3320,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/tracked-snowcat-vehicle/tracked-snowcat-vehicle.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/tracked-snowcat-vehicle/tracked-snowcat-vehicle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/tracked-snowcat-vehicle/tracked-snowcat-vehicle.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/tracked-snowcat-vehicle/tracked-snowcat-vehicle.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/tracked-snowcat-vehicle/tracked-snowcat-vehicle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 571556,
+            "fbx": 196204,
+            "obj": 531461,
+            "mtl": 2987
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/expedition-cargo-sled",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "expedition-cargo-sled",
+          "name": "极地重型物资雪橇",
+          "nameEn": "Expedition Heavy Cargo Sled",
+          "description": "极地重型物资雪橇（Expedition Heavy Cargo Sled）：南森式重型雪橇：上翘黑色滑板、铝合金立柱与扶栏、胶合板货台和牵引杆拉环；载橙色与白色防寒仪器箱、两只蓝色油桶，黄色棘轮绑带横跨箱子并环绕油桶，侧挂一把铝铲",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 990,
+            "y": 3712.1,
+            "z": 960,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5412,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/expedition-cargo-sled/expedition-cargo-sled.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/expedition-cargo-sled/expedition-cargo-sled.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/expedition-cargo-sled/expedition-cargo-sled.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/expedition-cargo-sled/expedition-cargo-sled.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/expedition-cargo-sled/expedition-cargo-sled.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 304332,
+            "fbx": 130156,
+            "obj": 298156,
+            "mtl": 2243
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/polar-weather-tower",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "polar-weather-tower",
+          "name": "极地自动气象观测塔",
+          "nameEn": "Polar Automatic Weather Station",
+          "description": "极地自动气象观测塔（Polar Automatic Weather Station）：4.6 m 三角桁架镀锌塔：混凝土基座、顶部横臂上的风杯风速仪和风向标、避雷针，倾斜太阳能板，百叶辐射罩里的温湿度传感器，白色数据采集箱带指示灯和天线，三根拉线地锚",
+          "category": "观测设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3584.1,
+            "y": 3120,
+            "z": 5975,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3984,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/polar-weather-tower/polar-weather-tower.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/polar-weather-tower/polar-weather-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/polar-weather-tower/polar-weather-tower.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/polar-weather-tower/polar-weather-tower.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/polar-weather-tower/polar-weather-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225020,
+            "fbx": 104332,
+            "obj": 232935,
+            "mtl": 2606
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/ice-core-drilling-rig",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "ice-core-drilling-rig",
+          "name": "冰芯钻探采样三脚架与钻机",
+          "nameEn": "Ice Core Drilling Tripod Rig",
+          "description": "冰芯钻探采样三脚架与钻机（Ice Core Drilling Tripod Rig）：胶合板作业平台中央钻孔套管，3.4 m 铝合金三脚架顶部滑轮，橙色绞车与钢缆卷筒、电机箱，悬吊冰芯钻具（橙色电机段、抗扭刀片、钻筒与切削头），黄色控制箱与电缆，两条白色样品槽里放着半透明冰芯",
+          "category": "科研设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2585,
+            "y": 2500,
+            "z": 3465,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6788,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/ice-core-drilling-rig/ice-core-drilling-rig.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/ice-core-drilling-rig/ice-core-drilling-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/ice-core-drilling-rig/ice-core-drilling-rig.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/ice-core-drilling-rig/ice-core-drilling-rig.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/ice-core-drilling-rig/ice-core-drilling-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308960,
+            "fbx": 165484,
+            "obj": 345709,
+            "mtl": 2972
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/insulated-fuel-drum-rack",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "insulated-fuel-drum-rack",
+          "name": "防寒燃油桶组与手摇加油泵架",
+          "nameEn": "Insulated Fuel Drum Rack with Hand Pump",
+          "description": "防寒燃油桶组与手摇加油泵架（Insulated Fuel Drum Rack with Hand Pump）：镀锌钢架上横卧三只带银色保温带的 200 L 燃油桶，橡胶垫托座，黄色防泄漏托盘与格栅；中间桶前端装橙色手摇泵、摇柄、出油软管与挂在架上的油枪，侧面防泄漏工具箱和抽象危险告示牌",
+          "category": "能源设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2643,
+            "y": 1345,
+            "z": 1152,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6172,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/insulated-fuel-drum-rack/insulated-fuel-drum-rack.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/insulated-fuel-drum-rack/insulated-fuel-drum-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/insulated-fuel-drum-rack/insulated-fuel-drum-rack.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/insulated-fuel-drum-rack/insulated-fuel-drum-rack.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/insulated-fuel-drum-rack/insulated-fuel-drum-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301476,
+            "fbx": 156412,
+            "obj": 352089,
+            "mtl": 2436
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/arctic-radio-comm-dish",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "arctic-radio-comm-dish",
+          "name": "极地卫星通信抛物面天线台",
+          "nameEn": "Arctic Satellite Communication Dish",
+          "description": "极地卫星通信抛物面天线台（Arctic Satellite Communication Dish）：钢制橇座加四块混凝土配重，白色基座与俯仰叉臂，1.8 m 抛物面天线（背部环形桁架与辐条、三根馈源撑杆、馈源喇叭与高频头），俯仰推杆，白色设备柜带百叶、指示灯与线缆",
+          "category": "通信设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2400,
+            "y": 1722.9,
+            "z": 2750.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5644,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/arctic-radio-comm-dish/arctic-radio-comm-dish.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/arctic-radio-comm-dish/arctic-radio-comm-dish.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/arctic-radio-comm-dish/arctic-radio-comm-dish.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/arctic-radio-comm-dish/arctic-radio-comm-dish.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/arctic-radio-comm-dish/arctic-radio-comm-dish.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221160,
+            "fbx": 164412,
+            "obj": 377089,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/expedition-solar-wind-gen",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "expedition-solar-wind-gen",
+          "name": "极地风光互补小型发电站",
+          "nameEn": "Expedition Solar-Wind Power Station",
+          "description": "极地风光互补小型发电站（Expedition Solar-Wind Power Station）：钢制橇座胶合板平台：两块 60° 倾角太阳能板，白色保温电池柜带显示屏、指示灯与接线端子；4.4 m 镀锌桅杆三向拉线，顶部白色机舱、橙色导流罩、三片玻璃钢叶片与橙色尾翼",
+          "category": "能源设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3360,
+            "y": 2720,
+            "z": 5518.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/expedition-solar-wind-gen/expedition-solar-wind-gen.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/expedition-solar-wind-gen/expedition-solar-wind-gen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/expedition-solar-wind-gen/expedition-solar-wind-gen.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/expedition-solar-wind-gen/expedition-solar-wind-gen.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/expedition-solar-wind-gen/expedition-solar-wind-gen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 219108,
+            "fbx": 93964,
+            "obj": 234721,
+            "mtl": 2615
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/snowshoe-ski-gear-rack",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "snowshoe-ski-gear-rack",
+          "name": "滑雪板、冰镐与雪鞋装备架",
+          "nameEn": "Ski, Ice Axe and Snowshoe Gear Rack",
+          "description": "滑雪板、冰镐与雪鞋装备架（Ski, Ice Axe and Snowshoe Gear Rack）：木制装备架：两对上翘滑雪板与固定器斜靠横梁，一对滑雪杖（雪托与握把），两把挂钩上的冰镐（镐尖、扁头、尾锥与腕带），两只挂起的铝框雪鞋（爪齿与绑带），顶层头盔，底层一副冰爪",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1989,
+            "y": 727.8,
+            "z": 2258.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/snowshoe-ski-gear-rack/snowshoe-ski-gear-rack.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/snowshoe-ski-gear-rack/snowshoe-ski-gear-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/snowshoe-ski-gear-rack/snowshoe-ski-gear-rack.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/snowshoe-ski-gear-rack/snowshoe-ski-gear-rack.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/snowshoe-ski-gear-rack/snowshoe-ski-gear-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 210496,
+            "fbx": 111772,
+            "obj": 231446,
+            "mtl": 2611
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/polar-field-kitchen-stove",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "polar-field-kitchen-stove",
+          "name": "极地防风燃气灶台与保温水壶组",
+          "nameEn": "Polar Field Kitchen Stove Set",
+          "description": "极地防风燃气灶台与保温水壶组（Polar Field Kitchen Stove Set）：铝制折叠桌：三面防风挡板围着双头燃气灶（蓝色火焰、锅架），左侧汤锅带盖、右侧水壶，桌上两只保温壶、两只马克杯和汤勺，桌下蓝色气罐与输气软管、白色水桶",
+          "category": "营地设施",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1200,
+            "y": 600,
+            "z": 1094.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4602,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/polar-field-kitchen-stove/polar-field-kitchen-stove.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/polar-field-kitchen-stove/polar-field-kitchen-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/polar-field-kitchen-stove/polar-field-kitchen-stove.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/polar-field-kitchen-stove/polar-field-kitchen-stove.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/polar-field-kitchen-stove/polar-field-kitchen-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221904,
+            "fbx": 133308,
+            "obj": 302810,
+            "mtl": 2065
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/heated-lab-sample-bench",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "heated-lab-sample-bench",
+          "name": "极地低温冰样实验检测台",
+          "nameEn": "Heated Polar Ice Sample Lab Bench",
+          "description": "极地低温冰样实验检测台（Heated Polar Ice Sample Lab Bench）：1.8 m 白色实验台：钢架、三抽屉柜、下方发光暖风机，后部置物架与样品盒；台面上显微镜、V 形托槽里的半透明冰芯和切片、便携低温箱（显示屏）、笔记本电脑和 24 孔样品管架",
+          "category": "科研设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1800,
+            "y": 750,
+            "z": 1592.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3760,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/heated-lab-sample-bench/heated-lab-sample-bench.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/heated-lab-sample-bench/heated-lab-sample-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/heated-lab-sample-bench/heated-lab-sample-bench.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/heated-lab-sample-bench/heated-lab-sample-bench.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/heated-lab-sample-bench/heated-lab-sample-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223960,
+            "fbx": 96380,
+            "obj": 196957,
+            "mtl": 3340
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/arctic-beacon-flare-post",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "arctic-beacon-flare-post",
+          "name": "极地高可视度黄黑条纹导航信标灯柱",
+          "nameEn": "Arctic High-Visibility Beacon Post",
+          "description": "极地高可视度黄黑条纹导航信标灯柱（Arctic High-Visibility Beacon Post）：3 m 黄黑条纹信标柱：三爪雪地锚座与螺栓，柱身卡箍，琥珀色自发光信标灯与防护笼，中段小型太阳能板和电池盒，顶部橙色三角旗，三根拉绳",
+          "category": "导航设施",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2272.5,
+            "y": 2002,
+            "z": 3430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/arctic-beacon-flare-post/arctic-beacon-flare-post.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/arctic-beacon-flare-post/arctic-beacon-flare-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/arctic-beacon-flare-post/arctic-beacon-flare-post.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/arctic-beacon-flare-post/arctic-beacon-flare-post.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/arctic-beacon-flare-post/arctic-beacon-flare-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217768,
+            "fbx": 106988,
+            "obj": 236740,
+            "mtl": 2437
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/insulated-crate-pallet",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "insulated-crate-pallet",
+          "name": "防寒密封科研仪器箱托盘组",
+          "nameEn": "Insulated Research Crate Pallet",
+          "description": "防寒密封科研仪器箱托盘组（Insulated Research Crate Pallet）：木托盘上叠放四只密封仪器箱（橙、白、黑三色，铝包角、锁扣、提手、抽象标签），两道黄色绑带环绕整垛，顶角护角和带显示屏的温度记录仪",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1216,
+            "y": 1020,
+            "z": 1268,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/insulated-crate-pallet/insulated-crate-pallet.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/insulated-crate-pallet/insulated-crate-pallet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/insulated-crate-pallet/insulated-crate-pallet.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/insulated-crate-pallet/insulated-crate-pallet.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/insulated-crate-pallet/insulated-crate-pallet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268108,
+            "fbx": 96284,
+            "obj": 213371,
+            "mtl": 2248
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/portable-ice-auger-set",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "portable-ice-auger-set",
+          "name": "便携冰钻、冰锥与测量标尺组",
+          "nameEn": "Portable Ice Auger, Screws and Measuring Staff",
+          "description": "便携冰钻、冰锥与测量标尺组（Portable Ice Auger, Screws and Measuring Staff）：半透明冰块上：手摇冰钻竖立在钻孔里（螺旋叶片、切削刀、曲柄与握把），四支冰锥（螺纹与挂片）平放，带黑白刻度和橙色整米标记的 1.5 m 测量标尺插在底座上",
+          "category": "科研工具",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1400,
+            "y": 900,
+            "z": 1740,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/portable-ice-auger-set/portable-ice-auger-set.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/portable-ice-auger-set/portable-ice-auger-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/portable-ice-auger-set/portable-ice-auger-set.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/portable-ice-auger-set/portable-ice-auger-set.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/portable-ice-auger-set/portable-ice-auger-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332544,
+            "fbx": 168924,
+            "obj": 389401,
+            "mtl": 3157
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/polar-bunk-sleeping-pod",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "polar-bunk-sleeping-pod",
+          "name": "极地保温双层科考舱卧铺",
+          "nameEn": "Polar Insulated Bunk Sleeping Pod",
+          "description": "极地保温双层科考舱卧铺（Polar Insulated Bunk Sleeping Pod）：钢制双层床：灰色床垫上橙色与蓝色绗缝睡袋和枕头，背板与床头的银色保温软包，上铺护栏和侧梯，每层一盏阅读灯，下铺置物网与床下抽屉，底部发光暖风板",
+          "category": "营地设施",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2120,
+            "y": 1041,
+            "z": 1860,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/polar-bunk-sleeping-pod/polar-bunk-sleeping-pod.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/polar-bunk-sleeping-pod/polar-bunk-sleeping-pod.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/polar-bunk-sleeping-pod/polar-bunk-sleeping-pod.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/polar-bunk-sleeping-pod/polar-bunk-sleeping-pod.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/polar-bunk-sleeping-pod/polar-bunk-sleeping-pod.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 395116,
+            "fbx": 145164,
+            "obj": 342244,
+            "mtl": 2424
+          }
+        },
+        {
+          "id": "arctic-polar-expedition-pack/aurora-allsky-camera-dome",
+          "packId": "arctic-polar-expedition-pack",
+          "packName": "极地冰原科考营地 3D 资产包",
+          "slug": "aurora-allsky-camera-dome",
+          "name": "极光全天观测玻璃穹顶相机台",
+          "nameEn": "Aurora All-Sky Camera Dome Station",
+          "description": "极光全天观测玻璃穹顶相机台（Aurora All-Sky Camera Dome Station）：雪地混凝土墩上白色保温仪器箱（百叶、门铰、指示灯、线缆），顶部铝环托起透明亚克力半球罩，罩内鱼眼相机与加热圈；侧面桅杆装 GPS 天线和小太阳能板",
+          "category": "观测设备",
+          "material": "PBR metallic-roughness（多材质槽：铝合金、镀锌钢、不锈钢、保温箔为金属度 0.9–1，高可视橙/黄、黄黑警示条纹、篷布、绗缝睡袋、玻璃钢、胶合板、混凝土与积雪为非金属；冰块、冰芯、玻璃窗与亚克力穹顶为 alpha 混合；信标灯、照明灯、燃气火焰、暖风格栅、显示屏与指示灯带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1400,
+            "y": 1400,
+            "z": 2055,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-polar-expedition-pack/models/aurora-allsky-camera-dome/aurora-allsky-camera-dome.png",
+          "formats": {
+            "glb": "../arctic-polar-expedition-pack/models/aurora-allsky-camera-dome/aurora-allsky-camera-dome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-polar-expedition-pack/models/aurora-allsky-camera-dome/aurora-allsky-camera-dome.fbx",
+            "obj": "../arctic-polar-expedition-pack/models/aurora-allsky-camera-dome/aurora-allsky-camera-dome.obj",
+            "mtl": "../arctic-polar-expedition-pack/models/aurora-allsky-camera-dome/aurora-allsky-camera-dome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187048,
+            "fbx": 118108,
+            "obj": 270659,
+            "mtl": 2976
           }
         }
       ]
