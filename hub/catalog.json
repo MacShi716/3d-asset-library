@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:45:34.000Z",
+  "generatedAt": "2026-12-17T07:55:42.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 126,
-  "modelCount": 1788,
+  "packCount": 127,
+  "modelCount": 1804,
   "formatTotals": {
-    "glb": 1788,
+    "glb": 1804,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1506,
-    "obj": 1506
+    "fbx": 1522,
+    "obj": 1522
   },
   "packs": [
     {
@@ -69732,6 +69732,633 @@
             "fbx": 78956,
             "obj": 170587,
             "mtl": 1337
+          }
+        }
+      ]
+    },
+    {
+      "id": "atlantis-sunken-ruins-pack",
+      "name": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+      "nameEn": "Atlantis Sunken Ruins and Coral Reef 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 15:30 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 95772,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "atlantis-sunken-ruins-pack/sunken-marble-column-ruin",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "sunken-marble-column-ruin",
+          "name": "断裂海蚀凹槽大理石立柱",
+          "nameEn": "Sunken Marble Column Ruin",
+          "description": "断裂海蚀凹槽大理石立柱（Sunken Marble Column Ruin）：海蚀青灰大理石凹槽立柱中段断裂倾斜，断面附生粉橙紫珊瑚簇，柱础埋入海沙，表面藤壶与绿锈铜环",
+          "category": "建筑遗迹",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1378.7,
+            "y": 1400,
+            "z": 2590,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6132,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/sunken-marble-column-ruin/sunken-marble-column-ruin.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/sunken-marble-column-ruin/sunken-marble-column-ruin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/sunken-marble-column-ruin/sunken-marble-column-ruin.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/sunken-marble-column-ruin/sunken-marble-column-ruin.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/sunken-marble-column-ruin/sunken-marble-column-ruin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 354848,
+            "fbx": 149564,
+            "obj": 364295,
+            "mtl": 1714
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/atlantis-corbel-sea-arch",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "atlantis-corbel-sea-arch",
+          "name": "沉没海神拱门与海藻",
+          "nameEn": "Atlantis Corbel Sea Arch",
+          "description": "沉没海神拱门与海藻（Atlantis Corbel Sea Arch）：双柱托起半圆拱的海神门廊，拱心石刻抽象浪纹，海藻垂蔓，贝壳浮雕嵌入拱缘，基座覆沙",
+          "category": "建筑遗迹",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2700,
+            "y": 2440,
+            "z": 2974,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7852,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 380836,
+            "fbx": 185612,
+            "obj": 412285,
+            "mtl": 2083
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/bioluminescent-giant-clam",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "bioluminescent-giant-clam",
+          "name": "发光珍珠巨蚌神龛",
+          "nameEn": "Bioluminescent Giant Clam Shrine",
+          "description": "发光珍珠巨蚌神龛（Bioluminescent Giant Clam Shrine）：张开的巨型蚌壳托起自发光珍珠，荧光青蓝水晶底座与一圈符文光环，周围小珊瑚点缀",
+          "category": "神龛",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1575.7,
+            "y": 1600,
+            "z": 1075.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8108,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/bioluminescent-giant-clam/bioluminescent-giant-clam.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/bioluminescent-giant-clam/bioluminescent-giant-clam.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/bioluminescent-giant-clam/bioluminescent-giant-clam.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/bioluminescent-giant-clam/bioluminescent-giant-clam.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/bioluminescent-giant-clam/bioluminescent-giant-clam.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 369344,
+            "fbx": 201804,
+            "obj": 450822,
+            "mtl": 2442
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/carved-trident-obelisk",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "carved-trident-obelisk",
+          "name": "三叉戟纹章海蚀方尖碑",
+          "nameEn": "Carved Trident Obelisk",
+          "description": "三叉戟纹章海蚀方尖碑（Carved Trident Obelisk）：四面刻抽象三叉戟与几何纹的海蚀石碑，中腰自发光符文环，碑尖残缺，底座两级台阶",
+          "category": "纪念碑",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1378.7,
+            "y": 1400,
+            "z": 3195,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/carved-trident-obelisk/carved-trident-obelisk.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/carved-trident-obelisk/carved-trident-obelisk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/carved-trident-obelisk/carved-trident-obelisk.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/carved-trident-obelisk/carved-trident-obelisk.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/carved-trident-obelisk/carved-trident-obelisk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251720,
+            "fbx": 136364,
+            "obj": 295190,
+            "mtl": 1516
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/branching-coral-reef-mound",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "branching-coral-reef-mound",
+          "name": "多色珊瑚礁丘",
+          "nameEn": "Branching Coral Reef Mound",
+          "description": "多色珊瑚礁丘（Branching Coral Reef Mound）：脑纹珊瑚丘顶上伸出鹿角珊瑚枝与海扇，粉橙紫奶油多色交织，底部玄武岩与海沙",
+          "category": "珊瑚礁",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1969.6,
+            "y": 2000,
+            "z": 1508.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4140,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/branching-coral-reef-mound/branching-coral-reef-mound.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/branching-coral-reef-mound/branching-coral-reef-mound.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/branching-coral-reef-mound/branching-coral-reef-mound.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/branching-coral-reef-mound/branching-coral-reef-mound.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/branching-coral-reef-mound/branching-coral-reef-mound.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189660,
+            "fbx": 130300,
+            "obj": 275936,
+            "mtl": 1152
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/barnacle-bronze-ship-anchor",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "barnacle-bronze-ship-anchor",
+          "name": "藤壶绿锈青铜巨型古锚",
+          "nameEn": "Barnacle Bronze Ship Anchor",
+          "description": "藤壶绿锈青铜巨型古锚（Barnacle Bronze Ship Anchor）：斜卧海底的巨型绿锈青铜锚，锚爪与杆身布满藤壶，粗铁链盘绕，半埋海沙",
+          "category": "沉船遗物",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2458,
+            "y": 2000,
+            "z": 2135.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4840,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251312,
+            "fbx": 156364,
+            "obj": 317224,
+            "mtl": 1524
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/sunken-mosaic-plaza-disc",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "sunken-mosaic-plaza-disc",
+          "name": "圆形海洋几何马赛克地砖盘",
+          "nameEn": "Sunken Mosaic Plaza Disc",
+          "description": "圆形海洋几何马赛克地砖盘（Sunken Mosaic Plaza Disc）：半埋海沙的圆形神殿地砖：青白金几何同心与放射纹马赛克，边缘残缺，中央小凹陷",
+          "category": "地面",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2757.5,
+            "y": 2800,
+            "z": 270,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303708,
+            "fbx": 149612,
+            "obj": 339954,
+            "mtl": 2089
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/hydrothermal-glow-chimney",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "hydrothermal-glow-chimney",
+          "name": "深海热液黑烟囱岩柱",
+          "nameEn": "Hydrothermal Glow Chimney",
+          "description": "深海热液黑烟囱岩柱（Hydrothermal Glow Chimney）：玄武岩黑烟囱柱体，顶口冒出半透明烟柱，岩缝自发光暖橙，基部矿壳与碎石",
+          "category": "地貌",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1575.7,
+            "y": 1600,
+            "z": 3099,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 278192,
+            "fbx": 133004,
+            "obj": 308823,
+            "mtl": 1142
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/nautilus-shell-stone-basin",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "nautilus-shell-stone-basin",
+          "name": "鹦鹉螺螺旋石雕祭坛水池",
+          "nameEn": "Nautilus Shell Stone Basin",
+          "description": "鹦鹉螺螺旋石雕祭坛水池（Nautilus Shell Stone Basin）：鹦鹉螺螺旋展开的石雕水池，内盛半透明海水，螺旋棱线清晰，底座三级圆环",
+          "category": "祭坛",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1772.7,
+            "y": 1800,
+            "z": 820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265396,
+            "fbx": 165884,
+            "obj": 344027,
+            "mtl": 2079
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/sea-anemone-crystal-rock",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "sea-anemone-crystal-rock",
+          "name": "荧光海葵与海底水晶岩簇",
+          "nameEn": "Sea Anemone Crystal Rock",
+          "description": "荧光海葵与海底水晶岩簇（Sea Anemone Crystal Rock）：玄武岩堆上长出荧光青蓝海葵与晶簇，间杂粉珊瑚，底部海沙",
+          "category": "生物地貌",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1772.7,
+            "y": 1800,
+            "z": 1002.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6508,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 307472,
+            "fbx": 170668,
+            "obj": 368059,
+            "mtl": 1894
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/sunken-amphora-treasure-heap",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "sunken-amphora-treasure-heap",
+          "name": "海蚀双耳罐与金币堆",
+          "nameEn": "Sunken Amphora Treasure Heap",
+          "description": "海蚀双耳罐与金币堆（Sunken Amphora Treasure Heap）：倾倒的红陶双耳罐群、绿锈铜盘与散落金币宝石，半埋沙中，附生小珊瑚",
+          "category": "宝藏",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1969.6,
+            "y": 2000,
+            "z": 505,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6556,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328832,
+            "fbx": 160604,
+            "obj": 358208,
+            "mtl": 2264
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/ironbound-sunken-chest",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "ironbound-sunken-chest",
+          "name": "半开铁箍沉船木宝箱",
+          "nameEn": "Ironbound Sunken Chest",
+          "description": "半开铁箍沉船木宝箱（Ironbound Sunken Chest）：湿木色沉船箱半开，铁箍与锁扣绿锈，箱内散落宝石与金币，外壁珊瑚与藤壶",
+          "category": "宝藏",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1674.2,
+            "y": 1700,
+            "z": 1063.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/ironbound-sunken-chest/ironbound-sunken-chest.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/ironbound-sunken-chest/ironbound-sunken-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/ironbound-sunken-chest/ironbound-sunken-chest.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/ironbound-sunken-chest/ironbound-sunken-chest.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/ironbound-sunken-chest/ironbound-sunken-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167536,
+            "fbx": 99596,
+            "obj": 179076,
+            "mtl": 2807
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/broken-aqueduct-stone-span",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "broken-aqueduct-stone-span",
+          "name": "残破海底双孔渡槽桥墩",
+          "nameEn": "Broken Aqueduct Stone Span",
+          "description": "残破海底双孔渡槽桥墩（Broken Aqueduct Stone Span）：两孔石砌拱券桥墩残段，一侧断裂，拱内海藻，顶面残存水槽，基座海沙",
+          "category": "建筑遗迹",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3275,
+            "y": 3000,
+            "z": 2014,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5896,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276560,
+            "fbx": 152092,
+            "obj": 319512,
+            "mtl": 1893
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/kelp-forest-basalt-arch",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "kelp-forest-basalt-arch",
+          "name": "海蚀玄武岩拱与海带丛",
+          "nameEn": "Kelp Forest Basalt Arch",
+          "description": "海蚀玄武岩拱与海带丛（Kelp Forest Basalt Arch）：天然玄武岩拱门，两侧与拱顶附着随形海带丛，基部岩石与海沙",
+          "category": "地貌",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2565.2,
+            "y": 2400,
+            "z": 3134.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5540,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 285724,
+            "fbx": 161068,
+            "obj": 338391,
+            "mtl": 1701
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/carved-sea-serpent-wall",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "carved-sea-serpent-wall",
+          "name": "海蛇波浪浮雕残垣",
+          "nameEn": "Carved Sea Serpent Wall",
+          "description": "海蛇波浪浮雕残垣（Carved Sea Serpent Wall）：横向波浪海蛇浮雕石壁残段，壁龛内荧光水晶灯槽，基部碎石与苔藓状海藻",
+          "category": "建筑遗迹",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2812.8,
+            "y": 2690,
+            "z": 2020,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/carved-sea-serpent-wall/carved-sea-serpent-wall.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/carved-sea-serpent-wall/carved-sea-serpent-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/carved-sea-serpent-wall/carved-sea-serpent-wall.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/carved-sea-serpent-wall/carved-sea-serpent-wall.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/carved-sea-serpent-wall/carved-sea-serpent-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 378876,
+            "fbx": 177996,
+            "obj": 402663,
+            "mtl": 2068
+          }
+        },
+        {
+          "id": "atlantis-sunken-ruins-pack/sunken-temple-step-terrace",
+          "packId": "atlantis-sunken-ruins-pack",
+          "packName": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+          "slug": "sunken-temple-step-terrace",
+          "name": "覆苔沉没神殿石阶平台",
+          "nameEn": "Sunken Temple Step Terrace",
+          "description": "覆苔沉没神殿石阶平台（Sunken Temple Step Terrace）：宽石阶三级转角平台，角上残柱墩，台阶缝长苔藓海藻，平台面半覆沙",
+          "category": "建筑遗迹",
+          "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3151.4,
+            "y": 3200,
+            "z": 1674,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7332,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../atlantis-sunken-ruins-pack/models/sunken-temple-step-terrace/sunken-temple-step-terrace.png",
+          "formats": {
+            "glb": "../atlantis-sunken-ruins-pack/models/sunken-temple-step-terrace/sunken-temple-step-terrace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../atlantis-sunken-ruins-pack/models/sunken-temple-step-terrace/sunken-temple-step-terrace.fbx",
+            "obj": "../atlantis-sunken-ruins-pack/models/sunken-temple-step-terrace/sunken-temple-step-terrace.obj",
+            "mtl": "../atlantis-sunken-ruins-pack/models/sunken-temple-step-terrace/sunken-temple-step-terrace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 383584,
+            "fbx": 177852,
+            "obj": 408829,
+            "mtl": 2252
           }
         }
       ]

@@ -1,0 +1,1291 @@
+{
+ "name": "atlantis-sunken-ruins-pack",
+ "title_zh": "亚特兰蒂斯深海沉没神殿与珊瑚礁群 3D 资产包",
+ "title_en": "Atlantis Sunken Ruins and Coral Reef 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 15:30 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为程序化生成的原创内容，未使用外部模型、贴图或字体；纹章与浮雕均为抽象几何与幻想海族纹样，不含真实品牌、机构徽章、文字商标或受保护标志。",
+ "uv": "每个模型都有 UVMap（TEXCOORD_0），所有三角面 UV 面积非零",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 95772,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "sunken-marble-column-ruin",
+   "name_zh": "断裂海蚀凹槽大理石立柱",
+   "name_en": "Sunken Marble Column Ruin",
+   "category": "建筑遗迹",
+   "description": "断裂海蚀凹槽大理石立柱（Sunken Marble Column Ruin）：海蚀青灰大理石凹槽立柱中段断裂倾斜，断面附生粉橙紫珊瑚簇，柱础埋入海沙，表面藤壶与绿锈铜环",
+   "appearance": "海蚀青灰大理石凹槽立柱中段断裂倾斜，断面附生粉橙紫珊瑚簇，柱础埋入海沙，表面藤壶与绿锈铜环",
+   "dimensions": {
+    "x": 1.3787,
+    "y": 2.59,
+    "z": 1.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1378.7,
+    1400.0,
+    2590.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6132,
+   "vertices": 9664,
+   "materials": 9,
+   "material_names": [
+    "sand_sea",
+    "marble_sea_dark",
+    "marble_sea",
+    "bronze_patina",
+    "barnacle",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/sunken-marble-column-ruin/sunken-marble-column-ruin.glb",
+    "fbx": "models/sunken-marble-column-ruin/sunken-marble-column-ruin.fbx",
+    "obj": "models/sunken-marble-column-ruin/sunken-marble-column-ruin.obj",
+    "mtl": "models/sunken-marble-column-ruin/sunken-marble-column-ruin.mtl",
+    "png": "models/sunken-marble-column-ruin/sunken-marble-column-ruin.png"
+   },
+   "bytes": {
+    "glb": 354848,
+    "fbx": 149564,
+    "obj": 364295,
+    "mtl": 1714,
+    "png": 1062883
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 195,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "atlantis-corbel-sea-arch",
+   "name_zh": "沉没海神拱门与海藻",
+   "name_en": "Atlantis Corbel Sea Arch",
+   "category": "建筑遗迹",
+   "description": "沉没海神拱门与海藻（Atlantis Corbel Sea Arch）：双柱托起半圆拱的海神门廊，拱心石刻抽象浪纹，海藻垂蔓，贝壳浮雕嵌入拱缘，基座覆沙",
+   "appearance": "双柱托起半圆拱的海神门廊，拱心石刻抽象浪纹，海藻垂蔓，贝壳浮雕嵌入拱缘，基座覆沙",
+   "dimensions": {
+    "x": 2.7,
+    "y": 2.974,
+    "z": 2.44,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2700.0,
+    2440.0,
+    2974.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7852,
+   "vertices": 10192,
+   "materials": 11,
+   "material_names": [
+    "sand_sea",
+    "marble_sea",
+    "marble_sea_dark",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream",
+    "bronze_patina",
+    "kelp_green",
+    "kelp_dark",
+    "shell_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.glb",
+    "fbx": "models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.fbx",
+    "obj": "models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.obj",
+    "mtl": "models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.mtl",
+    "png": "models/atlantis-corbel-sea-arch/atlantis-corbel-sea-arch.png"
+   },
+   "bytes": {
+    "glb": 380836,
+    "fbx": 185612,
+    "obj": 412285,
+    "mtl": 2083,
+    "png": 1143173
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 126,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 149.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "bioluminescent-giant-clam",
+   "name_zh": "发光珍珠巨蚌神龛",
+   "name_en": "Bioluminescent Giant Clam Shrine",
+   "category": "神龛",
+   "description": "发光珍珠巨蚌神龛（Bioluminescent Giant Clam Shrine）：张开的巨型蚌壳托起自发光珍珠，荧光青蓝水晶底座与一圈符文光环，周围小珊瑚点缀",
+   "appearance": "张开的巨型蚌壳托起自发光珍珠，荧光青蓝水晶底座与一圈符文光环，周围小珊瑚点缀",
+   "dimensions": {
+    "x": 1.5757,
+    "y": 1.0751,
+    "z": 1.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1575.7,
+    1600.0,
+    1075.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8108,
+   "vertices": 9668,
+   "materials": 13,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "crystal_cyan",
+    "rune_glow",
+    "shell_pink",
+    "shell_cream",
+    "bronze_patina",
+    "pearl",
+    "crystal_blue",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/bioluminescent-giant-clam/bioluminescent-giant-clam.glb",
+    "fbx": "models/bioluminescent-giant-clam/bioluminescent-giant-clam.fbx",
+    "obj": "models/bioluminescent-giant-clam/bioluminescent-giant-clam.obj",
+    "mtl": "models/bioluminescent-giant-clam/bioluminescent-giant-clam.mtl",
+    "png": "models/bioluminescent-giant-clam/bioluminescent-giant-clam.png"
+   },
+   "bytes": {
+    "glb": 369344,
+    "fbx": 201804,
+    "obj": 450822,
+    "mtl": 2442,
+    "png": 1067494
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 83,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 155.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "carved-trident-obelisk",
+   "name_zh": "三叉戟纹章海蚀方尖碑",
+   "name_en": "Carved Trident Obelisk",
+   "category": "纪念碑",
+   "description": "三叉戟纹章海蚀方尖碑（Carved Trident Obelisk）：四面刻抽象三叉戟与几何纹的海蚀石碑，中腰自发光符文环，碑尖残缺，底座两级台阶",
+   "appearance": "四面刻抽象三叉戟与几何纹的海蚀石碑，中腰自发光符文环，碑尖残缺，底座两级台阶",
+   "dimensions": {
+    "x": 1.3787,
+    "y": 3.195,
+    "z": 1.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1378.7,
+    1400.0,
+    3195.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5224,
+   "vertices": 6638,
+   "materials": 8,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "marble_sea_dark",
+    "marble_sea",
+    "bronze_patina",
+    "rune_glow",
+    "barnacle",
+    "moss_sea"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/carved-trident-obelisk/carved-trident-obelisk.glb",
+    "fbx": "models/carved-trident-obelisk/carved-trident-obelisk.fbx",
+    "obj": "models/carved-trident-obelisk/carved-trident-obelisk.obj",
+    "mtl": "models/carved-trident-obelisk/carved-trident-obelisk.mtl",
+    "png": "models/carved-trident-obelisk/carved-trident-obelisk.png"
+   },
+   "bytes": {
+    "glb": 251720,
+    "fbx": 136364,
+    "obj": 295190,
+    "mtl": 1516,
+    "png": 1091532
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 96,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 146.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "branching-coral-reef-mound",
+   "name_zh": "多色珊瑚礁丘",
+   "name_en": "Branching Coral Reef Mound",
+   "category": "珊瑚礁",
+   "description": "多色珊瑚礁丘（Branching Coral Reef Mound）：脑纹珊瑚丘顶上伸出鹿角珊瑚枝与海扇，粉橙紫奶油多色交织，底部玄武岩与海沙",
+   "appearance": "脑纹珊瑚丘顶上伸出鹿角珊瑚枝与海扇，粉橙紫奶油多色交织，底部玄武岩与海沙",
+   "dimensions": {
+    "x": 1.9696,
+    "y": 1.5085,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1969.6,
+    2000.0,
+    1508.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4140,
+   "vertices": 4964,
+   "materials": 6,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "coral_cream",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/branching-coral-reef-mound/branching-coral-reef-mound.glb",
+    "fbx": "models/branching-coral-reef-mound/branching-coral-reef-mound.fbx",
+    "obj": "models/branching-coral-reef-mound/branching-coral-reef-mound.obj",
+    "mtl": "models/branching-coral-reef-mound/branching-coral-reef-mound.mtl",
+    "png": "models/branching-coral-reef-mound/branching-coral-reef-mound.png"
+   },
+   "bytes": {
+    "glb": 189660,
+    "fbx": 130300,
+    "obj": 275936,
+    "mtl": 1152,
+    "png": 1087082
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 54,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "barnacle-bronze-ship-anchor",
+   "name_zh": "藤壶绿锈青铜巨型古锚",
+   "name_en": "Barnacle Bronze Ship Anchor",
+   "category": "沉船遗物",
+   "description": "藤壶绿锈青铜巨型古锚（Barnacle Bronze Ship Anchor）：斜卧海底的巨型绿锈青铜锚，锚爪与杆身布满藤壶，粗铁链盘绕，半埋海沙",
+   "appearance": "斜卧海底的巨型绿锈青铜锚，锚爪与杆身布满藤壶，粗铁链盘绕，半埋海沙",
+   "dimensions": {
+    "x": 2.458,
+    "y": 2.1351,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2458.0,
+    2000.0,
+    2135.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4840,
+   "vertices": 6700,
+   "materials": 8,
+   "material_names": [
+    "sand_sea",
+    "bronze_patina",
+    "iron_rust",
+    "barnacle",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.glb",
+    "fbx": "models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.fbx",
+    "obj": "models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.obj",
+    "mtl": "models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.mtl",
+    "png": "models/barnacle-bronze-ship-anchor/barnacle-bronze-ship-anchor.png"
+   },
+   "bytes": {
+    "glb": 251312,
+    "fbx": 156364,
+    "obj": 317224,
+    "mtl": 1524,
+    "png": 1084602
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 70,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 147.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "sunken-mosaic-plaza-disc",
+   "name_zh": "圆形海洋几何马赛克地砖盘",
+   "name_en": "Sunken Mosaic Plaza Disc",
+   "category": "地面",
+   "description": "圆形海洋几何马赛克地砖盘（Sunken Mosaic Plaza Disc）：半埋海沙的圆形神殿地砖：青白金几何同心与放射纹马赛克，边缘残缺，中央小凹陷",
+   "appearance": "半埋海沙的圆形神殿地砖：青白金几何同心与放射纹马赛克，边缘残缺，中央小凹陷",
+   "dimensions": {
+    "x": 2.7575,
+    "y": 0.27,
+    "z": 2.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2757.5,
+    2800.0,
+    270.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6148,
+   "vertices": 8030,
+   "materials": 11,
+   "material_names": [
+    "sand_sea",
+    "mosaic_navy",
+    "mosaic_teal",
+    "mosaic_white",
+    "mosaic_gold",
+    "marble_sea_dark",
+    "crystal_cyan",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.glb",
+    "fbx": "models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.fbx",
+    "obj": "models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.obj",
+    "mtl": "models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.mtl",
+    "png": "models/sunken-mosaic-plaza-disc/sunken-mosaic-plaza-disc.png"
+   },
+   "bytes": {
+    "glb": 303708,
+    "fbx": 149612,
+    "obj": 339954,
+    "mtl": 2089,
+    "png": 1079389
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 105,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 158.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "hydrothermal-glow-chimney",
+   "name_zh": "深海热液黑烟囱岩柱",
+   "name_en": "Hydrothermal Glow Chimney",
+   "category": "地貌",
+   "description": "深海热液黑烟囱岩柱（Hydrothermal Glow Chimney）：玄武岩黑烟囱柱体，顶口冒出半透明烟柱，岩缝自发光暖橙，基部矿壳与碎石",
+   "appearance": "玄武岩黑烟囱柱体，顶口冒出半透明烟柱，岩缝自发光暖橙，基部矿壳与碎石",
+   "dimensions": {
+    "x": 1.5757,
+    "y": 3.099,
+    "z": 1.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1575.7,
+    1600.0,
+    3099.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5584,
+   "vertices": 7454,
+   "materials": 6,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "basalt_dark",
+    "vent_smoke",
+    "vent_glow",
+    "barnacle"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.glb",
+    "fbx": "models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.fbx",
+    "obj": "models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.obj",
+    "mtl": "models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.mtl",
+    "png": "models/hydrothermal-glow-chimney/hydrothermal-glow-chimney.png"
+   },
+   "bytes": {
+    "glb": 278192,
+    "fbx": 133004,
+    "obj": 308823,
+    "mtl": 1142,
+    "png": 1053618
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 88,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 146.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "nautilus-shell-stone-basin",
+   "name_zh": "鹦鹉螺螺旋石雕祭坛水池",
+   "name_en": "Nautilus Shell Stone Basin",
+   "category": "祭坛",
+   "description": "鹦鹉螺螺旋石雕祭坛水池（Nautilus Shell Stone Basin）：鹦鹉螺螺旋展开的石雕水池，内盛半透明海水，螺旋棱线清晰，底座三级圆环",
+   "appearance": "鹦鹉螺螺旋展开的石雕水池，内盛半透明海水，螺旋棱线清晰，底座三级圆环",
+   "dimensions": {
+    "x": 1.7727,
+    "y": 0.82,
+    "z": 1.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1772.7,
+    1800.0,
+    820.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5432,
+   "vertices": 6972,
+   "materials": 11,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "marble_sea_dark",
+    "marble_sea",
+    "water_clear",
+    "shell_cream",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream",
+    "shell_pink"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.glb",
+    "fbx": "models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.fbx",
+    "obj": "models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.obj",
+    "mtl": "models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.mtl",
+    "png": "models/nautilus-shell-stone-basin/nautilus-shell-stone-basin.png"
+   },
+   "bytes": {
+    "glb": 265396,
+    "fbx": 165884,
+    "obj": 344027,
+    "mtl": 2079,
+    "png": 1114244
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 59,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "sea-anemone-crystal-rock",
+   "name_zh": "荧光海葵与海底水晶岩簇",
+   "name_en": "Sea Anemone Crystal Rock",
+   "category": "生物地貌",
+   "description": "荧光海葵与海底水晶岩簇（Sea Anemone Crystal Rock）：玄武岩堆上长出荧光青蓝海葵与晶簇，间杂粉珊瑚，底部海沙",
+   "appearance": "玄武岩堆上长出荧光青蓝海葵与晶簇，间杂粉珊瑚，底部海沙",
+   "dimensions": {
+    "x": 1.7727,
+    "y": 1.0021,
+    "z": 1.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1772.7,
+    1800.0,
+    1002.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6508,
+   "vertices": 8130,
+   "materials": 10,
+   "material_names": [
+    "sand_sea",
+    "basalt_dark",
+    "basalt",
+    "crystal_blue",
+    "crystal_cyan",
+    "anemone_teal",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.glb",
+    "fbx": "models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.fbx",
+    "obj": "models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.obj",
+    "mtl": "models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.mtl",
+    "png": "models/sea-anemone-crystal-rock/sea-anemone-crystal-rock.png"
+   },
+   "bytes": {
+    "glb": 307472,
+    "fbx": 170668,
+    "obj": 368059,
+    "mtl": 1894,
+    "png": 1085648
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 75,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "sunken-amphora-treasure-heap",
+   "name_zh": "海蚀双耳罐与金币堆",
+   "name_en": "Sunken Amphora Treasure Heap",
+   "category": "宝藏",
+   "description": "海蚀双耳罐与金币堆（Sunken Amphora Treasure Heap）：倾倒的红陶双耳罐群、绿锈铜盘与散落金币宝石，半埋沙中，附生小珊瑚",
+   "appearance": "倾倒的红陶双耳罐群、绿锈铜盘与散落金币宝石，半埋沙中，附生小珊瑚",
+   "dimensions": {
+    "x": 1.9696,
+    "y": 0.505,
+    "z": 2.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1969.6,
+    2000.0,
+    505.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6556,
+   "vertices": 8698,
+   "materials": 12,
+   "material_names": [
+    "sand_sea",
+    "terracotta_sea",
+    "bronze_patina",
+    "gold_coin",
+    "gem_ruby",
+    "gem_emerald",
+    "gem_sapphire",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream",
+    "barnacle"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.glb",
+    "fbx": "models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.fbx",
+    "obj": "models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.obj",
+    "mtl": "models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.mtl",
+    "png": "models/sunken-amphora-treasure-heap/sunken-amphora-treasure-heap.png"
+   },
+   "bytes": {
+    "glb": 328832,
+    "fbx": 160604,
+    "obj": 358208,
+    "mtl": 2264,
+    "png": 1066349
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 89,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 157.1
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "ironbound-sunken-chest",
+   "name_zh": "半开铁箍沉船木宝箱",
+   "name_en": "Ironbound Sunken Chest",
+   "category": "宝藏",
+   "description": "半开铁箍沉船木宝箱（Ironbound Sunken Chest）：湿木色沉船箱半开，铁箍与锁扣绿锈，箱内散落宝石与金币，外壁珊瑚与藤壶",
+   "appearance": "湿木色沉船箱半开，铁箍与锁扣绿锈，箱内散落宝石与金币，外壁珊瑚与藤壶",
+   "dimensions": {
+    "x": 1.6742,
+    "y": 1.0635,
+    "z": 1.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1674.2,
+    1700.0,
+    1063.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3328,
+   "vertices": 4194,
+   "materials": 15,
+   "material_names": [
+    "sand_sea",
+    "wood_wet",
+    "iron_rust",
+    "wood_wet_light",
+    "bronze_patina",
+    "gold_coin",
+    "gem_ruby",
+    "gem_emerald",
+    "gem_sapphire",
+    "pearl",
+    "barnacle",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/ironbound-sunken-chest/ironbound-sunken-chest.glb",
+    "fbx": "models/ironbound-sunken-chest/ironbound-sunken-chest.fbx",
+    "obj": "models/ironbound-sunken-chest/ironbound-sunken-chest.obj",
+    "mtl": "models/ironbound-sunken-chest/ironbound-sunken-chest.mtl",
+    "png": "models/ironbound-sunken-chest/ironbound-sunken-chest.png"
+   },
+   "bytes": {
+    "glb": 167536,
+    "fbx": 99596,
+    "obj": 179076,
+    "mtl": 2807,
+    "png": 1112526
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 40,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 146.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "broken-aqueduct-stone-span",
+   "name_zh": "残破海底双孔渡槽桥墩",
+   "name_en": "Broken Aqueduct Stone Span",
+   "category": "建筑遗迹",
+   "description": "残破海底双孔渡槽桥墩（Broken Aqueduct Stone Span）：两孔石砌拱券桥墩残段，一侧断裂，拱内海藻，顶面残存水槽，基座海沙",
+   "appearance": "两孔石砌拱券桥墩残段，一侧断裂，拱内海藻，顶面残存水槽，基座海沙",
+   "dimensions": {
+    "x": 3.275,
+    "y": 2.014,
+    "z": 3.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3275.0,
+    3000.0,
+    2014.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5896,
+   "vertices": 7234,
+   "materials": 10,
+   "material_names": [
+    "sand_sea",
+    "marble_sea",
+    "marble_sea_dark",
+    "basalt_dark",
+    "kelp_dark",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream",
+    "barnacle"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.glb",
+    "fbx": "models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.fbx",
+    "obj": "models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.obj",
+    "mtl": "models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.mtl",
+    "png": "models/broken-aqueduct-stone-span/broken-aqueduct-stone-span.png"
+   },
+   "bytes": {
+    "glb": 276560,
+    "fbx": 152092,
+    "obj": 319512,
+    "mtl": 1893,
+    "png": 1090708
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 62,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 153.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "kelp-forest-basalt-arch",
+   "name_zh": "海蚀玄武岩拱与海带丛",
+   "name_en": "Kelp Forest Basalt Arch",
+   "category": "地貌",
+   "description": "海蚀玄武岩拱与海带丛（Kelp Forest Basalt Arch）：天然玄武岩拱门，两侧与拱顶附着随形海带丛，基部岩石与海沙",
+   "appearance": "天然玄武岩拱门，两侧与拱顶附着随形海带丛，基部岩石与海沙",
+   "dimensions": {
+    "x": 2.5652,
+    "y": 3.1346,
+    "z": 2.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2565.2,
+    2400.0,
+    3134.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5540,
+   "vertices": 7616,
+   "materials": 9,
+   "material_names": [
+    "sand_sea",
+    "basalt",
+    "basalt_dark",
+    "kelp_dark",
+    "kelp_green",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.glb",
+    "fbx": "models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.fbx",
+    "obj": "models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.obj",
+    "mtl": "models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.mtl",
+    "png": "models/kelp-forest-basalt-arch/kelp-forest-basalt-arch.png"
+   },
+   "bytes": {
+    "glb": 285724,
+    "fbx": 161068,
+    "obj": 338391,
+    "mtl": 1701,
+    "png": 1103253
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 82,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 141.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "carved-sea-serpent-wall",
+   "name_zh": "海蛇波浪浮雕残垣",
+   "name_en": "Carved Sea Serpent Wall",
+   "category": "建筑遗迹",
+   "description": "海蛇波浪浮雕残垣（Carved Sea Serpent Wall）：横向波浪海蛇浮雕石壁残段，壁龛内荧光水晶灯槽，基部碎石与苔藓状海藻",
+   "appearance": "横向波浪海蛇浮雕石壁残段，壁龛内荧光水晶灯槽，基部碎石与苔藓状海藻",
+   "dimensions": {
+    "x": 2.8128,
+    "y": 2.02,
+    "z": 2.69,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2812.8,
+    2690.0,
+    2020.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7152,
+   "vertices": 10158,
+   "materials": 11,
+   "material_names": [
+    "sand_sea",
+    "marble_sea",
+    "marble_sea_dark",
+    "bronze_patina",
+    "crystal_cyan",
+    "basalt_dark",
+    "rune_glow",
+    "basalt",
+    "kelp_dark",
+    "moss_sea",
+    "barnacle"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/carved-sea-serpent-wall/carved-sea-serpent-wall.glb",
+    "fbx": "models/carved-sea-serpent-wall/carved-sea-serpent-wall.fbx",
+    "obj": "models/carved-sea-serpent-wall/carved-sea-serpent-wall.obj",
+    "mtl": "models/carved-sea-serpent-wall/carved-sea-serpent-wall.mtl",
+    "png": "models/carved-sea-serpent-wall/carved-sea-serpent-wall.png"
+   },
+   "bytes": {
+    "glb": 378876,
+    "fbx": 177996,
+    "obj": 402663,
+    "mtl": 2068,
+    "png": 1222177
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 115,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 153.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "sunken-temple-step-terrace",
+   "name_zh": "覆苔沉没神殿石阶平台",
+   "name_en": "Sunken Temple Step Terrace",
+   "category": "建筑遗迹",
+   "description": "覆苔沉没神殿石阶平台（Sunken Temple Step Terrace）：宽石阶三级转角平台，角上残柱墩，台阶缝长苔藓海藻，平台面半覆沙",
+   "appearance": "宽石阶三级转角平台，角上残柱墩，台阶缝长苔藓海藻，平台面半覆沙",
+   "dimensions": {
+    "x": 3.1514,
+    "y": 1.674,
+    "z": 3.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3151.4,
+    3200.0,
+    1674.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7332,
+   "vertices": 10250,
+   "materials": 12,
+   "material_names": [
+    "sand_sea",
+    "marble_sea",
+    "marble_sea_dark",
+    "coral_pink",
+    "coral_orange",
+    "coral_purple",
+    "coral_cream",
+    "moss_sea",
+    "kelp_dark",
+    "kelp_green",
+    "barnacle",
+    "basalt"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：海蚀青灰大理石、玄武岩、红陶、多色珊瑚、海藻、海沙为非金属，绿锈青铜/锈铁/金币为金属度 0.6–1.0；半透明海水与烟柱为 alpha 混合；荧光水晶/海葵/符文环与热液岩缝带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/sunken-temple-step-terrace/sunken-temple-step-terrace.glb",
+    "fbx": "models/sunken-temple-step-terrace/sunken-temple-step-terrace.fbx",
+    "obj": "models/sunken-temple-step-terrace/sunken-temple-step-terrace.obj",
+    "mtl": "models/sunken-temple-step-terrace/sunken-temple-step-terrace.mtl",
+    "png": "models/sunken-temple-step-terrace/sunken-temple-step-terrace.png"
+   },
+   "bytes": {
+    "glb": 383584,
+    "fbx": 177852,
+    "obj": 408829,
+    "mtl": 2252,
+    "png": 1115590
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 161,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 158.6
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}
