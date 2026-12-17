@@ -1,0 +1,1232 @@
+{
+ "name": "ancient-roman-bathhouse-pack",
+ "title_zh": "古罗马浴场与大理石柱廊 3D 资产包",
+ "title_en": "Ancient Roman Bathhouse and Marble Colonnade 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 14:38 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为程序化生成的原创内容，未使用外部模型、贴图或字体；碑文与装饰均为抽象块面和古典纹样，不含真实品牌、机构徽章、文字或商标，也不使用红十字等受保护标志。",
+ "uv": "每个模型都有 UVMap（TEXCOORD_0），所有三角面 UV 面积非零",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 131870,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "corinthian-marble-archway",
+   "name_zh": "科林斯柱式大理石拱门廊",
+   "name_en": "Corinthian Marble Archway",
+   "category": "建筑",
+   "description": "科林斯柱式大理石拱门廊（Corinthian Marble Archway）：洞石台基上两座方墩托起 13 块楔石组成的半圆拱（深色拱心石、拱缘线脚），墩前立两根凹槽科林斯柱：方座、阿提卡柱础、两圈莨苕叶与涡卷柱头；上方三层额枋、带玫瑰花饰与垂花环的檐壁、齿饰和多层檐口",
+   "appearance": "洞石台基上两座方墩托起 13 块楔石组成的半圆拱（深色拱心石、拱缘线脚），墩前立两根凹槽科林斯柱：方座、阿提卡柱础、两圈莨苕叶与涡卷柱头；上方三层额枋、带玫瑰花饰与垂花环的檐壁、齿饰和多层檐口",
+   "dimensions": {
+    "x": 4.1,
+    "y": 5.1704,
+    "z": 1.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4100.0,
+    1600.0,
+    5170.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 13192,
+   "vertices": 17142,
+   "materials": 4,
+   "material_names": [
+    "travertine",
+    "marble_cream",
+    "marble_white",
+    "marble_vein"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/corinthian-marble-archway/corinthian-marble-archway.glb",
+    "fbx": "models/corinthian-marble-archway/corinthian-marble-archway.fbx",
+    "obj": "models/corinthian-marble-archway/corinthian-marble-archway.obj",
+    "mtl": "models/corinthian-marble-archway/corinthian-marble-archway.mtl",
+    "png": "models/corinthian-marble-archway/corinthian-marble-archway.png"
+   },
+   "bytes": {
+    "glb": 631736,
+    "fbx": 323260,
+    "obj": 823624,
+    "mtl": 791,
+    "png": 1140222
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 192,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "mosaic-plunge-pool",
+   "name_zh": "马赛克拼砖下沉式浴池",
+   "name_en": "Mosaic Plunge Pool",
+   "category": "浴场设施",
+   "description": "马赛克拼砖下沉式浴池（Mosaic Plunge Pool）：3.4 m 方形浴池：米黄大理石池壁与白色压顶，池底 13×13 红蓝金白几何马赛克（黑框、波点边、中心金色菱花），池壁两道波浪纹马赛克腰线，半透明池水，三级入水台阶与青铜扶手，后壁青铜兽面出水口与水流",
+   "appearance": "3.4 m 方形浴池：米黄大理石池壁与白色压顶，池底 13×13 红蓝金白几何马赛克（黑框、波点边、中心金色菱花），池壁两道波浪纹马赛克腰线，半透明池水，三级入水台阶与青铜扶手，后壁青铜兽面出水口与水流",
+   "dimensions": {
+    "x": 3.5,
+    "y": 1.391,
+    "z": 3.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3500.0,
+    3500.0,
+    1391.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6256,
+   "vertices": 11128,
+   "materials": 12,
+   "material_names": [
+    "marble_cream",
+    "marble_white",
+    "mortar",
+    "mosaic_black",
+    "mosaic_red",
+    "mosaic_white",
+    "mosaic_gold",
+    "mosaic_teal",
+    "mosaic_blue",
+    "water_clear",
+    "bronze_aged",
+    "bronze_patina"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/mosaic-plunge-pool/mosaic-plunge-pool.glb",
+    "fbx": "models/mosaic-plunge-pool/mosaic-plunge-pool.fbx",
+    "obj": "models/mosaic-plunge-pool/mosaic-plunge-pool.obj",
+    "mtl": "models/mosaic-plunge-pool/mosaic-plunge-pool.mtl",
+    "png": "models/mosaic-plunge-pool/mosaic-plunge-pool.png"
+   },
+   "bytes": {
+    "glb": 405208,
+    "fbx": 129260,
+    "obj": 334866,
+    "mtl": 2270,
+    "png": 1061530
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 388,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 157.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "lion-head-bronze-fountain",
+   "name_zh": "狮首青铜壁泉与石槽",
+   "name_en": "Lion Head Bronze Wall Fountain",
+   "category": "浴场设施",
+   "description": "狮首青铜壁泉与石槽（Lion Head Bronze Wall Fountain）：米黄大理石壁板配白色边框与三角山花，中央氧化绿锈青铜狮首：两圈鬃毛、眼眉、鼻吻与胡须，口衔青铜出水管，水流落入前方白色大理石水槽；槽前面 S 形波纹饰带与圆形花饰，槽内半透明水面",
+   "appearance": "米黄大理石壁板配白色边框与三角山花，中央氧化绿锈青铜狮首：两圈鬃毛、眼眉、鼻吻与胡须，口衔青铜出水管，水流落入前方白色大理石水槽；槽前面 S 形波纹饰带与圆形花饰，槽内半透明水面",
+   "dimensions": {
+    "x": 1.6,
+    "y": 2.38,
+    "z": 1.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1600.0,
+    1110.0,
+    2380.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4336,
+   "vertices": 5646,
+   "materials": 8,
+   "material_names": [
+    "travertine",
+    "marble_cream",
+    "marble_vein",
+    "marble_white",
+    "bronze_patina",
+    "bronze_dark",
+    "bronze_aged",
+    "water_clear"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/lion-head-bronze-fountain/lion-head-bronze-fountain.glb",
+    "fbx": "models/lion-head-bronze-fountain/lion-head-bronze-fountain.fbx",
+    "obj": "models/lion-head-bronze-fountain/lion-head-bronze-fountain.obj",
+    "mtl": "models/lion-head-bronze-fountain/lion-head-bronze-fountain.mtl",
+    "png": "models/lion-head-bronze-fountain/lion-head-bronze-fountain.png"
+   },
+   "bytes": {
+    "glb": 214544,
+    "fbx": 119612,
+    "obj": 281523,
+    "mtl": 1533,
+    "png": 1079119
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 85,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "fluted-marble-column",
+   "name_zh": "凹槽纹大理石廊柱与柱础",
+   "name_en": "Fluted Ionic Marble Column",
+   "category": "建筑",
+   "description": "凹槽纹大理石廊柱与柱础（Fluted Ionic Marble Column）：两级洞石台阶、方形柱基与阿提卡柱础，4 m 高 24 道凹槽柱身配上下圆环线脚，爱奥尼柱头（卵箭饰、枕形、前后四个涡卷、柱冠板），顶上带三层额枋线脚的檐部残段",
+   "appearance": "两级洞石台阶、方形柱基与阿提卡柱础，4 m 高 24 道凹槽柱身配上下圆环线脚，爱奥尼柱头（卵箭饰、枕形、前后四个涡卷、柱冠板），顶上带三层额枋线脚的檐部残段",
+   "dimensions": {
+    "x": 1.5,
+    "y": 5.222,
+    "z": 1.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    1500.0,
+    5222.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7176,
+   "vertices": 7978,
+   "materials": 3,
+   "material_names": [
+    "travertine",
+    "marble_white",
+    "marble_cream"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/fluted-marble-column/fluted-marble-column.glb",
+    "fbx": "models/fluted-marble-column/fluted-marble-column.fbx",
+    "obj": "models/fluted-marble-column/fluted-marble-column.obj",
+    "mtl": "models/fluted-marble-column/fluted-marble-column.mtl",
+    "png": "models/fluted-marble-column/fluted-marble-column.png"
+   },
+   "bytes": {
+    "glb": 301300,
+    "fbx": 176700,
+    "obj": 445956,
+    "mtl": 606,
+    "png": 1019365
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 56,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 149.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "travertine-curved-bench",
+   "name_zh": "洞石弧形雕花长凳",
+   "name_en": "Travertine Curved Exedra Bench",
+   "category": "家具",
+   "description": "洞石弧形雕花长凳（Travertine Curved Exedra Bench）：140° 半圆形洞石长凳（直径约 4.2 m）：深色弧形台基，四个兽爪 S 形凳腿（两侧圆形花饰），坐面前缘珠串线脚，弧形靠背带 9 朵玫瑰花饰、顶部圆形扶栏和两端涡卷",
+   "appearance": "140° 半圆形洞石长凳（直径约 4.2 m）：深色弧形台基，四个兽爪 S 形凳腿（两侧圆形花饰），坐面前缘珠串线脚，弧形靠背带 9 朵玫瑰花饰、顶部圆形扶栏和两端涡卷",
+   "dimensions": {
+    "x": 4.4433,
+    "y": 1.202,
+    "z": 1.9247,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4443.3,
+    1924.7,
+    1202.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 12610,
+   "vertices": 16330,
+   "materials": 2,
+   "material_names": [
+    "travertine_dark",
+    "travertine"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/travertine-curved-bench/travertine-curved-bench.glb",
+    "fbx": "models/travertine-curved-bench/travertine-curved-bench.fbx",
+    "obj": "models/travertine-curved-bench/travertine-curved-bench.obj",
+    "mtl": "models/travertine-curved-bench/travertine-curved-bench.mtl",
+    "png": "models/travertine-curved-bench/travertine-curved-bench.png"
+   },
+   "bytes": {
+    "glb": 600408,
+    "fbx": 320796,
+    "obj": 811582,
+    "mtl": 422,
+    "png": 1054091
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 168,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "terracotta-amphora-rack",
+   "name_zh": "红陶双耳尖底瓶与木架组",
+   "name_en": "Terracotta Amphora Rack",
+   "category": "储藏",
+   "description": "红陶双耳尖底瓶与木架组（Terracotta Amphora Rack）：橡木架上四只 1 m 红陶尖底双耳瓶（底部托环、肩部木圈固定，深色腰带与口沿），架前一只横卧在木托上的大瓶，旁边两只小双耳瓶和一只红陶浅碗",
+   "appearance": "橡木架上四只 1 m 红陶尖底双耳瓶（底部托环、肩部木圈固定，深色腰带与口沿），架前一只横卧在木托上的大瓶，旁边两只小双耳瓶和一只红陶浅碗",
+   "dimensions": {
+    "x": 2.7392,
+    "y": 1.18,
+    "z": 1.138,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2739.2,
+    1138.0,
+    1180.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 10612,
+   "vertices": 11007,
+   "materials": 5,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "terracotta",
+    "mosaic_black",
+    "terracotta_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/terracotta-amphora-rack/terracotta-amphora-rack.glb",
+    "fbx": "models/terracotta-amphora-rack/terracotta-amphora-rack.fbx",
+    "obj": "models/terracotta-amphora-rack/terracotta-amphora-rack.obj",
+    "mtl": "models/terracotta-amphora-rack/terracotta-amphora-rack.mtl",
+    "png": "models/terracotta-amphora-rack/terracotta-amphora-rack.png"
+   },
+   "bytes": {
+    "glb": 420900,
+    "fbx": 243212,
+    "obj": 574785,
+    "mtl": 967,
+    "png": 1129069
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 60,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "bronze-tripod-brazier",
+   "name_zh": "青铜三足炭火盆与余烬",
+   "name_en": "Bronze Tripod Brazier with Embers",
+   "category": "灯火",
+   "description": "青铜三足炭火盆与余烬（Bronze Tripod Brazier with Embers）：三条 S 形兽爪青铜腿（膝部兽首装饰）与环形拉撑、中心立杆和松果吊饰，宽口青铜火盆带珠串口沿和两侧吊环；盆中炭块堆、自发光余烬和小火苗",
+   "appearance": "三条 S 形兽爪青铜腿（膝部兽首装饰）与环形拉撑、中心立杆和松果吊饰，宽口青铜火盆带珠串口沿和两侧吊环；盆中炭块堆、自发光余烬和小火苗",
+   "dimensions": {
+    "x": 1.12,
+    "y": 1.016,
+    "z": 0.968,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1120.0,
+    968.0,
+    1016.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 11496,
+   "vertices": 15948,
+   "materials": 5,
+   "material_names": [
+    "bronze_patina",
+    "bronze_aged",
+    "ember",
+    "coal",
+    "lamp_flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/bronze-tripod-brazier/bronze-tripod-brazier.glb",
+    "fbx": "models/bronze-tripod-brazier/bronze-tripod-brazier.fbx",
+    "obj": "models/bronze-tripod-brazier/bronze-tripod-brazier.obj",
+    "mtl": "models/bronze-tripod-brazier/bronze-tripod-brazier.mtl",
+    "png": "models/bronze-tripod-brazier/bronze-tripod-brazier.png"
+   },
+   "bytes": {
+    "glb": 584624,
+    "fbx": 313212,
+    "obj": 815739,
+    "mtl": 963,
+    "png": 1146342
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 143,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 139.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "roman-oil-lamp-candelabrum",
+   "name_zh": "古罗马青铜高脚油灯台",
+   "name_en": "Roman Bronze Oil Lamp Candelabrum",
+   "category": "灯火",
+   "description": "古罗马青铜高脚油灯台（Roman Bronze Oil Lamp Candelabrum）：1.5 m 青铜灯台：三只兽爪足与叶饰、带四个节环和凹槽段的细柱，顶部托盘上一盏点燃的罗马油灯；四条弯臂各用 7 节小链吊一盏小油灯，灯芯有自发光火苗",
+   "appearance": "1.5 m 青铜灯台：三只兽爪足与叶饰、带四个节环和凹槽段的细柱，顶部托盘上一盏点燃的罗马油灯；四条弯臂各用 7 节小链吊一盏小油灯，灯芯有自发光火苗",
+   "dimensions": {
+    "x": 0.6621,
+    "y": 1.6334,
+    "z": 0.6871,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    662.1,
+    687.1,
+    1633.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 9488,
+   "vertices": 11838,
+   "materials": 4,
+   "material_names": [
+    "bronze_aged",
+    "bronze_patina",
+    "coal",
+    "lamp_flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.glb",
+    "fbx": "models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.fbx",
+    "obj": "models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.obj",
+    "mtl": "models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.mtl",
+    "png": "models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.png"
+   },
+   "bytes": {
+    "glb": 440008,
+    "fbx": 222892,
+    "obj": 550492,
+    "mtl": 784,
+    "png": 1089476
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 87,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 142.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "marble-labrum-washbasin",
+   "name_zh": "大理石高脚浅口净手盆",
+   "name_en": "Marble Labrum Washbasin",
+   "category": "浴场设施",
+   "description": "大理石高脚浅口净手盆（Marble Labrum Washbasin）：方形大理石基座与车削瓶形立柱（20 道凸棱），直径 1.6 m 浅口圆盆，盆底外侧一圈 32 道放射凸棱、口沿圆线脚；盆内半透明水面、中心青铜喷泉柱和八道抛物线水流",
+   "appearance": "方形大理石基座与车削瓶形立柱（20 道凸棱），直径 1.6 m 浅口圆盆，盆底外侧一圈 32 道放射凸棱、口沿圆线脚；盆内半透明水面、中心青铜喷泉柱和八道抛物线水流",
+   "dimensions": {
+    "x": 1.622,
+    "y": 1.1917,
+    "z": 1.622,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1622.0,
+    1622.0,
+    1191.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8540,
+   "vertices": 8646,
+   "materials": 4,
+   "material_names": [
+    "marble_cream",
+    "marble_white",
+    "water_clear",
+    "bronze_patina"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/marble-labrum-washbasin/marble-labrum-washbasin.glb",
+    "fbx": "models/marble-labrum-washbasin/marble-labrum-washbasin.fbx",
+    "obj": "models/marble-labrum-washbasin/marble-labrum-washbasin.obj",
+    "mtl": "models/marble-labrum-washbasin/marble-labrum-washbasin.mtl",
+    "png": "models/marble-labrum-washbasin/marble-labrum-washbasin.png"
+   },
+   "bytes": {
+    "glb": 332004,
+    "fbx": 221340,
+    "obj": 560436,
+    "mtl": 795,
+    "png": 1111430
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 68,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 155.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "hypocaust-heating-section",
+   "name_zh": "古罗马地暖火炕砖柱剖面模块",
+   "name_en": "Roman Hypocaust Section",
+   "category": "建筑剖面",
+   "description": "古罗马地暖火炕砖柱剖面模块（Roman Hypocaust Section）：1.8 m 剖面模块：灰浆地面上 4×4 砖柱（砖块与灰浆层交替、顶部方砖），其上大方砖与混凝土层和马赛克地面（左前角剖开露出砖柱），后墙排烟陶管与灰浆层，侧面砖拱炉口，砖柱间炭火余烬与火苗",
+   "appearance": "1.8 m 剖面模块：灰浆地面上 4×4 砖柱（砖块与灰浆层交替、顶部方砖），其上大方砖与混凝土层和马赛克地面（左前角剖开露出砖柱），后墙排烟陶管与灰浆层，侧面砖拱炉口，砖柱间炭火余烬与火苗",
+   "dimensions": {
+    "x": 1.9,
+    "y": 1.6,
+    "z": 1.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1900.0,
+    1820.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7892,
+   "vertices": 15168,
+   "materials": 11,
+   "material_names": [
+    "mortar",
+    "brick_red",
+    "terracotta",
+    "mosaic_white",
+    "mosaic_black",
+    "mosaic_red",
+    "mosaic_gold",
+    "mosaic_blue",
+    "coal",
+    "ember",
+    "lamp_flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/hypocaust-heating-section/hypocaust-heating-section.glb",
+    "fbx": "models/hypocaust-heating-section/hypocaust-heating-section.fbx",
+    "obj": "models/hypocaust-heating-section/hypocaust-heating-section.obj",
+    "mtl": "models/hypocaust-heating-section/hypocaust-heating-section.mtl",
+    "png": "models/hypocaust-heating-section/hypocaust-heating-section.png"
+   },
+   "bytes": {
+    "glb": 543692,
+    "fbx": 150236,
+    "obj": 413008,
+    "mtl": 2061,
+    "png": 1207340
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 470,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "carved-laurel-relief-stele",
+   "name_zh": "月桂花环浮雕大理石铭碑",
+   "name_en": "Carved Laurel Wreath Marble Stele",
+   "category": "纪念碑",
+   "description": "月桂花环浮雕大理石铭碑（Carved Laurel Wreath Marble Stele）：洞石底座上 1.6 m 白色大理石碑：边框线脚、檐口与三角山花（玫瑰花饰、三组棕叶顶饰），中央三圈月桂叶花环与浆果，底部花结和两条飘带，下方六行抽象铭文块（不含真实文字）",
+   "appearance": "洞石底座上 1.6 m 白色大理石碑：边框线脚、檐口与三角山花（玫瑰花饰、三组棕叶顶饰），中央三圈月桂叶花环与浆果，底部花结和两条飘带，下方六行抽象铭文块（不含真实文字）",
+   "dimensions": {
+    "x": 1.0,
+    "y": 2.33,
+    "z": 0.45,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1000.0,
+    450.0,
+    2330.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5016,
+   "vertices": 7654,
+   "materials": 4,
+   "material_names": [
+    "travertine",
+    "marble_white",
+    "marble_cream",
+    "marble_vein"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/carved-laurel-relief-stele/carved-laurel-relief-stele.glb",
+    "fbx": "models/carved-laurel-relief-stele/carved-laurel-relief-stele.fbx",
+    "obj": "models/carved-laurel-relief-stele/carved-laurel-relief-stele.obj",
+    "mtl": "models/carved-laurel-relief-stele/carved-laurel-relief-stele.mtl",
+    "png": "models/carved-laurel-relief-stele/carved-laurel-relief-stele.png"
+   },
+   "bytes": {
+    "glb": 279052,
+    "fbx": 173708,
+    "obj": 423806,
+    "mtl": 791,
+    "png": 1060965
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 160,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 153.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "anointing-table-oil-vials",
+   "name_zh": "大理石按摩抹油台与香油玻璃瓶组",
+   "name_en": "Marble Anointing Table with Oil Vials",
+   "category": "浴场设施",
+   "description": "大理石按摩抹油台与香油玻璃瓶组（Marble Anointing Table with Oil Vials）：1.9 m 白色大理石台面，两端 S 形雕花支座（涡卷、兽爪足、花饰），下层搁板上六只半透明玻璃香油瓶（琥珀色香油）；台面上叠好的亚麻巾与卷巾、青铜圆油壶与吊环、青铜刮身器、盛油铜碗和海绵",
+   "appearance": "1.9 m 白色大理石台面，两端 S 形雕花支座（涡卷、兽爪足、花饰），下层搁板上六只半透明玻璃香油瓶（琥珀色香油）；台面上叠好的亚麻巾与卷巾、青铜圆油壶与吊环、青铜刮身器、盛油铜碗和海绵",
+   "dimensions": {
+    "x": 1.9,
+    "y": 1.138,
+    "z": 0.765,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1900.0,
+    765.0,
+    1138.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7188,
+   "vertices": 7502,
+   "materials": 10,
+   "material_names": [
+    "marble_white",
+    "marble_vein",
+    "marble_cream",
+    "linen",
+    "pot_cream",
+    "glass_roman",
+    "oil_amber",
+    "oak",
+    "bronze_aged",
+    "sponge"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/anointing-table-oil-vials/anointing-table-oil-vials.glb",
+    "fbx": "models/anointing-table-oil-vials/anointing-table-oil-vials.fbx",
+    "obj": "models/anointing-table-oil-vials/anointing-table-oil-vials.obj",
+    "mtl": "models/anointing-table-oil-vials/anointing-table-oil-vials.mtl",
+    "png": "models/anointing-table-oil-vials/anointing-table-oil-vials.png"
+   },
+   "bytes": {
+    "glb": 293008,
+    "fbx": 185468,
+    "obj": 416650,
+    "mtl": 1877,
+    "png": 1091736
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 57,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "arched-bronze-bath-gate",
+   "name_zh": "拱形青铜雕花浴场大门",
+   "name_en": "Arched Bronze Bathhouse Gate",
+   "category": "建筑",
+   "description": "拱形青铜雕花浴场大门（Arched Bronze Bathhouse Gate）：大理石门框：两侧带凹槽壁柱的方墩、11 块楔石拱券与檐口；两扇青铜门各 6 块凸起镶板（中心圆饰）、33 颗门钉和兽首门环，上方半圆形青铜放射状格栅",
+   "appearance": "大理石门框：两侧带凹槽壁柱的方墩、11 块楔石拱券与檐口；两扇青铜门各 6 块凸起镶板（中心圆饰）、33 颗门钉和兽首门环，上方半圆形青铜放射状格栅",
+   "dimensions": {
+    "x": 4.0,
+    "y": 4.65,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4000.0,
+    1200.0,
+    4650.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 10344,
+   "vertices": 13990,
+   "materials": 6,
+   "material_names": [
+    "travertine",
+    "marble_white",
+    "marble_cream",
+    "marble_vein",
+    "bronze_aged",
+    "bronze_patina"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/arched-bronze-bath-gate/arched-bronze-bath-gate.glb",
+    "fbx": "models/arched-bronze-bath-gate/arched-bronze-bath-gate.fbx",
+    "obj": "models/arched-bronze-bath-gate/arched-bronze-bath-gate.obj",
+    "mtl": "models/arched-bronze-bath-gate/arched-bronze-bath-gate.mtl",
+    "png": "models/arched-bronze-bath-gate/arched-bronze-bath-gate.png"
+   },
+   "bytes": {
+    "glb": 515648,
+    "fbx": 240860,
+    "obj": 589183,
+    "mtl": 1163,
+    "png": 1167166
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 166,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 148.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "courtyard-marble-sundial",
+   "name_zh": "庭院大理石日晷仪台座",
+   "name_en": "Courtyard Marble Sundial",
+   "category": "庭院设施",
+   "description": "庭院大理石日晷仪台座（Courtyard Marble Sundial）：两级洞石台阶与方座，车削立柱带凹槽段、八片莨苕叶和花饰，顶部圆形日晷盘：青铜外圈、40 粒珠串、13 条青铜时刻线与端点、三角形青铜晷针",
+   "appearance": "两级洞石台阶与方座，车削立柱带凹槽段、八片莨苕叶和花饰，顶部圆形日晷盘：青铜外圈、40 粒珠串、13 条青铜时刻线与端点、三角形青铜晷针",
+   "dimensions": {
+    "x": 1.3,
+    "y": 1.37,
+    "z": 1.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1300.0,
+    1300.0,
+    1370.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6248,
+   "vertices": 8144,
+   "materials": 5,
+   "material_names": [
+    "travertine",
+    "marble_white",
+    "marble_vein",
+    "marble_cream",
+    "bronze_aged"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/courtyard-marble-sundial/courtyard-marble-sundial.glb",
+    "fbx": "models/courtyard-marble-sundial/courtyard-marble-sundial.fbx",
+    "obj": "models/courtyard-marble-sundial/courtyard-marble-sundial.obj",
+    "mtl": "models/courtyard-marble-sundial/courtyard-marble-sundial.mtl",
+    "png": "models/courtyard-marble-sundial/courtyard-marble-sundial.png"
+   },
+   "bytes": {
+    "glb": 303124,
+    "fbx": 146876,
+    "obj": 360213,
+    "mtl": 976,
+    "png": 1044075
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 92,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "roman-arched-wall-niche",
+   "name_zh": "拱形壁龛与彩陶花瓶陈设",
+   "name_en": "Roman Arched Wall Niche with Painted Vase",
+   "category": "建筑",
+   "description": "拱形壁龛与彩陶花瓶陈设（Roman Arched Wall Niche with Painted Vase）：米黄大理石墙段：半圆形龛壁与蓝色马赛克贝壳形穹顶（7 道金色肋），拱缘、拱心石与两侧凹槽壁柱，顶部檐口和三角山花；龛内半圆搁板上一只彩绘双耳陶瓶（黑、蓝、米色色带）和两只盛果小碗",
+   "appearance": "米黄大理石墙段：半圆形龛壁与蓝色马赛克贝壳形穹顶（7 道金色肋），拱缘、拱心石与两侧凹槽壁柱，顶部檐口和三角山花；龛内半圆搁板上一只彩绘双耳陶瓶（黑、蓝、米色色带）和两只盛果小碗",
+   "dimensions": {
+    "x": 2.0,
+    "y": 2.85,
+    "z": 0.63,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2000.0,
+    630.0,
+    2850.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5232,
+   "vertices": 5926,
+   "materials": 11,
+   "material_names": [
+    "marble_white",
+    "marble_cream",
+    "mosaic_blue",
+    "mosaic_gold",
+    "marble_vein",
+    "terracotta",
+    "pot_cream",
+    "mosaic_black",
+    "glaze_blue",
+    "herb_green",
+    "cherry_fruit"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/roman-arched-wall-niche/roman-arched-wall-niche.glb",
+    "fbx": "models/roman-arched-wall-niche/roman-arched-wall-niche.fbx",
+    "obj": "models/roman-arched-wall-niche/roman-arched-wall-niche.obj",
+    "mtl": "models/roman-arched-wall-niche/roman-arched-wall-niche.mtl",
+    "png": "models/roman-arched-wall-niche/roman-arched-wall-niche.png"
+   },
+   "bytes": {
+    "glb": 231672,
+    "fbx": 152604,
+    "obj": 348482,
+    "mtl": 2083,
+    "png": 1090149
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 40,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 153.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "mosaic-tiled-drain-grate",
+   "name_zh": "马赛克地砖青铜排水格栅模块",
+   "name_en": "Mosaic Floor Tile with Bronze Drain",
+   "category": "地面模块",
+   "description": "马赛克地砖青铜排水格栅模块（Mosaic Floor Tile with Bronze Drain）：1.2 m 见方地面模块：20×20 马赛克砖（黑框、黑白棋格边、红色回字带、蓝色菱形、金色点饰），中央青铜圆形排水格栅（外框、双圈同心环、六条十字放射条、中心凸钮与四颗铆钉）",
+   "appearance": "1.2 m 见方地面模块：20×20 马赛克砖（黑框、黑白棋格边、红色回字带、蓝色菱形、金色点饰），中央青铜圆形排水格栅（外框、双圈同心环、六条十字放射条、中心凸钮与四颗铆钉）",
+   "dimensions": {
+    "x": 1.2,
+    "y": 0.136,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1200.0,
+    1200.0,
+    136.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6244,
+   "vertices": 10706,
+   "materials": 9,
+   "material_names": [
+    "mortar",
+    "mosaic_black",
+    "mosaic_white",
+    "mosaic_red",
+    "mosaic_blue",
+    "mosaic_gold",
+    "coal",
+    "bronze_patina",
+    "bronze_aged"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.glb",
+    "fbx": "models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.fbx",
+    "obj": "models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.obj",
+    "mtl": "models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.mtl",
+    "png": "models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.png"
+   },
+   "bytes": {
+    "glb": 388912,
+    "fbx": 114908,
+    "obj": 324254,
+    "mtl": 1705,
+    "png": 1085479
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 366,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 154.1
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}

@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T06:38:58.000Z",
+  "generatedAt": "2026-12-17T06:48:11.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 119,
-  "modelCount": 1676,
+  "packCount": 120,
+  "modelCount": 1692,
   "formatTotals": {
-    "glb": 1676,
+    "glb": 1692,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1394,
-    "obj": 1394
+    "fbx": 1410,
+    "obj": 1410
   },
   "packs": [
     {
@@ -65343,6 +65343,633 @@
             "fbx": 93084,
             "obj": 211618,
             "mtl": 2051
+          }
+        }
+      ]
+    },
+    {
+      "id": "ancient-roman-bathhouse-pack",
+      "name": "古罗马浴场与大理石柱廊 3D 资产包",
+      "nameEn": "Ancient Roman Bathhouse and Marble Colonnade 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:38 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 131870,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "ancient-roman-bathhouse-pack/corinthian-marble-archway",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "corinthian-marble-archway",
+          "name": "科林斯柱式大理石拱门廊",
+          "nameEn": "Corinthian Marble Archway",
+          "description": "科林斯柱式大理石拱门廊（Corinthian Marble Archway）：洞石台基上两座方墩托起 13 块楔石组成的半圆拱（深色拱心石、拱缘线脚），墩前立两根凹槽科林斯柱：方座、阿提卡柱础、两圈莨苕叶与涡卷柱头；上方三层额枋、带玫瑰花饰与垂花环的檐壁、齿饰和多层檐口",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 4100,
+            "y": 1600,
+            "z": 5170.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/corinthian-marble-archway/corinthian-marble-archway.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/corinthian-marble-archway/corinthian-marble-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/corinthian-marble-archway/corinthian-marble-archway.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/corinthian-marble-archway/corinthian-marble-archway.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/corinthian-marble-archway/corinthian-marble-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 631736,
+            "fbx": 323260,
+            "obj": 823624,
+            "mtl": 791
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/mosaic-plunge-pool",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "mosaic-plunge-pool",
+          "name": "马赛克拼砖下沉式浴池",
+          "nameEn": "Mosaic Plunge Pool",
+          "description": "马赛克拼砖下沉式浴池（Mosaic Plunge Pool）：3.4 m 方形浴池：米黄大理石池壁与白色压顶，池底 13×13 红蓝金白几何马赛克（黑框、波点边、中心金色菱花），池壁两道波浪纹马赛克腰线，半透明池水，三级入水台阶与青铜扶手，后壁青铜兽面出水口与水流",
+          "category": "浴场设施",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3500,
+            "y": 3500,
+            "z": 1391,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6256,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/mosaic-plunge-pool/mosaic-plunge-pool.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/mosaic-plunge-pool/mosaic-plunge-pool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/mosaic-plunge-pool/mosaic-plunge-pool.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/mosaic-plunge-pool/mosaic-plunge-pool.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/mosaic-plunge-pool/mosaic-plunge-pool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 405208,
+            "fbx": 129260,
+            "obj": 334866,
+            "mtl": 2270
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/lion-head-bronze-fountain",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "lion-head-bronze-fountain",
+          "name": "狮首青铜壁泉与石槽",
+          "nameEn": "Lion Head Bronze Wall Fountain",
+          "description": "狮首青铜壁泉与石槽（Lion Head Bronze Wall Fountain）：米黄大理石壁板配白色边框与三角山花，中央氧化绿锈青铜狮首：两圈鬃毛、眼眉、鼻吻与胡须，口衔青铜出水管，水流落入前方白色大理石水槽；槽前面 S 形波纹饰带与圆形花饰，槽内半透明水面",
+          "category": "浴场设施",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1600,
+            "y": 1110,
+            "z": 2380,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/lion-head-bronze-fountain/lion-head-bronze-fountain.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/lion-head-bronze-fountain/lion-head-bronze-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/lion-head-bronze-fountain/lion-head-bronze-fountain.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/lion-head-bronze-fountain/lion-head-bronze-fountain.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/lion-head-bronze-fountain/lion-head-bronze-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214544,
+            "fbx": 119612,
+            "obj": 281523,
+            "mtl": 1533
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/fluted-marble-column",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "fluted-marble-column",
+          "name": "凹槽纹大理石廊柱与柱础",
+          "nameEn": "Fluted Ionic Marble Column",
+          "description": "凹槽纹大理石廊柱与柱础（Fluted Ionic Marble Column）：两级洞石台阶、方形柱基与阿提卡柱础，4 m 高 24 道凹槽柱身配上下圆环线脚，爱奥尼柱头（卵箭饰、枕形、前后四个涡卷、柱冠板），顶上带三层额枋线脚的檐部残段",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1500,
+            "y": 1500,
+            "z": 5222,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/fluted-marble-column/fluted-marble-column.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/fluted-marble-column/fluted-marble-column.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/fluted-marble-column/fluted-marble-column.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/fluted-marble-column/fluted-marble-column.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/fluted-marble-column/fluted-marble-column.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301300,
+            "fbx": 176700,
+            "obj": 445956,
+            "mtl": 606
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/travertine-curved-bench",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "travertine-curved-bench",
+          "name": "洞石弧形雕花长凳",
+          "nameEn": "Travertine Curved Exedra Bench",
+          "description": "洞石弧形雕花长凳（Travertine Curved Exedra Bench）：140° 半圆形洞石长凳（直径约 4.2 m）：深色弧形台基，四个兽爪 S 形凳腿（两侧圆形花饰），坐面前缘珠串线脚，弧形靠背带 9 朵玫瑰花饰、顶部圆形扶栏和两端涡卷",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 4443.3,
+            "y": 1924.7,
+            "z": 1202,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12610,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/travertine-curved-bench/travertine-curved-bench.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/travertine-curved-bench/travertine-curved-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/travertine-curved-bench/travertine-curved-bench.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/travertine-curved-bench/travertine-curved-bench.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/travertine-curved-bench/travertine-curved-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 600408,
+            "fbx": 320796,
+            "obj": 811582,
+            "mtl": 422
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/terracotta-amphora-rack",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "terracotta-amphora-rack",
+          "name": "红陶双耳尖底瓶与木架组",
+          "nameEn": "Terracotta Amphora Rack",
+          "description": "红陶双耳尖底瓶与木架组（Terracotta Amphora Rack）：橡木架上四只 1 m 红陶尖底双耳瓶（底部托环、肩部木圈固定，深色腰带与口沿），架前一只横卧在木托上的大瓶，旁边两只小双耳瓶和一只红陶浅碗",
+          "category": "储藏",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2739.2,
+            "y": 1138,
+            "z": 1180,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/terracotta-amphora-rack/terracotta-amphora-rack.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/terracotta-amphora-rack/terracotta-amphora-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/terracotta-amphora-rack/terracotta-amphora-rack.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/terracotta-amphora-rack/terracotta-amphora-rack.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/terracotta-amphora-rack/terracotta-amphora-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 420900,
+            "fbx": 243212,
+            "obj": 574785,
+            "mtl": 967
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/bronze-tripod-brazier",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "bronze-tripod-brazier",
+          "name": "青铜三足炭火盆与余烬",
+          "nameEn": "Bronze Tripod Brazier with Embers",
+          "description": "青铜三足炭火盆与余烬（Bronze Tripod Brazier with Embers）：三条 S 形兽爪青铜腿（膝部兽首装饰）与环形拉撑、中心立杆和松果吊饰，宽口青铜火盆带珠串口沿和两侧吊环；盆中炭块堆、自发光余烬和小火苗",
+          "category": "灯火",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1120,
+            "y": 968,
+            "z": 1016,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/bronze-tripod-brazier/bronze-tripod-brazier.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/bronze-tripod-brazier/bronze-tripod-brazier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/bronze-tripod-brazier/bronze-tripod-brazier.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/bronze-tripod-brazier/bronze-tripod-brazier.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/bronze-tripod-brazier/bronze-tripod-brazier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 584624,
+            "fbx": 313212,
+            "obj": 815739,
+            "mtl": 963
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/roman-oil-lamp-candelabrum",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "roman-oil-lamp-candelabrum",
+          "name": "古罗马青铜高脚油灯台",
+          "nameEn": "Roman Bronze Oil Lamp Candelabrum",
+          "description": "古罗马青铜高脚油灯台（Roman Bronze Oil Lamp Candelabrum）：1.5 m 青铜灯台：三只兽爪足与叶饰、带四个节环和凹槽段的细柱，顶部托盘上一盏点燃的罗马油灯；四条弯臂各用 7 节小链吊一盏小油灯，灯芯有自发光火苗",
+          "category": "灯火",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 662.1,
+            "y": 687.1,
+            "z": 1633.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/roman-oil-lamp-candelabrum/roman-oil-lamp-candelabrum.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 440008,
+            "fbx": 222892,
+            "obj": 550492,
+            "mtl": 784
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/marble-labrum-washbasin",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "marble-labrum-washbasin",
+          "name": "大理石高脚浅口净手盆",
+          "nameEn": "Marble Labrum Washbasin",
+          "description": "大理石高脚浅口净手盆（Marble Labrum Washbasin）：方形大理石基座与车削瓶形立柱（20 道凸棱），直径 1.6 m 浅口圆盆，盆底外侧一圈 32 道放射凸棱、口沿圆线脚；盆内半透明水面、中心青铜喷泉柱和八道抛物线水流",
+          "category": "浴场设施",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1622,
+            "y": 1622,
+            "z": 1191.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8540,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/marble-labrum-washbasin/marble-labrum-washbasin.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/marble-labrum-washbasin/marble-labrum-washbasin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/marble-labrum-washbasin/marble-labrum-washbasin.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/marble-labrum-washbasin/marble-labrum-washbasin.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/marble-labrum-washbasin/marble-labrum-washbasin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332004,
+            "fbx": 221340,
+            "obj": 560436,
+            "mtl": 795
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/hypocaust-heating-section",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "hypocaust-heating-section",
+          "name": "古罗马地暖火炕砖柱剖面模块",
+          "nameEn": "Roman Hypocaust Section",
+          "description": "古罗马地暖火炕砖柱剖面模块（Roman Hypocaust Section）：1.8 m 剖面模块：灰浆地面上 4×4 砖柱（砖块与灰浆层交替、顶部方砖），其上大方砖与混凝土层和马赛克地面（左前角剖开露出砖柱），后墙排烟陶管与灰浆层，侧面砖拱炉口，砖柱间炭火余烬与火苗",
+          "category": "建筑剖面",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1900,
+            "y": 1820,
+            "z": 1600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/hypocaust-heating-section/hypocaust-heating-section.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/hypocaust-heating-section/hypocaust-heating-section.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/hypocaust-heating-section/hypocaust-heating-section.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/hypocaust-heating-section/hypocaust-heating-section.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/hypocaust-heating-section/hypocaust-heating-section.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 543692,
+            "fbx": 150236,
+            "obj": 413008,
+            "mtl": 2061
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/carved-laurel-relief-stele",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "carved-laurel-relief-stele",
+          "name": "月桂花环浮雕大理石铭碑",
+          "nameEn": "Carved Laurel Wreath Marble Stele",
+          "description": "月桂花环浮雕大理石铭碑（Carved Laurel Wreath Marble Stele）：洞石底座上 1.6 m 白色大理石碑：边框线脚、檐口与三角山花（玫瑰花饰、三组棕叶顶饰），中央三圈月桂叶花环与浆果，底部花结和两条飘带，下方六行抽象铭文块（不含真实文字）",
+          "category": "纪念碑",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1000,
+            "y": 450,
+            "z": 2330,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/carved-laurel-relief-stele/carved-laurel-relief-stele.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/carved-laurel-relief-stele/carved-laurel-relief-stele.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/carved-laurel-relief-stele/carved-laurel-relief-stele.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/carved-laurel-relief-stele/carved-laurel-relief-stele.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/carved-laurel-relief-stele/carved-laurel-relief-stele.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279052,
+            "fbx": 173708,
+            "obj": 423806,
+            "mtl": 791
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/anointing-table-oil-vials",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "anointing-table-oil-vials",
+          "name": "大理石按摩抹油台与香油玻璃瓶组",
+          "nameEn": "Marble Anointing Table with Oil Vials",
+          "description": "大理石按摩抹油台与香油玻璃瓶组（Marble Anointing Table with Oil Vials）：1.9 m 白色大理石台面，两端 S 形雕花支座（涡卷、兽爪足、花饰），下层搁板上六只半透明玻璃香油瓶（琥珀色香油）；台面上叠好的亚麻巾与卷巾、青铜圆油壶与吊环、青铜刮身器、盛油铜碗和海绵",
+          "category": "浴场设施",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1900,
+            "y": 765,
+            "z": 1138,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/anointing-table-oil-vials/anointing-table-oil-vials.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/anointing-table-oil-vials/anointing-table-oil-vials.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/anointing-table-oil-vials/anointing-table-oil-vials.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/anointing-table-oil-vials/anointing-table-oil-vials.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/anointing-table-oil-vials/anointing-table-oil-vials.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293008,
+            "fbx": 185468,
+            "obj": 416650,
+            "mtl": 1877
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/arched-bronze-bath-gate",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "arched-bronze-bath-gate",
+          "name": "拱形青铜雕花浴场大门",
+          "nameEn": "Arched Bronze Bathhouse Gate",
+          "description": "拱形青铜雕花浴场大门（Arched Bronze Bathhouse Gate）：大理石门框：两侧带凹槽壁柱的方墩、11 块楔石拱券与檐口；两扇青铜门各 6 块凸起镶板（中心圆饰）、33 颗门钉和兽首门环，上方半圆形青铜放射状格栅",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 4000,
+            "y": 1200,
+            "z": 4650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/arched-bronze-bath-gate/arched-bronze-bath-gate.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/arched-bronze-bath-gate/arched-bronze-bath-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/arched-bronze-bath-gate/arched-bronze-bath-gate.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/arched-bronze-bath-gate/arched-bronze-bath-gate.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/arched-bronze-bath-gate/arched-bronze-bath-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 515648,
+            "fbx": 240860,
+            "obj": 589183,
+            "mtl": 1163
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/courtyard-marble-sundial",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "courtyard-marble-sundial",
+          "name": "庭院大理石日晷仪台座",
+          "nameEn": "Courtyard Marble Sundial",
+          "description": "庭院大理石日晷仪台座（Courtyard Marble Sundial）：两级洞石台阶与方座，车削立柱带凹槽段、八片莨苕叶和花饰，顶部圆形日晷盘：青铜外圈、40 粒珠串、13 条青铜时刻线与端点、三角形青铜晷针",
+          "category": "庭院设施",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1300,
+            "y": 1300,
+            "z": 1370,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/courtyard-marble-sundial/courtyard-marble-sundial.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/courtyard-marble-sundial/courtyard-marble-sundial.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/courtyard-marble-sundial/courtyard-marble-sundial.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/courtyard-marble-sundial/courtyard-marble-sundial.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/courtyard-marble-sundial/courtyard-marble-sundial.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303124,
+            "fbx": 146876,
+            "obj": 360213,
+            "mtl": 976
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/roman-arched-wall-niche",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "roman-arched-wall-niche",
+          "name": "拱形壁龛与彩陶花瓶陈设",
+          "nameEn": "Roman Arched Wall Niche with Painted Vase",
+          "description": "拱形壁龛与彩陶花瓶陈设（Roman Arched Wall Niche with Painted Vase）：米黄大理石墙段：半圆形龛壁与蓝色马赛克贝壳形穹顶（7 道金色肋），拱缘、拱心石与两侧凹槽壁柱，顶部檐口和三角山花；龛内半圆搁板上一只彩绘双耳陶瓶（黑、蓝、米色色带）和两只盛果小碗",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2000,
+            "y": 630,
+            "z": 2850,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5232,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/roman-arched-wall-niche/roman-arched-wall-niche.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/roman-arched-wall-niche/roman-arched-wall-niche.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/roman-arched-wall-niche/roman-arched-wall-niche.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/roman-arched-wall-niche/roman-arched-wall-niche.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/roman-arched-wall-niche/roman-arched-wall-niche.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231672,
+            "fbx": 152604,
+            "obj": 348482,
+            "mtl": 2083
+          }
+        },
+        {
+          "id": "ancient-roman-bathhouse-pack/mosaic-tiled-drain-grate",
+          "packId": "ancient-roman-bathhouse-pack",
+          "packName": "古罗马浴场与大理石柱廊 3D 资产包",
+          "slug": "mosaic-tiled-drain-grate",
+          "name": "马赛克地砖青铜排水格栅模块",
+          "nameEn": "Mosaic Floor Tile with Bronze Drain",
+          "description": "马赛克地砖青铜排水格栅模块（Mosaic Floor Tile with Bronze Drain）：1.2 m 见方地面模块：20×20 马赛克砖（黑框、黑白棋格边、红色回字带、蓝色菱形、金色点饰），中央青铜圆形排水格栅（外框、双圈同心环、六条十字放射条、中心凸钮与四颗铆钉）",
+          "category": "地面模块",
+          "material": "PBR metallic-roughness（多材质槽：乳白/米黄大理石、洞石、红陶、砖与灰浆、红蓝金白黑青马赛克、亚麻为非金属，氧化绿锈青铜与古铜为金属度 0.6–0.9；池水、水流与玻璃香油瓶为 alpha 混合；炭火余烬、火苗与油灯焰带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1200,
+            "y": 1200,
+            "z": 136,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ancient-roman-bathhouse-pack/models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.png",
+          "formats": {
+            "glb": "../ancient-roman-bathhouse-pack/models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ancient-roman-bathhouse-pack/models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.fbx",
+            "obj": "../ancient-roman-bathhouse-pack/models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.obj",
+            "mtl": "../ancient-roman-bathhouse-pack/models/mosaic-tiled-drain-grate/mosaic-tiled-drain-grate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 388912,
+            "fbx": 114908,
+            "obj": 324254,
+            "mtl": 1705
           }
         }
       ]
