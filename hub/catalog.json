@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T08:27:02.000Z",
+  "generatedAt": "2026-12-17T08:35:43.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 130,
-  "modelCount": 1852,
+  "packCount": 131,
+  "modelCount": 1868,
   "formatTotals": {
-    "glb": 1852,
+    "glb": 1868,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1570,
-    "obj": 1570
+    "fbx": 1586,
+    "obj": 1586
   },
   "packs": [
     {
@@ -72240,6 +72240,633 @@
             "fbx": 285852,
             "obj": 701431,
             "mtl": 1165
+          }
+        }
+      ]
+    },
+    {
+      "id": "watchmaker-horology-atelier-pack",
+      "name": "古典制表师工坊与机械钟表机芯 3D 资产包",
+      "nameEn": "Watchmaker Horology Atelier 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 16:02 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 102898,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "watchmaker-horology-atelier-pack/watchmaker-oak-workbench",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "watchmaker-oak-workbench",
+          "name": "实木制表师工作台",
+          "nameEn": "Watchmaker Oak Workbench",
+          "description": "实木制表师工作台（Watchmaker Oak Workbench）：四条橡木腿与横撑、台下镂空，板条搁脚架，桃花心木三面护边，右侧悬挂三层抽屉与左侧两只薄抽屉（黄铜拉手朝前），皮革扶手托，绿丝绒零件盘与齿轮、机芯、螺丝刀、镊子、放大镜，后挡板小工具架。静态模型，5 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1560,
+            "y": 770,
+            "z": 1225,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/watchmaker-oak-workbench/watchmaker-oak-workbench.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/watchmaker-oak-workbench/watchmaker-oak-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/watchmaker-oak-workbench/watchmaker-oak-workbench.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/watchmaker-oak-workbench/watchmaker-oak-workbench.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/watchmaker-oak-workbench/watchmaker-oak-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 469548,
+            "fbx": 222220,
+            "obj": 617408,
+            "mtl": 2746
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/brass-tower-clock-escapement",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "brass-tower-clock-escapement",
+          "name": "黄铜钟楼擒纵机芯",
+          "nameEn": "Brass Tower Clock Escapement",
+          "description": "黄铜钟楼擒纵机芯（Brass Tower Clock Escapement）：5 cm 薄胡桃木底板，四根细黄铜立柱与上下框架，四级镂空啮合齿轮（含钢擒纵轮）与小齿轴，绕绳卷筒与铁重锤，前置烤蓝钢锚形擒纵、长摆杆与黄铜摆锤。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "机芯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1000,
+            "y": 576,
+            "z": 1355,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/brass-tower-clock-escapement/brass-tower-clock-escapement.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/brass-tower-clock-escapement/brass-tower-clock-escapement.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/brass-tower-clock-escapement/brass-tower-clock-escapement.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/brass-tower-clock-escapement/brass-tower-clock-escapement.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/brass-tower-clock-escapement/brass-tower-clock-escapement.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 383436,
+            "fbx": 206796,
+            "obj": 552727,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/precision-horology-bench-lathe",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "precision-horology-bench-lathe",
+          "name": "精密制表小车床",
+          "nameEn": "Precision Horology Bench Lathe",
+          "description": "精密制表小车床（Precision Horology Bench Lathe）：5 cm 薄胡桃木底座，钢床身导轨，黄铜主轴箱、三爪卡盘与阶梯皮带轮，尾座与手轮，十字滑台与刀架，后置皮带轮齿轮传动，前方酒红丝绒刻刀盒。静态模型，7 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 800,
+            "y": 370,
+            "z": 344.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/precision-horology-bench-lathe/precision-horology-bench-lathe.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/precision-horology-bench-lathe/precision-horology-bench-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/precision-horology-bench-lathe/precision-horology-bench-lathe.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/precision-horology-bench-lathe/precision-horology-bench-lathe.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/precision-horology-bench-lathe/precision-horology-bench-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182924,
+            "fbx": 122668,
+            "obj": 244802,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/mahogany-grandfather-clock",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "mahogany-grandfather-clock",
+          "name": "红木雕花落地大摆钟",
+          "nameEn": "Mahogany Grandfather Clock",
+          "description": "红木雕花落地大摆钟（Mahogany Grandfather Clock）：红木底座与镂空钟身（侧板、背板、前框+玻璃门），内部可见长摆杆、黄铜摆锤与两只重锤，钟头珐琅表盘几何刻度与黑色指针，黄铜立柱与断山花顶饰。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 620,
+            "y": 400,
+            "z": 2495,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/mahogany-grandfather-clock/mahogany-grandfather-clock.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/mahogany-grandfather-clock/mahogany-grandfather-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/mahogany-grandfather-clock/mahogany-grandfather-clock.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/mahogany-grandfather-clock/mahogany-grandfather-clock.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/mahogany-grandfather-clock/mahogany-grandfather-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 163432,
+            "fbx": 112748,
+            "obj": 240765,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/articulated-magnifier-lamp",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "articulated-magnifier-lamp",
+          "name": "折臂放大镜制表台灯",
+          "nameEn": "Articulated Magnifier Lamp",
+          "description": "折臂放大镜制表台灯（Articulated Magnifier Lamp）：圆形胡桃木与黄铜底座，立柱，两段平行钢连杆折臂与黄铜关节、拉簧，放大镜灯头（黄铜环、透明镜片、暖白发光灯环、木把手），电缆。静态模型，3 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 349.8,
+            "y": 882.8,
+            "z": 624,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/articulated-magnifier-lamp/articulated-magnifier-lamp.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/articulated-magnifier-lamp/articulated-magnifier-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/articulated-magnifier-lamp/articulated-magnifier-lamp.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/articulated-magnifier-lamp/articulated-magnifier-lamp.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/articulated-magnifier-lamp/articulated-magnifier-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 233660,
+            "fbx": 172780,
+            "obj": 347088,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/velvet-pocket-watch-vitrine",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "velvet-pocket-watch-vitrine",
+          "name": "丝绒怀表陈列柜",
+          "nameEn": "Velvet Pocket Watch Vitrine",
+          "description": "丝绒怀表陈列柜（Velvet Pocket Watch Vitrine）：四条细胡桃木腿，黄铜细柱玻璃柜（前、侧玻璃透明可见），胡桃木背板，三层阶梯式绿/酒红丝绒斜托，十二枚金/钢怀表（珐琅表盘几何刻度、表冠、提环、表链）。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 680,
+            "y": 440,
+            "z": 1105,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13156,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/velvet-pocket-watch-vitrine/velvet-pocket-watch-vitrine.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/velvet-pocket-watch-vitrine/velvet-pocket-watch-vitrine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/velvet-pocket-watch-vitrine/velvet-pocket-watch-vitrine.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/velvet-pocket-watch-vitrine/velvet-pocket-watch-vitrine.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/velvet-pocket-watch-vitrine/velvet-pocket-watch-vitrine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 645240,
+            "fbx": 395932,
+            "obj": 958149,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/horology-parts-drawer-cabinet",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "horology-parts-drawer-cabinet",
+          "name": "精密零件分类木柜",
+          "nameEn": "Horology Parts Drawer Cabinet",
+          "description": "精密零件分类木柜（Horology Parts Drawer Cabinet）：桃花心木柜体与面框，正面 6×4 共 24 只抽屉面板（橡木/胡桃木交替），每只带黄铜杯形拉手和黄铜标签框，柜顶陈列齿轮样件。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 880,
+            "y": 516,
+            "z": 1354,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/horology-parts-drawer-cabinet/horology-parts-drawer-cabinet.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/horology-parts-drawer-cabinet/horology-parts-drawer-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/horology-parts-drawer-cabinet/horology-parts-drawer-cabinet.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/horology-parts-drawer-cabinet/horology-parts-drawer-cabinet.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/horology-parts-drawer-cabinet/horology-parts-drawer-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 397208,
+            "fbx": 168828,
+            "obj": 530936,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/glass-dome-torsion-clock",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "glass-dome-torsion-clock",
+          "name": "玻璃罩扭摆座钟",
+          "nameEn": "Glass Dome Torsion Clock",
+          "description": "玻璃罩扭摆座钟（Glass Dome Torsion Clock）：5 cm 薄胡桃木圆座与黄铜环，两根细立柱托起黄铜机芯，珐琅表盘几何刻度，悬丝下挂四球黄铜扭摆，透明玻璃钟罩。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 400,
+            "y": 400,
+            "z": 496.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5278,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/glass-dome-torsion-clock/glass-dome-torsion-clock.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/glass-dome-torsion-clock/glass-dome-torsion-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/glass-dome-torsion-clock/glass-dome-torsion-clock.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/glass-dome-torsion-clock/glass-dome-torsion-clock.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/glass-dome-torsion-clock/glass-dome-torsion-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 229136,
+            "fbx": 155804,
+            "obj": 371095,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/brass-mainspring-winder-vise",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "brass-mainspring-winder-vise",
+          "name": "发条卷绕器与台虎钳",
+          "nameEn": "Mainspring Winder & Vise",
+          "description": "发条卷绕器与台虎钳（Mainspring Winder & Vise）：5 cm 薄胡桃木台座，黄铜台虎钳（钢钳口、导杆、丝杆与 T 形手柄），双黄铜侧板发条卷绕器（发条盒、外露钢/黄铜齿轮、摇柄），镊子架与烤蓝发条卷。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 545,
+            "y": 337,
+            "z": 244.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/brass-mainspring-winder-vise/brass-mainspring-winder-vise.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/brass-mainspring-winder-vise/brass-mainspring-winder-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/brass-mainspring-winder-vise/brass-mainspring-winder-vise.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/brass-mainspring-winder-vise/brass-mainspring-winder-vise.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/brass-mainspring-winder-vise/brass-mainspring-winder-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194724,
+            "fbx": 123244,
+            "obj": 259255,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/moonphase-mechanical-dial-stand",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "moonphase-mechanical-dial-stand",
+          "name": "日月相机械表盘架",
+          "nameEn": "Moonphase Dial Stand",
+          "description": "日月相机械表盘架（Moonphase Dial Stand）：5 cm 薄桃花心木座，两根黄铜立柱与横梁，珐琅主盘与烤蓝钢月相窗（月亮、星点），两枚小副盘，下方外露三枚啮合传动齿轮。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 420,
+            "y": 240,
+            "z": 580,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/moonphase-mechanical-dial-stand/moonphase-mechanical-dial-stand.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/moonphase-mechanical-dial-stand/moonphase-mechanical-dial-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/moonphase-mechanical-dial-stand/moonphase-mechanical-dial-stand.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/moonphase-mechanical-dial-stand/moonphase-mechanical-dial-stand.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/moonphase-mechanical-dial-stand/moonphase-mechanical-dial-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 267164,
+            "fbx": 162780,
+            "obj": 382305,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/antique-chiming-carriage-clock",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "antique-chiming-carriage-clock",
+          "name": "黄铜旅行报时座钟",
+          "nameEn": "Chiming Carriage Clock",
+          "description": "黄铜旅行报时座钟（Chiming Carriage Clock）：黄铜底座、四根角柱、檐口与提手，四面透明玻璃，珐琅主盘与闹铃副盘，侧面可见内部齿轮机芯，顶部报时铃。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 220,
+            "y": 160,
+            "z": 358,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/antique-chiming-carriage-clock/antique-chiming-carriage-clock.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/antique-chiming-carriage-clock/antique-chiming-carriage-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/antique-chiming-carriage-clock/antique-chiming-carriage-clock.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/antique-chiming-carriage-clock/antique-chiming-carriage-clock.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/antique-chiming-carriage-clock/antique-chiming-carriage-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 266448,
+            "fbx": 158412,
+            "obj": 380041,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/gear-wheel-wall-tool-rack",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "gear-wheel-wall-tool-rack",
+          "name": "壁挂齿轮模具工具架",
+          "nameEn": "Gear Wheel Wall Tool Rack",
+          "description": "壁挂齿轮模具工具架（Gear Wheel Wall Tool Rack）：落地脚座与橡木背板，正面朝前挂六枚镂空齿轮（黄铜、钢、金、烤蓝），螺丝刀插条，挂钩上的卡尺、镊子、钳子与放大镜，底部丝绒零件盒托架。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1120,
+            "y": 305,
+            "z": 1040,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/gear-wheel-wall-tool-rack/gear-wheel-wall-tool-rack.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/gear-wheel-wall-tool-rack/gear-wheel-wall-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/gear-wheel-wall-tool-rack/gear-wheel-wall-tool-rack.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/gear-wheel-wall-tool-rack/gear-wheel-wall-tool-rack.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/gear-wheel-wall-tool-rack/gear-wheel-wall-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 687612,
+            "fbx": 303612,
+            "obj": 950688,
+            "mtl": 2744
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/jeweler-glass-balance-scale",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "jeweler-glass-balance-scale",
+          "name": "玻璃罩精密天平",
+          "nameEn": "Jeweler Glass Balance Scale",
+          "description": "玻璃罩精密天平（Jeweler Glass Balance Scale）：6 cm 薄桃花心木底座（小抽屉、调平脚、水平泡），黄铜细框透明玻璃罩，立柱与钢横梁、指针，两侧链吊黄铜秤盘，丝绒砝码盒。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 460,
+            "y": 316,
+            "z": 599,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/jeweler-glass-balance-scale/jeweler-glass-balance-scale.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/jeweler-glass-balance-scale/jeweler-glass-balance-scale.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/jeweler-glass-balance-scale/jeweler-glass-balance-scale.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/jeweler-glass-balance-scale/jeweler-glass-balance-scale.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/jeweler-glass-balance-scale/jeweler-glass-balance-scale.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 531756,
+            "fbx": 355980,
+            "obj": 774722,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/brass-chime-bell-carillon",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "brass-chime-bell-carillon",
+          "name": "黄铜音铃排架",
+          "nameEn": "Brass Chime Bell Carillon",
+          "description": "黄铜音铃排架（Brass Chime Bell Carillon）：开放式黄铜门形架与斜撑脚，横梁下吊六只大小递减的黄铜/金色音铃，烤蓝钢敲锤连杆，带钢钉的黄铜钉筒、侧齿轮与摇柄。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 860,
+            "y": 400,
+            "z": 1215,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5096,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/brass-chime-bell-carillon/brass-chime-bell-carillon.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/brass-chime-bell-carillon/brass-chime-bell-carillon.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/brass-chime-bell-carillon/brass-chime-bell-carillon.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/brass-chime-bell-carillon/brass-chime-bell-carillon.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/brass-chime-bell-carillon/brass-chime-bell-carillon.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231908,
+            "fbx": 162396,
+            "obj": 400739,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/watchmaker-swivel-wood-stool",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "watchmaker-swivel-wood-stool",
+          "name": "制表师旋转高脚凳",
+          "nameEn": "Watchmaker Swivel Stool",
+          "description": "制表师旋转高脚凳（Watchmaker Swivel Stool）：三条外撇橡木腿与黄铜脚帽，黄铜脚踏圈与铁撑，钢螺纹升降杆，胡桃木圆座与皮革坐垫，黄铜钉边。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 527.5,
+            "y": 523.9,
+            "z": 730,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4940,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/watchmaker-swivel-wood-stool/watchmaker-swivel-wood-stool.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/watchmaker-swivel-wood-stool/watchmaker-swivel-wood-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/watchmaker-swivel-wood-stool/watchmaker-swivel-wood-stool.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/watchmaker-swivel-wood-stool/watchmaker-swivel-wood-stool.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/watchmaker-swivel-wood-stool/watchmaker-swivel-wood-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225060,
+            "fbx": 146620,
+            "obj": 341410,
+            "mtl": 1488
+          }
+        },
+        {
+          "id": "watchmaker-horology-atelier-pack/brass-oil-cup-cleaning-tray",
+          "packId": "watchmaker-horology-atelier-pack",
+          "packName": "古典制表师工坊与机械钟表机芯 3D 资产包",
+          "slug": "brass-oil-cup-cleaning-tray",
+          "name": "点油杯与清洗托盘",
+          "nameEn": "Oil Cups & Cleaning Tray",
+          "description": "点油杯与清洗托盘（Oil Cups & Cleaning Tray）：2.4 cm 薄桃花心木托盘与黄铜围边、绿丝绒垫，五只点油杯（含玻璃杯）与点油针，玻璃清洗罐，刷子，小齿轮与镊子。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯环为自发光 KHR_materials_emissive_strength，玻璃钟罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 462,
+            "y": 302,
+            "z": 121,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4096,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../watchmaker-horology-atelier-pack/models/brass-oil-cup-cleaning-tray/brass-oil-cup-cleaning-tray.png",
+          "formats": {
+            "glb": "../watchmaker-horology-atelier-pack/models/brass-oil-cup-cleaning-tray/brass-oil-cup-cleaning-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../watchmaker-horology-atelier-pack/models/brass-oil-cup-cleaning-tray/brass-oil-cup-cleaning-tray.fbx",
+            "obj": "../watchmaker-horology-atelier-pack/models/brass-oil-cup-cleaning-tray/brass-oil-cup-cleaning-tray.obj",
+            "mtl": "../watchmaker-horology-atelier-pack/models/brass-oil-cup-cleaning-tray/brass-oil-cup-cleaning-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221060,
+            "fbx": 140956,
+            "obj": 311160,
+            "mtl": 2026
           }
         }
       ]
