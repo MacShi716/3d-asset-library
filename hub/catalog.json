@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:06:46.000Z",
+  "generatedAt": "2026-12-17T07:15:44.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 122,
-  "modelCount": 1724,
+  "packCount": 123,
+  "modelCount": 1740,
   "formatTotals": {
-    "glb": 1724,
+    "glb": 1740,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1442,
-    "obj": 1442
+    "fbx": 1458,
+    "obj": 1458
   },
   "packs": [
     {
@@ -67224,6 +67224,633 @@
             "fbx": 88828,
             "obj": 198189,
             "mtl": 2449
+          }
+        }
+      ]
+    },
+    {
+      "id": "maya-jungle-ruins-pack",
+      "name": "玛雅热带雨林神庙遗迹 3D 资产包",
+      "nameEn": "Maya Jungle Ruins 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:49 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 59876,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "maya-jungle-ruins-pack/maya-stepped-altar",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "maya-stepped-altar",
+          "name": "玛雅阶梯状石砌神庙祭坛",
+          "nameEn": "Maya Stepped Stone Altar",
+          "description": "玛雅阶梯状石砌神庙祭坛（Maya Stepped Stone Altar）：多层收进的风化石灰岩金字塔台基，正面石阶与两侧雕花边栏，顶层祭台放玉石礼碗与火痕，角柱顶玉球与金羽饰，青苔与藤蔓爬满侧面。静态模型，7 个部件、11 种 PBR 材质（含 3 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3400,
+            "y": 3690,
+            "z": 2653.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4386,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/maya-stepped-altar/maya-stepped-altar.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/maya-stepped-altar/maya-stepped-altar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/maya-stepped-altar/maya-stepped-altar.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/maya-stepped-altar/maya-stepped-altar.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/maya-stepped-altar/maya-stepped-altar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 262660,
+            "fbx": 164156,
+            "obj": 368095,
+            "mtl": 2017
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/feathered-serpent-gate",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "feathered-serpent-gate",
+          "name": "羽蛇神雕花石砌拱门",
+          "nameEn": "Feathered Serpent Gate",
+          "description": "羽蛇神雕花石砌拱门（Feathered Serpent Gate）：两侧厚石柱与楣石门楣，柱顶朝门洞的羽蛇神石雕头（黑曜石眼、金瞳、张口），翡翠与苔藓羽饰，门楣象形浮雕与门槛石阶。静态模型，7 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3600,
+            "y": 2400,
+            "z": 3275,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3068,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/feathered-serpent-gate/feathered-serpent-gate.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/feathered-serpent-gate/feathered-serpent-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/feathered-serpent-gate/feathered-serpent-gate.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/feathered-serpent-gate/feathered-serpent-gate.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/feathered-serpent-gate/feathered-serpent-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168188,
+            "fbx": 121276,
+            "obj": 238455,
+            "mtl": 1840
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/carved-sun-calendar-disc",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "carved-sun-calendar-disc",
+          "name": "玛雅太阳历浮雕巨石圆盘",
+          "nameEn": "Carved Sun Calendar Disc",
+          "description": "玛雅太阳历浮雕巨石圆盘（Carved Sun Calendar Disc）：倾斜立放的巨型太阳历石盘，外圈日符浮雕，中心黄金太阳脸与黑曜石五官，底座石台，边缘青苔。静态模型，2 个部件、8 种 PBR 材质（含 1 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2100,
+            "y": 2091.5,
+            "z": 2494.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4342,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/carved-sun-calendar-disc/carved-sun-calendar-disc.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/carved-sun-calendar-disc/carved-sun-calendar-disc.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/carved-sun-calendar-disc/carved-sun-calendar-disc.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/carved-sun-calendar-disc/carved-sun-calendar-disc.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/carved-sun-calendar-disc/carved-sun-calendar-disc.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 201704,
+            "fbx": 156092,
+            "obj": 313430,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/mossy-glyph-obelisk",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "mossy-glyph-obelisk",
+          "name": "青苔象形浮雕石碑",
+          "nameEn": "Mossy Glyph Obelisk",
+          "description": "青苔象形浮雕石碑（Mossy Glyph Obelisk）：阶梯形碑座与收分石灰岩碑身，正背两面多列象形浮雕，金环饰带与玉石嵌块，青苔斑块与缠绕藤蔓。静态模型，5 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100,
+            "y": 1100,
+            "z": 4230,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4752,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/mossy-glyph-obelisk/mossy-glyph-obelisk.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/mossy-glyph-obelisk/mossy-glyph-obelisk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/mossy-glyph-obelisk/mossy-glyph-obelisk.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/mossy-glyph-obelisk/mossy-glyph-obelisk.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/mossy-glyph-obelisk/mossy-glyph-obelisk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268004,
+            "fbx": 150588,
+            "obj": 386862,
+            "mtl": 1660
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/stone-jaguar-statue",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "stone-jaguar-statue",
+          "name": "石雕美洲豹神庙守护像",
+          "nameEn": "Stone Jaguar Guardian",
+          "description": "石雕美洲豹神庙守护像（Stone Jaguar Guardian）：石砌底座上蹲坐美洲豹神雕像，厚重躯干与前伸前爪，张口露牙，斑纹浮雕，头顶羽冠与玉石眼。静态模型，9 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "雕塑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1047.2,
+            "y": 1843.6,
+            "z": 1600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/stone-jaguar-statue/stone-jaguar-statue.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/stone-jaguar-statue/stone-jaguar-statue.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/stone-jaguar-statue/stone-jaguar-statue.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/stone-jaguar-statue/stone-jaguar-statue.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/stone-jaguar-statue/stone-jaguar-statue.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 177996,
+            "fbx": 140988,
+            "obj": 263767,
+            "mtl": 1666
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/temple-fire-brazier-pillar",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "temple-fire-brazier-pillar",
+          "name": "神庙石雕火盆火炬台柱",
+          "nameEn": "Temple Fire Brazier Pillar",
+          "description": "神庙石雕火盆火炬台柱（Temple Fire Brazier Pillar）：雕花石灰岩立柱与金环箍，柱顶石盆盛自发光火焰与余烬，盆沿金饰，柱身象形与青苔藤蔓。静态模型，6 个部件、11 种 PBR 材质（含 4 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1040,
+            "y": 1040,
+            "z": 3325,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6310,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/temple-fire-brazier-pillar/temple-fire-brazier-pillar.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/temple-fire-brazier-pillar/temple-fire-brazier-pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/temple-fire-brazier-pillar/temple-fire-brazier-pillar.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/temple-fire-brazier-pillar/temple-fire-brazier-pillar.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/temple-fire-brazier-pillar/temple-fire-brazier-pillar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 255764,
+            "fbx": 192332,
+            "obj": 470786,
+            "mtl": 2016
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/ruined-corbel-archway",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "ruined-corbel-archway",
+          "name": "叠涩石拱门残垣",
+          "nameEn": "Ruined Corbel Archway",
+          "description": "叠涩石拱门残垣（Ruined Corbel Archway）：左右残破石墙与内侧叠涩收进的石拱，墙面横纹砖缝与象形，碎石残块，密布藤蔓与苔藓。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3650,
+            "y": 2200,
+            "z": 2940,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/ruined-corbel-archway/ruined-corbel-archway.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/ruined-corbel-archway/ruined-corbel-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/ruined-corbel-archway/ruined-corbel-archway.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/ruined-corbel-archway/ruined-corbel-archway.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/ruined-corbel-archway/ruined-corbel-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226276,
+            "fbx": 116876,
+            "obj": 270860,
+            "mtl": 1482
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/ceremonial-jade-pedestal",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "ceremonial-jade-pedestal",
+          "name": "玉石礼器祭台",
+          "nameEn": "Ceremonial Jade Pedestal",
+          "description": "玉石礼器祭台（Ceremonial Jade Pedestal）：车削石台柱与金环，顶面托盘陈列半透明翡翠礼器与黑曜石匕首（金柄），散落玉珠与小玉碗。静态模型，4 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 939.5,
+            "y": 920,
+            "z": 1697.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/ceremonial-jade-pedestal/ceremonial-jade-pedestal.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/ceremonial-jade-pedestal/ceremonial-jade-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/ceremonial-jade-pedestal/ceremonial-jade-pedestal.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/ceremonial-jade-pedestal/ceremonial-jade-pedestal.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/ceremonial-jade-pedestal/ceremonial-jade-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154792,
+            "fbx": 116332,
+            "obj": 236213,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/jungle-rope-wood-bridge",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "jungle-rope-wood-bridge",
+          "name": "雨林原木麻绳悬索桥",
+          "nameEn": "Jungle Rope Wood Bridge",
+          "description": "雨林原木麻绳悬索桥（Jungle Rope Wood Bridge）：两侧峡谷木桩锚固，多根麻绳主索与栏索，原木桥面板，藤蔓垂挂。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1446.9,
+            "y": 5700,
+            "z": 1327.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/jungle-rope-wood-bridge/jungle-rope-wood-bridge.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/jungle-rope-wood-bridge/jungle-rope-wood-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/jungle-rope-wood-bridge/jungle-rope-wood-bridge.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/jungle-rope-wood-bridge/jungle-rope-wood-bridge.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/jungle-rope-wood-bridge/jungle-rope-wood-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 186840,
+            "fbx": 121612,
+            "obj": 257852,
+            "mtl": 1653
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/stone-ballcourt-hoop-wall",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "stone-ballcourt-hoop-wall",
+          "name": "球场石壁与雕花石环",
+          "nameEn": "Ballcourt Hoop Wall",
+          "description": "球场石壁与雕花石环（Ballcourt Hoop Wall）：倾斜厚石壁与水平穿出的雕花石环，壁面象形与彩绘残迹，底座石阶。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1012.5,
+            "y": 3800,
+            "z": 3025,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/stone-ballcourt-hoop-wall/stone-ballcourt-hoop-wall.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/stone-ballcourt-hoop-wall/stone-ballcourt-hoop-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/stone-ballcourt-hoop-wall/stone-ballcourt-hoop-wall.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/stone-ballcourt-hoop-wall/stone-ballcourt-hoop-wall.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/stone-ballcourt-hoop-wall/stone-ballcourt-hoop-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202328,
+            "fbx": 120556,
+            "obj": 291644,
+            "mtl": 1482
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/carved-cenote-well-rim",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "carved-cenote-well-rim",
+          "name": "天坑圣井石雕井栏",
+          "nameEn": "Carved Cenote Well Rim",
+          "description": "天坑圣井石雕井栏（Carved Cenote Well Rim）：圆形雕花井栏与金饰，浅内壁与碧绿水面，环绕石阶与象形浮雕，青苔藤蔓。静态模型，1 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2800,
+            "y": 2800,
+            "z": 850,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3136,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/carved-cenote-well-rim/carved-cenote-well-rim.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/carved-cenote-well-rim/carved-cenote-well-rim.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/carved-cenote-well-rim/carved-cenote-well-rim.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/carved-cenote-well-rim/carved-cenote-well-rim.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/carved-cenote-well-rim/carved-cenote-well-rim.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165860,
+            "fbx": 110924,
+            "obj": 252337,
+            "mtl": 1481
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/obsidian-relic-treasure-urn",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "obsidian-relic-treasure-urn",
+          "name": "彩绘祭祀大瓮与黄金面具",
+          "nameEn": "Obsidian Relic Treasure Urn",
+          "description": "彩绘祭祀大瓮与黄金面具（Obsidian Relic Treasure Urn）：红褐彩陶大瓮（彩绘环带与金饰），旁置黄金面具、黑曜石瓶与翡翠小器，石台底座。静态模型，1 个部件、12 种 PBR 材质（含 2 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1300,
+            "y": 1200,
+            "z": 1400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3322,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/obsidian-relic-treasure-urn/obsidian-relic-treasure-urn.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/obsidian-relic-treasure-urn/obsidian-relic-treasure-urn.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/obsidian-relic-treasure-urn/obsidian-relic-treasure-urn.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/obsidian-relic-treasure-urn/obsidian-relic-treasure-urn.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/obsidian-relic-treasure-urn/obsidian-relic-treasure-urn.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 151352,
+            "fbx": 117180,
+            "obj": 238184,
+            "mtl": 2211
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/overgrown-stone-staircase",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "overgrown-stone-staircase",
+          "name": "古树盘根青苔石阶",
+          "nameEn": "Overgrown Stone Staircase",
+          "description": "古树盘根青苔石阶（Overgrown Stone Staircase）：层层收窄的残破石阶与厚边栏象形，古树盘根缠绕，青苔与藤蔓覆盖。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3000,
+            "y": 4110,
+            "z": 1895,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3040,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/overgrown-stone-staircase/overgrown-stone-staircase.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/overgrown-stone-staircase/overgrown-stone-staircase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/overgrown-stone-staircase/overgrown-stone-staircase.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/overgrown-stone-staircase/overgrown-stone-staircase.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/overgrown-stone-staircase/overgrown-stone-staircase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 198848,
+            "fbx": 109020,
+            "obj": 244200,
+            "mtl": 1299
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/explorer-camp-crate-tripod",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "explorer-camp-crate-tripod",
+          "name": "考古测绘三脚架与木箱",
+          "nameEn": "Explorer Camp Crate Tripod",
+          "description": "考古测绘三脚架与木箱（Explorer Camp Crate Tripod）：木栈台面，开盖木箱与纸图，黄铜测绘三脚架，油灯水壶镐，简易帆布帐篷支架、绳卷与皮革袋。静态模型，1 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2200,
+            "y": 2250,
+            "z": 1510,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/explorer-camp-crate-tripod/explorer-camp-crate-tripod.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/explorer-camp-crate-tripod/explorer-camp-crate-tripod.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/explorer-camp-crate-tripod/explorer-camp-crate-tripod.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/explorer-camp-crate-tripod/explorer-camp-crate-tripod.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/explorer-camp-crate-tripod/explorer-camp-crate-tripod.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189808,
+            "fbx": 115004,
+            "obj": 239657,
+            "mtl": 2015
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/stone-water-channel-basin",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "stone-water-channel-basin",
+          "name": "神庙引水石槽与莲池",
+          "nameEn": "Stone Water Channel Basin",
+          "description": "神庙引水石槽与莲池（Stone Water Channel Basin）：长条引水石槽与两侧栏板，末端圆形石钵盛水与莲叶，象形与金饰残件，青苔。静态模型，1 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1900,
+            "y": 3725,
+            "z": 650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/stone-water-channel-basin/stone-water-channel-basin.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/stone-water-channel-basin/stone-water-channel-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/stone-water-channel-basin/stone-water-channel-basin.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/stone-water-channel-basin/stone-water-channel-basin.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/stone-water-channel-basin/stone-water-channel-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222640,
+            "fbx": 112412,
+            "obj": 272956,
+            "mtl": 1839
+          }
+        },
+        {
+          "id": "maya-jungle-ruins-pack/carved-mask-wall-relief",
+          "packId": "maya-jungle-ruins-pack",
+          "packName": "玛雅热带雨林神庙遗迹 3D 资产包",
+          "slug": "carved-mask-wall-relief",
+          "name": "雨神浮雕石壁残片",
+          "nameEn": "Carved Mask Wall Relief",
+          "description": "雨神浮雕石壁残片（Carved Mask Wall Relief）：大幅雨神面具石壁浮雕（玉牙、金羽冠），两侧小柱础，壁面象形与青苔藤蔓。静态模型，5 个部件、11 种 PBR 材质（含 2 种自发光）",
+          "category": "雕塑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；神庙火焰为自发光 KHR_materials_emissive_strength，翡翠与圣井水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3300,
+            "y": 925.3,
+            "z": 2600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../maya-jungle-ruins-pack/models/carved-mask-wall-relief/carved-mask-wall-relief.png",
+          "formats": {
+            "glb": "../maya-jungle-ruins-pack/models/carved-mask-wall-relief/carved-mask-wall-relief.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../maya-jungle-ruins-pack/models/carved-mask-wall-relief/carved-mask-wall-relief.fbx",
+            "obj": "../maya-jungle-ruins-pack/models/carved-mask-wall-relief/carved-mask-wall-relief.obj",
+            "mtl": "../maya-jungle-ruins-pack/models/carved-mask-wall-relief/carved-mask-wall-relief.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181456,
+            "fbx": 132300,
+            "obj": 279643,
+            "mtl": 2021
           }
         }
       ]
