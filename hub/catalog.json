@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T06:29:21.000Z",
+  "generatedAt": "2026-12-17T06:38:58.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 118,
-  "modelCount": 1660,
+  "packCount": 119,
+  "modelCount": 1676,
   "formatTotals": {
-    "glb": 1660,
+    "glb": 1676,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1378,
-    "obj": 1378
+    "fbx": 1394,
+    "obj": 1394
   },
   "packs": [
     {
@@ -64716,6 +64716,633 @@
             "fbx": 199996,
             "obj": 497391,
             "mtl": 1301
+          }
+        }
+      ]
+    },
+    {
+      "id": "vintage-train-station-pack",
+      "name": "复古蒸汽火车站与站台 3D 资产包",
+      "nameEn": "Vintage Steam Train Station 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 14:20 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 89506,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "vintage-train-station-pack/steam-locomotive-front",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "steam-locomotive-front",
+          "name": "复古蒸汽机车头",
+          "nameEn": "Steam Locomotive Front",
+          "description": "复古蒸汽机车头（Steam Locomotive Front）：黑色烟箱与铜箍绿锅炉、高烟囱与前大灯、红缓冲梁与 V 形排障器、两对连杆大动轮与导/从轮、司机室，停在一段枕木轨道上。静态模型，15 个 PBR 材质槽",
+          "category": "机车车辆",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3800,
+            "y": 10400,
+            "z": 4469,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14262,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/steam-locomotive-front/steam-locomotive-front.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/steam-locomotive-front/steam-locomotive-front.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/steam-locomotive-front/steam-locomotive-front.fbx",
+            "obj": "../vintage-train-station-pack/models/steam-locomotive-front/steam-locomotive-front.obj",
+            "mtl": "../vintage-train-station-pack/models/steam-locomotive-front/steam-locomotive-front.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 879840,
+            "fbx": 275596,
+            "obj": 798054,
+            "mtl": 2793
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/station-clock-arch",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "station-clock-arch",
+          "name": "站台双面铸铁大挂钟与拱门架",
+          "nameEn": "Station Clock Arch",
+          "description": "站台双面铸铁大挂钟与拱门架（Station Clock Arch）：两根带槽铸铁柱、檐梁与花饰拱、居中悬挂的双面圆钟（刻度与指针两面都有）、铜顶饰。静态模型，7 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3900,
+            "y": 550,
+            "z": 4340,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6502,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/station-clock-arch/station-clock-arch.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/station-clock-arch/station-clock-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/station-clock-arch/station-clock-arch.fbx",
+            "obj": "../vintage-train-station-pack/models/station-clock-arch/station-clock-arch.obj",
+            "mtl": "../vintage-train-station-pack/models/station-clock-arch/station-clock-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 441064,
+            "fbx": 140412,
+            "obj": 386668,
+            "mtl": 1336
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/wooden-ticket-booth",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "wooden-ticket-booth",
+          "name": "车站木质雕花售票亭",
+          "nameEn": "Wooden Ticket Booth",
+          "description": "车站木质雕花售票亭（Wooden Ticket Booth）：深绿与奶油色护墙板、三面玻璃窗、铜栏售票口与小台面、TICKETS 金字招牌、齿饰檐口、扇贝花边与四坡瓦顶。静态模型，18 个 PBR 材质槽",
+          "category": "站房建筑",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2833,
+            "y": 2474,
+            "z": 4000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4210,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/wooden-ticket-booth/wooden-ticket-booth.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/wooden-ticket-booth/wooden-ticket-booth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/wooden-ticket-booth/wooden-ticket-booth.fbx",
+            "obj": "../vintage-train-station-pack/models/wooden-ticket-booth/wooden-ticket-booth.obj",
+            "mtl": "../vintage-train-station-pack/models/wooden-ticket-booth/wooden-ticket-booth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 296244,
+            "fbx": 105324,
+            "obj": 251704,
+            "mtl": 3328
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/vintage-luggage-trolley",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "vintage-luggage-trolley",
+          "name": "黄铜栏杆站台行李手推车",
+          "nameEn": "Vintage Luggage Trolley",
+          "description": "黄铜栏杆站台行李手推车（Vintage Luggage Trolley）：双铸铁辐条大轮、橡木板车面、黄铜护栏与推把，载两只铜包角皮箱、手提箱、捆绳包裹和帽盒。静态模型，15 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1276,
+            "y": 2342,
+            "z": 1392,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/vintage-luggage-trolley/vintage-luggage-trolley.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/vintage-luggage-trolley/vintage-luggage-trolley.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/vintage-luggage-trolley/vintage-luggage-trolley.fbx",
+            "obj": "../vintage-train-station-pack/models/vintage-luggage-trolley/vintage-luggage-trolley.obj",
+            "mtl": "../vintage-train-station-pack/models/vintage-luggage-trolley/vintage-luggage-trolley.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242152,
+            "fbx": 95852,
+            "obj": 211627,
+            "mtl": 2772
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/railway-semaphore-signal",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "railway-semaphore-signal",
+          "name": "铁路机械臂信号灯柱",
+          "nameEn": "Railway Semaphore Signal",
+          "description": "铁路机械臂信号灯柱（Railway Semaphore Signal）：锥形白色信号柱、红色信号臂与白条、红绿双色眼镜板、信号灯、拉杆与平衡杆、后侧爬梯与检修平台。静态模型，12 个 PBR 材质槽",
+          "category": "信号设备",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2025,
+            "y": 1082,
+            "z": 7000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/railway-semaphore-signal/railway-semaphore-signal.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/railway-semaphore-signal/railway-semaphore-signal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/railway-semaphore-signal/railway-semaphore-signal.fbx",
+            "obj": "../vintage-train-station-pack/models/railway-semaphore-signal/railway-semaphore-signal.obj",
+            "mtl": "../vintage-train-station-pack/models/railway-semaphore-signal/railway-semaphore-signal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 243660,
+            "fbx": 91708,
+            "obj": 201918,
+            "mtl": 2250
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/castiron-platform-bench",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "castiron-platform-bench",
+          "name": "车站铸铁雕花双面候车长椅",
+          "nameEn": "Cast-iron Platform Bench",
+          "description": "车站铸铁雕花双面候车长椅（Cast-iron Platform Bench）：三副铸铁 S 形卷草椅腿与扶手、背靠背双面座位、橡木条座面与靠背。静态模型，5 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2040,
+            "y": 1200,
+            "z": 1080,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6482,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/castiron-platform-bench/castiron-platform-bench.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/castiron-platform-bench/castiron-platform-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/castiron-platform-bench/castiron-platform-bench.fbx",
+            "obj": "../vintage-train-station-pack/models/castiron-platform-bench/castiron-platform-bench.obj",
+            "mtl": "../vintage-train-station-pack/models/castiron-platform-bench/castiron-platform-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 458312,
+            "fbx": 136828,
+            "obj": 360184,
+            "mtl": 957
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/water-tower-standpipe",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "water-tower-standpipe",
+          "name": "蒸汽机车加水鹤管水柱",
+          "nameEn": "Water Crane Standpipe",
+          "description": "蒸汽机车加水鹤管水柱（Water Crane Standpipe）：八角石座、铸铁立柱与回转头、长水平出水臂与弯头、皮革垂管、配重与拉索、手轮阀、排水格栅。静态模型，8 个 PBR 材质槽",
+          "category": "站场设备",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4625,
+            "y": 1500,
+            "z": 5000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9342,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/water-tower-standpipe/water-tower-standpipe.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/water-tower-standpipe/water-tower-standpipe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/water-tower-standpipe/water-tower-standpipe.fbx",
+            "obj": "../vintage-train-station-pack/models/water-tower-standpipe/water-tower-standpipe.obj",
+            "mtl": "../vintage-train-station-pack/models/water-tower-standpipe/water-tower-standpipe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 655588,
+            "fbx": 186252,
+            "obj": 549074,
+            "mtl": 1518
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/station-departure-board",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "station-departure-board",
+          "name": "复古翻页式发车时刻表展板",
+          "nameEn": "Station Departure Board",
+          "description": "复古翻页式发车时刻表展板（Station Departure Board）：木框双腿展板、8 行翻页牌（七段式数字与几何色块，无文字）、拱形顶饰与小圆钟、两盏鹅颈灯。静态模型，15 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2820,
+            "y": 920,
+            "z": 3040,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6160,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/station-departure-board/station-departure-board.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/station-departure-board/station-departure-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/station-departure-board/station-departure-board.fbx",
+            "obj": "../vintage-train-station-pack/models/station-departure-board/station-departure-board.obj",
+            "mtl": "../vintage-train-station-pack/models/station-departure-board/station-departure-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 440760,
+            "fbx": 123404,
+            "obj": 354198,
+            "mtl": 2796
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/vintage-mail-postbox",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "vintage-mail-postbox",
+          "name": "站台铸铁圆柱邮筒与包裹柜",
+          "nameEn": "Mail Pillar Box & Parcel Lockers",
+          "description": "站台铸铁圆柱邮筒与包裹柜（Mail Pillar Box & Parcel Lockers）：圆柱形铸铁邮筒（投信口、门板、取信时间牌）与 12 格铸铁包裹柜（铜把手与号码牌），共用石基座。静态模型，14 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2337,
+            "y": 950,
+            "z": 2080,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/vintage-mail-postbox/vintage-mail-postbox.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/vintage-mail-postbox/vintage-mail-postbox.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/vintage-mail-postbox/vintage-mail-postbox.fbx",
+            "obj": "../vintage-train-station-pack/models/vintage-mail-postbox/vintage-mail-postbox.obj",
+            "mtl": "../vintage-train-station-pack/models/vintage-mail-postbox/vintage-mail-postbox.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327280,
+            "fbx": 106844,
+            "obj": 250306,
+            "mtl": 2592
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/railway-handcar-trolley",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "railway-handcar-trolley",
+          "name": "铁路双人手压轨道平车",
+          "nameEn": "Railway Handcar",
+          "description": "铁路双人手压轨道平车（Railway Handcar）：四只铸铁轮、木车台、A 字架与双人压杆横梁、连杆与齿轮、刹车杆、工具箱与马灯，停在轨道段上。静态模型，12 个 PBR 材质槽",
+          "category": "机车车辆",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3800,
+            "y": 4000,
+            "z": 2339,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/railway-handcar-trolley/railway-handcar-trolley.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/railway-handcar-trolley/railway-handcar-trolley.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/railway-handcar-trolley/railway-handcar-trolley.fbx",
+            "obj": "../vintage-train-station-pack/models/railway-handcar-trolley/railway-handcar-trolley.obj",
+            "mtl": "../vintage-train-station-pack/models/railway-handcar-trolley/railway-handcar-trolley.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327396,
+            "fbx": 112700,
+            "obj": 280754,
+            "mtl": 2221
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/castiron-platform-lamp",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "castiron-platform-lamp",
+          "name": "复古三头球形玻璃站台路灯柱",
+          "nameEn": "Cast-iron Platform Lamp",
+          "description": "复古三头球形玻璃站台路灯柱（Cast-iron Platform Lamp）：石基座、喇叭形铸铁灯座、带槽灯柱、梯子横杆、卷草灯臂与三颗乳白发光球灯、珐琅小牌。静态模型，6 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1495,
+            "y": 700,
+            "z": 4380,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4430,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/castiron-platform-lamp/castiron-platform-lamp.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/castiron-platform-lamp/castiron-platform-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/castiron-platform-lamp/castiron-platform-lamp.fbx",
+            "obj": "../vintage-train-station-pack/models/castiron-platform-lamp/castiron-platform-lamp.obj",
+            "mtl": "../vintage-train-station-pack/models/castiron-platform-lamp/castiron-platform-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 314208,
+            "fbx": 109356,
+            "obj": 277049,
+            "mtl": 1146
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/coal-bunker-hopper",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "coal-bunker-hopper",
+          "name": "机车加煤料斗与运煤车",
+          "nameEn": "Coal Bunker Hopper",
+          "description": "机车加煤料斗与运煤车（Coal Bunker Hopper）：四柱木架与斜撑、铆接钢煤斗与煤堆、闸门与溜槽、下方轨道上的 V 形翻斗运煤车、爬梯与铁铲。静态模型，12 个 PBR 材质槽",
+          "category": "站场设备",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4600,
+            "y": 5300,
+            "z": 4250,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6208,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/coal-bunker-hopper/coal-bunker-hopper.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/coal-bunker-hopper/coal-bunker-hopper.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/coal-bunker-hopper/coal-bunker-hopper.fbx",
+            "obj": "../vintage-train-station-pack/models/coal-bunker-hopper/coal-bunker-hopper.obj",
+            "mtl": "../vintage-train-station-pack/models/coal-bunker-hopper/coal-bunker-hopper.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 436188,
+            "fbx": 153052,
+            "obj": 386021,
+            "mtl": 2213
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/railway-buffer-stop",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "railway-buffer-stop",
+          "name": "铁轨末端重型钢制车挡",
+          "nameEn": "Railway Buffer Stop",
+          "description": "铁轨末端重型钢制车挡（Railway Buffer Stop）：枕木轨道段、钢立柱与斜撑、红色缓冲梁与白色斜条、双弹簧缓冲器、红色尾灯与轨面止轮楔。静态模型，12 个 PBR 材质槽",
+          "category": "站场设备",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3800,
+            "y": 5475,
+            "z": 2207,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3350,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/railway-buffer-stop/railway-buffer-stop.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/railway-buffer-stop/railway-buffer-stop.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/railway-buffer-stop/railway-buffer-stop.fbx",
+            "obj": "../vintage-train-station-pack/models/railway-buffer-stop/railway-buffer-stop.obj",
+            "mtl": "../vintage-train-station-pack/models/railway-buffer-stop/railway-buffer-stop.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242940,
+            "fbx": 82652,
+            "obj": 183068,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/station-newsstand-kiosk",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "station-newsstand-kiosk",
+          "name": "站台复古报刊亭",
+          "nameEn": "Station Newsstand Kiosk",
+          "description": "站台复古报刊亭（Station Newsstand Kiosk）：深绿木亭、柜台与报纸堆、后墙四层杂志架、条纹遮阳篷与扇贝垂边、吊灯、侧面铁丝报架。静态模型，23 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3560,
+            "y": 2810,
+            "z": 3120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3834,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/station-newsstand-kiosk/station-newsstand-kiosk.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/station-newsstand-kiosk/station-newsstand-kiosk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/station-newsstand-kiosk/station-newsstand-kiosk.fbx",
+            "obj": "../vintage-train-station-pack/models/station-newsstand-kiosk/station-newsstand-kiosk.obj",
+            "mtl": "../vintage-train-station-pack/models/station-newsstand-kiosk/station-newsstand-kiosk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283356,
+            "fbx": 109628,
+            "obj": 256277,
+            "mtl": 4254
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/conductor-signal-desk",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "conductor-signal-desk",
+          "name": "站长检票台、铜手铃与防风信号灯组",
+          "nameEn": "Conductor Signal Desk",
+          "description": "站长检票台、铜手铃与防风信号灯组（Conductor Signal Desk）：车脚斜面检票台与账本、铜手铃、墨水瓶、怀表、口哨、信号旗，旁边小桌上放红/绿/白防风手提信号灯。静态模型，18 个 PBR 材质槽",
+          "category": "站台设施",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2200,
+            "y": 1320,
+            "z": 1550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4354,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/conductor-signal-desk/conductor-signal-desk.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/conductor-signal-desk/conductor-signal-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/conductor-signal-desk/conductor-signal-desk.fbx",
+            "obj": "../vintage-train-station-pack/models/conductor-signal-desk/conductor-signal-desk.obj",
+            "mtl": "../vintage-train-station-pack/models/conductor-signal-desk/conductor-signal-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 306928,
+            "fbx": 111340,
+            "obj": 243055,
+            "mtl": 3318
+          }
+        },
+        {
+          "id": "vintage-train-station-pack/level-crossing-barrier",
+          "packId": "vintage-train-station-pack",
+          "packName": "复古蒸汽火车站与站台 3D 资产包",
+          "slug": "level-crossing-barrier",
+          "name": "铁路道口黄黑条纹升降栏杆与警铃灯柱",
+          "nameEn": "Level Crossing Barrier",
+          "description": "铁路道口黄黑条纹升降栏杆与警铃灯柱（Level Crossing Barrier）：机械箱底座、5.6 米黄黑条纹栏杆与配重、垂挂栅条、托架柱、双红闪灯与警铃灯柱、火车图案圆牌。静态模型，11 个 PBR 材质槽",
+          "category": "信号设备",
+          "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 6600,
+            "y": 2150,
+            "z": 3550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vintage-train-station-pack/models/level-crossing-barrier/level-crossing-barrier.png",
+          "formats": {
+            "glb": "../vintage-train-station-pack/models/level-crossing-barrier/level-crossing-barrier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vintage-train-station-pack/models/level-crossing-barrier/level-crossing-barrier.fbx",
+            "obj": "../vintage-train-station-pack/models/level-crossing-barrier/level-crossing-barrier.obj",
+            "mtl": "../vintage-train-station-pack/models/level-crossing-barrier/level-crossing-barrier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250012,
+            "fbx": 93084,
+            "obj": 211618,
+            "mtl": 2051
           }
         }
       ]

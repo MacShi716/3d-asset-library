@@ -1,0 +1,1070 @@
+{
+ "name": "vintage-train-station-pack",
+ "title_zh": "复古蒸汽火车站与站台 3D 资产包",
+ "title_en": "Vintage Steam Train Station 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 14:20 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 89506,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 3000–15000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "steam-locomotive-front",
+   "name_zh": "复古蒸汽机车头",
+   "name_en": "Steam Locomotive Front",
+   "category": "机车车辆",
+   "description": "复古蒸汽机车头（Steam Locomotive Front）：黑色烟箱与铜箍绿锅炉、高烟囱与前大灯、红缓冲梁与 V 形排障器、两对连杆大动轮与导/从轮、司机室，停在一段枕木轨道上。静态模型，15 个 PBR 材质槽",
+   "appearance": "黑色烟箱与铜箍绿锅炉、高烟囱与前大灯、红缓冲梁与 V 形排障器、两对连杆大动轮与导/从轮、司机室，停在一段枕木轨道上",
+   "dimensions": {
+    "x": 3.8,
+    "y": 4.469,
+    "z": 10.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3800.0,
+    10400.0,
+    4469.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 24362,
+   "triangles": 14262,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "gravel",
+    "tar_wood",
+    "steel_dark",
+    "oak_dark",
+    "steel",
+    "loco_black",
+    "cast_iron",
+    "paint_green_dark",
+    "paint_red",
+    "paint_maroon",
+    "brass",
+    "lamp_glow",
+    "copper",
+    "window_glass",
+    "clock_face"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 331,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/steam-locomotive-front/steam-locomotive-front.glb",
+    "fbx": "models/steam-locomotive-front/steam-locomotive-front.fbx",
+    "obj": "models/steam-locomotive-front/steam-locomotive-front.obj",
+    "mtl": "models/steam-locomotive-front/steam-locomotive-front.mtl",
+    "png": "models/steam-locomotive-front/steam-locomotive-front.png"
+   }
+  },
+  {
+   "slug": "station-clock-arch",
+   "name_zh": "站台双面铸铁大挂钟与拱门架",
+   "name_en": "Station Clock Arch",
+   "category": "站台设施",
+   "description": "站台双面铸铁大挂钟与拱门架（Station Clock Arch）：两根带槽铸铁柱、檐梁与花饰拱、居中悬挂的双面圆钟（刻度与指针两面都有）、铜顶饰。静态模型，7 个 PBR 材质槽",
+   "appearance": "两根带槽铸铁柱、檐梁与花饰拱、居中悬挂的双面圆钟（刻度与指针两面都有）、铜顶饰",
+   "dimensions": {
+    "x": 3.9,
+    "y": 4.34,
+    "z": 0.55,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3900.0,
+    550.0,
+    4340.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12358,
+   "triangles": 6502,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "granite",
+    "granite_dark",
+    "cast_iron",
+    "brass",
+    "paint_green_dark",
+    "clock_face",
+    "paint_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 169,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/station-clock-arch/station-clock-arch.glb",
+    "fbx": "models/station-clock-arch/station-clock-arch.fbx",
+    "obj": "models/station-clock-arch/station-clock-arch.obj",
+    "mtl": "models/station-clock-arch/station-clock-arch.mtl",
+    "png": "models/station-clock-arch/station-clock-arch.png"
+   }
+  },
+  {
+   "slug": "wooden-ticket-booth",
+   "name_zh": "车站木质雕花售票亭",
+   "name_en": "Wooden Ticket Booth",
+   "category": "站房建筑",
+   "description": "车站木质雕花售票亭（Wooden Ticket Booth）：深绿与奶油色护墙板、三面玻璃窗、铜栏售票口与小台面、TICKETS 金字招牌、齿饰檐口、扇贝花边与四坡瓦顶。静态模型，18 个 PBR 材质槽",
+   "appearance": "深绿与奶油色护墙板、三面玻璃窗、铜栏售票口与小台面、TICKETS 金字招牌、齿饰檐口、扇贝花边与四坡瓦顶",
+   "dimensions": {
+    "x": 2.833,
+    "y": 4.0,
+    "z": 2.474,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2833.0,
+    2474.0,
+    4000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7926,
+   "triangles": 4210,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 18,
+   "material_names": [
+    "stone",
+    "oak_dark",
+    "paint_green_dark",
+    "paint_cream",
+    "oak_light",
+    "window_glass",
+    "brass",
+    "gold_paint",
+    "shingle",
+    "shingle_dark",
+    "zinc",
+    "oak",
+    "paper_old",
+    "paper",
+    "card_white",
+    "cast_iron",
+    "wrought_iron",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 215,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-ticket-booth/wooden-ticket-booth.glb",
+    "fbx": "models/wooden-ticket-booth/wooden-ticket-booth.fbx",
+    "obj": "models/wooden-ticket-booth/wooden-ticket-booth.obj",
+    "mtl": "models/wooden-ticket-booth/wooden-ticket-booth.mtl",
+    "png": "models/wooden-ticket-booth/wooden-ticket-booth.png"
+   }
+  },
+  {
+   "slug": "vintage-luggage-trolley",
+   "name_zh": "黄铜栏杆站台行李手推车",
+   "name_en": "Vintage Luggage Trolley",
+   "category": "站台设施",
+   "description": "黄铜栏杆站台行李手推车（Vintage Luggage Trolley）：双铸铁辐条大轮、橡木板车面、黄铜护栏与推把，载两只铜包角皮箱、手提箱、捆绳包裹和帽盒。静态模型，15 个 PBR 材质槽",
+   "appearance": "双铸铁辐条大轮、橡木板车面、黄铜护栏与推把，载两只铜包角皮箱、手提箱、捆绳包裹和帽盒",
+   "dimensions": {
+    "x": 1.276,
+    "y": 1.392,
+    "z": 2.342,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1276.0,
+    2342.0,
+    1392.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6440,
+   "triangles": 3668,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "cast_iron",
+    "steel_dark",
+    "oak_dark",
+    "brass",
+    "oak_light",
+    "oak",
+    "leather",
+    "leather_dark",
+    "canvas_dark",
+    "paper_old",
+    "rope",
+    "paper",
+    "wax",
+    "paint_cream",
+    "paint_green_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 109,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/vintage-luggage-trolley/vintage-luggage-trolley.glb",
+    "fbx": "models/vintage-luggage-trolley/vintage-luggage-trolley.fbx",
+    "obj": "models/vintage-luggage-trolley/vintage-luggage-trolley.obj",
+    "mtl": "models/vintage-luggage-trolley/vintage-luggage-trolley.mtl",
+    "png": "models/vintage-luggage-trolley/vintage-luggage-trolley.png"
+   }
+  },
+  {
+   "slug": "railway-semaphore-signal",
+   "name_zh": "铁路机械臂信号灯柱",
+   "name_en": "Railway Semaphore Signal",
+   "category": "信号设备",
+   "description": "铁路机械臂信号灯柱（Railway Semaphore Signal）：锥形白色信号柱、红色信号臂与白条、红绿双色眼镜板、信号灯、拉杆与平衡杆、后侧爬梯与检修平台。静态模型，12 个 PBR 材质槽",
+   "appearance": "锥形白色信号柱、红色信号臂与白条、红绿双色眼镜板、信号灯、拉杆与平衡杆、后侧爬梯与检修平台",
+   "dimensions": {
+    "x": 2.025,
+    "y": 7.0,
+    "z": 1.082,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2025.0,
+    1082.0,
+    7000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6604,
+   "triangles": 3472,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "stone",
+    "cast_iron",
+    "paint_white",
+    "paint_black",
+    "steel_dark",
+    "paint_red",
+    "glass_red",
+    "glass_green",
+    "lamp_glow",
+    "paint_yellow",
+    "glass_amber",
+    "steel"
+   ],
+   "emissive_materials": [
+    "glass_red",
+    "glass_green",
+    "lamp_glow",
+    "glass_amber"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 114,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/railway-semaphore-signal/railway-semaphore-signal.glb",
+    "fbx": "models/railway-semaphore-signal/railway-semaphore-signal.fbx",
+    "obj": "models/railway-semaphore-signal/railway-semaphore-signal.obj",
+    "mtl": "models/railway-semaphore-signal/railway-semaphore-signal.mtl",
+    "png": "models/railway-semaphore-signal/railway-semaphore-signal.png"
+   }
+  },
+  {
+   "slug": "castiron-platform-bench",
+   "name_zh": "车站铸铁雕花双面候车长椅",
+   "name_en": "Cast-iron Platform Bench",
+   "category": "站台设施",
+   "description": "车站铸铁雕花双面候车长椅（Cast-iron Platform Bench）：三副铸铁 S 形卷草椅腿与扶手、背靠背双面座位、橡木条座面与靠背。静态模型，5 个 PBR 材质槽",
+   "appearance": "三副铸铁 S 形卷草椅腿与扶手、背靠背双面座位、橡木条座面与靠背",
+   "dimensions": {
+    "x": 2.04,
+    "y": 1.08,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2040.0,
+    1200.0,
+    1080.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12952,
+   "triangles": 6482,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 5,
+   "material_names": [
+    "cast_iron",
+    "oak",
+    "steel_dark",
+    "oak_light",
+    "oak_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 100,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/castiron-platform-bench/castiron-platform-bench.glb",
+    "fbx": "models/castiron-platform-bench/castiron-platform-bench.fbx",
+    "obj": "models/castiron-platform-bench/castiron-platform-bench.obj",
+    "mtl": "models/castiron-platform-bench/castiron-platform-bench.mtl",
+    "png": "models/castiron-platform-bench/castiron-platform-bench.png"
+   }
+  },
+  {
+   "slug": "water-tower-standpipe",
+   "name_zh": "蒸汽机车加水鹤管水柱",
+   "name_en": "Water Crane Standpipe",
+   "category": "站场设备",
+   "description": "蒸汽机车加水鹤管水柱（Water Crane Standpipe）：八角石座、铸铁立柱与回转头、长水平出水臂与弯头、皮革垂管、配重与拉索、手轮阀、排水格栅。静态模型，8 个 PBR 材质槽",
+   "appearance": "八角石座、铸铁立柱与回转头、长水平出水臂与弯头、皮革垂管、配重与拉索、手轮阀、排水格栅",
+   "dimensions": {
+    "x": 4.625,
+    "y": 5.0,
+    "z": 1.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4625.0,
+    1500.0,
+    5000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 18491,
+   "triangles": 9342,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "granite",
+    "paint_green_dark",
+    "brass",
+    "cast_iron",
+    "leather_dark",
+    "steel_dark",
+    "wrought_iron",
+    "steel"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 120,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/water-tower-standpipe/water-tower-standpipe.glb",
+    "fbx": "models/water-tower-standpipe/water-tower-standpipe.fbx",
+    "obj": "models/water-tower-standpipe/water-tower-standpipe.obj",
+    "mtl": "models/water-tower-standpipe/water-tower-standpipe.mtl",
+    "png": "models/water-tower-standpipe/water-tower-standpipe.png"
+   }
+  },
+  {
+   "slug": "station-departure-board",
+   "name_zh": "复古翻页式发车时刻表展板",
+   "name_en": "Station Departure Board",
+   "category": "站台设施",
+   "description": "复古翻页式发车时刻表展板（Station Departure Board）：木框双腿展板、8 行翻页牌（七段式数字与几何色块，无文字）、拱形顶饰与小圆钟、两盏鹅颈灯。静态模型，15 个 PBR 材质槽",
+   "appearance": "木框双腿展板、8 行翻页牌（七段式数字与几何色块，无文字）、拱形顶饰与小圆钟、两盏鹅颈灯",
+   "dimensions": {
+    "x": 2.82,
+    "y": 3.04,
+    "z": 0.92,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2820.0,
+    920.0,
+    3040.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12160,
+   "triangles": 6160,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "oak_dark",
+    "brass",
+    "ebony",
+    "oak",
+    "gold_paint",
+    "gunmetal",
+    "steel_dark",
+    "paint_cream",
+    "paint_green",
+    "paint_yellow",
+    "clock_face",
+    "paint_black",
+    "cast_iron",
+    "paint_green_dark",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 393,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/station-departure-board/station-departure-board.glb",
+    "fbx": "models/station-departure-board/station-departure-board.fbx",
+    "obj": "models/station-departure-board/station-departure-board.obj",
+    "mtl": "models/station-departure-board/station-departure-board.mtl",
+    "png": "models/station-departure-board/station-departure-board.png"
+   }
+  },
+  {
+   "slug": "vintage-mail-postbox",
+   "name_zh": "站台铸铁圆柱邮筒与包裹柜",
+   "name_en": "Mail Pillar Box & Parcel Lockers",
+   "category": "站台设施",
+   "description": "站台铸铁圆柱邮筒与包裹柜（Mail Pillar Box & Parcel Lockers）：圆柱形铸铁邮筒（投信口、门板、取信时间牌）与 12 格铸铁包裹柜（铜把手与号码牌），共用石基座。静态模型，14 个 PBR 材质槽",
+   "appearance": "圆柱形铸铁邮筒（投信口、门板、取信时间牌）与 12 格铸铁包裹柜（铜把手与号码牌），共用石基座",
+   "dimensions": {
+    "x": 2.337,
+    "y": 2.08,
+    "z": 0.95,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2337.0,
+    950.0,
+    2080.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9016,
+   "triangles": 4320,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "stone",
+    "paint_red",
+    "soot",
+    "paint_white",
+    "paint_black",
+    "brass",
+    "cast_iron",
+    "paint_green_dark",
+    "zinc",
+    "paint_green",
+    "steel_dark",
+    "paper_old",
+    "rope",
+    "paper"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 160,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/vintage-mail-postbox/vintage-mail-postbox.glb",
+    "fbx": "models/vintage-mail-postbox/vintage-mail-postbox.fbx",
+    "obj": "models/vintage-mail-postbox/vintage-mail-postbox.obj",
+    "mtl": "models/vintage-mail-postbox/vintage-mail-postbox.mtl",
+    "png": "models/vintage-mail-postbox/vintage-mail-postbox.png"
+   }
+  },
+  {
+   "slug": "railway-handcar-trolley",
+   "name_zh": "铁路双人手压轨道平车",
+   "name_en": "Railway Handcar",
+   "category": "机车车辆",
+   "description": "铁路双人手压轨道平车（Railway Handcar）：四只铸铁轮、木车台、A 字架与双人压杆横梁、连杆与齿轮、刹车杆、工具箱与马灯，停在轨道段上。静态模型，12 个 PBR 材质槽",
+   "appearance": "四只铸铁轮、木车台、A 字架与双人压杆横梁、连杆与齿轮、刹车杆、工具箱与马灯，停在轨道段上",
+   "dimensions": {
+    "x": 3.8,
+    "y": 2.339,
+    "z": 4.0,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3800.0,
+    4000.0,
+    2339.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8868,
+   "triangles": 5324,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "gravel",
+    "oak_dark",
+    "steel_dark",
+    "rust",
+    "tar_wood",
+    "steel",
+    "cast_iron",
+    "oak",
+    "oak_light",
+    "wrought_iron",
+    "brass",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 148,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/railway-handcar-trolley/railway-handcar-trolley.glb",
+    "fbx": "models/railway-handcar-trolley/railway-handcar-trolley.fbx",
+    "obj": "models/railway-handcar-trolley/railway-handcar-trolley.obj",
+    "mtl": "models/railway-handcar-trolley/railway-handcar-trolley.mtl",
+    "png": "models/railway-handcar-trolley/railway-handcar-trolley.png"
+   }
+  },
+  {
+   "slug": "castiron-platform-lamp",
+   "name_zh": "复古三头球形玻璃站台路灯柱",
+   "name_en": "Cast-iron Platform Lamp",
+   "category": "站台设施",
+   "description": "复古三头球形玻璃站台路灯柱（Cast-iron Platform Lamp）：石基座、喇叭形铸铁灯座、带槽灯柱、梯子横杆、卷草灯臂与三颗乳白发光球灯、珐琅小牌。静态模型，6 个 PBR 材质槽",
+   "appearance": "石基座、喇叭形铸铁灯座、带槽灯柱、梯子横杆、卷草灯臂与三颗乳白发光球灯、珐琅小牌",
+   "dimensions": {
+    "x": 1.495,
+    "y": 4.38,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1495.0,
+    700.0,
+    4380.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8804,
+   "triangles": 4430,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "granite",
+    "cast_iron",
+    "brass",
+    "lamp_glow",
+    "enamel_blue",
+    "paint_white"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 36,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/castiron-platform-lamp/castiron-platform-lamp.glb",
+    "fbx": "models/castiron-platform-lamp/castiron-platform-lamp.fbx",
+    "obj": "models/castiron-platform-lamp/castiron-platform-lamp.obj",
+    "mtl": "models/castiron-platform-lamp/castiron-platform-lamp.mtl",
+    "png": "models/castiron-platform-lamp/castiron-platform-lamp.png"
+   }
+  },
+  {
+   "slug": "coal-bunker-hopper",
+   "name_zh": "机车加煤料斗与运煤车",
+   "name_en": "Coal Bunker Hopper",
+   "category": "站场设备",
+   "description": "机车加煤料斗与运煤车（Coal Bunker Hopper）：四柱木架与斜撑、铆接钢煤斗与煤堆、闸门与溜槽、下方轨道上的 V 形翻斗运煤车、爬梯与铁铲。静态模型，12 个 PBR 材质槽",
+   "appearance": "四柱木架与斜撑、铆接钢煤斗与煤堆、闸门与溜槽、下方轨道上的 V 形翻斗运煤车、爬梯与铁铲",
+   "dimensions": {
+    "x": 4.6,
+    "y": 4.25,
+    "z": 5.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4600.0,
+    5300.0,
+    4250.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12106,
+   "triangles": 6208,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "gravel",
+    "tar_wood",
+    "steel_dark",
+    "rust",
+    "oak_dark",
+    "steel",
+    "cast_iron",
+    "paint_black",
+    "coal",
+    "oak",
+    "stone",
+    "oak_light"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 228,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/coal-bunker-hopper/coal-bunker-hopper.glb",
+    "fbx": "models/coal-bunker-hopper/coal-bunker-hopper.fbx",
+    "obj": "models/coal-bunker-hopper/coal-bunker-hopper.obj",
+    "mtl": "models/coal-bunker-hopper/coal-bunker-hopper.mtl",
+    "png": "models/coal-bunker-hopper/coal-bunker-hopper.png"
+   }
+  },
+  {
+   "slug": "railway-buffer-stop",
+   "name_zh": "铁轨末端重型钢制车挡",
+   "name_en": "Railway Buffer Stop",
+   "category": "站场设备",
+   "description": "铁轨末端重型钢制车挡（Railway Buffer Stop）：枕木轨道段、钢立柱与斜撑、红色缓冲梁与白色斜条、双弹簧缓冲器、红色尾灯与轨面止轮楔。静态模型，12 个 PBR 材质槽",
+   "appearance": "枕木轨道段、钢立柱与斜撑、红色缓冲梁与白色斜条、双弹簧缓冲器、红色尾灯与轨面止轮楔",
+   "dimensions": {
+    "x": 3.8,
+    "y": 2.207,
+    "z": 5.475,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3800.0,
+    5475.0,
+    2207.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6600,
+   "triangles": 3350,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "gravel",
+    "tar_wood",
+    "steel_dark",
+    "rust",
+    "oak_dark",
+    "steel",
+    "cast_iron",
+    "paint_red",
+    "paint_white",
+    "glass_red",
+    "brass",
+    "paint_yellow"
+   ],
+   "emissive_materials": [
+    "glass_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 149,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/railway-buffer-stop/railway-buffer-stop.glb",
+    "fbx": "models/railway-buffer-stop/railway-buffer-stop.fbx",
+    "obj": "models/railway-buffer-stop/railway-buffer-stop.obj",
+    "mtl": "models/railway-buffer-stop/railway-buffer-stop.mtl",
+    "png": "models/railway-buffer-stop/railway-buffer-stop.png"
+   }
+  },
+  {
+   "slug": "station-newsstand-kiosk",
+   "name_zh": "站台复古报刊亭",
+   "name_en": "Station Newsstand Kiosk",
+   "category": "站台设施",
+   "description": "站台复古报刊亭（Station Newsstand Kiosk）：深绿木亭、柜台与报纸堆、后墙四层杂志架、条纹遮阳篷与扇贝垂边、吊灯、侧面铁丝报架。静态模型，23 个 PBR 材质槽",
+   "appearance": "深绿木亭、柜台与报纸堆、后墙四层杂志架、条纹遮阳篷与扇贝垂边、吊灯、侧面铁丝报架",
+   "dimensions": {
+    "x": 3.56,
+    "y": 3.12,
+    "z": 2.81,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3560.0,
+    2810.0,
+    3120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7451,
+   "triangles": 3834,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 23,
+   "material_names": [
+    "oak_dark",
+    "paint_green_dark",
+    "cast_iron",
+    "paint_cream",
+    "oak_light",
+    "oak",
+    "paper",
+    "paint_yellow",
+    "enamel_blue",
+    "paint_white",
+    "paint_blue",
+    "cloth_green",
+    "paint_black",
+    "card_white",
+    "paint_red",
+    "ink",
+    "brass",
+    "walnut",
+    "gold_paint",
+    "cloth_white",
+    "wrought_iron",
+    "lamp_glow",
+    "paper_old"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 251,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/station-newsstand-kiosk/station-newsstand-kiosk.glb",
+    "fbx": "models/station-newsstand-kiosk/station-newsstand-kiosk.fbx",
+    "obj": "models/station-newsstand-kiosk/station-newsstand-kiosk.obj",
+    "mtl": "models/station-newsstand-kiosk/station-newsstand-kiosk.mtl",
+    "png": "models/station-newsstand-kiosk/station-newsstand-kiosk.png"
+   }
+  },
+  {
+   "slug": "conductor-signal-desk",
+   "name_zh": "站长检票台、铜手铃与防风信号灯组",
+   "name_en": "Conductor Signal Desk",
+   "category": "站台设施",
+   "description": "站长检票台、铜手铃与防风信号灯组（Conductor Signal Desk）：车脚斜面检票台与账本、铜手铃、墨水瓶、怀表、口哨、信号旗，旁边小桌上放红/绿/白防风手提信号灯。静态模型，18 个 PBR 材质槽",
+   "appearance": "车脚斜面检票台与账本、铜手铃、墨水瓶、怀表、口哨、信号旗，旁边小桌上放红/绿/白防风手提信号灯",
+   "dimensions": {
+    "x": 2.2,
+    "y": 1.55,
+    "z": 1.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2200.0,
+    1320.0,
+    1550.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8249,
+   "triangles": 4354,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 18,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "brass",
+    "leather_dark",
+    "paper_old",
+    "ink",
+    "ebony",
+    "paper",
+    "window_glass",
+    "clock_face",
+    "paint_red",
+    "cloth_green",
+    "tin",
+    "glass_red",
+    "steel_dark",
+    "glass_green",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "glass_red",
+    "glass_green",
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 90,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/conductor-signal-desk/conductor-signal-desk.glb",
+    "fbx": "models/conductor-signal-desk/conductor-signal-desk.fbx",
+    "obj": "models/conductor-signal-desk/conductor-signal-desk.obj",
+    "mtl": "models/conductor-signal-desk/conductor-signal-desk.mtl",
+    "png": "models/conductor-signal-desk/conductor-signal-desk.png"
+   }
+  },
+  {
+   "slug": "level-crossing-barrier",
+   "name_zh": "铁路道口黄黑条纹升降栏杆与警铃灯柱",
+   "name_en": "Level Crossing Barrier",
+   "category": "信号设备",
+   "description": "铁路道口黄黑条纹升降栏杆与警铃灯柱（Level Crossing Barrier）：机械箱底座、5.6 米黄黑条纹栏杆与配重、垂挂栅条、托架柱、双红闪灯与警铃灯柱、火车图案圆牌。静态模型，11 个 PBR 材质槽",
+   "appearance": "机械箱底座、5.6 米黄黑条纹栏杆与配重、垂挂栅条、托架柱、双红闪灯与警铃灯柱、火车图案圆牌",
+   "dimensions": {
+    "x": 6.6,
+    "y": 3.55,
+    "z": 2.15,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6600.0,
+    2150.0,
+    3550.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6806,
+   "triangles": 3588,
+   "triangle_range": [
+    3000,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "stone",
+    "paint_white",
+    "paint_black",
+    "cast_iron",
+    "steel_dark",
+    "oak_light",
+    "steel",
+    "soot",
+    "paint_yellow",
+    "glass_red",
+    "brass"
+   ],
+   "emissive_materials": [
+    "glass_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按机车黑漆/墨绿漆/铸铁/钢/黄铜/橡木/皮革/玻璃/发光灯罩等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 103,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/level-crossing-barrier/level-crossing-barrier.glb",
+    "fbx": "models/level-crossing-barrier/level-crossing-barrier.fbx",
+    "obj": "models/level-crossing-barrier/level-crossing-barrier.obj",
+    "mtl": "models/level-crossing-barrier/level-crossing-barrier.mtl",
+    "png": "models/level-crossing-barrier/level-crossing-barrier.png"
+   }
+  }
+ ]
+}
