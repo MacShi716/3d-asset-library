@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T05:22:14.000Z",
+  "generatedAt": "2026-12-17T05:32:37.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 112,
-  "modelCount": 1564,
+  "packCount": 113,
+  "modelCount": 1580,
   "formatTotals": {
-    "glb": 1564,
+    "glb": 1580,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1282,
-    "obj": 1282
+    "fbx": 1298,
+    "obj": 1298
   },
   "packs": [
     {
@@ -60954,6 +60954,633 @@
             "fbx": 177068,
             "obj": 394996,
             "mtl": 1881
+          }
+        }
+      ]
+    },
+    {
+      "id": "deep-sea-research-pack",
+      "name": "深海科考潜艇站 3D 资产包",
+      "nameEn": "Deep-sea Research Station 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 13:32 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 101920,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "deep-sea-research-pack/manned-submersible",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "manned-submersible",
+          "name": "载人深海潜艇",
+          "nameEn": "Manned Deep-sea Submersible",
+          "description": "载人深海潜艇（Manned Deep-sea Submersible）：明黄流线耐压壳配橙色环带，前端钛框球形透明耐压驾驶舱（内有座椅与三联仪表屏），上部白色整流罩与指挥台、舱口手轮、桅杆警示灯与天线，四盏自发光探照灯，双前伸多关节机械采样臂（液压缸、钳爪、臂灯），前部铝合金采样篮（采样管、岩样），十字尾舵、两侧涵道推进器与尾部主推，底部钢制雪橇架。静态模型，10 个部件、16 种 PBR 材质（含 4 种自发光）",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 3640,
+            "y": 8339.4,
+            "z": 4350,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8770,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/manned-submersible/manned-submersible.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/manned-submersible/manned-submersible.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/manned-submersible/manned-submersible.fbx",
+            "obj": "../deep-sea-research-pack/models/manned-submersible/manned-submersible.obj",
+            "mtl": "../deep-sea-research-pack/models/manned-submersible/manned-submersible.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 407804,
+            "fbx": 282220,
+            "obj": 662921,
+            "mtl": 2927
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/rov-tethered-drone",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "rov-tethered-drone",
+          "name": "水下遥控机器人 ROV",
+          "nameEn": "Tethered ROV Drone",
+          "description": "水下遥控机器人 ROV（Tethered ROV Drone）：明黄浮力模块顶壳（黑色分缝、黄黑警示条、吊环），开放式铝合金框架与滑橇，四向 45° 矢量涵道推进器和两台垂向推进器，双钛合金耐压电子舱，前置高清摄像球罩与四盏 LED 灯，单功能机械爪，尾部黄色脐带缆。静态模型，8 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1255,
+            "y": 2873.5,
+            "z": 1522,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4880,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/rov-tethered-drone/rov-tethered-drone.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/rov-tethered-drone/rov-tethered-drone.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/rov-tethered-drone/rov-tethered-drone.fbx",
+            "obj": "../deep-sea-research-pack/models/rov-tethered-drone/rov-tethered-drone.obj",
+            "mtl": "../deep-sea-research-pack/models/rov-tethered-drone/rov-tethered-drone.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253252,
+            "fbx": 174092,
+            "obj": 376494,
+            "mtl": 2209
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/observation-dome-pod",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "observation-dome-pod",
+          "name": "深海观测穹顶舱",
+          "nameEn": "Observation Dome Pod",
+          "description": "深海观测穹顶舱（Observation Dome Pod）：加筋耐压钢底座（16 道黄色加强筋、法兰螺栓圈、外部照明、侧面检修舱门与手轮），大半球透明观察窗配钛合金经纬框，顶部对接环（黄色密封圈、螺栓、手轮舱盖），舱内环形操控台带 8 块自发光屏与中央座椅。静态模型，5 个部件、12 种 PBR 材质（含 3 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 3800,
+            "y": 3800,
+            "z": 2726,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9024,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/observation-dome-pod/observation-dome-pod.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/observation-dome-pod/observation-dome-pod.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/observation-dome-pod/observation-dome-pod.fbx",
+            "obj": "../deep-sea-research-pack/models/observation-dome-pod/observation-dome-pod.obj",
+            "mtl": "../deep-sea-research-pack/models/observation-dome-pod/observation-dome-pod.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402356,
+            "fbx": 259660,
+            "obj": 665415,
+            "mtl": 2216
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/docking-airlock-hatch",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "docking-airlock-hatch",
+          "name": "耐压气闸对接舱门",
+          "nameEn": "Docking Airlock Hatch",
+          "description": "耐压气闸对接舱门（Docking Airlock Hatch）：钛灰舱壁与底座，厚钢圆框配黄色密封圈和 24 颗螺栓，深灰圆舱门带黄色压板、观察舷窗、手轮锁紧机构、8 个锁紧爪与铰链，左侧两块气压表与铜管，红绿状态灯、对讲面板，上下黄黑警示条纹。静态模型，6 个部件、14 种 PBR 材质（含 3 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 3000,
+            "y": 1137.5,
+            "z": 2700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/docking-airlock-hatch/docking-airlock-hatch.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/docking-airlock-hatch/docking-airlock-hatch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/docking-airlock-hatch/docking-airlock-hatch.fbx",
+            "obj": "../deep-sea-research-pack/models/docking-airlock-hatch/docking-airlock-hatch.obj",
+            "mtl": "../deep-sea-research-pack/models/docking-airlock-hatch/docking-airlock-hatch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283924,
+            "fbx": 173468,
+            "obj": 398065,
+            "mtl": 2581
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/sonar-array-tower",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "sonar-array-tower",
+          "name": "多波束声呐阵列塔",
+          "nameEn": "Multibeam Sonar Tower",
+          "description": "多波束声呐阵列塔（Multibeam Sonar Tower）：黄色三脚锚固底座与钢拉杆、地脚螺栓，钛合金立柱与电缆，旋转云台与 U 形支臂，曲面发射阵面（36 个换能器单元）与下方接收阵条，顶部红色自发光警示信标。静态模型，5 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2158.7,
+            "y": 1915,
+            "z": 3680,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/sonar-array-tower/sonar-array-tower.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/sonar-array-tower/sonar-array-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/sonar-array-tower/sonar-array-tower.fbx",
+            "obj": "../deep-sea-research-pack/models/sonar-array-tower/sonar-array-tower.obj",
+            "mtl": "../deep-sea-research-pack/models/sonar-array-tower/sonar-array-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250380,
+            "fbx": 154380,
+            "obj": 351972,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/hydrothermal-sampler",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "hydrothermal-sampler",
+          "name": "海底热泉流体采样器",
+          "nameEn": "Hydrothermal Fluid Sampler",
+          "description": "海底热泉流体采样器（Hydrothermal Fluid Sampler）：不锈钢方框架与底板，6 支钛合金耐压采样筒（箍带、黄铜阀、红色阀轮、细管），黄铜汇流排与前伸进样嘴，温度探针（发光测温头、黄色电缆），钛合金电子舱，明黄浮力块和提拉手柄。静态模型，5 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 981,
+            "y": 1212,
+            "z": 1326,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/hydrothermal-sampler/hydrothermal-sampler.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/hydrothermal-sampler/hydrothermal-sampler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/hydrothermal-sampler/hydrothermal-sampler.fbx",
+            "obj": "../deep-sea-research-pack/models/hydrothermal-sampler/hydrothermal-sampler.obj",
+            "mtl": "../deep-sea-research-pack/models/hydrothermal-sampler/hydrothermal-sampler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 261580,
+            "fbx": 180668,
+            "obj": 389291,
+            "mtl": 1675
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/specimen-bio-tank",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "specimen-bio-tank",
+          "name": "深海生物玻璃培养舱",
+          "nameEn": "Specimen Bio Tank",
+          "description": "深海生物玻璃培养舱（Specimen Bio Tank）：不锈钢阶梯法兰底座（螺栓圈、青色 LED 灯环、控制面板），高柱形透明加压缸与半透明水体，四根拉杆，顶部法兰盖（压力表、阀门），供氧管连接气泵，水中气泡串、两只自发光深海水母与发光珊瑚标本。静态模型，5 个部件、16 种 PBR 材质（含 6 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1520,
+            "y": 1200,
+            "z": 2287.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/specimen-bio-tank/specimen-bio-tank.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/specimen-bio-tank/specimen-bio-tank.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/specimen-bio-tank/specimen-bio-tank.fbx",
+            "obj": "../deep-sea-research-pack/models/specimen-bio-tank/specimen-bio-tank.obj",
+            "mtl": "../deep-sea-research-pack/models/specimen-bio-tank/specimen-bio-tank.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 378484,
+            "fbx": 267628,
+            "obj": 606489,
+            "mtl": 2935
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/research-console-desk",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "research-console-desk",
+          "name": "科考站声呐监控台",
+          "nameEn": "Sonar Research Console",
+          "description": "科考站声呐监控台（Sonar Research Console）：双层弧形工业控制台：白色台体、深灰台面与青色灯带，斜面钛灰仪表板上 45 颗彩色按键，后部高台，三联自发光屏幕（声呐扫描圈 / 地形剖面），双操纵杆与工业键盘。静态模型，5 个部件、12 种 PBR 材质（含 5 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2696.6,
+            "y": 1043.4,
+            "z": 1789.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/research-console-desk/research-console-desk.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/research-console-desk/research-console-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/research-console-desk/research-console-desk.fbx",
+            "obj": "../deep-sea-research-pack/models/research-console-desk/research-console-desk.obj",
+            "mtl": "../deep-sea-research-pack/models/research-console-desk/research-console-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248600,
+            "fbx": 162092,
+            "obj": 351487,
+            "mtl": 2215
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/diving-suit-rack",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "diving-suit-rack",
+          "name": "重型常压潜水服挂架",
+          "nameEn": "Atmospheric Diving Suit Rack",
+          "description": "重型常压潜水服挂架（Atmospheric Diving Suit Rack）：黄色钢制立架与吊钩、底板警示条，明黄常压潜水服：钛合金球形加压关节、手臂钳手、靴子，透明球形头盔与两侧头灯，胸前状态面板，背部白色呼吸循环包（双气瓶、两台推进器、呼吸软管）。静态模型，3 个部件、13 种 PBR 材质（含 4 种自发光）",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1300,
+            "y": 1038,
+            "z": 2350,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8014,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/diving-suit-rack/diving-suit-rack.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/diving-suit-rack/diving-suit-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/diving-suit-rack/diving-suit-rack.fbx",
+            "obj": "../deep-sea-research-pack/models/diving-suit-rack/diving-suit-rack.obj",
+            "mtl": "../deep-sea-research-pack/models/diving-suit-rack/diving-suit-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331076,
+            "fbx": 245564,
+            "obj": 575131,
+            "mtl": 2396
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/oxygen-cylinder-bank",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "oxygen-cylinder-bank",
+          "name": "高压混合气瓶组架",
+          "nameEn": "High-pressure Gas Bank",
+          "description": "高压混合气瓶组架（High-pressure Gas Bank）：黄色钢框护栏与底座（警示条），6 支白色高压气瓶配绿色瓶肩，黄铜瓶阀与手轮，铜质汇流管与弯管，减压阀与两块压力表，固定绑带与标识牌。静态模型，4 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1270.5,
+            "y": 733,
+            "z": 1950.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/oxygen-cylinder-bank/oxygen-cylinder-bank.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/oxygen-cylinder-bank/oxygen-cylinder-bank.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/oxygen-cylinder-bank/oxygen-cylinder-bank.fbx",
+            "obj": "../deep-sea-research-pack/models/oxygen-cylinder-bank/oxygen-cylinder-bank.obj",
+            "mtl": "../deep-sea-research-pack/models/oxygen-cylinder-bank/oxygen-cylinder-bank.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291692,
+            "fbx": 186076,
+            "obj": 442702,
+            "mtl": 2216
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/underwater-floodlight-rig",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "underwater-floodlight-rig",
+          "name": "深海三联探照灯架",
+          "nameEn": "Underwater Floodlight Rig",
+          "description": "深海三联探照灯架（Underwater Floodlight Rig）：铝合金三脚架配加重配重盘，立杆与横担，3 盏钛合金耐压防水灯头（散热环、4×4 自发光 LED 矩阵、玻璃罩、U 形支架），防水电缆沿地面接到黄色接线盒。静态模型，3 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1775.5,
+            "y": 1470,
+            "z": 2366.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/underwater-floodlight-rig/underwater-floodlight-rig.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/underwater-floodlight-rig/underwater-floodlight-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/underwater-floodlight-rig/underwater-floodlight-rig.fbx",
+            "obj": "../deep-sea-research-pack/models/underwater-floodlight-rig/underwater-floodlight-rig.obj",
+            "mtl": "../deep-sea-research-pack/models/underwater-floodlight-rig/underwater-floodlight-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 360096,
+            "fbx": 235372,
+            "obj": 524211,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/acoustic-beacon-buoy",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "acoustic-beacon-buoy",
+          "name": "深海声学定位信标浮标",
+          "nameEn": "Acoustic Beacon Buoy",
+          "description": "深海声学定位信标浮标（Acoustic Beacon Buoy）：钢制配重锚（黄色加强筋、吊耳），锚链，钛合金声学释放器，橙白条纹耐压浮球与护笼，顶部红色闪光灯、鞭状天线和橙色小旗。静态模型，5 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 910,
+            "y": 910,
+            "z": 2950,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/acoustic-beacon-buoy/acoustic-beacon-buoy.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/acoustic-beacon-buoy/acoustic-beacon-buoy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/acoustic-beacon-buoy/acoustic-beacon-buoy.fbx",
+            "obj": "../deep-sea-research-pack/models/acoustic-beacon-buoy/acoustic-beacon-buoy.obj",
+            "mtl": "../deep-sea-research-pack/models/acoustic-beacon-buoy/acoustic-beacon-buoy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 227012,
+            "fbx": 167868,
+            "obj": 397675,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/subsea-pipe-manifold",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "subsea-pipe-manifold",
+          "name": "海底管线阀门汇流组",
+          "nameEn": "Subsea Pipe Manifold",
+          "description": "海底管线阀门汇流组（Subsea Pipe Manifold）：黄色防护钢架与防沉板（斜撑、警示条），主汇管与法兰螺栓、鞍座，三路支管配橙色闸阀和手轮，前向出口与连接毂，四块锌合金牺牲阳极，后部 ROV 操作面板。静态模型，5 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2623.3,
+            "y": 1800,
+            "z": 1450,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/subsea-pipe-manifold/subsea-pipe-manifold.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/subsea-pipe-manifold/subsea-pipe-manifold.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/subsea-pipe-manifold/subsea-pipe-manifold.fbx",
+            "obj": "../deep-sea-research-pack/models/subsea-pipe-manifold/subsea-pipe-manifold.obj",
+            "mtl": "../deep-sea-research-pack/models/subsea-pipe-manifold/subsea-pipe-manifold.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328628,
+            "fbx": 186460,
+            "obj": 469614,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/core-drill-rig",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "core-drill-rig",
+          "name": "海底岩芯钻探机",
+          "nameEn": "Seabed Core Drill Rig",
+          "description": "海底岩芯钻探机（Seabed Core Drill Rig）：黄色三角平台（警示条），三条可伸缩调平支腿与液压管，竖直导轨塔架（横撑、斜撑、天车滑轮、两盏 LED 灯），橙色钻头滑车与电机、液压软管，钻杆、钛合金岩芯管与镶齿钻头，平台上 4 根透明岩芯取样管（玄武岩/硫化物岩芯）与控制舱。静态模型，7 个部件、14 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2784.9,
+            "y": 2460,
+            "z": 4570,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3940,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/core-drill-rig/core-drill-rig.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/core-drill-rig/core-drill-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/core-drill-rig/core-drill-rig.fbx",
+            "obj": "../deep-sea-research-pack/models/core-drill-rig/core-drill-rig.obj",
+            "mtl": "../deep-sea-research-pack/models/core-drill-rig/core-drill-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221316,
+            "fbx": 150172,
+            "obj": 315880,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/subsea-tool-crate",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "subsea-tool-crate",
+          "name": "耐压科考工具箱与采样篮",
+          "nameEn": "Subsea Tool Crate",
+          "description": "耐压科考工具箱与采样篮（Subsea Tool Crate）：明黄防撞箱体（橙色加强筋、不锈钢护角、橡胶底脚），侧把手与前卡扣，翻开的箱盖，内衬泡沫，6 个带盖采样瓶，水下开口扳手，黄色绳卷、锤子、潜水手电、采样袋与标签。静态模型，3 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1042,
+            "y": 831.1,
+            "z": 1068.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/subsea-tool-crate/subsea-tool-crate.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/subsea-tool-crate/subsea-tool-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/subsea-tool-crate/subsea-tool-crate.fbx",
+            "obj": "../deep-sea-research-pack/models/subsea-tool-crate/subsea-tool-crate.obj",
+            "mtl": "../deep-sea-research-pack/models/subsea-tool-crate/subsea-tool-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231108,
+            "fbx": 157132,
+            "obj": 342725,
+            "mtl": 2217
+          }
+        },
+        {
+          "id": "deep-sea-research-pack/hydrothermal-vent-chimney",
+          "packId": "deep-sea-research-pack",
+          "packName": "深海科考潜艇站 3D 资产包",
+          "slug": "hydrothermal-vent-chimney",
+          "name": "海底黑烟囱热泉礁岩",
+          "nameEn": "Hydrothermal Vent Chimney",
+          "description": "海底黑烟囱热泉礁岩（Hydrothermal Vent Chimney）：玄武岩礁基与周围碎石，层叠硫化物主烟囱和两根小烟囱（黄色硫磺层、侧向蜂窝凸台），顶部自发光热液口与黑色烟羽，四丛白色管虫（红色鳃冠），黄色细菌席。静态模型，6 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；探照灯/屏幕/信标/水母/热液口为自发光 KHR_materials_emissive_strength，耐压玻璃、水体、烟羽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2878,
+            "y": 2918.5,
+            "z": 3833.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../deep-sea-research-pack/models/hydrothermal-vent-chimney/hydrothermal-vent-chimney.png",
+          "formats": {
+            "glb": "../deep-sea-research-pack/models/hydrothermal-vent-chimney/hydrothermal-vent-chimney.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../deep-sea-research-pack/models/hydrothermal-vent-chimney/hydrothermal-vent-chimney.fbx",
+            "obj": "../deep-sea-research-pack/models/hydrothermal-vent-chimney/hydrothermal-vent-chimney.obj",
+            "mtl": "../deep-sea-research-pack/models/hydrothermal-vent-chimney/hydrothermal-vent-chimney.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 412516,
+            "fbx": 345244,
+            "obj": 790242,
+            "mtl": 1313
           }
         }
       ]
