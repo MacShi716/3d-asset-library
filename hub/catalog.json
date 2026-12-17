@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-16T11:58:09.935Z",
+  "generatedAt": "2026-12-17T02:54:26.000Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 100,
-  "modelCount": 1372,
+  "packCount": 101,
+  "modelCount": 1388,
   "formatTotals": {
-    "glb": 1372,
+    "glb": 1388,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1090,
-    "obj": 1090
+    "fbx": 1106,
+    "obj": 1106
   },
   "packs": [
     {
@@ -26475,6 +26475,633 @@
             "fbx": 55228,
             "obj": 20085,
             "mtl": 2035
+          }
+        }
+      ]
+    },
+    {
+      "id": "japanese-ramen-shop-pack",
+      "name": "日式拉面馆 3D 资产包",
+      "nameEn": "Japanese Ramen Shop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 11:38 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 134382,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "japanese-ramen-shop-pack/noren-facade",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "noren-facade",
+          "name": "暖帘木质店门面",
+          "nameEn": "Noren Wooden Shopfront",
+          "description": "暖帘木质店门面（Noren Wooden Shopfront）：3 m 宽木结构拉面馆门面：石台基、深色立柱与横梁、格子窗配障子纸、双扇推拉玻璃门（横向组子）、灰瓦屋檐与斜撑、木招牌手写字，门前一根木杆挂三幅靛蓝暖帘（中间白圈家纹、两侧白字、白色下摆）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 3420,
+            "y": 937.5,
+            "z": 2705,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/noren-facade/noren-facade.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/noren-facade/noren-facade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/noren-facade/noren-facade.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/noren-facade/noren-facade.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/noren-facade/noren-facade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 195288,
+            "fbx": 86620,
+            "obj": 182558,
+            "mtl": 2606
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/red-lantern-string",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "red-lantern-string",
+          "name": "日式红灯笼挂串",
+          "nameEn": "Red Chochin Lantern String",
+          "description": "日式红灯笼挂串（Red Chochin Lantern String）：两根带石座的木立杆之间垂一根麻绳，挂 5 盏红色提灯：黑漆上下盖、竹骨环、黑色加粗带、墨字、黄色流苏；灯纸带微弱自发光",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 3560,
+            "y": 360,
+            "z": 2430,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 36200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/red-lantern-string/red-lantern-string.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/red-lantern-string/red-lantern-string.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/red-lantern-string/red-lantern-string.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/red-lantern-string/red-lantern-string.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/red-lantern-string/red-lantern-string.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1068716,
+            "fbx": 604588,
+            "obj": 1399702,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/wooden-counter-stools",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "wooden-counter-stools",
+          "name": "木质吧台与高脚凳组",
+          "nameEn": "Wooden Counter with Stools",
+          "description": "木质吧台与高脚凳组（Wooden Counter with Stools）：2.5 m 长桧木台面吧台：竖板拼缝正面、凹进踢脚、后侧加高出餐台配红漆压边、不锈钢脚踏杆；4 把木腿红色皮面圆凳，带钢圈横撑和橡胶脚垫",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 2520,
+            "y": 1111,
+            "z": 1182.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/wooden-counter-stools/wooden-counter-stools.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/wooden-counter-stools/wooden-counter-stools.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/wooden-counter-stools/wooden-counter-stools.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/wooden-counter-stools/wooden-counter-stools.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/wooden-counter-stools/wooden-counter-stools.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168224,
+            "fbx": 89308,
+            "obj": 191972,
+            "mtl": 1331
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/ramen-bowl-deluxe",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "ramen-bowl-deluxe",
+          "name": "叉烧溏心蛋拉面碗与木勺",
+          "nameEn": "Deluxe Chashu Ramen Bowl with Wooden Spoon",
+          "description": "叉烧溏心蛋拉面碗与木勺（Deluxe Chashu Ramen Bowl with Wooden Spoon）：外红内白、口沿白带配雷纹的瓷碗：汤面带油花，16 缕波浪面条、2 片带肥边叉烧、2 个对半溏心蛋（流心蛋黄）、2 片海苔、鸣门卷、笋干、葱花，一把木勺斜搭碗沿",
+          "category": "餐具与食物",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 287.9,
+            "y": 255.5,
+            "z": 136.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11734,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/ramen-bowl-deluxe/ramen-bowl-deluxe.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/ramen-bowl-deluxe/ramen-bowl-deluxe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/ramen-bowl-deluxe/ramen-bowl-deluxe.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/ramen-bowl-deluxe/ramen-bowl-deluxe.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/ramen-bowl-deluxe/ramen-bowl-deluxe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 403976,
+            "fbx": 261100,
+            "obj": 574344,
+            "mtl": 3161
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/noodle-boiler-stove",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "noodle-boiler-stove",
+          "name": "商用大煮面锅与不锈钢灶台",
+          "nameEn": "Commercial Noodle Boiler Stove",
+          "description": "商用大煮面锅与不锈钢灶台（Commercial Noodle Boiler Stove）：1.2 m 不锈钢灶柜：可调脚、双门把手、4 个旋钮与指示灯、后挡板挂杆和 3 把汤勺、两组铸铁炉架；左侧大煮面锅水面冒泡并挂 4 只长柄面笊篱，右侧带盖高汤桶，后挡板伸出加水龙头",
+          "category": "厨房设备",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 1281.6,
+            "y": 815.6,
+            "z": 1432,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9464,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/noodle-boiler-stove/noodle-boiler-stove.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/noodle-boiler-stove/noodle-boiler-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/noodle-boiler-stove/noodle-boiler-stove.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/noodle-boiler-stove/noodle-boiler-stove.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/noodle-boiler-stove/noodle-boiler-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303228,
+            "fbx": 175036,
+            "obj": 374827,
+            "mtl": 1879
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/ticket-vending-machine",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "ticket-vending-machine",
+          "name": "日式点餐食券机",
+          "nameEn": "Ramen Ticket Vending Machine",
+          "description": "日式点餐食券机（Ramen Ticket Vending Machine）：米色圆角机身配红色顶牌（白字与灯条）：5×6 发光菜品按钮带名签和绿灯、蓝色小屏、投币口与纸币口、数字键、红色退币钮、出票口吐出一张票、退币盘、侧面散热格栅",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 626,
+            "y": 582,
+            "z": 1750,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7104,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/ticket-vending-machine/ticket-vending-machine.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/ticket-vending-machine/ticket-vending-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/ticket-vending-machine/ticket-vending-machine.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/ticket-vending-machine/ticket-vending-machine.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/ticket-vending-machine/ticket-vending-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250892,
+            "fbx": 127804,
+            "obj": 258785,
+            "mtl": 3169
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/beer-tap-keg",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "beer-tap-keg",
+          "name": "生啤机与啤酒桶",
+          "nameEn": "Draft Beer Tap and Keg",
+          "description": "生啤机与啤酒桶（Draft Beer Tap and Keg）：不锈钢冷藏柜带脚轮与木台面、栅格接水盘、T 型镀铬酒塔与两只龙头（黑色拉柄）；龙头下一杯带泡沫的生啤；旁边落地不锈钢啤酒桶接分配器，透明酒管接进柜体，另有绿色 CO₂ 瓶和双压力表减压阀、红色气管",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 1375,
+            "y": 645,
+            "z": 1600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/beer-tap-keg/beer-tap-keg.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/beer-tap-keg/beer-tap-keg.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/beer-tap-keg/beer-tap-keg.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/beer-tap-keg/beer-tap-keg.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/beer-tap-keg/beer-tap-keg.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 204528,
+            "fbx": 128460,
+            "obj": 274148,
+            "mtl": 2961
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/condiment-rack",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "condiment-rack",
+          "name": "桌边调味料架",
+          "nameEn": "Tabletop Condiment Caddy",
+          "description": "桌边调味料架（Tabletop Condiment Caddy）：带提梁的木调味盒：红盖酱油瓶、黄盖醋瓶（白标签墨字）、红漆葫芦形七味粉瓶（金环木塞）、白瓷蒜泥罐带蓝线和小木勺",
+          "category": "餐具与食物",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 320,
+            "y": 140,
+            "z": 174,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/condiment-rack/condiment-rack.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/condiment-rack/condiment-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/condiment-rack/condiment-rack.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/condiment-rack/condiment-rack.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/condiment-rack/condiment-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 110428,
+            "fbx": 87132,
+            "obj": 167418,
+            "mtl": 2614
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/wooden-menu-board",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "wooden-menu-board",
+          "name": "挂墙手写木牌菜单",
+          "nameEn": "Hanging Wooden Menu Tags",
+          "description": "挂墙手写木牌菜单（Hanging Wooden Menu Tags）：1.5 m 深色背板挂墙件：顶部浅色横匾墨字与红印、黄铜挂钩撑起麻绳横杆，10 块木牌用绳圈挂着，竖写墨字菜名和红字价格，底部托条；底边贴齐 y=0，挂墙使用",
+          "category": "标识",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 1500,
+            "y": 67.5,
+            "z": 900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/wooden-menu-board/wooden-menu-board.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/wooden-menu-board/wooden-menu-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/wooden-menu-board/wooden-menu-board.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/wooden-menu-board/wooden-menu-board.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/wooden-menu-board/wooden-menu-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293684,
+            "fbx": 123052,
+            "obj": 310712,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/maneki-neko",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "maneki-neko",
+          "name": "招财猫柜台摆件",
+          "nameEn": "Maneki-neko Lucky Cat",
+          "description": "招财猫柜台摆件（Maneki-neko Lucky Cat）：30 cm 白瓷三花招财猫：红色坐垫带金色流苏、举起的右前爪粉色肉垫、左爪抱金色小判、红项圈和金铃铛、眯眼笑脸与胡须、粉色耳内、橘黑花斑和卷尾",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 220.7,
+            "y": 218,
+            "z": 309,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/maneki-neko/maneki-neko.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/maneki-neko/maneki-neko.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/maneki-neko/maneki-neko.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/maneki-neko/maneki-neko.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/maneki-neko/maneki-neko.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 191220,
+            "fbx": 166508,
+            "obj": 383206,
+            "mtl": 1885
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/water-pitcher-cups",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "water-pitcher-cups",
+          "name": "冰水壶与叠放塑料杯架",
+          "nameEn": "Water Pitcher and Stacked Cups",
+          "description": "冰水壶与叠放塑料杯架（Water Pitcher and Stacked Cups）：灰色托盘上：带翻盖和把手的不锈钢冰水壶（壶身挂水珠）、一只盛水加冰块的琥珀色杯，以及镀铬线架上 4 摞倒扣叠放的琥珀色塑料杯",
+          "category": "餐具与食物",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 448.7,
+            "y": 260,
+            "z": 253.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 17796,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/water-pitcher-cups/water-pitcher-cups.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/water-pitcher-cups/water-pitcher-cups.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/water-pitcher-cups/water-pitcher-cups.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/water-pitcher-cups/water-pitcher-cups.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/water-pitcher-cups/water-pitcher-cups.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 532656,
+            "fbx": 298556,
+            "obj": 713707,
+            "mtl": 1326
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/exhaust-hood",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "exhaust-hood",
+          "name": "后厨不锈钢油烟机罩",
+          "nameEn": "Stainless Kitchen Exhaust Hood",
+          "description": "后厨不锈钢油烟机罩（Stainless Kitchen Exhaust Hood）：1.5 m 宽不锈钢吸油烟罩：斜面前罩、侧板、前缘铆钉与集油槽、内侧 4 块斜装挡板式油网（带拉手）、两条 LED 灯板、上方方形排风管和吊杆、右前角控制面板；吊装件，底边贴齐 y=0",
+          "category": "厨房设备",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 1500,
+            "y": 922,
+            "z": 1050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2076,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/exhaust-hood/exhaust-hood.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/exhaust-hood/exhaust-hood.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/exhaust-hood/exhaust-hood.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/exhaust-hood/exhaust-hood.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/exhaust-hood/exhaust-hood.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 104036,
+            "fbx": 41356,
+            "obj": 74308,
+            "mtl": 1332
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/tatami-dining-table",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "tatami-dining-table",
+          "name": "低矮榻榻米餐桌与坐垫",
+          "nameEn": "Tatami Low Table with Zabuton",
+          "description": "低矮榻榻米餐桌与坐垫（Tatami Low Table with Zabuton）：两张标准榻榻米（草纹条与黑色包边）上放 1.2 m 低矮木桌（黑漆边线、牙板），4 个靛蓝坐垫带中央流苏和四角线头",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 1820,
+            "y": 1900,
+            "z": 359.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3916,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/tatami-dining-table/tatami-dining-table.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/tatami-dining-table/tatami-dining-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/tatami-dining-table/tatami-dining-table.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/tatami-dining-table/tatami-dining-table.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/tatami-dining-table/tatami-dining-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161612,
+            "fbx": 64684,
+            "obj": 147609,
+            "mtl": 1522
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/chopstick-tissue-box",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "chopstick-tissue-box",
+          "name": "木质筷子筒与纸巾盒",
+          "nameEn": "Wooden Chopstick Box and Tissue Box",
+          "description": "木质筷子筒与纸巾盒（Wooden Chopstick Box and Tissue Box）：深色木筷子盒：翻盖半开、黄铜铰链、内装 6 层渐细木筷、正面白字；浅色木纸巾盒：顶部开缝抽出一张纸巾，金色铭牌",
+          "category": "餐具与食物",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 260,
+            "y": 276.3,
+            "z": 175.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/chopstick-tissue-box/chopstick-tissue-box.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/chopstick-tissue-box/chopstick-tissue-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/chopstick-tissue-box/chopstick-tissue-box.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/chopstick-tissue-box/chopstick-tissue-box.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/chopstick-tissue-box/chopstick-tissue-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 106924,
+            "fbx": 43820,
+            "obj": 68621,
+            "mtl": 1505
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/takeout-bento-stack",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "takeout-bento-stack",
+          "name": "外带打包碗与纸袋组",
+          "nameEn": "Takeout Ramen Bowls and Paper Bag",
+          "description": "外带打包碗与纸袋组（Takeout Ramen Bowls and Paper Bag）：3 层黑色外卖碗配透明碗盖（面、汤、叉烧葱花可见）、顶部贴纸、一包纸套筷、带盖白色汤杯，以及带扭绳提手的牛皮纸袋（红色圆形店标）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 455.5,
+            "y": 283,
+            "z": 374.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/takeout-bento-stack/takeout-bento-stack.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/takeout-bento-stack/takeout-bento-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/takeout-bento-stack/takeout-bento-stack.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/takeout-bento-stack/takeout-bento-stack.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/takeout-bento-stack/takeout-bento-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209376,
+            "fbx": 125340,
+            "obj": 247334,
+            "mtl": 2613
+          }
+        },
+        {
+          "id": "japanese-ramen-shop-pack/street-aframe-sign",
+          "packId": "japanese-ramen-shop-pack",
+          "packName": "日式拉面馆 3D 资产包",
+          "slug": "street-aframe-sign",
+          "name": "店外立式木框黑板招牌",
+          "nameEn": "Street A-frame Chalkboard Sign",
+          "description": "店外立式木框黑板招牌（Street A-frame Chalkboard Sign）：1 m 高 A 字木框双面黑板：顶部深色横梁刻字、镀铬铰链、两侧安全链；正面粉笔画拉面碗（热气与筷子）、菜单与价格、底部粉笔槽放 3 支粉笔，背面写营业信息；橡胶脚垫",
+          "category": "标识",
+          "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+          "dimensions": {
+            "x": 610,
+            "y": 585,
+            "z": 1033.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ramen-shop-pack/models/street-aframe-sign/street-aframe-sign.png",
+          "formats": {
+            "glb": "../japanese-ramen-shop-pack/models/street-aframe-sign/street-aframe-sign.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ramen-shop-pack/models/street-aframe-sign/street-aframe-sign.fbx",
+            "obj": "../japanese-ramen-shop-pack/models/street-aframe-sign/street-aframe-sign.obj",
+            "mtl": "../japanese-ramen-shop-pack/models/street-aframe-sign/street-aframe-sign.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157100,
+            "fbx": 84972,
+            "obj": 145115,
+            "mtl": 2058
           }
         }
       ]

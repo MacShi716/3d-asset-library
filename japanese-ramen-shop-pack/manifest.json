@@ -1,0 +1,1274 @@
+{
+ "name": "japanese-ramen-shop-pack",
+ "title_zh": "日式拉面馆 3D 资产包",
+ "title_en": "Japanese Ramen Shop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 11:38 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或字体；招牌上的「字」为抽象笔画，不含真实商标。",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 134382,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "noren-facade",
+   "name_zh": "暖帘木质店门面",
+   "name_en": "Noren Wooden Shopfront",
+   "category": "建筑",
+   "description": "暖帘木质店门面（Noren Wooden Shopfront）：3 m 宽木结构拉面馆门面：石台基、深色立柱与横梁、格子窗配障子纸、双扇推拉玻璃门（横向组子）、灰瓦屋檐与斜撑、木招牌手写字，门前一根木杆挂三幅靛蓝暖帘（中间白圈家纹、两侧白字、白色下摆）",
+   "appearance": "3 m 宽木结构拉面馆门面：石台基、深色立柱与横梁、格子窗配障子纸、双扇推拉玻璃门（横向组子）、灰瓦屋檐与斜撑、木招牌手写字，门前一根木杆挂三幅靛蓝暖帘（中间白圈家纹、两侧白字、白色下摆）",
+   "dimensions": {
+    "x": 3.42,
+    "y": 2.705,
+    "z": 0.9375,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3420.0,
+    937.5,
+    2705.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4812,
+   "vertices": 6468,
+   "materials": 14,
+   "material_names": [
+    "stone_grey",
+    "wood_dark",
+    "wood_mid",
+    "shoji_paper",
+    "plaster_white",
+    "wood_light",
+    "glass",
+    "iron_black",
+    "roof_tile",
+    "ink_black",
+    "ink_red",
+    "brass",
+    "noren_indigo",
+    "cloth_white"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/noren-facade/noren-facade.glb",
+    "fbx": "models/noren-facade/noren-facade.fbx",
+    "obj": "models/noren-facade/noren-facade.obj",
+    "mtl": "models/noren-facade/noren-facade.mtl",
+    "png": "models/noren-facade/noren-facade.png"
+   },
+   "bytes": {
+    "glb": 195288,
+    "fbx": 86620,
+    "obj": 182558,
+    "mtl": 2606,
+    "png": 1102912
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 185,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 161.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "red-lantern-string",
+   "name_zh": "日式红灯笼挂串",
+   "name_en": "Red Chochin Lantern String",
+   "category": "装饰",
+   "description": "日式红灯笼挂串（Red Chochin Lantern String）：两根带石座的木立杆之间垂一根麻绳，挂 5 盏红色提灯：黑漆上下盖、竹骨环、黑色加粗带、墨字、黄色流苏；灯纸带微弱自发光",
+   "appearance": "两根带石座的木立杆之间垂一根麻绳，挂 5 盏红色提灯：黑漆上下盖、竹骨环、黑色加粗带、墨字、黄色流苏；灯纸带微弱自发光",
+   "dimensions": {
+    "x": 3.56,
+    "y": 2.43,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3560.0,
+    360.0,
+    2430.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 36200,
+   "vertices": 35134,
+   "materials": 10,
+   "material_names": [
+    "stone_grey",
+    "wood_dark",
+    "brass",
+    "rope",
+    "lacquer_black",
+    "lantern_paper",
+    "lantern_rib",
+    "ink_black",
+    "tassel_yellow",
+    "gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/red-lantern-string/red-lantern-string.glb",
+    "fbx": "models/red-lantern-string/red-lantern-string.fbx",
+    "obj": "models/red-lantern-string/red-lantern-string.obj",
+    "mtl": "models/red-lantern-string/red-lantern-string.mtl",
+    "png": "models/red-lantern-string/red-lantern-string.png"
+   },
+   "bytes": {
+    "glb": 1068716,
+    "fbx": 604588,
+    "obj": 1399702,
+    "mtl": 1875,
+    "png": 1004576
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 154,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 170.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wooden-counter-stools",
+   "name_zh": "木质吧台与高脚凳组",
+   "name_en": "Wooden Counter with Stools",
+   "category": "家具",
+   "description": "木质吧台与高脚凳组（Wooden Counter with Stools）：2.5 m 长桧木台面吧台：竖板拼缝正面、凹进踢脚、后侧加高出餐台配红漆压边、不锈钢脚踏杆；4 把木腿红色皮面圆凳，带钢圈横撑和橡胶脚垫",
+   "appearance": "2.5 m 长桧木台面吧台：竖板拼缝正面、凹进踢脚、后侧加高出餐台配红漆压边、不锈钢脚踏杆；4 把木腿红色皮面圆凳，带钢圈横撑和橡胶脚垫",
+   "dimensions": {
+    "x": 2.52,
+    "y": 1.1825,
+    "z": 1.111,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2520.0,
+    1111.0,
+    1182.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 5284,
+   "vertices": 5448,
+   "materials": 7,
+   "material_names": [
+    "wood_dark",
+    "wood_mid",
+    "wood_light",
+    "lacquer_red",
+    "steel",
+    "vinyl_red",
+    "rubber_black"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wooden-counter-stools/wooden-counter-stools.glb",
+    "fbx": "models/wooden-counter-stools/wooden-counter-stools.fbx",
+    "obj": "models/wooden-counter-stools/wooden-counter-stools.obj",
+    "mtl": "models/wooden-counter-stools/wooden-counter-stools.mtl",
+    "png": "models/wooden-counter-stools/wooden-counter-stools.png"
+   },
+   "bytes": {
+    "glb": 168224,
+    "fbx": 89308,
+    "obj": 191972,
+    "mtl": 1331,
+    "png": 1049904
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 83,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 168.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "ramen-bowl-deluxe",
+   "name_zh": "叉烧溏心蛋拉面碗与木勺",
+   "name_en": "Deluxe Chashu Ramen Bowl with Wooden Spoon",
+   "category": "餐具与食物",
+   "description": "叉烧溏心蛋拉面碗与木勺（Deluxe Chashu Ramen Bowl with Wooden Spoon）：外红内白、口沿白带配雷纹的瓷碗：汤面带油花，16 缕波浪面条、2 片带肥边叉烧、2 个对半溏心蛋（流心蛋黄）、2 片海苔、鸣门卷、笋干、葱花，一把木勺斜搭碗沿",
+   "appearance": "外红内白、口沿白带配雷纹的瓷碗：汤面带油花，16 缕波浪面条、2 片带肥边叉烧、2 个对半溏心蛋（流心蛋黄）、2 片海苔、鸣门卷、笋干、葱花，一把木勺斜搭碗沿",
+   "dimensions": {
+    "x": 0.2879,
+    "y": 0.1363,
+    "z": 0.2555,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    287.9,
+    255.5,
+    136.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 11734,
+   "vertices": 13320,
+   "materials": 17,
+   "material_names": [
+    "ceramic_foot",
+    "ceramic_red",
+    "ceramic_white",
+    "broth",
+    "broth_oil",
+    "noodle",
+    "chashu",
+    "chashu_fat",
+    "egg_marinated",
+    "egg_white",
+    "egg_yolk",
+    "egg_yolk_soft",
+    "nori",
+    "naruto_pink",
+    "menma",
+    "scallion",
+    "wood_light"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/ramen-bowl-deluxe/ramen-bowl-deluxe.glb",
+    "fbx": "models/ramen-bowl-deluxe/ramen-bowl-deluxe.fbx",
+    "obj": "models/ramen-bowl-deluxe/ramen-bowl-deluxe.obj",
+    "mtl": "models/ramen-bowl-deluxe/ramen-bowl-deluxe.mtl",
+    "png": "models/ramen-bowl-deluxe/ramen-bowl-deluxe.png"
+   },
+   "bytes": {
+    "glb": 403976,
+    "fbx": 261100,
+    "obj": 574344,
+    "mtl": 3161,
+    "png": 1046037
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 202,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 170.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "noodle-boiler-stove",
+   "name_zh": "商用大煮面锅与不锈钢灶台",
+   "name_en": "Commercial Noodle Boiler Stove",
+   "category": "厨房设备",
+   "description": "商用大煮面锅与不锈钢灶台（Commercial Noodle Boiler Stove）：1.2 m 不锈钢灶柜：可调脚、双门把手、4 个旋钮与指示灯、后挡板挂杆和 3 把汤勺、两组铸铁炉架；左侧大煮面锅水面冒泡并挂 4 只长柄面笊篱，右侧带盖高汤桶，后挡板伸出加水龙头",
+   "appearance": "1.2 m 不锈钢灶柜：可调脚、双门把手、4 个旋钮与指示灯、后挡板挂杆和 3 把汤勺、两组铸铁炉架；左侧大煮面锅水面冒泡并挂 4 只长柄面笊篱，右侧带盖高汤桶，后挡板伸出加水龙头",
+   "dimensions": {
+    "x": 1.2816,
+    "y": 1.432,
+    "z": 0.8156,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1281.6,
+    815.6,
+    1432.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 9464,
+   "vertices": 9918,
+   "materials": 10,
+   "material_names": [
+    "steel",
+    "rubber_black",
+    "steel_brushed",
+    "chrome",
+    "panel_black",
+    "led_green",
+    "iron_black",
+    "water",
+    "mesh_steel",
+    "wood_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/noodle-boiler-stove/noodle-boiler-stove.glb",
+    "fbx": "models/noodle-boiler-stove/noodle-boiler-stove.fbx",
+    "obj": "models/noodle-boiler-stove/noodle-boiler-stove.obj",
+    "mtl": "models/noodle-boiler-stove/noodle-boiler-stove.mtl",
+    "png": "models/noodle-boiler-stove/noodle-boiler-stove.png"
+   },
+   "bytes": {
+    "glb": 303228,
+    "fbx": 175036,
+    "obj": 374827,
+    "mtl": 1879,
+    "png": 1001957
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 94,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 171.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "ticket-vending-machine",
+   "name_zh": "日式点餐食券机",
+   "name_en": "Ramen Ticket Vending Machine",
+   "category": "设备",
+   "description": "日式点餐食券机（Ramen Ticket Vending Machine）：米色圆角机身配红色顶牌（白字与灯条）：5×6 发光菜品按钮带名签和绿灯、蓝色小屏、投币口与纸币口、数字键、红色退币钮、出票口吐出一张票、退币盘、侧面散热格栅",
+   "appearance": "米色圆角机身配红色顶牌（白字与灯条）：5×6 发光菜品按钮带名签和绿灯、蓝色小屏、投币口与纸币口、数字键、红色退币钮、出票口吐出一张票、退币盘、侧面散热格栅",
+   "dimensions": {
+    "x": 0.626,
+    "y": 1.75,
+    "z": 0.582,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    626.0,
+    582.0,
+    1750.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7104,
+   "vertices": 8096,
+   "materials": 17,
+   "material_names": [
+    "panel_black",
+    "paint_cream",
+    "paint_red",
+    "cloth_white",
+    "led_light",
+    "photo_orange",
+    "led_green",
+    "photo_cream",
+    "photo_red",
+    "photo_brown",
+    "photo_green",
+    "screen",
+    "chrome",
+    "ink_black",
+    "plastic_white",
+    "paper_white",
+    "gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/ticket-vending-machine/ticket-vending-machine.glb",
+    "fbx": "models/ticket-vending-machine/ticket-vending-machine.fbx",
+    "obj": "models/ticket-vending-machine/ticket-vending-machine.obj",
+    "mtl": "models/ticket-vending-machine/ticket-vending-machine.mtl",
+    "png": "models/ticket-vending-machine/ticket-vending-machine.png"
+   },
+   "bytes": {
+    "glb": 250892,
+    "fbx": 127804,
+    "obj": 258785,
+    "mtl": 3169,
+    "png": 1056109
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 152,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 169.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "beer-tap-keg",
+   "name_zh": "生啤机与啤酒桶",
+   "name_en": "Draft Beer Tap and Keg",
+   "category": "设备",
+   "description": "生啤机与啤酒桶（Draft Beer Tap and Keg）：不锈钢冷藏柜带脚轮与木台面、栅格接水盘、T 型镀铬酒塔与两只龙头（黑色拉柄）；龙头下一杯带泡沫的生啤；旁边落地不锈钢啤酒桶接分配器，透明酒管接进柜体，另有绿色 CO₂ 瓶和双压力表减压阀、红色气管",
+   "appearance": "不锈钢冷藏柜带脚轮与木台面、栅格接水盘、T 型镀铬酒塔与两只龙头（黑色拉柄）；龙头下一杯带泡沫的生啤；旁边落地不锈钢啤酒桶接分配器，透明酒管接进柜体，另有绿色 CO₂ 瓶和双压力表减压阀、红色气管",
+   "dimensions": {
+    "x": 1.375,
+    "y": 1.6,
+    "z": 0.645,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1375.0,
+    645.0,
+    1600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6564,
+   "vertices": 6340,
+   "materials": 16,
+   "material_names": [
+    "rubber_black",
+    "steel",
+    "steel_brushed",
+    "chrome",
+    "wood_dark",
+    "iron_black",
+    "lacquer_black",
+    "gold",
+    "glass",
+    "beer",
+    "foam",
+    "plastic_clear",
+    "tank_green",
+    "brass",
+    "gauge_face",
+    "ink_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/beer-tap-keg/beer-tap-keg.glb",
+    "fbx": "models/beer-tap-keg/beer-tap-keg.fbx",
+    "obj": "models/beer-tap-keg/beer-tap-keg.obj",
+    "mtl": "models/beer-tap-keg/beer-tap-keg.mtl",
+    "png": "models/beer-tap-keg/beer-tap-keg.png"
+   },
+   "bytes": {
+    "glb": 204528,
+    "fbx": 128460,
+    "obj": 274148,
+    "mtl": 2961,
+    "png": 982528
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 64,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 169.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "condiment-rack",
+   "name_zh": "桌边调味料架",
+   "name_en": "Tabletop Condiment Caddy",
+   "category": "餐具与食物",
+   "description": "桌边调味料架（Tabletop Condiment Caddy）：带提梁的木调味盒：红盖酱油瓶、黄盖醋瓶（白标签墨字）、红漆葫芦形七味粉瓶（金环木塞）、白瓷蒜泥罐带蓝线和小木勺",
+   "appearance": "带提梁的木调味盒：红盖酱油瓶、黄盖醋瓶（白标签墨字）、红漆葫芦形七味粉瓶（金环木塞）、白瓷蒜泥罐带蓝线和小木勺",
+   "dimensions": {
+    "x": 0.32,
+    "y": 0.174,
+    "z": 0.14,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    320.0,
+    140.0,
+    174.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3700,
+   "vertices": 3364,
+   "materials": 14,
+   "material_names": [
+    "wood_mid",
+    "wood_dark",
+    "soy_glass",
+    "label_white",
+    "ink_black",
+    "cap_red",
+    "vinegar_glass",
+    "cap_yellow",
+    "lacquer_red",
+    "gold",
+    "wood_light",
+    "ceramic_white",
+    "noren_indigo",
+    "garlic"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/condiment-rack/condiment-rack.glb",
+    "fbx": "models/condiment-rack/condiment-rack.fbx",
+    "obj": "models/condiment-rack/condiment-rack.obj",
+    "mtl": "models/condiment-rack/condiment-rack.mtl",
+    "png": "models/condiment-rack/condiment-rack.png"
+   },
+   "bytes": {
+    "glb": 110428,
+    "fbx": 87132,
+    "obj": 167418,
+    "mtl": 2614,
+    "png": 1007040
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 28,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 168.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wooden-menu-board",
+   "name_zh": "挂墙手写木牌菜单",
+   "name_en": "Hanging Wooden Menu Tags",
+   "category": "标识",
+   "description": "挂墙手写木牌菜单（Hanging Wooden Menu Tags）：1.5 m 深色背板挂墙件：顶部浅色横匾墨字与红印、黄铜挂钩撑起麻绳横杆，10 块木牌用绳圈挂着，竖写墨字菜名和红字价格，底部托条；底边贴齐 y=0，挂墙使用",
+   "appearance": "1.5 m 深色背板挂墙件：顶部浅色横匾墨字与红印、黄铜挂钩撑起麻绳横杆，10 块木牌用绳圈挂着，竖写墨字菜名和红字价格，底部托条；底边贴齐 y=0，挂墙使用",
+   "dimensions": {
+    "x": 1.5,
+    "y": 0.9,
+    "z": 0.0675,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    67.5,
+    900.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6264,
+   "vertices": 10396,
+   "materials": 8,
+   "material_names": [
+    "wood_dark",
+    "wood_light",
+    "ink_black",
+    "ink_red",
+    "brass",
+    "wood_raw",
+    "rope",
+    "wood_mid"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wooden-menu-board/wooden-menu-board.glb",
+    "fbx": "models/wooden-menu-board/wooden-menu-board.fbx",
+    "obj": "models/wooden-menu-board/wooden-menu-board.obj",
+    "mtl": "models/wooden-menu-board/wooden-menu-board.mtl",
+    "png": "models/wooden-menu-board/wooden-menu-board.png"
+   },
+   "bytes": {
+    "glb": 293684,
+    "fbx": 123052,
+    "obj": 310712,
+    "mtl": 1497,
+    "png": 1069404
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 347,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 165.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "maneki-neko",
+   "name_zh": "招财猫柜台摆件",
+   "name_en": "Maneki-neko Lucky Cat",
+   "category": "装饰",
+   "description": "招财猫柜台摆件（Maneki-neko Lucky Cat）：30 cm 白瓷三花招财猫：红色坐垫带金色流苏、举起的右前爪粉色肉垫、左爪抱金色小判、红项圈和金铃铛、眯眼笑脸与胡须、粉色耳内、橘黑花斑和卷尾",
+   "appearance": "30 cm 白瓷三花招财猫：红色坐垫带金色流苏、举起的右前爪粉色肉垫、左爪抱金色小判、红项圈和金铃铛、眯眼笑脸与胡须、粉色耳内、橘黑花斑和卷尾",
+   "dimensions": {
+    "x": 0.2207,
+    "y": 0.309,
+    "z": 0.218,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    220.7,
+    218.0,
+    309.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 7708,
+   "vertices": 5699,
+   "materials": 10,
+   "material_names": [
+    "cushion_red",
+    "gold",
+    "tassel_yellow",
+    "ceramic_white",
+    "pink",
+    "ink_black",
+    "calico_orange",
+    "lacquer_red",
+    "iron_black",
+    "gold_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/maneki-neko/maneki-neko.glb",
+    "fbx": "models/maneki-neko/maneki-neko.fbx",
+    "obj": "models/maneki-neko/maneki-neko.obj",
+    "mtl": "models/maneki-neko/maneki-neko.mtl",
+    "png": "models/maneki-neko/maneki-neko.png"
+   },
+   "bytes": {
+    "glb": 191220,
+    "fbx": 166508,
+    "obj": 383206,
+    "mtl": 1885,
+    "png": 983591
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 52,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 174.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "water-pitcher-cups",
+   "name_zh": "冰水壶与叠放塑料杯架",
+   "name_en": "Water Pitcher and Stacked Cups",
+   "category": "餐具与食物",
+   "description": "冰水壶与叠放塑料杯架（Water Pitcher and Stacked Cups）：灰色托盘上：带翻盖和把手的不锈钢冰水壶（壶身挂水珠）、一只盛水加冰块的琥珀色杯，以及镀铬线架上 4 摞倒扣叠放的琥珀色塑料杯",
+   "appearance": "灰色托盘上：带翻盖和把手的不锈钢冰水壶（壶身挂水珠）、一只盛水加冰块的琥珀色杯，以及镀铬线架上 4 摞倒扣叠放的琥珀色塑料杯",
+   "dimensions": {
+    "x": 0.4487,
+    "y": 0.2531,
+    "z": 0.26,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    448.7,
+    260.0,
+    253.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 17796,
+   "vertices": 17498,
+   "materials": 7,
+   "material_names": [
+    "plastic_grey",
+    "steel",
+    "steel_brushed",
+    "water",
+    "plastic_amber",
+    "ice",
+    "chrome"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/water-pitcher-cups/water-pitcher-cups.glb",
+    "fbx": "models/water-pitcher-cups/water-pitcher-cups.fbx",
+    "obj": "models/water-pitcher-cups/water-pitcher-cups.obj",
+    "mtl": "models/water-pitcher-cups/water-pitcher-cups.mtl",
+    "png": "models/water-pitcher-cups/water-pitcher-cups.png"
+   },
+   "bytes": {
+    "glb": 532656,
+    "fbx": 298556,
+    "obj": 713707,
+    "mtl": 1326,
+    "png": 1029147
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 73,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 174.5
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "exhaust-hood",
+   "name_zh": "后厨不锈钢油烟机罩",
+   "name_en": "Stainless Kitchen Exhaust Hood",
+   "category": "厨房设备",
+   "description": "后厨不锈钢油烟机罩（Stainless Kitchen Exhaust Hood）：1.5 m 宽不锈钢吸油烟罩：斜面前罩、侧板、前缘铆钉与集油槽、内侧 4 块斜装挡板式油网（带拉手）、两条 LED 灯板、上方方形排风管和吊杆、右前角控制面板；吊装件，底边贴齐 y=0",
+   "appearance": "1.5 m 宽不锈钢吸油烟罩：斜面前罩、侧板、前缘铆钉与集油槽、内侧 4 块斜装挡板式油网（带拉手）、两条 LED 灯板、上方方形排风管和吊杆、右前角控制面板；吊装件，底边贴齐 y=0",
+   "dimensions": {
+    "x": 1.5,
+    "y": 1.05,
+    "z": 0.922,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    922.0,
+    1050.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 2076,
+   "vertices": 3564,
+   "materials": 7,
+   "material_names": [
+    "steel_brushed",
+    "steel",
+    "mesh_steel",
+    "chrome",
+    "led_light",
+    "panel_black",
+    "led_green"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/exhaust-hood/exhaust-hood.glb",
+    "fbx": "models/exhaust-hood/exhaust-hood.fbx",
+    "obj": "models/exhaust-hood/exhaust-hood.obj",
+    "mtl": "models/exhaust-hood/exhaust-hood.mtl",
+    "png": "models/exhaust-hood/exhaust-hood.png"
+   },
+   "bytes": {
+    "glb": 104036,
+    "fbx": 41356,
+    "obj": 74308,
+    "mtl": 1332,
+    "png": 997567
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 95,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 140.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "tatami-dining-table",
+   "name_zh": "低矮榻榻米餐桌与坐垫",
+   "name_en": "Tatami Low Table with Zabuton",
+   "category": "家具",
+   "description": "低矮榻榻米餐桌与坐垫（Tatami Low Table with Zabuton）：两张标准榻榻米（草纹条与黑色包边）上放 1.2 m 低矮木桌（黑漆边线、牙板），4 个靛蓝坐垫带中央流苏和四角线头",
+   "appearance": "两张标准榻榻米（草纹条与黑色包边）上放 1.2 m 低矮木桌（黑漆边线、牙板），4 个靛蓝坐垫带中央流苏和四角线头",
+   "dimensions": {
+    "x": 1.82,
+    "y": 0.3595,
+    "z": 1.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1820.0,
+    1900.0,
+    359.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3916,
+   "vertices": 5480,
+   "materials": 8,
+   "material_names": [
+    "tatami",
+    "tatami_dark",
+    "tatami_edge",
+    "wood_mid",
+    "lacquer_black",
+    "wood_dark",
+    "cushion_indigo",
+    "tassel_yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/tatami-dining-table/tatami-dining-table.glb",
+    "fbx": "models/tatami-dining-table/tatami-dining-table.fbx",
+    "obj": "models/tatami-dining-table/tatami-dining-table.obj",
+    "mtl": "models/tatami-dining-table/tatami-dining-table.mtl",
+    "png": "models/tatami-dining-table/tatami-dining-table.png"
+   },
+   "bytes": {
+    "glb": 161612,
+    "fbx": 64684,
+    "obj": 147609,
+    "mtl": 1522,
+    "png": 981038
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 176,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 170.0
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "chopstick-tissue-box",
+   "name_zh": "木质筷子筒与纸巾盒",
+   "name_en": "Wooden Chopstick Box and Tissue Box",
+   "category": "餐具与食物",
+   "description": "木质筷子筒与纸巾盒（Wooden Chopstick Box and Tissue Box）：深色木筷子盒：翻盖半开、黄铜铰链、内装 6 层渐细木筷、正面白字；浅色木纸巾盒：顶部开缝抽出一张纸巾，金色铭牌",
+   "appearance": "深色木筷子盒：翻盖半开、黄铜铰链、内装 6 层渐细木筷、正面白字；浅色木纸巾盒：顶部开缝抽出一张纸巾，金色铭牌",
+   "dimensions": {
+    "x": 0.26,
+    "y": 0.1758,
+    "z": 0.2763,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    260.0,
+    276.3,
+    175.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 2088,
+   "vertices": 3660,
+   "materials": 8,
+   "material_names": [
+    "wood_dark",
+    "cloth_white",
+    "wood_light",
+    "wood_raw",
+    "wood_mid",
+    "brass",
+    "paper_white",
+    "gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/chopstick-tissue-box/chopstick-tissue-box.glb",
+    "fbx": "models/chopstick-tissue-box/chopstick-tissue-box.fbx",
+    "obj": "models/chopstick-tissue-box/chopstick-tissue-box.obj",
+    "mtl": "models/chopstick-tissue-box/chopstick-tissue-box.mtl",
+    "png": "models/chopstick-tissue-box/chopstick-tissue-box.png"
+   },
+   "bytes": {
+    "glb": 106924,
+    "fbx": 43820,
+    "obj": 68621,
+    "mtl": 1505,
+    "png": 983704
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 83,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 159.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "takeout-bento-stack",
+   "name_zh": "外带打包碗与纸袋组",
+   "name_en": "Takeout Ramen Bowls and Paper Bag",
+   "category": "包装",
+   "description": "外带打包碗与纸袋组（Takeout Ramen Bowls and Paper Bag）：3 层黑色外卖碗配透明碗盖（面、汤、叉烧葱花可见）、顶部贴纸、一包纸套筷、带盖白色汤杯，以及带扭绳提手的牛皮纸袋（红色圆形店标）",
+   "appearance": "3 层黑色外卖碗配透明碗盖（面、汤、叉烧葱花可见）、顶部贴纸、一包纸套筷、带盖白色汤杯，以及带扭绳提手的牛皮纸袋（红色圆形店标）",
+   "dimensions": {
+    "x": 0.4555,
+    "y": 0.3746,
+    "z": 0.283,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    455.5,
+    283.0,
+    374.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6188,
+   "vertices": 6704,
+   "materials": 14,
+   "material_names": [
+    "plastic_black",
+    "noodle",
+    "plastic_clear",
+    "broth",
+    "chashu",
+    "scallion",
+    "label_white",
+    "ink_red",
+    "paper_white",
+    "kraft_paper",
+    "kraft_dark",
+    "lacquer_red",
+    "cloth_white",
+    "ink_black"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/takeout-bento-stack/takeout-bento-stack.glb",
+    "fbx": "models/takeout-bento-stack/takeout-bento-stack.fbx",
+    "obj": "models/takeout-bento-stack/takeout-bento-stack.obj",
+    "mtl": "models/takeout-bento-stack/takeout-bento-stack.mtl",
+    "png": "models/takeout-bento-stack/takeout-bento-stack.png"
+   },
+   "bytes": {
+    "glb": 209376,
+    "fbx": 125340,
+    "obj": 247334,
+    "mtl": 2613,
+    "png": 1014547
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 50,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 172.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "street-aframe-sign",
+   "name_zh": "店外立式木框黑板招牌",
+   "name_en": "Street A-frame Chalkboard Sign",
+   "category": "标识",
+   "description": "店外立式木框黑板招牌（Street A-frame Chalkboard Sign）：1 m 高 A 字木框双面黑板：顶部深色横梁刻字、镀铬铰链、两侧安全链；正面粉笔画拉面碗（热气与筷子）、菜单与价格、底部粉笔槽放 3 支粉笔，背面写营业信息；橡胶脚垫",
+   "appearance": "1 m 高 A 字木框双面黑板：顶部深色横梁刻字、镀铬铰链、两侧安全链；正面粉笔画拉面碗（热气与筷子）、菜单与价格、底部粉笔槽放 3 支粉笔，背面写营业信息；橡胶脚垫",
+   "dimensions": {
+    "x": 0.61,
+    "y": 1.0337,
+    "z": 0.585,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    610.0,
+    585.0,
+    1033.7
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3484,
+   "vertices": 5300,
+   "materials": 11,
+   "material_names": [
+    "wood_mid",
+    "chalkboard",
+    "chalk_white",
+    "chalk_yellow",
+    "chalk_pink",
+    "wood_dark",
+    "cloth_white",
+    "chrome",
+    "iron_black",
+    "brass",
+    "rubber_black"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，基础色/金属度/粗糙度分层；玻璃、水、透明塑料为 alpha 混合；灯纸、屏幕、LED 带自发光；无贴图）",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/street-aframe-sign/street-aframe-sign.glb",
+    "fbx": "models/street-aframe-sign/street-aframe-sign.fbx",
+    "obj": "models/street-aframe-sign/street-aframe-sign.obj",
+    "mtl": "models/street-aframe-sign/street-aframe-sign.mtl",
+    "png": "models/street-aframe-sign/street-aframe-sign.png"
+   },
+   "bytes": {
+    "glb": 157100,
+    "fbx": 84972,
+    "obj": 145115,
+    "mtl": 2058,
+    "png": 1023041
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 140,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 159.7
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}
