@@ -1,0 +1,1009 @@
+{
+ "name": "nordic-viking-village-pack",
+ "title_zh": "北欧维京村落 3D 资产包",
+ "title_en": "Nordic Viking Village 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 12:28 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 98636,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 2000–12000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "viking-longboat",
+   "name_zh": "维京龙头长船",
+   "name_en": "Viking Longboat",
+   "category": "载具",
+   "description": "维京龙头长船（Viking Longboat）：十米长的叠板（搭接）弧形船身、龙骨与甲板横梁，雕花龙头船首和卷尾船尾，红白条纹方帆挂在桅杆横桁上，两舷各 8 支横桨、12 面彩绘铁边圆盾和尾舵。静态模型，16 个 PBR 材质槽",
+   "appearance": "十米长的叠板（搭接）弧形船身、龙骨与甲板横梁，雕花龙头船首和卷尾船尾，红白条纹方帆挂在桅杆横桁上，两舷各 8 支横桨、12 面彩绘铁边圆盾和尾舵",
+   "dimensions": {
+    "x": 11.435,
+    "y": 8.42,
+    "z": 8.57,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    11435.0,
+    8570.0,
+    8420.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 22244,
+   "triangles": 11416,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 16,
+   "material_names": [
+    "tar_wood",
+    "oak",
+    "oak_dark",
+    "paint_red",
+    "paint_yellow",
+    "paint_white",
+    "soot",
+    "oak_light",
+    "pine",
+    "sail_red",
+    "canvas",
+    "rope",
+    "wrought_iron",
+    "steel_dark",
+    "paint_blue",
+    "paint_black"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 180,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/viking-longboat/viking-longboat.glb",
+    "fbx": "models/viking-longboat/viking-longboat.fbx",
+    "obj": "models/viking-longboat/viking-longboat.obj",
+    "mtl": "models/viking-longboat/viking-longboat.mtl",
+    "png": "models/viking-longboat/viking-longboat.png"
+   }
+  },
+  {
+   "slug": "mead-hall-entrance",
+   "name_zh": "蜂蜜酒大厅门廊",
+   "name_en": "Mead Hall Entrance",
+   "category": "建筑",
+   "description": "蜂蜜酒大厅门廊（Mead Hall Entrance）：石砌台基和台阶上的木门廊：四根带雕刻箍的粗圆木柱、横梁，双层人字木瓦屋顶，山墙板外伸交叉成龙首屋脊，后墙竖板中间是铁箍加固的双开大门。静态模型，12 个 PBR 材质槽",
+   "appearance": "石砌台基和台阶上的木门廊：四根带雕刻箍的粗圆木柱、横梁，双层人字木瓦屋顶，山墙板外伸交叉成龙首屋脊，后墙竖板中间是铁箍加固的双开大门",
+   "dimensions": {
+    "x": 7.4,
+    "y": 6.824,
+    "z": 4.325,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    7400.0,
+    4325.0,
+    6824.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 23906,
+   "triangles": 11844,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "granite",
+    "granite_dark",
+    "stone",
+    "oak_light",
+    "oak",
+    "oak_dark",
+    "wrought_iron",
+    "shingle",
+    "shingle_dark",
+    "paint_yellow",
+    "paint_white",
+    "soot"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 504,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/mead-hall-entrance/mead-hall-entrance.glb",
+    "fbx": "models/mead-hall-entrance/mead-hall-entrance.fbx",
+    "obj": "models/mead-hall-entrance/mead-hall-entrance.obj",
+    "mtl": "models/mead-hall-entrance/mead-hall-entrance.mtl",
+    "png": "models/mead-hall-entrance/mead-hall-entrance.png"
+   }
+  },
+  {
+   "slug": "runestone-monolith",
+   "name_zh": "卢恩符文石碑",
+   "name_en": "Runestone Monolith",
+   "category": "纪念物",
+   "description": "卢恩符文石碑（Runestone Monolith）：略带风化起伏的花岗岩立碑，正面浮雕红色盘蛇纹带（蛇头蛇尾）与一列卢恩刻痕，中间是三圈结纹，碑身有青苔斑，脚下石板和一圈碎石。静态模型，6 个 PBR 材质槽",
+   "appearance": "略带风化起伏的花岗岩立碑，正面浮雕红色盘蛇纹带（蛇头蛇尾）与一列卢恩刻痕，中间是三圈结纹，碑身有青苔斑，脚下石板和一圈碎石",
+   "dimensions": {
+    "x": 2.485,
+    "y": 2.38,
+    "z": 1.955,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2485.0,
+    1955.0,
+    2380.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8316,
+   "triangles": 3640,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "granite",
+    "rune_paint",
+    "soot",
+    "moss",
+    "granite_dark",
+    "gravel"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 97,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/runestone-monolith/runestone-monolith.glb",
+    "fbx": "models/runestone-monolith/runestone-monolith.fbx",
+    "obj": "models/runestone-monolith/runestone-monolith.obj",
+    "mtl": "models/runestone-monolith/runestone-monolith.mtl",
+    "png": "models/runestone-monolith/runestone-monolith.png"
+   }
+  },
+  {
+   "slug": "wooden-watchtower",
+   "name_zh": "维京木瞭望塔",
+   "name_en": "Wooden Watchtower",
+   "category": "建筑",
+   "description": "维京木瞭望塔（Wooden Watchtower）：四根外撇圆木立柱加 X 形斜撑，两层木板平台由木梯相连，顶层围一圈削尖木桩女墙，四角立柱撑起木瓦四坡顶棚和尖顶。静态模型，6 个 PBR 材质槽",
+   "appearance": "四根外撇圆木立柱加 X 形斜撑，两层木板平台由木梯相连，顶层围一圈削尖木桩女墙，四角立柱撑起木瓦四坡顶棚和尖顶",
+   "dimensions": {
+    "x": 3.489,
+    "y": 8.99,
+    "z": 4.282,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3489.0,
+    4282.0,
+    8990.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9080,
+   "triangles": 5200,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "pine_dark",
+    "pine",
+    "oak_light",
+    "shingle",
+    "shingle_dark",
+    "wrought_iron"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 202,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-watchtower/wooden-watchtower.glb",
+    "fbx": "models/wooden-watchtower/wooden-watchtower.fbx",
+    "obj": "models/wooden-watchtower/wooden-watchtower.obj",
+    "mtl": "models/wooden-watchtower/wooden-watchtower.mtl",
+    "png": "models/wooden-watchtower/wooden-watchtower.png"
+   }
+  },
+  {
+   "slug": "hearth-firepit",
+   "name_zh": "长屋石火塘",
+   "name_en": "Hearth Firepit",
+   "category": "设施",
+   "description": "长屋石火塘（Hearth Firepit）：一圈大石块围成的火坑，灰烬床上交叉燃烧的原木、发光余烬和火苗，三脚铁架用铁链吊着带提梁的铸铁大锅。静态模型，13 个 PBR 材质槽",
+   "appearance": "一圈大石块围成的火坑，灰烬床上交叉燃烧的原木、发光余烬和火苗，三脚铁架用铁链吊着带提梁的铸铁大锅",
+   "dimensions": {
+    "x": 2.227,
+    "y": 1.863,
+    "z": 2.262,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2227.0,
+    2262.0,
+    1863.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12005,
+   "triangles": 5144,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "ash",
+    "stone",
+    "granite_dark",
+    "granite",
+    "stone_dark",
+    "bark",
+    "soot",
+    "ember",
+    "flame",
+    "coal",
+    "wrought_iron",
+    "cast_iron",
+    "leather_dark"
+   ],
+   "emissive_materials": [
+    "ember",
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 97,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/hearth-firepit/hearth-firepit.glb",
+    "fbx": "models/hearth-firepit/hearth-firepit.fbx",
+    "obj": "models/hearth-firepit/hearth-firepit.obj",
+    "mtl": "models/hearth-firepit/hearth-firepit.mtl",
+    "png": "models/hearth-firepit/hearth-firepit.png"
+   }
+  },
+  {
+   "slug": "viking-banquet-table",
+   "name_zh": "维京宴会长桌",
+   "name_en": "Viking Banquet Table",
+   "category": "家具",
+   "description": "维京宴会长桌（Viking Banquet Table）：三块厚橡木板拼成的长桌搭在 A 形桌腿上，两侧各一条长凳，桌上摆银口角杯、木碗木盘、面包、苹果和两座铁烛台。静态模型，12 个 PBR 材质槽",
+   "appearance": "三块厚橡木板拼成的长桌搭在 A 形桌腿上，两侧各一条长凳，桌上摆银口角杯、木碗木盘、面包、苹果和两座铁烛台",
+   "dimensions": {
+    "x": 3.0,
+    "y": 1.292,
+    "z": 1.86,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3000.0,
+    1860.0,
+    1292.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8900,
+   "triangles": 4480,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "oak",
+    "oak_light",
+    "oak_dark",
+    "horn",
+    "silver",
+    "horn_dark",
+    "apple",
+    "bread",
+    "wrought_iron",
+    "wax",
+    "wick",
+    "flame"
+   ],
+   "emissive_materials": [
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 59,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/viking-banquet-table/viking-banquet-table.glb",
+    "fbx": "models/viking-banquet-table/viking-banquet-table.fbx",
+    "obj": "models/viking-banquet-table/viking-banquet-table.obj",
+    "mtl": "models/viking-banquet-table/viking-banquet-table.mtl",
+    "png": "models/viking-banquet-table/viking-banquet-table.png"
+   }
+  },
+  {
+   "slug": "mead-barrel-rack",
+   "name_zh": "蜂蜜酒桶架",
+   "name_en": "Mead Barrel Rack",
+   "category": "储藏",
+   "description": "蜂蜜酒桶架（Mead Barrel Rack）：双层橡木托架上横放 3 只鼓肚铁箍橡木酒桶，桶口装木龙头，下面放着带提梁的接酒小木桶。静态模型，5 个 PBR 材质槽",
+   "appearance": "双层橡木托架上横放 3 只鼓肚铁箍橡木酒桶，桶口装木龙头，下面放着带提梁的接酒小木桶",
+   "dimensions": {
+    "x": 1.8,
+    "y": 1.8,
+    "z": 1.251,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1800.0,
+    1251.0,
+    1800.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 16218,
+   "triangles": 8272,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 5,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "oak_light",
+    "bread"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 81,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/mead-barrel-rack/mead-barrel-rack.glb",
+    "fbx": "models/mead-barrel-rack/mead-barrel-rack.fbx",
+    "obj": "models/mead-barrel-rack/mead-barrel-rack.obj",
+    "mtl": "models/mead-barrel-rack/mead-barrel-rack.mtl",
+    "png": "models/mead-barrel-rack/mead-barrel-rack.png"
+   }
+  },
+  {
+   "slug": "round-shield-wall-rack",
+   "name_zh": "圆盾长矛战备架",
+   "name_en": "Shield & Spear Rack",
+   "category": "兵器",
+   "description": "圆盾长矛战备架（Shield & Spear Rack）：木框兵器架挂着 4 面不同涂装（红白四分、黄底黑十字、蓝底白旋纹、绿底白环）的铁包边圆盾，侧槽里插着 3 支长矛，下层木钉挂两把战斧。静态模型，14 个 PBR 材质槽",
+   "appearance": "木框兵器架挂着 4 面不同涂装（红白四分、黄底黑十字、蓝底白旋纹、绿底白环）的铁包边圆盾，侧槽里插着 3 支长矛，下层木钉挂两把战斧",
+   "dimensions": {
+    "x": 3.1,
+    "y": 3.605,
+    "z": 0.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3100.0,
+    500.0,
+    3605.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10704,
+   "triangles": 5388,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "paint_white",
+    "paint_red",
+    "steel_dark",
+    "wrought_iron",
+    "paint_yellow",
+    "paint_black",
+    "paint_blue",
+    "paint_green",
+    "pine",
+    "cast_iron",
+    "steel",
+    "leather"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 102,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/round-shield-wall-rack/round-shield-wall-rack.glb",
+    "fbx": "models/round-shield-wall-rack/round-shield-wall-rack.fbx",
+    "obj": "models/round-shield-wall-rack/round-shield-wall-rack.obj",
+    "mtl": "models/round-shield-wall-rack/round-shield-wall-rack.mtl",
+    "png": "models/round-shield-wall-rack/round-shield-wall-rack.png"
+   }
+  },
+  {
+   "slug": "jarl-wooden-throne",
+   "name_zh": "领主雕花木王座",
+   "name_en": "Jarl Wooden Throne",
+   "category": "家具",
+   "description": "领主雕花木王座（Jarl Wooden Throne）：高背木王座：两根靠背柱顶端是相向交叉的龙首，靠背板有结纹浮雕，龙首扶手，座面和靠背铺毛皮，前面放一个矮脚踏。静态模型，9 个 PBR 材质槽",
+   "appearance": "高背木王座：两根靠背柱顶端是相向交叉的龙首，靠背板有结纹浮雕，龙首扶手，座面和靠背铺毛皮，前面放一个矮脚踏",
+   "dimensions": {
+    "x": 1.175,
+    "y": 1.977,
+    "z": 1.237,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1175.0,
+    1237.0,
+    1977.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 11616,
+   "triangles": 5408,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "paint_yellow",
+    "paint_white",
+    "soot",
+    "fur",
+    "fur_white",
+    "fur_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 123,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/jarl-wooden-throne/jarl-wooden-throne.glb",
+    "fbx": "models/jarl-wooden-throne/jarl-wooden-throne.fbx",
+    "obj": "models/jarl-wooden-throne/jarl-wooden-throne.obj",
+    "mtl": "models/jarl-wooden-throne/jarl-wooden-throne.mtl",
+    "png": "models/jarl-wooden-throne/jarl-wooden-throne.png"
+   }
+  },
+  {
+   "slug": "fish-drying-rack",
+   "name_zh": "海鱼晾晒架",
+   "name_en": "Fish Drying Rack",
+   "category": "设施",
+   "description": "海鱼晾晒架（Fish Drying Rack）：两端人字交叉木支架托起脊杆和两侧三层横杆，横杆上用麻绳成对挂着几十条风干鳕鱼。静态模型，4 个 PBR 材质槽",
+   "appearance": "两端人字交叉木支架托起脊杆和两侧三层横杆，横杆上用麻绳成对挂着几十条风干鳕鱼",
+   "dimensions": {
+    "x": 4.3,
+    "y": 2.624,
+    "z": 2.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4300.0,
+    2110.0,
+    2624.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 17988,
+   "triangles": 9292,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 4,
+   "material_names": [
+    "pine_dark",
+    "rope",
+    "pine",
+    "fish"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 149,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/fish-drying-rack/fish-drying-rack.glb",
+    "fbx": "models/fish-drying-rack/fish-drying-rack.fbx",
+    "obj": "models/fish-drying-rack/fish-drying-rack.obj",
+    "mtl": "models/fish-drying-rack/fish-drying-rack.mtl",
+    "png": "models/fish-drying-rack/fish-drying-rack.png"
+   }
+  },
+  {
+   "slug": "viking-tent",
+   "name_zh": "维京 A 字营帐",
+   "name_en": "Viking A-frame Tent",
+   "category": "营地",
+   "description": "维京 A 字营帐（Viking A-frame Tent）：前后各一对顶端交叉、雕成龙首的木杆撑起脊杆，略微下垂的帆布帐面，后山墙封闭，前门两侧卷起的门帘，拉绳和地钉，帐内铺毛皮地垫、放一只木箱。静态模型，15 个 PBR 材质槽",
+   "appearance": "前后各一对顶端交叉、雕成龙首的木杆撑起脊杆，略微下垂的帆布帐面，后山墙封闭，前门两侧卷起的门帘，拉绳和地钉，帐内铺毛皮地垫、放一只木箱",
+   "dimensions": {
+    "x": 4.196,
+    "y": 3.024,
+    "z": 6.316,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4196.0,
+    6316.0,
+    3024.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12087,
+   "triangles": 5960,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "canvas",
+    "canvas_dark",
+    "pine_dark",
+    "oak_light",
+    "paint_yellow",
+    "paint_white",
+    "soot",
+    "pine",
+    "rope",
+    "wrought_iron",
+    "fur",
+    "fur_dark",
+    "oak",
+    "oak_dark",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 141,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/viking-tent/viking-tent.glb",
+    "fbx": "models/viking-tent/viking-tent.fbx",
+    "obj": "models/viking-tent/viking-tent.obj",
+    "mtl": "models/viking-tent/viking-tent.mtl",
+    "png": "models/viking-tent/viking-tent.png"
+   }
+  },
+  {
+   "slug": "timber-palisade-gate",
+   "name_zh": "尖木栅栏寨门",
+   "name_en": "Timber Palisade Gate",
+   "category": "建筑",
+   "description": "尖木栅栏寨门（Timber Palisade Gate）：一排削尖圆木组成的寨墙，背后两道横梁用麻绳绑扎，中间是 Z 形撑的双开木栅门、铁铰链、门栓和上方门楣横梁。静态模型，7 个 PBR 材质槽",
+   "appearance": "一排削尖圆木组成的寨墙，背后两道横梁用麻绳绑扎，中间是 Z 形撑的双开木栅门、铁铰链、门栓和上方门楣横梁",
+   "dimensions": {
+    "x": 6.6,
+    "y": 4.05,
+    "z": 0.47,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6600.0,
+    470.0,
+    4050.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8392,
+   "triangles": 4552,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "pine_dark",
+    "pine",
+    "tar_wood",
+    "rope",
+    "oak_dark",
+    "wrought_iron",
+    "oak"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 102,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/timber-palisade-gate/timber-palisade-gate.glb",
+    "fbx": "models/timber-palisade-gate/timber-palisade-gate.fbx",
+    "obj": "models/timber-palisade-gate/timber-palisade-gate.obj",
+    "mtl": "models/timber-palisade-gate/timber-palisade-gate.mtl",
+    "png": "models/timber-palisade-gate/timber-palisade-gate.png"
+   }
+  },
+  {
+   "slug": "wooden-handcart",
+   "name_zh": "维京木板货车",
+   "name_en": "Wooden Handcart",
+   "category": "载具",
+   "description": "维京木板货车（Wooden Handcart）：两只大辐条木轮和铁箍轮缘，木板车斗加木栏，两根前辕和横把，车上装毛皮卷、木箱和扎口麻袋，前端有支腿。静态模型，9 个 PBR 材质槽",
+   "appearance": "两只大辐条木轮和铁箍轮缘，木板车斗加木栏，两根前辕和横把，车上装毛皮卷、木箱和扎口麻袋，前端有支腿",
+   "dimensions": {
+    "x": 1.84,
+    "y": 1.27,
+    "z": 2.954,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1840.0,
+    2954.0,
+    1270.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6540,
+   "triangles": 3608,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "oak",
+    "wrought_iron",
+    "oak_dark",
+    "oak_light",
+    "pine",
+    "fur",
+    "rope",
+    "fur_dark",
+    "sack"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 80,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-handcart/wooden-handcart.glb",
+    "fbx": "models/wooden-handcart/wooden-handcart.fbx",
+    "obj": "models/wooden-handcart/wooden-handcart.obj",
+    "mtl": "models/wooden-handcart/wooden-handcart.mtl",
+    "png": "models/wooden-handcart/wooden-handcart.png"
+   }
+  },
+  {
+   "slug": "stone-brazier-pillar",
+   "name_zh": "石柱铁火盆",
+   "name_en": "Stone Brazier Pillar",
+   "category": "照明",
+   "description": "石柱铁火盆（Stone Brazier Pillar）：方石台阶上的八角凿石立柱，柱头托着锻铁镂空火盆（环箍、弯曲铁条、三只爪足），盆里堆着木炭、发光余烬和火苗。静态模型，7 个 PBR 材质槽",
+   "appearance": "方石台阶上的八角凿石立柱，柱头托着锻铁镂空火盆（环箍、弯曲铁条、三只爪足），盆里堆着木炭、发光余烬和火苗",
+   "dimensions": {
+    "x": 1.1,
+    "y": 2.707,
+    "z": 1.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1100.0,
+    1100.0,
+    2707.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6990,
+   "triangles": 3428,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "granite_dark",
+    "granite",
+    "rune_paint",
+    "wrought_iron",
+    "coal",
+    "ember",
+    "flame"
+   ],
+   "emissive_materials": [
+    "ember",
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 77,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/stone-brazier-pillar/stone-brazier-pillar.glb",
+    "fbx": "models/stone-brazier-pillar/stone-brazier-pillar.fbx",
+    "obj": "models/stone-brazier-pillar/stone-brazier-pillar.obj",
+    "mtl": "models/stone-brazier-pillar/stone-brazier-pillar.mtl",
+    "png": "models/stone-brazier-pillar/stone-brazier-pillar.png"
+   }
+  },
+  {
+   "slug": "horned-war-drum",
+   "name_zh": "维京角饰战鼓",
+   "name_en": "Horned War Drum",
+   "category": "乐器",
+   "description": "维京角饰战鼓（Horned War Drum）：木制 A 形鼓架托着倾斜的大圆鼓：木鼓身、两面绷皮、铁箍和一圈铆钉、交错的张力绳，架顶装一对弯角，挂架上搁两根鼓槌。静态模型，10 个 PBR 材质槽",
+   "appearance": "木制 A 形鼓架托着倾斜的大圆鼓：木鼓身、两面绷皮、铁箍和一圈铆钉、交错的张力绳，架顶装一对弯角，挂架上搁两根鼓槌",
+   "dimensions": {
+    "x": 1.746,
+    "y": 2.082,
+    "z": 1.11,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1746.0,
+    1110.0,
+    2082.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7272,
+   "triangles": 3720,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "oak",
+    "hide",
+    "wrought_iron",
+    "brass",
+    "rope",
+    "rune_paint",
+    "oak_dark",
+    "horn",
+    "oak_light",
+    "leather"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 92,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/horned-war-drum/horned-war-drum.glb",
+    "fbx": "models/horned-war-drum/horned-war-drum.fbx",
+    "obj": "models/horned-war-drum/horned-war-drum.obj",
+    "mtl": "models/horned-war-drum/horned-war-drum.mtl",
+    "png": "models/horned-war-drum/horned-war-drum.png"
+   }
+  },
+  {
+   "slug": "wooden-pier-bollard",
+   "name_zh": "港口木码头段",
+   "name_en": "Wooden Pier Section",
+   "category": "港口",
+   "description": "港口木码头段（Wooden Pier Section）：原木桩基和纵梁托起的木板栈桥，两根系缆木桩缠着粗麻绳，甲板上一盘缆绳，岸边立杆挂着铁提灯，侧面有下水木梯。静态模型，11 个 PBR 材质槽",
+   "appearance": "原木桩基和纵梁托起的木板栈桥，两根系缆木桩缠着粗麻绳，甲板上一盘缆绳，岸边立杆挂着铁提灯，侧面有下水木梯",
+   "dimensions": {
+    "x": 4.064,
+    "y": 2.65,
+    "z": 2.808,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4064.0,
+    2808.0,
+    2650.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 14360,
+   "triangles": 7284,
+   "triangle_range": [
+    2000,
+    12000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "tar_wood",
+    "moss",
+    "oak_dark",
+    "oak_light",
+    "pine",
+    "oak",
+    "wrought_iron",
+    "rope",
+    "glass",
+    "flame",
+    "wax"
+   ],
+   "emissive_materials": [
+    "glass",
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 75,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-pier-bollard/wooden-pier-bollard.glb",
+    "fbx": "models/wooden-pier-bollard/wooden-pier-bollard.fbx",
+    "obj": "models/wooden-pier-bollard/wooden-pier-bollard.obj",
+    "mtl": "models/wooden-pier-bollard/wooden-pier-bollard.mtl",
+    "png": "models/wooden-pier-bollard/wooden-pier-bollard.png"
+   }
+  }
+ ]
+}

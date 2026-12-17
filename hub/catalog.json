@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T03:49:49.000Z",
+  "generatedAt": "2026-12-17T04:17:23.000Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 104,
-  "modelCount": 1436,
+  "packCount": 105,
+  "modelCount": 1452,
   "formatTotals": {
-    "glb": 1436,
+    "glb": 1452,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1154,
-    "obj": 1154
+    "fbx": 1170,
+    "obj": 1170
   },
   "packs": [
     {
@@ -55938,6 +55938,633 @@
             "fbx": 52092,
             "obj": 100053,
             "mtl": 1893
+          }
+        }
+      ]
+    },
+    {
+      "id": "nordic-viking-village-pack",
+      "name": "北欧维京村落 3D 资产包",
+      "nameEn": "Nordic Viking Village 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 12:28 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 98636,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "nordic-viking-village-pack/viking-longboat",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "viking-longboat",
+          "name": "维京龙头长船",
+          "nameEn": "Viking Longboat",
+          "description": "维京龙头长船（Viking Longboat）：十米长的叠板（搭接）弧形船身、龙骨与甲板横梁，雕花龙头船首和卷尾船尾，红白条纹方帆挂在桅杆横桁上，两舷各 8 支横桨、12 面彩绘铁边圆盾和尾舵。静态模型，16 个 PBR 材质槽",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 11435,
+            "y": 8570,
+            "z": 8420,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/viking-longboat/viking-longboat.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/viking-longboat/viking-longboat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/viking-longboat/viking-longboat.fbx",
+            "obj": "../nordic-viking-village-pack/models/viking-longboat/viking-longboat.obj",
+            "mtl": "../nordic-viking-village-pack/models/viking-longboat/viking-longboat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 794096,
+            "fbx": 265212,
+            "obj": 723193,
+            "mtl": 2954
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/mead-hall-entrance",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "mead-hall-entrance",
+          "name": "蜂蜜酒大厅门廊",
+          "nameEn": "Mead Hall Entrance",
+          "description": "蜂蜜酒大厅门廊（Mead Hall Entrance）：石砌台基和台阶上的木门廊：四根带雕刻箍的粗圆木柱、横梁，双层人字木瓦屋顶，山墙板外伸交叉成龙首屋脊，后墙竖板中间是铁箍加固的双开大门。静态模型，12 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 7400,
+            "y": 4325,
+            "z": 6824,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/mead-hall-entrance/mead-hall-entrance.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/mead-hall-entrance/mead-hall-entrance.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/mead-hall-entrance/mead-hall-entrance.fbx",
+            "obj": "../nordic-viking-village-pack/models/mead-hall-entrance/mead-hall-entrance.obj",
+            "mtl": "../nordic-viking-village-pack/models/mead-hall-entrance/mead-hall-entrance.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 847664,
+            "fbx": 238012,
+            "obj": 712766,
+            "mtl": 2229
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/runestone-monolith",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "runestone-monolith",
+          "name": "卢恩符文石碑",
+          "nameEn": "Runestone Monolith",
+          "description": "卢恩符文石碑（Runestone Monolith）：略带风化起伏的花岗岩立碑，正面浮雕红色盘蛇纹带（蛇头蛇尾）与一列卢恩刻痕，中间是三圈结纹，碑身有青苔斑，脚下石板和一圈碎石。静态模型，6 个 PBR 材质槽",
+          "category": "纪念物",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2485,
+            "y": 1955,
+            "z": 2380,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/runestone-monolith/runestone-monolith.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/runestone-monolith/runestone-monolith.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/runestone-monolith/runestone-monolith.fbx",
+            "obj": "../nordic-viking-village-pack/models/runestone-monolith/runestone-monolith.obj",
+            "mtl": "../nordic-viking-village-pack/models/runestone-monolith/runestone-monolith.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293876,
+            "fbx": 125148,
+            "obj": 291904,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/wooden-watchtower",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "wooden-watchtower",
+          "name": "维京木瞭望塔",
+          "nameEn": "Wooden Watchtower",
+          "description": "维京木瞭望塔（Wooden Watchtower）：四根外撇圆木立柱加 X 形斜撑，两层木板平台由木梯相连，顶层围一圈削尖木桩女墙，四角立柱撑起木瓦四坡顶棚和尖顶。静态模型，6 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3489,
+            "y": 4282,
+            "z": 8990,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/wooden-watchtower/wooden-watchtower.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/wooden-watchtower/wooden-watchtower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/wooden-watchtower/wooden-watchtower.fbx",
+            "obj": "../nordic-viking-village-pack/models/wooden-watchtower/wooden-watchtower.obj",
+            "mtl": "../nordic-viking-village-pack/models/wooden-watchtower/wooden-watchtower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327680,
+            "fbx": 115868,
+            "obj": 319086,
+            "mtl": 1142
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/hearth-firepit",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "hearth-firepit",
+          "name": "长屋石火塘",
+          "nameEn": "Hearth Firepit",
+          "description": "长屋石火塘（Hearth Firepit）：一圈大石块围成的火坑，灰烬床上交叉燃烧的原木、发光余烬和火苗，三脚铁架用铁链吊着带提梁的铸铁大锅。静态模型，13 个 PBR 材质槽",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2227,
+            "y": 2262,
+            "z": 1863,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5144,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/hearth-firepit/hearth-firepit.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/hearth-firepit/hearth-firepit.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/hearth-firepit/hearth-firepit.fbx",
+            "obj": "../nordic-viking-village-pack/models/hearth-firepit/hearth-firepit.obj",
+            "mtl": "../nordic-viking-village-pack/models/hearth-firepit/hearth-firepit.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 427796,
+            "fbx": 169292,
+            "obj": 402751,
+            "mtl": 2393
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/viking-banquet-table",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "viking-banquet-table",
+          "name": "维京宴会长桌",
+          "nameEn": "Viking Banquet Table",
+          "description": "维京宴会长桌（Viking Banquet Table）：三块厚橡木板拼成的长桌搭在 A 形桌腿上，两侧各一条长凳，桌上摆银口角杯、木碗木盘、面包、苹果和两座铁烛台。静态模型，12 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3000,
+            "y": 1860,
+            "z": 1292,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/viking-banquet-table/viking-banquet-table.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/viking-banquet-table/viking-banquet-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/viking-banquet-table/viking-banquet-table.fbx",
+            "obj": "../nordic-viking-village-pack/models/viking-banquet-table/viking-banquet-table.obj",
+            "mtl": "../nordic-viking-village-pack/models/viking-banquet-table/viking-banquet-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 323296,
+            "fbx": 129260,
+            "obj": 288737,
+            "mtl": 2207
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/mead-barrel-rack",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "mead-barrel-rack",
+          "name": "蜂蜜酒桶架",
+          "nameEn": "Mead Barrel Rack",
+          "description": "蜂蜜酒桶架（Mead Barrel Rack）：双层橡木托架上横放 3 只鼓肚铁箍橡木酒桶，桶口装木龙头，下面放着带提梁的接酒小木桶。静态模型，5 个 PBR 材质槽",
+          "category": "储藏",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1800,
+            "y": 1251,
+            "z": 1800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/mead-barrel-rack/mead-barrel-rack.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/mead-barrel-rack/mead-barrel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/mead-barrel-rack/mead-barrel-rack.fbx",
+            "obj": "../nordic-viking-village-pack/models/mead-barrel-rack/mead-barrel-rack.obj",
+            "mtl": "../nordic-viking-village-pack/models/mead-barrel-rack/mead-barrel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 573628,
+            "fbx": 176076,
+            "obj": 470142,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/round-shield-wall-rack",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "round-shield-wall-rack",
+          "name": "圆盾长矛战备架",
+          "nameEn": "Shield & Spear Rack",
+          "description": "圆盾长矛战备架（Shield & Spear Rack）：木框兵器架挂着 4 面不同涂装（红白四分、黄底黑十字、蓝底白旋纹、绿底白环）的铁包边圆盾，侧槽里插着 3 支长矛，下层木钉挂两把战斧。静态模型，14 个 PBR 材质槽",
+          "category": "兵器",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3100,
+            "y": 500,
+            "z": 3605,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/round-shield-wall-rack/round-shield-wall-rack.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/round-shield-wall-rack/round-shield-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/round-shield-wall-rack/round-shield-wall-rack.fbx",
+            "obj": "../nordic-viking-village-pack/models/round-shield-wall-rack/round-shield-wall-rack.obj",
+            "mtl": "../nordic-viking-village-pack/models/round-shield-wall-rack/round-shield-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 386624,
+            "fbx": 131388,
+            "obj": 305941,
+            "mtl": 2606
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/jarl-wooden-throne",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "jarl-wooden-throne",
+          "name": "领主雕花木王座",
+          "nameEn": "Jarl Wooden Throne",
+          "description": "领主雕花木王座（Jarl Wooden Throne）：高背木王座：两根靠背柱顶端是相向交叉的龙首，靠背板有结纹浮雕，龙首扶手，座面和靠背铺毛皮，前面放一个矮脚踏。静态模型，9 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1175,
+            "y": 1237,
+            "z": 1977,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/jarl-wooden-throne/jarl-wooden-throne.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/jarl-wooden-throne/jarl-wooden-throne.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/jarl-wooden-throne/jarl-wooden-throne.fbx",
+            "obj": "../nordic-viking-village-pack/models/jarl-wooden-throne/jarl-wooden-throne.obj",
+            "mtl": "../nordic-viking-village-pack/models/jarl-wooden-throne/jarl-wooden-throne.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 412856,
+            "fbx": 162028,
+            "obj": 398229,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/fish-drying-rack",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "fish-drying-rack",
+          "name": "海鱼晾晒架",
+          "nameEn": "Fish Drying Rack",
+          "description": "海鱼晾晒架（Fish Drying Rack）：两端人字交叉木支架托起脊杆和两侧三层横杆，横杆上用麻绳成对挂着几十条风干鳕鱼。静态模型，4 个 PBR 材质槽",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4300,
+            "y": 2110,
+            "z": 2624,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/fish-drying-rack/fish-drying-rack.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/fish-drying-rack/fish-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/fish-drying-rack/fish-drying-rack.fbx",
+            "obj": "../nordic-viking-village-pack/models/fish-drying-rack/fish-drying-rack.obj",
+            "mtl": "../nordic-viking-village-pack/models/fish-drying-rack/fish-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 635392,
+            "fbx": 178028,
+            "obj": 533846,
+            "mtl": 763
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/viking-tent",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "viking-tent",
+          "name": "维京 A 字营帐",
+          "nameEn": "Viking A-frame Tent",
+          "description": "维京 A 字营帐（Viking A-frame Tent）：前后各一对顶端交叉、雕成龙首的木杆撑起脊杆，略微下垂的帆布帐面，后山墙封闭，前门两侧卷起的门帘，拉绳和地钉，帐内铺毛皮地垫、放一只木箱。静态模型，15 个 PBR 材质槽",
+          "category": "营地",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4196,
+            "y": 6316,
+            "z": 3024,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5960,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/viking-tent/viking-tent.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/viking-tent/viking-tent.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/viking-tent/viking-tent.fbx",
+            "obj": "../nordic-viking-village-pack/models/viking-tent/viking-tent.obj",
+            "mtl": "../nordic-viking-village-pack/models/viking-tent/viking-tent.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 436412,
+            "fbx": 169484,
+            "obj": 405773,
+            "mtl": 2754
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/timber-palisade-gate",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "timber-palisade-gate",
+          "name": "尖木栅栏寨门",
+          "nameEn": "Timber Palisade Gate",
+          "description": "尖木栅栏寨门（Timber Palisade Gate）：一排削尖圆木组成的寨墙，背后两道横梁用麻绳绑扎，中间是 Z 形撑的双开木栅门、铁铰链、门栓和上方门楣横梁。静态模型，7 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 6600,
+            "y": 470,
+            "z": 4050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/timber-palisade-gate/timber-palisade-gate.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/timber-palisade-gate/timber-palisade-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/timber-palisade-gate/timber-palisade-gate.fbx",
+            "obj": "../nordic-viking-village-pack/models/timber-palisade-gate/timber-palisade-gate.obj",
+            "mtl": "../nordic-viking-village-pack/models/timber-palisade-gate/timber-palisade-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302744,
+            "fbx": 90140,
+            "obj": 229889,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/wooden-handcart",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "wooden-handcart",
+          "name": "维京木板货车",
+          "nameEn": "Wooden Handcart",
+          "description": "维京木板货车（Wooden Handcart）：两只大辐条木轮和铁箍轮缘，木板车斗加木栏，两根前辕和横把，车上装毛皮卷、木箱和扎口麻袋，前端有支腿。静态模型，9 个 PBR 材质槽",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1840,
+            "y": 2954,
+            "z": 1270,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/wooden-handcart/wooden-handcart.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/wooden-handcart/wooden-handcart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/wooden-handcart/wooden-handcart.fbx",
+            "obj": "../nordic-viking-village-pack/models/wooden-handcart/wooden-handcart.obj",
+            "mtl": "../nordic-viking-village-pack/models/wooden-handcart/wooden-handcart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 239592,
+            "fbx": 86972,
+            "obj": 199155,
+            "mtl": 1660
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/stone-brazier-pillar",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "stone-brazier-pillar",
+          "name": "石柱铁火盆",
+          "nameEn": "Stone Brazier Pillar",
+          "description": "石柱铁火盆（Stone Brazier Pillar）：方石台阶上的八角凿石立柱，柱头托着锻铁镂空火盆（环箍、弯曲铁条、三只爪足），盆里堆着木炭、发光余烬和火苗。静态模型，7 个 PBR 材质槽",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1100,
+            "y": 1100,
+            "z": 2707,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/stone-brazier-pillar/stone-brazier-pillar.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/stone-brazier-pillar/stone-brazier-pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/stone-brazier-pillar/stone-brazier-pillar.fbx",
+            "obj": "../nordic-viking-village-pack/models/stone-brazier-pillar/stone-brazier-pillar.obj",
+            "mtl": "../nordic-viking-village-pack/models/stone-brazier-pillar/stone-brazier-pillar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251412,
+            "fbx": 102508,
+            "obj": 238681,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/horned-war-drum",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "horned-war-drum",
+          "name": "维京角饰战鼓",
+          "nameEn": "Horned War Drum",
+          "description": "维京角饰战鼓（Horned War Drum）：木制 A 形鼓架托着倾斜的大圆鼓：木鼓身、两面绷皮、铁箍和一圈铆钉、交错的张力绳，架顶装一对弯角，挂架上搁两根鼓槌。静态模型，10 个 PBR 材质槽",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1746,
+            "y": 1110,
+            "z": 2082,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/horned-war-drum/horned-war-drum.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/horned-war-drum/horned-war-drum.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/horned-war-drum/horned-war-drum.fbx",
+            "obj": "../nordic-viking-village-pack/models/horned-war-drum/horned-war-drum.obj",
+            "mtl": "../nordic-viking-village-pack/models/horned-war-drum/horned-war-drum.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 264704,
+            "fbx": 117004,
+            "obj": 258041,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "nordic-viking-village-pack/wooden-pier-bollard",
+          "packId": "nordic-viking-village-pack",
+          "packName": "北欧维京村落 3D 资产包",
+          "slug": "wooden-pier-bollard",
+          "name": "港口木码头段",
+          "nameEn": "Wooden Pier Section",
+          "description": "港口木码头段（Wooden Pier Section）：原木桩基和纵梁托起的木板栈桥，两根系缆木桩缠着粗麻绳，甲板上一盘缆绳，岸边立杆挂着铁提灯，侧面有下水木梯。静态模型，11 个 PBR 材质槽",
+          "category": "港口",
+          "material": "PBR metallic-roughness（多材质槽，按松木/橡木/焦油木/花岗岩/锻铁/皮毛/帆布等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4064,
+            "y": 2808,
+            "z": 2650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../nordic-viking-village-pack/models/wooden-pier-bollard/wooden-pier-bollard.png",
+          "formats": {
+            "glb": "../nordic-viking-village-pack/models/wooden-pier-bollard/wooden-pier-bollard.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../nordic-viking-village-pack/models/wooden-pier-bollard/wooden-pier-bollard.fbx",
+            "obj": "../nordic-viking-village-pack/models/wooden-pier-bollard/wooden-pier-bollard.obj",
+            "mtl": "../nordic-viking-village-pack/models/wooden-pier-bollard/wooden-pier-bollard.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 514088,
+            "fbx": 184620,
+            "obj": 464588,
+            "mtl": 2022
           }
         }
       ]
