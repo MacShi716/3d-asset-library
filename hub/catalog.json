@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:24:57.000Z",
+  "generatedAt": "2026-12-17T07:35:23.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 124,
-  "modelCount": 1756,
+  "packCount": 125,
+  "modelCount": 1772,
   "formatTotals": {
-    "glb": 1756,
+    "glb": 1772,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1474,
-    "obj": 1474
+    "fbx": 1490,
+    "obj": 1490
   },
   "packs": [
     {
@@ -68478,6 +68478,633 @@
             "fbx": 89660,
             "obj": 206118,
             "mtl": 1712
+          }
+        }
+      ]
+    },
+    {
+      "id": "alpine-timber-chalet-pack",
+      "name": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+      "nameEn": "Alpine Timber Chalet and Fireplace Resort 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 15:07 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 78856,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "alpine-timber-chalet-pack/carved-chalet-porch-arch",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "carved-chalet-porch-arch",
+          "name": "雕花原木门廊与雪檐入口",
+          "nameEn": "Carved Chalet Porch Arch",
+          "description": "雕花原木门廊与雪檐入口（Carved Chalet Porch Arch）：两侧原木立柱与弧形雕花楣梁组成的木屋门廊：菱格与雪绒花浮雕、两侧松果吊饰，顶上厚雪檐和三角山花，门槛石台与木台阶",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 3000,
+            "y": 3020,
+            "z": 3950,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6012,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/carved-chalet-porch-arch/carved-chalet-porch-arch.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/carved-chalet-porch-arch/carved-chalet-porch-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/carved-chalet-porch-arch/carved-chalet-porch-arch.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/carved-chalet-porch-arch/carved-chalet-porch-arch.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/carved-chalet-porch-arch/carved-chalet-porch-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 359312,
+            "fbx": 145260,
+            "obj": 351912,
+            "mtl": 2052
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/stone-hearth-fireplace",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "stone-hearth-fireplace",
+          "name": "毛石壁炉与柴火余烬",
+          "nameEn": "Stone Hearth Fireplace",
+          "description": "毛石壁炉与柴火余烬（Stone Hearth Fireplace）：毛石砌筑壁炉：拱形火膛、深色铸铁炉栅与工具架，炉内柴火堆带自发光余烬与火苗，上方木质壁炉架与铜壶，两侧柴火篮",
+          "category": "取暖",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2255,
+            "y": 1225,
+            "z": 2141.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/stone-hearth-fireplace/stone-hearth-fireplace.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/stone-hearth-fireplace/stone-hearth-fireplace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/stone-hearth-fireplace/stone-hearth-fireplace.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/stone-hearth-fireplace/stone-hearth-fireplace.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/stone-hearth-fireplace/stone-hearth-fireplace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 263832,
+            "fbx": 102252,
+            "obj": 217851,
+            "mtl": 2593
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/alpine-cable-gondola",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "alpine-cable-gondola",
+          "name": "山地观光缆车车厢",
+          "nameEn": "Alpine Cable Gondola",
+          "description": "山地观光缆车车厢（Alpine Cable Gondola）：红雪松色观光缆车厢：半透明玻璃窗、黄铜扶手与铆钉，顶部吊臂与滑轮组，厢内对坐长凳，底部雪撬式护板",
+          "category": "交通",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1860,
+            "y": 1469.1,
+            "z": 2347,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4592,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/alpine-cable-gondola/alpine-cable-gondola.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/alpine-cable-gondola/alpine-cable-gondola.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/alpine-cable-gondola/alpine-cable-gondola.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/alpine-cable-gondola/alpine-cable-gondola.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/alpine-cable-gondola/alpine-cable-gondola.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 264152,
+            "fbx": 114284,
+            "obj": 253006,
+            "mtl": 2048
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/cedar-outdoor-hot-tub",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "cedar-outdoor-hot-tub",
+          "name": "红雪松户外温泉木桶",
+          "nameEn": "Cedar Outdoor Hot Tub",
+          "description": "红雪松户外温泉木桶（Cedar Outdoor Hot Tub）：红雪松板拼圆形温泉桶，三道红铜箍，半透明温泉水与中央溢水口，木梯凳、盖板斜靠、旁边木勺与毛巾架",
+          "category": "休闲",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2485,
+            "y": 2506.7,
+            "z": 1325,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175032,
+            "fbx": 93548,
+            "obj": 185163,
+            "mtl": 1863
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/wooden-ski-gear-rack",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "wooden-ski-gear-rack",
+          "name": "木质滑雪装备收纳架",
+          "nameEn": "Wooden Ski Gear Rack",
+          "description": "木质滑雪装备收纳架（Wooden Ski Gear Rack）：立式松木架：两对滑雪板（金属刃）、雪杖、三双雪鞋挂钩，顶横梁雕菱格，底部挡雪托盘",
+          "category": "户外装备",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1550,
+            "y": 745,
+            "z": 2120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/wooden-ski-gear-rack/wooden-ski-gear-rack.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/wooden-ski-gear-rack/wooden-ski-gear-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/wooden-ski-gear-rack/wooden-ski-gear-rack.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/wooden-ski-gear-rack/wooden-ski-gear-rack.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/wooden-ski-gear-rack/wooden-ski-gear-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237196,
+            "fbx": 109964,
+            "obj": 235862,
+            "mtl": 1883
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/copper-fondue-dining-set",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "copper-fondue-dining-set",
+          "name": "黄铜奶酪锅与实木餐桌组",
+          "nameEn": "Copper Fondue Dining Set",
+          "description": "黄铜奶酪锅与实木餐桌组（Copper Fondue Dining Set）：厚实木餐桌与两侧长凳，桌上黄铜奶酪火锅、酒精炉与自发光小火、木柄叉组、陶盘与方格餐巾",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1797,
+            "y": 2200,
+            "z": 1202.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/copper-fondue-dining-set/copper-fondue-dining-set.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/copper-fondue-dining-set/copper-fondue-dining-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/copper-fondue-dining-set/copper-fondue-dining-set.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/copper-fondue-dining-set/copper-fondue-dining-set.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/copper-fondue-dining-set/copper-fondue-dining-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 178216,
+            "fbx": 91132,
+            "obj": 181360,
+            "mtl": 2957
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/carved-alpine-cuckoo-clock",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "carved-alpine-cuckoo-clock",
+          "name": "雕花挂钟与松果重锤",
+          "nameEn": "Carved Alpine Cuckoo Clock",
+          "description": "雕花挂钟与松果重锤（Carved Alpine Cuckoo Clock）：瑞士木屋风格挂钟：三角山花屋顶、雪绒花与松果浮雕、钟面几何指针、下方两只松果重锤与黄铜链条（无国旗/十字）",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 900,
+            "y": 320,
+            "z": 1980,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3540,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242688,
+            "fbx": 85388,
+            "obj": 185610,
+            "mtl": 2046
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/cast-iron-wood-stove",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "cast-iron-wood-stove",
+          "name": "铸铁燃木取暖炉",
+          "nameEn": "Cast Iron Wood Stove",
+          "description": "铸铁燃木取暖炉（Cast Iron Wood Stove）：黑色铸铁箱式炉：侧门与圆顶盖、黄铜旋钮与脚，后方弯烟囱管接墙法兰，炉前护栏与灰盘，门缝自发光暖光",
+          "category": "取暖",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 980,
+            "y": 1215,
+            "z": 1865,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/cast-iron-wood-stove/cast-iron-wood-stove.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/cast-iron-wood-stove/cast-iron-wood-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/cast-iron-wood-stove/cast-iron-wood-stove.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/cast-iron-wood-stove/cast-iron-wood-stove.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/cast-iron-wood-stove/cast-iron-wood-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189428,
+            "fbx": 81420,
+            "obj": 197197,
+            "mtl": 783
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/timber-bunk-bed-loft",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "timber-bunk-bed-loft",
+          "name": "原木双层床与格纹毛毯",
+          "nameEn": "Timber Bunk Bed Loft",
+          "description": "原木双层床与格纹毛毯（Timber Bunk Bed Loft）：粗原木双层床架、圆木爬梯、上下层格纹毛毯与羊毛靠枕，上层护栏雕花，床头小搁板与油灯",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1361,
+            "y": 2311,
+            "z": 2000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/timber-bunk-bed-loft/timber-bunk-bed-loft.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/timber-bunk-bed-loft/timber-bunk-bed-loft.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/timber-bunk-bed-loft/timber-bunk-bed-loft.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/timber-bunk-bed-loft/timber-bunk-bed-loft.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/timber-bunk-bed-loft/timber-bunk-bed-loft.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184388,
+            "fbx": 88780,
+            "obj": 163155,
+            "mtl": 2224
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/firewood-shed-chopping-block",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "firewood-shed-chopping-block",
+          "name": "木柴棚与劈柴砧墩",
+          "nameEn": "Firewood Shed and Chopping Block",
+          "description": "木柴棚与劈柴砧墩（Firewood Shed and Chopping Block）：单坡顶木柴棚内存放整齐圆木堆，棚外粗木砧墩、斧头与碎木屑，棚顶覆薄雪",
+          "category": "户外",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2580,
+            "y": 1600,
+            "z": 1797.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/firewood-shed-chopping-block/firewood-shed-chopping-block.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/firewood-shed-chopping-block/firewood-shed-chopping-block.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/firewood-shed-chopping-block/firewood-shed-chopping-block.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/firewood-shed-chopping-block/firewood-shed-chopping-block.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/firewood-shed-chopping-block/firewood-shed-chopping-block.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302264,
+            "fbx": 138428,
+            "obj": 314939,
+            "mtl": 1865
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/vintage-wooden-toboggan",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "vintage-wooden-toboggan",
+          "name": "复古弧形木雪橇",
+          "nameEn": "Vintage Wooden Toboggan",
+          "description": "复古弧形木雪橇（Vintage Wooden Toboggan）：多层弯曲木板雪橇，金属滑刃与铆钉，前弯把手与黄铜束带，座面格纹垫",
+          "category": "户外装备",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 575.9,
+            "y": 2154.8,
+            "z": 652.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4976,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/vintage-wooden-toboggan/vintage-wooden-toboggan.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/vintage-wooden-toboggan/vintage-wooden-toboggan.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/vintage-wooden-toboggan/vintage-wooden-toboggan.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/vintage-wooden-toboggan/vintage-wooden-toboggan.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/vintage-wooden-toboggan/vintage-wooden-toboggan.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 254084,
+            "fbx": 127084,
+            "obj": 277346,
+            "mtl": 1861
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/snowy-alpine-signpost",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "snowy-alpine-signpost",
+          "name": "覆雪山地指路牌",
+          "nameEn": "Snowy Alpine Signpost",
+          "description": "覆雪山地指路牌（Snowy Alpine Signpost）：粗木立柱与多层木牌：几何箭头与抽象高度图标（无文字商标），牌面与柱顶覆雪，底座毛石",
+          "category": "户外",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 1405,
+            "y": 700,
+            "z": 2460,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/snowy-alpine-signpost/snowy-alpine-signpost.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/snowy-alpine-signpost/snowy-alpine-signpost.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/snowy-alpine-signpost/snowy-alpine-signpost.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/snowy-alpine-signpost/snowy-alpine-signpost.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/snowy-alpine-signpost/snowy-alpine-signpost.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169868,
+            "fbx": 87980,
+            "obj": 177956,
+            "mtl": 1689
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/stone-courtyard-lantern",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "stone-courtyard-lantern",
+          "name": "毛石基座锻铁庭院灯",
+          "nameEn": "Stone Courtyard Lantern",
+          "description": "毛石基座锻铁庭院灯（Stone Courtyard Lantern）：毛石八角形基座、锻铁立柱与卷饰，顶部六角玻璃灯笼带自发光暖光罩，灯顶小雪帽",
+          "category": "灯火",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 800,
+            "y": 800,
+            "z": 2300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3744,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/stone-courtyard-lantern/stone-courtyard-lantern.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/stone-courtyard-lantern/stone-courtyard-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/stone-courtyard-lantern/stone-courtyard-lantern.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/stone-courtyard-lantern/stone-courtyard-lantern.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/stone-courtyard-lantern/stone-courtyard-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 177488,
+            "fbx": 95292,
+            "obj": 197426,
+            "mtl": 1508
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/timber-balcony-railing",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "timber-balcony-railing",
+          "name": "雕花原木阳台栏杆",
+          "nameEn": "Timber Balcony Railing",
+          "description": "雕花原木阳台栏杆（Timber Balcony Railing）：一段阳台模块：圆木扶手与菱格栏板、两端立柱、外侧两只花箱（常绿枝与雪），底板木板与托梁",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2910,
+            "y": 2460,
+            "z": 1530,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/timber-balcony-railing/timber-balcony-railing.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/timber-balcony-railing/timber-balcony-railing.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/timber-balcony-railing/timber-balcony-railing.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/timber-balcony-railing/timber-balcony-railing.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/timber-balcony-railing/timber-balcony-railing.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402540,
+            "fbx": 192940,
+            "obj": 432272,
+            "mtl": 1327
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/alpine-sauna-bench-bucket",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "alpine-sauna-bench-bucket",
+          "name": "桑拿双层木凳与热石炉",
+          "nameEn": "Alpine Sauna Bench and Bucket",
+          "description": "桑拿双层木凳与热石炉（Alpine Sauna Bench and Bucket）：红雪松双层桑拿凳、木桶与长柄水勺，角落铸铁热石炉与鹅卵石堆（微自发光），墙角温度计造型为纯几何",
+          "category": "休闲",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 2680,
+            "y": 2055,
+            "z": 2050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6912,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 310136,
+            "fbx": 154556,
+            "obj": 333819,
+            "mtl": 2232
+          }
+        },
+        {
+          "id": "alpine-timber-chalet-pack/winter-spruce-snow-cluster",
+          "packId": "alpine-timber-chalet-pack",
+          "packName": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+          "slug": "winter-spruce-snow-cluster",
+          "name": "覆雪高山云杉与雪石",
+          "nameEn": "Winter Spruce Snow Cluster",
+          "description": "覆雪高山云杉与雪石（Winter Spruce Snow Cluster）：三棵不同高度的云杉（深绿针叶层叠、树干树皮），枝顶与石块覆雪，地面雪丘与松果点缀",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+          "dimensions": {
+            "x": 4018,
+            "y": 3600,
+            "z": 2915,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alpine-timber-chalet-pack/models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.png",
+          "formats": {
+            "glb": "../alpine-timber-chalet-pack/models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alpine-timber-chalet-pack/models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.fbx",
+            "obj": "../alpine-timber-chalet-pack/models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.obj",
+            "mtl": "../alpine-timber-chalet-pack/models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 415364,
+            "fbx": 215884,
+            "obj": 540050,
+            "mtl": 1325
           }
         }
       ]

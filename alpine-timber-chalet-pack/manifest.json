@@ -1,0 +1,1291 @@
+{
+ "name": "alpine-timber-chalet-pack",
+ "title_zh": "阿尔卑斯雪山木屋与壁炉度假村 3D 资产包",
+ "title_en": "Alpine Timber Chalet and Fireplace Resort 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 15:07 KST",
+ "asset_type": "游戏/场景资产（实时渲染用的静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模：车削、扫掠、倒角盒等部件合并为单网格，按角度自动平滑",
+ "license_note": "全部模型与材质为程序化生成的原创内容，未使用外部模型、贴图或字体；木雕为雪绒花、松果与几何菱格纹，路牌为抽象箭头与高度色块，不含瑞士国旗、红十字、真实品牌、机构徽章或商标。",
+ "uv": "每个模型都有 UVMap（TEXCOORD_0），所有三角面 UV 面积非零",
+ "demo": null,
+ "count": 16,
+ "triangles_total": 78856,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "models": [
+  {
+   "slug": "carved-chalet-porch-arch",
+   "name_zh": "雕花原木门廊与雪檐入口",
+   "name_en": "Carved Chalet Porch Arch",
+   "category": "建筑",
+   "description": "雕花原木门廊与雪檐入口（Carved Chalet Porch Arch）：两侧原木立柱与弧形雕花楣梁组成的木屋门廊：菱格与雪绒花浮雕、两侧松果吊饰，顶上厚雪檐和三角山花，门槛石台与木台阶",
+   "appearance": "两侧原木立柱与弧形雕花楣梁组成的木屋门廊：菱格与雪绒花浮雕、两侧松果吊饰，顶上厚雪檐和三角山花，门槛石台与木台阶",
+   "dimensions": {
+    "x": 3.0,
+    "y": 3.95,
+    "z": 3.02,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3000.0,
+    3020.0,
+    3950.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6012,
+   "vertices": 9770,
+   "materials": 11,
+   "material_names": [
+    "stone_rough",
+    "stone_dark",
+    "cedar",
+    "cedar_light",
+    "pine",
+    "brass_aged",
+    "pine_dark",
+    "pinecone",
+    "snow_cap",
+    "edelweiss",
+    "oak_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/carved-chalet-porch-arch/carved-chalet-porch-arch.glb",
+    "fbx": "models/carved-chalet-porch-arch/carved-chalet-porch-arch.fbx",
+    "obj": "models/carved-chalet-porch-arch/carved-chalet-porch-arch.obj",
+    "mtl": "models/carved-chalet-porch-arch/carved-chalet-porch-arch.mtl",
+    "png": "models/carved-chalet-porch-arch/carved-chalet-porch-arch.png"
+   },
+   "bytes": {
+    "glb": 359312,
+    "fbx": 145260,
+    "obj": 351912,
+    "mtl": 2052,
+    "png": 1098871
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 167,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 149.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "stone-hearth-fireplace",
+   "name_zh": "毛石壁炉与柴火余烬",
+   "name_en": "Stone Hearth Fireplace",
+   "category": "取暖",
+   "description": "毛石壁炉与柴火余烬（Stone Hearth Fireplace）：毛石砌筑壁炉：拱形火膛、深色铸铁炉栅与工具架，炉内柴火堆带自发光余烬与火苗，上方木质壁炉架与铜壶，两侧柴火篮",
+   "appearance": "毛石砌筑壁炉：拱形火膛、深色铸铁炉栅与工具架，炉内柴火堆带自发光余烬与火苗，上方木质壁炉架与铜壶，两侧柴火篮",
+   "dimensions": {
+    "x": 2.255,
+    "y": 2.1419,
+    "z": 1.225,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2255.0,
+    1225.0,
+    2141.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3892,
+   "vertices": 7104,
+   "materials": 14,
+   "material_names": [
+    "stone_rough",
+    "stone_dark",
+    "cast_iron",
+    "pine",
+    "pine_dark",
+    "coal",
+    "ember",
+    "flame_glow",
+    "oak",
+    "cedar_light",
+    "oak_dark",
+    "copper",
+    "bark_brown",
+    "wrought_iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/stone-hearth-fireplace/stone-hearth-fireplace.glb",
+    "fbx": "models/stone-hearth-fireplace/stone-hearth-fireplace.fbx",
+    "obj": "models/stone-hearth-fireplace/stone-hearth-fireplace.obj",
+    "mtl": "models/stone-hearth-fireplace/stone-hearth-fireplace.mtl",
+    "png": "models/stone-hearth-fireplace/stone-hearth-fireplace.png"
+   },
+   "bytes": {
+    "glb": 263832,
+    "fbx": 102252,
+    "obj": 217851,
+    "mtl": 2593,
+    "png": 1152301
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 102,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 138.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "alpine-cable-gondola",
+   "name_zh": "山地观光缆车车厢",
+   "name_en": "Alpine Cable Gondola",
+   "category": "交通",
+   "description": "山地观光缆车车厢（Alpine Cable Gondola）：红雪松色观光缆车厢：半透明玻璃窗、黄铜扶手与铆钉，顶部吊臂与滑轮组，厢内对坐长凳，底部雪撬式护板",
+   "appearance": "红雪松色观光缆车厢：半透明玻璃窗、黄铜扶手与铆钉，顶部吊臂与滑轮组，厢内对坐长凳，底部雪撬式护板",
+   "dimensions": {
+    "x": 1.86,
+    "y": 2.347,
+    "z": 1.4691,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1860.0,
+    1469.1,
+    2347.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4592,
+   "vertices": 7072,
+   "materials": 11,
+   "material_names": [
+    "pine_dark",
+    "cedar_light",
+    "cedar",
+    "cast_iron",
+    "glass",
+    "brass",
+    "wool_cream",
+    "wool_red",
+    "wool_navy",
+    "steel",
+    "steel_brushed"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/alpine-cable-gondola/alpine-cable-gondola.glb",
+    "fbx": "models/alpine-cable-gondola/alpine-cable-gondola.fbx",
+    "obj": "models/alpine-cable-gondola/alpine-cable-gondola.obj",
+    "mtl": "models/alpine-cable-gondola/alpine-cable-gondola.mtl",
+    "png": "models/alpine-cable-gondola/alpine-cable-gondola.png"
+   },
+   "bytes": {
+    "glb": 264152,
+    "fbx": 114284,
+    "obj": 253006,
+    "mtl": 2048,
+    "png": 1087179
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 112,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 139.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "cedar-outdoor-hot-tub",
+   "name_zh": "红雪松户外温泉木桶",
+   "name_en": "Cedar Outdoor Hot Tub",
+   "category": "休闲",
+   "description": "红雪松户外温泉木桶（Cedar Outdoor Hot Tub）：红雪松板拼圆形温泉桶，三道红铜箍，半透明温泉水与中央溢水口，木梯凳、盖板斜靠、旁边木勺与毛巾架",
+   "appearance": "红雪松板拼圆形温泉桶，三道红铜箍，半透明温泉水与中央溢水口，木梯凳、盖板斜靠、旁边木勺与毛巾架",
+   "dimensions": {
+    "x": 2.485,
+    "y": 1.325,
+    "z": 2.5067,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2485.0,
+    2506.7,
+    1325.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3388,
+   "vertices": 4542,
+   "materials": 10,
+   "material_names": [
+    "cedar",
+    "cedar_light",
+    "pine_dark",
+    "copper",
+    "copper_dark",
+    "hot_water",
+    "oak",
+    "pine",
+    "wool_cream",
+    "wool_red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.glb",
+    "fbx": "models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.fbx",
+    "obj": "models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.obj",
+    "mtl": "models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.mtl",
+    "png": "models/cedar-outdoor-hot-tub/cedar-outdoor-hot-tub.png"
+   },
+   "bytes": {
+    "glb": 175032,
+    "fbx": 93548,
+    "obj": 185163,
+    "mtl": 1863,
+    "png": 1110207
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 84,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 150.8
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "wooden-ski-gear-rack",
+   "name_zh": "木质滑雪装备收纳架",
+   "name_en": "Wooden Ski Gear Rack",
+   "category": "户外装备",
+   "description": "木质滑雪装备收纳架（Wooden Ski Gear Rack）：立式松木架：两对滑雪板（金属刃）、雪杖、三双雪鞋挂钩，顶横梁雕菱格，底部挡雪托盘",
+   "appearance": "立式松木架：两对滑雪板（金属刃）、雪杖、三双雪鞋挂钩，顶横梁雕菱格，底部挡雪托盘",
+   "dimensions": {
+    "x": 1.55,
+    "y": 2.12,
+    "z": 0.745,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1550.0,
+    745.0,
+    2120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4648,
+   "vertices": 6240,
+   "materials": 10,
+   "material_names": [
+    "pine",
+    "brass_aged",
+    "pine_dark",
+    "cedar",
+    "cedar_light",
+    "steel",
+    "leather_brown",
+    "wrought_iron",
+    "rubber_black",
+    "steel_brushed"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/wooden-ski-gear-rack/wooden-ski-gear-rack.glb",
+    "fbx": "models/wooden-ski-gear-rack/wooden-ski-gear-rack.fbx",
+    "obj": "models/wooden-ski-gear-rack/wooden-ski-gear-rack.obj",
+    "mtl": "models/wooden-ski-gear-rack/wooden-ski-gear-rack.mtl",
+    "png": "models/wooden-ski-gear-rack/wooden-ski-gear-rack.png"
+   },
+   "bytes": {
+    "glb": 237196,
+    "fbx": 109964,
+    "obj": 235862,
+    "mtl": 1883,
+    "png": 1139346
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 80,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 144.9
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "copper-fondue-dining-set",
+   "name_zh": "黄铜奶酪锅与实木餐桌组",
+   "name_en": "Copper Fondue Dining Set",
+   "category": "家具",
+   "description": "黄铜奶酪锅与实木餐桌组（Copper Fondue Dining Set）：厚实木餐桌与两侧长凳，桌上黄铜奶酪火锅、酒精炉与自发光小火、木柄叉组、陶盘与方格餐巾",
+   "appearance": "厚实木餐桌与两侧长凳，桌上黄铜奶酪火锅、酒精炉与自发光小火、木柄叉组、陶盘与方格餐巾",
+   "dimensions": {
+    "x": 1.797,
+    "y": 1.2025,
+    "z": 2.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1797.0,
+    2200.0,
+    1202.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3404,
+   "vertices": 4472,
+   "materials": 16,
+   "material_names": [
+    "oak",
+    "cedar_light",
+    "oak_dark",
+    "pine",
+    "pine_dark",
+    "brass",
+    "brass_aged",
+    "cast_iron",
+    "flame_glow",
+    "cheese",
+    "steel",
+    "ceramic_white",
+    "wool_red",
+    "wool_cream",
+    "wool_green",
+    "wool_navy"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/copper-fondue-dining-set/copper-fondue-dining-set.glb",
+    "fbx": "models/copper-fondue-dining-set/copper-fondue-dining-set.fbx",
+    "obj": "models/copper-fondue-dining-set/copper-fondue-dining-set.obj",
+    "mtl": "models/copper-fondue-dining-set/copper-fondue-dining-set.mtl",
+    "png": "models/copper-fondue-dining-set/copper-fondue-dining-set.png"
+   },
+   "bytes": {
+    "glb": 178216,
+    "fbx": 91132,
+    "obj": 181360,
+    "mtl": 2957,
+    "png": 1121388
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 77,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 146.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "carved-alpine-cuckoo-clock",
+   "name_zh": "雕花挂钟与松果重锤",
+   "name_en": "Carved Alpine Cuckoo Clock",
+   "category": "装饰",
+   "description": "雕花挂钟与松果重锤（Carved Alpine Cuckoo Clock）：瑞士木屋风格挂钟：三角山花屋顶、雪绒花与松果浮雕、钟面几何指针、下方两只松果重锤与黄铜链条（无国旗/十字）",
+   "appearance": "瑞士木屋风格挂钟：三角山花屋顶、雪绒花与松果浮雕、钟面几何指针、下方两只松果重锤与黄铜链条（无国旗/十字）",
+   "dimensions": {
+    "x": 0.9,
+    "y": 1.98,
+    "z": 0.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    900.0,
+    320.0,
+    1980.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3540,
+   "vertices": 6590,
+   "materials": 11,
+   "material_names": [
+    "pine",
+    "cedar_light",
+    "pine_dark",
+    "snow_cap",
+    "wool_cream",
+    "oak_dark",
+    "cast_iron",
+    "edelweiss",
+    "cedar",
+    "brass",
+    "pinecone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z；挂墙/吊装件，底边贴齐 y=0",
+   "mounting": "wall",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.glb",
+    "fbx": "models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.fbx",
+    "obj": "models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.obj",
+    "mtl": "models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.mtl",
+    "png": "models/carved-alpine-cuckoo-clock/carved-alpine-cuckoo-clock.png"
+   },
+   "bytes": {
+    "glb": 242688,
+    "fbx": 85388,
+    "obj": 185610,
+    "mtl": 2046,
+    "png": 1076455
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 99,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 137.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "cast-iron-wood-stove",
+   "name_zh": "铸铁燃木取暖炉",
+   "name_en": "Cast Iron Wood Stove",
+   "category": "取暖",
+   "description": "铸铁燃木取暖炉（Cast Iron Wood Stove）：黑色铸铁箱式炉：侧门与圆顶盖、黄铜旋钮与脚，后方弯烟囱管接墙法兰，炉前护栏与灰盘，门缝自发光暖光",
+   "appearance": "黑色铸铁箱式炉：侧门与圆顶盖、黄铜旋钮与脚，后方弯烟囱管接墙法兰，炉前护栏与灰盘，门缝自发光暖光",
+   "dimensions": {
+    "x": 0.98,
+    "y": 1.865,
+    "z": 1.215,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    980.0,
+    1215.0,
+    1865.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3572,
+   "vertices": 5118,
+   "materials": 4,
+   "material_names": [
+    "cast_iron",
+    "brass",
+    "flame_glow",
+    "wrought_iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/cast-iron-wood-stove/cast-iron-wood-stove.glb",
+    "fbx": "models/cast-iron-wood-stove/cast-iron-wood-stove.fbx",
+    "obj": "models/cast-iron-wood-stove/cast-iron-wood-stove.obj",
+    "mtl": "models/cast-iron-wood-stove/cast-iron-wood-stove.mtl",
+    "png": "models/cast-iron-wood-stove/cast-iron-wood-stove.png"
+   },
+   "bytes": {
+    "glb": 189428,
+    "fbx": 81420,
+    "obj": 197197,
+    "mtl": 783,
+    "png": 1085853
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 78,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 128.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "timber-bunk-bed-loft",
+   "name_zh": "原木双层床与格纹毛毯",
+   "name_en": "Timber Bunk Bed Loft",
+   "category": "家具",
+   "description": "原木双层床与格纹毛毯（Timber Bunk Bed Loft）：粗原木双层床架、圆木爬梯、上下层格纹毛毯与羊毛靠枕，上层护栏雕花，床头小搁板与油灯",
+   "appearance": "粗原木双层床架、圆木爬梯、上下层格纹毛毯与羊毛靠枕，上层护栏雕花，床头小搁板与油灯",
+   "dimensions": {
+    "x": 1.361,
+    "y": 2.0,
+    "z": 2.311,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1361.0,
+    2311.0,
+    2000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3372,
+   "vertices": 4782,
+   "materials": 12,
+   "material_names": [
+    "pine",
+    "brass_aged",
+    "pine_dark",
+    "cedar_light",
+    "wool_cream",
+    "wool_red",
+    "wool_green",
+    "wool_navy",
+    "cedar",
+    "oak",
+    "brass",
+    "lamp_warm"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/timber-bunk-bed-loft/timber-bunk-bed-loft.glb",
+    "fbx": "models/timber-bunk-bed-loft/timber-bunk-bed-loft.fbx",
+    "obj": "models/timber-bunk-bed-loft/timber-bunk-bed-loft.obj",
+    "mtl": "models/timber-bunk-bed-loft/timber-bunk-bed-loft.mtl",
+    "png": "models/timber-bunk-bed-loft/timber-bunk-bed-loft.png"
+   },
+   "bytes": {
+    "glb": 184388,
+    "fbx": 88780,
+    "obj": 163155,
+    "mtl": 2224,
+    "png": 1160134
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 98,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 148.6
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "firewood-shed-chopping-block",
+   "name_zh": "木柴棚与劈柴砧墩",
+   "name_en": "Firewood Shed and Chopping Block",
+   "category": "户外",
+   "description": "木柴棚与劈柴砧墩（Firewood Shed and Chopping Block）：单坡顶木柴棚内存放整齐圆木堆，棚外粗木砧墩、斧头与碎木屑，棚顶覆薄雪",
+   "appearance": "单坡顶木柴棚内存放整齐圆木堆，棚外粗木砧墩、斧头与碎木屑，棚顶覆薄雪",
+   "dimensions": {
+    "x": 2.58,
+    "y": 1.7975,
+    "z": 1.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2580.0,
+    1600.0,
+    1797.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6000,
+   "vertices": 8020,
+   "materials": 10,
+   "material_names": [
+    "pine",
+    "brass_aged",
+    "cedar",
+    "cedar_light",
+    "snow_cap",
+    "pine_dark",
+    "bark_brown",
+    "cast_iron",
+    "oak",
+    "rope_sisal"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/firewood-shed-chopping-block/firewood-shed-chopping-block.glb",
+    "fbx": "models/firewood-shed-chopping-block/firewood-shed-chopping-block.fbx",
+    "obj": "models/firewood-shed-chopping-block/firewood-shed-chopping-block.obj",
+    "mtl": "models/firewood-shed-chopping-block/firewood-shed-chopping-block.mtl",
+    "png": "models/firewood-shed-chopping-block/firewood-shed-chopping-block.png"
+   },
+   "bytes": {
+    "glb": 302264,
+    "fbx": 138428,
+    "obj": 314939,
+    "mtl": 1865,
+    "png": 1180340
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 154,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 144.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "vintage-wooden-toboggan",
+   "name_zh": "复古弧形木雪橇",
+   "name_en": "Vintage Wooden Toboggan",
+   "category": "户外装备",
+   "description": "复古弧形木雪橇（Vintage Wooden Toboggan）：多层弯曲木板雪橇，金属滑刃与铆钉，前弯把手与黄铜束带，座面格纹垫",
+   "appearance": "多层弯曲木板雪橇，金属滑刃与铆钉，前弯把手与黄铜束带，座面格纹垫",
+   "dimensions": {
+    "x": 0.5759,
+    "y": 0.6525,
+    "z": 2.1548,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    575.9,
+    2154.8,
+    652.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 4976,
+   "vertices": 6720,
+   "materials": 10,
+   "material_names": [
+    "cedar",
+    "steel",
+    "cedar_light",
+    "brass",
+    "oak",
+    "wool_red",
+    "wool_cream",
+    "wool_green",
+    "wool_navy",
+    "leather_brown"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/vintage-wooden-toboggan/vintage-wooden-toboggan.glb",
+    "fbx": "models/vintage-wooden-toboggan/vintage-wooden-toboggan.fbx",
+    "obj": "models/vintage-wooden-toboggan/vintage-wooden-toboggan.obj",
+    "mtl": "models/vintage-wooden-toboggan/vintage-wooden-toboggan.mtl",
+    "png": "models/vintage-wooden-toboggan/vintage-wooden-toboggan.png"
+   },
+   "bytes": {
+    "glb": 254084,
+    "fbx": 127084,
+    "obj": 277346,
+    "mtl": 1861,
+    "png": 1092116
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 68,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 147.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "snowy-alpine-signpost",
+   "name_zh": "覆雪山地指路牌",
+   "name_en": "Snowy Alpine Signpost",
+   "category": "户外",
+   "description": "覆雪山地指路牌（Snowy Alpine Signpost）：粗木立柱与多层木牌：几何箭头与抽象高度图标（无文字商标），牌面与柱顶覆雪，底座毛石",
+   "appearance": "粗木立柱与多层木牌：几何箭头与抽象高度图标（无文字商标），牌面与柱顶覆雪，底座毛石",
+   "dimensions": {
+    "x": 1.405,
+    "y": 2.46,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1405.0,
+    700.0,
+    2460.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3240,
+   "vertices": 4428,
+   "materials": 9,
+   "material_names": [
+    "stone_rough",
+    "stone_dark",
+    "snow_cap",
+    "pine",
+    "brass_aged",
+    "cedar",
+    "cedar_light",
+    "pine_dark",
+    "oak_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/snowy-alpine-signpost/snowy-alpine-signpost.glb",
+    "fbx": "models/snowy-alpine-signpost/snowy-alpine-signpost.fbx",
+    "obj": "models/snowy-alpine-signpost/snowy-alpine-signpost.obj",
+    "mtl": "models/snowy-alpine-signpost/snowy-alpine-signpost.mtl",
+    "png": "models/snowy-alpine-signpost/snowy-alpine-signpost.png"
+   },
+   "bytes": {
+    "glb": 169868,
+    "fbx": 87980,
+    "obj": 177956,
+    "mtl": 1689,
+    "png": 1075687
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 66,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 147.3
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "stone-courtyard-lantern",
+   "name_zh": "毛石基座锻铁庭院灯",
+   "name_en": "Stone Courtyard Lantern",
+   "category": "灯火",
+   "description": "毛石基座锻铁庭院灯（Stone Courtyard Lantern）：毛石八角形基座、锻铁立柱与卷饰，顶部六角玻璃灯笼带自发光暖光罩，灯顶小雪帽",
+   "appearance": "毛石八角形基座、锻铁立柱与卷饰，顶部六角玻璃灯笼带自发光暖光罩，灯顶小雪帽",
+   "dimensions": {
+    "x": 0.8,
+    "y": 2.3,
+    "z": 0.8,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    800.0,
+    800.0,
+    2300.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 3744,
+   "vertices": 4596,
+   "materials": 8,
+   "material_names": [
+    "stone_rough",
+    "stone_dark",
+    "snow_cap",
+    "wrought_iron",
+    "glass",
+    "lamp_warm",
+    "brass",
+    "cast_iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/stone-courtyard-lantern/stone-courtyard-lantern.glb",
+    "fbx": "models/stone-courtyard-lantern/stone-courtyard-lantern.fbx",
+    "obj": "models/stone-courtyard-lantern/stone-courtyard-lantern.obj",
+    "mtl": "models/stone-courtyard-lantern/stone-courtyard-lantern.mtl",
+    "png": "models/stone-courtyard-lantern/stone-courtyard-lantern.png"
+   },
+   "bytes": {
+    "glb": 177488,
+    "fbx": 95292,
+    "obj": 197426,
+    "mtl": 1508,
+    "png": 1059358
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 51,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 142.4
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "timber-balcony-railing",
+   "name_zh": "雕花原木阳台栏杆",
+   "name_en": "Timber Balcony Railing",
+   "category": "建筑",
+   "description": "雕花原木阳台栏杆（Timber Balcony Railing）：一段阳台模块：圆木扶手与菱格栏板、两端立柱、外侧两只花箱（常绿枝与雪），底板木板与托梁",
+   "appearance": "一段阳台模块：圆木扶手与菱格栏板、两端立柱、外侧两只花箱（常绿枝与雪），底板木板与托梁",
+   "dimensions": {
+    "x": 2.91,
+    "y": 1.53,
+    "z": 2.46,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2910.0,
+    2460.0,
+    1530.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8816,
+   "vertices": 10712,
+   "materials": 7,
+   "material_names": [
+    "pine",
+    "pine_dark",
+    "brass_aged",
+    "cedar",
+    "cedar_light",
+    "spruce_needle",
+    "snow_cap"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/timber-balcony-railing/timber-balcony-railing.glb",
+    "fbx": "models/timber-balcony-railing/timber-balcony-railing.fbx",
+    "obj": "models/timber-balcony-railing/timber-balcony-railing.obj",
+    "mtl": "models/timber-balcony-railing/timber-balcony-railing.mtl",
+    "png": "models/timber-balcony-railing/timber-balcony-railing.png"
+   },
+   "bytes": {
+    "glb": 402540,
+    "fbx": 192940,
+    "obj": 432272,
+    "mtl": 1327,
+    "png": 1186120
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 88,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 146.2
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "alpine-sauna-bench-bucket",
+   "name_zh": "桑拿双层木凳与热石炉",
+   "name_en": "Alpine Sauna Bench and Bucket",
+   "category": "休闲",
+   "description": "桑拿双层木凳与热石炉（Alpine Sauna Bench and Bucket）：红雪松双层桑拿凳、木桶与长柄水勺，角落铸铁热石炉与鹅卵石堆（微自发光），墙角温度计造型为纯几何",
+   "appearance": "红雪松双层桑拿凳、木桶与长柄水勺，角落铸铁热石炉与鹅卵石堆（微自发光），墙角温度计造型为纯几何",
+   "dimensions": {
+    "x": 2.68,
+    "y": 2.05,
+    "z": 2.055,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2680.0,
+    2055.0,
+    2050.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 6912,
+   "vertices": 8048,
+   "materials": 12,
+   "material_names": [
+    "cedar",
+    "cedar_light",
+    "pine_dark",
+    "copper",
+    "hot_water",
+    "oak",
+    "cast_iron",
+    "flame_glow",
+    "stone_rough",
+    "ember",
+    "stone_dark",
+    "oak_dark"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.glb",
+    "fbx": "models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.fbx",
+    "obj": "models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.obj",
+    "mtl": "models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.mtl",
+    "png": "models/alpine-sauna-bench-bucket/alpine-sauna-bench-bucket.png"
+   },
+   "bytes": {
+    "glb": 310136,
+    "fbx": 154556,
+    "obj": 333819,
+    "mtl": 2232,
+    "png": 1156292
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 73,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 143.7
+   },
+   "animations": [],
+   "animation_names": []
+  },
+  {
+   "slug": "winter-spruce-snow-cluster",
+   "name_zh": "覆雪高山云杉与雪石",
+   "name_en": "Winter Spruce Snow Cluster",
+   "category": "景观",
+   "description": "覆雪高山云杉与雪石（Winter Spruce Snow Cluster）：三棵不同高度的云杉（深绿针叶层叠、树干树皮），枝顶与石块覆雪，地面雪丘与松果点缀",
+   "appearance": "三棵不同高度的云杉（深绿针叶层叠、树干树皮），枝顶与石块覆雪，地面雪丘与松果点缀",
+   "dimensions": {
+    "x": 4.018,
+    "y": 2.915,
+    "z": 3.6,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4018.0,
+    3600.0,
+    2915.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），与其它包尺寸口径一致；引擎中请用 dimensions（米）",
+   "triangles": 8748,
+   "vertices": 11124,
+   "materials": 7,
+   "material_names": [
+    "bark_brown",
+    "spruce_needle",
+    "snow_cap",
+    "stone_dark",
+    "stone_rough",
+    "snow",
+    "pinecone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽：雪松/松木/树皮原木色阶、毛石、格纹羊毛为非金属，铸铁/锻铁/黄铜/红铜为金属度 0.75–1.0；半透明玻璃窗与温泉水为 alpha 混合；炉火余烬、火苗与暖光灯罩带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图",
+   "pivot": "原点在底面中心（y=0 贴地）；正面朝 glTF +Z",
+   "mounting": "floor/table",
+   "watertight": null,
+   "watertight_note": "实时渲染资产，由多个闭合部件拼成，不做 3D 打印水密/壁厚检查",
+   "files": {
+    "glb": "models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.glb",
+    "fbx": "models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.fbx",
+    "obj": "models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.obj",
+    "mtl": "models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.mtl",
+    "png": "models/winter-spruce-snow-cluster/winter-spruce-snow-cluster.png"
+   },
+   "bytes": {
+    "glb": 415364,
+    "fbx": 215884,
+    "obj": 540050,
+    "mtl": 1325,
+    "png": 1066169
+   },
+   "qa": {
+    "pass": true,
+    "checks": {
+     "exports_nonempty": true,
+     "no_nan": true,
+     "grounded": true,
+     "materials_ok": true,
+     "no_degenerate": true,
+     "no_floating": true,
+     "uv_complete": true,
+     "manifold": true,
+     "obj_ok": true,
+     "fbx_ok": true,
+     "preview_ok": true
+    },
+    "islands": 167,
+    "floating_islands": 0,
+    "degenerate_triangles": 0,
+    "non_manifold_edges_build": 0,
+    "reimport_glb_fbx_obj": true,
+    "preview_mean": 158.4
+   },
+   "animations": [],
+   "animation_names": []
+  }
+ ]
+}
