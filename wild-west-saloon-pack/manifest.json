@@ -1,0 +1,1044 @@
+{
+ "name": "wild-west-saloon-pack",
+ "title_zh": "西部牛仔酒馆 3D 资产包",
+ "title_en": "Wild West Saloon 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 12:57 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 114932,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 2500–15000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "saloon-batwing-entrance",
+   "name_zh": "西部酒馆双开弹簧门廊",
+   "name_en": "Saloon Batwing Entrance",
+   "category": "建筑",
+   "description": "西部酒馆双开弹簧门廊（Saloon Batwing Entrance）：木柱门廊、半高百叶双开弹簧门、上方 SALOON 木招牌、玻璃窗、台阶与门边马灯。静态模型，17 个 PBR 材质槽",
+   "appearance": "木柱门廊、半高百叶双开弹簧门、上方 SALOON 木招牌、玻璃窗、台阶与门边马灯",
+   "dimensions": {
+    "x": 6.45,
+    "y": 5.12,
+    "z": 3.255,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6450.0,
+    3255.0,
+    5120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10368,
+   "triangles": 5816,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 17,
+   "material_names": [
+    "stone_dark",
+    "pine_dark",
+    "oak_light",
+    "pine",
+    "stone",
+    "oak",
+    "oak_dark",
+    "shingle_dark",
+    "shingle",
+    "soot",
+    "window_dark",
+    "paint_cream",
+    "paint_red",
+    "brass",
+    "wrought_iron",
+    "lamp_glow",
+    "wood_end"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 242,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/saloon-batwing-entrance/saloon-batwing-entrance.glb",
+    "fbx": "models/saloon-batwing-entrance/saloon-batwing-entrance.fbx",
+    "obj": "models/saloon-batwing-entrance/saloon-batwing-entrance.obj",
+    "mtl": "models/saloon-batwing-entrance/saloon-batwing-entrance.mtl",
+    "png": "models/saloon-batwing-entrance/saloon-batwing-entrance.png"
+   }
+  },
+  {
+   "slug": "western-bar-counter",
+   "name_zh": "酒馆长吧台与酒柜",
+   "name_en": "Western Bar Counter",
+   "category": "室内陈设",
+   "description": "酒馆长吧台与酒柜（Western Bar Counter）：雕花厚木吧台、黄铜脚踏杠与痰盂、带镜子的高背酒架、成排威士忌玻璃酒瓶。静态模型，14 个 PBR 材质槽",
+   "appearance": "雕花厚木吧台、黄铜脚踏杠与痰盂、带镜子的高背酒架、成排威士忌玻璃酒瓶",
+   "dimensions": {
+    "x": 4.6,
+    "y": 3.14,
+    "z": 2.242,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4600.0,
+    2242.0,
+    3140.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 25854,
+   "triangles": 13600,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "oak",
+    "oak_light",
+    "oak_dark",
+    "walnut_dark",
+    "walnut",
+    "brass",
+    "glass_clear",
+    "whiskey",
+    "bottle_amber",
+    "cork",
+    "paper",
+    "mirror",
+    "gold_paint",
+    "bottle_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 274,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/western-bar-counter/western-bar-counter.glb",
+    "fbx": "models/western-bar-counter/western-bar-counter.fbx",
+    "obj": "models/western-bar-counter/western-bar-counter.obj",
+    "mtl": "models/western-bar-counter/western-bar-counter.mtl",
+    "png": "models/western-bar-counter/western-bar-counter.png"
+   }
+  },
+  {
+   "slug": "covered-stagecoach",
+   "name_zh": "西部四轮驿马车",
+   "name_en": "Covered Stagecoach",
+   "category": "载具",
+   "description": "西部四轮驿马车（Covered Stagecoach）：大辐条前后木轮、皮带悬架车厢、车顶行李架与箱包、车夫座与两侧马灯。静态模型，13 个 PBR 材质槽",
+   "appearance": "大辐条前后木轮、皮带悬架车厢、车顶行李架与箱包、车夫座与两侧马灯",
+   "dimensions": {
+    "x": 1.98,
+    "y": 2.52,
+    "z": 4.564,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1980.0,
+    4564.0,
+    2520.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12710,
+   "triangles": 7436,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "oak",
+    "wrought_iron",
+    "oak_dark",
+    "leather",
+    "paint_red",
+    "paint_yellow",
+    "window_dark",
+    "brass",
+    "paint_black",
+    "leather_dark",
+    "canvas_dark",
+    "rope",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 180,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/covered-stagecoach/covered-stagecoach.glb",
+    "fbx": "models/covered-stagecoach/covered-stagecoach.fbx",
+    "obj": "models/covered-stagecoach/covered-stagecoach.obj",
+    "mtl": "models/covered-stagecoach/covered-stagecoach.mtl",
+    "png": "models/covered-stagecoach/covered-stagecoach.png"
+   }
+  },
+  {
+   "slug": "upright-saloon-piano",
+   "name_zh": "酒馆立式老钢琴",
+   "name_en": "Upright Saloon Piano",
+   "category": "室内陈设",
+   "description": "酒馆立式老钢琴（Upright Saloon Piano）：胡桃木雕花面板、88 个黑白琴键、黄铜踏板、圆琴凳、壁烛与顶部三头烛台。静态模型，11 个 PBR 材质槽",
+   "appearance": "胡桃木雕花面板、88 个黑白琴键、黄铜踏板、圆琴凳、壁烛与顶部三头烛台",
+   "dimensions": {
+    "x": 1.52,
+    "y": 1.741,
+    "z": 1.322,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1520.0,
+    1322.0,
+    1741.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8288,
+   "triangles": 4184,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "walnut_dark",
+    "walnut",
+    "oak_light",
+    "gold_paint",
+    "ivory",
+    "ebony",
+    "paper",
+    "brass",
+    "wax",
+    "flame",
+    "leather"
+   ],
+   "emissive_materials": [
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 163,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/upright-saloon-piano/upright-saloon-piano.glb",
+    "fbx": "models/upright-saloon-piano/upright-saloon-piano.fbx",
+    "obj": "models/upright-saloon-piano/upright-saloon-piano.obj",
+    "mtl": "models/upright-saloon-piano/upright-saloon-piano.mtl",
+    "png": "models/upright-saloon-piano/upright-saloon-piano.png"
+   }
+  },
+  {
+   "slug": "poker-table-set",
+   "name_zh": "圆木扑克桌椅组",
+   "name_en": "Poker Table Set",
+   "category": "室内陈设",
+   "description": "圆木扑克桌椅组（Poker Table Set）：绿呢圆桌、4 把西部木椅、扑克牌、筹码叠、威士忌杯与酒瓶、牛仔帽。静态模型，18 个 PBR 材质槽",
+   "appearance": "绿呢圆桌、4 把西部木椅、扑克牌、筹码叠、威士忌杯与酒瓶、牛仔帽",
+   "dimensions": {
+    "x": 2.138,
+    "y": 1.098,
+    "z": 2.327,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2138.0,
+    2327.0,
+    1098.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 13636,
+   "triangles": 7848,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 18,
+   "material_names": [
+    "felt_green",
+    "walnut",
+    "walnut_dark",
+    "oak",
+    "oak_dark",
+    "leather_dark",
+    "leather",
+    "paint_red",
+    "paint_blue",
+    "paint_white",
+    "card_white",
+    "paint_black",
+    "glass_clear",
+    "whiskey",
+    "bottle_amber",
+    "cork",
+    "paper",
+    "tin"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 186,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/poker-table-set/poker-table-set.glb",
+    "fbx": "models/poker-table-set/poker-table-set.fbx",
+    "obj": "models/poker-table-set/poker-table-set.obj",
+    "mtl": "models/poker-table-set/poker-table-set.mtl",
+    "png": "models/poker-table-set/poker-table-set.png"
+   }
+  },
+  {
+   "slug": "hitching-post-trough",
+   "name_zh": "拴马木桩与木饮水槽",
+   "name_en": "Hitching Post & Trough",
+   "category": "街道道具",
+   "description": "拴马木桩与木饮水槽（Hitching Post & Trough）：双立桩横杆、缠绕粗麻缰绳、铁箍木水槽与水面、木水桶。静态模型，9 个 PBR 材质槽",
+   "appearance": "双立桩横杆、缠绕粗麻缰绳、铁箍木水槽与水面、木水桶",
+   "dimensions": {
+    "x": 3.119,
+    "y": 1.29,
+    "z": 1.296,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3119.0,
+    1296.0,
+    1290.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7356,
+   "triangles": 4048,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "stone",
+    "wrought_iron",
+    "rope",
+    "pine_dark",
+    "water",
+    "oak_light",
+    "wood_end"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 75,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/hitching-post-trough/hitching-post-trough.glb",
+    "fbx": "models/hitching-post-trough/hitching-post-trough.fbx",
+    "obj": "models/hitching-post-trough/hitching-post-trough.obj",
+    "mtl": "models/hitching-post-trough/hitching-post-trough.mtl",
+    "png": "models/hitching-post-trough/hitching-post-trough.png"
+   }
+  },
+  {
+   "slug": "wooden-water-tower",
+   "name_zh": "西部木制水塔与风车",
+   "name_en": "Wooden Water Tower",
+   "category": "建筑",
+   "description": "西部木制水塔与风车（Wooden Water Tower）：四脚斜撑木塔架与铁拉杆、铁箍木桶水箱、锥形顶、出水管、爬梯与扇叶小风车。静态模型，11 个 PBR 材质槽",
+   "appearance": "四脚斜撑木塔架与铁拉杆、铁箍木桶水箱、锥形顶、出水管、爬梯与扇叶小风车",
+   "dimensions": {
+    "x": 4.034,
+    "y": 11.075,
+    "z": 3.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4034.0,
+    3900.0,
+    11075.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9336,
+   "triangles": 5568,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "pine_dark",
+    "stone",
+    "pine",
+    "wrought_iron",
+    "oak_light",
+    "shingle",
+    "shingle_dark",
+    "rope",
+    "paint_red",
+    "tin",
+    "paint_white"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 150,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-water-tower/wooden-water-tower.glb",
+    "fbx": "models/wooden-water-tower/wooden-water-tower.fbx",
+    "obj": "models/wooden-water-tower/wooden-water-tower.obj",
+    "mtl": "models/wooden-water-tower/wooden-water-tower.mtl",
+    "png": "models/wooden-water-tower/wooden-water-tower.png"
+   }
+  },
+  {
+   "slug": "sheriff-jail-cell",
+   "name_zh": "警长办公室铁栏牢房",
+   "name_en": "Sheriff Jail Cell",
+   "category": "建筑",
+   "description": "警长办公室铁栏牢房（Sheriff Jail Cell）：石砌后墙与木板侧墙、铁栅栏与牢门大挂锁、链吊木床板、铁皮水桶与钥匙串。静态模型，16 个 PBR 材质槽",
+   "appearance": "石砌后墙与木板侧墙、铁栅栏与牢门大挂锁、链吊木床板、铁皮水桶与钥匙串",
+   "dimensions": {
+    "x": 3.28,
+    "y": 2.7,
+    "z": 2.871,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3280.0,
+    2871.0,
+    2700.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 13738,
+   "triangles": 7000,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 16,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "pine_dark",
+    "mortar",
+    "stone_dark",
+    "stone",
+    "stone_light",
+    "sandstone",
+    "wrought_iron",
+    "pine",
+    "brass",
+    "steel_dark",
+    "soot",
+    "blanket",
+    "paper_old",
+    "tin"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 221,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/sheriff-jail-cell/sheriff-jail-cell.glb",
+    "fbx": "models/sheriff-jail-cell/sheriff-jail-cell.fbx",
+    "obj": "models/sheriff-jail-cell/sheriff-jail-cell.obj",
+    "mtl": "models/sheriff-jail-cell/sheriff-jail-cell.mtl",
+    "png": "models/sheriff-jail-cell/sheriff-jail-cell.png"
+   }
+  },
+  {
+   "slug": "wanted-notice-board",
+   "name_zh": "通缉令公告木板",
+   "name_en": "Wanted Notice Board",
+   "category": "街道道具",
+   "description": "通缉令公告木板（Wanted Notice Board）：双立木柱、斜瓦顶棚、钉满不同尺寸做旧 WANTED 通缉令。静态模型，11 个 PBR 材质槽",
+   "appearance": "双立木柱、斜瓦顶棚、钉满不同尺寸做旧 WANTED 通缉令",
+   "dimensions": {
+    "x": 2.56,
+    "y": 2.983,
+    "z": 0.878,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2560.0,
+    878.0,
+    2983.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 17478,
+   "triangles": 8584,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "oak_dark",
+    "stone",
+    "oak",
+    "pine_dark",
+    "pine",
+    "shingle",
+    "shingle_dark",
+    "paper",
+    "ink",
+    "paper_old",
+    "wrought_iron"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 570,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wanted-notice-board/wanted-notice-board.glb",
+    "fbx": "models/wanted-notice-board/wanted-notice-board.fbx",
+    "obj": "models/wanted-notice-board/wanted-notice-board.obj",
+    "mtl": "models/wanted-notice-board/wanted-notice-board.mtl",
+    "png": "models/wanted-notice-board/wanted-notice-board.png"
+   }
+  },
+  {
+   "slug": "saddle-rack-stand",
+   "name_zh": "马鞍木架与牛仔装备",
+   "name_en": "Saddle Rack Stand",
+   "category": "道具",
+   "description": "马鞍木架与牛仔装备（Saddle Rack Stand）：A 字木马鞍架、皮革牛仔马鞍与鞍毯、木马镫、套索绳圈、马刺与牛仔帽。静态模型，10 个 PBR 材质槽",
+   "appearance": "A 字木马鞍架、皮革牛仔马鞍与鞍毯、木马镫、套索绳圈、马刺与牛仔帽",
+   "dimensions": {
+    "x": 1.191,
+    "y": 1.307,
+    "z": 0.84,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1191.0,
+    840.0,
+    1307.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8054,
+   "triangles": 4352,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "cloth_red",
+    "paint_cream",
+    "paint_blue",
+    "leather",
+    "leather_dark",
+    "silver",
+    "rope",
+    "steel"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 51,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/saddle-rack-stand/saddle-rack-stand.glb",
+    "fbx": "models/saddle-rack-stand/saddle-rack-stand.fbx",
+    "obj": "models/saddle-rack-stand/saddle-rack-stand.obj",
+    "mtl": "models/saddle-rack-stand/saddle-rack-stand.mtl",
+    "png": "models/saddle-rack-stand/saddle-rack-stand.png"
+   }
+  },
+  {
+   "slug": "cast-iron-potbelly-stove",
+   "name_zh": "铸铁大肚取暖炉",
+   "name_en": "Cast Iron Potbelly Stove",
+   "category": "室内陈设",
+   "description": "铸铁大肚取暖炉（Cast Iron Potbelly Stove）：圆腹铸铁炉身、半开铁门与炉内红炭火、弯节烟囱管、炉顶水壶与柴火筐。静态模型，12 个 PBR 材质槽",
+   "appearance": "圆腹铸铁炉身、半开铁门与炉内红炭火、弯节烟囱管、炉顶水壶与柴火筐",
+   "dimensions": {
+    "x": 1.439,
+    "y": 2.404,
+    "z": 1.213,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1439.0,
+    1213.0,
+    2404.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9346,
+   "triangles": 4886,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "stone_dark",
+    "cast_iron",
+    "wrought_iron",
+    "steel",
+    "ember",
+    "coal",
+    "soot",
+    "tin",
+    "wicker",
+    "wicker_dark",
+    "bark",
+    "wood_end"
+   ],
+   "emissive_materials": [
+    "ember"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 58,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.glb",
+    "fbx": "models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.fbx",
+    "obj": "models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.obj",
+    "mtl": "models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.mtl",
+    "png": "models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.png"
+   }
+  },
+  {
+   "slug": "wagon-wheel-chandelier",
+   "name_zh": "马车轮油灯吊灯",
+   "name_en": "Wagon Wheel Chandelier",
+   "category": "灯具",
+   "description": "马车轮油灯吊灯（Wagon Wheel Chandelier）：吸顶盘与悬吊铁链、大木马车轮框、6 盏黄铜底玻璃罩煤油灯。静态模型，6 个 PBR 材质槽",
+   "appearance": "吸顶盘与悬吊铁链、大木马车轮框、6 盏黄铜底玻璃罩煤油灯",
+   "dimensions": {
+    "x": 1.5,
+    "y": 2.27,
+    "z": 1.567,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    1567.0,
+    2270.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 23012,
+   "triangles": 11936,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "brass",
+    "oak",
+    "wrought_iron",
+    "oak_dark",
+    "glass_clear",
+    "flame"
+   ],
+   "emissive_materials": [
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "吊挂件：原点在最低点（底部黄铜吊坠）中心，贴齐 y=0；顶部吸顶盘贴天花板（总高约 2.27 m）",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 153,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wagon-wheel-chandelier/wagon-wheel-chandelier.glb",
+    "fbx": "models/wagon-wheel-chandelier/wagon-wheel-chandelier.fbx",
+    "obj": "models/wagon-wheel-chandelier/wagon-wheel-chandelier.obj",
+    "mtl": "models/wagon-wheel-chandelier/wagon-wheel-chandelier.mtl",
+    "png": "models/wagon-wheel-chandelier/wagon-wheel-chandelier.png"
+   }
+  },
+  {
+   "slug": "whiskey-barrel-stack",
+   "name_zh": "威士忌橡木桶与货箱堆",
+   "name_en": "Whiskey Barrel Stack",
+   "category": "道具",
+   "description": "威士忌橡木桶与货箱堆（Whiskey Barrel Stack）：4 只铁箍橡木桶（立放、卧放、叠放）、钉木板货箱与麻袋。静态模型，10 个 PBR 材质槽",
+   "appearance": "4 只铁箍橡木桶（立放、卧放、叠放）、钉木板货箱与麻袋",
+   "dimensions": {
+    "x": 2.132,
+    "y": 1.3,
+    "z": 1.636,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2132.0,
+    1636.0,
+    1300.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 19136,
+   "triangles": 11864,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "oak_light",
+    "wood_end",
+    "wrought_iron",
+    "pine_dark",
+    "pine",
+    "paint_black",
+    "sack",
+    "rope"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 182,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/whiskey-barrel-stack/whiskey-barrel-stack.glb",
+    "fbx": "models/whiskey-barrel-stack/whiskey-barrel-stack.fbx",
+    "obj": "models/whiskey-barrel-stack/whiskey-barrel-stack.obj",
+    "mtl": "models/whiskey-barrel-stack/whiskey-barrel-stack.mtl",
+    "png": "models/whiskey-barrel-stack/whiskey-barrel-stack.png"
+   }
+  },
+  {
+   "slug": "western-town-signpost",
+   "name_zh": "西部城镇木路标柱",
+   "name_en": "Western Town Signpost",
+   "category": "街道道具",
+   "description": "西部城镇木路标柱（Western Town Signpost）：粗木立柱与石堆底座、5 块多向箭头地名牌、马蹄铁饰件与挂灯。静态模型，14 个 PBR 材质槽",
+   "appearance": "粗木立柱与石堆底座、5 块多向箭头地名牌、马蹄铁饰件与挂灯",
+   "dimensions": {
+    "x": 2.086,
+    "y": 3.5,
+    "z": 1.891,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2086.0,
+    1891.0,
+    3500.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9462,
+   "triangles": 4568,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 14,
+   "material_names": [
+    "sandstone",
+    "redrock",
+    "stone",
+    "oak_dark",
+    "paint_cream",
+    "ink",
+    "wrought_iron",
+    "paint_red",
+    "paint_white",
+    "pine_dark",
+    "paint_blue",
+    "paint_green",
+    "steel",
+    "lamp_glow"
+   ],
+   "emissive_materials": [
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 308,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/western-town-signpost/western-town-signpost.glb",
+    "fbx": "models/western-town-signpost/western-town-signpost.fbx",
+    "obj": "models/western-town-signpost/western-town-signpost.obj",
+    "mtl": "models/western-town-signpost/western-town-signpost.mtl",
+    "png": "models/western-town-signpost/western-town-signpost.png"
+   }
+  },
+  {
+   "slug": "frontier-bank-safe",
+   "name_zh": "西部银行重型保险柜",
+   "name_en": "Frontier Bank Safe",
+   "category": "道具",
+   "description": "西部银行重型保险柜（Frontier Bank Safe）：铆钉黑铁柜体、金色描线、黄铜双把手与转盘密码锁、铰链、滚轮底座。静态模型，8 个 PBR 材质槽",
+   "appearance": "铆钉黑铁柜体、金色描线、黄铜双把手与转盘密码锁、铰链、滚轮底座",
+   "dimensions": {
+    "x": 1.08,
+    "y": 1.645,
+    "z": 0.98,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1080.0,
+    980.0,
+    1645.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 16372,
+   "triangles": 7456,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "steel_dark",
+    "gunmetal",
+    "steel",
+    "wrought_iron",
+    "gold_paint",
+    "brass",
+    "paint_black",
+    "soot"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 250,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/frontier-bank-safe/frontier-bank-safe.glb",
+    "fbx": "models/frontier-bank-safe/frontier-bank-safe.fbx",
+    "obj": "models/frontier-bank-safe/frontier-bank-safe.obj",
+    "mtl": "models/frontier-bank-safe/frontier-bank-safe.mtl",
+    "png": "models/frontier-bank-safe/frontier-bank-safe.png"
+   }
+  },
+  {
+   "slug": "saguaro-cactus-rock",
+   "name_zh": "沙漠巨人柱仙人掌与红岩",
+   "name_en": "Saguaro Cactus & Red Rock",
+   "category": "自然",
+   "description": "沙漠巨人柱仙人掌与红岩（Saguaro Cactus & Red Rock）：红砂岩块堆、高大带分枝棱纹巨人柱仙人掌、桶形仙人掌与灌木丛。静态模型，10 个 PBR 材质槽",
+   "appearance": "红砂岩块堆、高大带分枝棱纹巨人柱仙人掌、桶形仙人掌与灌木丛",
+   "dimensions": {
+    "x": 3.8,
+    "y": 4.648,
+    "z": 3.04,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3800.0,
+    3040.0,
+    4648.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12080,
+   "triangles": 5786,
+   "triangle_range": [
+    2500,
+    15000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "sand",
+    "redrock",
+    "redrock_dark",
+    "cactus",
+    "flower",
+    "cactus_dark",
+    "paint_yellow",
+    "shrub",
+    "gravel",
+    "sandstone"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 64,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/saguaro-cactus-rock/saguaro-cactus-rock.glb",
+    "fbx": "models/saguaro-cactus-rock/saguaro-cactus-rock.fbx",
+    "obj": "models/saguaro-cactus-rock/saguaro-cactus-rock.obj",
+    "mtl": "models/saguaro-cactus-rock/saguaro-cactus-rock.mtl",
+    "png": "models/saguaro-cactus-rock/saguaro-cactus-rock.png"
+   }
+  }
+ ]
+}

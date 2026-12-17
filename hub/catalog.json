@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T04:45:26.000Z",
+  "generatedAt": "2026-12-17T04:54:33.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 108,
-  "modelCount": 1500,
+  "packCount": 109,
+  "modelCount": 1516,
   "formatTotals": {
-    "glb": 1500,
+    "glb": 1516,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1218,
-    "obj": 1218
+    "fbx": 1234,
+    "obj": 1234
   },
   "packs": [
     {
@@ -58446,6 +58446,633 @@
             "fbx": 177308,
             "obj": 410870,
             "mtl": 1533
+          }
+        }
+      ]
+    },
+    {
+      "id": "wild-west-saloon-pack",
+      "name": "西部牛仔酒馆 3D 资产包",
+      "nameEn": "Wild West Saloon 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 12:57 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 114932,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "wild-west-saloon-pack/saloon-batwing-entrance",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "saloon-batwing-entrance",
+          "name": "西部酒馆双开弹簧门廊",
+          "nameEn": "Saloon Batwing Entrance",
+          "description": "西部酒馆双开弹簧门廊（Saloon Batwing Entrance）：木柱门廊、半高百叶双开弹簧门、上方 SALOON 木招牌、玻璃窗、台阶与门边马灯。静态模型，17 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 6450,
+            "y": 3255,
+            "z": 5120,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/saloon-batwing-entrance/saloon-batwing-entrance.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/saloon-batwing-entrance/saloon-batwing-entrance.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/saloon-batwing-entrance/saloon-batwing-entrance.fbx",
+            "obj": "../wild-west-saloon-pack/models/saloon-batwing-entrance/saloon-batwing-entrance.obj",
+            "mtl": "../wild-west-saloon-pack/models/saloon-batwing-entrance/saloon-batwing-entrance.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 382232,
+            "fbx": 130892,
+            "obj": 335842,
+            "mtl": 3131
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/western-bar-counter",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "western-bar-counter",
+          "name": "酒馆长吧台与酒柜",
+          "nameEn": "Western Bar Counter",
+          "description": "酒馆长吧台与酒柜（Western Bar Counter）：雕花厚木吧台、黄铜脚踏杠与痰盂、带镜子的高背酒架、成排威士忌玻璃酒瓶。静态模型，14 个 PBR 材质槽",
+          "category": "室内陈设",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4600,
+            "y": 2242,
+            "z": 3140,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/western-bar-counter/western-bar-counter.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/western-bar-counter/western-bar-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/western-bar-counter/western-bar-counter.fbx",
+            "obj": "../wild-west-saloon-pack/models/western-bar-counter/western-bar-counter.obj",
+            "mtl": "../wild-west-saloon-pack/models/western-bar-counter/western-bar-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 922332,
+            "fbx": 254140,
+            "obj": 732400,
+            "mtl": 2591
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/covered-stagecoach",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "covered-stagecoach",
+          "name": "西部四轮驿马车",
+          "nameEn": "Covered Stagecoach",
+          "description": "西部四轮驿马车（Covered Stagecoach）：大辐条前后木轮、皮带悬架车厢、车顶行李架与箱包、车夫座与两侧马灯。静态模型，13 个 PBR 材质槽",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1980,
+            "y": 4564,
+            "z": 2520,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/covered-stagecoach/covered-stagecoach.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/covered-stagecoach/covered-stagecoach.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/covered-stagecoach/covered-stagecoach.fbx",
+            "obj": "../wild-west-saloon-pack/models/covered-stagecoach/covered-stagecoach.obj",
+            "mtl": "../wild-west-saloon-pack/models/covered-stagecoach/covered-stagecoach.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 464048,
+            "fbx": 158684,
+            "obj": 429511,
+            "mtl": 2421
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/upright-saloon-piano",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "upright-saloon-piano",
+          "name": "酒馆立式老钢琴",
+          "nameEn": "Upright Saloon Piano",
+          "description": "酒馆立式老钢琴（Upright Saloon Piano）：胡桃木雕花面板、88 个黑白琴键、黄铜踏板、圆琴凳、壁烛与顶部三头烛台。静态模型，11 个 PBR 材质槽",
+          "category": "室内陈设",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1520,
+            "y": 1322,
+            "z": 1741,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/upright-saloon-piano/upright-saloon-piano.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/upright-saloon-piano/upright-saloon-piano.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/upright-saloon-piano/upright-saloon-piano.fbx",
+            "obj": "../wild-west-saloon-pack/models/upright-saloon-piano/upright-saloon-piano.obj",
+            "mtl": "../wild-west-saloon-pack/models/upright-saloon-piano/upright-saloon-piano.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301012,
+            "fbx": 104412,
+            "obj": 252309,
+            "mtl": 2034
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/poker-table-set",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "poker-table-set",
+          "name": "圆木扑克桌椅组",
+          "nameEn": "Poker Table Set",
+          "description": "圆木扑克桌椅组（Poker Table Set）：绿呢圆桌、4 把西部木椅、扑克牌、筹码叠、威士忌杯与酒瓶、牛仔帽。静态模型，18 个 PBR 材质槽",
+          "category": "室内陈设",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2138,
+            "y": 2327,
+            "z": 1098,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/poker-table-set/poker-table-set.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/poker-table-set/poker-table-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/poker-table-set/poker-table-set.fbx",
+            "obj": "../wild-west-saloon-pack/models/poker-table-set/poker-table-set.obj",
+            "mtl": "../wild-west-saloon-pack/models/poker-table-set/poker-table-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 500728,
+            "fbx": 173356,
+            "obj": 442550,
+            "mtl": 3327
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/hitching-post-trough",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "hitching-post-trough",
+          "name": "拴马木桩与木饮水槽",
+          "nameEn": "Hitching Post & Trough",
+          "description": "拴马木桩与木饮水槽（Hitching Post & Trough）：双立桩横杆、缠绕粗麻缰绳、铁箍木水槽与水面、木水桶。静态模型，9 个 PBR 材质槽",
+          "category": "街道道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3119,
+            "y": 1296,
+            "z": 1290,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/hitching-post-trough/hitching-post-trough.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/hitching-post-trough/hitching-post-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/hitching-post-trough/hitching-post-trough.fbx",
+            "obj": "../wild-west-saloon-pack/models/hitching-post-trough/hitching-post-trough.obj",
+            "mtl": "../wild-west-saloon-pack/models/hitching-post-trough/hitching-post-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268392,
+            "fbx": 97740,
+            "obj": 227668,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/wooden-water-tower",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "wooden-water-tower",
+          "name": "西部木制水塔与风车",
+          "nameEn": "Wooden Water Tower",
+          "description": "西部木制水塔与风车（Wooden Water Tower）：四脚斜撑木塔架与铁拉杆、铁箍木桶水箱、锥形顶、出水管、爬梯与扇叶小风车。静态模型，11 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4034,
+            "y": 3900,
+            "z": 11075,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/wooden-water-tower/wooden-water-tower.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/wooden-water-tower/wooden-water-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/wooden-water-tower/wooden-water-tower.fbx",
+            "obj": "../wild-west-saloon-pack/models/wooden-water-tower/wooden-water-tower.obj",
+            "mtl": "../wild-west-saloon-pack/models/wooden-water-tower/wooden-water-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342728,
+            "fbx": 123100,
+            "obj": 336846,
+            "mtl": 2041
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/sheriff-jail-cell",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "sheriff-jail-cell",
+          "name": "警长办公室铁栏牢房",
+          "nameEn": "Sheriff Jail Cell",
+          "description": "警长办公室铁栏牢房（Sheriff Jail Cell）：石砌后墙与木板侧墙、铁栅栏与牢门大挂锁、链吊木床板、铁皮水桶与钥匙串。静态模型，16 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3280,
+            "y": 2871,
+            "z": 2700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/sheriff-jail-cell/sheriff-jail-cell.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/sheriff-jail-cell/sheriff-jail-cell.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/sheriff-jail-cell/sheriff-jail-cell.fbx",
+            "obj": "../wild-west-saloon-pack/models/sheriff-jail-cell/sheriff-jail-cell.obj",
+            "mtl": "../wild-west-saloon-pack/models/sheriff-jail-cell/sheriff-jail-cell.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 495516,
+            "fbx": 156588,
+            "obj": 409398,
+            "mtl": 2933
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/wanted-notice-board",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "wanted-notice-board",
+          "name": "通缉令公告木板",
+          "nameEn": "Wanted Notice Board",
+          "description": "通缉令公告木板（Wanted Notice Board）：双立木柱、斜瓦顶棚、钉满不同尺寸做旧 WANTED 通缉令。静态模型，11 个 PBR 材质槽",
+          "category": "街道道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2560,
+            "y": 878,
+            "z": 2983,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/wanted-notice-board/wanted-notice-board.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/wanted-notice-board/wanted-notice-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/wanted-notice-board/wanted-notice-board.fbx",
+            "obj": "../wild-west-saloon-pack/models/wanted-notice-board/wanted-notice-board.obj",
+            "mtl": "../wild-west-saloon-pack/models/wanted-notice-board/wanted-notice-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 621332,
+            "fbx": 225916,
+            "obj": 685954,
+            "mtl": 2030
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/saddle-rack-stand",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "saddle-rack-stand",
+          "name": "马鞍木架与牛仔装备",
+          "nameEn": "Saddle Rack Stand",
+          "description": "马鞍木架与牛仔装备（Saddle Rack Stand）：A 字木马鞍架、皮革牛仔马鞍与鞍毯、木马镫、套索绳圈、马刺与牛仔帽。静态模型，10 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1191,
+            "y": 840,
+            "z": 1307,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/saddle-rack-stand/saddle-rack-stand.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/saddle-rack-stand/saddle-rack-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/saddle-rack-stand/saddle-rack-stand.fbx",
+            "obj": "../wild-west-saloon-pack/models/saddle-rack-stand/saddle-rack-stand.obj",
+            "mtl": "../wild-west-saloon-pack/models/saddle-rack-stand/saddle-rack-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293556,
+            "fbx": 102764,
+            "obj": 245067,
+            "mtl": 1860
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/cast-iron-potbelly-stove",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "cast-iron-potbelly-stove",
+          "name": "铸铁大肚取暖炉",
+          "nameEn": "Cast Iron Potbelly Stove",
+          "description": "铸铁大肚取暖炉（Cast Iron Potbelly Stove）：圆腹铸铁炉身、半开铁门与炉内红炭火、弯节烟囱管、炉顶水壶与柴火筐。静态模型，12 个 PBR 材质槽",
+          "category": "室内陈设",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1439,
+            "y": 1213,
+            "z": 2404,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4886,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.fbx",
+            "obj": "../wild-west-saloon-pack/models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.obj",
+            "mtl": "../wild-west-saloon-pack/models/cast-iron-potbelly-stove/cast-iron-potbelly-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340260,
+            "fbx": 131244,
+            "obj": 304215,
+            "mtl": 2211
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/wagon-wheel-chandelier",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "wagon-wheel-chandelier",
+          "name": "马车轮油灯吊灯",
+          "nameEn": "Wagon Wheel Chandelier",
+          "description": "马车轮油灯吊灯（Wagon Wheel Chandelier）：吸顶盘与悬吊铁链、大木马车轮框、6 盏黄铜底玻璃罩煤油灯。静态模型，6 个 PBR 材质槽",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1500,
+            "y": 1567,
+            "z": 2270,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11936,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/wagon-wheel-chandelier/wagon-wheel-chandelier.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/wagon-wheel-chandelier/wagon-wheel-chandelier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/wagon-wheel-chandelier/wagon-wheel-chandelier.fbx",
+            "obj": "../wild-west-saloon-pack/models/wagon-wheel-chandelier/wagon-wheel-chandelier.obj",
+            "mtl": "../wild-west-saloon-pack/models/wagon-wheel-chandelier/wagon-wheel-chandelier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 814036,
+            "fbx": 266956,
+            "obj": 715554,
+            "mtl": 1137
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/whiskey-barrel-stack",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "whiskey-barrel-stack",
+          "name": "威士忌橡木桶与货箱堆",
+          "nameEn": "Whiskey Barrel Stack",
+          "description": "威士忌橡木桶与货箱堆（Whiskey Barrel Stack）：4 只铁箍橡木桶（立放、卧放、叠放）、钉木板货箱与麻袋。静态模型，10 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2132,
+            "y": 1636,
+            "z": 1300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/whiskey-barrel-stack/whiskey-barrel-stack.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/whiskey-barrel-stack/whiskey-barrel-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/whiskey-barrel-stack/whiskey-barrel-stack.fbx",
+            "obj": "../wild-west-saloon-pack/models/whiskey-barrel-stack/whiskey-barrel-stack.obj",
+            "mtl": "../wild-west-saloon-pack/models/whiskey-barrel-stack/whiskey-barrel-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 693224,
+            "fbx": 230428,
+            "obj": 647416,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/western-town-signpost",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "western-town-signpost",
+          "name": "西部城镇木路标柱",
+          "nameEn": "Western Town Signpost",
+          "description": "西部城镇木路标柱（Western Town Signpost）：粗木立柱与石堆底座、5 块多向箭头地名牌、马蹄铁饰件与挂灯。静态模型，14 个 PBR 材质槽",
+          "category": "街道道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2086,
+            "y": 1891,
+            "z": 3500,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/western-town-signpost/western-town-signpost.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/western-town-signpost/western-town-signpost.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/western-town-signpost/western-town-signpost.fbx",
+            "obj": "../wild-west-saloon-pack/models/western-town-signpost/western-town-signpost.obj",
+            "mtl": "../wild-west-saloon-pack/models/western-town-signpost/western-town-signpost.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 343832,
+            "fbx": 140732,
+            "obj": 363247,
+            "mtl": 2597
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/frontier-bank-safe",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "frontier-bank-safe",
+          "name": "西部银行重型保险柜",
+          "nameEn": "Frontier Bank Safe",
+          "description": "西部银行重型保险柜（Frontier Bank Safe）：铆钉黑铁柜体、金色描线、黄铜双把手与转盘密码锁、铰链、滚轮底座。静态模型，8 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1080,
+            "y": 980,
+            "z": 1645,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/frontier-bank-safe/frontier-bank-safe.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/frontier-bank-safe/frontier-bank-safe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/frontier-bank-safe/frontier-bank-safe.fbx",
+            "obj": "../wild-west-saloon-pack/models/frontier-bank-safe/frontier-bank-safe.obj",
+            "mtl": "../wild-west-saloon-pack/models/frontier-bank-safe/frontier-bank-safe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 576536,
+            "fbx": 147356,
+            "obj": 426065,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "wild-west-saloon-pack/saguaro-cactus-rock",
+          "packId": "wild-west-saloon-pack",
+          "packName": "西部牛仔酒馆 3D 资产包",
+          "slug": "saguaro-cactus-rock",
+          "name": "沙漠巨人柱仙人掌与红岩",
+          "nameEn": "Saguaro Cactus & Red Rock",
+          "description": "沙漠巨人柱仙人掌与红岩（Saguaro Cactus & Red Rock）：红砂岩块堆、高大带分枝棱纹巨人柱仙人掌、桶形仙人掌与灌木丛。静态模型，10 个 PBR 材质槽",
+          "category": "自然",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3800,
+            "y": 3040,
+            "z": 4648,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5786,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../wild-west-saloon-pack/models/saguaro-cactus-rock/saguaro-cactus-rock.png",
+          "formats": {
+            "glb": "../wild-west-saloon-pack/models/saguaro-cactus-rock/saguaro-cactus-rock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../wild-west-saloon-pack/models/saguaro-cactus-rock/saguaro-cactus-rock.fbx",
+            "obj": "../wild-west-saloon-pack/models/saguaro-cactus-rock/saguaro-cactus-rock.obj",
+            "mtl": "../wild-west-saloon-pack/models/saguaro-cactus-rock/saguaro-cactus-rock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 431004,
+            "fbx": 176636,
+            "obj": 414183,
+            "mtl": 1854
           }
         }
       ]
