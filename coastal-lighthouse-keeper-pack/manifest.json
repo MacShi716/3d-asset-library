@@ -1,0 +1,1000 @@
+{
+ "name": "coastal-lighthouse-keeper-pack",
+ "title_zh": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+ "title_en": "Coastal Lighthouse Keeper 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 15:39 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 92776,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 3000–14000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "lighthouse-fresnel-lantern-room",
+   "name_zh": "铸铁玻璃灯塔顶层灯室",
+   "name_en": "Lighthouse Fresnel Lantern Room",
+   "category": "建筑",
+   "description": "铸铁玻璃灯塔顶层灯室（Lighthouse Fresnel Lantern Room）：铸铁玻璃灯室、红顶避雷针与发光菲涅耳棱镜，无真实海事徽标。静态模型，9 个 PBR 材质槽",
+   "appearance": "铸铁玻璃灯室、红顶避雷针与发光菲涅耳棱镜，无真实海事徽标",
+   "dimensions": {
+    "x": 2.9,
+    "y": 2.95,
+    "z": 2.9,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2900.0,
+    2900.0,
+    2950.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12336,
+   "triangles": 6660,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "cast_iron",
+    "granite",
+    "paint_white",
+    "paint_red",
+    "glass_clear",
+    "glass_fresnel",
+    "beacon_glow",
+    "brass",
+    "granite_dark"
+   ],
+   "emissive_materials": [
+    "glass_clear",
+    "glass_fresnel",
+    "beacon_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 163,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.glb",
+    "fbx": "models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.fbx",
+    "obj": "models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.obj",
+    "mtl": "models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.mtl",
+    "png": "models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.png"
+   }
+  },
+  {
+   "slug": "keeper-cottage-gable-door",
+   "name_zh": "花岗岩守塔人小屋山墙入口",
+   "name_en": "Keeper Cottage Gable Door",
+   "category": "建筑",
+   "description": "花岗岩守塔人小屋山墙入口（Keeper Cottage Gable Door）：花岗岩砌筑小屋山墙、红漆木门与挡风廊。静态模型，9 个 PBR 材质槽",
+   "appearance": "花岗岩砌筑小屋山墙、红漆木门与挡风廊",
+   "dimensions": {
+    "x": 3.635,
+    "y": 3.9,
+    "z": 3.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3635.0,
+    3820.0,
+    3900.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 13992,
+   "triangles": 7030,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "wood_dark",
+    "granite",
+    "granite_dark",
+    "wood_weathered",
+    "wood_red",
+    "brass",
+    "granite_light",
+    "glass_clear",
+    "grass_coast"
+   ],
+   "emissive_materials": [
+    "glass_clear"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 397,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/keeper-cottage-gable-door/keeper-cottage-gable-door.glb",
+    "fbx": "models/keeper-cottage-gable-door/keeper-cottage-gable-door.fbx",
+    "obj": "models/keeper-cottage-gable-door/keeper-cottage-gable-door.obj",
+    "mtl": "models/keeper-cottage-gable-door/keeper-cottage-gable-door.mtl",
+    "png": "models/keeper-cottage-gable-door/keeper-cottage-gable-door.png"
+   }
+  },
+  {
+   "slug": "brass-coastal-foghorn-rig",
+   "name_zh": "双联黄铜雾号喇叭组",
+   "name_en": "Brass Coastal Foghorn Rig",
+   "category": "道具",
+   "description": "双联黄铜雾号喇叭组（Brass Coastal Foghorn Rig）：石垛基座双联黄铜雾号与气压储气罐。静态模型，7 个 PBR 材质槽",
+   "appearance": "石垛基座双联黄铜雾号与气压储气罐",
+   "dimensions": {
+    "x": 2.14,
+    "y": 2.2,
+    "z": 2.534,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2140.0,
+    2534.0,
+    2200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8312,
+   "triangles": 4260,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "granite",
+    "granite_dark",
+    "granite_light",
+    "cast_iron",
+    "brass",
+    "brass_polished",
+    "brass_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 106,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.glb",
+    "fbx": "models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.fbx",
+    "obj": "models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.obj",
+    "mtl": "models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.mtl",
+    "png": "models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.png"
+   }
+  },
+  {
+   "slug": "wooden-coastal-lifeboat-slip",
+   "name_zh": "木质滑道海岸救生木艇",
+   "name_en": "Wooden Coastal Lifeboat Slip",
+   "category": "载具",
+   "description": "木质滑道海岸救生木艇（Wooden Coastal Lifeboat Slip）：木质滑道上的白蓝双桨救生木艇。静态模型，9 个 PBR 材质槽",
+   "appearance": "木质滑道上的白蓝双桨救生木艇",
+   "dimensions": {
+    "x": 1.9,
+    "y": 1.075,
+    "z": 4.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1900.0,
+    4100.0,
+    1075.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 11008,
+   "triangles": 5860,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "wood_weathered",
+    "wood_oak",
+    "cast_iron",
+    "paint_white",
+    "paint_blue",
+    "wood_dark",
+    "brass",
+    "rope",
+    "paint_red"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 234,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.glb",
+    "fbx": "models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.fbx",
+    "obj": "models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.obj",
+    "mtl": "models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.mtl",
+    "png": "models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.png"
+   }
+  },
+  {
+   "slug": "maritime-signal-bell-mast",
+   "name_zh": "铁箍海岸雾钟与信号桅",
+   "name_en": "Maritime Signal Bell Mast",
+   "category": "道具",
+   "description": "铁箍海岸雾钟与信号桅（Maritime Signal Bell Mast）：铁箍雾钟架、信号旗滑轮桅杆与缆绳，纯几何色条无国旗。静态模型，10 个 PBR 材质槽",
+   "appearance": "铁箍雾钟架、信号旗滑轮桅杆与缆绳，纯几何色条无国旗",
+   "dimensions": {
+    "x": 1.713,
+    "y": 4.24,
+    "z": 1.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1713.0,
+    1300.0,
+    4240.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5854,
+   "triangles": 3018,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "wood_weathered",
+    "granite",
+    "cast_iron",
+    "brass_dark",
+    "brass",
+    "rope",
+    "flag_red",
+    "wood_dark",
+    "flag_yellow",
+    "flag_blue"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 40,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/maritime-signal-bell-mast/maritime-signal-bell-mast.glb",
+    "fbx": "models/maritime-signal-bell-mast/maritime-signal-bell-mast.fbx",
+    "obj": "models/maritime-signal-bell-mast/maritime-signal-bell-mast.obj",
+    "mtl": "models/maritime-signal-bell-mast/maritime-signal-bell-mast.mtl",
+    "png": "models/maritime-signal-bell-mast/maritime-signal-bell-mast.png"
+   }
+  },
+  {
+   "slug": "granite-seawall-bollard-chain",
+   "name_zh": "花岗岩防波堤系缆柱链",
+   "name_en": "Granite Seawall Bollard Chain",
+   "category": "建筑",
+   "description": "花岗岩防波堤系缆柱链（Granite Seawall Bollard Chain）：花岗岩防波堤垛口、铸铁系缆柱与粗铁链。静态模型，8 个 PBR 材质槽",
+   "appearance": "花岗岩防波堤垛口、铸铁系缆柱与粗铁链",
+   "dimensions": {
+    "x": 4.0,
+    "y": 2.16,
+    "z": 1.69,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4000.0,
+    1690.0,
+    2160.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 25782,
+   "triangles": 12872,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "granite",
+    "granite_light",
+    "granite_dark",
+    "cast_iron",
+    "cast_iron_dark",
+    "brass",
+    "chain_iron",
+    "grass_coast"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 180,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.glb",
+    "fbx": "models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.fbx",
+    "obj": "models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.obj",
+    "mtl": "models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.mtl",
+    "png": "models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.png"
+   }
+  },
+  {
+   "slug": "dry-stone-cliff-wall-stile",
+   "name_zh": "干砌石矮墙木跨栏",
+   "name_en": "Dry Stone Cliff Wall Stile",
+   "category": "建筑",
+   "description": "干砌石矮墙木跨栏（Dry Stone Cliff Wall Stile）：北海干砌石矮墙、木踏板跨栏与海岸野草簇。静态模型，8 个 PBR 材质槽",
+   "appearance": "北海干砌石矮墙、木踏板跨栏与海岸野草簇",
+   "dimensions": {
+    "x": 4.24,
+    "y": 1.425,
+    "z": 1.14,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4240.0,
+    1140.0,
+    1425.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6636,
+   "triangles": 3488,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "granite",
+    "granite_light",
+    "granite_dark",
+    "basalt",
+    "wood_dark",
+    "wood_oak",
+    "wood_weathered",
+    "grass_coast"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 234,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.glb",
+    "fbx": "models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.fbx",
+    "obj": "models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.obj",
+    "mtl": "models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.mtl",
+    "png": "models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.png"
+   }
+  },
+  {
+   "slug": "wooden-lobster-trap-float-stack",
+   "name_zh": "木条龙虾笼与玻璃浮球堆",
+   "name_en": "Wooden Lobster Trap Float Stack",
+   "category": "道具",
+   "description": "木条龙虾笼与玻璃浮球堆（Wooden Lobster Trap Float Stack）：木条龙虾笼、渔网与绳编玻璃浮球堆。静态模型，8 个 PBR 材质槽",
+   "appearance": "木条龙虾笼、渔网与绳编玻璃浮球堆",
+   "dimensions": {
+    "x": 1.801,
+    "y": 1.405,
+    "z": 1.5,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1801.0,
+    1500.0,
+    1405.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 11724,
+   "triangles": 6156,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "wood_weathered",
+    "wood_oak",
+    "wood_dark",
+    "net",
+    "rope",
+    "glass_float",
+    "glass_float_amber",
+    "glass_float_blue"
+   ],
+   "emissive_materials": [
+    "glass_float",
+    "glass_float_amber",
+    "glass_float_blue"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 78,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.glb",
+    "fbx": "models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.fbx",
+    "obj": "models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.obj",
+    "mtl": "models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.mtl",
+    "png": "models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.png"
+   }
+  },
+  {
+   "slug": "watchroom-brass-chart-table",
+   "name_zh": "值班室海图木桌与仪器",
+   "name_en": "Watchroom Brass Chart Table",
+   "category": "家具",
+   "description": "值班室海图木桌与仪器（Watchroom Brass Chart Table）：海图木桌、黄铜圆规、航海日志与气压计。静态模型，10 个 PBR 材质槽",
+   "appearance": "海图木桌、黄铜圆规、航海日志与气压计",
+   "dimensions": {
+    "x": 1.82,
+    "y": 1.23,
+    "z": 1.18,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1820.0,
+    1180.0,
+    1230.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12884,
+   "triangles": 6520,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "wood_oak",
+    "wood_dark",
+    "wood_weathered",
+    "paper_chart",
+    "cast_iron_dark",
+    "brass",
+    "leather_brown",
+    "glass_clear",
+    "cast_iron",
+    "glass_float_blue"
+   ],
+   "emissive_materials": [
+    "glass_clear",
+    "glass_float_blue"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 149,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/watchroom-brass-chart-table/watchroom-brass-chart-table.glb",
+    "fbx": "models/watchroom-brass-chart-table/watchroom-brass-chart-table.fbx",
+    "obj": "models/watchroom-brass-chart-table/watchroom-brass-chart-table.obj",
+    "mtl": "models/watchroom-brass-chart-table/watchroom-brass-chart-table.mtl",
+    "png": "models/watchroom-brass-chart-table/watchroom-brass-chart-table.png"
+   }
+  },
+  {
+   "slug": "cast-iron-lighthouse-spiral-stair",
+   "name_zh": "铸铁镂空螺旋楼梯段",
+   "name_en": "Cast Iron Lighthouse Spiral Stair",
+   "category": "建筑",
+   "description": "铸铁镂空螺旋楼梯段（Cast Iron Lighthouse Spiral Stair）：灯塔内部铸铁镂空螺旋楼梯与黄铜扶手。静态模型，3 个 PBR 材质槽",
+   "appearance": "灯塔内部铸铁镂空螺旋楼梯与黄铜扶手",
+   "dimensions": {
+    "x": 1.82,
+    "y": 4.226,
+    "z": 1.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1820.0,
+    1820.0,
+    4226.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8728,
+   "triangles": 4688,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 3,
+   "material_names": [
+    "cast_iron",
+    "cast_iron_dark",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 185,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.glb",
+    "fbx": "models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.fbx",
+    "obj": "models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.obj",
+    "mtl": "models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.mtl",
+    "png": "models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.png"
+   }
+  },
+  {
+   "slug": "cliffside-spyglass-bench",
+   "name_zh": "悬崖观景凳与黄铜望远镜",
+   "name_en": "Cliffside Spyglass Bench",
+   "category": "家具",
+   "description": "悬崖观景凳与黄铜望远镜（Cliffside Spyglass Bench）：悬崖观景木石长凳与立式黄铜望远镜台座。静态模型，12 个 PBR 材质槽",
+   "appearance": "悬崖观景木石长凳与立式黄铜望远镜台座",
+   "dimensions": {
+    "x": 2.485,
+    "y": 1.734,
+    "z": 1.492,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2485.0,
+    1492.0,
+    1734.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9134,
+   "triangles": 4608,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 12,
+   "material_names": [
+    "granite",
+    "granite_light",
+    "wood_oak",
+    "wood_weathered",
+    "wood_dark",
+    "cast_iron",
+    "brass_polished",
+    "brass",
+    "brass_dark",
+    "granite_dark",
+    "grass_coast",
+    "leather_brown"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 145,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/cliffside-spyglass-bench/cliffside-spyglass-bench.glb",
+    "fbx": "models/cliffside-spyglass-bench/cliffside-spyglass-bench.fbx",
+    "obj": "models/cliffside-spyglass-bench/cliffside-spyglass-bench.obj",
+    "mtl": "models/cliffside-spyglass-bench/cliffside-spyglass-bench.mtl",
+    "png": "models/cliffside-spyglass-bench/cliffside-spyglass-bench.png"
+   }
+  },
+  {
+   "slug": "kerosene-barrel-pump-shed",
+   "name_zh": "灯油木桶棚与手摇油泵",
+   "name_en": "Kerosene Barrel Pump Shed",
+   "category": "道具",
+   "description": "灯油木桶棚与手摇油泵（Kerosene Barrel Pump Shed）：灯油木桶棚、手摇黄铜油泵与防风提灯。静态模型，9 个 PBR 材质槽",
+   "appearance": "灯油木桶棚、手摇黄铜油泵与防风提灯",
+   "dimensions": {
+    "x": 2.3,
+    "y": 2.19,
+    "z": 1.758,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2300.0,
+    1758.0,
+    2190.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8058,
+   "triangles": 4232,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "wood_weathered",
+    "wood_dark",
+    "wood_oak",
+    "cast_iron",
+    "brass",
+    "brass_dark",
+    "glass_clear",
+    "lamp_glow",
+    "rope"
+   ],
+   "emissive_materials": [
+    "glass_clear",
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 64,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.glb",
+    "fbx": "models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.fbx",
+    "obj": "models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.obj",
+    "mtl": "models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.mtl",
+    "png": "models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.png"
+   }
+  },
+  {
+   "slug": "signal-pennant-locker-cabinet",
+   "name_zh": "信号三角旗分类木格柜",
+   "name_en": "Signal Pennant Locker Cabinet",
+   "category": "家具",
+   "description": "信号三角旗分类木格柜（Signal Pennant Locker Cabinet）：航海信号三角旗木格柜与折叠彩旗，纯几何色条无国旗。静态模型，11 个 PBR 材质槽",
+   "appearance": "航海信号三角旗木格柜与折叠彩旗，纯几何色条无国旗",
+   "dimensions": {
+    "x": 1.67,
+    "y": 2.11,
+    "z": 1.2,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1670.0,
+    1200.0,
+    2110.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 12972,
+   "triangles": 6700,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "wood_oak",
+    "wood_dark",
+    "wood_weathered",
+    "flag_red",
+    "flag_yellow",
+    "flag_blue",
+    "flag_green",
+    "flag_white",
+    "flag_black",
+    "paint_cream",
+    "brass"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 207,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.glb",
+    "fbx": "models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.fbx",
+    "obj": "models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.obj",
+    "mtl": "models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.mtl",
+    "png": "models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.png"
+   }
+  },
+  {
+   "slug": "brass-storm-wall-sconce",
+   "name_zh": "防风黄铜外墙壁灯",
+   "name_en": "Brass Storm Wall Sconce",
+   "category": "道具",
+   "description": "防风黄铜外墙壁灯（Brass Storm Wall Sconce）：防风玻璃罩黄铜船用壁灯与圆框气压表。静态模型，8 个 PBR 材质槽",
+   "appearance": "防风玻璃罩黄铜船用壁灯与圆框气压表",
+   "dimensions": {
+    "x": 1.05,
+    "y": 2.1,
+    "z": 1.194,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1050.0,
+    1194.0,
+    2100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9144,
+   "triangles": 4712,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "granite",
+    "granite_dark",
+    "brass",
+    "brass_dark",
+    "glass_clear",
+    "lamp_glow",
+    "cast_iron",
+    "granite_light"
+   ],
+   "emissive_materials": [
+    "glass_clear",
+    "lamp_glow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 119,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/brass-storm-wall-sconce/brass-storm-wall-sconce.glb",
+    "fbx": "models/brass-storm-wall-sconce/brass-storm-wall-sconce.fbx",
+    "obj": "models/brass-storm-wall-sconce/brass-storm-wall-sconce.obj",
+    "mtl": "models/brass-storm-wall-sconce/brass-storm-wall-sconce.mtl",
+    "png": "models/brass-storm-wall-sconce/brass-storm-wall-sconce.png"
+   }
+  },
+  {
+   "slug": "coastal-anemometer-vane-tower",
+   "name_zh": "三杯风速计与风向标铁塔",
+   "name_en": "Coastal Anemometer Vane Tower",
+   "category": "道具",
+   "description": "三杯风速计与风向标铁塔（Coastal Anemometer Vane Tower）：海岸铁塔支架三杯风速计与箭头风向标。静态模型，8 个 PBR 材质槽",
+   "appearance": "海岸铁塔支架三杯风速计与箭头风向标",
+   "dimensions": {
+    "x": 1.32,
+    "y": 3.1,
+    "z": 1.445,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1320.0,
+    1445.0,
+    3100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10450,
+   "triangles": 5396,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "cast_iron",
+    "granite",
+    "cast_iron_dark",
+    "brass",
+    "paint_white",
+    "paint_red",
+    "brass_dark",
+    "granite_dark"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 134,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.glb",
+    "fbx": "models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.fbx",
+    "obj": "models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.obj",
+    "mtl": "models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.mtl",
+    "png": "models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.png"
+   }
+  },
+  {
+   "slug": "tidal-basalt-rock-pool-plinth",
+   "name_zh": "玄武岩礁石潮汐浅水洼",
+   "name_en": "Tidal Basalt Rock Pool Plinth",
+   "category": "环境",
+   "description": "玄武岩礁石潮汐浅水洼（Tidal Basalt Rock Pool Plinth）：海岸玄武岩礁石阶梯、潮汐浅水洼与海带簇。静态模型，8 个 PBR 材质槽",
+   "appearance": "海岸玄武岩礁石阶梯、潮汐浅水洼与海带簇",
+   "dimensions": {
+    "x": 3.218,
+    "y": 1.135,
+    "z": 2.498,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3218.0,
+    2498.0,
+    1135.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 13992,
+   "triangles": 6576,
+   "triangle_range": [
+    3000,
+    14000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "basalt",
+    "basalt_wet",
+    "granite_dark",
+    "water_tidal",
+    "kelp",
+    "kelp_dark",
+    "brass_dark",
+    "grass_coast"
+   ],
+   "emissive_materials": [
+    "water_tidal"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 232,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.glb",
+    "fbx": "models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.fbx",
+    "obj": "models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.obj",
+    "mtl": "models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.mtl",
+    "png": "models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.png"
+   }
+  }
+ ]
+}

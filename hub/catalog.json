@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T07:55:42.000Z",
+  "generatedAt": "2026-12-17T08:08:59.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 127,
-  "modelCount": 1804,
+  "packCount": 128,
+  "modelCount": 1820,
   "formatTotals": {
-    "glb": 1804,
+    "glb": 1820,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1522,
-    "obj": 1522
+    "fbx": 1538,
+    "obj": 1538
   },
   "packs": [
     {
@@ -70359,6 +70359,633 @@
             "fbx": 177852,
             "obj": 408829,
             "mtl": 2252
+          }
+        }
+      ]
+    },
+    {
+      "id": "coastal-lighthouse-keeper-pack",
+      "name": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+      "nameEn": "Coastal Lighthouse Keeper 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 15:39 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 92776,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "coastal-lighthouse-keeper-pack/lighthouse-fresnel-lantern-room",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "lighthouse-fresnel-lantern-room",
+          "name": "铸铁玻璃灯塔顶层灯室",
+          "nameEn": "Lighthouse Fresnel Lantern Room",
+          "description": "铸铁玻璃灯塔顶层灯室（Lighthouse Fresnel Lantern Room）：铸铁玻璃灯室、红顶避雷针与发光菲涅耳棱镜，无真实海事徽标。静态模型，9 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2900,
+            "y": 2900,
+            "z": 2950,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/lighthouse-fresnel-lantern-room/lighthouse-fresnel-lantern-room.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 443860,
+            "fbx": 138236,
+            "obj": 363281,
+            "mtl": 1701
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/keeper-cottage-gable-door",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "keeper-cottage-gable-door",
+          "name": "花岗岩守塔人小屋山墙入口",
+          "nameEn": "Keeper Cottage Gable Door",
+          "description": "花岗岩守塔人小屋山墙入口（Keeper Cottage Gable Door）：花岗岩砌筑小屋山墙、红漆木门与挡风廊。静态模型，9 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3635,
+            "y": 3820,
+            "z": 3900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7030,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/keeper-cottage-gable-door/keeper-cottage-gable-door.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/keeper-cottage-gable-door/keeper-cottage-gable-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/keeper-cottage-gable-door/keeper-cottage-gable-door.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/keeper-cottage-gable-door/keeper-cottage-gable-door.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/keeper-cottage-gable-door/keeper-cottage-gable-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 498748,
+            "fbx": 136844,
+            "obj": 392472,
+            "mtl": 1698
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/brass-coastal-foghorn-rig",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "brass-coastal-foghorn-rig",
+          "name": "双联黄铜雾号喇叭组",
+          "nameEn": "Brass Coastal Foghorn Rig",
+          "description": "双联黄铜雾号喇叭组（Brass Coastal Foghorn Rig）：石垛基座双联黄铜雾号与气压储气罐。静态模型，7 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2140,
+            "y": 2534,
+            "z": 2200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/brass-coastal-foghorn-rig/brass-coastal-foghorn-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 298512,
+            "fbx": 108828,
+            "obj": 255107,
+            "mtl": 1334
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/wooden-coastal-lifeboat-slip",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "wooden-coastal-lifeboat-slip",
+          "name": "木质滑道海岸救生木艇",
+          "nameEn": "Wooden Coastal Lifeboat Slip",
+          "description": "木质滑道海岸救生木艇（Wooden Coastal Lifeboat Slip）：木质滑道上的白蓝双桨救生木艇。静态模型，9 个 PBR 材质槽",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1900,
+            "y": 4100,
+            "z": 1075,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5860,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/wooden-coastal-lifeboat-slip/wooden-coastal-lifeboat-slip.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 396192,
+            "fbx": 124124,
+            "obj": 331539,
+            "mtl": 1692
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/maritime-signal-bell-mast",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "maritime-signal-bell-mast",
+          "name": "铁箍海岸雾钟与信号桅",
+          "nameEn": "Maritime Signal Bell Mast",
+          "description": "铁箍海岸雾钟与信号桅（Maritime Signal Bell Mast）：铁箍雾钟架、信号旗滑轮桅杆与缆绳，纯几何色条无国旗。静态模型，10 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1713,
+            "y": 1300,
+            "z": 4240,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3018,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/maritime-signal-bell-mast/maritime-signal-bell-mast.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/maritime-signal-bell-mast/maritime-signal-bell-mast.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/maritime-signal-bell-mast/maritime-signal-bell-mast.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/maritime-signal-bell-mast/maritime-signal-bell-mast.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/maritime-signal-bell-mast/maritime-signal-bell-mast.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214900,
+            "fbx": 77260,
+            "obj": 161695,
+            "mtl": 1869
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/granite-seawall-bollard-chain",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "granite-seawall-bollard-chain",
+          "name": "花岗岩防波堤系缆柱链",
+          "nameEn": "Granite Seawall Bollard Chain",
+          "description": "花岗岩防波堤系缆柱链（Granite Seawall Bollard Chain）：花岗岩防波堤垛口、铸铁系缆柱与粗铁链。静态模型，8 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4000,
+            "y": 1690,
+            "z": 2160,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/granite-seawall-bollard-chain/granite-seawall-bollard-chain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 910076,
+            "fbx": 241996,
+            "obj": 729641,
+            "mtl": 1518
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/dry-stone-cliff-wall-stile",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "dry-stone-cliff-wall-stile",
+          "name": "干砌石矮墙木跨栏",
+          "nameEn": "Dry Stone Cliff Wall Stile",
+          "description": "干砌石矮墙木跨栏（Dry Stone Cliff Wall Stile）：北海干砌石矮墙、木踏板跨栏与海岸野草簇。静态模型，8 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4240,
+            "y": 1140,
+            "z": 1425,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/dry-stone-cliff-wall-stile/dry-stone-cliff-wall-stile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 239216,
+            "fbx": 86380,
+            "obj": 210548,
+            "mtl": 1512
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/wooden-lobster-trap-float-stack",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "wooden-lobster-trap-float-stack",
+          "name": "木条龙虾笼与玻璃浮球堆",
+          "nameEn": "Wooden Lobster Trap Float Stack",
+          "description": "木条龙虾笼与玻璃浮球堆（Wooden Lobster Trap Float Stack）：木条龙虾笼、渔网与绳编玻璃浮球堆。静态模型，8 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1801,
+            "y": 1500,
+            "z": 1405,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6156,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/wooden-lobster-trap-float-stack/wooden-lobster-trap-float-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 420164,
+            "fbx": 145964,
+            "obj": 349393,
+            "mtl": 1520
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/watchroom-brass-chart-table",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "watchroom-brass-chart-table",
+          "name": "值班室海图木桌与仪器",
+          "nameEn": "Watchroom Brass Chart Table",
+          "description": "值班室海图木桌与仪器（Watchroom Brass Chart Table）：海图木桌、黄铜圆规、航海日志与气压计。静态模型，10 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1820,
+            "y": 1180,
+            "z": 1230,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/watchroom-brass-chart-table/watchroom-brass-chart-table.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/watchroom-brass-chart-table/watchroom-brass-chart-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/watchroom-brass-chart-table/watchroom-brass-chart-table.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/watchroom-brass-chart-table/watchroom-brass-chart-table.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/watchroom-brass-chart-table/watchroom-brass-chart-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 461288,
+            "fbx": 134428,
+            "obj": 356162,
+            "mtl": 1896
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/cast-iron-lighthouse-spiral-stair",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "cast-iron-lighthouse-spiral-stair",
+          "name": "铸铁镂空螺旋楼梯段",
+          "nameEn": "Cast Iron Lighthouse Spiral Stair",
+          "description": "铸铁镂空螺旋楼梯段（Cast Iron Lighthouse Spiral Stair）：灯塔内部铸铁镂空螺旋楼梯与黄铜扶手。静态模型，3 个 PBR 材质槽",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1820,
+            "y": 1820,
+            "z": 4226,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/cast-iron-lighthouse-spiral-stair/cast-iron-lighthouse-spiral-stair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 310644,
+            "fbx": 113900,
+            "obj": 310004,
+            "mtl": 601
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/cliffside-spyglass-bench",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "cliffside-spyglass-bench",
+          "name": "悬崖观景凳与黄铜望远镜",
+          "nameEn": "Cliffside Spyglass Bench",
+          "description": "悬崖观景凳与黄铜望远镜（Cliffside Spyglass Bench）：悬崖观景木石长凳与立式黄铜望远镜台座。静态模型，12 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2485,
+            "y": 1492,
+            "z": 1734,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/cliffside-spyglass-bench/cliffside-spyglass-bench.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/cliffside-spyglass-bench/cliffside-spyglass-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/cliffside-spyglass-bench/cliffside-spyglass-bench.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/cliffside-spyglass-bench/cliffside-spyglass-bench.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/cliffside-spyglass-bench/cliffside-spyglass-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331152,
+            "fbx": 116748,
+            "obj": 277584,
+            "mtl": 2254
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/kerosene-barrel-pump-shed",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "kerosene-barrel-pump-shed",
+          "name": "灯油木桶棚与手摇油泵",
+          "nameEn": "Kerosene Barrel Pump Shed",
+          "description": "灯油木桶棚与手摇油泵（Kerosene Barrel Pump Shed）：灯油木桶棚、手摇黄铜油泵与防风提灯。静态模型，9 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2300,
+            "y": 1758,
+            "z": 2190,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4232,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/kerosene-barrel-pump-shed/kerosene-barrel-pump-shed.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 292244,
+            "fbx": 92204,
+            "obj": 211400,
+            "mtl": 1692
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/signal-pennant-locker-cabinet",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "signal-pennant-locker-cabinet",
+          "name": "信号三角旗分类木格柜",
+          "nameEn": "Signal Pennant Locker Cabinet",
+          "description": "信号三角旗分类木格柜（Signal Pennant Locker Cabinet）：航海信号三角旗木格柜与折叠彩旗，纯几何色条无国旗。静态模型，11 个 PBR 材质槽",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1670,
+            "y": 1200,
+            "z": 2110,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/signal-pennant-locker-cabinet/signal-pennant-locker-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 464276,
+            "fbx": 138268,
+            "obj": 358046,
+            "mtl": 2061
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/brass-storm-wall-sconce",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "brass-storm-wall-sconce",
+          "name": "防风黄铜外墙壁灯",
+          "nameEn": "Brass Storm Wall Sconce",
+          "description": "防风黄铜外墙壁灯（Brass Storm Wall Sconce）：防风玻璃罩黄铜船用壁灯与圆框气压表。静态模型，8 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1050,
+            "y": 1194,
+            "z": 2100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4712,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/brass-storm-wall-sconce/brass-storm-wall-sconce.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/brass-storm-wall-sconce/brass-storm-wall-sconce.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/brass-storm-wall-sconce/brass-storm-wall-sconce.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/brass-storm-wall-sconce/brass-storm-wall-sconce.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/brass-storm-wall-sconce/brass-storm-wall-sconce.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328988,
+            "fbx": 101980,
+            "obj": 262038,
+            "mtl": 1514
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/coastal-anemometer-vane-tower",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "coastal-anemometer-vane-tower",
+          "name": "三杯风速计与风向标铁塔",
+          "nameEn": "Coastal Anemometer Vane Tower",
+          "description": "三杯风速计与风向标铁塔（Coastal Anemometer Vane Tower）：海岸铁塔支架三杯风速计与箭头风向标。静态模型，8 个 PBR 材质槽",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1320,
+            "y": 1445,
+            "z": 3100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/coastal-anemometer-vane-tower/coastal-anemometer-vane-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 374700,
+            "fbx": 126556,
+            "obj": 319545,
+            "mtl": 1516
+          }
+        },
+        {
+          "id": "coastal-lighthouse-keeper-pack/tidal-basalt-rock-pool-plinth",
+          "packId": "coastal-lighthouse-keeper-pack",
+          "packName": "北海礁石灯塔与海岸守塔人小屋 3D 资产包",
+          "slug": "tidal-basalt-rock-pool-plinth",
+          "name": "玄武岩礁石潮汐浅水洼",
+          "nameEn": "Tidal Basalt Rock Pool Plinth",
+          "description": "玄武岩礁石潮汐浅水洼（Tidal Basalt Rock Pool Plinth）：海岸玄武岩礁石阶梯、潮汐浅水洼与海带簇。静态模型，8 个 PBR 材质槽",
+          "category": "环境",
+          "material": "PBR metallic-roughness（多材质槽，按胡桃木/拉丝铝/哑光黑金属/铜钹/皮革/织物声学面/半透明玻璃/自发光VU表等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3218,
+            "y": 2498,
+            "z": 1135,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../coastal-lighthouse-keeper-pack/models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.png",
+          "formats": {
+            "glb": "../coastal-lighthouse-keeper-pack/models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../coastal-lighthouse-keeper-pack/models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.fbx",
+            "obj": "../coastal-lighthouse-keeper-pack/models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.obj",
+            "mtl": "../coastal-lighthouse-keeper-pack/models/tidal-basalt-rock-pool-plinth/tidal-basalt-rock-pool-plinth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 495192,
+            "fbx": 186220,
+            "obj": 465412,
+            "mtl": 1509
           }
         }
       ]
