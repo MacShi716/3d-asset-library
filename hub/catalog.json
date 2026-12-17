@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T04:17:23.000Z",
+  "generatedAt": "2026-12-17T04:29:16.000Z",
   "root": "/workspace/3d-asset-library",
   "pathsRelativeTo": "/hub/",
-  "packCount": 105,
-  "modelCount": 1452,
+  "packCount": 106,
+  "modelCount": 1468,
   "formatTotals": {
-    "glb": 1452,
+    "glb": 1468,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1170,
-    "obj": 1170
+    "fbx": 1186,
+    "obj": 1186
   },
   "packs": [
     {
@@ -56565,6 +56565,633 @@
             "fbx": 184620,
             "obj": 464588,
             "mtl": 2022
+          }
+        }
+      ]
+    },
+    {
+      "id": "chinese-courtyard-pack",
+      "name": "中式古风庭院 3D 资产包",
+      "nameEn": "Chinese Courtyard 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 12:42 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 172606,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "chinese-courtyard-pack/hexagonal-pavilion",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "hexagonal-pavilion",
+          "name": "六角飞檐凉亭",
+          "nameEn": "Hexagonal Pavilion",
+          "description": "六角飞檐凉亭（Hexagonal Pavilion）：青石六角台基带前踏步，六根朱红立柱配柱础，额枋彩画、挂落和雀替，五面美人靠坐凳，斗拱层托起重檐黛瓦攒尖顶（凹曲屋面、翘角、瓦垄、戗脊），顶部鎏金宝顶。静态模型，17 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5637,
+            "y": 5722,
+            "z": 6990,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 16838,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/hexagonal-pavilion/hexagonal-pavilion.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/hexagonal-pavilion/hexagonal-pavilion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/hexagonal-pavilion/hexagonal-pavilion.fbx",
+            "obj": "../chinese-courtyard-pack/models/hexagonal-pavilion/hexagonal-pavilion.obj",
+            "mtl": "../chinese-courtyard-pack/models/hexagonal-pavilion/hexagonal-pavilion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 799128,
+            "fbx": 487836,
+            "obj": 1366456,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/courtyard-gate",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "courtyard-gate",
+          "name": "垂花门楼",
+          "nameEn": "Hanging-flower Gate",
+          "description": "垂花门楼（Hanging-flower Gate）：花岗石台基，四根朱红立柱，双开朱门带鎏金门钉、铜铺首门环，门簪、走马板，抱鼓门枕石，麻叶梁挑出两根垂莲柱，檐下斗拱雀替，黛瓦四坡顶带正脊吻兽，两侧白墙短墙。静态模型，21 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5106.1,
+            "y": 3057.5,
+            "z": 5023.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 19348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/courtyard-gate/courtyard-gate.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/courtyard-gate/courtyard-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/courtyard-gate/courtyard-gate.fbx",
+            "obj": "../chinese-courtyard-pack/models/courtyard-gate/courtyard-gate.obj",
+            "mtl": "../chinese-courtyard-pack/models/courtyard-gate/courtyard-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 900352,
+            "fbx": 576348,
+            "obj": 1509186,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/stone-arch-bridge",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "stone-arch-bridge",
+          "name": "汉白玉石拱桥",
+          "nameEn": "Marble Arch Bridge",
+          "description": "汉白玉石拱桥（Marble Arch Bridge）：汉白玉半圆单孔拱桥，花岗石拱券与龙门石，青石阶梯桥面，两侧望柱莲花头、寻杖扶手与栏板，桥头抱鼓石。静态模型，4 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 8400,
+            "y": 2240,
+            "z": 3278,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/stone-arch-bridge/stone-arch-bridge.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/stone-arch-bridge/stone-arch-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/stone-arch-bridge/stone-arch-bridge.fbx",
+            "obj": "../chinese-courtyard-pack/models/stone-arch-bridge/stone-arch-bridge.obj",
+            "mtl": "../chinese-courtyard-pack/models/stone-arch-bridge/stone-arch-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 587196,
+            "fbx": 296204,
+            "obj": 849265,
+            "mtl": 593
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/spirit-screen-wall",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "spirit-screen-wall",
+          "name": "琉璃影壁墙",
+          "nameEn": "Glazed Spirit Screen",
+          "description": "琉璃影壁墙（Glazed Spirit Screen）：汉白玉须弥座（莲瓣线脚、束腰雕板），青砖壁身与绿琉璃角柱，两面绿琉璃框壁心配黄琉璃圆形中心花与岔角，绿琉璃斗拱，黄琉璃瓦顶与正脊吻兽。静态模型，8 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5154.1,
+            "y": 1506,
+            "z": 4273.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12144,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/spirit-screen-wall/spirit-screen-wall.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/spirit-screen-wall/spirit-screen-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/spirit-screen-wall/spirit-screen-wall.fbx",
+            "obj": "../chinese-courtyard-pack/models/spirit-screen-wall/spirit-screen-wall.obj",
+            "mtl": "../chinese-courtyard-pack/models/spirit-screen-wall/spirit-screen-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 535256,
+            "fbx": 322796,
+            "obj": 913295,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/stone-lion",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "stone-lion",
+          "name": "石狮子",
+          "nameEn": "Stone Guardian Lion",
+          "description": "石狮子（Stone Guardian Lion）：青石须弥座，花岗石蹲坐雄狮：圆头鼓眼、张口露齿、成排卷毛鬃毛，右前爪踩绣球，后腿蹲踞、卷尾。静态模型，7 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "雕塑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 800,
+            "y": 1150,
+            "z": 1682,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11706,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/stone-lion/stone-lion.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/stone-lion/stone-lion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/stone-lion/stone-lion.fbx",
+            "obj": "../chinese-courtyard-pack/models/stone-lion/stone-lion.obj",
+            "mtl": "../chinese-courtyard-pack/models/stone-lion/stone-lion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 449956,
+            "fbx": 325804,
+            "obj": 849971,
+            "mtl": 770
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/stone-lantern",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "stone-lantern",
+          "name": "庭院石灯笼",
+          "nameEn": "Stone Garden Lantern",
+          "description": "庭院石灯笼（Stone Garden Lantern）：六角石座带莲瓣、圆柱灯杆、六角莲瓣托盘，六柱镂空灯室（圆窗、内置暖光），翘角六角石顶与宝珠顶。静态模型，8 个部件、2 种 PBR 材质（含 1 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1177.1,
+            "y": 1037.8,
+            "z": 2140,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8040,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/stone-lantern/stone-lantern.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/stone-lantern/stone-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/stone-lantern/stone-lantern.fbx",
+            "obj": "../chinese-courtyard-pack/models/stone-lantern/stone-lantern.obj",
+            "mtl": "../chinese-courtyard-pack/models/stone-lantern/stone-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 323544,
+            "fbx": 251068,
+            "obj": 634582,
+            "mtl": 409
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/stone-table-set",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "stone-table-set",
+          "name": "石桌石凳组",
+          "nameEn": "Stone Table Set",
+          "description": "石桌石凳组（Stone Table Set）：青石圆形铺地，鼓腰圆石桌桌面刻象棋棋盘线（含楚河汉界与九宫），四只鼓形石凳带乳钉与线脚围摆。静态模型，4 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2700,
+            "y": 2700,
+            "z": 864,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10644,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/stone-table-set/stone-table-set.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/stone-table-set/stone-table-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/stone-table-set/stone-table-set.fbx",
+            "obj": "../chinese-courtyard-pack/models/stone-table-set/stone-table-set.obj",
+            "mtl": "../chinese-courtyard-pack/models/stone-table-set/stone-table-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 487340,
+            "fbx": 263212,
+            "obj": 766410,
+            "mtl": 590
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/ancient-well",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "ancient-well",
+          "name": "古井与木辘轳",
+          "nameEn": "Ancient Well",
+          "description": "古井与木辘轳（Ancient Well）：八角青石台与八角井栏，井中水面，双立木架带斜撑，缠绳木辘轳与摇柄，悬绳木桶，黛瓦小棚顶。静态模型，11 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2634.1,
+            "y": 2309.7,
+            "z": 2900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7046,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/ancient-well/ancient-well.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/ancient-well/ancient-well.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/ancient-well/ancient-well.fbx",
+            "obj": "../chinese-courtyard-pack/models/ancient-well/ancient-well.obj",
+            "mtl": "../chinese-courtyard-pack/models/ancient-well/ancient-well.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 314292,
+            "fbx": 233852,
+            "obj": 540774,
+            "mtl": 2022
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/bronze-incense-burner",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "bronze-incense-burner",
+          "name": "青铜三足香炉",
+          "nameEn": "Bronze Tripod Censer",
+          "description": "青铜三足香炉（Bronze Tripod Censer）：锈绿青铜鼓腹炉身，乳钉带与回纹，三只兽面兽足，两只立耳，镂空孔洞炉盖与瑞兽钮。静态模型，6 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 804,
+            "y": 735.8,
+            "z": 1195.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12390,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/bronze-incense-burner/bronze-incense-burner.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/bronze-incense-burner/bronze-incense-burner.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/bronze-incense-burner/bronze-incense-burner.fbx",
+            "obj": "../chinese-courtyard-pack/models/bronze-incense-burner/bronze-incense-burner.obj",
+            "mtl": "../chinese-courtyard-pack/models/bronze-incense-burner/bronze-incense-burner.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 551588,
+            "fbx": 355292,
+            "obj": 913963,
+            "mtl": 590
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/rockery-taihu-stone",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "rockery-taihu-stone",
+          "name": "太湖石假山",
+          "nameEn": "Taihu Rockery",
+          "description": "太湖石假山（Taihu Rockery）：青石圆盘铺苔，多块玲珑太湖石层叠（含贯通孔洞的环形石），周围小石，侧伸一棵矮松，石面点缀青苔。静态模型，5 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2605,
+            "y": 2600,
+            "z": 2586.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4846,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/rockery-taihu-stone/rockery-taihu-stone.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/rockery-taihu-stone/rockery-taihu-stone.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/rockery-taihu-stone/rockery-taihu-stone.fbx",
+            "obj": "../chinese-courtyard-pack/models/rockery-taihu-stone/rockery-taihu-stone.obj",
+            "mtl": "../chinese-courtyard-pack/models/rockery-taihu-stone/rockery-taihu-stone.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 176144,
+            "fbx": 182924,
+            "obj": 390046,
+            "mtl": 941
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/lotus-stone-vat",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "lotus-stone-vat",
+          "name": "荷花青石大水缸",
+          "nameEn": "Lotus Stone Vat",
+          "description": "荷花青石大水缸（Lotus Stone Vat）：厚沿青石圆缸带浮雕卷云、乳钉和线脚，半透明水面，浮叶与挺水荷叶，两朵盛开粉荷花和一个花苞。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1320,
+            "y": 1320,
+            "z": 1246.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 15136,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/lotus-stone-vat/lotus-stone-vat.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/lotus-stone-vat/lotus-stone-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/lotus-stone-vat/lotus-stone-vat.fbx",
+            "obj": "../chinese-courtyard-pack/models/lotus-stone-vat/lotus-stone-vat.obj",
+            "mtl": "../chinese-courtyard-pack/models/lotus-stone-vat/lotus-stone-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 581956,
+            "fbx": 477852,
+            "obj": 1160631,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/bamboo-planter",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "bamboo-planter",
+          "name": "竹影石花坛",
+          "nameEn": "Bamboo Planter",
+          "description": "竹影石花坛（Bamboo Planter）：错缝青砖砌筑花坛与青石压顶，土面卵石，六根分节翠竹（竹节、侧枝）与层叠竹叶。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1640,
+            "y": 1833.9,
+            "z": 4365.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/bamboo-planter/bamboo-planter.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/bamboo-planter/bamboo-planter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/bamboo-planter/bamboo-planter.fbx",
+            "obj": "../chinese-courtyard-pack/models/bamboo-planter/bamboo-planter.obj",
+            "mtl": "../chinese-courtyard-pack/models/bamboo-planter/bamboo-planter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 717432,
+            "fbx": 435548,
+            "obj": 1083195,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/carved-wooden-corridor",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "carved-wooden-corridor",
+          "name": "游廊雕花栏杆段",
+          "nameEn": "Carved Corridor Bay",
+          "description": "游廊雕花栏杆段（Carved Corridor Bay）：青石台基上两对朱红柱，彩画梁枋与鎏金箍头，倒挂楣子与花牙子，前侧美人靠、后侧寻杖栏杆（绿色团花板），黛瓦卷棚式屋顶。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4209.1,
+            "y": 2850,
+            "z": 4050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/carved-wooden-corridor/carved-wooden-corridor.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/carved-wooden-corridor/carved-wooden-corridor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/carved-wooden-corridor/carved-wooden-corridor.fbx",
+            "obj": "../chinese-courtyard-pack/models/carved-wooden-corridor/carved-wooden-corridor.obj",
+            "mtl": "../chinese-courtyard-pack/models/carved-wooden-corridor/carved-wooden-corridor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 497236,
+            "fbx": 315004,
+            "obj": 856724,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/red-lantern-rack",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "red-lantern-rack",
+          "name": "红灯笼灯架",
+          "nameEn": "Red Lantern Rack",
+          "description": "红灯笼灯架（Red Lantern Rack）：青石座黑漆木灯柱与挑臂，金色卷云挑头和雀替，两盏自发光大红灯笼（黑骨架、金顶底），双层红流苏。静态模型，5 个部件、6 种 PBR 材质（含 1 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2138,
+            "y": 698,
+            "z": 3540,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7262,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/red-lantern-rack/red-lantern-rack.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/red-lantern-rack/red-lantern-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/red-lantern-rack/red-lantern-rack.fbx",
+            "obj": "../chinese-courtyard-pack/models/red-lantern-rack/red-lantern-rack.obj",
+            "mtl": "../chinese-courtyard-pack/models/red-lantern-rack/red-lantern-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 307000,
+            "fbx": 224348,
+            "obj": 559952,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/wooden-moon-gate",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "wooden-moon-gate",
+          "name": "月洞门砖墙段",
+          "nameEn": "Moon Gate Wall",
+          "description": "月洞门砖墙段（Moon Gate Wall）：白墙青砖墙裙，正圆月洞门配青砖门套与青石边，青石门槛，两侧花格漏窗，叠涩砖檐与黛瓦墙顶，前后踏步石。静态模型，10 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4629.1,
+            "y": 2920.1,
+            "z": 3350,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/wooden-moon-gate/wooden-moon-gate.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/wooden-moon-gate/wooden-moon-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/wooden-moon-gate/wooden-moon-gate.fbx",
+            "obj": "../chinese-courtyard-pack/models/wooden-moon-gate/wooden-moon-gate.obj",
+            "mtl": "../chinese-courtyard-pack/models/wooden-moon-gate/wooden-moon-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 323756,
+            "fbx": 241180,
+            "obj": 593083,
+            "mtl": 947
+          }
+        },
+        {
+          "id": "chinese-courtyard-pack/wooden-sampan",
+          "packId": "chinese-courtyard-pack",
+          "packName": "中式古风庭院 3D 资产包",
+          "slug": "wooden-sampan",
+          "name": "乌篷小舟",
+          "nameEn": "Black-awning Sampan",
+          "description": "乌篷小舟（Black-awning Sampan）：旧木弧形船身与船舷，两段拱形乌篷（黑竹编、竹肋），坐板，船头系缆桩和缆绳，船尾木橹与舱内木桨。静态模型，6 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼/灯室暖光为自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1383.1,
+            "y": 6230.8,
+            "z": 1138.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5118,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-courtyard-pack/models/wooden-sampan/wooden-sampan.png",
+          "formats": {
+            "glb": "../chinese-courtyard-pack/models/wooden-sampan/wooden-sampan.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-courtyard-pack/models/wooden-sampan/wooden-sampan.fbx",
+            "obj": "../chinese-courtyard-pack/models/wooden-sampan/wooden-sampan.obj",
+            "mtl": "../chinese-courtyard-pack/models/wooden-sampan/wooden-sampan.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 212892,
+            "fbx": 147036,
+            "obj": 349788,
+            "mtl": 1126
           }
         }
       ]
