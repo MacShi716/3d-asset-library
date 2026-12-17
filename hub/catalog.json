@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T04:37:02Z",
-  "root": "/workspace/3d-asset-library",
+  "generatedAt": "2026-12-17T04:45:26.000Z",
+  "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 107,
-  "modelCount": 1484,
+  "packCount": 108,
+  "modelCount": 1500,
   "formatTotals": {
-    "glb": 1484,
+    "glb": 1500,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1202,
-    "obj": 1202
+    "fbx": 1218,
+    "obj": 1218
   },
   "packs": [
     {
@@ -57819,6 +57819,633 @@
             "fbx": 125356,
             "obj": 373764,
             "mtl": 1512
+          }
+        }
+      ]
+    },
+    {
+      "id": "alchemist-wizard-tower-pack",
+      "name": "魔法师炼金塔 3D 资产包",
+      "nameEn": "Alchemist Wizard Tower 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 12:53 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 127488,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "alchemist-wizard-tower-pack/alembic-distillation-bench",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "alembic-distillation-bench",
+          "name": "玻璃蒸馏炼金实验台",
+          "nameEn": "Alembic Distillation Bench",
+          "description": "玻璃蒸馏炼金实验台（Alembic Distillation Bench）：1.6 m 厚橡木实验台配车削桌腿、抽屉与下层隔板（皮面书、铁箍木桶）；台面上酒精灯加铜三脚环架托起发光圆底烧瓶和蒸馏头，玻璃导管接入铜架夹持的螺旋冷凝管，再流进锥形接收瓶；另有 7 只形状各异的发光药水瓶、羊皮卷轴和两支蜡烛",
+          "category": "实验设备",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1600,
+            "y": 720,
+            "z": 1555,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/alembic-distillation-bench/alembic-distillation-bench.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/alembic-distillation-bench/alembic-distillation-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/alembic-distillation-bench/alembic-distillation-bench.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/alembic-distillation-bench/alembic-distillation-bench.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/alembic-distillation-bench/alembic-distillation-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 533024,
+            "fbx": 378572,
+            "obj": 870767,
+            "mtl": 4256
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/bubbling-bronze-cauldron",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "bubbling-bronze-cauldron",
+          "name": "三脚架青铜炼药大锅",
+          "nameEn": "Bubbling Bronze Cauldron on Tripod",
+          "description": "三脚架青铜炼药大锅（Bubbling Bronze Cauldron on Tripod）：石块围成的火塘里交叉堆放木柴、发光余烬与火焰，三块石墩托起带三足的青铜大锅：锅身三道箍、16 条竖纹和金色铆点，锅内自发光绿色药液和冒泡气泡；铁提梁与锅耳，1.75 m 铁三脚吊架顶部垂下铁链挂钩",
+          "category": "实验设备",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1562.2,
+            "y": 1645.5,
+            "z": 1806.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/bubbling-bronze-cauldron/bubbling-bronze-cauldron.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/bubbling-bronze-cauldron/bubbling-bronze-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/bubbling-bronze-cauldron/bubbling-bronze-cauldron.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/bubbling-bronze-cauldron/bubbling-bronze-cauldron.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/bubbling-bronze-cauldron/bubbling-bronze-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 577820,
+            "fbx": 358844,
+            "obj": 862312,
+            "mtl": 2249
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/crystal-ball-pedestal",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "crystal-ball-pedestal",
+          "name": "占卜水晶球雕花座",
+          "nameEn": "Crystal Ball on Carved Pedestal",
+          "description": "占卜水晶球雕花座（Crystal Ball on Carved Pedestal）：八角大理石底座配黄铜球饰，车削大理石立柱带 12 道竖棱与黄铜环；黄铜托杯伸出三只爪托起半透明发光水晶球，球内有发光核心与紫色光环，外围两道金色星轨环挂着四颗小星球",
+          "category": "占卜器具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 591.3,
+            "y": 591.3,
+            "z": 1391.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/crystal-ball-pedestal/crystal-ball-pedestal.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/crystal-ball-pedestal/crystal-ball-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/crystal-ball-pedestal/crystal-ball-pedestal.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/crystal-ball-pedestal/crystal-ball-pedestal.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/crystal-ball-pedestal/crystal-ball-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 295148,
+            "fbx": 221564,
+            "obj": 497961,
+            "mtl": 2062
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/arcane-grimoire-lectern",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "arcane-grimoire-lectern",
+          "name": "符文魔法书讲台",
+          "nameEn": "Arcane Grimoire Lectern",
+          "description": "符文魔法书讲台（Arcane Grimoire Lectern）：十字橡木底脚和车削立柱，上方 20° 斜面讲台带挡边；红色皮面厚魔法书摊开，书页上有墨线和红色五芒星法阵，黄铜包角与书扣、红色书签带；两侧曲臂各托一支点燃的蜡烛",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 860,
+            "y": 553.3,
+            "z": 1206,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/arcane-grimoire-lectern/arcane-grimoire-lectern.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/arcane-grimoire-lectern/arcane-grimoire-lectern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/arcane-grimoire-lectern/arcane-grimoire-lectern.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/arcane-grimoire-lectern/arcane-grimoire-lectern.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/arcane-grimoire-lectern/arcane-grimoire-lectern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199608,
+            "fbx": 136588,
+            "obj": 290645,
+            "mtl": 1868
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/potion-apothecary-shelf",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "potion-apothecary-shelf",
+          "name": "药剂师多层药水柜",
+          "nameEn": "Apothecary Potion Cabinet",
+          "description": "药剂师多层药水柜（Apothecary Potion Cabinet）：2 m 深色橡木高柜：檐口带黄铜饰条，四层开放隔板摆满 20 多只形状、大小、颜色各异的半透明发光药水瓶（圆瓶、长颈瓶、葫芦瓶、方瓶、心形瓶、试管），下部 6 个抽屉配黄铜标签框与拉手",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1320,
+            "y": 460,
+            "z": 2090,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/potion-apothecary-shelf/potion-apothecary-shelf.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/potion-apothecary-shelf/potion-apothecary-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/potion-apothecary-shelf/potion-apothecary-shelf.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/potion-apothecary-shelf/potion-apothecary-shelf.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/potion-apothecary-shelf/potion-apothecary-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 531388,
+            "fbx": 332812,
+            "obj": 831509,
+            "mtl": 2616
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/brass-armillary-sphere",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "brass-armillary-sphere",
+          "name": "黄铜星象浑天仪",
+          "nameEn": "Brass Armillary Sphere",
+          "description": "黄铜星象浑天仪（Brass Armillary Sphere）：深色木圆底座上三只青铜弯腿和车削立柱，托起带刻度的黄铜地平环与子午环；内部按 50° 极轴倾斜：金色赤道环、回归线与极圈环、两道分至圈、23.44° 黄道带（12 宫刻线）和中央蓝色天球",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 820,
+            "y": 820,
+            "z": 1255,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9744,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/brass-armillary-sphere/brass-armillary-sphere.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/brass-armillary-sphere/brass-armillary-sphere.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/brass-armillary-sphere/brass-armillary-sphere.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/brass-armillary-sphere/brass-armillary-sphere.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/brass-armillary-sphere/brass-armillary-sphere.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 395080,
+            "fbx": 287804,
+            "obj": 648470,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/wizard-writing-desk",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "wizard-writing-desk",
+          "name": "魔法师书案",
+          "nameEn": "Wizard Writing Desk",
+          "description": "魔法师书案（Wizard Writing Desk）：1.4 m 雕花橡木书案配车削桌腿与黄铜拉手抽屉；绿色皮革书写垫上放着写满字的羊皮纸，黑玻璃墨水瓶插着白羽毛笔，皮革卷轴筒插四卷卷轴，封蜡印章、红蜡条与盖了火漆的信，三本叠放的皮面书、绿玻璃罩黄铜台灯和蜡烛",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1400,
+            "y": 700,
+            "z": 1237,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5142,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/wizard-writing-desk/wizard-writing-desk.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/wizard-writing-desk/wizard-writing-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/wizard-writing-desk/wizard-writing-desk.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/wizard-writing-desk/wizard-writing-desk.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/wizard-writing-desk/wizard-writing-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222260,
+            "fbx": 148636,
+            "obj": 329391,
+            "mtl": 3163
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/gothic-arched-bookshelf",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "gothic-arched-bookshelf",
+          "name": "哥特尖拱高书架",
+          "nameEn": "Gothic Arched Bookshelf",
+          "description": "哥特尖拱高书架（Gothic Arched Bookshelf）：2.6 m 深色木书架，顶部两心尖拱框架带内拱线脚、拱顶尖饰与球饰；四层隔板密排上百本不同宽窄、高矮、颜色的精装古籍（烫金书脊带），配黄铜书立和标本瓶，拱下放两只大标本罐和一叠书",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1460,
+            "y": 460,
+            "z": 2807.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/gothic-arched-bookshelf/gothic-arched-bookshelf.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/gothic-arched-bookshelf/gothic-arched-bookshelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/gothic-arched-bookshelf/gothic-arched-bookshelf.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/gothic-arched-bookshelf/gothic-arched-bookshelf.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/gothic-arched-bookshelf/gothic-arched-bookshelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 488228,
+            "fbx": 200700,
+            "obj": 529625,
+            "mtl": 3170
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/arcane-crystal-cluster",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "arcane-crystal-cluster",
+          "name": "魔力晶簇石座",
+          "nameEn": "Arcane Crystal Cluster Altar",
+          "description": "魔力晶簇石座（Arcane Crystal Cluster Altar）：两层八角凿石基座，侧面八块石板刻着紫色发光符文，顶面紫/青双环法阵与刻度；中央石堆上长出 15 根以上六棱切面水晶柱，高 0.5 m 的主晶居中，四周紫色与青色晶柱向外倾斜，自发光",
+          "category": "魔法装置",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 850,
+            "y": 850,
+            "z": 927.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4166,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/arcane-crystal-cluster/arcane-crystal-cluster.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/arcane-crystal-cluster/arcane-crystal-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/arcane-crystal-cluster/arcane-crystal-cluster.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/arcane-crystal-cluster/arcane-crystal-cluster.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/arcane-crystal-cluster/arcane-crystal-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199152,
+            "fbx": 128108,
+            "obj": 285424,
+            "mtl": 1345
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/enchanted-hourglass-stand",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "enchanted-hourglass-stand",
+          "name": "雕花沙漏座架",
+          "nameEn": "Enchanted Hourglass Stand",
+          "description": "雕花沙漏座架（Enchanted Hourglass Stand）：深色木圆座上青铜底盘与 30 齿黄铜大齿轮，座边嵌三只小齿轮；两根车削黄铜立柱（金环）支起木顶盖与尖饰，中间双锥玻璃沙漏里装着发光金沙：上部余沙、细沙流和下部沙堆",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 300,
+            "y": 305.6,
+            "z": 500,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/enchanted-hourglass-stand/enchanted-hourglass-stand.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/enchanted-hourglass-stand/enchanted-hourglass-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/enchanted-hourglass-stand/enchanted-hourglass-stand.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/enchanted-hourglass-stand/enchanted-hourglass-stand.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/enchanted-hourglass-stand/enchanted-hourglass-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287764,
+            "fbx": 161740,
+            "obj": 404226,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/magic-staff-rack",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "magic-staff-rack",
+          "name": "法杖与魔杖陈列架",
+          "nameEn": "Magic Staff and Wand Rack",
+          "description": "法杖与魔杖陈列架（Magic Staff and Wand Rack）：橡木立架配横梁与黄铜杖托，四根 1.5–1.8 m 法杖：金爪托紫水晶杖、银色新月环抱发光球杖、三叉枝条缠绕绿光球的树枝杖、红铜螺旋环包青色水晶的铜环杖，各带皮革握把；底板上另放两根魔杖",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1060,
+            "y": 340,
+            "z": 1773.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/magic-staff-rack/magic-staff-rack.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/magic-staff-rack/magic-staff-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/magic-staff-rack/magic-staff-rack.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/magic-staff-rack/magic-staff-rack.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/magic-staff-rack/magic-staff-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302384,
+            "fbx": 217388,
+            "obj": 457360,
+            "mtl": 2971
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/rune-portal-plinth",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "rune-portal-plinth",
+          "name": "符文传送阵石台",
+          "nameEn": "Rune Portal Plinth",
+          "description": "符文传送阵石台（Rune Portal Plinth）：4 m 三级八角阶梯石台，立面有石缝和发光符文；顶面铜嵌双圆环、24 个铜符文、八角星和发光内环，中央铜底座射出半透明能量光柱托起发光能量核与两道光环；四角八棱短石柱带发光环与青色水晶顶",
+          "category": "魔法装置",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 3707.5,
+            "y": 3707.5,
+            "z": 1874.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9960,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/rune-portal-plinth/rune-portal-plinth.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/rune-portal-plinth/rune-portal-plinth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/rune-portal-plinth/rune-portal-plinth.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/rune-portal-plinth/rune-portal-plinth.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/rune-portal-plinth/rune-portal-plinth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 471532,
+            "fbx": 236924,
+            "obj": 600057,
+            "mtl": 1521
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/owl-perch-stand",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "owl-perch-stand",
+          "name": "信使猫头鹰木栖架",
+          "nameEn": "Messenger Owl Perch Stand",
+          "description": "信使猫头鹰木栖架（Messenger Owl Perch Stand）：1.3 m 车削橡木立柱和圆座，横木栖杆中段缠麻绳，两端黄铜吊环挂着红铜水碗和谷粒碗；栖杆上挂皮革信囊（黄铜扣、插着带火漆的信卷），站着一只棕色猫头鹰（金色大眼、耳羽、翅膀与爪）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 898.2,
+            "y": 600,
+            "z": 1667,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6980,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/owl-perch-stand/owl-perch-stand.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/owl-perch-stand/owl-perch-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/owl-perch-stand/owl-perch-stand.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/owl-perch-stand/owl-perch-stand.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/owl-perch-stand/owl-perch-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 290884,
+            "fbx": 187884,
+            "obj": 434557,
+            "mtl": 2953
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/alchemical-mortar-tray",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "alchemical-mortar-tray",
+          "name": "研钵与草药配料盘",
+          "nameEn": "Alchemical Mortar and Herb Tray",
+          "description": "研钵与草药配料盘（Alchemical Mortar and Herb Tray）：带黄铜提手的橡木托盘：石研钵内有绿色药粉并斜插研杵，黄铜天平秤（双盘吊链、砝码、干草药），两束用麻绳捆的绿色/干燥草药，三只白瓷小碟盛红、蓝、金三色粉末，外加一支试管和一只圆药瓶",
+          "category": "实验设备",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 768,
+            "y": 450,
+            "z": 330,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/alchemical-mortar-tray/alchemical-mortar-tray.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/alchemical-mortar-tray/alchemical-mortar-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/alchemical-mortar-tray/alchemical-mortar-tray.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/alchemical-mortar-tray/alchemical-mortar-tray.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/alchemical-mortar-tray/alchemical-mortar-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241536,
+            "fbx": 172860,
+            "obj": 360800,
+            "mtl": 3691
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/carved-gargoyle-pillar",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "carved-gargoyle-pillar",
+          "name": "哥特石柱与火炬托",
+          "nameEn": "Gothic Gargoyle Pillar with Torch",
+          "description": "哥特石柱与火炬托（Gothic Gargoyle Pillar with Torch）：3 m 石柱：两层方基座、16 道凹槽柱身、柱础圆环，柱头带 8 片叶饰和方形顶板，顶上蹲着一只有角、红眼、展翼的石像鬼；柱身铁箍伸出铁火炬托，木火炬缠布与麻绳，顶端自发光火焰",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 825.8,
+            "y": 865,
+            "z": 3180,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/carved-gargoyle-pillar/carved-gargoyle-pillar.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/carved-gargoyle-pillar/carved-gargoyle-pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/carved-gargoyle-pillar/carved-gargoyle-pillar.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/carved-gargoyle-pillar/carved-gargoyle-pillar.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/carved-gargoyle-pillar/carved-gargoyle-pillar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286348,
+            "fbx": 195564,
+            "obj": 438741,
+            "mtl": 1879
+          }
+        },
+        {
+          "id": "alchemist-wizard-tower-pack/gothic-stained-window",
+          "packId": "alchemist-wizard-tower-pack",
+          "packName": "魔法师炼金塔 3D 资产包",
+          "slug": "gothic-stained-window",
+          "name": "哥特尖拱彩绘窗框",
+          "nameEn": "Gothic Stained Glass Window",
+          "description": "哥特尖拱彩绘窗框（Gothic Stained Glass Window）：2.9 m 石质尖拱窗框，含窗台、侧柱、拱顶尖饰与小尖饰；中梃分成两扇尖拱窗，每扇四格彩色玻璃配圆形纹章、斜铅条和铅框，上方圆环里嵌三叶草窗格，背后蓝色彩玻璃，半透明微发光，适合室内拼景",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽：黄铜/青铜/红铜/银/铸铁为金属度 0.8–1，橡木、石材、大理石、皮革、羊皮纸为非金属；玻璃器皿、水晶球、彩绘玻璃为 alpha 混合；药液、水晶、法阵、能量核、烛火与炉火带自发光；无贴图，带完整 UV（盒式投影，1 UV = 1 m）可自行加贴图）",
+          "dimensions": {
+            "x": 1440,
+            "y": 385,
+            "z": 2936.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7116,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../alchemist-wizard-tower-pack/models/gothic-stained-window/gothic-stained-window.png",
+          "formats": {
+            "glb": "../alchemist-wizard-tower-pack/models/gothic-stained-window/gothic-stained-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../alchemist-wizard-tower-pack/models/gothic-stained-window/gothic-stained-window.fbx",
+            "obj": "../alchemist-wizard-tower-pack/models/gothic-stained-window/gothic-stained-window.obj",
+            "mtl": "../alchemist-wizard-tower-pack/models/gothic-stained-window/gothic-stained-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352580,
+            "fbx": 177308,
+            "obj": 410870,
+            "mtl": 1533
           }
         }
       ]
