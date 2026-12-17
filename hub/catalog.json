@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T05:44:59.000Z",
+  "generatedAt": "2026-12-17T05:53:35.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 114,
-  "modelCount": 1596,
+  "packCount": 115,
+  "modelCount": 1612,
   "formatTotals": {
-    "glb": 1596,
+    "glb": 1612,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1314,
-    "obj": 1314
+    "fbx": 1330,
+    "obj": 1330
   },
   "packs": [
     {
@@ -62208,6 +62208,633 @@
             "fbx": 153372,
             "obj": 403250,
             "mtl": 2246
+          }
+        }
+      ]
+    },
+    {
+      "id": "medieval-castle-siege-pack",
+      "name": "中世纪攻城器械与城防 3D 资产包",
+      "nameEn": "Medieval Castle Siege 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-17 13:35 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 116488,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "medieval-castle-siege-pack/counterweight-trebuchet",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "counterweight-trebuchet",
+          "name": "重型配重投石机",
+          "nameEn": "Counterweight Trebuchet",
+          "description": "重型配重投石机（Counterweight Trebuchet）：A 字粗木主架、悬吊配重石箱、铁箍长投臂、双绞盘轮、皮兜与石弹。静态模型，8 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3640,
+            "y": 8400,
+            "z": 5373,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/counterweight-trebuchet/counterweight-trebuchet.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/counterweight-trebuchet/counterweight-trebuchet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/counterweight-trebuchet/counterweight-trebuchet.fbx",
+            "obj": "../medieval-castle-siege-pack/models/counterweight-trebuchet/counterweight-trebuchet.obj",
+            "mtl": "../medieval-castle-siege-pack/models/counterweight-trebuchet/counterweight-trebuchet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371456,
+            "fbx": 132364,
+            "obj": 339933,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/battering-ram-shed",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "battering-ram-shed",
+          "name": "带顶棚攻城冲车",
+          "nameEn": "Battering Ram Shed",
+          "description": "带顶棚攻城冲车（Battering Ram Shed）：四轮厚木战车、木瓦与皮革防箭顶棚、铁链悬吊包铁羊头撞木。静态模型，10 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2535,
+            "y": 6545,
+            "z": 3600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11610,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/battering-ram-shed/battering-ram-shed.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/battering-ram-shed/battering-ram-shed.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/battering-ram-shed/battering-ram-shed.fbx",
+            "obj": "../medieval-castle-siege-pack/models/battering-ram-shed/battering-ram-shed.obj",
+            "mtl": "../medieval-castle-siege-pack/models/battering-ram-shed/battering-ram-shed.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 794132,
+            "fbx": 211964,
+            "obj": 633121,
+            "mtl": 1855
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/wheeled-siege-tower",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "wheeled-siege-tower",
+          "name": "多层移动攻城塔楼",
+          "nameEn": "Wheeled Siege Tower",
+          "description": "多层移动攻城塔楼（Wheeled Siege Tower）：四巨轮底盘、三层楼板与斜木梯、木板装甲壁与皮革、顶部垛口与半放吊桥搭板。静态模型，8 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3992,
+            "y": 5101,
+            "z": 11238,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12172,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/wheeled-siege-tower/wheeled-siege-tower.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/wheeled-siege-tower/wheeled-siege-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/wheeled-siege-tower/wheeled-siege-tower.fbx",
+            "obj": "../medieval-castle-siege-pack/models/wheeled-siege-tower/wheeled-siege-tower.obj",
+            "mtl": "../medieval-castle-siege-pack/models/wheeled-siege-tower/wheeled-siege-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 845932,
+            "fbx": 272876,
+            "obj": 723482,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/ballista-artillery",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "ballista-artillery",
+          "name": "重型扭力弩炮",
+          "nameEn": "Ballista Artillery",
+          "description": "重型扭力弩炮（Ballista Artillery）：双轮带尾架木炮座、双扭绳筒、粗弓臂与弓弦、绞盘与长铁尖弩箭。静态模型，7 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2057,
+            "y": 3555,
+            "z": 1817,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/ballista-artillery/ballista-artillery.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/ballista-artillery/ballista-artillery.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/ballista-artillery/ballista-artillery.fbx",
+            "obj": "../medieval-castle-siege-pack/models/ballista-artillery/ballista-artillery.obj",
+            "mtl": "../medieval-castle-siege-pack/models/ballista-artillery/ballista-artillery.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 330776,
+            "fbx": 117468,
+            "obj": 306675,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/portcullis-gatehouse",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "portcullis-gatehouse",
+          "name": "铁闸城堡城门楼",
+          "nameEn": "Portcullis Gatehouse",
+          "description": "铁闸城堡城门楼（Portcullis Gatehouse）：石砖拱券门洞、半降锻铁格栅吊闸、内开木门、挑出箭垛与双火把。静态模型，11 个 PBR 材质槽",
+          "category": "城防建筑",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 6600,
+            "y": 4223,
+            "z": 8200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9024,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/portcullis-gatehouse/portcullis-gatehouse.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/portcullis-gatehouse/portcullis-gatehouse.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/portcullis-gatehouse/portcullis-gatehouse.fbx",
+            "obj": "../medieval-castle-siege-pack/models/portcullis-gatehouse/portcullis-gatehouse.obj",
+            "mtl": "../medieval-castle-siege-pack/models/portcullis-gatehouse/portcullis-gatehouse.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 638592,
+            "fbx": 164172,
+            "obj": 532779,
+            "mtl": 2035
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/castle-battlement-wall",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "castle-battlement-wall",
+          "name": "城墙垛口防御段",
+          "nameEn": "Castle Battlement Wall",
+          "description": "城墙垛口防御段（Castle Battlement Wall）：石砖城墙、带十字箭孔的凹凸垛口、木马道与护栏、箭筒与箭桶。静态模型，16 个 PBR 材质槽",
+          "category": "城防建筑",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 6000,
+            "y": 2599,
+            "z": 6450,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8170,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/castle-battlement-wall/castle-battlement-wall.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/castle-battlement-wall/castle-battlement-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/castle-battlement-wall/castle-battlement-wall.fbx",
+            "obj": "../medieval-castle-siege-pack/models/castle-battlement-wall/castle-battlement-wall.obj",
+            "mtl": "../medieval-castle-siege-pack/models/castle-battlement-wall/castle-battlement-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 554892,
+            "fbx": 166412,
+            "obj": 475942,
+            "mtl": 2946
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/medieval-bombard-cannon",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "medieval-bombard-cannon",
+          "name": "铸铁箍攻城臼炮",
+          "nameEn": "Medieval Bombard Cannon",
+          "description": "铸铁箍攻城臼炮（Medieval Bombard Cannon）：多道铁箍厚壁短炮筒、阶梯重木炮架、石炮弹堆、通条与湿刷。静态模型，11 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3029,
+            "y": 3490,
+            "z": 1754,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6052,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/medieval-bombard-cannon/medieval-bombard-cannon.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/medieval-bombard-cannon/medieval-bombard-cannon.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/medieval-bombard-cannon/medieval-bombard-cannon.fbx",
+            "obj": "../medieval-castle-siege-pack/models/medieval-bombard-cannon/medieval-bombard-cannon.obj",
+            "mtl": "../medieval-castle-siege-pack/models/medieval-bombard-cannon/medieval-bombard-cannon.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 381744,
+            "fbx": 157628,
+            "obj": 374797,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/boiling-oil-cauldron",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "boiling-oil-cauldron",
+          "name": "城防滚油铁锅架",
+          "nameEn": "Boiling Oil Cauldron",
+          "description": "城防滚油铁锅架（Boiling Oil Cauldron）：石砌炉座与炭火、锻铁大锅与热油、吊架铁链、倒油槽与长柄铁勺。静态模型，13 个 PBR 材质槽",
+          "category": "城防器具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2900,
+            "y": 2814,
+            "z": 2100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/boiling-oil-cauldron/boiling-oil-cauldron.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/boiling-oil-cauldron/boiling-oil-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/boiling-oil-cauldron/boiling-oil-cauldron.fbx",
+            "obj": "../medieval-castle-siege-pack/models/boiling-oil-cauldron/boiling-oil-cauldron.obj",
+            "mtl": "../medieval-castle-siege-pack/models/boiling-oil-cauldron/boiling-oil-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 260540,
+            "fbx": 103036,
+            "obj": 228384,
+            "mtl": 2381
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/wooden-chevaux-de-frise",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "wooden-chevaux-de-frise",
+          "name": "木刺拒马鹿砦组",
+          "nameEn": "Wooden Chevaux-de-frise",
+          "description": "木刺拒马鹿砦组（Wooden Chevaux-de-frise）：两具交叉削尖木桩拒马、铁箍与麻绳绑扎、防御沙袋堆。静态模型，6 个 PBR 材质槽",
+          "category": "城防器具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 4199,
+            "y": 4330,
+            "z": 1562,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.fbx",
+            "obj": "../medieval-castle-siege-pack/models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.obj",
+            "mtl": "../medieval-castle-siege-pack/models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 812604,
+            "fbx": 276892,
+            "obj": 752608,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/siege-ladder-rig",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "siege-ladder-rig",
+          "name": "攻城双钩云梯架",
+          "nameEn": "Siege Ladder Rig",
+          "description": "攻城双钩云梯架（Siege Ladder Rig）：7 米双梁木梯、绳绑横档、顶端铁攀墙钩、底端防滑木楔与双斜撑。静态模型，7 个 PBR 材质槽",
+          "category": "攻城器械",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1750,
+            "y": 4372,
+            "z": 7039,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/siege-ladder-rig/siege-ladder-rig.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/siege-ladder-rig/siege-ladder-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/siege-ladder-rig/siege-ladder-rig.fbx",
+            "obj": "../medieval-castle-siege-pack/models/siege-ladder-rig/siege-ladder-rig.obj",
+            "mtl": "../medieval-castle-siege-pack/models/siege-ladder-rig/siege-ladder-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402156,
+            "fbx": 131740,
+            "obj": 367080,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/pavise-shield-wall",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "pavise-shield-wall",
+          "name": "攻城防箭大木盾挡板",
+          "nameEn": "Pavise Shield Wall",
+          "description": "攻城防箭大木盾挡板（Pavise Shield Wall）：三面斜撑重型大木盾、中脊、铁钉包边、几何彩纹与窥箭孔。静态模型，9 个 PBR 材质槽",
+          "category": "城防器具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2118,
+            "y": 794,
+            "z": 1501,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4140,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/pavise-shield-wall/pavise-shield-wall.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/pavise-shield-wall/pavise-shield-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/pavise-shield-wall/pavise-shield-wall.fbx",
+            "obj": "../medieval-castle-siege-pack/models/pavise-shield-wall/pavise-shield-wall.obj",
+            "mtl": "../medieval-castle-siege-pack/models/pavise-shield-wall/pavise-shield-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331260,
+            "fbx": 144604,
+            "obj": 313438,
+            "mtl": 1703
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/command-war-tent",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "command-war-tent",
+          "name": "中世纪战地指挥大帐",
+          "nameEn": "Command War Tent",
+          "description": "中世纪战地指挥大帐（Command War Tent）：红金条纹圆锥顶大帐、垂边、卷起门帘、旗杆三角旗、拉绳地钉、门口地图木桌。静态模型，15 个 PBR 材质槽",
+          "category": "营地",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 7126,
+            "y": 7929,
+            "z": 5600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/command-war-tent/command-war-tent.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/command-war-tent/command-war-tent.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/command-war-tent/command-war-tent.fbx",
+            "obj": "../medieval-castle-siege-pack/models/command-war-tent/command-war-tent.obj",
+            "mtl": "../medieval-castle-siege-pack/models/command-war-tent/command-war-tent.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308460,
+            "fbx": 123932,
+            "obj": 293285,
+            "mtl": 2758
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/arrow-supply-wagon",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "arrow-supply-wagon",
+          "name": "军械箭矢补给马车",
+          "nameEn": "Arrow Supply Wagon",
+          "description": "军械箭矢补给马车（Arrow Supply Wagon）：双大辐条木轮车、装满箭束的木桶、侧挂圆盾、铁头长矛。静态模型，13 个 PBR 材质槽",
+          "category": "载具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2240,
+            "y": 5061,
+            "z": 1950,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/arrow-supply-wagon/arrow-supply-wagon.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/arrow-supply-wagon/arrow-supply-wagon.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/arrow-supply-wagon/arrow-supply-wagon.fbx",
+            "obj": "../medieval-castle-siege-pack/models/arrow-supply-wagon/arrow-supply-wagon.obj",
+            "mtl": "../medieval-castle-siege-pack/models/arrow-supply-wagon/arrow-supply-wagon.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 577416,
+            "fbx": 204140,
+            "obj": 563240,
+            "mtl": 2426
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/rampart-fire-brazier",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "rampart-fire-brazier",
+          "name": "城墙警戒铁火盆台",
+          "nameEn": "Rampart Fire Brazier",
+          "description": "城墙警戒铁火盆台（Rampart Fire Brazier）：八角石座、锻铁篮、交叉木柴与红烬、自发光火焰。静态模型，9 个 PBR 材质槽",
+          "category": "城防器具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 1386,
+            "y": 1386,
+            "z": 2026,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5008,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/rampart-fire-brazier/rampart-fire-brazier.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/rampart-fire-brazier/rampart-fire-brazier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/rampart-fire-brazier/rampart-fire-brazier.fbx",
+            "obj": "../medieval-castle-siege-pack/models/rampart-fire-brazier/rampart-fire-brazier.obj",
+            "mtl": "../medieval-castle-siege-pack/models/rampart-fire-brazier/rampart-fire-brazier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 336312,
+            "fbx": 129932,
+            "obj": 316648,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/drawbridge-winch",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "drawbridge-winch",
+          "name": "吊桥手动绞盘机",
+          "nameEn": "Drawbridge Winch",
+          "description": "吊桥手动绞盘机（Drawbridge Winch）：厚木基座、绞盘鼓与缠绕粗铁链、棘轮齿盘与止退爪、双摇柄。静态模型，4 个 PBR 材质槽",
+          "category": "城防器具",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 3640,
+            "y": 2875,
+            "z": 1979,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9592,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/drawbridge-winch/drawbridge-winch.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/drawbridge-winch/drawbridge-winch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/drawbridge-winch/drawbridge-winch.fbx",
+            "obj": "../medieval-castle-siege-pack/models/drawbridge-winch/drawbridge-winch.obj",
+            "mtl": "../medieval-castle-siege-pack/models/drawbridge-winch/drawbridge-winch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 657972,
+            "fbx": 243628,
+            "obj": 594660,
+            "mtl": 776
+          }
+        },
+        {
+          "id": "medieval-castle-siege-pack/war-horn-banner-stand",
+          "packId": "medieval-castle-siege-pack",
+          "packName": "中世纪攻城器械与城防 3D 资产包",
+          "slug": "war-horn-banner-stand",
+          "name": "战鼓号角与军旗台",
+          "nameEn": "War Horn & Banner Stand",
+          "description": "战鼓号角与军旗台（War Horn & Banner Stand）：木旗架与两面燕尾几何纹战旗、三脚战鼓与鼓槌、铜号角与木托架。静态模型，13 个 PBR 材质槽",
+          "category": "营地",
+          "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+          "dimensions": {
+            "x": 2835,
+            "y": 1758,
+            "z": 3000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3904,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../medieval-castle-siege-pack/models/war-horn-banner-stand/war-horn-banner-stand.png",
+          "formats": {
+            "glb": "../medieval-castle-siege-pack/models/war-horn-banner-stand/war-horn-banner-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../medieval-castle-siege-pack/models/war-horn-banner-stand/war-horn-banner-stand.fbx",
+            "obj": "../medieval-castle-siege-pack/models/war-horn-banner-stand/war-horn-banner-stand.obj",
+            "mtl": "../medieval-castle-siege-pack/models/war-horn-banner-stand/war-horn-banner-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 277412,
+            "fbx": 103804,
+            "obj": 227180,
+            "mtl": 2401
           }
         }
       ]

@@ -1,0 +1,1014 @@
+{
+ "name": "medieval-castle-siege-pack",
+ "title_zh": "中世纪攻城器械与城防 3D 资产包",
+ "title_en": "Medieval Castle Siege 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-17 13:35 KST",
+ "asset_type": "游戏/场景资产（实时渲染用，静态模型，非 3D 打印件）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 5.3（bpy Python 模块）程序化建模",
+ "license_note": "全部模型与材质为本机程序化生成的原创内容，未下载外部模型、贴图或数据。",
+ "usage": "可直接导入 Blender / Unity / Unreal / Three.js：GLB 为首选；FBX 用于 Unity/Unreal；OBJ+MTL 通用。",
+ "count": 16,
+ "triangles_total": 116488,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "16/16 几何/材质自检（顶点、面数 2500–15000、包围盒、NaN、贴地、原点底面中心、UV、非流形边、退化三角、材质、OBJ/GLB 一致、悬空零件、预览图非黑屏）与 Blender 重导入核对全部通过才发布；报告留在构建端，不随包发布",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "counterweight-trebuchet",
+   "name_zh": "重型配重投石机",
+   "name_en": "Counterweight Trebuchet",
+   "category": "攻城器械",
+   "description": "重型配重投石机（Counterweight Trebuchet）：A 字粗木主架、悬吊配重石箱、铁箍长投臂、双绞盘轮、皮兜与石弹。静态模型，8 个 PBR 材质槽",
+   "appearance": "A 字粗木主架、悬吊配重石箱、铁箍长投臂、双绞盘轮、皮兜与石弹",
+   "dimensions": {
+    "x": 3.64,
+    "y": 5.373,
+    "z": 8.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3640.0,
+    8400.0,
+    5373.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10354,
+   "triangles": 5392,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "oak_light",
+    "granite",
+    "leather",
+    "rope",
+    "stone"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 132,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/counterweight-trebuchet/counterweight-trebuchet.glb",
+    "fbx": "models/counterweight-trebuchet/counterweight-trebuchet.fbx",
+    "obj": "models/counterweight-trebuchet/counterweight-trebuchet.obj",
+    "mtl": "models/counterweight-trebuchet/counterweight-trebuchet.mtl",
+    "png": "models/counterweight-trebuchet/counterweight-trebuchet.png"
+   }
+  },
+  {
+   "slug": "battering-ram-shed",
+   "name_zh": "带顶棚攻城冲车",
+   "name_en": "Battering Ram Shed",
+   "category": "攻城器械",
+   "description": "带顶棚攻城冲车（Battering Ram Shed）：四轮厚木战车、木瓦与皮革防箭顶棚、铁链悬吊包铁羊头撞木。静态模型，10 个 PBR 材质槽",
+   "appearance": "四轮厚木战车、木瓦与皮革防箭顶棚、铁链悬吊包铁羊头撞木",
+   "dimensions": {
+    "x": 2.535,
+    "y": 3.6,
+    "z": 6.545,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2535.0,
+    6545.0,
+    3600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 22336,
+   "triangles": 11610,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 10,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "shingle",
+    "shingle_dark",
+    "leather",
+    "bark",
+    "wood_end",
+    "horn_dark",
+    "soot"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 197,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/battering-ram-shed/battering-ram-shed.glb",
+    "fbx": "models/battering-ram-shed/battering-ram-shed.fbx",
+    "obj": "models/battering-ram-shed/battering-ram-shed.obj",
+    "mtl": "models/battering-ram-shed/battering-ram-shed.mtl",
+    "png": "models/battering-ram-shed/battering-ram-shed.png"
+   }
+  },
+  {
+   "slug": "wheeled-siege-tower",
+   "name_zh": "多层移动攻城塔楼",
+   "name_en": "Wheeled Siege Tower",
+   "category": "攻城器械",
+   "description": "多层移动攻城塔楼（Wheeled Siege Tower）：四巨轮底盘、三层楼板与斜木梯、木板装甲壁与皮革、顶部垛口与半放吊桥搭板。静态模型，8 个 PBR 材质槽",
+   "appearance": "四巨轮底盘、三层楼板与斜木梯、木板装甲壁与皮革、顶部垛口与半放吊桥搭板",
+   "dimensions": {
+    "x": 3.992,
+    "y": 11.238,
+    "z": 5.101,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3992.0,
+    5101.0,
+    11238.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 23908,
+   "triangles": 12172,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 8,
+   "material_names": [
+    "oak_dark",
+    "wrought_iron",
+    "oak",
+    "pine_dark",
+    "oak_light",
+    "soot",
+    "leather",
+    "pine"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 289,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wheeled-siege-tower/wheeled-siege-tower.glb",
+    "fbx": "models/wheeled-siege-tower/wheeled-siege-tower.fbx",
+    "obj": "models/wheeled-siege-tower/wheeled-siege-tower.obj",
+    "mtl": "models/wheeled-siege-tower/wheeled-siege-tower.mtl",
+    "png": "models/wheeled-siege-tower/wheeled-siege-tower.png"
+   }
+  },
+  {
+   "slug": "ballista-artillery",
+   "name_zh": "重型扭力弩炮",
+   "name_en": "Ballista Artillery",
+   "category": "攻城器械",
+   "description": "重型扭力弩炮（Ballista Artillery）：双轮带尾架木炮座、双扭绳筒、粗弓臂与弓弦、绞盘与长铁尖弩箭。静态模型，7 个 PBR 材质槽",
+   "appearance": "双轮带尾架木炮座、双扭绳筒、粗弓臂与弓弦、绞盘与长铁尖弩箭",
+   "dimensions": {
+    "x": 2.057,
+    "y": 1.817,
+    "z": 3.555,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2057.0,
+    3555.0,
+    1817.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9156,
+   "triangles": 5148,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak",
+    "wrought_iron",
+    "oak_dark",
+    "rope",
+    "oak_light",
+    "steel",
+    "cloth_white"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 94,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/ballista-artillery/ballista-artillery.glb",
+    "fbx": "models/ballista-artillery/ballista-artillery.fbx",
+    "obj": "models/ballista-artillery/ballista-artillery.obj",
+    "mtl": "models/ballista-artillery/ballista-artillery.mtl",
+    "png": "models/ballista-artillery/ballista-artillery.png"
+   }
+  },
+  {
+   "slug": "portcullis-gatehouse",
+   "name_zh": "铁闸城堡城门楼",
+   "name_en": "Portcullis Gatehouse",
+   "category": "城防建筑",
+   "description": "铁闸城堡城门楼（Portcullis Gatehouse）：石砖拱券门洞、半降锻铁格栅吊闸、内开木门、挑出箭垛与双火把。静态模型，11 个 PBR 材质槽",
+   "appearance": "石砖拱券门洞、半降锻铁格栅吊闸、内开木门、挑出箭垛与双火把",
+   "dimensions": {
+    "x": 6.6,
+    "y": 8.2,
+    "z": 4.223,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6600.0,
+    4223.0,
+    8200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 17928,
+   "triangles": 9024,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "stone_dark",
+    "stone_light",
+    "stone",
+    "granite",
+    "soot",
+    "wrought_iron",
+    "gravel",
+    "oak",
+    "oak_dark",
+    "cloth_white",
+    "fire"
+   ],
+   "emissive_materials": [
+    "fire"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 700,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/portcullis-gatehouse/portcullis-gatehouse.glb",
+    "fbx": "models/portcullis-gatehouse/portcullis-gatehouse.fbx",
+    "obj": "models/portcullis-gatehouse/portcullis-gatehouse.obj",
+    "mtl": "models/portcullis-gatehouse/portcullis-gatehouse.mtl",
+    "png": "models/portcullis-gatehouse/portcullis-gatehouse.png"
+   }
+  },
+  {
+   "slug": "castle-battlement-wall",
+   "name_zh": "城墙垛口防御段",
+   "name_en": "Castle Battlement Wall",
+   "category": "城防建筑",
+   "description": "城墙垛口防御段（Castle Battlement Wall）：石砖城墙、带十字箭孔的凹凸垛口、木马道与护栏、箭筒与箭桶。静态模型，16 个 PBR 材质槽",
+   "appearance": "石砖城墙、带十字箭孔的凹凸垛口、木马道与护栏、箭筒与箭桶",
+   "dimensions": {
+    "x": 6.0,
+    "y": 6.45,
+    "z": 2.599,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    6000.0,
+    2599.0,
+    6450.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 15332,
+   "triangles": 8170,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 16,
+   "material_names": [
+    "stone_dark",
+    "granite",
+    "stone",
+    "stone_light",
+    "soot",
+    "oak",
+    "oak_dark",
+    "pine",
+    "leather",
+    "leather_dark",
+    "oak_light",
+    "cloth_red",
+    "cloth_white",
+    "wood_end",
+    "wrought_iron",
+    "fire"
+   ],
+   "emissive_materials": [
+    "fire"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 492,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/castle-battlement-wall/castle-battlement-wall.glb",
+    "fbx": "models/castle-battlement-wall/castle-battlement-wall.fbx",
+    "obj": "models/castle-battlement-wall/castle-battlement-wall.obj",
+    "mtl": "models/castle-battlement-wall/castle-battlement-wall.mtl",
+    "png": "models/castle-battlement-wall/castle-battlement-wall.png"
+   }
+  },
+  {
+   "slug": "medieval-bombard-cannon",
+   "name_zh": "铸铁箍攻城臼炮",
+   "name_en": "Medieval Bombard Cannon",
+   "category": "攻城器械",
+   "description": "铸铁箍攻城臼炮（Medieval Bombard Cannon）：多道铁箍厚壁短炮筒、阶梯重木炮架、石炮弹堆、通条与湿刷。静态模型，11 个 PBR 材质槽",
+   "appearance": "多道铁箍厚壁短炮筒、阶梯重木炮架、石炮弹堆、通条与湿刷",
+   "dimensions": {
+    "x": 3.029,
+    "y": 1.754,
+    "z": 3.49,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3029.0,
+    3490.0,
+    1754.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10500,
+   "triangles": 6052,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 11,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "gunmetal",
+    "soot",
+    "oak_light",
+    "granite",
+    "stone",
+    "granite_dark",
+    "fur",
+    "wood_end"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 56,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/medieval-bombard-cannon/medieval-bombard-cannon.glb",
+    "fbx": "models/medieval-bombard-cannon/medieval-bombard-cannon.fbx",
+    "obj": "models/medieval-bombard-cannon/medieval-bombard-cannon.obj",
+    "mtl": "models/medieval-bombard-cannon/medieval-bombard-cannon.mtl",
+    "png": "models/medieval-bombard-cannon/medieval-bombard-cannon.png"
+   }
+  },
+  {
+   "slug": "boiling-oil-cauldron",
+   "name_zh": "城防滚油铁锅架",
+   "name_en": "Boiling Oil Cauldron",
+   "category": "城防器具",
+   "description": "城防滚油铁锅架（Boiling Oil Cauldron）：石砌炉座与炭火、锻铁大锅与热油、吊架铁链、倒油槽与长柄铁勺。静态模型，13 个 PBR 材质槽",
+   "appearance": "石砌炉座与炭火、锻铁大锅与热油、吊架铁链、倒油槽与长柄铁勺",
+   "dimensions": {
+    "x": 2.9,
+    "y": 2.1,
+    "z": 2.814,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2900.0,
+    2814.0,
+    2100.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7089,
+   "triangles": 3484,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "stone",
+    "granite",
+    "stone_light",
+    "ash",
+    "coal",
+    "ember",
+    "bark",
+    "fire",
+    "cast_iron",
+    "oil",
+    "wrought_iron",
+    "oak_dark",
+    "oak"
+   ],
+   "emissive_materials": [
+    "ember",
+    "fire"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 90,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/boiling-oil-cauldron/boiling-oil-cauldron.glb",
+    "fbx": "models/boiling-oil-cauldron/boiling-oil-cauldron.fbx",
+    "obj": "models/boiling-oil-cauldron/boiling-oil-cauldron.obj",
+    "mtl": "models/boiling-oil-cauldron/boiling-oil-cauldron.mtl",
+    "png": "models/boiling-oil-cauldron/boiling-oil-cauldron.png"
+   }
+  },
+  {
+   "slug": "wooden-chevaux-de-frise",
+   "name_zh": "木刺拒马鹿砦组",
+   "name_en": "Wooden Chevaux-de-frise",
+   "category": "城防器具",
+   "description": "木刺拒马鹿砦组（Wooden Chevaux-de-frise）：两具交叉削尖木桩拒马、铁箍与麻绳绑扎、防御沙袋堆。静态模型，6 个 PBR 材质槽",
+   "appearance": "两具交叉削尖木桩拒马、铁箍与麻绳绑扎、防御沙袋堆",
+   "dimensions": {
+    "x": 4.199,
+    "y": 1.562,
+    "z": 4.33,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    4199.0,
+    4330.0,
+    1562.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 22816,
+   "triangles": 12756,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 6,
+   "material_names": [
+    "bark",
+    "wood_end",
+    "oak_light",
+    "wrought_iron",
+    "rope",
+    "sack"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 128,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.glb",
+    "fbx": "models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.fbx",
+    "obj": "models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.obj",
+    "mtl": "models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.mtl",
+    "png": "models/wooden-chevaux-de-frise/wooden-chevaux-de-frise.png"
+   }
+  },
+  {
+   "slug": "siege-ladder-rig",
+   "name_zh": "攻城双钩云梯架",
+   "name_en": "Siege Ladder Rig",
+   "category": "攻城器械",
+   "description": "攻城双钩云梯架（Siege Ladder Rig）：7 米双梁木梯、绳绑横档、顶端铁攀墙钩、底端防滑木楔与双斜撑。静态模型，7 个 PBR 材质槽",
+   "appearance": "7 米双梁木梯、绳绑横档、顶端铁攀墙钩、底端防滑木楔与双斜撑",
+   "dimensions": {
+    "x": 1.75,
+    "y": 7.039,
+    "z": 4.372,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1750.0,
+    4372.0,
+    7039.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 11276,
+   "triangles": 5756,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 7,
+   "material_names": [
+    "oak",
+    "oak_dark",
+    "wrought_iron",
+    "oak_light",
+    "rope",
+    "bark",
+    "stone"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 89,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/siege-ladder-rig/siege-ladder-rig.glb",
+    "fbx": "models/siege-ladder-rig/siege-ladder-rig.fbx",
+    "obj": "models/siege-ladder-rig/siege-ladder-rig.obj",
+    "mtl": "models/siege-ladder-rig/siege-ladder-rig.mtl",
+    "png": "models/siege-ladder-rig/siege-ladder-rig.png"
+   }
+  },
+  {
+   "slug": "pavise-shield-wall",
+   "name_zh": "攻城防箭大木盾挡板",
+   "name_en": "Pavise Shield Wall",
+   "category": "城防器具",
+   "description": "攻城防箭大木盾挡板（Pavise Shield Wall）：三面斜撑重型大木盾、中脊、铁钉包边、几何彩纹与窥箭孔。静态模型，9 个 PBR 材质槽",
+   "appearance": "三面斜撑重型大木盾、中脊、铁钉包边、几何彩纹与窥箭孔",
+   "dimensions": {
+    "x": 2.118,
+    "y": 1.501,
+    "z": 0.794,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2118.0,
+    794.0,
+    1501.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9300,
+   "triangles": 4140,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "paint_blue",
+    "wrought_iron",
+    "steel_dark",
+    "paint_white",
+    "oak_dark",
+    "soot",
+    "paint_yellow",
+    "paint_black",
+    "paint_green"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 155,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/pavise-shield-wall/pavise-shield-wall.glb",
+    "fbx": "models/pavise-shield-wall/pavise-shield-wall.fbx",
+    "obj": "models/pavise-shield-wall/pavise-shield-wall.obj",
+    "mtl": "models/pavise-shield-wall/pavise-shield-wall.mtl",
+    "png": "models/pavise-shield-wall/pavise-shield-wall.png"
+   }
+  },
+  {
+   "slug": "command-war-tent",
+   "name_zh": "中世纪战地指挥大帐",
+   "name_en": "Command War Tent",
+   "category": "营地",
+   "description": "中世纪战地指挥大帐（Command War Tent）：红金条纹圆锥顶大帐、垂边、卷起门帘、旗杆三角旗、拉绳地钉、门口地图木桌。静态模型，15 个 PBR 材质槽",
+   "appearance": "红金条纹圆锥顶大帐、垂边、卷起门帘、旗杆三角旗、拉绳地钉、门口地图木桌",
+   "dimensions": {
+    "x": 7.126,
+    "y": 5.6,
+    "z": 7.929,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    7126.0,
+    7929.0,
+    5600.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8296,
+   "triangles": 4812,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 15,
+   "material_names": [
+    "cloth_gold",
+    "cloth_red",
+    "oak",
+    "gold_paint",
+    "cloth_blue",
+    "canvas_dark",
+    "rope",
+    "oak_dark",
+    "paper_old",
+    "paint_blue",
+    "paint_red",
+    "ink",
+    "brass",
+    "wax",
+    "flame"
+   ],
+   "emissive_materials": [
+    "flame"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 124,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/command-war-tent/command-war-tent.glb",
+    "fbx": "models/command-war-tent/command-war-tent.fbx",
+    "obj": "models/command-war-tent/command-war-tent.obj",
+    "mtl": "models/command-war-tent/command-war-tent.mtl",
+    "png": "models/command-war-tent/command-war-tent.png"
+   }
+  },
+  {
+   "slug": "arrow-supply-wagon",
+   "name_zh": "军械箭矢补给马车",
+   "name_en": "Arrow Supply Wagon",
+   "category": "载具",
+   "description": "军械箭矢补给马车（Arrow Supply Wagon）：双大辐条木轮车、装满箭束的木桶、侧挂圆盾、铁头长矛。静态模型，13 个 PBR 材质槽",
+   "appearance": "双大辐条木轮车、装满箭束的木桶、侧挂圆盾、铁头长矛",
+   "dimensions": {
+    "x": 2.24,
+    "y": 1.95,
+    "z": 5.061,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2240.0,
+    5061.0,
+    1950.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 15888,
+   "triangles": 9468,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "oak",
+    "wrought_iron",
+    "oak_dark",
+    "oak_light",
+    "wood_end",
+    "cloth_white",
+    "paint_black",
+    "steel",
+    "paint_blue",
+    "steel_dark",
+    "cloth_gold",
+    "paint_green",
+    "paint_white"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 267,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/arrow-supply-wagon/arrow-supply-wagon.glb",
+    "fbx": "models/arrow-supply-wagon/arrow-supply-wagon.fbx",
+    "obj": "models/arrow-supply-wagon/arrow-supply-wagon.obj",
+    "mtl": "models/arrow-supply-wagon/arrow-supply-wagon.mtl",
+    "png": "models/arrow-supply-wagon/arrow-supply-wagon.png"
+   }
+  },
+  {
+   "slug": "rampart-fire-brazier",
+   "name_zh": "城墙警戒铁火盆台",
+   "name_en": "Rampart Fire Brazier",
+   "category": "城防器具",
+   "description": "城墙警戒铁火盆台（Rampart Fire Brazier）：八角石座、锻铁篮、交叉木柴与红烬、自发光火焰。静态模型，9 个 PBR 材质槽",
+   "appearance": "八角石座、锻铁篮、交叉木柴与红烬、自发光火焰",
+   "dimensions": {
+    "x": 1.386,
+    "y": 2.026,
+    "z": 1.386,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1386.0,
+    1386.0,
+    2026.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 9288,
+   "triangles": 5008,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 9,
+   "material_names": [
+    "stone",
+    "stone_light",
+    "mortar",
+    "wrought_iron",
+    "bark",
+    "wood_end",
+    "ember",
+    "coal",
+    "fire"
+   ],
+   "emissive_materials": [
+    "ember",
+    "fire"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 75,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/rampart-fire-brazier/rampart-fire-brazier.glb",
+    "fbx": "models/rampart-fire-brazier/rampart-fire-brazier.fbx",
+    "obj": "models/rampart-fire-brazier/rampart-fire-brazier.obj",
+    "mtl": "models/rampart-fire-brazier/rampart-fire-brazier.mtl",
+    "png": "models/rampart-fire-brazier/rampart-fire-brazier.png"
+   }
+  },
+  {
+   "slug": "drawbridge-winch",
+   "name_zh": "吊桥手动绞盘机",
+   "name_en": "Drawbridge Winch",
+   "category": "城防器具",
+   "description": "吊桥手动绞盘机（Drawbridge Winch）：厚木基座、绞盘鼓与缠绕粗铁链、棘轮齿盘与止退爪、双摇柄。静态模型，4 个 PBR 材质槽",
+   "appearance": "厚木基座、绞盘鼓与缠绕粗铁链、棘轮齿盘与止退爪、双摇柄",
+   "dimensions": {
+    "x": 3.64,
+    "y": 1.979,
+    "z": 2.875,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    3640.0,
+    2875.0,
+    1979.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 18636,
+   "triangles": 9592,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 4,
+   "material_names": [
+    "oak_dark",
+    "oak",
+    "wrought_iron",
+    "gunmetal"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 177,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/drawbridge-winch/drawbridge-winch.glb",
+    "fbx": "models/drawbridge-winch/drawbridge-winch.fbx",
+    "obj": "models/drawbridge-winch/drawbridge-winch.obj",
+    "mtl": "models/drawbridge-winch/drawbridge-winch.mtl",
+    "png": "models/drawbridge-winch/drawbridge-winch.png"
+   }
+  },
+  {
+   "slug": "war-horn-banner-stand",
+   "name_zh": "战鼓号角与军旗台",
+   "name_en": "War Horn & Banner Stand",
+   "category": "营地",
+   "description": "战鼓号角与军旗台（War Horn & Banner Stand）：木旗架与两面燕尾几何纹战旗、三脚战鼓与鼓槌、铜号角与木托架。静态模型，13 个 PBR 材质槽",
+   "appearance": "木旗架与两面燕尾几何纹战旗、三脚战鼓与鼓槌、铜号角与木托架",
+   "dimensions": {
+    "x": 2.835,
+    "y": 3.0,
+    "z": 1.758,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2835.0,
+    1758.0,
+    3000.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7548,
+   "triangles": 3904,
+   "triangle_range": [
+    3000,
+    16000
+   ],
+   "triangle_hard_cap": 20000,
+   "within_budget": true,
+   "materials": 13,
+   "material_names": [
+    "oak_dark",
+    "gold_paint",
+    "oak",
+    "cloth_blue",
+    "cloth_gold",
+    "cloth_white",
+    "brass",
+    "cloth_green",
+    "hide",
+    "rope",
+    "oak_light",
+    "leather",
+    "copper"
+   ],
+   "emissive_materials": [],
+   "material": "PBR metallic-roughness（多材质槽，按做旧木纹/胡桃木/铸铁/锻铁/黄铜/皮革/玻璃/绿呢等分层，无贴图）；带完整 UV（TEXCOORD_0，盒式投影，1 UV 单位 = 1 米），可自行贴图",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "grounded": true,
+   "floating_islands": 0,
+   "islands": 76,
+   "uv": true,
+   "non_manifold_edges": 0,
+   "degenerate_triangles": 0,
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（不做 3D 打印水密/壁厚检查）",
+   "reimport_consistent": true,
+   "files": {
+    "glb": "models/war-horn-banner-stand/war-horn-banner-stand.glb",
+    "fbx": "models/war-horn-banner-stand/war-horn-banner-stand.fbx",
+    "obj": "models/war-horn-banner-stand/war-horn-banner-stand.obj",
+    "mtl": "models/war-horn-banner-stand/war-horn-banner-stand.mtl",
+    "png": "models/war-horn-banner-stand/war-horn-banner-stand.png"
+   }
+  }
+ ]
+}
