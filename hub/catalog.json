@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T15:04:39.536Z",
+  "generatedAt": "2026-12-21T15:21:44.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 155,
-  "modelCount": 2252,
+  "packCount": 156,
+  "modelCount": 2268,
   "formatTotals": {
-    "glb": 2252,
+    "glb": 2268,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1970,
-    "obj": 1970
+    "fbx": 1986,
+    "obj": 1986
   },
   "packs": [
     {
@@ -87915,6 +87915,633 @@
             "fbx": 108828,
             "obj": 241306,
             "mtl": 2391
+          }
+        }
+      ]
+    },
+    {
+      "id": "korean-hanji-papermaking-workshop-pack",
+      "name": "韩国韩纸工坊 3D 资产包",
+      "nameEn": "Korean Hanji Papermaking Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:21 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 110916,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-soaking-trough",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-soaking-trough",
+          "name": "楮树皮浸泡木槽",
+          "nameEn": "Paper Mulberry Bark Soaking Trough",
+          "description": "楮树皮浸泡木槽（Paper Mulberry Bark Soaking Trough）：长方形松木浸泡槽盛着清水，槽内漂着楮树皮内外层，两端压着石块，前沿靠着木桨。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 716.8,
+            "z": 783.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3836,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 129656,
+            "fbx": 111372,
+            "obj": 297921,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-steaming-cauldron",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-steaming-cauldron",
+          "name": "蒸煮楮皮大锅",
+          "nameEn": "Paper Mulberry Bark Steaming Cauldron",
+          "description": "蒸煮楮皮大锅（Paper Mulberry Bark Steaming Cauldron）：陶土灶上坐着铁锅，灶口透出炭火，锅内可见灰汁与楮皮，旁有木柴、搅拌棒与皮料捆。静态模型，6 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1234.1,
+            "y": 882.9,
+            "z": 1125.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251980,
+            "fbx": 213836,
+            "obj": 671692,
+            "mtl": 2011
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-beating-stone-table",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-beating-stone-table",
+          "name": "捶打纸浆石台",
+          "nameEn": "Pulp Beating Stone Table",
+          "description": "捶打纸浆石台（Pulp Beating Stone Table）：厚石板工作台上堆着湿纸浆与楮皮纤维，两侧放着木槌，台沿有铁刮刀。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 780.0,
+            "z": 460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 118544,
+            "fbx": 110700,
+            "obj": 300376,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-sheet-forming-bamboo-screen",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-sheet-forming-bamboo-screen",
+          "name": "抄纸竹帘",
+          "nameEn": "Hanji Sheet-Forming Bamboo Screen",
+          "description": "抄纸竹帘（Hanji Sheet-Forming Bamboo Screen）：木槽盛着纸浆，前方斜放竹帘抄纸框，帘面覆着湿韩纸，旁有木柄纸浆勺。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1060.0,
+            "y": 780.0,
+            "z": 513.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352892,
+            "fbx": 229532,
+            "obj": 847282,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-stirring-wooden-vat",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-stirring-wooden-vat",
+          "name": "纸浆搅拌木桶",
+          "nameEn": "Pulp Stirring Wooden Vat",
+          "description": "纸浆搅拌木桶（Pulp Stirring Wooden Vat）：铁箍松木大桶盛着纸浆，桶中插着木搅拌桨，旁有黄蜀葵粘液陶碗与竹柄勺。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1023.0,
+            "y": 920.0,
+            "z": 1170.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279652,
+            "fbx": 220092,
+            "obj": 732609,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/wet-hanji-press-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "wet-hanji-press-rack",
+          "name": "湿纸压榨架",
+          "nameEn": "Wet Hanji Press Rack",
+          "description": "湿纸压榨架（Wet Hanji Press Rack）：双柱木压榨架以螺杆压住湿韩纸叠与隔板，底座有接水盘，旁侧压着石块。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 700.0,
+            "z": 1718.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301964,
+            "fbx": 239980,
+            "obj": 784805,
+            "mtl": 1488
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-drying-board-wall",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-drying-board-wall",
+          "name": "韩纸晾干木板墙",
+          "nameEn": "Hanji Drying Board Wall",
+          "description": "韩纸晾干木板墙（Hanji Drying Board Wall）：木框墙上并排立着干燥木板，板上刷贴韩纸，右侧斜靠一块湿纸板，墙脚放着刷纸刷。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 2057.8,
+            "y": 430.3,
+            "z": 1840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4032,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128576,
+            "fbx": 91404,
+            "obj": 279505,
+            "mtl": 1316
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/finished-hanji-stack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "finished-hanji-stack",
+          "name": "成品韩纸叠",
+          "nameEn": "Finished Hanji Stack",
+          "description": "成品韩纸叠（Finished Hanji Stack）：木托上整齐叠放奶油色成品韩纸，顶上有折页、镇石与裁纸刀，旁有包装纸条。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 560.0,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165156,
+            "fbx": 105356,
+            "obj": 368332,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-scroll-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-scroll-rack",
+          "name": "韩纸卷轴架",
+          "nameEn": "Hanji Scroll Rack",
+          "description": "韩纸卷轴架（Hanji Scroll Rack）：三层松木架上横放韩纸卷轴，轴端有木帽，架前展开一张韩纸。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 360.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 257788,
+            "fbx": 153548,
+            "obj": 526314,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/papermaking-tool-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "papermaking-tool-rack",
+          "name": "造纸工具架",
+          "nameEn": "Papermaking Tool Rack",
+          "description": "造纸工具架（Papermaking Tool Rack）：木架挂钩上挂着木槌、纸浆桨、刷纸刷、裁刀与竹竿，层板放着陶碗、竹筛与绳卷。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 320.0,
+            "z": 1345.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 216212,
+            "fbx": 140732,
+            "obj": 481270,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-raw-bundle",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-raw-bundle",
+          "name": "楮皮原料捆",
+          "nameEn": "Paper Mulberry Bark Raw Bundles",
+          "description": "楮皮原料捆（Paper Mulberry Bark Raw Bundles）：木托上堆着三捆麻绳扎紧的楮树皮，内外皮分层可见，旁有散皮与剥皮小刀。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 620.0,
+            "z": 345.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 313772,
+            "fbx": 199276,
+            "obj": 706151,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-filtering-bamboo-sieve",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-filtering-bamboo-sieve",
+          "name": "滤浆竹筛",
+          "nameEn": "Pulp Filtering Bamboo Sieve",
+          "description": "滤浆竹筛（Pulp Filtering Bamboo Sieve）：木架上架着竹丝滤浆筛，筛面留着纸浆团，下方陶碗承接滤液，旁有竹勺与垫纸。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 500.0,
+            "z": 610.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7080,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231696,
+            "fbx": 177228,
+            "obj": 554940,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-lantern-skeleton",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-lantern-skeleton",
+          "name": "韩纸灯笼骨架",
+          "nameEn": "Hanji Lantern Skeleton",
+          "description": "韩纸灯笼骨架（Hanji Lantern Skeleton）：竹木灯笼骨架立在木座上，正面糊着韩纸，其余棱骨外露，顶有提环，旁放备用色纸。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 562.0,
+            "y": 384.0,
+            "z": 1078.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217836,
+            "fbx": 168524,
+            "obj": 517805,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-mounting-workbench",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-mounting-workbench",
+          "name": "装裱工作台",
+          "nameEn": "Hanji Mounting Workbench",
+          "description": "装裱工作台（Hanji Mounting Workbench）：松木装裱台上铺着韩纸与托纸，台上有浆糊碗、排刷、辊筒、镇尺、直尺与裁刀。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 720.0,
+            "z": 887.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167168,
+            "fbx": 128156,
+            "obj": 383906,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/workshop-wooden-door-window",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "workshop-wooden-door-window",
+          "name": "工坊木门窗",
+          "nameEn": "Workshop Wooden Door and Window",
+          "description": "工坊木门窗（Workshop Wooden Door and Window）：韩纸工坊木门与花格窗并立，窗格糊着韩纸，门上有黄铜门钮与木门槛石阶。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 350.0,
+            "z": 1960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225032,
+            "fbx": 176972,
+            "obj": 581465,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-paper-storage-cabinet",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-paper-storage-cabinet",
+          "name": "纸张储物柜",
+          "nameEn": "Hanji Paper Storage Cabinet",
+          "description": "纸张储物柜（Hanji Paper Storage Cabinet）：四屉松木柜侧格存放韩纸叠，柜顶放着纸卷与色纸，黄铜抽屉钮清晰可见。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1080.0,
+            "y": 542.0,
+            "z": 1460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 126696,
+            "fbx": 114924,
+            "obj": 291134,
+            "mtl": 1677
           }
         }
       ]

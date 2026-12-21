@@ -1,0 +1,669 @@
+[
+  {
+    "slug": "dak-bark-soaking-trough",
+    "name_zh": "楮树皮浸泡木槽",
+    "name_en": "Paper Mulberry Bark Soaking Trough",
+    "category": "设备",
+    "appearance": "长方形松木浸泡槽盛着清水，槽内漂着楮树皮内外层，两端压着石块，前沿靠着木桨。",
+    "dimensions": {
+      "x": 1.62,
+      "y": 0.783,
+      "z": 0.7168,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1620.0,
+      716.8,
+      783.0
+    ],
+    "vertices": 1980,
+    "triangles": 3836,
+    "materials": 8,
+    "emissive_materials": 0,
+    "transparent_materials": 1,
+    "material_names": [
+      "bark",
+      "bark_inner",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "stone",
+      "stone_d",
+      "water"
+    ],
+    "parts": [
+      "Bark",
+      "Tools",
+      "Trough",
+      "Water",
+      "Weights"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.png"
+  },
+  {
+    "slug": "dak-bark-steaming-cauldron",
+    "name_zh": "蒸煮楮皮大锅",
+    "name_en": "Paper Mulberry Bark Steaming Cauldron",
+    "category": "设备",
+    "appearance": "陶土灶上坐着铁锅，灶口透出炭火，锅内可见灰汁与楮皮，旁有木柴、搅拌棒与皮料捆。",
+    "dimensions": {
+      "x": 1.2341,
+      "y": 1.1257,
+      "z": 0.8829,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1234.1,
+      882.9,
+      1125.7
+    ],
+    "vertices": 4174,
+    "triangles": 8272,
+    "materials": 11,
+    "emissive_materials": 1,
+    "transparent_materials": 1,
+    "material_names": [
+      "bark",
+      "brass",
+      "clay",
+      "clay_d",
+      "fire",
+      "iron",
+      "iron_d",
+      "lye",
+      "pine",
+      "pine_d",
+      "rope"
+    ],
+    "parts": [
+      "Bark",
+      "Cauldron",
+      "Fire",
+      "Fuel",
+      "Stove",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.png"
+  },
+  {
+    "slug": "pulp-beating-stone-table",
+    "name_zh": "捶打纸浆石台",
+    "name_en": "Pulp Beating Stone Table",
+    "category": "设备",
+    "appearance": "厚石板工作台上堆着湿纸浆与楮皮纤维，两侧放着木槌，台沿有铁刮刀。",
+    "dimensions": {
+      "x": 1.18,
+      "y": 0.46,
+      "z": 0.78,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1180.0,
+      780.0,
+      460.0
+    ],
+    "vertices": 1868,
+    "triangles": 3664,
+    "materials": 9,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bark_inner",
+      "hanji_wet",
+      "iron",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "pulp",
+      "stone",
+      "stone_d"
+    ],
+    "parts": [
+      "Fiber",
+      "Pulp",
+      "Table",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.png"
+  },
+  {
+    "slug": "hanji-sheet-forming-bamboo-screen",
+    "name_zh": "抄纸竹帘",
+    "name_en": "Hanji Sheet-Forming Bamboo Screen",
+    "category": "工具",
+    "appearance": "木槽盛着纸浆，前方斜放竹帘抄纸框，帘面覆着湿韩纸，旁有木柄纸浆勺。",
+    "dimensions": {
+      "x": 1.06,
+      "y": 0.5139,
+      "z": 0.78,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1060.0,
+      780.0,
+      513.9
+    ],
+    "vertices": 6024,
+    "triangles": 11868,
+    "materials": 7,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "bamboo_d",
+      "hanji_wet",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "pulp"
+    ],
+    "parts": [
+      "Handles",
+      "Screen",
+      "Sheet",
+      "Tools",
+      "Vat"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.png"
+  },
+  {
+    "slug": "pulp-stirring-wooden-vat",
+    "name_zh": "纸浆搅拌木桶",
+    "name_en": "Pulp Stirring Wooden Vat",
+    "category": "设备",
+    "appearance": "铁箍松木大桶盛着纸浆，桶中插着木搅拌桨，旁有黄蜀葵粘液陶碗与竹柄勺。",
+    "dimensions": {
+      "x": 1.023,
+      "y": 1.1709,
+      "z": 0.92,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1023.0,
+      920.0,
+      1170.9
+    ],
+    "vertices": 4818,
+    "triangles": 9600,
+    "materials": 9,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "clay",
+      "hanji_wet",
+      "iron",
+      "paste",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "pulp"
+    ],
+    "parts": [
+      "Mucilage",
+      "Stand",
+      "Tools",
+      "Vat"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.png"
+  },
+  {
+    "slug": "wet-hanji-press-rack",
+    "name_zh": "湿纸压榨架",
+    "name_en": "Wet Hanji Press Rack",
+    "category": "设备",
+    "appearance": "双柱木压榨架以螺杆压住湿韩纸叠与隔板，底座有接水盘，旁侧压着石块。",
+    "dimensions": {
+      "x": 1.1,
+      "y": 1.718,
+      "z": 0.7,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1100.0,
+      700.0,
+      1718.0
+    ],
+    "vertices": 5428,
+    "triangles": 10748,
+    "materials": 8,
+    "emissive_materials": 0,
+    "transparent_materials": 1,
+    "material_names": [
+      "hanji",
+      "hanji_wet",
+      "iron",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "stone",
+      "water"
+    ],
+    "parts": [
+      "Frame",
+      "Press",
+      "Screw",
+      "Sheets",
+      "Tray",
+      "Weights"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.png"
+  },
+  {
+    "slug": "hanji-drying-board-wall",
+    "name_zh": "韩纸晾干木板墙",
+    "name_en": "Hanji Drying Board Wall",
+    "category": "晾晒",
+    "appearance": "木框墙上并排立着干燥木板，板上刷贴韩纸，右侧斜靠一块湿纸板，墙脚放着刷纸刷。",
+    "dimensions": {
+      "x": 2.0578,
+      "y": 1.84,
+      "z": 0.4303,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      2057.8,
+      430.3,
+      1840.0
+    ],
+    "vertices": 2058,
+    "triangles": 4032,
+    "materials": 7,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "hanji",
+      "hanji_aged",
+      "hanji_wet",
+      "paulownia",
+      "pine",
+      "pine_d"
+    ],
+    "parts": [
+      "Boards",
+      "Sheets",
+      "Tools",
+      "Wall"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.png"
+  },
+  {
+    "slug": "finished-hanji-stack",
+    "name_zh": "成品韩纸叠",
+    "name_en": "Finished Hanji Stack",
+    "category": "成品",
+    "appearance": "木托上整齐叠放奶油色成品韩纸，顶上有折页、镇石与裁纸刀，旁有包装纸条。",
+    "dimensions": {
+      "x": 0.78,
+      "y": 0.23,
+      "z": 0.56,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      780.0,
+      560.0,
+      230.0
+    ],
+    "vertices": 2672,
+    "triangles": 5244,
+    "materials": 8,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "cloth",
+      "hanji",
+      "hanji_aged",
+      "hanji_blue",
+      "hanji_red",
+      "iron",
+      "pine_d",
+      "stone"
+    ],
+    "parts": [
+      "Base",
+      "Stack",
+      "Tools",
+      "Weight"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.png"
+  },
+  {
+    "slug": "hanji-scroll-rack",
+    "name_zh": "韩纸卷轴架",
+    "name_en": "Hanji Scroll Rack",
+    "category": "陈设",
+    "appearance": "三层松木架上横放韩纸卷轴，轴端有木帽，架前展开一张韩纸。",
+    "dimensions": {
+      "x": 1.2,
+      "y": 1.31,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1200.0,
+      360.0,
+      1310.0
+    ],
+    "vertices": 3546,
+    "triangles": 6864,
+    "materials": 5,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "hanji",
+      "hanji_aged",
+      "paulownia",
+      "pine",
+      "pine_d"
+    ],
+    "parts": [
+      "Rack",
+      "Scrolls"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.png"
+  },
+  {
+    "slug": "papermaking-tool-rack",
+    "name_zh": "造纸工具架",
+    "name_en": "Papermaking Tool Rack",
+    "category": "工具",
+    "appearance": "木架挂钩上挂着木槌、纸浆桨、刷纸刷、裁刀与竹竿，层板放着陶碗、竹筛与绳卷。",
+    "dimensions": {
+      "x": 1.05,
+      "y": 1.345,
+      "z": 0.32,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1050.0,
+      320.0,
+      1345.0
+    ],
+    "vertices": 3364,
+    "triangles": 6632,
+    "materials": 10,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "bamboo_d",
+      "clay",
+      "hanji",
+      "hanji_aged",
+      "iron",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "rope"
+    ],
+    "parts": [
+      "Hooks",
+      "Rack",
+      "Shelf",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.png"
+  },
+  {
+    "slug": "dak-bark-raw-bundle",
+    "name_zh": "楮皮原料捆",
+    "name_en": "Paper Mulberry Bark Raw Bundles",
+    "category": "原料",
+    "appearance": "木托上堆着三捆麻绳扎紧的楮树皮，内外皮分层可见，旁有散皮与剥皮小刀。",
+    "dimensions": {
+      "x": 0.95,
+      "y": 0.345,
+      "z": 0.62,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      950.0,
+      620.0,
+      345.0
+    ],
+    "vertices": 4822,
+    "triangles": 9380,
+    "materials": 6,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bark",
+      "bark_inner",
+      "iron",
+      "pine",
+      "pine_d",
+      "rope"
+    ],
+    "parts": [
+      "Bark",
+      "Pallet",
+      "Ties",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.png"
+  },
+  {
+    "slug": "pulp-filtering-bamboo-sieve",
+    "name_zh": "滤浆竹筛",
+    "name_en": "Pulp Filtering Bamboo Sieve",
+    "category": "工具",
+    "appearance": "木架上架着竹丝滤浆筛，筛面留着纸浆团，下方陶碗承接滤液，旁有竹勺与垫纸。",
+    "dimensions": {
+      "x": 0.7,
+      "y": 0.61,
+      "z": 0.5,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      700.0,
+      500.0,
+      610.0
+    ],
+    "vertices": 3620,
+    "triangles": 7080,
+    "materials": 9,
+    "emissive_materials": 0,
+    "transparent_materials": 1,
+    "material_names": [
+      "bamboo",
+      "bamboo_d",
+      "clay",
+      "clay_d",
+      "hanji",
+      "pine",
+      "pine_d",
+      "pulp",
+      "water"
+    ],
+    "parts": [
+      "Bowl",
+      "Pulp",
+      "Sieve",
+      "Stand",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.png"
+  },
+  {
+    "slug": "hanji-lantern-skeleton",
+    "name_zh": "韩纸灯笼骨架",
+    "name_en": "Hanji Lantern Skeleton",
+    "category": "陈设",
+    "appearance": "竹木灯笼骨架立在木座上，正面糊着韩纸，其余棱骨外露，顶有提环，旁放备用色纸。",
+    "dimensions": {
+      "x": 0.562,
+      "y": 1.078,
+      "z": 0.384,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      562.0,
+      384.0,
+      1078.0
+    ],
+    "vertices": 3332,
+    "triangles": 6532,
+    "materials": 9,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "bamboo_d",
+      "hanji",
+      "hanji_aged",
+      "hanji_red",
+      "iron",
+      "lacquer",
+      "pine",
+      "pine_d"
+    ],
+    "parts": [
+      "Frame",
+      "Paper",
+      "Stand"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.png"
+  },
+  {
+    "slug": "hanji-mounting-workbench",
+    "name_zh": "装裱工作台",
+    "name_en": "Hanji Mounting Workbench",
+    "category": "家具",
+    "appearance": "松木装裱台上铺着韩纸与托纸，台上有浆糊碗、排刷、辊筒、镇尺、直尺与裁刀。",
+    "dimensions": {
+      "x": 1.35,
+      "y": 0.887,
+      "z": 0.72,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1350.0,
+      720.0,
+      887.0
+    ],
+    "vertices": 2710,
+    "triangles": 5344,
+    "materials": 12,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "clay",
+      "hanji",
+      "hanji_aged",
+      "hanji_blue",
+      "iron",
+      "paste",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "stone",
+      "stone_d"
+    ],
+    "parts": [
+      "Bench",
+      "Sheet",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.png"
+  },
+  {
+    "slug": "workshop-wooden-door-window",
+    "name_zh": "工坊木门窗",
+    "name_en": "Workshop Wooden Door and Window",
+    "category": "建筑",
+    "appearance": "韩纸工坊木门与花格窗并立，窗格糊着韩纸，门上有黄铜门钮与木门槛石阶。",
+    "dimensions": {
+      "x": 1.7,
+      "y": 1.96,
+      "z": 0.35,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1700.0,
+      350.0,
+      1960.0
+    ],
+    "vertices": 4036,
+    "triangles": 7964,
+    "materials": 8,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "brass",
+      "hanji",
+      "hanji_aged",
+      "lacquer",
+      "paulownia",
+      "pine",
+      "pine_d",
+      "stone"
+    ],
+    "parts": [
+      "Decor",
+      "Door",
+      "Frame",
+      "Panes",
+      "Window"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.png"
+  },
+  {
+    "slug": "hanji-paper-storage-cabinet",
+    "name_zh": "纸张储物柜",
+    "name_en": "Hanji Paper Storage Cabinet",
+    "category": "家具",
+    "appearance": "四屉松木柜侧格存放韩纸叠，柜顶放着纸卷与色纸，黄铜抽屉钮清晰可见。",
+    "dimensions": {
+      "x": 1.08,
+      "y": 1.46,
+      "z": 0.542,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1080.0,
+      542.0,
+      1460.0
+    ],
+    "vertices": 1976,
+    "triangles": 3856,
+    "materials": 9,
+    "emissive_materials": 0,
+    "transparent_materials": 0,
+    "material_names": [
+      "bamboo",
+      "brass",
+      "hanji",
+      "hanji_aged",
+      "hanji_blue",
+      "hanji_red",
+      "paulownia",
+      "pine",
+      "pine_d"
+    ],
+    "parts": [
+      "Cabinet",
+      "Drawers",
+      "Paper",
+      "Tools"
+    ],
+    "preview": "/agent/repos/3d-asset-library/korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.png"
+  }
+]
