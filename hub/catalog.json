@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:11:59.000Z",
+  "generatedAt": "2026-12-21T14:38:32.606Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 150,
-  "modelCount": 2172,
+  "packCount": 151,
+  "modelCount": 2188,
   "formatTotals": {
-    "glb": 2172,
+    "glb": 2188,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1890,
-    "obj": 1890
+    "fbx": 1906,
+    "obj": 1906
   },
   "packs": [
     {
@@ -84780,6 +84780,633 @@
             "fbx": 132732,
             "obj": 261170,
             "mtl": 1846
+          }
+        }
+      ]
+    },
+    {
+      "id": "indian-block-printing-workshop-pack",
+      "name": "印度木版印花工坊 3D 资产包",
+      "nameEn": "Indian Block Printing Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:37 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 111644,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indian-block-printing-workshop-pack/carved-sheesham-printing-blocks",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "carved-sheesham-printing-blocks",
+          "name": "雕花黄檀木印版组",
+          "nameEn": "Carved Sheesham Printing Blocks",
+          "description": "雕花黄檀木印版组（Carved Sheesham Printing Blocks）：黄檀木托盘上立着雕花木印版，正面可见佩斯利与花瓣浮雕，旁边还有方形、边饰与小型填花印版。静态模型，2 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 720,
+            "y": 420,
+            "z": 256,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/carved-sheesham-printing-blocks/carved-sheesham-printing-blocks.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/carved-sheesham-printing-blocks/carved-sheesham-printing-blocks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/carved-sheesham-printing-blocks/carved-sheesham-printing-blocks.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/carved-sheesham-printing-blocks/carved-sheesham-printing-blocks.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/carved-sheesham-printing-blocks/carved-sheesham-printing-blocks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287452,
+            "fbx": 311116,
+            "obj": 659179,
+            "mtl": 595
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/padded-block-printing-table",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "padded-block-printing-table",
+          "name": "垫布印花工作台",
+          "nameEn": "Padded Block Printing Table",
+          "description": "垫布印花工作台（Padded Block Printing Table）：黄檀木长桌上铺着多层棉垫与待印坯布，布面有靛蓝、茜红与姜黄圆点花纹，右侧放着木印版、木槌与靛蓝碟。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1700,
+            "y": 780,
+            "z": 971,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13058,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/padded-block-printing-table/padded-block-printing-table.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/padded-block-printing-table/padded-block-printing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/padded-block-printing-table/padded-block-printing-table.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/padded-block-printing-table/padded-block-printing-table.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/padded-block-printing-table/padded-block-printing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 422728,
+            "fbx": 371708,
+            "obj": 959141,
+            "mtl": 1864
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/indigo-madder-dye-vats",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "indigo-madder-dye-vats",
+          "name": "靛蓝与茜草染料缸",
+          "nameEn": "Indigo and Madder Dye Vats",
+          "description": "靛蓝与茜草染料缸（Indigo and Madder Dye Vats）：石台上并排放着陶土靛蓝缸与紫铜茜草缸，缸口可见染液，竹竿斜插其中，靛蓝缸边垂着浸染布。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1460,
+            "y": 960,
+            "z": 1193.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5990,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 203328,
+            "fbx": 231788,
+            "obj": 473459,
+            "mtl": 2213
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/bamboo-cloth-drying-rack",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "bamboo-cloth-drying-rack",
+          "name": "竹木晾布架",
+          "nameEn": "Bamboo Cloth Drying Rack",
+          "description": "竹木晾布架（Bamboo Cloth Drying Rack）：竹竿晾架上垂挂靛蓝、茜红与米色印花布，布面有圆点花纹，木脚与横杆结构清楚。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1880,
+            "y": 550,
+            "z": 1530,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214372,
+            "fbx": 168716,
+            "obj": 462998,
+            "mtl": 1139
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/handblock-printed-cloth-rolls",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "handblock-printed-cloth-rolls",
+          "name": "木版印花布匹卷",
+          "nameEn": "Handblock Printed Cloth Rolls",
+          "description": "木版印花布匹卷（Handblock Printed Cloth Rolls）：木板上叠放靛蓝、茜红、米色、姜黄与黑铁色印花布卷，前方展开一段带圆点花纹的坯布。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "布料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1230,
+            "y": 675,
+            "z": 320,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/handblock-printed-cloth-rolls/handblock-printed-cloth-rolls.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/handblock-printed-cloth-rolls/handblock-printed-cloth-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/handblock-printed-cloth-rolls/handblock-printed-cloth-rolls.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/handblock-printed-cloth-rolls/handblock-printed-cloth-rolls.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/handblock-printed-cloth-rolls/handblock-printed-cloth-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196392,
+            "fbx": 169132,
+            "obj": 372946,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/natural-dye-pigment-jars",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "natural-dye-pigment-jars",
+          "name": "天然染料颜料罐组",
+          "nameEn": "Natural Dye Pigment Jars",
+          "description": "天然染料颜料罐组（Natural Dye Pigment Jars）：木托盘上排列陶罐与黄铜罐，分别盛靛蓝、茜草、姜黄、铁黑、石榴皮与明矾，旁有黄铜小勺。静态模型，2 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 951.8,
+            "y": 520,
+            "z": 209.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12358,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/natural-dye-pigment-jars/natural-dye-pigment-jars.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/natural-dye-pigment-jars/natural-dye-pigment-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/natural-dye-pigment-jars/natural-dye-pigment-jars.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/natural-dye-pigment-jars/natural-dye-pigment-jars.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/natural-dye-pigment-jars/natural-dye-pigment-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 422240,
+            "fbx": 447772,
+            "obj": 944701,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/wooden-block-storage-rack",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "wooden-block-storage-rack",
+          "name": "木印版存放架",
+          "nameEn": "Wooden Block Storage Rack",
+          "description": "木印版存放架（Wooden Block Storage Rack）：黄檀木四层架上立放多枚雕花木印版，正面朝外露出花纹，顶层另放小型填花印。静态模型，2 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1200,
+            "y": 400,
+            "z": 1504,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14316,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/wooden-block-storage-rack/wooden-block-storage-rack.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/wooden-block-storage-rack/wooden-block-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/wooden-block-storage-rack/wooden-block-storage-rack.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/wooden-block-storage-rack/wooden-block-storage-rack.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/wooden-block-storage-rack/wooden-block-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 532792,
+            "fbx": 518060,
+            "obj": 1147451,
+            "mtl": 595
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/copper-dye-boiling-hearth",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "copper-dye-boiling-hearth",
+          "name": "铜锅煮染灶台",
+          "nameEn": "Copper Dye Boiling Hearth",
+          "description": "铜锅煮染灶台（Copper Dye Boiling Hearth）：陶土灶上坐着紫铜煮染锅，灶口透出炭火，锅内是茜草染液，旁边有柴堆、铜勺与石垫。静态模型，4 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1052.6,
+            "y": 814.8,
+            "z": 800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5204,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/copper-dye-boiling-hearth/copper-dye-boiling-hearth.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/copper-dye-boiling-hearth/copper-dye-boiling-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/copper-dye-boiling-hearth/copper-dye-boiling-hearth.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/copper-dye-boiling-hearth/copper-dye-boiling-hearth.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/copper-dye-boiling-hearth/copper-dye-boiling-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 185908,
+            "fbx": 217660,
+            "obj": 440365,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/printing-mallet-and-chisels",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "printing-mallet-and-chisels",
+          "name": "印花木槌与雕版凿",
+          "nameEn": "Printing Mallet and Carving Chisels",
+          "description": "印花木槌与雕版凿（Printing Mallet and Carving Chisels）：木案上放着印花木槌、敲印小槌、一排雕版凿与半成品雕花木印，黄铜箍与铁刃可辨。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 815.8,
+            "y": 480,
+            "z": 174,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/printing-mallet-and-chisels/printing-mallet-and-chisels.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/printing-mallet-and-chisels/printing-mallet-and-chisels.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/printing-mallet-and-chisels/printing-mallet-and-chisels.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/printing-mallet-and-chisels/printing-mallet-and-chisels.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/printing-mallet-and-chisels/printing-mallet-and-chisels.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 143956,
+            "fbx": 159276,
+            "obj": 291065,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/alum-mordant-bucket-set",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "alum-mordant-bucket-set",
+          "name": "明矾媒染木桶组",
+          "nameEn": "Alum Mordant Bucket Set",
+          "description": "明矾媒染木桶组（Alum Mordant Bucket Set）：木栈板上三只铁箍木桶分别盛明矾与诃子媒染液，配黄铜量杯、木勺与待媒染坯布。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1050,
+            "y": 620,
+            "z": 532,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9010,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/alum-mordant-bucket-set/alum-mordant-bucket-set.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/alum-mordant-bucket-set/alum-mordant-bucket-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/alum-mordant-bucket-set/alum-mordant-bucket-set.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/alum-mordant-bucket-set/alum-mordant-bucket-set.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/alum-mordant-bucket-set/alum-mordant-bucket-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332316,
+            "fbx": 345148,
+            "obj": 688325,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/cloth-rinsing-stone-trough",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "cloth-rinsing-stone-trough",
+          "name": "石槽漂洗工位",
+          "nameEn": "Cloth Rinsing Stone Trough",
+          "description": "石槽漂洗工位（Cloth Rinsing Stone Trough）：砂岩漂洗槽盛着清水，槽中漂着靛蓝印花布，旁有竹柄木桨与木水桶。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1595,
+            "y": 910,
+            "z": 617.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3742,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/cloth-rinsing-stone-trough/cloth-rinsing-stone-trough.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/cloth-rinsing-stone-trough/cloth-rinsing-stone-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/cloth-rinsing-stone-trough/cloth-rinsing-stone-trough.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/cloth-rinsing-stone-trough/cloth-rinsing-stone-trough.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/cloth-rinsing-stone-trough/cloth-rinsing-stone-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140060,
+            "fbx": 161868,
+            "obj": 285498,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/finished-sari-display-stand",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "finished-sari-display-stand",
+          "name": "成品印花纱丽展示架",
+          "nameEn": "Finished Printed Sari Display Stand",
+          "description": "成品印花纱丽展示架（Finished Printed Sari Display Stand）：黄檀木立架上悬挂靛蓝、茜红与米色印花纱丽/披肩，边饰、圆点花与 pallu 下摆清晰。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1200,
+            "y": 420,
+            "z": 1620,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/finished-sari-display-stand/finished-sari-display-stand.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/finished-sari-display-stand/finished-sari-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/finished-sari-display-stand/finished-sari-display-stand.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/finished-sari-display-stand/finished-sari-display-stand.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/finished-sari-display-stand/finished-sari-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 195600,
+            "fbx": 161516,
+            "obj": 434453,
+            "mtl": 1322
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/pigment-grinding-sil-batta",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "pigment-grinding-sil-batta",
+          "name": "石磨颜料研磨台",
+          "nameEn": "Pigment Grinding Sil Batta",
+          "description": "石磨颜料研磨台（Pigment Grinding Sil Batta）：印度传统 sil-batta 石磨上放着研磨石辊与靛蓝、茜红、姜黄颜料糊，两侧陶碗盛干颜料。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 771.4,
+            "y": 576.7,
+            "z": 200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3296,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/pigment-grinding-sil-batta/pigment-grinding-sil-batta.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/pigment-grinding-sil-batta/pigment-grinding-sil-batta.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/pigment-grinding-sil-batta/pigment-grinding-sil-batta.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/pigment-grinding-sil-batta/pigment-grinding-sil-batta.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/pigment-grinding-sil-batta/pigment-grinding-sil-batta.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 117980,
+            "fbx": 141644,
+            "obj": 264849,
+            "mtl": 1675
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/workshop-printing-stool",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "workshop-printing-stool",
+          "name": "工坊印花矮凳",
+          "nameEn": "Workshop Printing Stool",
+          "description": "工坊印花矮凳（Workshop Printing Stool）：三足黄檀木矮凳上叠着靛蓝印花坐垫布，旁有小圆几、雕花木印与茜草染料杯。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 886.4,
+            "y": 464,
+            "z": 448.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6556,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/workshop-printing-stool/workshop-printing-stool.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/workshop-printing-stool/workshop-printing-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/workshop-printing-stool/workshop-printing-stool.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/workshop-printing-stool/workshop-printing-stool.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/workshop-printing-stool/workshop-printing-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 227220,
+            "fbx": 235404,
+            "obj": 522117,
+            "mtl": 1316
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/dabu-mud-resist-tray",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "dabu-mud-resist-tray",
+          "name": "达布泥浆防染盘",
+          "nameEn": "Dabu Mud Resist Tray",
+          "description": "达布泥浆防染盘（Dabu Mud Resist Tray）：巴格鲁达布工艺托盘盛着防染泥浆，配雕花达布印版、竹柄泥刷、刮刀与麦壳粉碗。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 792.6,
+            "y": 505,
+            "z": 240,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5930,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/dabu-mud-resist-tray/dabu-mud-resist-tray.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/dabu-mud-resist-tray/dabu-mud-resist-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/dabu-mud-resist-tray/dabu-mud-resist-tray.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/dabu-mud-resist-tray/dabu-mud-resist-tray.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/dabu-mud-resist-tray/dabu-mud-resist-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211828,
+            "fbx": 231324,
+            "obj": 477894,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "indian-block-printing-workshop-pack/workshop-sheesham-storage-cabinet",
+          "packId": "indian-block-printing-workshop-pack",
+          "packName": "印度木版印花工坊 3D 资产包",
+          "slug": "workshop-sheesham-storage-cabinet",
+          "name": "黄檀木工坊储物柜",
+          "nameEn": "Workshop Sheesham Storage Cabinet",
+          "description": "黄檀木工坊储物柜（Workshop Sheesham Storage Cabinet）：四屉黄檀木柜顶上叠放印花布与雕花木印，侧边垂着靛蓝布，黄铜抽屉钮与油灯可辨。静态模型，4 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火与油灯为自发光，水面为半透明）",
+          "dimensions": {
+            "x": 1080,
+            "y": 532,
+            "z": 1511,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-workshop-pack/models/workshop-sheesham-storage-cabinet/workshop-sheesham-storage-cabinet.png",
+          "formats": {
+            "glb": "../indian-block-printing-workshop-pack/models/workshop-sheesham-storage-cabinet/workshop-sheesham-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-workshop-pack/models/workshop-sheesham-storage-cabinet/workshop-sheesham-storage-cabinet.fbx",
+            "obj": "../indian-block-printing-workshop-pack/models/workshop-sheesham-storage-cabinet/workshop-sheesham-storage-cabinet.obj",
+            "mtl": "../indian-block-printing-workshop-pack/models/workshop-sheesham-storage-cabinet/workshop-sheesham-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 136000,
+            "fbx": 156668,
+            "obj": 283801,
+            "mtl": 1678
           }
         }
       ]
