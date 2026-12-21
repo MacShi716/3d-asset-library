@@ -1,8 +1,8 @@
 # norwegian-wooden-boatbuilding-workshop-pack QA Report
 
-- Generated: 2026-12-22 01:18 CST
+- Generated: 2026-12-22 01:46 CST
 - Models: 16
-- Triangles total: 83564
+- Triangles total: 84332
 - All pass: True
 
 | slug | tris | grounded | origin | budget | reimport | preview |
@@ -14,7 +14,7 @@
 | pine-plank-storage-rack | 9964 | True | True | True | True | True |
 | copper-rivet-and-washer-tool-box | 4408 | True | True | True | True | True |
 | oar-carving-workbench | 3844 | True | True | True | True | True |
-| finished-oar-pair-display-rack | 4100 | True | True | True | True | True |
+| finished-oar-pair-display-rack | 4868 | True | True | True | True | True |
 | pine-tar-bucket-and-brush-set | 4328 | True | True | True | True | True |
 | hemp-rope-and-rigging-winder | 3872 | True | True | True | True | True |
 | linen-sail-folding-table | 5268 | True | True | True | True | True |
@@ -34,6 +34,8 @@
 - Front faces glTF +Z; preview camera looks from the front three-quarter view
 
 ## Known simplifications
+
+- 成品双桨展示架的麻绳绑扎用贴合桨杆与横杆的圆环表示，已复核 `LashTop` / `LashMid` 与桨杆、横杆相交，无悬空绑扎环
 
 - 搭接板船体用分站截面放样的舷板条表示，没有真实捻缝、苔藓填缝与船壳放样线
 - 铜铆钉用短圆柱表示，没有垫圈翻边、冲孔毛刺与铆接变形

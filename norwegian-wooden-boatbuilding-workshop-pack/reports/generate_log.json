@@ -740,8 +740,8 @@
   {
     "slug": "finished-oar-pair-display-rack",
     "name_zh": "成品双桨展示架",
-    "triangles": 4100,
-    "vertices": 2096,
+    "triangles": 4868,
+    "vertices": 2480,
     "materials": [
       "copper",
       "hemp",
@@ -755,7 +755,10 @@
     "parts": [
       "Base",
       "LashMid",
+      "LashMidR",
+      "LashSteer",
       "LashTop",
+      "LashTopR",
       "LowBar",
       "MidBar",
       "OarBlade0",
@@ -798,12 +801,12 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 4100,
-      "fbx_triangles": 4100,
-      "obj_triangles": 4100,
-      "obj_reimport_triangles": 4100,
+      "glb_triangles": 4868,
+      "fbx_triangles": 4868,
+      "obj_triangles": 4868,
+      "obj_reimport_triangles": 4868,
       "degenerate_faces": 0,
-      "preview_luma": 0.7463,
+      "preview_luma": 0.7466,
       "bbox_min": [
         -0.55,
         -0.1981,

@@ -3,7 +3,7 @@
  "title_zh": "挪威传统木船工坊 3D 资产包",
  "title_en": "Norwegian Wooden Boatbuilding Workshop 3D Asset Pack",
  "version": "1.0",
- "generated": "2026-12-22 01:18 CST",
+ "generated": "2026-12-22 01:46 CST",
  "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
@@ -12,7 +12,7 @@
  "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
  "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
  "count": 16,
- "triangles_total": 83564,
+ "triangles_total": 84332,
  "formats": [
   "glb",
   "fbx",
@@ -1010,7 +1010,7 @@
    "name_zh": "成品双桨展示架",
    "name_en": "Finished Oar Pair Display Rack",
    "category": "展示",
-   "description": "成品双桨展示架（Finished Oar Pair Display Rack）：立式木架上展示一对成品船桨和一支舵桨，桨杆用麻绳绑扎，桨叶朝前。静态模型，27 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "description": "成品双桨展示架（Finished Oar Pair Display Rack）：立式木架上展示一对成品船桨和一支舵桨，桨杆用麻绳绑扎，桨叶朝前。静态模型，30 个部件、8 种 PBR 材质（含 0 种自发光）",
    "appearance": "立式木架上展示一对成品船桨和一支舵桨，桨杆用麻绳绑扎，桨叶朝前。",
    "dimensions": {
     "x": 1.1,
@@ -1025,8 +1025,8 @@
     1550.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
-   "vertices": 2096,
-   "triangles": 4100,
+   "vertices": 2480,
+   "triangles": 4868,
    "triangle_budget": 12000,
    "within_budget": true,
    "materials": 8,
@@ -1047,7 +1047,10 @@
    "parts": [
     "Base",
     "LashMid",
+    "LashMidR",
+    "LashSteer",
     "LashTop",
+    "LashTopR",
     "LowBar",
     "MidBar",
     "OarBlade0",
@@ -1101,12 +1104,12 @@
     "reimport_glb_fbx_obj": true
    },
    "qa_detail": {
-    "glb_triangles": 4100,
-    "fbx_triangles": 4100,
-    "obj_triangles": 4100,
-    "obj_reimport_triangles": 4100,
+    "glb_triangles": 4868,
+    "fbx_triangles": 4868,
+    "obj_triangles": 4868,
+    "obj_reimport_triangles": 4868,
     "degenerate_faces": 0,
-    "preview_luma": 0.7463,
+    "preview_luma": 0.7466,
     "bbox_min": [
      -0.55,
      -0.1981,

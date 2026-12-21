@@ -1,6 +1,6 @@
 # 挪威传统木船工坊 3D 资产包（norwegian-wooden-boatbuilding-workshop-pack）
 
-16 个原创程序化建模的挪威峡湾传统搭接板木船（Oselvar / Clinker boat）造船工坊静态模型（合计 83564 三角面），单位米、底面贴齐 y=0、原点在底面中心、正面朝 +Z。
+16 个原创程序化建模的挪威峡湾传统搭接板木船（Oselvar / Clinker boat）造船工坊静态模型（合计 84332 三角面），单位米、底面贴齐 y=0、原点在底面中心、正面朝 +Z。
 
 - 格式：每个模型 models/<slug>/ 下有 .glb（首选）、.fbx（Unity/Unreal）、.obj + .mtl、.png 预览（1024²）
 - 材质：PBR metallic-roughness 多材质槽（松木、橡木、松焦油、铜铆钉、铁件、麻绳、麻布船帆等），无贴图
@@ -16,7 +16,7 @@
 | pine-plank-storage-rack | 松木船板存放架 | 1.61×1.41×0.56 | 9964 |
 | copper-rivet-and-washer-tool-box | 铜铆钉与垫圈工具盒 | 0.58×0.48×0.59 | 4408 |
 | oar-carving-workbench | 船桨雕刻工作台 | 1.46×0.95×1.07 | 3844 |
-| finished-oar-pair-display-rack | 成品双桨展示架 | 1.10×1.55×0.40 | 4100 |
+| finished-oar-pair-display-rack | 成品双桨展示架 | 1.10×1.55×0.40 | 4868 |
 | pine-tar-bucket-and-brush-set | 松焦油涂刷桶与刷组 | 0.73×0.56×0.49 | 4328 |
 | hemp-rope-and-rigging-winder | 麻绳与帆索绕线架 | 0.79×0.82×0.76 | 3872 |
 | linen-sail-folding-table | 麻布船帆折叠台 | 1.62×0.94×0.92 | 5268 |
