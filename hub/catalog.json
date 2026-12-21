@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-17T08:35:43.000Z",
+  "generatedAt": "2026-12-21T05:35:05.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 131,
-  "modelCount": 1868,
+  "packCount": 132,
+  "modelCount": 1884,
   "formatTotals": {
-    "glb": 1868,
+    "glb": 1884,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1586,
-    "obj": 1586
+    "fbx": 1602,
+    "obj": 1602
   },
   "packs": [
     {
@@ -72867,6 +72867,633 @@
             "fbx": 140956,
             "obj": 311160,
             "mtl": 2026
+          }
+        }
+      ]
+    },
+    {
+      "id": "arctic-icebreaker-research-pack",
+      "name": "北极破冰科考船与极地冰原监测站 3D 资产包",
+      "nameEn": "Arctic Icebreaker & Polar Research Station 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 13:28 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 101138,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "arctic-icebreaker-research-pack/icebreaker-research-vessel",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "icebreaker-research-vessel",
+          "name": "北极破冰科考船主体",
+          "nameEn": "Arctic Icebreaker Research Vessel",
+          "description": "北极破冰科考船主体（Arctic Icebreaker Research Vessel）：红色破冰船体配白色舷侧带与深灰船艏柱，深蓝色甲板与白色栏杆，三层白色上层建筑与橙色饰带、发光舷窗，前倾窗驾驶台与两侧翼桥，红白烟囱，带雷达、卫星罩与红色航标灯的桅杆，两舷橙色封闭救生艇与吊架，艉部橙色 A 型科考吊架与绞车，前甲板黄色起重机与锚绞盘。静态模型，9 个部件、15 种 PBR 材质（含 2 种自发光）",
+          "category": "船舶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 6400,
+            "y": 16664.9,
+            "z": 12150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/icebreaker-research-vessel/icebreaker-research-vessel.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/icebreaker-research-vessel/icebreaker-research-vessel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/icebreaker-research-vessel/icebreaker-research-vessel.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/icebreaker-research-vessel/icebreaker-research-vessel.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/icebreaker-research-vessel/icebreaker-research-vessel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 269156,
+            "fbx": 159164,
+            "obj": 349978,
+            "mtl": 2747
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/polar-radar-weather-dome",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "polar-radar-weather-dome",
+          "name": "极地雷达气象穹顶",
+          "nameEn": "Polar Radar Weather Dome",
+          "description": "极地雷达气象穹顶（Polar Radar Weather Dome）：灰色混凝土圆基座，白色圆柱塔身配两道橙色环带，深蓝钢门与发光小窗，后侧钢爬梯，带白色栏杆的环形检修平台，顶部白色球形雷达罩、橙色避雷针与红色航标灯，平台上的三杯风速仪与白色天线。静态模型，5 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 5200,
+            "y": 5200,
+            "z": 8600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/polar-radar-weather-dome/polar-radar-weather-dome.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/polar-radar-weather-dome/polar-radar-weather-dome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/polar-radar-weather-dome/polar-radar-weather-dome.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/polar-radar-weather-dome/polar-radar-weather-dome.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/polar-radar-weather-dome/polar-radar-weather-dome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196288,
+            "fbx": 122556,
+            "obj": 271835,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/container-lab-module",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "container-lab-module",
+          "name": "集装箱式极地实验舱",
+          "nameEn": "Container Polar Lab Module",
+          "description": "集装箱式极地实验舱（Container Polar Lab Module）：钢制雪橇底架上的橙色保温集装箱，深蓝角柱与波纹侧板，白色积雪屋顶，前端深蓝保温门、发光舷窗与两级钢踏步，两侧发光观察窗，屋顶白色空调机组、排风管、通讯天线与小型卫星天线，后端外挂管线。静态模型，7 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 2540,
+            "y": 7203,
+            "z": 5300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5904,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/container-lab-module/container-lab-module.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/container-lab-module/container-lab-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/container-lab-module/container-lab-module.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/container-lab-module/container-lab-module.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/container-lab-module/container-lab-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242848,
+            "fbx": 159564,
+            "obj": 399554,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/tracked-polar-snow-vehicle",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "tracked-polar-snow-vehicle",
+          "name": "履带式极地雪地车",
+          "nameEn": "Tracked Polar Snow Vehicle",
+          "description": "履带式极地雪地车（Tracked Polar Snow Vehicle）：两侧黑色橡胶履带配钢制负重轮与履带齿，深灰底盘，红色车身与驾驶室，橙色后舱顶，深色前挡风玻璃与侧窗、发光观察窗，车顶积雪与三只车顶灯、前大灯，黑色通讯天线，车头黄色推雪铲与支架。静态模型，7 个部件、13 种 PBR 材质（含 2 种自发光）",
+          "category": "车辆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 2500,
+            "y": 4745,
+            "z": 3955,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/tracked-polar-snow-vehicle/tracked-polar-snow-vehicle.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/tracked-polar-snow-vehicle/tracked-polar-snow-vehicle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/tracked-polar-snow-vehicle/tracked-polar-snow-vehicle.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/tracked-polar-snow-vehicle/tracked-polar-snow-vehicle.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/tracked-polar-snow-vehicle/tracked-polar-snow-vehicle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 434332,
+            "fbx": 260220,
+            "obj": 756740,
+            "mtl": 2379
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/ice-core-drill-frame",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "ice-core-drill-frame",
+          "name": "冰芯钻探机架",
+          "nameEn": "Ice Core Drilling Frame",
+          "description": "冰芯钻探机架（Ice Core Drilling Frame）：钢制雪橇与木铺板底座，三根橙色斜腿钻塔与三层横撑，塔顶黄色滑轮与吊索，竖直钢钻杆与蓝色钻机电机头、钢钻头与井口盘，黄色绞车卷筒与红色电机，横放的半透明冰芯样品管与木托架，白蓝保温样品箱。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 2116.6,
+            "y": 3200,
+            "z": 4480,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/ice-core-drill-frame/ice-core-drill-frame.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/ice-core-drill-frame/ice-core-drill-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/ice-core-drill-frame/ice-core-drill-frame.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/ice-core-drill-frame/ice-core-drill-frame.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/ice-core-drill-frame/ice-core-drill-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211972,
+            "fbx": 165516,
+            "obj": 352311,
+            "mtl": 2200
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/polar-wind-turbine",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "polar-wind-turbine",
+          "name": "极地风力发电塔",
+          "nameEn": "Polar Wind Turbine",
+          "description": "极地风力发电塔（Polar Wind Turbine）：灰色圆形基础与积雪圈，白色锥形塔筒配橙色底部环带与深蓝检修门，白色流线机舱与顶部积雪，橙色轮毂与三片白色叶片，机舱尾部风向标，塔旁灰色电气控制柜。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 6926,
+            "y": 3225,
+            "z": 14848.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/polar-wind-turbine/polar-wind-turbine.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/polar-wind-turbine/polar-wind-turbine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/polar-wind-turbine/polar-wind-turbine.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/polar-wind-turbine/polar-wind-turbine.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/polar-wind-turbine/polar-wind-turbine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 144836,
+            "fbx": 138444,
+            "obj": 302368,
+            "mtl": 1298
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/aurora-observation-glass-tower",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "aurora-observation-glass-tower",
+          "name": "极光观测玻璃塔",
+          "nameEn": "Aurora Observation Glass Tower",
+          "description": "极光观测玻璃塔（Aurora Observation Glass Tower）：灰色圆基座与积雪圈，八角半透明玻璃塔身配深蓝钢框架与环梁，塔内钢中柱螺旋木楼梯，橙色入口门，白色环形观景平台与橙色栏杆，白色天文望远镜与橙色躺椅，顶部半透明玻璃穹顶配深蓝拱肋、橙色顶帽与绿色指示灯。静态模型，8 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 4000,
+            "y": 4000,
+            "z": 7940,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4022,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/aurora-observation-glass-tower/aurora-observation-glass-tower.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/aurora-observation-glass-tower/aurora-observation-glass-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/aurora-observation-glass-tower/aurora-observation-glass-tower.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/aurora-observation-glass-tower/aurora-observation-glass-tower.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/aurora-observation-glass-tower/aurora-observation-glass-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231140,
+            "fbx": 154268,
+            "obj": 337843,
+            "mtl": 1838
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/ice-floe-berg-module",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "ice-floe-berg-module",
+          "name": "浮冰与冰山模块",
+          "nameEn": "Ice Floe and Iceberg Module",
+          "description": "浮冰与冰山模块（Ice Floe and Iceberg Module）：不规则白色雪面浮冰板与半透明蓝色冰层，中央多层叠加的半透明蓝色冰山与深蓝色冰块，冰山顶白色积雪，周围三块小型白色浮冰块，适合拼接极地海面场景。静态模型，4 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "地形",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 7347.4,
+            "y": 6142.8,
+            "z": 4386.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/ice-floe-berg-module/ice-floe-berg-module.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/ice-floe-berg-module/ice-floe-berg-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/ice-floe-berg-module/ice-floe-berg-module.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/ice-floe-berg-module/ice-floe-berg-module.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/ice-floe-berg-module/ice-floe-berg-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 193244,
+            "fbx": 265308,
+            "obj": 587402,
+            "mtl": 583
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/snow-comm-antenna-array",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "snow-comm-antenna-array",
+          "name": "雪地通讯天线阵",
+          "nameEn": "Snow Communication Antenna Array",
+          "description": "雪地通讯天线阵（Snow Communication Antenna Array）：灰色平台与积雪面，三根白色天线杆配橙色基座、斜拉撑与红色航标灯，两道钢横梁，三组八木天线振子，白色抛物面卫星天线与馈源支架，橙色设备机柜配深蓝面板、发光屏幕与顶部积雪。静态模型，5 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 5654.6,
+            "y": 3360,
+            "z": 4490,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/snow-comm-antenna-array/snow-comm-antenna-array.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/snow-comm-antenna-array/snow-comm-antenna-array.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/snow-comm-antenna-array/snow-comm-antenna-array.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/snow-comm-antenna-array/snow-comm-antenna-array.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/snow-comm-antenna-array/snow-comm-antenna-array.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302004,
+            "fbx": 240012,
+            "obj": 563501,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/cold-supply-crate-stack",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "cold-supply-crate-stack",
+          "name": "防寒物资补给箱堆",
+          "nameEn": "Cold-Weather Supply Crate Stack",
+          "description": "防寒物资补给箱堆（Cold-Weather Supply Crate Stack）：木托盘上堆叠的滚塑保温箱：橙色、蓝色、黄色与红色箱体配深蓝或白色箱盖、侧面加强筋与黑色提手，黑色捆扎带，旁边红色与蓝色燃油桶配加强箍，一只橙色帆布保温袋。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 3310,
+            "y": 1290,
+            "z": 1925,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/cold-supply-crate-stack/cold-supply-crate-stack.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/cold-supply-crate-stack/cold-supply-crate-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/cold-supply-crate-stack/cold-supply-crate-stack.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/cold-supply-crate-stack/cold-supply-crate-stack.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/cold-supply-crate-stack/cold-supply-crate-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287324,
+            "fbx": 200812,
+            "obj": 479886,
+            "mtl": 2016
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/polar-helicopter-helipad",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "polar-helicopter-helipad",
+          "name": "极地直升机停机坪",
+          "nameEn": "Polar Helicopter Helipad",
+          "description": "极地直升机停机坪（Polar Helicopter Helipad）：灰色八边形基座，深蓝色八边形钢制坪面，白色圆形标线与黄色圆环，中央白色 H 标志，边缘交替的暖白与绿色引导灯，四只钢制系留环，风向袋杆与橙色风向袋，红色灭火器箱，入口钢坡道。静态模型，6 个部件、10 种 PBR 材质（含 2 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 8549.8,
+            "y": 9441.2,
+            "z": 3870,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/polar-helicopter-helipad/polar-helicopter-helipad.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/polar-helicopter-helipad/polar-helicopter-helipad.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/polar-helicopter-helipad/polar-helicopter-helipad.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/polar-helicopter-helipad/polar-helicopter-helipad.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/polar-helicopter-helipad/polar-helicopter-helipad.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300372,
+            "fbx": 233452,
+            "obj": 536972,
+            "mtl": 1841
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/orange-rescue-hovercraft",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "orange-rescue-hovercraft",
+          "name": "救生橙色气垫艇",
+          "nameEn": "Orange Rescue Hovercraft",
+          "description": "救生橙色气垫艇（Orange Rescue Hovercraft）：黑色橡胶环形气垫裙，橙色椭圆船体与深橙甲板，橙色圆角座舱配深色前挡风玻璃与侧窗、白色舱顶与蓝色警示灯，艉部两只黑色涵道推进风扇配黄色桨叶与橙色方向舵，前甲板红白救生圈，两侧钢栏杆。静态模型，5 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "船舶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 3600,
+            "y": 5800,
+            "z": 2470,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10208,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/orange-rescue-hovercraft/orange-rescue-hovercraft.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/orange-rescue-hovercraft/orange-rescue-hovercraft.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/orange-rescue-hovercraft/orange-rescue-hovercraft.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/orange-rescue-hovercraft/orange-rescue-hovercraft.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/orange-rescue-hovercraft/orange-rescue-hovercraft.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 351568,
+            "fbx": 280140,
+            "obj": 689455,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/radiosonde-balloon-launcher",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "radiosonde-balloon-launcher",
+          "name": "气象探空气球发射架",
+          "nameEn": "Radiosonde Balloon Launch Shelter",
+          "description": "气象探空气球发射架（Radiosonde Balloon Launch Shelter）：白色雪地平台，深蓝钢框架充气棚配白色坡顶与两侧及背面蓝色防风布，棚内白色探空气球与颈部，吊线下的白色探空仪吊舱与小天线，地面锚定配重，三只橙色与灰色氦气瓶及固定横杆，深蓝操作台与发光屏幕。静态模型，6 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 3200,
+            "y": 3200,
+            "z": 3600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/radiosonde-balloon-launcher/radiosonde-balloon-launcher.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/radiosonde-balloon-launcher/radiosonde-balloon-launcher.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/radiosonde-balloon-launcher/radiosonde-balloon-launcher.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/radiosonde-balloon-launcher/radiosonde-balloon-launcher.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/radiosonde-balloon-launcher/radiosonde-balloon-launcher.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 243168,
+            "fbx": 206636,
+            "obj": 511086,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/icefield-marker-lamp-post",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "icefield-marker-lamp-post",
+          "name": "冰原路标灯柱",
+          "nameEn": "Icefield Marker Lamp Post",
+          "description": "冰原路标灯柱（Icefield Marker Lamp Post）：灰色圆基座与白色雪堆，黄黑相间条纹立柱，橙色箭头指路牌与蓝色指路牌配白色箭头，黑色灯座、暖黄发光灯罩、黑色护栏与橙色灯帽，顶部钢杆与橙色反光旗。静态模型，5 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 1470,
+            "y": 1117.7,
+            "z": 4930,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3008,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/icefield-marker-lamp-post/icefield-marker-lamp-post.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/icefield-marker-lamp-post/icefield-marker-lamp-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/icefield-marker-lamp-post/icefield-marker-lamp-post.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/icefield-marker-lamp-post/icefield-marker-lamp-post.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/icefield-marker-lamp-post/icefield-marker-lamp-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 117280,
+            "fbx": 103692,
+            "obj": 206522,
+            "mtl": 1658
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/solar-snow-monitoring-post",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "solar-snow-monitoring-post",
+          "name": "太阳能雪地监测桩",
+          "nameEn": "Solar Snow Monitoring Post",
+          "description": "太阳能雪地监测桩（Solar Snow Monitoring Post）：白色雪堆底座，钢制立杆，倾斜的深蓝太阳能板配钢边框与分格线，白色数据采集箱与深蓝面板，横臂上的三杯风速仪与橙色风向标，白色多层防辐射罩，向下的雪深超声波探头，顶部红色指示灯。静态模型，5 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 1892.6,
+            "y": 1848.4,
+            "z": 3174.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/solar-snow-monitoring-post/solar-snow-monitoring-post.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/solar-snow-monitoring-post/solar-snow-monitoring-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/solar-snow-monitoring-post/solar-snow-monitoring-post.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/solar-snow-monitoring-post/solar-snow-monitoring-post.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/solar-snow-monitoring-post/solar-snow-monitoring-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 188992,
+            "fbx": 159244,
+            "obj": 341761,
+            "mtl": 1302
+          }
+        },
+        {
+          "id": "arctic-icebreaker-research-pack/polar-work-tent",
+          "packId": "arctic-icebreaker-research-pack",
+          "packName": "北极破冰科考船与极地冰原监测站 3D 资产包",
+          "slug": "polar-work-tent",
+          "name": "极地工作帐篷",
+          "nameEn": "Polar Work Tent",
+          "description": "极地工作帐篷（Polar Work Tent）：白色雪地垫，橙色半圆拱形帆布帐篷配三道深蓝拱肋，两端蓝色山墙，一端深蓝保温门与发光窗，顶部灰色烟囱与防雨帽，两侧白色拉绳与橙色地钉，门口黄色物资箱与红色油桶。静态模型，7 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；暖光灯、舷窗、屏幕与指示灯为自发光 KHR_materials_emissive_strength，玻璃与冰块为半透明 BLEND）",
+          "dimensions": {
+            "x": 5200,
+            "y": 4660,
+            "z": 2545,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../arctic-icebreaker-research-pack/models/polar-work-tent/polar-work-tent.png",
+          "formats": {
+            "glb": "../arctic-icebreaker-research-pack/models/polar-work-tent/polar-work-tent.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../arctic-icebreaker-research-pack/models/polar-work-tent/polar-work-tent.fbx",
+            "obj": "../arctic-icebreaker-research-pack/models/polar-work-tent/polar-work-tent.obj",
+            "mtl": "../arctic-icebreaker-research-pack/models/polar-work-tent/polar-work-tent.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 213060,
+            "fbx": 178380,
+            "obj": 389548,
+            "mtl": 2021
           }
         }
       ]
