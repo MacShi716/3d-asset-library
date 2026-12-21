@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:33:15.486365Z",
+  "generatedAt": "2026-12-21T21:35:22.605029Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 180,
-  "modelCount": 2652,
+  "packCount": 181,
+  "modelCount": 2668,
   "formatTotals": {
-    "glb": 2652,
+    "glb": 2668,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2370,
-    "obj": 2370
+    "fbx": 2386,
+    "obj": 2386
   },
   "packs": [
     {
@@ -103590,6 +103590,633 @@
             "fbx": 254556,
             "obj": 420101,
             "mtl": 2928
+          }
+        }
+      ]
+    },
+    {
+      "id": "korean-goryeo-celadon-pottery-workshop-pack",
+      "name": "韩国高丽青瓷陶艺窑坊包",
+      "nameEn": "Korean Goryeo Celadon Pottery Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:34 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 77692,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/wooden-kick-potters-wheel",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "wooden-kick-potters-wheel",
+          "name": "传统松木脚踏拉坯陶轮与未干梅瓶胚体",
+          "nameEn": "Wooden Kick Potter's Wheel with Wet Maebyeong Body",
+          "description": "传统松木脚踏拉坯陶轮与未干梅瓶胚体（Wooden Kick Potter's Wheel with Wet Maebyeong Body）：松木脚踏拉坯陶轮带飞轮、轮盘与坐板，轮头上立着未干的梅瓶泥胚，旁侧有水碗与泥团。静态模型，13 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 780.0,
+            "z": 940.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4092,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 133692,
+            "fbx": 146220,
+            "obj": 294212,
+            "mtl": 1305
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-maebyeong-vase-display-pedestal",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-maebyeong-vase-display-pedestal",
+          "name": "高丽青瓷镶嵌云鹤梅瓶与木座",
+          "nameEn": "Goryeo Celadon Sanggam Maebyeong on Wooden Pedestal",
+          "description": "高丽青瓷镶嵌云鹤梅瓶与木座（Goryeo Celadon Sanggam Maebyeong on Wooden Pedestal）：木座上陈列高丽青瓷梅瓶，瓶身有白黑镶嵌弦纹与云鹤纹样。静态模型，12 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 733.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173712,
+            "fbx": 171788,
+            "obj": 400170,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/clay-wedging-timber-workbench",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "clay-wedging-timber-workbench",
+          "name": "重型松木揉泥台与切泥弓线、瓷泥块",
+          "nameEn": "Heavy Pine Clay-Wedging Bench with Wire Cutter",
+          "description": "重型松木揉泥台与切泥弓线、瓷泥块（Heavy Pine Clay-Wedging Bench with Wire Cutter）：厚重松木揉泥台上放着瓷泥块、切泥弓线、竹刮片与水罐。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "练泥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 720.0,
+            "z": 1049.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 146736,
+            "fbx": 141068,
+            "obj": 267357,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/sanggam-inlay-carving-tool-rack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "sanggam-inlay-carving-tool-rack",
+          "name": "象嵌刻花竹刀铁刮刀架与白黑化妆土碗",
+          "nameEn": "Sanggam Inlay Carving Tool Rack with Slip Bowls",
+          "description": "象嵌刻花竹刀铁刮刀架与白黑化妆土碗（Sanggam Inlay Carving Tool Rack with Slip Bowls）：立式刀架插着竹刻刀与铁刮刀，搁板上放着白化妆土与黑化妆土碗。静态模型，21 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 655.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 230980,
+            "fbx": 243004,
+            "obj": 512622,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-glaze-dipping-vat-and-stirrer",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-glaze-dipping-vat-and-stirrer",
+          "name": "青瓷釉料大缸、木搅棒与浸釉铁钳",
+          "nameEn": "Celadon Glaze Dipping Vat with Stirrer and Tongs",
+          "description": "青瓷釉料大缸、木搅棒与浸釉铁钳（Celadon Glaze Dipping Vat with Stirrer and Tongs）：大陶缸盛着半透明青瓷釉浆，木搅棒斜插缸中，铁钳搭在缸沿，旁有试釉杯。静态模型，22 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 712.0,
+            "y": 809.0,
+            "z": 810.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149520,
+            "fbx": 177004,
+            "obj": 315419,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/tiered-greenware-drying-rack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "tiered-greenware-drying-rack",
+          "name": "多层松木阴干架与排列整齐的青瓷坯体",
+          "nameEn": "Tiered Pine Greenware Drying Rack",
+          "description": "多层松木阴干架与排列整齐的青瓷坯体（Tiered Pine Greenware Drying Rack）：四层松木阴干架上整齐排列未烧青瓷碗坯与杯坯。静态模型，34 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "阴干",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1210.0,
+            "y": 385.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181792,
+            "fbx": 207932,
+            "obj": 356646,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/stoneware-kiln-saggar-stack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "stoneware-kiln-saggar-stack",
+          "name": "耐火陶匣钵叠摞与支钉窑具",
+          "nameEn": "Stacked Stoneware Kiln Saggars and Spur Setters",
+          "description": "耐火陶匣钵叠摞与支钉窑具（Stacked Stoneware Kiln Saggars and Spur Setters）：砖座上叠摞耐火匣钵，旁侧放着支钉、垫饼与一只侧置匣钵。静态模型，14 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 620.0,
+            "z": 475.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 136236,
+            "fbx": 144028,
+            "obj": 311631,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/brick-climbing-kiln-firebox-hearth",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "brick-climbing-kiln-firebox-hearth",
+          "name": "砖砌登窑火膛炉口与松柴堆",
+          "nameEn": "Brick Climbing Kiln Firebox with Pine Firewood",
+          "description": "砖砌登窑火膛炉口与松柴堆（Brick Climbing Kiln Firebox with Pine Firewood）：砖砌登窑分膛升高，火膛炉口透出窑火，前方石 hearth 上堆着松柴。静态模型，20 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "烧成",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 1472.0,
+            "z": 1500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162160,
+            "fbx": 166204,
+            "obj": 290693,
+            "mtl": 1661
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-melon-shaped-ewer-and-basin",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-melon-shaped-ewer-and-basin",
+          "name": "青瓷瓜棱执壶与温碗套组托盘",
+          "nameEn": "Celadon Melon-Lobed Ewer and Warming Basin Set",
+          "description": "青瓷瓜棱执壶与温碗套组托盘（Celadon Melon-Lobed Ewer and Warming Basin Set）：木托盘上摆着瓜棱青瓷执壶、温碗与小杯，执壶有流、把与盖。静态模型，17 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 308.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4060,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 144092,
+            "fbx": 159596,
+            "obj": 303142,
+            "mtl": 960
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/porcelain-incense-burner-workbench-stand",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "porcelain-incense-burner-workbench-stand",
+          "name": "青瓷镂空香炉与精修转盘台",
+          "nameEn": "Celadon Openwork Incense Burner on Finishing Turntable",
+          "description": "青瓷镂空香炉与精修转盘台（Celadon Openwork Incense Burner on Finishing Turntable）：精修木台上有转盘，台上立着带镂空栏板与盖纽的青瓷香炉。静态模型，27 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "精修",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 620.0,
+            "z": 1041.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 153648,
+            "fbx": 184988,
+            "obj": 306751,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/mineral-glaze-grinding-mortar-mill",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "mineral-glaze-grinding-mortar-mill",
+          "name": "石质釉料研钵与木杵、原料陶罐",
+          "nameEn": "Stone Glaze Mortar with Pestle and Mineral Jars",
+          "description": "石质釉料研钵与木杵、原料陶罐（Stone Glaze Mortar with Pestle and Mineral Jars）：石研钵中盛着釉粉，木杵斜靠钵沿，旁有长石与木灰原料罐。静态模型，10 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "配釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 520.0,
+            "z": 386.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132036,
+            "fbx": 143532,
+            "obj": 307803,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/pottery-trimming-caliper-and-rib-tray",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "pottery-trimming-caliper-and-rib-tray",
+          "name": "修坯木卡尺、竹刮片与海绵水盆托盘",
+          "nameEn": "Trimming Caliper, Bamboo Ribs and Sponge Tray",
+          "description": "修坯木卡尺、竹刮片与海绵水盆托盘（Trimming Caliper, Bamboo Ribs and Sponge Tray）：木托盘上放着修坯卡尺、竹刮片、海绵、水盆与待修碗坯。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "修坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 500.0,
+            "z": 106.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208856,
+            "fbx": 215516,
+            "obj": 486839,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-tea-bowl-and-bottle-shelf",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-tea-bowl-and-bottle-shelf",
+          "name": "木质成品陈列架与青瓷茶碗、长颈瓶",
+          "nameEn": "Wooden Display Shelf with Celadon Tea Bowls and Bottles",
+          "description": "木质成品陈列架与青瓷茶碗、长颈瓶（Wooden Display Shelf with Celadon Tea Bowls and Bottles）：三层木架陈列青瓷茶碗，上层立着长颈青瓷瓶。静态模型，19 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1132.0,
+            "y": 407.0,
+            "z": 1519.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169428,
+            "fbx": 180396,
+            "obj": 370861,
+            "mtl": 1140
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/clay-slaking-wooden-settling-trough",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "clay-slaking-wooden-settling-trough",
+          "name": "双格木质淘洗澄泥槽与细筛",
+          "nameEn": "Twin-Bay Wooden Clay Slaking and Settling Trough",
+          "description": "双格木质淘洗澄泥槽与细筛（Twin-Bay Wooden Clay Slaking and Settling Trough）：双格木槽一侧是泥浆、一侧是澄水，槽沿搁着细筛与木桨。静态模型，16 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "澄泥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1478.0,
+            "y": 738.0,
+            "z": 402.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158920,
+            "fbx": 137084,
+            "obj": 297708,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/kiln-stoking-iron-tongs-and-poker-stand",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "kiln-stoking-iron-tongs-and-poker-stand",
+          "name": "窑口长柄铁钳、火钩与观火孔砖架",
+          "nameEn": "Kiln Tongs, Poker and Spy-Hole Brick Stand",
+          "description": "窑口长柄铁钳、火钩与观火孔砖架（Kiln Tongs, Poker and Spy-Hole Brick Stand）：砖砌观火孔架前斜靠长柄铁钳与火钩，孔内透出余烬光。静态模型，29 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "烧窑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 372.0,
+            "z": 565.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4056,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 155140,
+            "fbx": 191932,
+            "obj": 309780,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/artisan-kiln-logbook-desk-and-glaze-tiles",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "artisan-kiln-logbook-desk-and-glaze-tiles",
+          "name": "窑主试釉片样板架与账册木桌",
+          "nameEn": "Kiln Master's Logbook Desk and Glaze Test-Tile Rack",
+          "description": "窑主试釉片样板架与账册木桌（Kiln Master's Logbook Desk and Glaze Test-Tile Rack）：木桌上放着账册、笔与墨盂，右侧立着青瓷试釉片样板架。静态模型，24 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "窑务",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 620.0,
+            "z": 1215.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 143936,
+            "fbx": 177852,
+            "obj": 289335,
+            "mtl": 2211
           }
         }
       ]
