@@ -1,6 +1,6 @@
 # indonesian-batik-wax-dyeing-workshop-pack QA Report
 
-- Generated: 2026-12-22 03:58 CST
+- Generated: 2026-12-22 04:09 CST
 - Models: 16
 - Triangles total: 59636
 - All pass: True
@@ -33,7 +33,8 @@
 - Preview luminance checked: not black, not blank
 - Front faces glTF +Z; preview camera looks from the front three-quarter view
 - Mesh non-empty, normals present, materials assigned, export files complete
-- Contact check: cloth drapes over gawangan and drying poles, canting pens sit in rack slots, cap stamps rest on shelves and wax tray, dye paddles lean in vats, crate lid hinges to the back rim, cabinet doors hinge to the carcass, stool stretchers join the legs
+- Contact check: cloth drapes over gawangan and drying poles, canting pens sit in rack slots, cap stamps rest on shelves and wax tray, dye paddles lean in vats, crate lid hinges to the back rim, cabinet doors hinge to the carcass, stool stretchers join the legs, press plate seats on the cloth with the screw yoke joined to the bench, spare bolt rests on the lower shelf, cabinet plaque bites the top board, mori bolts rest on their shelves
+- GLB AABB check on cloth-pressing-folding-bench and mori-cotton-bolt-cabinet: no part separated by more than 1 mm
 
 ## Known simplifications
 

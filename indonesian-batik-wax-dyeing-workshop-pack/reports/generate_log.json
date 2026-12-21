@@ -1607,7 +1607,7 @@
     "appearance": "厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。",
     "dimensions": {
       "x": 1.44,
-      "y": 1.075,
+      "y": 1.148,
       "z": 0.82,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1615,9 +1615,9 @@
     "dimensions_mm": [
       1440.0,
       820.0,
-      1075.0
+      1148.0
     ],
-    "vertices": 1798,
+    "vertices": 1804,
     "triangles": 3520,
     "materials": [
       "bamboo",
@@ -1649,6 +1649,9 @@
       "PressBase",
       "PressCloth",
       "PressTop",
+      "PressPostL",
+      "PressPostR",
+      "PressYoke",
       "Screw",
       "ScrewBar",
       "Weight",
@@ -1678,7 +1681,7 @@
       "obj_reimport_triangles": 3520,
       "degenerate_faces": 0,
       "nonmanifold_edges": 0,
-      "preview_luma": 0.3217,
+      "preview_luma": 0.3189,
       "bbox_min": [
         -0.72,
         -0.41,
@@ -1687,7 +1690,7 @@
       "bbox_max": [
         0.72,
         0.41,
-        1.075
+        1.148
       ],
       "floating": []
     },

@@ -3,7 +3,7 @@
  "title_zh": "印尼蜡染巴迪克工坊包",
  "title_en": "Indonesian Batik Wax-Resist Dyeing Workshop Pack",
  "version": "1.0",
- "generated": "2026-12-22 03:58 CST",
+ "generated": "2026-12-22 04:09 CST",
  "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
@@ -1751,11 +1751,11 @@
    "name_zh": "压布折叠工作台",
    "name_en": "Cloth-Pressing and Folding Workbench",
    "category": "整理",
-   "description": "压布折叠工作台（Cloth-Pressing and Folding Workbench）：厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。静态模型，19 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "description": "压布折叠工作台（Cloth-Pressing and Folding Workbench）：厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。静态模型，22 个部件、11 种 PBR 材质（含 0 种自发光）",
    "appearance": "厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。",
    "dimensions": {
     "x": 1.44,
-    "y": 1.075,
+    "y": 1.148,
     "z": 0.82,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1763,10 +1763,10 @@
    "dimensions_mm": [
     1440.0,
     820.0,
-    1075.0
+    1148.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
-   "vertices": 1798,
+   "vertices": 1804,
    "triangles": 3520,
    "triangle_budget": 12000,
    "within_budget": true,
@@ -1803,6 +1803,9 @@
     "PressBase",
     "PressCloth",
     "PressTop",
+    "PressPostL",
+    "PressPostR",
+    "PressYoke",
     "Screw",
     "ScrewBar",
     "Weight",
@@ -1843,7 +1846,7 @@
     "obj_reimport_triangles": 3520,
     "degenerate_faces": 0,
     "nonmanifold_edges": 0,
-    "preview_luma": 0.3217,
+    "preview_luma": 0.3189,
     "bbox_min": [
      -0.72,
      -0.41,
@@ -1852,7 +1855,7 @@
     "bbox_max": [
      0.72,
      0.41,
-     1.075
+     1.148
     ],
     "floating": []
    }

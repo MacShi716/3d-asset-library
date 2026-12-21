@@ -22,7 +22,7 @@
 | pattern-tracing-lightbox-desk | 描样玻璃灯箱书桌 | 1.24×0.80×0.74 | 3400 |
 | javanese-stool-pandan-mat-set | 爪哇矮凳与露兜席组 | 0.95×0.34×0.70 | 3488 |
 | soga-turmeric-apothecary-shelf | 苏刚姜黄染料药柜架 | 0.92×1.37×0.38 | 3416 |
-| cloth-pressing-folding-bench | 压布折叠工作台 | 1.44×1.07×0.82 | 3520 |
+| cloth-pressing-folding-bench | 压布折叠工作台 | 1.44×1.15×0.82 | 3520 |
 | batik-sarong-kain-display-stand | 纱笼与长布展示架 | 0.78×1.52×0.36 | 3520 |
 | mori-cotton-bolt-cabinet | 白坯棉布卷储柜 | 1.52×1.32×0.80 | 3456 |
 
