@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T08:30:54.000Z",
+  "generatedAt": "2026-12-21T08:40:58.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 139,
-  "modelCount": 1996,
+  "packCount": 140,
+  "modelCount": 2012,
   "formatTotals": {
-    "glb": 1996,
+    "glb": 2012,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1714,
-    "obj": 1714
+    "fbx": 1730,
+    "obj": 1730
   },
   "packs": [
     {
@@ -77883,6 +77883,633 @@
             "fbx": 157292,
             "obj": 323421,
             "mtl": 2617
+          }
+        }
+      ]
+    },
+    {
+      "id": "moroccan-riad-courtyard-pack",
+      "name": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+      "nameEn": "Moroccan Riad Courtyard & Zellige Fountain 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 16:38 UTC+8",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 113160,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "moroccan-riad-courtyard-pack/zellige-octagonal-marble-fountain",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "zellige-octagonal-marble-fountain",
+          "name": "八角马赛克大理石庭院喷泉",
+          "nameEn": "Zellige Octagonal Marble Courtyard Fountain",
+          "description": "八角马赛克大理石庭院喷泉（Zellige Octagonal Marble Courtyard Fountain）：八角阶梯石灰岩基座承托内外贴满钴蓝、松石、金黄与象牙白 Zellige 彩釉马赛克砖带及八角星徽章的八角水池，白色大理石池沿配黄铜转角圆钮，半透明池水中央立双层莲瓣大理石喷泉柱与黄铜菠萝喷头，带抛物线弧形水柱。静态模型，7 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 2180.4,
+            "y": 2180.4,
+            "z": 1520,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/zellige-octagonal-marble-fountain/zellige-octagonal-marble-fountain.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/zellige-octagonal-marble-fountain/zellige-octagonal-marble-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/zellige-octagonal-marble-fountain/zellige-octagonal-marble-fountain.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/zellige-octagonal-marble-fountain/zellige-octagonal-marble-fountain.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/zellige-octagonal-marble-fountain/zellige-octagonal-marble-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 517652,
+            "fbx": 258508,
+            "obj": 784468,
+            "mtl": 2055
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/horseshoe-arch-plaster-colonnade",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "horseshoe-arch-plaster-colonnade",
+          "name": "马蹄拱雕花石膏柱廊",
+          "nameEn": "Horseshoe Arch Plaster Colonnade",
+          "description": "马蹄拱雕花石膏柱廊（Horseshoe Arch Plaster Colonnade）：宽厚石灰岩与大理石地台承托三组双联大理石细柱、黄铜柱颈环与穆卡纳斯阶梯石膏柱头，上方起两跨多叶扇贝波浪内缘的尖顶马蹄拱，拱肩嵌八角星与松石圆徽浮雕，顶部配 Zellige 彩釉腰带、雪松木托臂齿饰与绿色琉璃瓦坡檐。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 3540,
+            "y": 860,
+            "z": 3650,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7556,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/horseshoe-arch-plaster-colonnade/horseshoe-arch-plaster-colonnade.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/horseshoe-arch-plaster-colonnade/horseshoe-arch-plaster-colonnade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/horseshoe-arch-plaster-colonnade/horseshoe-arch-plaster-colonnade.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/horseshoe-arch-plaster-colonnade/horseshoe-arch-plaster-colonnade.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/horseshoe-arch-plaster-colonnade/horseshoe-arch-plaster-colonnade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 424048,
+            "fbx": 209468,
+            "obj": 594019,
+            "mtl": 2418
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/pierced-brass-moroccan-lantern",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "pierced-brass-moroccan-lantern",
+          "name": "镂空黄铜摩洛哥吊灯",
+          "nameEn": "Pierced Brass Moroccan Lantern",
+          "description": "镂空黄铜摩洛哥吊灯（Pierced Brass Moroccan Lantern）：大型八角落地与悬吊两用黄铜宫灯，底带八只古铜圆足与阶梯灯座，八角角柱与交叉菱格镂空花窗围合琥珀色半透明玻璃内胆与发光烛芯，上方覆十六棱浮雕洋葱穹顶、锯齿花瓣边与顶部三节黄铜挂链。静态模型，7 个部件、5 种 PBR 材质（含 1 种自发光）",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 457,
+            "y": 457,
+            "z": 1383.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6696,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/pierced-brass-moroccan-lantern/pierced-brass-moroccan-lantern.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/pierced-brass-moroccan-lantern/pierced-brass-moroccan-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/pierced-brass-moroccan-lantern/pierced-brass-moroccan-lantern.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/pierced-brass-moroccan-lantern/pierced-brass-moroccan-lantern.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/pierced-brass-moroccan-lantern/pierced-brass-moroccan-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 330740,
+            "fbx": 219340,
+            "obj": 527314,
+            "mtl": 962
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/carved-cedar-mashrabiya-screen",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "carved-cedar-mashrabiya-screen",
+          "name": "雪松木雕花格栅屏风",
+          "nameEn": "Carved Cedar Mashrabiya Screen",
+          "description": "雪松木雕花格栅屏风（Carved Cedar Mashrabiya Screen）：三折式阿特拉斯雪松木雕花屏风，以黄铜折页铰链相连、左右微折自带立姿，下段为嵌黄铜八角星浮雕护墙板，中段为纵横斜交配木珠节点的精细 Mashrabiya 透雕花格栅，上段为放射状黄铜筋条与八角星透雕窗。静态模型，5 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1766.6,
+            "y": 298.7,
+            "z": 1933,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/carved-cedar-mashrabiya-screen/carved-cedar-mashrabiya-screen.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/carved-cedar-mashrabiya-screen/carved-cedar-mashrabiya-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/carved-cedar-mashrabiya-screen/carved-cedar-mashrabiya-screen.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/carved-cedar-mashrabiya-screen/carved-cedar-mashrabiya-screen.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/carved-cedar-mashrabiya-screen/carved-cedar-mashrabiya-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 763204,
+            "fbx": 367692,
+            "obj": 1075381,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/octagonal-tea-table-brass-tray",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "octagonal-tea-table-brass-tray",
+          "name": "雕花八角矮茶桌与黄铜托盘",
+          "nameEn": "Octagonal Tea Table with Brass Tray",
+          "description": "雕花八角矮茶桌与黄铜托盘（Octagonal Tea Table with Brass Tray）：传统八角雪松木矮茶桌，八条车木桌腿以八角横撑与中心加固圈相连，侧裙板饰八角星浮雕，八角桌面稳放大号波浪串珠边锤纹黄铜茶盘（Siniya），盘心刻八角星纹并摆放尖顶黄铜糖罐与两只彩绘金边茶杯。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 831.5,
+            "y": 831.5,
+            "z": 736,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7304,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/octagonal-tea-table-brass-tray/octagonal-tea-table-brass-tray.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/octagonal-tea-table-brass-tray/octagonal-tea-table-brass-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/octagonal-tea-table-brass-tray/octagonal-tea-table-brass-tray.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/octagonal-tea-table-brass-tray/octagonal-tea-table-brass-tray.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/octagonal-tea-table-brass-tray/octagonal-tea-table-brass-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 339384,
+            "fbx": 214524,
+            "obj": 517233,
+            "mtl": 1320
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/silver-mint-tea-pot-glass-set",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "silver-mint-tea-pot-glass-set",
+          "name": "银质薄荷茶壶与彩绘茶杯组",
+          "nameEn": "Silver Mint Tea Pot and Painted Glass Set",
+          "description": "银质薄荷茶壶与彩绘茶杯组（Silver Mint Tea Pot and Painted Glass Set）：四足雕花银色圆托盘中央摆放经典天鹅颈 S 形长嘴、洋葱尖顶盖与 C 形雕花手柄的摩洛哥银质薄荷茶壶（Berrad），周围环摆六只松石、宝石红、翠绿与琥珀色金边彩绘茶杯，另配插有新鲜薄荷叶枝的银盅。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 591.2,
+            "y": 591.2,
+            "z": 386,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/silver-mint-tea-pot-glass-set/silver-mint-tea-pot-glass-set.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/silver-mint-tea-pot-glass-set/silver-mint-tea-pot-glass-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/silver-mint-tea-pot-glass-set/silver-mint-tea-pot-glass-set.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/silver-mint-tea-pot-glass-set/silver-mint-tea-pot-glass-set.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/silver-mint-tea-pot-glass-set/silver-mint-tea-pot-glass-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 423644,
+            "fbx": 293244,
+            "obj": 711248,
+            "mtl": 1690
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/courtyard-cushioned-alcove-sofa",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "courtyard-cushioned-alcove-sofa",
+          "name": "庭院软垫凹室长榻",
+          "nameEn": "Courtyard Cushioned Alcove Sofa",
+          "description": "庭院软垫凹室长榻（Courtyard Cushioned Alcove Sofa）：经典摩洛哥 Sedari 凹室长榻，六足雕花雪松木底座前裙板与高靠背均饰黄铜八角星浮雕，上铺深红织锦金线滚边厚座垫，两侧配靛蓝织锦圆柱滚枕与金色流苏端头，背靠五只松石、金黄、靛蓝与砖红刺绣靠垫。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 2100.5,
+            "y": 886.3,
+            "z": 960,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4076,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/courtyard-cushioned-alcove-sofa/courtyard-cushioned-alcove-sofa.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/courtyard-cushioned-alcove-sofa/courtyard-cushioned-alcove-sofa.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/courtyard-cushioned-alcove-sofa/courtyard-cushioned-alcove-sofa.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/courtyard-cushioned-alcove-sofa/courtyard-cushioned-alcove-sofa.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/courtyard-cushioned-alcove-sofa/courtyard-cushioned-alcove-sofa.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 188912,
+            "fbx": 136748,
+            "obj": 302141,
+            "mtl": 1882
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/terracotta-orange-tree-planter",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "terracotta-orange-tree-planter",
+          "name": "红陶庭院柑橘树大花盆",
+          "nameEn": "Terracotta Orange Tree Planter",
+          "description": "红陶庭院柑橘树大花盆（Terracotta Orange Tree Planter）：大号宽口双耳红陶花盆配红陶底托盘，腰部饰绳纹双环与松石钴蓝彩釉菱纹带，深色盆土中生长弯曲分叉的庭院苦橙树，多层次蓬松绿叶树冠间点缀十八颗鲜艳摩洛哥苦橙果实。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "景观",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1014.1,
+            "y": 915.4,
+            "z": 1924.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/terracotta-orange-tree-planter/terracotta-orange-tree-planter.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/terracotta-orange-tree-planter/terracotta-orange-tree-planter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/terracotta-orange-tree-planter/terracotta-orange-tree-planter.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/terracotta-orange-tree-planter/terracotta-orange-tree-planter.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/terracotta-orange-tree-planter/terracotta-orange-tree-planter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 254388,
+            "fbx": 212700,
+            "obj": 491548,
+            "mtl": 1678
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/glazed-ceramic-tagine-stand",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "glazed-ceramic-tagine-stand",
+          "name": "彩釉塔吉锅与铜托盘架",
+          "nameEn": "Glazed Ceramic Tagine with Copper Stand",
+          "description": "彩釉塔吉锅与铜托盘架（Glazed Ceramic Tagine with Copper Stand）：大号锤纹红铜串珠边圆托盘上置锻铁黄铜三脚炭炉托架与带余烬的铜炭盆，上方承托钴蓝与松石彩釉高锥盖塔吉锅，锥盖饰三道彩釉环与八条几何花瓣浮雕，盘前配两只装藏红花与红椒粉的彩釉香料碗及雪松木勺。静态模型，6 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 724.2,
+            "y": 724.2,
+            "z": 538,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6542,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/glazed-ceramic-tagine-stand/glazed-ceramic-tagine-stand.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/glazed-ceramic-tagine-stand/glazed-ceramic-tagine-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/glazed-ceramic-tagine-stand/glazed-ceramic-tagine-stand.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/glazed-ceramic-tagine-stand/glazed-ceramic-tagine-stand.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/glazed-ceramic-tagine-stand/glazed-ceramic-tagine-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291988,
+            "fbx": 222652,
+            "obj": 493891,
+            "mtl": 2412
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/berber-wool-rug-display-rack",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "berber-wool-rug-display-rack",
+          "name": "柏柏尔手工羊毛地毯与卷筒架",
+          "nameEn": "Berber Wool Rug and Display Rack",
+          "description": "柏柏尔手工羊毛地毯与卷筒架（Berber Wool Rug and Display Rack）：雪松木 A 字形展示架配黄铜端头横杆与下层木栅托板，横杆前后垂挂带柏柏尔红蓝金几何条纹、菱形图腾与下摆流苏的原色手工羊毛地毯，下层托板整齐叠放三卷深红、靛蓝与松石色手工地毯卷。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1424.7,
+            "y": 687,
+            "z": 1580.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/berber-wool-rug-display-rack/berber-wool-rug-display-rack.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/berber-wool-rug-display-rack/berber-wool-rug-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/berber-wool-rug-display-rack/berber-wool-rug-display-rack.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/berber-wool-rug-display-rack/berber-wool-rug-display-rack.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/berber-wool-rug-display-rack/berber-wool-rug-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 262096,
+            "fbx": 171228,
+            "obj": 406450,
+            "mtl": 1882
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/pointed-arch-brass-wall-mirror",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "pointed-arch-brass-wall-mirror",
+          "name": "尖拱锤纹黄铜壁镜",
+          "nameEn": "Pointed Arch Hammered Brass Wall Mirror",
+          "description": "尖拱锤纹黄铜壁镜（Pointed Arch Hammered Brass Wall Mirror）：落地与壁挂两用摩洛哥尖拱门形大壁镜，底部配雕花雪松木托座，背面为深色雪松木背板，正面由双层锤纹黄铜与古铜凹槽宽框围合高反射镜面，框沿密排黄铜串珠铆钉，顶部饰八角星与尖顶宝珠冠状饰。静态模型，6 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1000,
+            "y": 220,
+            "z": 1715,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/pointed-arch-brass-wall-mirror/pointed-arch-brass-wall-mirror.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/pointed-arch-brass-wall-mirror/pointed-arch-brass-wall-mirror.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/pointed-arch-brass-wall-mirror/pointed-arch-brass-wall-mirror.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/pointed-arch-brass-wall-mirror/pointed-arch-brass-wall-mirror.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/pointed-arch-brass-wall-mirror/pointed-arch-brass-wall-mirror.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222092,
+            "fbx": 147292,
+            "obj": 324850,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/wall-mounted-copper-water-basin",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "wall-mounted-copper-water-basin",
+          "name": "庭院壁挂铜质净手水钵",
+          "nameEn": "Wall-mounted Copper Water Basin",
+          "description": "庭院壁挂铜质净手水钵（Wall-mounted Copper Water Basin）：落地式庭院壁泉净手模块，石膏背墙正面满贴 Zellige 彩釉马赛克砖并配白石膏马蹄尖拱浮雕框与绿琉璃瓦小檐，中央黄铜八角星背板引出雕花黄铜龙头与微流水柱，下方承接大理石托柱支撑的半圆形锤纹红铜净手水钵。静态模型，8 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1160,
+            "y": 684,
+            "z": 1760,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4338,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/wall-mounted-copper-water-basin/wall-mounted-copper-water-basin.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/wall-mounted-copper-water-basin/wall-mounted-copper-water-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/wall-mounted-copper-water-basin/wall-mounted-copper-water-basin.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/wall-mounted-copper-water-basin/wall-mounted-copper-water-basin.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/wall-mounted-copper-water-basin/wall-mounted-copper-water-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 255824,
+            "fbx": 150012,
+            "obj": 363804,
+            "mtl": 2959
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/studded-cedar-arched-double-door",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "studded-cedar-arched-double-door",
+          "name": "黄铜铆钉雪松木双开拱门",
+          "nameEn": "Studded Cedar Arched Double Door",
+          "description": "黄铜铆钉雪松木双开拱门（Studded Cedar Arched Double Door）：石灰岩门槛与贴有 Zellige 马赛克竖带的灰泥门柱托起扇贝内缘马蹄尖拱门楣与绿琉璃瓦顶檐，门洞内为对开阿特拉斯雪松木拱形大门，门板饰几何拼框、黄铜八角星浮雕、密排圆顶黄铜铆钉阵列及一对传统圆形黄铜门环。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 2040,
+            "y": 540,
+            "z": 2750,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/studded-cedar-arched-double-door/studded-cedar-arched-double-door.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/studded-cedar-arched-double-door/studded-cedar-arched-double-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/studded-cedar-arched-double-door/studded-cedar-arched-double-door.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/studded-cedar-arched-double-door/studded-cedar-arched-double-door.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/studded-cedar-arched-double-door/studded-cedar-arched-double-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 420752,
+            "fbx": 238812,
+            "obj": 622670,
+            "mtl": 2418
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/embroidered-leather-pouf-pair",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "embroidered-leather-pouf-pair",
+          "name": "刺绣皮革圆形坐墩对",
+          "nameEn": "Embroidered Leather Pouf Pair",
+          "description": "刺绣皮革圆形坐墩对（Embroidered Leather Pouf Pair）：一大一小错落并排的一对摩洛哥手工山羊皮圆形坐墩（焦糖棕配奶油金线刺绣、酒红配金线刺绣），鼓圆饱满旋转体带十二瓣放射状皮革拼接缝线、侧面菱纹点缀与顶部八角星刺绣徽章，共置于红边圆形柏柏尔小地垫上。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1280,
+            "y": 1280,
+            "z": 354.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/embroidered-leather-pouf-pair/embroidered-leather-pouf-pair.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/embroidered-leather-pouf-pair/embroidered-leather-pouf-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/embroidered-leather-pouf-pair/embroidered-leather-pouf-pair.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/embroidered-leather-pouf-pair/embroidered-leather-pouf-pair.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/embroidered-leather-pouf-pair/embroidered-leather-pouf-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208160,
+            "fbx": 155884,
+            "obj": 351305,
+            "mtl": 1166
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/rooftop-pergola-lantern-canopy",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "rooftop-pergola-lantern-canopy",
+          "name": "露台木构凉棚与挂灯",
+          "nameEn": "Rooftop Pergola with Hanging Lanterns",
+          "description": "露台木构凉棚与挂灯（Rooftop Pergola with Hanging Lanterns）：四根带石灰岩石础、黄铜柱箍与双向斜撑的雪松木凉棚立柱，顶部架设纵横主梁与九根遮阳木椽，穿绕米白色波浪垂褶遮阳布幔，中央主梁以铁链垂挂一大两小三盏镂空黄铜摩洛哥发光宫灯。静态模型，5 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 2960,
+            "y": 2540,
+            "z": 2697.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/rooftop-pergola-lantern-canopy/rooftop-pergola-lantern-canopy.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/rooftop-pergola-lantern-canopy/rooftop-pergola-lantern-canopy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/rooftop-pergola-lantern-canopy/rooftop-pergola-lantern-canopy.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/rooftop-pergola-lantern-canopy/rooftop-pergola-lantern-canopy.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/rooftop-pergola-lantern-canopy/rooftop-pergola-lantern-canopy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 490720,
+            "fbx": 270604,
+            "obj": 688567,
+            "mtl": 1868
+          }
+        },
+        {
+          "id": "moroccan-riad-courtyard-pack/zellige-mosaic-courtyard-bench",
+          "packId": "moroccan-riad-courtyard-pack",
+          "packName": "摩洛哥里亚德庭院与马赛克喷泉 3D 资产包",
+          "slug": "zellige-mosaic-courtyard-bench",
+          "name": "马赛克彩釉瓷砖庭院石凳",
+          "nameEn": "Zellige Mosaic Courtyard Bench",
+          "description": "马赛克彩釉瓷砖庭院石凳（Zellige Mosaic Courtyard Bench）：庭院砌筑式长石凳，石灰岩踢脚与石膏箱体四面及靠背矮墙满贴钴蓝、松石、金黄、祖母绿与象牙白 Zellige 马赛克拼花砖带并嵌三枚八角星徽章，坐面、扶手与靠背均覆白色大理石压顶，配靛蓝金边长坐垫与两只刺绣抱枕。静态模型，7 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；宫灯烛芯与炭炉余烬为自发光 KHR_materials_emissive_strength，喷泉水体与彩绘茶杯/琥珀灯罩为半透明 BLEND）",
+          "dimensions": {
+            "x": 1840,
+            "y": 700,
+            "z": 924,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-riad-courtyard-pack/models/zellige-mosaic-courtyard-bench/zellige-mosaic-courtyard-bench.png",
+          "formats": {
+            "glb": "../moroccan-riad-courtyard-pack/models/zellige-mosaic-courtyard-bench/zellige-mosaic-courtyard-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-riad-courtyard-pack/models/zellige-mosaic-courtyard-bench/zellige-mosaic-courtyard-bench.fbx",
+            "obj": "../moroccan-riad-courtyard-pack/models/zellige-mosaic-courtyard-bench/zellige-mosaic-courtyard-bench.obj",
+            "mtl": "../moroccan-riad-courtyard-pack/models/zellige-mosaic-courtyard-bench/zellige-mosaic-courtyard-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 305232,
+            "fbx": 139772,
+            "obj": 402904,
+            "mtl": 2442
           }
         }
       ]
