@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:07:18.865Z",
+  "generatedAt": "2026-12-21T14:11:59.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 149,
-  "modelCount": 2156,
+  "packCount": 150,
+  "modelCount": 2172,
   "formatTotals": {
-    "glb": 2156,
+    "glb": 2172,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1874,
-    "obj": 1874
+    "fbx": 1890,
+    "obj": 1890
   },
   "packs": [
     {
@@ -84153,6 +84153,633 @@
             "fbx": 357868,
             "obj": 503464,
             "mtl": 2215
+          }
+        }
+      ]
+    },
+    {
+      "id": "indonesian-batik-workshop-pack",
+      "name": "印尼峇迪蜡染工坊 3D 资产包",
+      "nameEn": "Indonesian Batik Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:07 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 69172,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indonesian-batik-workshop-pack/canting-copper-wax-pen-stand",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "canting-copper-wax-pen-stand",
+          "name": "蜡染铜笔与笔架",
+          "nameEn": "Canting Copper Wax Pen Stand",
+          "description": "蜡染铜笔与笔架（Canting Copper Wax Pen Stand）：柚木笔架插着五支蜡染铜笔，竹柄、黄铜口沿与细铜嘴清晰可见，旁侧铜碟盛着蜂蜡。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 475,
+            "y": 250,
+            "z": 220,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/canting-copper-wax-pen-stand/canting-copper-wax-pen-stand.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/canting-copper-wax-pen-stand/canting-copper-wax-pen-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/canting-copper-wax-pen-stand/canting-copper-wax-pen-stand.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/canting-copper-wax-pen-stand/canting-copper-wax-pen-stand.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/canting-copper-wax-pen-stand/canting-copper-wax-pen-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 164652,
+            "fbx": 151020,
+            "obj": 365750,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/wax-melting-wajan-stove",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "wax-melting-wajan-stove",
+          "name": "熔蜡铜锅与炭灶",
+          "nameEn": "Wax Melting Wajan and Charcoal Stove",
+          "description": "熔蜡铜锅与炭灶（Wax Melting Wajan and Charcoal Stove）：陶土炭灶上坐着浅口紫铜熔蜡锅，锅内可见融化蜂蜡，灶口透出炭火，旁边放蜡块、达玛树脂与竹柄铜勺。静态模型，5 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 545,
+            "y": 440,
+            "z": 585.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/wax-melting-wajan-stove/wax-melting-wajan-stove.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/wax-melting-wajan-stove/wax-melting-wajan-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/wax-melting-wajan-stove/wax-melting-wajan-stove.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/wax-melting-wajan-stove/wax-melting-wajan-stove.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/wax-melting-wajan-stove/wax-melting-wajan-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 139408,
+            "fbx": 137356,
+            "obj": 293192,
+            "mtl": 2209
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/gawangan-cloth-stretching-frame",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "gawangan-cloth-stretching-frame",
+          "name": "画布木绷架",
+          "nameEn": "Gawangan Cloth Stretching Frame",
+          "description": "画布木绷架（Gawangan Cloth Stretching Frame）：柚木立式绷架撑起白坯棉布，布面点缀靛蓝、苏刚褐与金色彩点，底部有竹辊与黄铜夹。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1720,
+            "y": 160,
+            "z": 1550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6156,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/gawangan-cloth-stretching-frame/gawangan-cloth-stretching-frame.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/gawangan-cloth-stretching-frame/gawangan-cloth-stretching-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/gawangan-cloth-stretching-frame/gawangan-cloth-stretching-frame.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/gawangan-cloth-stretching-frame/gawangan-cloth-stretching-frame.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/gawangan-cloth-stretching-frame/gawangan-cloth-stretching-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226944,
+            "fbx": 189036,
+            "obj": 476478,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/indigo-soga-dye-vat",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "indigo-soga-dye-vat",
+          "name": "靛蓝与苏木染缸",
+          "nameEn": "Indigo and Soga Dye Vats",
+          "description": "靛蓝与苏木染缸（Indigo and Soga Dye Vats）：砖石台座上并排放两口陶染缸，分别盛靛蓝与苏木染液，竹竿挑着半浸的布，旁有木台阶与提桶。静态模型，6 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1406,
+            "y": 990,
+            "z": 1038.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/indigo-soga-dye-vat/indigo-soga-dye-vat.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/indigo-soga-dye-vat/indigo-soga-dye-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/indigo-soga-dye-vat/indigo-soga-dye-vat.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/indigo-soga-dye-vat/indigo-soga-dye-vat.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/indigo-soga-dye-vat/indigo-soga-dye-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171892,
+            "fbx": 166860,
+            "obj": 376989,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/bamboo-cloth-drying-rack",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "bamboo-cloth-drying-rack",
+          "name": "竹木晾布架",
+          "nameEn": "Bamboo Cloth Drying Rack",
+          "description": "竹木晾布架（Bamboo Cloth Drying Rack）：竹竿晾架分三层挂着蜡染布，木夹固定布角，布面有几何色块纹样，两侧斜撑落地。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1920,
+            "y": 444.1,
+            "z": 1550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/bamboo-cloth-drying-rack/bamboo-cloth-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223892,
+            "fbx": 188476,
+            "obj": 481551,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/copper-cap-batik-stamp",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "copper-cap-batik-stamp",
+          "name": "印章蜡染铜模",
+          "nameEn": "Copper Cap Batik Stamp",
+          "description": "印章蜡染铜模（Copper Cap Batik Stamp）：方形铜模正面布满横竖铜条与圆环花纹，柚木手柄便于按压，木板上另放一块备用铜模。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 460,
+            "y": 430,
+            "z": 215,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/copper-cap-batik-stamp/copper-cap-batik-stamp.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/copper-cap-batik-stamp/copper-cap-batik-stamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/copper-cap-batik-stamp/copper-cap-batik-stamp.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/copper-cap-batik-stamp/copper-cap-batik-stamp.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/copper-cap-batik-stamp/copper-cap-batik-stamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181416,
+            "fbx": 166732,
+            "obj": 369741,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/mori-cotton-cloth-rolls",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "mori-cotton-cloth-rolls",
+          "name": "白坯与蜡染布匹卷",
+          "nameEn": "Mori Cotton and Batik Cloth Rolls",
+          "description": "白坯与蜡染布匹卷（Mori Cotton and Batik Cloth Rolls）：木托盘上叠放五卷棉布与蜡染布，竹芯外露，金线与麻绳捆扎，前方摊开一段带纹样的布头。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "布料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1130,
+            "y": 702.3,
+            "z": 382,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4332,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/mori-cotton-cloth-rolls/mori-cotton-cloth-rolls.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/mori-cotton-cloth-rolls/mori-cotton-cloth-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/mori-cotton-cloth-rolls/mori-cotton-cloth-rolls.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/mori-cotton-cloth-rolls/mori-cotton-cloth-rolls.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/mori-cotton-cloth-rolls/mori-cotton-cloth-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 164520,
+            "fbx": 149116,
+            "obj": 342922,
+            "mtl": 1665
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/natural-dye-bucket-set",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "natural-dye-bucket-set",
+          "name": "天然染料桶组",
+          "nameEn": "Natural Dye Bucket Set",
+          "description": "天然染料桶组（Natural Dye Bucket Set）：柚木托盘上四只木桶盛着不同染液，铁箍与色环标识，配搅拌竹棍、染料粉块与树脂碗。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 950,
+            "y": 550,
+            "z": 448.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4208,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/natural-dye-bucket-set/natural-dye-bucket-set.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/natural-dye-bucket-set/natural-dye-bucket-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/natural-dye-bucket-set/natural-dye-bucket-set.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/natural-dye-bucket-set/natural-dye-bucket-set.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/natural-dye-bucket-set/natural-dye-bucket-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165128,
+            "fbx": 145692,
+            "obj": 334878,
+            "mtl": 2389
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/low-batik-work-stool",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "low-batik-work-stool",
+          "name": "低矮蜡染工作凳",
+          "nameEn": "Low Batik Work Stool",
+          "description": "低矮蜡染工作凳（Low Batik Work Stool）：藤面圆凳配四根柚木腿与横撑，靛蓝坐垫，侧边小搁板放着铜蜡盅与短柄铜笔。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 650.3,
+            "y": 424,
+            "z": 445,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/low-batik-work-stool/low-batik-work-stool.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/low-batik-work-stool/low-batik-work-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/low-batik-work-stool/low-batik-work-stool.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/low-batik-work-stool/low-batik-work-stool.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/low-batik-work-stool/low-batik-work-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 129128,
+            "fbx": 131740,
+            "obj": 271537,
+            "mtl": 2026
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/teak-workshop-veranda",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "teak-workshop-veranda",
+          "name": "柚木工坊木廊",
+          "nameEn": "Teak Workshop Veranda",
+          "description": "柚木工坊木廊（Teak Workshop Veranda）：柚木地板、立柱与竹椽屋顶构成工坊廊屋，栏杆前挂着苏刚色蜡染布，廊内有长凳与黄铜吊灯。静态模型，7 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 2240,
+            "y": 1470,
+            "z": 2315,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/teak-workshop-veranda/teak-workshop-veranda.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/teak-workshop-veranda/teak-workshop-veranda.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/teak-workshop-veranda/teak-workshop-veranda.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/teak-workshop-veranda/teak-workshop-veranda.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/teak-workshop-veranda/teak-workshop-veranda.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 145260,
+            "fbx": 127804,
+            "obj": 270255,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/batik-drawing-workbench",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "batik-drawing-workbench",
+          "name": "蜡绘工作台",
+          "nameEn": "Batik Drawing Workbench",
+          "description": "蜡绘工作台（Batik Drawing Workbench）：柚木工作台铺着待绘白布与蜡纹色点，台上有熔蜡铜盅、三支铜笔、草图与竹尺。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1250,
+            "y": 700,
+            "z": 870,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3544,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/batik-drawing-workbench/batik-drawing-workbench.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/batik-drawing-workbench/batik-drawing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/batik-drawing-workbench/batik-drawing-workbench.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/batik-drawing-workbench/batik-drawing-workbench.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/batik-drawing-workbench/batik-drawing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 136168,
+            "fbx": 135644,
+            "obj": 285378,
+            "mtl": 2025
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/beeswax-resin-mixing-tray",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "beeswax-resin-mixing-tray",
+          "name": "蜂蜡与树脂配料盘",
+          "nameEn": "Beeswax and Resin Mixing Tray",
+          "description": "蜂蜡与树脂配料盘（Beeswax and Resin Mixing Tray）：带边沿的木盘分开放着蜂蜡块与达玛树脂粒，铜杯盛着软蜡，竹柄铜勺搁在盘沿。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 620,
+            "y": 420,
+            "z": 74,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/beeswax-resin-mixing-tray/beeswax-resin-mixing-tray.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/beeswax-resin-mixing-tray/beeswax-resin-mixing-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/beeswax-resin-mixing-tray/beeswax-resin-mixing-tray.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/beeswax-resin-mixing-tray/beeswax-resin-mixing-tray.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/beeswax-resin-mixing-tray/beeswax-resin-mixing-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 133032,
+            "fbx": 133756,
+            "obj": 267064,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/cap-heating-copper-pan",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "cap-heating-copper-pan",
+          "name": "铜模加热平底锅",
+          "nameEn": "Cap Heating Copper Pan",
+          "description": "铜模加热平底锅（Cap Heating Copper Pan）：小陶灶上架着浅口铜锅加热熔蜡，锅沿搁着铜模，旁边木板上放备用铜模与铁钳。静态模型，6 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 712,
+            "y": 552,
+            "z": 320.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/cap-heating-copper-pan/cap-heating-copper-pan.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/cap-heating-copper-pan/cap-heating-copper-pan.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/cap-heating-copper-pan/cap-heating-copper-pan.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/cap-heating-copper-pan/cap-heating-copper-pan.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/cap-heating-copper-pan/cap-heating-copper-pan.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134256,
+            "fbx": 134876,
+            "obj": 272561,
+            "mtl": 2384
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/finished-batik-hanging-display",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "finished-batik-hanging-display",
+          "name": "成品蜡染悬挂展示架",
+          "nameEn": "Finished Batik Hanging Display",
+          "description": "成品蜡染悬挂展示架（Finished Batik Hanging Display）：柚木展示架用黄铜挂钩挂起三幅成品蜡染，靛蓝、苏刚褐与茜红底色配几何纹样。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1150,
+            "y": 380,
+            "z": 1505,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6624,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/finished-batik-hanging-display/finished-batik-hanging-display.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/finished-batik-hanging-display/finished-batik-hanging-display.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/finished-batik-hanging-display/finished-batik-hanging-display.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/finished-batik-hanging-display/finished-batik-hanging-display.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/finished-batik-hanging-display/finished-batik-hanging-display.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238064,
+            "fbx": 197644,
+            "obj": 500528,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/rinse-tub-water-jars",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "rinse-tub-water-jars",
+          "name": "漂洗木盆与陶水缸",
+          "nameEn": "Rinse Tub and Water Jars",
+          "description": "漂洗木盆与陶水缸（Rinse Tub and Water Jars）：铁箍木盆盛着清水并浸泡靛蓝布，两侧立着陶水缸，旁有竹柄水舀与皂块。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1280,
+            "y": 797,
+            "z": 542,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/rinse-tub-water-jars/rinse-tub-water-jars.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/rinse-tub-water-jars/rinse-tub-water-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/rinse-tub-water-jars/rinse-tub-water-jars.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/rinse-tub-water-jars/rinse-tub-water-jars.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/rinse-tub-water-jars/rinse-tub-water-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154644,
+            "fbx": 157724,
+            "obj": 345254,
+            "mtl": 2211
+          }
+        },
+        {
+          "id": "indonesian-batik-workshop-pack/workshop-batik-storage-cabinet",
+          "packId": "indonesian-batik-workshop-pack",
+          "packName": "印尼峇迪蜡染工坊 3D 资产包",
+          "slug": "workshop-batik-storage-cabinet",
+          "name": "工坊蜡染储物柜",
+          "nameEn": "Workshop Batik Storage Cabinet",
+          "description": "工坊蜡染储物柜（Workshop Batik Storage Cabinet）：四屉柚木柜顶上叠放折好的蜡染布与铜模，侧板挂着一卷靛蓝布，黄铜抽屉钮清晰可见。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1070,
+            "y": 480,
+            "z": 1321.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-workshop-pack/models/workshop-batik-storage-cabinet/workshop-batik-storage-cabinet.png",
+          "formats": {
+            "glb": "../indonesian-batik-workshop-pack/models/workshop-batik-storage-cabinet/workshop-batik-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-workshop-pack/models/workshop-batik-storage-cabinet/workshop-batik-storage-cabinet.fbx",
+            "obj": "../indonesian-batik-workshop-pack/models/workshop-batik-storage-cabinet/workshop-batik-storage-cabinet.obj",
+            "mtl": "../indonesian-batik-workshop-pack/models/workshop-batik-storage-cabinet/workshop-batik-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134844,
+            "fbx": 132732,
+            "obj": 261170,
+            "mtl": 1846
           }
         }
       ]
