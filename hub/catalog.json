@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T21:01:38.137339Z",
+  "generatedAt": "2026-12-21T21:02:51.388264Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 178,
-  "modelCount": 2620,
+  "packCount": 182,
+  "modelCount": 2684,
   "formatTotals": {
-    "glb": 2620,
+    "glb": 2684,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2338,
-    "obj": 2338
+    "fbx": 2402,
+    "obj": 2402
   },
   "packs": [
     {
@@ -101709,6 +101709,2514 @@
             "fbx": 616716,
             "obj": 975170,
             "mtl": 2032
+          }
+        }
+      ]
+    },
+    {
+      "id": "indonesian-batik-wax-dyeing-workshop-pack",
+      "name": "印尼蜡染巴迪克工坊包",
+      "nameEn": "Indonesian Batik Wax-Resist Dyeing Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:09 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 59636,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/gawangan-draped-batik-frame",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "gawangan-draped-batik-frame",
+          "name": "加旺岸垂布木架",
+          "nameEn": "Gawangan Draped Batik Cloth Frame",
+          "description": "加旺岸垂布木架（Gawangan Draped Batik Cloth Frame）：柚木加旺岸画架两侧立柱与斜撑落地，竹横杆上垂挂米白棉布，布面有靛蓝与苏刚色蜡染条带和蜡点。静态模型，30 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "画架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1540.0,
+            "y": 661.9,
+            "z": 1496.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5836,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 193792,
+            "fbx": 221676,
+            "obj": 403139,
+            "mtl": 2568
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/anglo-wajan-canting-station",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "anglo-wajan-canting-station",
+          "name": "安洛炭炉与铜蜡锅工位",
+          "nameEn": "Anglo Brazier and Wajan Wax Station",
+          "description": "安洛炭炉与铜蜡锅工位（Anglo Brazier and Wajan Wax Station）：木托盘上坐着陶土安洛炭炉，炉内炭块与余烬，铜蜡锅坐在炉口盛着熔蜡，右侧笔座插着三支黄铜 canting 蜡笔，旁有蜂蜡与达玛树脂块。静态模型，37 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "熔蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158520,
+            "fbx": 182028,
+            "obj": 261175,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/tiered-bamboo-canting-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "tiered-bamboo-canting-rack",
+          "name": "三层竹制蜡笔架",
+          "nameEn": "Tiered Bamboo Canting Pen Rack",
+          "description": "三层竹制蜡笔架（Tiered Bamboo Canting Pen Rack）：竹木三层笔架立在木底座上，每层插孔坐着黄铜 canting 蜡染笔，竹柄朝上、铜嘴朝下。静态模型，72 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 297.3,
+            "z": 695.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218380,
+            "fbx": 283148,
+            "obj": 354155,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/copper-cap-stamp-display-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "copper-cap-stamp-display-rack",
+          "name": "铜 cap 印模展示架",
+          "nameEn": "Copper Cap Batik Stamp Display Rack",
+          "description": "铜 cap 印模展示架（Copper Cap Batik Stamp Display Rack）：柚木三层展示架靠背落地，每层摆放三枚带木柄的紫铜 cap 印模，顶沿有黄铜铭牌。静态模型，81 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "展示架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1010.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197676,
+            "fbx": 264604,
+            "obj": 264896,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/padded-cap-stamping-table",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "padded-cap-stamping-table",
+          "name": "软垫 cap 印花工作台",
+          "nameEn": "Padded Cap Batik Stamping Table",
+          "description": "软垫 cap 印花工作台（Padded Cap Batik Stamping Table）：柚木工作台铺深色软垫，台上有待印棉布、铜蜡盘与坐在蜡液中的 cap 印模，下层搁板收着备用布。静态模型，30 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 760.0,
+            "z": 1020.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3448,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 127652,
+            "fbx": 142060,
+            "obj": 217082,
+            "mtl": 2024
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/indigo-soga-dye-vat-pair",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "indigo-soga-dye-vat-pair",
+          "name": "靛蓝与苏刚染缸对",
+          "nameEn": "Indigo and Soga Dye Vat Pair",
+          "description": "靛蓝与苏刚染缸对（Indigo and Soga Dye Vat Pair）：木平台上并排放着两口陶缸，左缸靛蓝染液、右缸苏刚染液，木桨斜靠缸沿浸入染液，前方搁着铜勺。静态模型，14 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 780.0,
+            "z": 917.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132944,
+            "fbx": 140076,
+            "obj": 276792,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/kuali-wax-boil-hearth",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "kuali-wax-boil-hearth",
+          "name": "砖灶煮蜡脱蜡锅",
+          "nameEn": "Kuali Wax-Removal Boiling Hearth",
+          "description": "砖灶煮蜡脱蜡锅（Kuali Wax-Removal Boiling Hearth）：红砖灶膛内可见炭火，铁锅坐在灶口煮着热水，竹杆横在锅沿，苏刚色蜡染布搭在杆上准备脱蜡。静态模型，88 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "脱蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 818.0,
+            "z": 673.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209048,
+            "fbx": 295164,
+            "obj": 263136,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/beeswax-damar-storage-crate",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "beeswax-damar-storage-crate",
+          "name": "蜂蜡与达玛树脂木箱",
+          "nameEn": "Beeswax and Damar Resin Storage Crate",
+          "description": "蜂蜡与达玛树脂木箱（Beeswax and Damar Resin Storage Crate）：柚木箱开盖斜靠后沿，箱内码放琥珀色蜂蜡块与半透明达玛树脂块，竹铲搁在蜡块上，两侧有麻绳提手。静态模型，21 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 699.0,
+            "z": 668.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 109960,
+            "fbx": 116988,
+            "obj": 199571,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-rinse-drip-trough",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-rinse-drip-trough",
+          "name": "竹制漂洗滴水槽",
+          "nameEn": "Bamboo Cloth-Rinsing Drip Trough",
+          "description": "竹制漂洗滴水槽（Bamboo Cloth-Rinsing Drip Trough）：木支架上架着竹制水槽，槽内有清水，靛蓝蜡染布搭在槽沿向下滴水，地面接水木盘承接水洼。静态模型，17 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 670.0,
+            "z": 730.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 107840,
+            "fbx": 115180,
+            "obj": 205588,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-sarong-drying-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-sarong-drying-rack",
+          "name": "竹竿纱笼晾晒架",
+          "nameEn": "Bamboo Sarong Drying Pole Rack",
+          "description": "竹竿纱笼晾晒架（Bamboo Sarong Drying Pole Rack）：高竹晾架两侧立柱落地，三根横竿上分别搭着靛蓝、苏刚与米色花纹纱笼，布面垂落并贴住竹竿。静态模型，18 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1800.0,
+            "y": 762.2,
+            "z": 1750.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116196,
+            "fbx": 144268,
+            "obj": 248249,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/pattern-tracing-lightbox-desk",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "pattern-tracing-lightbox-desk",
+          "name": "描样玻璃灯箱书桌",
+          "nameEn": "Pattern-Tracing Glass Lightbox Desk",
+          "description": "描样玻璃灯箱书桌（Pattern-Tracing Glass Lightbox Desk）：柚木书桌嵌着发光玻璃灯箱，台上铺描图纸与墨线花样，旁有竹尺、铅笔与靛蓝墨碟，下层放描样本。静态模型，23 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "描样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 740.0,
+            "z": 799.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112908,
+            "fbx": 123276,
+            "obj": 202211,
+            "mtl": 2025
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/javanese-stool-pandan-mat-set",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "javanese-stool-pandan-mat-set",
+          "name": "爪哇矮凳与露兜席组",
+          "nameEn": "Javanese Stool and Pandan Mat Set",
+          "description": "爪哇矮凳与露兜席组（Javanese Stool and Pandan Mat Set）：露兜编织席铺地，矮柚木凳坐在席上，席面放着铜蜡碟、折叠蜡染布与一支 canting 蜡笔。静态模型，37 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 700.0,
+            "z": 340.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140012,
+            "fbx": 162668,
+            "obj": 224605,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/soga-turmeric-apothecary-shelf",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "soga-turmeric-apothecary-shelf",
+          "name": "苏刚姜黄染料药柜架",
+          "nameEn": "Soga Bark and Turmeric Dye Apothecary Shelf",
+          "description": "苏刚姜黄染料药柜架（Soga Bark and Turmeric Dye Apothecary Shelf）：四层柚木药柜架摆满陶罐，罐中可见苏刚树皮、姜黄、靛蓝等染料，每层前方有敞口树皮碗。静态模型，66 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 380.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187900,
+            "fbx": 235548,
+            "obj": 264333,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/cloth-pressing-folding-bench",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "cloth-pressing-folding-bench",
+          "name": "压布折叠工作台",
+          "nameEn": "Cloth-Pressing and Folding Workbench",
+          "description": "压布折叠工作台（Cloth-Pressing and Folding Workbench）：厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。静态模型，22 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1440.0,
+            "y": 820.0,
+            "z": 1148.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 113844,
+            "fbx": 121644,
+            "obj": 208401,
+            "mtl": 2027
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/batik-sarong-kain-display-stand",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "batik-sarong-kain-display-stand",
+          "name": "纱笼与长布展示架",
+          "nameEn": "Batik Sarong and Kain Panjang Display Stand",
+          "description": "纱笼与长布展示架（Batik Sarong and Kain Panjang Display Stand）：柚木展示架横杆前后分别垂挂靛蓝纱笼与苏刚长布，底座搁板上放着折叠成品布，前方有黄铜铭牌。静态模型，16 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116784,
+            "fbx": 127228,
+            "obj": 232228,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/mori-cotton-bolt-cabinet",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "mori-cotton-bolt-cabinet",
+          "name": "白坯棉布卷储柜",
+          "nameEn": "Rolled Mori Cotton Bolt Storage Cabinet",
+          "description": "白坯棉布卷储柜（Rolled Mori Cotton Bolt Storage Cabinet）：柚木储柜双门打开，四层搁板上横放白坯 mori 棉布卷，布卷套在竹芯上并贴住搁板。静态模型，40 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1517.6,
+            "y": 797.3,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149020,
+            "fbx": 168236,
+            "obj": 239083,
+            "mtl": 1308
+          }
+        }
+      ]
+    },
+    {
+      "id": "egyptian-papyrus-making-scribe-workshop-pack",
+      "name": "埃及纸莎草造纸与书吏工坊包",
+      "nameEn": "Egyptian Papyrus Making and Scribe Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:24 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 74852,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-papyrus-reed-soaking-trough",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-papyrus-reed-soaking-trough",
+          "name": "尼罗河纸莎草芦苇浸泡石槽",
+          "nameEn": "Nile Papyrus Reed Soaking Trough",
+          "description": "尼罗河纸莎草芦苇浸泡石槽（Nile Papyrus Reed Soaking Trough）：砂岩浸泡石槽架在四只石脚上，槽内蓄水并横卧青绿纸莎草茎，槽沿搁着木桨，侧台另放一捆晒干芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "浸泡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1510.0,
+            "y": 940.0,
+            "z": 617.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 358340,
+            "fbx": 297340,
+            "obj": 541052,
+            "mtl": 2230
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-strip-weave-press-frame",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-strip-weave-press-frame",
+          "name": "纸莎草条交错编织压制木框",
+          "nameEn": "Papyrus Strip Weave Press Frame",
+          "description": "纸莎草条交错编织压制木框（Papyrus Strip Weave Press Frame）：雪松木框上交错铺着金黄与青绿纸莎草条，压板上压着两块砂岩重石，四角打入木楔。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 660.0,
+            "z": 816.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 462928,
+            "fbx": 241484,
+            "obj": 629339,
+            "mtl": 1702
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/twin-screw-stone-paper-press",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "twin-screw-stone-paper-press",
+          "name": "双螺杆重石压纸机",
+          "nameEn": "Twin-Screw Stone Paper Press",
+          "description": "双螺杆重石压纸机（Twin-Screw Stone Paper Press）：双螺杆木压机立在石座上，黄铜螺母与横柄压住上压板，板上叠放砂岩重石，底座旁另放备用纸页。静态模型，40 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 720.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340572,
+            "fbx": 276012,
+            "obj": 665110,
+            "mtl": 1514
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/river-pebble-ivory-burnish-table",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "river-pebble-ivory-burnish-table",
+          "name": "河卵石象牙抛光磨纸台",
+          "nameEn": "River Pebble and Ivory Burnishing Table",
+          "description": "河卵石象牙抛光磨纸台（River Pebble and Ivory Burnishing Table）：砂岩台面上铺着纸莎草纸，光滑河卵石与象牙磨棒压在纸面，下层搁板放备用卵石、亚麻垫与纸页。静态模型，24 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 843.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252980,
+            "fbx": 172876,
+            "obj": 392083,
+            "mtl": 1872
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-painted-writing-desk",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-painted-writing-desk",
+          "name": "书吏低矮彩绘木写字台",
+          "nameEn": "Scribe Painted Writing Desk",
+          "description": "书吏低矮彩绘木写字台（Scribe Painted Writing Desk）：低矮彩绘雪松写字台上有芦苇笔槽、纸莎草纸、黑红墨块与水盂，下层搁着卷轴与亚麻布。静态模型，34 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "书写",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 680.0,
+            "z": 425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 341812,
+            "fbx": 217372,
+            "obj": 474934,
+            "mtl": 2763
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/mineral-ink-grinding-slab-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "mineral-ink-grinding-slab-rack",
+          "name": "黑红矿物墨研石板与墨块架",
+          "nameEn": "Black and Red Mineral Ink Grinding Slab Rack",
+          "description": "黑红矿物墨研石板与墨块架（Black and Red Mineral Ink Grinding Slab Rack）：木座上嵌着研墨石板与研杵，旁侧双柱墨块架分层摆放黑墨与红赭墨块，底座上有水盂与亚麻擦布。静态模型，24 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "研墨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 491.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252824,
+            "fbx": 160492,
+            "obj": 344426,
+            "mtl": 2034
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/reed-pen-cutter-water-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "reed-pen-cutter-water-stand",
+          "name": "芦苇笔削切与水盂托架",
+          "nameEn": "Reed Pen Cutter and Water Pot Stand",
+          "description": "芦苇笔削切与水盂托架（Reed Pen Cutter and Water Pot Stand）：托架底座上放着削笔木板、黄铜小刀与陶水盂，立柱横杆用绳环挂着削好的芦苇笔。静态模型，38 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 430.0,
+            "z": 545.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237064,
+            "fbx": 204540,
+            "obj": 350890,
+            "mtl": 2762
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-scroll-jar-storage-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-scroll-jar-storage-stand",
+          "name": "成品纸莎草卷轴存放瓮与立架",
+          "nameEn": "Papyrus Scroll Jar Storage Stand",
+          "description": "成品纸莎草卷轴存放瓮与立架（Papyrus Scroll Jar Storage Stand）：双层雪松立架上摆着五只泥陶存放瓮，瓮内竖放成品卷轴，彩绘瓮盖与黄铜钮一一对应。静态模型，49 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 460.0,
+            "z": 1140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324792,
+            "fbx": 268812,
+            "obj": 551342,
+            "mtl": 2239
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/hieroglyph-pigment-shell-bowl-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "hieroglyph-pigment-shell-bowl-rack",
+          "name": "象形文字彩绘颜料贝壳陶钵阶梯架",
+          "nameEn": "Hieroglyph Pigment Shell and Bowl Step Rack",
+          "description": "象形文字彩绘颜料贝壳陶钵阶梯架（Hieroglyph Pigment Shell and Bowl Step Rack）：三层阶梯木架上交替摆放陶钵与贝壳，盛着青金石、孔雀石、红赭与黑墨，背板挂着象形文字色牌。静态模型，38 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237548,
+            "fbx": 210924,
+            "obj": 397055,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/horizontal-reed-mat-drying-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "horizontal-reed-mat-drying-rack",
+          "name": "水平晾晒芦苇编帘架",
+          "nameEn": "Horizontal Reed Mat Drying Rack",
+          "description": "水平晾晒芦苇编帘架（Horizontal Reed Mat Drying Rack）：水平木架上绷着芦苇编帘，帘面摊着两张晾晒纸莎草纸并用河卵石压角，下横杆另搁一捆备用芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 655.0,
+            "z": 886.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268932,
+            "fbx": 256252,
+            "obj": 354955,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-clay-water-jar-ladle",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-clay-water-jar-ladle",
+          "name": "尼罗河泥陶水罐与木勺",
+          "nameEn": "Nile Clay Water Jar and Wooden Ladle",
+          "description": "尼罗河泥陶水罐与木勺（Nile Clay Water Jar and Wooden Ladle）：木托盘上立着彩绘泥陶水罐，木勺搁在罐口，旁边有小水杯与一团备用泥料。静态模型，26 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "用水",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 603.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169640,
+            "fbx": 170444,
+            "obj": 330927,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-stem-bundle-standing-barrel",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-stem-bundle-standing-barrel",
+          "name": "纸莎草原茎捆扎立桶",
+          "nameEn": "Papyrus Stem Bundle Standing Barrel",
+          "description": "纸莎草原茎捆扎立桶（Papyrus Stem Bundle Standing Barrel）：黄铜箍木桶里竖插成捆青绿纸莎草原茎，茎顶有伞状花序，麻绳上下捆扎，桶侧木座放着割茎刀。静态模型，146 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 771.0,
+            "y": 602.0,
+            "z": 1362.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371220,
+            "fbx": 548844,
+            "obj": 612543,
+            "mtl": 1505
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-folding-stool-linen-cushion",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-folding-stool-linen-cushion",
+          "name": "书吏折叠木凳与亚麻坐垫",
+          "nameEn": "Scribe Folding Stool with Linen Cushion",
+          "description": "书吏折叠木凳与亚麻坐垫（Scribe Folding Stool with Linen Cushion）：交叉折叠雪松木凳以黄铜轴连接，座面铺亚麻坐垫与赭色彩带，垫上放着小布囊。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 540.0,
+            "y": 348.5,
+            "z": 633.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251420,
+            "fbx": 161612,
+            "obj": 360148,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/cylinder-seal-beeswax-box",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "cylinder-seal-beeswax-box",
+          "name": "滚筒印章与蜂蜡封缄盒",
+          "nameEn": "Cylinder Seal and Beeswax Sealing Box",
+          "description": "滚筒印章与蜂蜡封缄盒（Cylinder Seal and Beeswax Sealing Box）：雪松封缄盒内衬亚麻托盘，摆着三枚彩石滚筒印章、蜂蜡块与麻绳，盒侧陶碟盛着软蜡。静态模型，31 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "封缄",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 680.0,
+            "y": 390.0,
+            "z": 211.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270476,
+            "fbx": 192124,
+            "obj": 389333,
+            "mtl": 2577
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/painted-lotus-capital-lamp-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "painted-lotus-capital-lamp-stand",
+          "name": "彩绘莲花柱头工坊灯台",
+          "nameEn": "Painted Lotus Capital Workshop Lamp Stand",
+          "description": "彩绘莲花柱头工坊灯台（Painted Lotus Capital Workshop Lamp Stand）：砂岩柱身绘有青金、红赭与孔雀石环带，莲花柱头上托着陶油灯与火苗，柱础旁放着备用油罐。静态模型，36 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 1129.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165496,
+            "fbx": 200396,
+            "obj": 322439,
+            "mtl": 2405
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/finished-scroll-display-ramp",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "finished-scroll-display-ramp",
+          "name": "成品长卷展示斜坡台",
+          "nameEn": "Finished Scroll Display Ramp",
+          "description": "成品长卷展示斜坡台（Finished Scroll Display Ramp）：斜坡展台上展开成品纸莎草长卷，两端卷轴与河卵石压纸，台前有象形文字铭牌。静态模型，45 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 620.0,
+            "z": 377.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 263400,
+            "fbx": 218572,
+            "obj": 338157,
+            "mtl": 2226
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-olive-oil-stone-mill-workshop-pack",
+      "name": "希腊爱琴海橄榄油石磨榨油坊包",
+      "nameEn": "Greek Aegean Olive Oil Stone Mill Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:31 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 115266,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/greek-trapetum-olive-stone-mill",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "greek-trapetum-olive-stone-mill",
+          "name": "古希腊花岗岩双轮旋转橄榄石磨",
+          "nameEn": "Greek Trapetum Twin-Wheel Olive Stone Mill",
+          "description": "古希腊花岗岩双轮旋转橄榄石磨（Greek Trapetum Twin-Wheel Olive Stone Mill）：圆形花岗岩 Trapetum 石磨槽配中央立柱、两扇竖立磨轮与木推杆，槽内有橄榄果与果泥，旁侧石嘴下接着陶钵。静态模型，61 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "碾磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1920.0,
+            "y": 1640.0,
+            "z": 1239.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271572,
+            "fbx": 353740,
+            "obj": 599549,
+            "mtl": 1858
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/oak-twin-screw-olive-oil-press",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "oak-twin-screw-olive-oil-press",
+          "name": "重型橡木双螺杆榨油压机",
+          "nameEn": "Heavy Oak Twin-Screw Olive Oil Press",
+          "description": "重型橡木双螺杆榨油压机（Heavy Oak Twin-Screw Olive Oil Press）：石灰石榨床上立着橡木双螺杆压机，螺杆下叠放圆形草编榨油饼垫，床沿油槽积着金绿橄榄油。静态模型，64 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "压榨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1480.0,
+            "y": 1080.0,
+            "z": 1815.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 310588,
+            "fbx": 400636,
+            "obj": 750153,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/carved-stone-oil-water-settling-tank",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "carved-stone-oil-water-settling-tank",
+          "name": "石雕双格油水分离沉淀槽",
+          "nameEn": "Carved Stone Dual-Chamber Oil-Water Settling Tank",
+          "description": "石雕双格油水分离沉淀槽（Carved Stone Dual-Chamber Oil-Water Settling Tank）：石灰石双格沉淀槽，左格浮着橄榄油，右格是油脚与清水，正面刻回纹，槽边搁铜勺并接着陶罐。静态模型，36 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "分离",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1704.7,
+            "y": 1106.8,
+            "z": 692.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154656,
+            "fbx": 209468,
+            "obj": 302940,
+            "mtl": 1862
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/terracotta-pithos-oil-jar-stand",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "terracotta-pithos-oil-jar-stand",
+          "name": "陶土尖底储油双耳瓮与石座",
+          "nameEn": "Terracotta Pithos Oil Jar with Stone Stand",
+          "description": "陶土尖底储油双耳瓮与石座（Terracotta Pithos Oil Jar with Stone Stand）：大型赤陶尖底 Pithos 双耳储油瓮坐在石灰石三足环座上，瓮口可见橄榄油，旁有铜舀与小陶杯。静态模型，39 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 662.0,
+            "y": 640.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4528,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157816,
+            "fbx": 212796,
+            "obj": 309451,
+            "mtl": 1511
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/woven-olive-harvest-basket",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "woven-olive-harvest-basket",
+          "name": "编织橄榄采摘篮与带枝青黑橄榄",
+          "nameEn": "Woven Olive Harvest Basket with Branch Olives",
+          "description": "编织橄榄采摘篮与带枝青黑橄榄（Woven Olive Harvest Basket with Branch Olives）：棕榈编织采摘篮盛满青橄榄、黑橄榄与带叶枝条，篮沿有提手，旁边亚麻布上散落几颗橄榄。静态模型，98 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "采收",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 663.0,
+            "y": 546.0,
+            "z": 462.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349800,
+            "fbx": 495612,
+            "obj": 760672,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/palm-fiber-oil-filter-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "palm-fiber-oil-filter-rack",
+          "name": "棕榈茅草圆滤油垫立架",
+          "nameEn": "Palm and Thatch Circular Oil-Filter Rack",
+          "description": "棕榈茅草圆滤油垫立架（Palm and Thatch Circular Oil-Filter Rack）：橡木立架横杆上悬挂多层圆形棕榈与茅草滤油垫，下方石盘承接金绿油液并滴入陶罐。静态模型，36 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "过滤",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 960.0,
+            "y": 640.0,
+            "z": 1415.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 127004,
+            "fbx": 194924,
+            "obj": 285080,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/copper-skimmer-funnel-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "copper-skimmer-funnel-rack",
+          "name": "红铜长柄撇油勺与铜漏斗挂架",
+          "nameEn": "Copper Skimmer and Funnel Tool Rack",
+          "description": "红铜长柄撇油勺与铜漏斗挂架（Copper Skimmer and Funnel Tool Rack）：木挂架上挂着红铜长柄撇油勺、铜舀与铜漏斗，层板另放铜量杯、备用漏斗与滤布。静态模型，20 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 320.0,
+            "z": 1030.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 177032,
+            "fbx": 201980,
+            "obj": 433282,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stone-hearth-copper-wash-cauldron",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stone-hearth-copper-wash-cauldron",
+          "name": "石砌热水烫洗橄榄灶台与铜锅",
+          "nameEn": "Stone Hearth with Copper Olive-Washing Cauldron",
+          "description": "石砌热水烫洗橄榄灶台与铜锅（Stone Hearth with Copper Olive-Washing Cauldron）：石灰石灶台拱形火膛燃着炭火，台面坐着盛热水的红铜锅，侧台藤篮装着待洗青橄榄。静态模型，31 个部件、13 种 PBR 材质（含 2 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1435.3,
+            "y": 950.9,
+            "z": 876.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11690,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320012,
+            "fbx": 362780,
+            "obj": 835427,
+            "mtl": 2398
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stepped-glass-oil-bottle-corking-bench",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stepped-glass-oil-bottle-corking-bench",
+          "name": "阶梯式玻璃橄榄油瓶与软木塞封装台",
+          "nameEn": "Stepped Glass Olive-Oil Bottle Corking Bench",
+          "description": "阶梯式玻璃橄榄油瓶与软木塞封装台（Stepped Glass Olive-Oil Bottle Corking Bench）：三级橡木阶梯台上排列软木塞玻璃油瓶，右侧有压塞器，旁边陶碗盛着备用软木塞。静态模型，62 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "封装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 700.0,
+            "z": 567.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182168,
+            "fbx": 289900,
+            "obj": 385973,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/olive-pomace-cake-drying-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "olive-pomace-cake-drying-rack",
+          "name": "橄榄渣饼晾晒木格架",
+          "nameEn": "Olive Pomace Cake Drying Rack",
+          "description": "橄榄渣饼晾晒木格架（Olive Pomace Cake Drying Rack）：四层木格晾架上摆着圆形橄榄渣饼，架脚旁靠着备用渣饼与一只小木匣。静态模型，58 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1243.4,
+            "y": 705.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4876,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 159868,
+            "fbx": 259420,
+            "obj": 326425,
+            "mtl": 769
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/greek-oil-lamp-tasting-cup-tray",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "greek-oil-lamp-tasting-cup-tray",
+          "name": "古希腊陶油灯与品油小陶杯托盘",
+          "nameEn": "Greek Clay Oil-Lamp and Tasting-Cup Tray",
+          "description": "古希腊陶油灯与品油小陶杯托盘（Greek Clay Oil-Lamp and Tasting-Cup Tray）：橡木托盘铺亚麻布，摆着三盏点燃的希腊陶油灯、品油小陶杯、黑橄榄与一小块麦饼。静态模型，33 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "品鉴",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 856.0,
+            "y": 856.0,
+            "z": 115.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128216,
+            "fbx": 183484,
+            "obj": 262980,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/wooden-balance-scale-stone-weights",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "wooden-balance-scale-stone-weights",
+          "name": "木质称重杠杆秤与石砝码",
+          "nameEn": "Wooden Balance Scale with Stone Weights",
+          "description": "木质称重杠杆秤与石砝码（Wooden Balance Scale with Stone Weights）：橡木立柱杠杆秤两端铜盘分别盛着橄榄与石砝码，底座另放大小石权。静态模型，30 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "计量",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 280.0,
+            "z": 966.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9528,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256132,
+            "fbx": 293676,
+            "obj": 647314,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/oak-barrel-virgin-oil-brass-tap",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "oak-barrel-virgin-oil-brass-tap",
+          "name": "橡木桶装初榨油与黄铜龙头架",
+          "nameEn": "Oak Barrel of Virgin Oil with Brass Tap Cradle",
+          "description": "橡木桶装初榨油与黄铜龙头架（Oak Barrel of Virgin Oil with Brass Tap Cradle）：铁箍橡木桶横卧在木托架上，桶头装着黄铜龙头，下方陶钵接着初榨橄榄油。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 886.8,
+            "y": 612.8,
+            "z": 675.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291440,
+            "fbx": 301180,
+            "obj": 750223,
+            "mtl": 1493
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stepped-terracotta-amphora-wall-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stepped-terracotta-amphora-wall-rack",
+          "name": "石阶式陶土双耳油罐墙架",
+          "nameEn": "Stepped Terracotta Amphora Wall Rack",
+          "description": "石阶式陶土双耳油罐墙架（Stepped Terracotta Amphora Wall Rack）：石灰石墙面前有四级木搁板，摆着由大到小的赤陶双耳油罐，底座另侧放一只陶罐。静态模型，195 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 680.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 406588,
+            "fbx": 728604,
+            "obj": 689387,
+            "mtl": 1145
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/wooden-olive-leaf-winnowing-sieve",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "wooden-olive-leaf-winnowing-sieve",
+          "name": "木质橄榄去叶风选筛槽",
+          "nameEn": "Wooden Olive Leaf Winnowing Sieve Trough",
+          "description": "木质橄榄去叶风选筛槽（Wooden Olive Leaf Winnowing Sieve Trough）：带腿木筛槽铺着草秆筛网，网上摊着青黑橄榄与叶片，下层布盘接着落下的叶子，槽边有木铲。静态模型，84 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "清选",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1370.0,
+            "y": 740.9,
+            "z": 665.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175100,
+            "fbx": 323212,
+            "obj": 301790,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/workshop-ledger-desk-wax-seal-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "workshop-ledger-desk-wax-seal-rack",
+          "name": "工坊木质记账讲台与腊封油样架",
+          "nameEn": "Workshop Ledger Desk and Wax-Seal Sample Rack",
+          "description": "工坊木质记账讲台与腊封油样架（Workshop Ledger Desk and Wax-Seal Sample Rack）：橡木记账桌上放着羊皮账册、墨罐与火漆印，右侧小架陈列腊封玻璃油样瓶，下层也收着封样。静态模型，41 个部件、16 种 PBR 材质（含 1 种自发光）",
+          "category": "账房",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 620.0,
+            "z": 1100.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194036,
+            "fbx": 254556,
+            "obj": 420101,
+            "mtl": 2928
+          }
+        }
+      ]
+    },
+    {
+      "id": "scottish-tartan-weaving-bagpipe-workshop-pack",
+      "name": "苏格兰高地格子呢织布与风笛工坊包",
+      "nameEn": "Scottish Highland Tartan Weaving and Bagpipe Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:57 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 84480,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-oak-treadle-tartan-loom",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-oak-treadle-tartan-loom",
+          "name": "高地橡木脚踏格子呢织布机",
+          "nameEn": "Highland Oak Treadle Tartan Loom",
+          "description": "高地橡木脚踏格子呢织布机（Highland Oak Treadle Tartan Loom）：高地橡木脚踏织布机张着经线与综框，卷布轴上织出半成品红绿格子呢，机前有踏板、飞梭与线轴。静态模型，195 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "织造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1577.0,
+            "y": 1239.0,
+            "z": 1600.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-oak-treadle-tartan-loom.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 361172,
+            "fbx": 631900,
+            "obj": 410613,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-wooden-spinning-wheel",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-wooden-spinning-wheel",
+          "name": "传统苏格兰高地木质纺车",
+          "nameEn": "Highland Wooden Spinning Wheel",
+          "description": "传统苏格兰高地木质纺车（Highland Wooden Spinning Wheel）：萨克森式高地木纺车带辐条大轮、锭翼与纱管，旁立卷着原毛的卷线杆，底座放着染色纱团。静态模型，56 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "纺纱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1325.6,
+            "y": 440.0,
+            "z": 1237.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-wooden-spinning-wheel.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 258792,
+            "fbx": 302108,
+            "obj": 459485,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/heather-lichen-wool-dye-copper-cauldron",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "heather-lichen-wool-dye-copper-cauldron",
+          "name": "石楠花与地衣羊毛染色红铜大锅灶",
+          "nameEn": "Heather and Lichen Wool Dye Copper Cauldron",
+          "description": "石楠花与地衣羊毛染色红铜大锅灶（Heather and Lichen Wool Dye Copper Cauldron）：石砌灶膛上坐着红铜大锅，锅内是石楠紫染液与羊毛，灶沿摆着石楠花与地衣柳筐，横杆晾着彩绞。静态模型，47 个部件、22 种 PBR 材质（含 2 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 900.0,
+            "z": 1069.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4596,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/heather-lichen-wool-dye-copper-cauldron.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208724,
+            "fbx": 261180,
+            "obj": 355143,
+            "mtl": 4000
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/octagonal-warping-mill-yarn-spools",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "octagonal-warping-mill-yarn-spools",
+          "name": "立式八角整经架与彩线轴",
+          "nameEn": "Octagonal Warping Mill and Yarn Spools",
+          "description": "立式八角整经架与彩线轴（Octagonal Warping Mill and Yarn Spools）：立式八角整经架绕着红绿海军蓝彩经，旁侧三层筒子架插满彩线轴，与整经架底座相连。静态模型，144 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "整经",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1630.0,
+            "y": 1140.0,
+            "z": 1670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11040,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/octagonal-warping-mill-yarn-spools.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 522292,
+            "fbx": 641212,
+            "obj": 868235,
+            "mtl": 1845
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/wooden-flying-shuttle-bobbin-wall-rack",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "wooden-flying-shuttle-bobbin-wall-rack",
+          "name": "木质飞梭与缠线筒墙格架",
+          "nameEn": "Wooden Flying Shuttle and Bobbin Wall Rack",
+          "description": "木质飞梭与缠线筒墙格架（Wooden Flying Shuttle and Bobbin Wall Rack）：带脚落地的木质墙格架分格摆放飞梭与彩线筒，底层抽屉露出备用纤管。静态模型，129 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "备件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1340.0,
+            "y": 280.0,
+            "z": 1670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9652,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/wooden-flying-shuttle-bobbin-wall-rack.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 456820,
+            "fbx": 571660,
+            "obj": 759448,
+            "mtl": 2203
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/dyed-wool-skein-drying-rack",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "dyed-wool-skein-drying-rack",
+          "name": "多色染色羊毛绞线晾晒木架",
+          "nameEn": "Dyed Wool Skein Drying Rack",
+          "description": "多色染色羊毛绞线晾晒木架（Dyed Wool Skein Drying Rack）：A 字木架横杆上垂挂红、绿、海军蓝、石楠紫等染色羊毛绞，底下有接水托盘。静态模型，53 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 760.0,
+            "z": 1575.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/dyed-wool-skein-drying-rack.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197532,
+            "fbx": 258780,
+            "obj": 328220,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/ebony-bagpipe-chanter-lathe",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "ebony-bagpipe-chanter-lathe",
+          "name": "黑檀木风笛音管手工车床与车刀架",
+          "nameEn": "Ebony Bagpipe Chanter Lathe and Tool Rack",
+          "description": "黑檀木风笛音管手工车床与车刀架（Ebony Bagpipe Chanter Lathe and Tool Rack）：手工木车床两顶尖夹着黑檀木风笛音管坯，刀架旁有车刀墙架与备用黑檀木棒。静态模型，152 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "金工木作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1995.0,
+            "y": 570.0,
+            "z": 1160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/ebony-bagpipe-chanter-lathe.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299092,
+            "fbx": 511516,
+            "obj": 338828,
+            "mtl": 2752
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-great-bagpipe-display-stand",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-great-bagpipe-display-stand",
+          "name": "苏格兰高地大风笛成品陈列木架",
+          "nameEn": "Highland Great Bagpipe Display Stand",
+          "description": "苏格兰高地大风笛成品陈列木架（Highland Great Bagpipe Display Stand）：木架托座上陈列成品高地大风笛：格子呢风囊罩、三支黑檀低音管、银环象牙箍与备用音管。静态模型，83 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 432.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-great-bagpipe-display-stand.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214516,
+            "fbx": 326172,
+            "obj": 300792,
+            "mtl": 2394
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/sheepskin-bag-sewing-binding-bench",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "sheepskin-bag-sewing-binding-bench",
+          "name": "羊皮风囊缝制与气密绑扎夹具台",
+          "nameEn": "Sheepskin Bag Sewing and Binding Bench",
+          "description": "羊皮风囊缝制与气密绑扎夹具台（Sheepskin Bag Sewing and Binding Bench）：工作台上用木夹固定羊皮风囊，旁边有蜜蜡、麻线团、锥针与已绑扎的黑檀接口。静态模型，86 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "缝制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 780.0,
+            "z": 1080.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/sheepskin-bag-sewing-binding-bench.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250708,
+            "fbx": 357436,
+            "obj": 369317,
+            "mtl": 3109
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/bagpipe-reed-cutting-clamp-box",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "bagpipe-reed-cutting-clamp-box",
+          "name": "风笛簧片削切铜夹与竹簧盒",
+          "nameEn": "Bagpipe Reed Cutting Clamp and Cane Box",
+          "description": "风笛簧片削切铜夹与竹簧盒（Bagpipe Reed Cutting Clamp and Cane Box）：案上红铜夹具夹着芦苇簧片，旁有竹制簧盒、削刀与下层成捆芦苇杆。静态模型，129 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "簧片",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 620.0,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/bagpipe-reed-cutting-clamp-box.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273736,
+            "fbx": 453212,
+            "obj": 337325,
+            "mtl": 3106
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/wool-carding-brushes-fleece-basket",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "wool-carding-brushes-fleece-basket",
+          "name": "木质羊毛梳毛刷与原毛柳条筐",
+          "nameEn": "Wool Carding Brushes and Fleece Basket",
+          "description": "木质羊毛梳毛刷与原毛柳条筐（Wool Carding Brushes and Fleece Basket）：矮凳上放着一对钉齿梳毛板，旁边柳条筐堆着米白原毛，木板把筐与凳连在一起。静态模型，122 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "梳理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1468.0,
+            "y": 556.0,
+            "z": 580.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/wool-carding-brushes-fleece-basket.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283492,
+            "fbx": 441932,
+            "obj": 390041,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/tartan-pleat-pressing-iron-table",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "tartan-pleat-pressing-iron-table",
+          "name": "格子呢褶皱熨烫重铁熨斗台",
+          "nameEn": "Tartan Pleat Pressing Iron Table",
+          "description": "格子呢褶皱熨烫重铁熨斗台（Tartan Pleat Pressing Iron Table）：熨烫台上铺着红绿格子呢并压出褶裥，台上有两只重铁熨斗、木拍板与水碗，下层码着布卷。静态模型，164 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1600.0,
+            "y": 700.0,
+            "z": 967.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/tartan-pleat-pressing-iron-table.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 306172,
+            "fbx": 539516,
+            "obj": 342273,
+            "mtl": 2748
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/bagpipe-silver-ivory-ferrule-tray",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "bagpipe-silver-ivory-ferrule-tray",
+          "name": "高地风笛银环与象牙套圈工具盘",
+          "nameEn": "Bagpipe Silver and Ivory Ferrule Tray",
+          "description": "高地风笛银环与象牙套圈工具盘（Bagpipe Silver and Ivory Ferrule Tray）：分格木盘衬格子呢衬布，摆着抛光银箍、象牙套圈、锉刀与芯轴。静态模型，43 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 620.0,
+            "z": 160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3888,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/bagpipe-silver-ivory-ferrule-tray.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 180780,
+            "fbx": 220380,
+            "obj": 294280,
+            "mtl": 2024
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/stacked-tartan-bolt-display-cabinet",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "stacked-tartan-bolt-display-cabinet",
+          "name": "叠放苏格兰格子呢布匹立式展示柜",
+          "nameEn": "Stacked Tartan Bolt Display Cabinet",
+          "description": "叠放苏格兰格子呢布匹立式展示柜（Stacked Tartan Bolt Display Cabinet）：立式橡木柜四层搁板码放红绿海军蓝格子呢布卷，侧面挂着色样卡。静态模型，63 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 500.0,
+            "z": 1717.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/stacked-tartan-bolt-display-cabinet.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 353736,
+            "fbx": 368796,
+            "obj": 604259,
+            "mtl": 1674
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-stone-peat-stove-copper-kettle",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-stone-peat-stove-copper-kettle",
+          "name": "苏格兰石砌泥炭火炉与铜水壶",
+          "nameEn": "Highland Stone Peat Stove and Copper Kettle",
+          "description": "苏格兰石砌泥炭火炉与铜水壶（Highland Stone Peat Stove and Copper Kettle）：石砌泥炭炉膛燃着炭火，炉面坐着红铜水壶，旁侧石座码着泥炭砖。静态模型，103 个部件、18 种 PBR 材质（含 2 种自发光）",
+          "category": "炉灶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1445.0,
+            "y": 700.0,
+            "z": 1459.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-stone-peat-stove-copper-kettle.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247416,
+            "fbx": 388284,
+            "obj": 329517,
+            "mtl": 3286
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/tartan-sett-register-desk",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "tartan-sett-register-desk",
+          "name": "工坊木质格子呢纹样登记台与色样卡架",
+          "nameEn": "Tartan Sett Register Desk and Color Card Rack",
+          "description": "工坊木质格子呢纹样登记台与色样卡架（Tartan Sett Register Desk and Color Card Rack）：登记台摊开纹样账册，后沿立着色样卡架，台上有墨水瓶、羽笔与格子呢 sett 尺。静态模型，156 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "登记",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1650.0,
+            "y": 725.0,
+            "z": 1260.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/tartan-sett-register-desk.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301124,
+            "fbx": 521932,
+            "obj": 341907,
+            "mtl": 3283
           }
         }
       ]
