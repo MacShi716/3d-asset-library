@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T22:16:49.888967Z",
+  "generatedAt": "2026-12-21T22:30:53.303243Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 187,
-  "modelCount": 2764,
+  "packCount": 188,
+  "modelCount": 2780,
   "formatTotals": {
-    "glb": 2764,
+    "glb": 2780,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2482,
-    "obj": 2482
+    "fbx": 2498,
+    "obj": 2498
   },
   "packs": [
     {
@@ -107979,6 +107979,633 @@
             "fbx": 234876,
             "obj": 384955,
             "mtl": 1128
+          }
+        }
+      ]
+    },
+    {
+      "id": "florentine-bookbinding-leathercraft-atelier-pack",
+      "name": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+      "nameEn": "Florentine Hand Bookbinding and Leathercraft Atelier Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:29 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 79860,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/cast-iron-standing-book-press",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "cast-iron-standing-book-press",
+          "name": "铸铁立式大螺杆古籍压书机",
+          "nameEn": "Cast-Iron Standing Book Press",
+          "description": "铸铁立式大螺杆古籍压书机（Cast-Iron Standing Book Press）：黑漆铸铁立柱与顶梁承托大螺杆，木柄横杆可旋压，下压板压着三册烫金皮革精装书与护板。静态模型，64 个部件、11 种 PBR 材质",
+          "category": "压书",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 630.0,
+            "y": 500.0,
+            "z": 1302.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/cast-iron-standing-book-press.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 587072,
+            "fbx": 447980,
+            "obj": 954806,
+            "mtl": 2061
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wooden-signature-sewing-frame",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wooden-signature-sewing-frame",
+          "name": "榉木书帖锁线穿麻绳装订架",
+          "nameEn": "Wooden Signature Sewing Frame",
+          "description": "榉木书帖锁线穿麻绳装订架（Wooden Signature Sewing Frame）：榉木底盘与双柱顶梁绷着五道麻绳，书帖靠在绳上待锁，底座放着线轴、缝针与锥座。静态模型，35 个部件、8 种 PBR 材质",
+          "category": "锁线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 280.0,
+            "z": 495.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wooden-signature-sewing-frame.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225712,
+            "fbx": 180524,
+            "obj": 256178,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-gold-tooling-stove-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-gold-tooling-stove-rack",
+          "name": "黄铜烫金花轮加热炉与滚轮架",
+          "nameEn": "Brass Gold-Tooling Stove and Roll Rack",
+          "description": "黄铜烫金花轮加热炉与滚轮架（Brass Gold-Tooling Stove and Roll Rack）：小铁炉带烟囱与炉口余火，黄铜热板上放着花丝刀与烫金工具，右侧木架搁着花轮与挂具。静态模型，43 个部件、9 种 PBR 材质",
+          "category": "烫金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 640.0,
+            "y": 340.0,
+            "z": 470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3876,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-gold-tooling-stove-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253504,
+            "fbx": 211532,
+            "obj": 295716,
+            "mtl": 1681
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/paper-marbling-trough-combs",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "paper-marbling-trough-combs",
+          "name": "佛罗伦萨大理石纹浮水拓印槽与木梳架",
+          "nameEn": "Florentine Paper-Marbling Trough and Comb Rack",
+          "description": "佛罗伦萨大理石纹浮水拓印槽与木梳架（Florentine Paper-Marbling Trough and Comb Rack）：胡桃木拓印槽盛着胶矾水与红蓝绿金纹样，后沿木梳架挂着齿梳，侧板晾着一张大理石纹纸。静态模型，63 个部件、11 种 PBR 材质",
+          "category": "拓印",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 925.5,
+            "y": 447.5,
+            "z": 332.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3780,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/paper-marbling-trough-combs.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294456,
+            "fbx": 265852,
+            "obj": 298843,
+            "mtl": 2066
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/cast-iron-board-shear-cutter",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "cast-iron-board-shear-cutter",
+          "name": "铸铁重型书板裁纸铡刀台",
+          "nameEn": "Cast-Iron Board Shear Cutter",
+          "description": "铸铁重型书板裁纸铡刀台（Cast-Iron Board Shear Cutter）：铸铁台面与四腿承托铡刀臂，钢刃与黄铜压纸螺杆就位，台上叠着书板，前侧接屑盘收着裁边。静态模型，29 个部件、9 种 PBR 材质",
+          "category": "裁切",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 1008.0,
+            "y": 620.0,
+            "z": 808.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/cast-iron-board-shear-cutter.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302676,
+            "fbx": 186700,
+            "obj": 337288,
+            "mtl": 1684
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/leather-paring-marble-workbench",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "leather-paring-marble-workbench",
+          "name": "小牛皮削薄大理石板与装帧工作台",
+          "nameEn": "Leather-Paring Marble Workbench",
+          "description": "小牛皮削薄大理石板与装帧工作台（Leather-Paring Marble Workbench）：胡桃木工作台面嵌着大理石削皮板，板上铺着植鞣小牛皮，旁有削皮刀、骨刀与黄铜压铁，下层搁着皮卷。静态模型，30 个部件、13 种 PBR 材质",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 730.0,
+            "z": 926.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/leather-paring-marble-workbench.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 288532,
+            "fbx": 184636,
+            "obj": 303685,
+            "mtl": 2418
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wooden-lying-press-and-plough",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wooden-lying-press-and-plough",
+          "name": "双螺杆木质夹书机与切边刨架",
+          "nameEn": "Wooden Lying Press and Plough",
+          "description": "双螺杆木质夹书机与切边刨架（Wooden Lying Press and Plough）：双颊榉木夹书机以两根木螺杆夹紧烫金皮面书芯，顶上坐着切边刨与钢刃。静态模型，44 个部件、8 种 PBR 材质",
+          "category": "夹书",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 340.0,
+            "z": 380.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wooden-lying-press-and-plough.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342508,
+            "fbx": 284428,
+            "obj": 543792,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-letterpress-type-cabinet",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-letterpress-type-cabinet",
+          "name": "烫金黄铜活字与字夹抽屉木柜",
+          "nameEn": "Brass Letterpress Type Cabinet",
+          "description": "烫金黄铜活字与字夹抽屉木柜（Brass Letterpress Type Cabinet）：胡桃木多屉柜配黄铜拉手，一只抽屉拉开露出黄铜活字，柜顶放着字夹与分格活字盘。静态模型，63 个部件、5 种 PBR 材质",
+          "category": "活字",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 740.0,
+            "y": 675.0,
+            "z": 1066.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-letterpress-type-cabinet.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 557484,
+            "fbx": 336268,
+            "obj": 607115,
+            "mtl": 959
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/gilded-folio-lectern-display",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "gilded-folio-lectern-display",
+          "name": "文艺复兴鎏金皮革精装古籍展示阅书台",
+          "nameEn": "Gilded Folio Lectern Display",
+          "description": "文艺复兴鎏金皮革精装古籍展示阅书台（Gilded Folio Lectern Display）：胡桃木阅书台立柱饰鎏金环箍，斜面上展开勃艮第皮革精装对开本，封面有鎏金框与黄铜书扣。静态模型，24 个部件、7 种 PBR 材质",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 431.9,
+            "z": 1043.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/gilded-folio-lectern-display.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234012,
+            "fbx": 179244,
+            "obj": 334868,
+            "mtl": 1333
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/book-spine-backing-press",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "book-spine-backing-press",
+          "name": "书脊起脊敲打铁夹钳与铜锤台",
+          "nameEn": "Book Spine Backing Press and Hammer Bench",
+          "description": "书脊起脊敲打铁夹钳与铜锤台（Book Spine Backing Press and Hammer Bench）：木台面上铁夹钳夹住书芯露出书脊，旁放黄铜起脊锤、铁锤与骨刀。静态模型，23 个部件、10 种 PBR 材质",
+          "category": "起脊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 400.0,
+            "z": 285.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/book-spine-backing-press.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173264,
+            "fbx": 133900,
+            "obj": 186693,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/bone-folder-awl-tool-stand",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "bone-folder-awl-tool-stand",
+          "name": "骨刀、锥子、圆规与削皮刀桌面木架",
+          "nameEn": "Bone Folder, Awl, Compass and Knife Stand",
+          "description": "骨刀、锥子、圆规与削皮刀桌面木架（Bone Folder, Awl, Compass and Knife Stand）：桌面胡桃木架插着骨刀、木柄锥、削皮刀与黄铜圆规，底座另放备用骨刀、锥柄与黄铜尺。静态模型，20 个部件、9 种 PBR 材质",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 400.0,
+            "y": 160.0,
+            "z": 290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/bone-folder-awl-tool-stand.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169864,
+            "fbx": 120316,
+            "obj": 176353,
+            "mtl": 1683
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wheat-paste-glue-pot-tray",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wheat-paste-glue-pot-tray",
+          "name": "手工小麦浆糊陶钵、鬃毛刷与海绵托盘",
+          "nameEn": "Wheat-Paste Pot, Bristle Brush and Sponge Tray",
+          "description": "手工小麦浆糊陶钵、鬃毛刷与海绵托盘（Wheat-Paste Pot, Bristle Brush and Sponge Tray）：胡桃木托盘盛着陶钵浆糊，旁有两支鬃毛刷、海绵、骨制浆糊刀与小水杯。静态模型，18 个部件、10 种 PBR 材质",
+          "category": "浆糊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 305.0,
+            "z": 139.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wheat-paste-glue-pot-tray.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156096,
+            "fbx": 124252,
+            "obj": 196755,
+            "mtl": 1859
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/gold-leaf-gilding-cushion-box",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "gold-leaf-gilding-cushion-box",
+          "name": "金箔切箔皮垫、防风屏与松鼠毛金箔刷盒",
+          "nameEn": "Gold-Leaf Cushion, Windscreen and Brush Box",
+          "description": "金箔切箔皮垫、防风屏与松鼠毛金箔刷盒（Gold-Leaf Cushion, Windscreen and Brush Box）：掀盖木盒内放切箔皮垫与金箔，三面纸质防风屏立起，旁有金箔刀与松鼠毛刷。静态模型，21 个部件、12 种 PBR 材质",
+          "category": "金箔",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 375.0,
+            "y": 319.8,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/gold-leaf-gilding-cushion-box.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194376,
+            "fbx": 133340,
+            "obj": 198587,
+            "mtl": 2232
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/rolled-calfskin-vellum-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "rolled-calfskin-vellum-rack",
+          "name": "植鞣小牛皮卷与羊皮纸立式储料架",
+          "nameEn": "Rolled Calfskin and Vellum Storage Rack",
+          "description": "植鞣小牛皮卷与羊皮纸立式储料架（Rolled Calfskin and Vellum Storage Rack）：胡桃木立架两层横杆搁着六卷植鞣小牛皮，顶梁夹着三张羊皮纸，底层另放一卷皮料。静态模型，37 个部件、13 种 PBR 材质",
+          "category": "储料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 320.0,
+            "z": 1225.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/rolled-calfskin-vellum-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 311588,
+            "fbx": 233052,
+            "obj": 405493,
+            "mtl": 2435
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-clasp-corner-fitting-chest",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-clasp-corner-fitting-chest",
+          "name": "古籍黄铜书扣、包角与铆钉分类木盒",
+          "nameEn": "Brass Clasp, Corner and Rivet Fitting Chest",
+          "description": "古籍黄铜书扣、包角与铆钉分类木盒（Brass Clasp, Corner and Rivet Fitting Chest）：掀盖胡桃木盒内分格摆放黄铜书扣、包角、铆钉与圆泡钉，盒口有黄铜合页与锁扣。静态模型，47 个部件、6 种 PBR 材质",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 331.0,
+            "z": 255.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-clasp-corner-fitting-chest.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 314916,
+            "fbx": 251932,
+            "obj": 415450,
+            "mtl": 1137
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/pressed-marbled-endpaper-drying-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "pressed-marbled-endpaper-drying-rack",
+          "name": "大理石纹环衬纸多层实木晾干架",
+          "nameEn": "Marbled Endpaper Drying Rack",
+          "description": "大理石纹环衬纸多层实木晾干架（Marbled Endpaper Drying Rack）：四层实木晾架每层铺着三张彩色大理石纹环衬纸，底层另叠着待压纸页。静态模型，73 个部件、9 种 PBR 材质",
+          "category": "晾纸",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 400.0,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7036,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/pressed-marbled-endpaper-drying-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 518740,
+            "fbx": 351228,
+            "obj": 548238,
+            "mtl": 1703
           }
         }
       ]
