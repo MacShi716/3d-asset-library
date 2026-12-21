@@ -1,0 +1,1651 @@
+{
+ "name": "russian-matryoshka-painting-workshop-pack",
+ "title_zh": "俄罗斯套娃彩绘工坊 3D 资产包",
+ "title_en": "Russian Matryoshka Painting Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-22 00:25 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.5 LTS（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 86948,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "painting-workbench",
+   "name_zh": "彩绘工作台",
+   "name_en": "Painting Workbench",
+   "category": "家具",
+   "description": "彩绘工作台（Painting Workbench）：松木彩绘工作台带下层搁板，台面上有椴木套娃坯、颜料碟、画笔、揩布与清漆小罐，搁板上放着一只已上色的小套娃。静态模型，37 个部件、20 种 PBR 材质（含 0 种自发光）",
+   "appearance": "松木彩绘工作台带下层搁板，台面上有椴木套娃坯、颜料碟、画笔、揩布与清漆小罐，搁板上放着一只已上色的小套娃。",
+   "dimensions": {
+    "x": 1.36,
+    "y": 0.9945,
+    "z": 0.72,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1360.0,
+    720.0,
+    994.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2982,
+   "triangles": 5816,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 20,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "ceramic",
+    "cloth",
+    "cream",
+    "gold",
+    "green",
+    "iron",
+    "linden",
+    "linden_d",
+    "paint_b",
+    "paint_g",
+    "paint_r",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "pink",
+    "red_d",
+    "steel",
+    "varnish"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "wb"
+   ],
+   "part_count": 37,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/painting-workbench/painting-workbench.glb",
+    "fbx": "models/painting-workbench/painting-workbench.fbx",
+    "obj": "models/painting-workbench/painting-workbench.obj",
+    "mtl": "models/painting-workbench/painting-workbench.mtl",
+    "png": "models/painting-workbench/painting-workbench.png"
+   },
+   "preview": "models/painting-workbench/painting-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5816,
+    "fbx_triangles": 5816,
+    "obj_triangles": 5816,
+    "obj_reimport_triangles": 5816,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7864,
+    "bbox_min": [
+     -0.68,
+     -0.36,
+     0.0
+    ],
+    "bbox_max": [
+     0.68,
+     0.36,
+     0.9945
+    ],
+    "glb_bbox_min": [
+     -0.68,
+     -0.36,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.68,
+     0.36,
+     0.9945
+    ]
+   }
+  },
+  {
+   "slug": "linden-wood-blanks",
+   "name_zh": "椴木坯料",
+   "name_en": "Linden Wood Blanks",
+   "category": "坯料",
+   "description": "椴木坯料（Linden Wood Blanks）：木托盘上码放不同直径的椴木圆柱坯、一段原木，以及两只已车出轮廓的套娃白坯。静态模型，20 个部件、4 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上码放不同直径的椴木圆柱坯、一段原木，以及两只已车出轮廓的套娃白坯。",
+   "dimensions": {
+    "x": 1.05,
+    "y": 0.358,
+    "z": 0.62,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1050.0,
+    620.0,
+    358.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2652,
+   "triangles": 5224,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 4,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "linden",
+    "linden_d",
+    "pine",
+    "pine_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "lb"
+   ],
+   "part_count": 20,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/linden-wood-blanks/linden-wood-blanks.glb",
+    "fbx": "models/linden-wood-blanks/linden-wood-blanks.fbx",
+    "obj": "models/linden-wood-blanks/linden-wood-blanks.obj",
+    "mtl": "models/linden-wood-blanks/linden-wood-blanks.mtl",
+    "png": "models/linden-wood-blanks/linden-wood-blanks.png"
+   },
+   "preview": "models/linden-wood-blanks/linden-wood-blanks.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5224,
+    "fbx_triangles": 5224,
+    "obj_triangles": 5224,
+    "obj_reimport_triangles": 5224,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8092,
+    "bbox_min": [
+     -0.525,
+     -0.31,
+     0.0
+    ],
+    "bbox_max": [
+     0.525,
+     0.31,
+     0.358
+    ],
+    "glb_bbox_min": [
+     -0.525,
+     -0.31,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.525,
+     0.31,
+     0.358
+    ]
+   }
+  },
+  {
+   "slug": "wood-turning-lathe",
+   "name_zh": "车床",
+   "name_en": "Wood Turning Lathe",
+   "category": "设备",
+   "description": "车床（Wood Turning Lathe）：木工车床带床身、主轴箱、尾座、刀架与传动轮，两顶尖之间夹着一段正在车削的椴木坯。静态模型，18 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木工车床带床身、主轴箱、尾座、刀架与传动轮，两顶尖之间夹着一段正在车削的椴木坯。",
+   "dimensions": {
+    "x": 1.55,
+    "y": 0.78,
+    "z": 0.505,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1550.0,
+    505.0,
+    780.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1872,
+   "triangles": 3672,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "iron",
+    "linden",
+    "pine",
+    "pine_d",
+    "steel"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "lt"
+   ],
+   "part_count": 18,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/wood-turning-lathe/wood-turning-lathe.glb",
+    "fbx": "models/wood-turning-lathe/wood-turning-lathe.fbx",
+    "obj": "models/wood-turning-lathe/wood-turning-lathe.obj",
+    "mtl": "models/wood-turning-lathe/wood-turning-lathe.mtl",
+    "png": "models/wood-turning-lathe/wood-turning-lathe.png"
+   },
+   "preview": "models/wood-turning-lathe/wood-turning-lathe.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3672,
+    "fbx_triangles": 3672,
+    "obj_triangles": 3672,
+    "obj_reimport_triangles": 3672,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7684,
+    "bbox_min": [
+     -0.775,
+     -0.2525,
+     0.0
+    ],
+    "bbox_max": [
+     0.775,
+     0.2525,
+     0.78
+    ],
+    "glb_bbox_min": [
+     -0.775,
+     -0.2525,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.775,
+     0.2525,
+     0.78
+    ]
+   }
+  },
+  {
+   "slug": "matryoshka-semi-finished",
+   "name_zh": "套娃半成品",
+   "name_en": "Semi-finished Matryoshka",
+   "category": "半成品",
+   "description": "套娃半成品（Semi-finished Matryoshka）：木垫板上放着已车形但未彩绘的套娃白坯、剖开的半爿空腔、较小内坯，以及一把挖膛用的圆凿。静态模型，10 个部件、5 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木垫板上放着已车形但未彩绘的套娃白坯、剖开的半爿空腔、较小内坯，以及一把挖膛用的圆凿。",
+   "dimensions": {
+    "x": 0.7859,
+    "y": 0.303,
+    "z": 0.46,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    785.9,
+    460.0,
+    303.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2532,
+   "triangles": 5024,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 5,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "linden",
+    "linden_d",
+    "pine",
+    "pine_d",
+    "steel"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "sf"
+   ],
+   "part_count": 10,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/matryoshka-semi-finished/matryoshka-semi-finished.glb",
+    "fbx": "models/matryoshka-semi-finished/matryoshka-semi-finished.fbx",
+    "obj": "models/matryoshka-semi-finished/matryoshka-semi-finished.obj",
+    "mtl": "models/matryoshka-semi-finished/matryoshka-semi-finished.mtl",
+    "png": "models/matryoshka-semi-finished/matryoshka-semi-finished.png"
+   },
+   "preview": "models/matryoshka-semi-finished/matryoshka-semi-finished.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5024,
+    "fbx_triangles": 5024,
+    "obj_triangles": 5024,
+    "obj_reimport_triangles": 5024,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8422,
+    "bbox_min": [
+     -0.393,
+     -0.23,
+     0.0
+    ],
+    "bbox_max": [
+     0.393,
+     0.23,
+     0.303
+    ],
+    "glb_bbox_min": [
+     -0.393,
+     -0.23,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.393,
+     0.23,
+     0.303
+    ]
+   }
+  },
+  {
+   "slug": "finished-matryoshka-set",
+   "name_zh": "成品套娃组",
+   "name_en": "Finished Matryoshka Set",
+   "category": "成品",
+   "description": "成品套娃组（Finished Matryoshka Set）：木底座上由大到小排列五只彩绘套娃，红、蓝、绿裙装配金色腰带、花饰与简化五官。静态模型，56 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木底座上由大到小排列五只彩绘套娃，红、蓝、绿裙装配金色腰带、花饰与简化五官。",
+   "dimensions": {
+    "x": 0.725,
+    "y": 0.3175,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    725.0,
+    420.0,
+    317.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4926,
+   "triangles": 9628,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "cream",
+    "gold",
+    "green",
+    "pine_h",
+    "pink",
+    "red",
+    "red_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "fm",
+    "fm1",
+    "fm2",
+    "fm3",
+    "fm4",
+    "fm5"
+   ],
+   "part_count": 56,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-matryoshka-set/finished-matryoshka-set.glb",
+    "fbx": "models/finished-matryoshka-set/finished-matryoshka-set.fbx",
+    "obj": "models/finished-matryoshka-set/finished-matryoshka-set.obj",
+    "mtl": "models/finished-matryoshka-set/finished-matryoshka-set.mtl",
+    "png": "models/finished-matryoshka-set/finished-matryoshka-set.png"
+   },
+   "preview": "models/finished-matryoshka-set/finished-matryoshka-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 9628,
+    "fbx_triangles": 9628,
+    "obj_triangles": 9628,
+    "obj_reimport_triangles": 9628,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8444,
+    "bbox_min": [
+     -0.3625,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.3625,
+     0.21,
+     0.3175
+    ],
+    "glb_bbox_min": [
+     -0.3625,
+     -0.21,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.3625,
+     0.21,
+     0.3175
+    ]
+   }
+  },
+  {
+   "slug": "paint-dish-set",
+   "name_zh": "颜料碟",
+   "name_en": "Paint Dish Set",
+   "category": "工具",
+   "description": "颜料碟（Paint Dish Set）：木托盘上摆着七只陶瓷颜料碟，分别盛红、绿、蓝、黄、黑、白与金色颜料，旁边有一只洗笔水杯。静态模型，23 个部件、14 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上摆着七只陶瓷颜料碟，分别盛红、绿、蓝、黄、黑、白与金色颜料，旁边有一只洗笔水杯。",
+   "dimensions": {
+    "x": 0.62,
+    "y": 0.0668,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    620.0,
+    400.0,
+    66.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2480,
+   "triangles": 4868,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 14,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "blue",
+    "bristle",
+    "ceramic",
+    "cloth",
+    "gold",
+    "paint_b",
+    "paint_g",
+    "paint_k",
+    "paint_r",
+    "paint_w",
+    "paint_y",
+    "pine",
+    "pine_d",
+    "steel"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "pd"
+   ],
+   "part_count": 23,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/paint-dish-set/paint-dish-set.glb",
+    "fbx": "models/paint-dish-set/paint-dish-set.fbx",
+    "obj": "models/paint-dish-set/paint-dish-set.obj",
+    "mtl": "models/paint-dish-set/paint-dish-set.mtl",
+    "png": "models/paint-dish-set/paint-dish-set.png"
+   },
+   "preview": "models/paint-dish-set/paint-dish-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4868,
+    "fbx_triangles": 4868,
+    "obj_triangles": 4868,
+    "obj_reimport_triangles": 4868,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8553,
+    "bbox_min": [
+     -0.31,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.31,
+     0.2,
+     0.0668
+    ],
+    "glb_bbox_min": [
+     -0.31,
+     -0.2,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.31,
+     0.2,
+     0.0668
+    ]
+   }
+  },
+  {
+   "slug": "paintbrush-tool-set",
+   "name_zh": "画笔工具组",
+   "name_en": "Paintbrush Tool Set",
+   "category": "工具",
+   "description": "画笔工具组（Paintbrush Tool Set）：木板上搁着五支粗细不同的彩绘画笔，另有描线细笔与调色刮刀。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木板上搁着五支粗细不同的彩绘画笔，另有描线细笔与调色刮刀。",
+   "dimensions": {
+    "x": 0.58,
+    "y": 0.045,
+    "z": 0.3198,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    580.0,
+    319.8,
+    45.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1552,
+   "triangles": 3024,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bristle",
+    "gold",
+    "paint_b",
+    "paint_g",
+    "paint_r",
+    "pine",
+    "pine_d",
+    "steel"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "pb"
+   ],
+   "part_count": 20,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/paintbrush-tool-set/paintbrush-tool-set.glb",
+    "fbx": "models/paintbrush-tool-set/paintbrush-tool-set.fbx",
+    "obj": "models/paintbrush-tool-set/paintbrush-tool-set.obj",
+    "mtl": "models/paintbrush-tool-set/paintbrush-tool-set.mtl",
+    "png": "models/paintbrush-tool-set/paintbrush-tool-set.png"
+   },
+   "preview": "models/paintbrush-tool-set/paintbrush-tool-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3024,
+    "fbx_triangles": 3024,
+    "obj_triangles": 3024,
+    "obj_reimport_triangles": 3024,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8672,
+    "bbox_min": [
+     -0.29,
+     -0.1599,
+     0.0
+    ],
+    "bbox_max": [
+     0.29,
+     0.1599,
+     0.045
+    ],
+    "glb_bbox_min": [
+     -0.29,
+     -0.1599,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.29,
+     0.1599,
+     0.045
+    ]
+   }
+  },
+  {
+   "slug": "varnish-cans",
+   "name_zh": "清漆罐",
+   "name_en": "Varnish Cans",
+   "category": "材料",
+   "description": "清漆罐（Varnish Cans）：木托盘上放着三只带金属盖的清漆罐，罐身有金色箍带，旁边有开盖、漆刷与擦布。静态模型，15 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上放着三只带金属盖的清漆罐，罐身有金色箍带，旁边有开盖、漆刷与擦布。",
+   "dimensions": {
+    "x": 0.7,
+    "y": 0.202,
+    "z": 0.4349,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    700.0,
+    434.9,
+    202.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1736,
+   "triangles": 3412,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "amber",
+    "bristle",
+    "cloth",
+    "gold",
+    "iron",
+    "pine",
+    "pine_d",
+    "steel",
+    "varnish"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "vc"
+   ],
+   "part_count": 15,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/varnish-cans/varnish-cans.glb",
+    "fbx": "models/varnish-cans/varnish-cans.fbx",
+    "obj": "models/varnish-cans/varnish-cans.obj",
+    "mtl": "models/varnish-cans/varnish-cans.mtl",
+    "png": "models/varnish-cans/varnish-cans.png"
+   },
+   "preview": "models/varnish-cans/varnish-cans.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3412,
+    "fbx_triangles": 3412,
+    "obj_triangles": 3412,
+    "obj_reimport_triangles": 3412,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8423,
+    "bbox_min": [
+     -0.35,
+     -0.2175,
+     0.0
+    ],
+    "bbox_max": [
+     0.35,
+     0.2175,
+     0.202
+    ],
+    "glb_bbox_min": [
+     -0.35,
+     -0.2175,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.35,
+     0.2175,
+     0.202
+    ]
+   }
+  },
+  {
+   "slug": "drying-rack",
+   "name_zh": "晾干架",
+   "name_en": "Drying Rack",
+   "category": "晾干",
+   "description": "晾干架（Drying Rack）：四层松木晾干架立在底座上，搁板摆着正在阴干的彩绘套娃，底层留有一只尚未上色的白坯。静态模型，65 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "四层松木晾干架立在底座上，搁板摆着正在阴干的彩绘套娃，底层留有一只尚未上色的白坯。",
+   "dimensions": {
+    "x": 1.1,
+    "y": 1.475,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1100.0,
+    420.0,
+    1475.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4848,
+   "triangles": 9436,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "cream",
+    "gold",
+    "green",
+    "linden",
+    "linden_d",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "red",
+    "red_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "dr"
+   ],
+   "part_count": 65,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/drying-rack/drying-rack.glb",
+    "fbx": "models/drying-rack/drying-rack.fbx",
+    "obj": "models/drying-rack/drying-rack.obj",
+    "mtl": "models/drying-rack/drying-rack.mtl",
+    "png": "models/drying-rack/drying-rack.png"
+   },
+   "preview": "models/drying-rack/drying-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 9436,
+    "fbx_triangles": 9436,
+    "obj_triangles": 9436,
+    "obj_reimport_triangles": 9436,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7907,
+    "bbox_min": [
+     -0.55,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.55,
+     0.21,
+     1.475
+    ],
+    "glb_bbox_min": [
+     -0.55,
+     -0.21,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.55,
+     0.21,
+     1.475
+    ]
+   }
+  },
+  {
+   "slug": "wood-shavings-bin",
+   "name_zh": "木屑收集箱",
+   "name_en": "Wood Shavings Bin",
+   "category": "收纳",
+   "description": "木屑收集箱（Wood Shavings Bin）：敞口松木收集箱带铁箍，箱内堆着车床刨花与卷曲木屑。静态模型，35 个部件、5 种 PBR 材质（含 0 种自发光）",
+   "appearance": "敞口松木收集箱带铁箍，箱内堆着车床刨花与卷曲木屑。",
+   "dimensions": {
+    "x": 0.64,
+    "y": 0.282,
+    "z": 0.5629,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    640.0,
+    562.9,
+    282.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1952,
+   "triangles": 3812,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 5,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "iron",
+    "linden",
+    "pine",
+    "pine_d",
+    "shaving"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "sb"
+   ],
+   "part_count": 35,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/wood-shavings-bin/wood-shavings-bin.glb",
+    "fbx": "models/wood-shavings-bin/wood-shavings-bin.fbx",
+    "obj": "models/wood-shavings-bin/wood-shavings-bin.obj",
+    "mtl": "models/wood-shavings-bin/wood-shavings-bin.mtl",
+    "png": "models/wood-shavings-bin/wood-shavings-bin.png"
+   },
+   "preview": "models/wood-shavings-bin/wood-shavings-bin.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3812,
+    "fbx_triangles": 3812,
+    "obj_triangles": 3812,
+    "obj_reimport_triangles": 3812,
+    "degenerate_faces": 0,
+    "preview_luma": 0.824,
+    "bbox_min": [
+     -0.32,
+     -0.2815,
+     0.0
+    ],
+    "bbox_max": [
+     0.32,
+     0.2815,
+     0.282
+    ],
+    "glb_bbox_min": [
+     -0.32,
+     -0.2815,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.32,
+     0.2815,
+     0.282
+    ]
+   }
+  },
+  {
+   "slug": "pattern-sample-board",
+   "name_zh": "图案样稿板",
+   "name_en": "Pattern Sample Board",
+   "category": "样稿",
+   "description": "图案样稿板（Pattern Sample Board）：斜放的木样稿板夹着画纸，纸上有套娃轮廓、花饰与红绿蓝黄色标，方便彩绘对照。静态模型，15 个部件、13 种 PBR 材质（含 0 种自发光）",
+   "appearance": "斜放的木样稿板夹着画纸，纸上有套娃轮廓、花饰与红绿蓝黄色标，方便彩绘对照。",
+   "dimensions": {
+    "x": 0.7,
+    "y": 0.9683,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    700.0,
+    360.0,
+    968.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1848,
+   "triangles": 3636,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 13,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "blue",
+    "cream",
+    "gold",
+    "iron",
+    "paint_b",
+    "paint_g",
+    "paint_r",
+    "paint_y",
+    "paper",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "red"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "ps"
+   ],
+   "part_count": 15,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/pattern-sample-board/pattern-sample-board.glb",
+    "fbx": "models/pattern-sample-board/pattern-sample-board.fbx",
+    "obj": "models/pattern-sample-board/pattern-sample-board.obj",
+    "mtl": "models/pattern-sample-board/pattern-sample-board.mtl",
+    "png": "models/pattern-sample-board/pattern-sample-board.png"
+   },
+   "preview": "models/pattern-sample-board/pattern-sample-board.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3636,
+    "fbx_triangles": 3636,
+    "obj_triangles": 3636,
+    "obj_reimport_triangles": 3636,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8286,
+    "bbox_min": [
+     -0.35,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.35,
+     0.18,
+     0.9683
+    ],
+    "glb_bbox_min": [
+     -0.35,
+     -0.18,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.35,
+     0.18,
+     0.9683
+    ]
+   }
+  },
+  {
+   "slug": "sanding-bench",
+   "name_zh": "打磨台",
+   "name_en": "Sanding Bench",
+   "category": "家具",
+   "description": "打磨台（Sanding Bench）：打磨工作台台面上有待磨套娃白坯、砂纸、磨块与木粉，下层搁板放着砂纸叠和另一只白坯。静态模型，18 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "打磨工作台台面上有待磨套娃白坯、砂纸、磨块与木粉，下层搁板放着砂纸叠和另一只白坯。",
+   "dimensions": {
+    "x": 1.28,
+    "y": 0.994,
+    "z": 0.68,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1280.0,
+    680.0,
+    994.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2468,
+   "triangles": 4864,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "iron",
+    "linden",
+    "linden_d",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "sandpaper",
+    "shaving"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "sd"
+   ],
+   "part_count": 18,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/sanding-bench/sanding-bench.glb",
+    "fbx": "models/sanding-bench/sanding-bench.fbx",
+    "obj": "models/sanding-bench/sanding-bench.obj",
+    "mtl": "models/sanding-bench/sanding-bench.mtl",
+    "png": "models/sanding-bench/sanding-bench.png"
+   },
+   "preview": "models/sanding-bench/sanding-bench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4864,
+    "fbx_triangles": 4864,
+    "obj_triangles": 4864,
+    "obj_reimport_triangles": 4864,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7912,
+    "bbox_min": [
+     -0.64,
+     -0.34,
+     0.0
+    ],
+    "bbox_max": [
+     0.64,
+     0.34,
+     0.994
+    ],
+    "glb_bbox_min": [
+     -0.64,
+     -0.34,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.64,
+     0.34,
+     0.994
+    ]
+   }
+  },
+  {
+   "slug": "finished-display-rack",
+   "name_zh": "成品陈列架",
+   "name_en": "Finished Display Rack",
+   "category": "陈列",
+   "description": "成品陈列架（Finished Display Rack）：四层木陈列架靠背板立放，各层摆满不同大小与配色的成品彩绘套娃。静态模型，89 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "四层木陈列架靠背板立放，各层摆满不同大小与配色的成品彩绘套娃。",
+   "dimensions": {
+    "x": 1.12,
+    "y": 1.52,
+    "z": 0.38,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1120.0,
+    380.0,
+    1520.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5592,
+   "triangles": 10828,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "cream",
+    "gold",
+    "green",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "red",
+    "red_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "fd"
+   ],
+   "part_count": 89,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-display-rack/finished-display-rack.glb",
+    "fbx": "models/finished-display-rack/finished-display-rack.fbx",
+    "obj": "models/finished-display-rack/finished-display-rack.obj",
+    "mtl": "models/finished-display-rack/finished-display-rack.mtl",
+    "png": "models/finished-display-rack/finished-display-rack.png"
+   },
+   "preview": "models/finished-display-rack/finished-display-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10828,
+    "fbx_triangles": 10828,
+    "obj_triangles": 10828,
+    "obj_reimport_triangles": 10828,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7631,
+    "bbox_min": [
+     -0.56,
+     -0.19,
+     0.0
+    ],
+    "bbox_max": [
+     0.56,
+     0.19,
+     1.52
+    ],
+    "glb_bbox_min": [
+     -0.56,
+     -0.19,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.56,
+     0.19,
+     1.52
+    ]
+   }
+  },
+  {
+   "slug": "workshop-low-stool",
+   "name_zh": "工坊矮凳",
+   "name_en": "Workshop Low Stool",
+   "category": "家具",
+   "description": "工坊矮凳（Workshop Low Stool）：三腿松木矮凳配红色布垫与横枨，适合坐在工作台前彩绘套娃。静态模型，11 个部件、4 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三腿松木矮凳配红色布垫与横枨，适合坐在工作台前彩绘套娃。",
+   "dimensions": {
+    "x": 0.36,
+    "y": 0.4808,
+    "z": 0.415,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    360.0,
+    415.0,
+    480.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1592,
+   "triangles": 3140,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 4,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cloth_red",
+    "pine",
+    "pine_d",
+    "pine_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "st"
+   ],
+   "part_count": 11,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-low-stool/workshop-low-stool.glb",
+    "fbx": "models/workshop-low-stool/workshop-low-stool.fbx",
+    "obj": "models/workshop-low-stool/workshop-low-stool.obj",
+    "mtl": "models/workshop-low-stool/workshop-low-stool.mtl",
+    "png": "models/workshop-low-stool/workshop-low-stool.png"
+   },
+   "preview": "models/workshop-low-stool/workshop-low-stool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3140,
+    "fbx_triangles": 3140,
+    "obj_triangles": 3140,
+    "obj_reimport_triangles": 3140,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8787,
+    "bbox_min": [
+     -0.18,
+     -0.2075,
+     0.0
+    ],
+    "bbox_max": [
+     0.18,
+     0.2075,
+     0.4808
+    ],
+    "glb_bbox_min": [
+     -0.18,
+     -0.2075,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.18,
+     0.2075,
+     0.4808
+    ]
+   }
+  },
+  {
+   "slug": "packing-crate",
+   "name_zh": "包装木箱",
+   "name_en": "Packing Crate",
+   "category": "包装",
+   "description": "包装木箱（Packing Crate）：开盖松木包装箱内垫麦秆，装着三只成品套娃，箱盖斜靠后方，正面贴有纸质标签。静态模型，42 个部件、13 种 PBR 材质（含 0 种自发光）",
+   "appearance": "开盖松木包装箱内垫麦秆，装着三只成品套娃，箱盖斜靠后方，正面贴有纸质标签。",
+   "dimensions": {
+    "x": 0.73,
+    "y": 0.5754,
+    "z": 0.6911,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    730.0,
+    691.1,
+    575.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3092,
+   "triangles": 6016,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 13,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "cream",
+    "gold",
+    "green",
+    "paper",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "pink",
+    "red",
+    "red_d",
+    "straw"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "pc"
+   ],
+   "part_count": 42,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/packing-crate/packing-crate.glb",
+    "fbx": "models/packing-crate/packing-crate.fbx",
+    "obj": "models/packing-crate/packing-crate.obj",
+    "mtl": "models/packing-crate/packing-crate.mtl",
+    "png": "models/packing-crate/packing-crate.png"
+   },
+   "preview": "models/packing-crate/packing-crate.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6016,
+    "fbx_triangles": 6016,
+    "obj_triangles": 6016,
+    "obj_reimport_triangles": 6016,
+    "degenerate_faces": 0,
+    "preview_luma": 0.792,
+    "bbox_min": [
+     -0.365,
+     -0.3455,
+     0.0
+    ],
+    "bbox_max": [
+     0.365,
+     0.3455,
+     0.5754
+    ],
+    "glb_bbox_min": [
+     -0.365,
+     -0.3455,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.365,
+     0.3455,
+     0.5754
+    ]
+   }
+  },
+  {
+   "slug": "workshop-storage-cabinet",
+   "name_zh": "工坊储物柜",
+   "name_en": "Workshop Storage Cabinet",
+   "category": "收纳",
+   "description": "工坊储物柜（Workshop Storage Cabinet）：双门松木储物柜带底座与顶板，柜顶放着颜料罐、清漆罐和一只小套娃。静态模型，23 个部件、13 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双门松木储物柜带底座与顶板，柜顶放着颜料罐、清漆罐和一只小套娃。",
+   "dimensions": {
+    "x": 1.08,
+    "y": 1.756,
+    "z": 0.525,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1080.0,
+    525.0,
+    1756.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2320,
+   "triangles": 4548,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 13,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "black",
+    "blue",
+    "ceramic",
+    "cream",
+    "gold",
+    "green",
+    "paint_r",
+    "pine",
+    "pine_d",
+    "pine_h",
+    "pink",
+    "red_d",
+    "varnish"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "sc"
+   ],
+   "part_count": 23,
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+    "fbx": "models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+    "obj": "models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+    "mtl": "models/workshop-storage-cabinet/workshop-storage-cabinet.mtl",
+    "png": "models/workshop-storage-cabinet/workshop-storage-cabinet.png"
+   },
+   "preview": "models/workshop-storage-cabinet/workshop-storage-cabinet.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4548,
+    "fbx_triangles": 4548,
+    "obj_triangles": 4548,
+    "obj_reimport_triangles": 4548,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7668,
+    "bbox_min": [
+     -0.54,
+     -0.2625,
+     0.0
+    ],
+    "bbox_max": [
+     0.54,
+     0.2625,
+     1.756
+    ],
+    "glb_bbox_min": [
+     -0.54,
+     -0.2625,
+     0.0
+    ],
+    "glb_bbox_max": [
+     0.54,
+     0.2625,
+     1.756
+    ]
+   }
+  }
+ ]
+}

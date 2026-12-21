@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:05:40.923Z",
+  "generatedAt": "2026-12-21T16:29:26.350Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 161,
-  "modelCount": 2348,
+  "packCount": 162,
+  "modelCount": 2364,
   "formatTotals": {
-    "glb": 2348,
+    "glb": 2364,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2066,
-    "obj": 2066
+    "fbx": 2082,
+    "obj": 2082
   },
   "packs": [
     {
@@ -91677,6 +91677,633 @@
             "fbx": 133916,
             "obj": 281682,
             "mtl": 1663
+          }
+        }
+      ]
+    },
+    {
+      "id": "russian-matryoshka-painting-workshop-pack",
+      "name": "俄罗斯套娃彩绘工坊 3D 资产包",
+      "nameEn": "Russian Matryoshka Painting Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:25 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 86948,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/painting-workbench",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "painting-workbench",
+          "name": "彩绘工作台",
+          "nameEn": "Painting Workbench",
+          "description": "彩绘工作台（Painting Workbench）：松木彩绘工作台带下层搁板，台面上有椴木套娃坯、颜料碟、画笔、揩布与清漆小罐，搁板上放着一只已上色的小套娃。静态模型，37 个部件、20 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 720.0,
+            "z": 994.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/painting-workbench/painting-workbench.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/painting-workbench/painting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/painting-workbench/painting-workbench.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/painting-workbench/painting-workbench.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/painting-workbench/painting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273316,
+            "fbx": 249356,
+            "obj": 535302,
+            "mtl": 3646
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/linden-wood-blanks",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "linden-wood-blanks",
+          "name": "椴木坯料",
+          "nameEn": "Linden Wood Blanks",
+          "description": "椴木坯料（Linden Wood Blanks）：木托盘上码放不同直径的椴木圆柱坯、一段原木，以及两只已车出轮廓的套娃白坯。静态模型，20 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 620.0,
+            "z": 358.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/linden-wood-blanks/linden-wood-blanks.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/linden-wood-blanks/linden-wood-blanks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/linden-wood-blanks/linden-wood-blanks.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/linden-wood-blanks/linden-wood-blanks.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/linden-wood-blanks/linden-wood-blanks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187904,
+            "fbx": 170732,
+            "obj": 462119,
+            "mtl": 776
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/wood-turning-lathe",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "wood-turning-lathe",
+          "name": "车床",
+          "nameEn": "Wood Turning Lathe",
+          "description": "车床（Wood Turning Lathe）：木工车床带床身、主轴箱、尾座、刀架与传动轮，两顶尖之间夹着一段正在车削的椴木坯。静态模型，18 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 505.0,
+            "z": 780.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/wood-turning-lathe/wood-turning-lathe.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/wood-turning-lathe/wood-turning-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/wood-turning-lathe/wood-turning-lathe.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/wood-turning-lathe/wood-turning-lathe.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/wood-turning-lathe/wood-turning-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217500,
+            "fbx": 135148,
+            "obj": 322698,
+            "mtl": 1130
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/matryoshka-semi-finished",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "matryoshka-semi-finished",
+          "name": "套娃半成品",
+          "nameEn": "Semi-finished Matryoshka",
+          "description": "套娃半成品（Semi-finished Matryoshka）：木垫板上放着已车形但未彩绘的套娃白坯、剖开的半爿空腔、较小内坯，以及一把挖膛用的圆凿。静态模型，10 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "半成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 785.9,
+            "y": 460.0,
+            "z": 303.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5024,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/matryoshka-semi-finished/matryoshka-semi-finished.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/matryoshka-semi-finished/matryoshka-semi-finished.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/matryoshka-semi-finished/matryoshka-semi-finished.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/matryoshka-semi-finished/matryoshka-semi-finished.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/matryoshka-semi-finished/matryoshka-semi-finished.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158128,
+            "fbx": 141964,
+            "obj": 429143,
+            "mtl": 955
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/finished-matryoshka-set",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "finished-matryoshka-set",
+          "name": "成品套娃组",
+          "nameEn": "Finished Matryoshka Set",
+          "description": "成品套娃组（Finished Matryoshka Set）：木底座上由大到小排列五只彩绘套娃，红、蓝、绿裙装配金色腰带、花饰与简化五官。静态模型，56 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 725.0,
+            "y": 420.0,
+            "z": 317.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/finished-matryoshka-set/finished-matryoshka-set.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/finished-matryoshka-set/finished-matryoshka-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/finished-matryoshka-set/finished-matryoshka-set.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/finished-matryoshka-set/finished-matryoshka-set.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/finished-matryoshka-set/finished-matryoshka-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 391932,
+            "fbx": 382380,
+            "obj": 874151,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/paint-dish-set",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "paint-dish-set",
+          "name": "颜料碟",
+          "nameEn": "Paint Dish Set",
+          "description": "颜料碟（Paint Dish Set）：木托盘上摆着七只陶瓷颜料碟，分别盛红、绿、蓝、黄、黑、白与金色颜料，旁边有一只洗笔水杯。静态模型，23 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 400.0,
+            "z": 66.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/paint-dish-set/paint-dish-set.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/paint-dish-set/paint-dish-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/paint-dish-set/paint-dish-set.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/paint-dish-set/paint-dish-set.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/paint-dish-set/paint-dish-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 183384,
+            "fbx": 185516,
+            "obj": 444176,
+            "mtl": 2575
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/paintbrush-tool-set",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "paintbrush-tool-set",
+          "name": "画笔工具组",
+          "nameEn": "Paintbrush Tool Set",
+          "description": "画笔工具组（Paintbrush Tool Set）：木板上搁着五支粗细不同的彩绘画笔，另有描线细笔与调色刮刀。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 580.0,
+            "y": 319.8,
+            "z": 45.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3024,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/paintbrush-tool-set/paintbrush-tool-set.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/paintbrush-tool-set/paintbrush-tool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/paintbrush-tool-set/paintbrush-tool-set.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/paintbrush-tool-set/paintbrush-tool-set.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/paintbrush-tool-set/paintbrush-tool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156124,
+            "fbx": 132300,
+            "obj": 262149,
+            "mtl": 1495
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/varnish-cans",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "varnish-cans",
+          "name": "清漆罐",
+          "nameEn": "Varnish Cans",
+          "description": "清漆罐（Varnish Cans）：木托盘上放着三只带金属盖的清漆罐，罐身有金色箍带，旁边有开盖、漆刷与擦布。静态模型，15 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 434.9,
+            "z": 202.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3412,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/varnish-cans/varnish-cans.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/varnish-cans/varnish-cans.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/varnish-cans/varnish-cans.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/varnish-cans/varnish-cans.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/varnish-cans/varnish-cans.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 151448,
+            "fbx": 122636,
+            "obj": 301115,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/drying-rack",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "drying-rack",
+          "name": "晾干架",
+          "nameEn": "Drying Rack",
+          "description": "晾干架（Drying Rack）：四层松木晾干架立在底座上，搁板摆着正在阴干的彩绘套娃，底层留有一只尚未上色的白坯。静态模型，65 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "晾干",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 1475.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/drying-rack/drying-rack.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/drying-rack/drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/drying-rack/drying-rack.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/drying-rack/drying-rack.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/drying-rack/drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 438828,
+            "fbx": 396540,
+            "obj": 873891,
+            "mtl": 2205
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/wood-shavings-bin",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "wood-shavings-bin",
+          "name": "木屑收集箱",
+          "nameEn": "Wood Shavings Bin",
+          "description": "木屑收集箱（Wood Shavings Bin）：敞口松木收集箱带铁箍，箱内堆着车床刨花与卷曲木屑。静态模型，35 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 640.0,
+            "y": 562.9,
+            "z": 282.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/wood-shavings-bin/wood-shavings-bin.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/wood-shavings-bin/wood-shavings-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/wood-shavings-bin/wood-shavings-bin.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/wood-shavings-bin/wood-shavings-bin.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/wood-shavings-bin/wood-shavings-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 229248,
+            "fbx": 195612,
+            "obj": 361227,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/pattern-sample-board",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "pattern-sample-board",
+          "name": "图案样稿板",
+          "nameEn": "Pattern Sample Board",
+          "description": "图案样稿板（Pattern Sample Board）：斜放的木样稿板夹着画纸，纸上有套娃轮廓、花饰与红绿蓝黄色标，方便彩绘对照。静态模型，15 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "样稿",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 360.0,
+            "z": 968.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3636,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/pattern-sample-board/pattern-sample-board.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/pattern-sample-board/pattern-sample-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/pattern-sample-board/pattern-sample-board.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/pattern-sample-board/pattern-sample-board.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/pattern-sample-board/pattern-sample-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 152380,
+            "fbx": 141772,
+            "obj": 314229,
+            "mtl": 2386
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/sanding-bench",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "sanding-bench",
+          "name": "打磨台",
+          "nameEn": "Sanding Bench",
+          "description": "打磨台（Sanding Bench）：打磨工作台台面上有待磨套娃白坯、砂纸、磨块与木粉，下层搁板放着砂纸叠和另一只白坯。静态模型，18 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 680.0,
+            "z": 994.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/sanding-bench/sanding-bench.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/sanding-bench/sanding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/sanding-bench/sanding-bench.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/sanding-bench/sanding-bench.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/sanding-bench/sanding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196976,
+            "fbx": 163692,
+            "obj": 428193,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/finished-display-rack",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "finished-display-rack",
+          "name": "成品陈列架",
+          "nameEn": "Finished Display Rack",
+          "description": "成品陈列架（Finished Display Rack）：四层木陈列架靠背板立放，各层摆满不同大小与配色的成品彩绘套娃。静态模型，89 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 380.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/finished-display-rack/finished-display-rack.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/finished-display-rack/finished-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/finished-display-rack/finished-display-rack.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/finished-display-rack/finished-display-rack.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/finished-display-rack/finished-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 531316,
+            "fbx": 490380,
+            "obj": 1011775,
+            "mtl": 1843
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/workshop-low-stool",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "workshop-low-stool",
+          "name": "工坊矮凳",
+          "nameEn": "Workshop Low Stool",
+          "description": "工坊矮凳（Workshop Low Stool）：三腿松木矮凳配红色布垫与横枨，适合坐在工作台前彩绘套娃。静态模型，11 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 360.0,
+            "y": 415.0,
+            "z": 480.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3140,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/workshop-low-stool/workshop-low-stool.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/workshop-low-stool/workshop-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/workshop-low-stool/workshop-low-stool.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/workshop-low-stool/workshop-low-stool.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/workshop-low-stool/workshop-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 123448,
+            "fbx": 103388,
+            "obj": 275897,
+            "mtl": 776
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/packing-crate",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "packing-crate",
+          "name": "包装木箱",
+          "nameEn": "Packing Crate",
+          "description": "包装木箱（Packing Crate）：开盖松木包装箱内垫麦秆，装着三只成品套娃，箱盖斜靠后方，正面贴有纸质标签。静态模型，42 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 730.0,
+            "y": 691.1,
+            "z": 575.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/packing-crate/packing-crate.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/packing-crate/packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/packing-crate/packing-crate.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/packing-crate/packing-crate.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/packing-crate/packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276188,
+            "fbx": 267804,
+            "obj": 548206,
+            "mtl": 2377
+          }
+        },
+        {
+          "id": "russian-matryoshka-painting-workshop-pack/workshop-storage-cabinet",
+          "packId": "russian-matryoshka-painting-workshop-pack",
+          "packName": "俄罗斯套娃彩绘工坊 3D 资产包",
+          "slug": "workshop-storage-cabinet",
+          "name": "工坊储物柜",
+          "nameEn": "Workshop Storage Cabinet",
+          "description": "工坊储物柜（Workshop Storage Cabinet）：双门松木储物柜带底座与顶板，柜顶放着颜料罐、清漆罐和一只小套娃。静态模型，23 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；套娃彩绘用红、粉、蓝、绿、金等纯色区分）",
+          "dimensions": {
+            "x": 1080.0,
+            "y": 525.0,
+            "z": 1756.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4548,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../russian-matryoshka-painting-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.png",
+          "formats": {
+            "glb": "../russian-matryoshka-painting-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../russian-matryoshka-painting-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+            "obj": "../russian-matryoshka-painting-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+            "mtl": "../russian-matryoshka-painting-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 195380,
+            "fbx": 178348,
+            "obj": 402822,
+            "mtl": 2387
           }
         }
       ]
