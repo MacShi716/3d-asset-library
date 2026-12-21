@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T15:51:33.977Z",
+  "generatedAt": "2026-12-21T16:04:18.588Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 159,
-  "modelCount": 2316,
+  "packCount": 160,
+  "modelCount": 2332,
   "formatTotals": {
-    "glb": 2316,
+    "glb": 2332,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2034,
-    "obj": 2034
+    "fbx": 2050,
+    "obj": 2050
   },
   "packs": [
     {
@@ -90423,6 +90423,633 @@
             "fbx": 142732,
             "obj": 432900,
             "mtl": 1507
+          }
+        }
+      ]
+    },
+    {
+      "id": "chinese-cloisonne-enamel-workshop-pack",
+      "name": "景泰蓝掐丝珐琅工坊 3D 资产包",
+      "nameEn": "Chinese Cloisonne Enamel Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:02 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 99848,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/copper-body-forming-workbench",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "copper-body-forming-workbench",
+          "name": "铜胎制作工作台",
+          "nameEn": "Copper Body Forming Workbench",
+          "description": "铜胎制作工作台（Copper Body Forming Workbench）：厚木工作台上放着铜片、铜胎碗坯、铁砧桩、木槌、展延锤与沙袋，下层搁板另放铜片。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 700.0,
+            "z": 1006.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/copper-body-forming-workbench/copper-body-forming-workbench.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/copper-body-forming-workbench/copper-body-forming-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/copper-body-forming-workbench/copper-body-forming-workbench.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/copper-body-forming-workbench/copper-body-forming-workbench.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/copper-body-forming-workbench/copper-body-forming-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 204028,
+            "fbx": 110188,
+            "obj": 237133,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/cloisonne-wire-tool-set",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "cloisonne-wire-tool-set",
+          "name": "掐丝工具组",
+          "nameEn": "Cloisonne Wire Tool Set",
+          "description": "掐丝工具组（Cloisonne Wire Tool Set）：木托盘里摆着掐丝钳、镊子、剪丝钳、拨丝铲、粘丝蜡碟与铜丝线轴。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 360.0,
+            "z": 135.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 229584,
+            "fbx": 146268,
+            "obj": 327579,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/copper-wire-spool-rack",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "copper-wire-spool-rack",
+          "name": "铜丝线轴架",
+          "nameEn": "Copper Wire Spool Rack",
+          "description": "铜丝线轴架（Copper Wire Spool Rack）：三层木架横轴上挂着十二卷粗细不同的铜丝线轴，底座落地。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 380.0,
+            "z": 1260.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10104,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/copper-wire-spool-rack/copper-wire-spool-rack.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/copper-wire-spool-rack/copper-wire-spool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/copper-wire-spool-rack/copper-wire-spool-rack.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/copper-wire-spool-rack/copper-wire-spool-rack.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/copper-wire-spool-rack/copper-wire-spool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 438488,
+            "fbx": 248572,
+            "obj": 622757,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/enamel-pigment-dish-set",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "enamel-pigment-dish-set",
+          "name": "点蓝颜料碟组",
+          "nameEn": "Enamel Pigment Dish Set",
+          "description": "点蓝颜料碟组（Enamel Pigment Dish Set）：木托盘中排列八只点蓝釉料碟，盛景泰蓝、深蓝、孔雀蓝、白、红、黄与金粉，旁有水盂与点蓝笔。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 470.0,
+            "z": 76.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-pigment-dish-set/enamel-pigment-dish-set.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-pigment-dish-set/enamel-pigment-dish-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-pigment-dish-set/enamel-pigment-dish-set.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-pigment-dish-set/enamel-pigment-dish-set.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-pigment-dish-set/enamel-pigment-dish-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 143696,
+            "fbx": 110172,
+            "obj": 222809,
+            "mtl": 2034
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/enamel-firing-kiln",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "enamel-firing-kiln",
+          "name": "烧蓝窑炉",
+          "nameEn": "Enamel Firing Kiln",
+          "description": "烧蓝窑炉（Enamel Firing Kiln）：砖砌烧蓝窑正面窑口敞开，窑膛透出炉火，窑内放着待烧景泰蓝瓶，旁有烟囱、木柴与火铲。静态模型，4 个部件、15 种 PBR 材质（含 2 种自发光）",
+          "category": "窑炉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1409.3,
+            "y": 1040.0,
+            "z": 1306.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-firing-kiln/enamel-firing-kiln.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-firing-kiln/enamel-firing-kiln.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-firing-kiln/enamel-firing-kiln.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-firing-kiln/enamel-firing-kiln.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/enamel-firing-kiln/enamel-firing-kiln.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320672,
+            "fbx": 235612,
+            "obj": 547137,
+            "mtl": 2732
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/polishing-workbench",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "polishing-workbench",
+          "name": "打磨抛光台",
+          "nameEn": "Polishing Workbench",
+          "description": "打磨抛光台（Polishing Workbench）：抛光台上有布轮抛光机、磨石、抛光膏与软布，台上立着已烧成的景泰蓝瓶。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 680.0,
+            "z": 1120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/polishing-workbench/polishing-workbench.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/polishing-workbench/polishing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/polishing-workbench/polishing-workbench.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/polishing-workbench/polishing-workbench.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/polishing-workbench/polishing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291988,
+            "fbx": 214172,
+            "obj": 495328,
+            "mtl": 2377
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/gilding-bath",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "gilding-bath",
+          "name": "镀金槽",
+          "nameEn": "Gilding Bath",
+          "description": "镀金槽（Gilding Bath）：木架上的铜槽盛着金色镀液，横杆吊着正在镀金的景泰蓝瓶，旁有金阳极、夹具与电源盒。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "镀金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 1192.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/gilding-bath/gilding-bath.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/gilding-bath/gilding-bath.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/gilding-bath/gilding-bath.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/gilding-bath/gilding-bath.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/gilding-bath/gilding-bath.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 284484,
+            "fbx": 205788,
+            "obj": 488460,
+            "mtl": 2207
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/cloisonne-vase",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "cloisonne-vase",
+          "name": "景泰蓝花瓶",
+          "nameEn": "Cloisonne Vase",
+          "description": "景泰蓝花瓶（Cloisonne Vase）：木座上立着梅瓶式景泰蓝花瓶，蓝釉瓶身配金色掐丝弦纹、金口沿与简化金花点。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 280.0,
+            "y": 280.0,
+            "z": 522.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-vase/cloisonne-vase.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-vase/cloisonne-vase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-vase/cloisonne-vase.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-vase/cloisonne-vase.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-vase/cloisonne-vase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 204392,
+            "fbx": 175692,
+            "obj": 408450,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/cloisonne-lidded-jar",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "cloisonne-lidded-jar",
+          "name": "景泰蓝盖罐",
+          "nameEn": "Cloisonne Lidded Jar",
+          "description": "景泰蓝盖罐（Cloisonne Lidded Jar）：木座上放着景泰蓝盖罐，蓝釉罐身配金色弦纹，盖顶有金钮。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 300.0,
+            "y": 300.0,
+            "z": 417.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-lidded-jar/cloisonne-lidded-jar.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-lidded-jar/cloisonne-lidded-jar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-lidded-jar/cloisonne-lidded-jar.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-lidded-jar/cloisonne-lidded-jar.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-lidded-jar/cloisonne-lidded-jar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 177952,
+            "fbx": 155548,
+            "obj": 343147,
+            "mtl": 948
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/finished-cloisonne-display-shelf",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "finished-cloisonne-display-shelf",
+          "name": "成品陈列架",
+          "nameEn": "Finished Cloisonne Display Shelf",
+          "description": "成品陈列架（Finished Cloisonne Display Shelf）：三层木陈列架正面摆满景泰蓝瓶与盖罐，背板与侧板围合。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1260.0,
+            "y": 420.0,
+            "z": 1720.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 377156,
+            "fbx": 290828,
+            "obj": 687065,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/copper-blank-storage-rack",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "copper-blank-storage-rack",
+          "name": "铜胎坯料架",
+          "nameEn": "Copper Blank Storage Rack",
+          "description": "铜胎坯料架（Copper Blank Storage Rack）：三层木架摆放未掐丝的铜胎瓶坯与罐坯，底层另码铜片。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 420.0,
+            "z": 1487.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/copper-blank-storage-rack/copper-blank-storage-rack.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/copper-blank-storage-rack/copper-blank-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/copper-blank-storage-rack/copper-blank-storage-rack.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/copper-blank-storage-rack/copper-blank-storage-rack.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/copper-blank-storage-rack/copper-blank-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162868,
+            "fbx": 133308,
+            "obj": 294393,
+            "mtl": 950
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/soldering-workbench",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "soldering-workbench",
+          "name": "焊丝工作台",
+          "nameEn": "Soldering Workbench",
+          "description": "焊丝工作台（Soldering Workbench）：焊丝台上有台钳、焊枪火焰、焊剂碟、铜丝轴与正在粘丝的铜胎瓶坯。静态模型，4 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1260.0,
+            "y": 660.0,
+            "z": 1010.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/soldering-workbench/soldering-workbench.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/soldering-workbench/soldering-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/soldering-workbench/soldering-workbench.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/soldering-workbench/soldering-workbench.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/soldering-workbench/soldering-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175528,
+            "fbx": 116540,
+            "obj": 238656,
+            "mtl": 2207
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/artisan-low-stool",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "artisan-low-stool",
+          "name": "工匠矮凳",
+          "nameEn": "Artisan Low Stool",
+          "description": "工匠矮凳（Artisan Low Stool）：四腿木矮凳配蓝布软垫，旁有脚垫与备用铜丝轴。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 693.0,
+            "y": 505.5,
+            "z": 434.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/artisan-low-stool/artisan-low-stool.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/artisan-low-stool/artisan-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/artisan-low-stool/artisan-low-stool.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/artisan-low-stool/artisan-low-stool.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/artisan-low-stool/artisan-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220604,
+            "fbx": 111276,
+            "obj": 246887,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/workshop-tool-cabinet",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "workshop-tool-cabinet",
+          "name": "工坊工具柜",
+          "nameEn": "Workshop Tool Cabinet",
+          "description": "工坊工具柜（Workshop Tool Cabinet）：木工具柜上层敞开放掐丝工具、线轴与釉碟，下层抽屉带铜钮，柜顶摆小瓶。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1140.0,
+            "y": 524.0,
+            "z": 1591.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 389236,
+            "fbx": 277212,
+            "obj": 685378,
+            "mtl": 2569
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/cloisonne-shop-counter",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "cloisonne-shop-counter",
+          "name": "景泰蓝店铺柜台",
+          "nameEn": "Cloisonne Shop Counter",
+          "description": "景泰蓝店铺柜台（Cloisonne Shop Counter）：木柜台正面嵌蓝釉金边面板，台面陈列景泰蓝瓶罐、账本与招牌。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 1600.0,
+            "y": 760.0,
+            "z": 1235.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5952,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-shop-counter/cloisonne-shop-counter.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-shop-counter/cloisonne-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-shop-counter/cloisonne-shop-counter.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-shop-counter/cloisonne-shop-counter.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/cloisonne-shop-counter/cloisonne-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226488,
+            "fbx": 174732,
+            "obj": 383226,
+            "mtl": 1664
+          }
+        },
+        {
+          "id": "chinese-cloisonne-enamel-workshop-pack/finished-ware-packing-crate",
+          "packId": "chinese-cloisonne-enamel-workshop-pack",
+          "packName": "景泰蓝掐丝珐琅工坊 3D 资产包",
+          "slug": "finished-ware-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Ware Packing Crate",
+          "description": "成品包装木箱（Finished Ware Packing Crate）：木箱盖斜开，箱内垫纸并放入景泰蓝瓶与盖罐，箱口绕麻绳并贴蓝釉标签。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 734.8,
+            "z": 831.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4236,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-cloisonne-enamel-workshop-pack/models/finished-ware-packing-crate/finished-ware-packing-crate.png",
+          "formats": {
+            "glb": "../chinese-cloisonne-enamel-workshop-pack/models/finished-ware-packing-crate/finished-ware-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-cloisonne-enamel-workshop-pack/models/finished-ware-packing-crate/finished-ware-packing-crate.fbx",
+            "obj": "../chinese-cloisonne-enamel-workshop-pack/models/finished-ware-packing-crate/finished-ware-packing-crate.obj",
+            "mtl": "../chinese-cloisonne-enamel-workshop-pack/models/finished-ware-packing-crate/finished-ware-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161100,
+            "fbx": 133916,
+            "obj": 281682,
+            "mtl": 1663
           }
         }
       ]
