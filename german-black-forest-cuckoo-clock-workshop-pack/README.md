@@ -1,31 +1,33 @@
-# 德国黑森林布谷鸟钟工坊 3D 资产包（german-black-forest-cuckoo-clock-workshop-pack）
+# 德国黑森林布谷鸟钟木雕工坊包（german-black-forest-cuckoo-clock-workshop-pack）
 
-16 个原创程序化建模的德国黑森林布谷鸟钟工坊静态模型（合计 89712 三角面），单位米、底面贴齐 y=0、原点在底面中心、正面朝 +Z。
+16 个原创程序化建模的德国黑森林布谷鸟钟与木雕工坊静态模型（合计 111358 三角面）。单位米，底面贴齐 y=0，原点在底面中心，正面朝 glTF +Z。
 
-- 格式：每个模型 models/<slug>/ 下有 .glb（首选，含自发光油灯材质）、.fbx（Unity/Unreal）、.obj + .mtl、.png 预览（1024²）
-- 材质：PBR metallic-roughness 多材质槽（椴木、松木、胡桃木、橡木、木瓦、黄铜、铸铁、钢、奶油钟面、雕叶、鸟羽等），无贴图；工坊油灯火焰为自发光
+- 格式：每个模型 `models/<slug>/` 下有 `.glb`（首选）、`.fbx`（Unity/Unreal）、`.obj` + `.mtl`
+- 预览：`previews/<slug>.png` 为 1024×1024 独立预览；`previews/contact_sheet.png` 为 4×4 总览，标注中文名与英文名
+- 材质：PBR metallic-roughness 多材质槽（深浅核桃木、椴木、橡木、榉木、拉丝与做旧黄铜、铸铁、陶瓷钟盘、亚麻风箱布、彩绘木雕），无外部贴图
 - 结构：根空物体下按部件拆成多个网格，方便单独换材质或隐藏
-- 总览：previews/contact_sheet.png；每个模型的质检结果见 manifest.json 里的 qa 字段与 reports/QA_REPORT.md
+- 落地：挂钟、重锤、工具架与校时架都配了落地展示木架或底座，组件互相咬合，不悬空
+- 质检：见 `manifest.json` 的 qa 字段，以及 `reports/QA_REPORT.md`、`reports/generate_log.json`
 
 | slug | 名称 | 尺寸 (m) | 三角面 |
 |---|---|---|---|
-| clockmaker-assembly-workbench | 布谷鸟钟组装工作台 | 1.55×1.31×0.78 | 6584 |
-| bahnhaeusle-railway-cuckoo-clock | 火车站小屋式布谷鸟钟 | 0.54×0.97×0.43 | 8292 |
-| carved-wooden-cuckoo-bird | 木雕布谷鸟 | 0.42×0.42×0.60 | 4280 |
-| pinecone-weight-pendulum-set | 松果锤与钟摆组 | 0.70×0.79×0.22 | 6524 |
-| wooden-clock-gear-train-stand | 木齿轮传动展示架 | 0.85×0.78×0.32 | 4192 |
-| linden-woodcarving-workbench | 椴木木雕工作台 | 1.48×1.08×0.74 | 3564 |
-| carving-chisel-mallet-rack | 木雕凿刀与木槌架 | 0.70×0.75×0.29 | 3228 |
-| cuckoo-clock-display-shelf | 布谷鸟钟成品展示架 | 1.20×1.41×0.36 | 7728 |
-| bellows-and-cuckoo-whistle-bench | 风箱与鸟鸣哨工作台 | 1.20×1.09×0.62 | 3268 |
-| iron-clock-weight-chain-rack | 铸铁钟锤与链条架 | 0.78×0.92×0.30 | 8064 |
-| painted-dial-drying-rack | 彩绘钟面晾干架 | 0.95×0.99×0.29 | 6644 |
-| carved-leaf-and-crest-set | 雕叶与顶饰木雕套件 | 0.85×0.29×0.50 | 6296 |
-| clock-movement-parts-tray | 机芯零件分拣盘 | 0.62×0.14×0.42 | 4696 |
-| unfinished-clock-case-stack | 未完成钟壳毛坯堆 | 0.95×0.93×0.70 | 3228 |
-| chalet-wall-cuckoo-clock | 木屋墙挂布谷鸟钟 | 0.56×1.07×0.41 | 9872 |
-| workshop-timber-storage-cabinet | 工坊木材储物柜 | 1.15×1.46×0.54 | 3252 |
+| carved-chalet-cuckoo-clock | 传统黑森林木屋雕刻布谷鸟挂钟 | 0.54×1.06×0.32 | 14169 |
+| pinecone-iron-counterweights | 铸铁松果重锤与黄铜链条支架组 | 0.42×0.37×0.20 | 6724 |
+| stag-oakleaf-clock-pediment | 鹿头橡树叶木雕钟顶装饰架 | 0.52×0.63×0.30 | 14909 |
+| mechanical-bellows-whistle-unit | 风箱布谷鸟双音哨机械组件 | 0.40×0.23×0.24 | 3096 |
+| brass-gear-clockwork-movement | 黄铜齿轮钟表机芯支架 | 0.34×0.26×0.22 | 5172 |
+| cuckoo-automaton-door-assembly | 布谷鸟自动人偶门框与栖木机构 | 0.34×0.38×0.24 | 3654 |
+| master-woodcarver-workbench | 黑森林木雕师厚实榉木工作台与虎钳 | 1.46×0.99×0.79 | 4268 |
+| carving-gouge-chisel-rack | 弧口木雕凿与木槌壁挂工具架 | 0.66×0.92×0.22 | 5620 |
+| fretwork-scroll-saw-frame | 手工镂空雕花弓锯与木夹台 | 0.78×1.16×0.59 | 5232 |
+| brass-gear-cutting-wheel-jig | 手动黄铜齿轮分度切齿机 | 0.62×0.67×0.34 | 3894 |
+| wooden-clock-dial-painting-easel | 罗马数字钟盘手绘调色画架 | 0.52×1.02×0.46 | 3857 |
+| walnut-stain-shellac-tray | 胡桃木色漆、虫胶清漆瓶与刷具托盘 | 0.62×0.84×0.40 | 3712 |
+| clock-timing-test-wall-rack | 多台布谷鸟钟挂墙校时测试架 | 1.22×1.44×0.36 | 24596 |
+| linden-wood-seasoning-stack | 椴木与核桃木雕料风干码垛架 | 0.96×1.00×0.50 | 3208 |
+| spiral-gong-chime-stand | 螺旋钢丝报时音簧与敲击锤展示架 | 0.36×0.55×0.18 | 3124 |
+| carved-dancing-figures-turntable | 黑森林传统民族舞者木偶旋转盘组件 | 0.36×0.42×0.34 | 6123 |
 
-导入提示：Unity/Unreal 用 FBX 或 GLB（缩放 1，单位米）；Three.js 用 GLTFLoader 读 GLB（油灯自发光配合 Bloom 后处理更好看）；Blender 直接导入 GLB。
+导入提示：Unity/Unreal 用 FBX 或 GLB（缩放 1，单位米）；Three.js 用 GLTFLoader 读 GLB；Blender 直接导入 GLB。
 
-说明：本包为游戏/实时渲染静态道具，不是可走动的钟表动画，也不是展示网页或小游戏。钟面、布谷鸟门与工作台正面均朝向 glTF +Z。
+说明：本包为游戏/实时渲染静态道具，不是可走动的钟表动画。钟面、布谷鸟门与工作台正面均朝向 glTF +Z。
