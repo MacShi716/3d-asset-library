@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T19:16:51.644Z",
+  "generatedAt": "2026-12-21T19:58:33.883546Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 176,
-  "modelCount": 2588,
+  "packCount": 177,
+  "modelCount": 2604,
   "formatTotals": {
-    "glb": 2588,
+    "glb": 2604,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2306,
-    "obj": 2306
+    "fbx": 2322,
+    "obj": 2322
   },
   "packs": [
     {
@@ -101082,6 +101082,633 @@
             "fbx": 163484,
             "obj": 306426,
             "mtl": 1136
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-oaxacan-alebrije-workshop-pack",
+      "name": "墨西哥瓦哈卡彩绘木雕工坊包",
+      "nameEn": "Mexican Oaxacan Alebrije Woodcarving & Folk Painting Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 03:58 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 91588,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/copal-log-machete-chopping-block",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "copal-log-machete-chopping-block",
+          "name": "柯巴木原木与砍刀粗坯墩",
+          "nameEn": "Copal Log and Machete Chopping Block",
+          "description": "柯巴木原木与砍刀粗坯墩（Copal Log and Machete Chopping Block）：树皮树墩上横放柯巴原木，墩面搁着砍刀，旁边有木槌、靠地小原木与散落木屑。静态模型，16 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 977.0,
+            "y": 716.0,
+            "z": 651.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331144,
+            "fbx": 182572,
+            "obj": 335521,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/artisan-carving-workbench-vise",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "artisan-carving-workbench-vise",
+          "name": "木工夹钳雕刻工作台",
+          "nameEn": "Artisan Carving Workbench with Vise",
+          "description": "木工夹钳雕刻工作台（Artisan Carving Workbench with Vise）：柯巴木工作台正面装着木夹钳，台面有半成品兽坯、弧口凿、木槌与刨花，下层搁板放工具盒与陶杯。静态模型，32 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1420.0,
+            "y": 890.0,
+            "z": 968.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231264,
+            "fbx": 186092,
+            "obj": 284955,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/curved-knife-rasp-tool-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "curved-knife-rasp-tool-rack",
+          "name": "弧刃雕刀与木锉工具架",
+          "nameEn": "Curved Knife and Rasp Tool Rack",
+          "description": "弧刃雕刀与木锉工具架（Curved Knife and Rasp Tool Rack）：落地木架的刀座插着弧刃雕刀，中档插着木锉，下档平放两把弯刀，立柱与横档互相咬合。静态模型，34 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 333024,
+            "fbx": 216172,
+            "obj": 356615,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/copal-timber-seasoning-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "copal-timber-seasoning-rack",
+          "name": "柯巴木干燥陈放木架",
+          "nameEn": "Copal Timber Seasoning Rack",
+          "description": "柯巴木干燥陈放木架（Copal Timber Seasoning Rack）：双侧木框托着四层横档，每层码放带树皮的柯巴原木段，底部有垫脚与木楔。静态模型，42 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 720.0,
+            "z": 1525.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352892,
+            "fbx": 277420,
+            "obj": 447825,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/sanded-blank-figure-staging-table",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "sanded-blank-figure-staging-table",
+          "name": "砂光素坯兽形摆放台",
+          "nameEn": "Sanded Blank Figure Staging Table",
+          "description": "砂光素坯兽形摆放台（Sanded Blank Figure Staging Table）：工作台上立着打磨后的美洲豹、兔子与狐狸素坯，旁边有砂纸、砂块，下层搁着备用木坯与除尘刷。静态模型，85 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 780.0,
+            "z": 1086.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8680,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 447080,
+            "fbx": 477420,
+            "obj": 818529,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/pigment-grinding-metate-table",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "pigment-grinding-metate-table",
+          "name": "胭脂虫靛蓝万寿菊颜料研磨台",
+          "nameEn": "Cochineal Indigo Cempasuchil Metate Table",
+          "description": "胭脂虫靛蓝万寿菊颜料研磨台（Cochineal Indigo Cempasuchil Metate Table）：木台上放着玄武岩磨盘与磨石，盘上有胭脂红、靛蓝与万寿菊橙颜料堆，陶碗与下层玻璃罐分装天然色料。静态模型，35 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 911.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4032,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231672,
+            "fbx": 221852,
+            "obj": 374782,
+            "mtl": 1861
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/stepped-dye-jar-carousel-stand",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "stepped-dye-jar-carousel-stand",
+          "name": "阶梯式天然染料罐转盘架",
+          "nameEn": "Stepped Natural Dye Jar Carousel Stand",
+          "description": "阶梯式天然染料罐转盘架（Stepped Natural Dye Jar Carousel Stand）：三层圆形木盘绕中柱叠成转盘，每层摆着带盖染料罐，罐身分别是青绿、洋红、万寿菊黄与钴蓝。静态模型，60 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 560.0,
+            "z": 775.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271664,
+            "fbx": 347404,
+            "obj": 631360,
+            "mtl": 2401
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/cactus-spine-brush-holder-tray",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "cactus-spine-brush-holder-tray",
+          "name": "仙人掌刺与细毫笔托盘",
+          "nameEn": "Cactus Spine and Hair Brush Holder Tray",
+          "description": "仙人掌刺与细毫笔托盘（Cactus Spine and Hair Brush Holder Tray）：木托盘里有插笔座、直立细毫笔、陶杯中的仙人掌刺、平放画笔与一小碟钴蓝颜料。静态模型，36 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 621.0,
+            "y": 361.0,
+            "z": 300.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299104,
+            "fbx": 222044,
+            "obj": 318995,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/dot-painting-lazy-susan-desk",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "dot-painting-lazy-susan-desk",
+          "name": "细点彩绘转盘工作桌",
+          "nameEn": "Dot Painting Lazy Susan Desk",
+          "description": "细点彩绘转盘工作桌（Dot Painting Lazy Susan Desk）：工作桌中央是木转盘，盘上立着正在点彩的美洲豹彩雕，周围有颜料陶碟、画笔与洗笔水杯。静态模型，65 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 800.0,
+            "z": 1059.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328124,
+            "fbx": 350844,
+            "obj": 543144,
+            "mtl": 2575
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/primed-carving-drying-tray-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "primed-carving-drying-tray-rack",
+          "name": "粉底木雕晾晒托盘架",
+          "nameEn": "Primed Carving Drying Tray Rack",
+          "description": "粉底木雕晾晒托盘架（Primed Carving Drying Tray Rack）：四层木托盘架上摆着涂了粉底的兽形素坯，顶板放着亚麻布，立柱与托盘层层咬合。静态模型，93 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "干燥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 500.0,
+            "z": 1681.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6716,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 419408,
+            "fbx": 445164,
+            "obj": 652601,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/painted-jaguar-alebrije-pedestal",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "painted-jaguar-alebrije-pedestal",
+          "name": "彩绘美洲豹彩雕展示座",
+          "nameEn": "Painted Jaguar Alebrije Display Pedestal",
+          "description": "彩绘美洲豹彩雕展示座（Painted Jaguar Alebrije Display Pedestal）：柯巴木方座上立着满身圆点与条纹的美洲豹彩雕，座身有青绿与万寿菊色饰带，底座前方有铭牌。静态模型，48 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 434.0,
+            "z": 1094.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235444,
+            "fbx": 272140,
+            "obj": 427671,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/winged-dragon-alebrije-showcase",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "winged-dragon-alebrije-showcase",
+          "name": "翼龙彩雕展示架",
+          "nameEn": "Winged Dragon Alebrije Showcase Shelf",
+          "description": "翼龙彩雕展示架（Winged Dragon Alebrije Showcase Shelf）：三层木展架中层摆着带翼的龙形彩雕，下层与上层另有彩绘小兽与染料罐，背板与侧板闭合落地。静态模型，128 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 522.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 567160,
+            "fbx": 675308,
+            "obj": 1112947,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/agave-sandpaper-beeswax-station",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "agave-sandpaper-beeswax-station",
+          "name": "龙舌兰砂纸与蜂蜡抛光台",
+          "nameEn": "Agave Sandpaper and Beeswax Polishing Station",
+          "description": "龙舌兰砂纸与蜂蜡抛光台（Agave Sandpaper and Beeswax Polishing Station）：抛光台上叠着龙舌兰纤维垫与砂纸，旁边有蜂蜡块、蜡罐、亚麻布与一只已上色彩雕。静态模型，58 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "修整",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 700.0,
+            "z": 1004.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 376228,
+            "fbx": 331948,
+            "obj": 542613,
+            "mtl": 2563
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/woven-palm-parts-storage-basket",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "woven-palm-parts-storage-basket",
+          "name": "棕榈编织零件收纳篮",
+          "nameEn": "Woven Palm Parts Storage Basket",
+          "description": "棕榈编织零件收纳篮（Woven Palm Parts Storage Basket）：落地棕榈篮里放着雕好的翅膀、尾巴与耳朵，部分零件已上青绿底色，篮沿有提手。静态模型，26 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 644.0,
+            "y": 644.0,
+            "z": 444.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5808,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222908,
+            "fbx": 283612,
+            "obj": 526531,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/terracotta-water-bowl-wash-stand",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "terracotta-water-bowl-wash-stand",
+          "name": "陶盆清水与抹布清洗台",
+          "nameEn": "Terracotta Water Bowl Wash Stand",
+          "description": "陶盆清水与抹布清洗台（Terracotta Water Bowl Wash Stand）：木清洗台上放着三只盛水陶盆、陶壶、肥皂碟与抹布，下层搁着水桶。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 580.0,
+            "z": 994.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3924,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253688,
+            "fbx": 219404,
+            "obj": 368686,
+            "mtl": 1661
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/tiered-alebrije-display-cabinet",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "tiered-alebrije-display-cabinet",
+          "name": "分层彩雕木展示柜",
+          "nameEn": "Tiered Alebrije Display Cabinet",
+          "description": "分层彩雕木展示柜（Tiered Alebrije Display Cabinet）：四层木柜里摆着美洲豹、兔子、狐狸与翼龙彩雕，层板饰有青绿与洋红边条，顶冠为万寿菊色。静态模型，122 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 520.0,
+            "z": 1720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 547768,
+            "fbx": 616716,
+            "obj": 975170,
+            "mtl": 2032
           }
         }
       ]
