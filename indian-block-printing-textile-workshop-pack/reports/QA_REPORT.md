@@ -1,28 +1,28 @@
 # indian-block-printing-textile-workshop-pack QA Report
 
-- Generated: 2026-12-22 02:24 CST
+- Generated: 2026-12-22 02:53 CST
 - Models: 16
 - Triangles total: 61300
 - All pass: True
 
-| slug | tris | grounded | origin | budget | reimport | preview |
-|---|---:|---|---|---|---|---|
-| teak-carved-block-display-rack | 3808 | True | True | True | True | True |
-| thickened-long-printing-table | 3832 | True | True | True | True | True |
-| indigo-vat-and-stirring-rods | 3828 | True | True | True | True | True |
-| pigment-tray-felt-pad-cart | 3800 | True | True | True | True | True |
-| block-carving-workbench | 3828 | True | True | True | True | True |
-| brass-studded-block-display-stand | 4044 | True | True | True | True | True |
-| hanging-cotton-sari-drying-rack | 3828 | True | True | True | True | True |
-| rinsing-wash-stone-trough | 3816 | True | True | True | True | True |
-| mordant-copper-pot-hearth | 3832 | True | True | True | True | True |
-| greige-cloth-storage-rack | 3800 | True | True | True | True | True |
-| pattern-tracing-pounce-table | 3824 | True | True | True | True | True |
-| ironing-pressing-worktable | 3812 | True | True | True | True | True |
-| printing-mallet-and-brush-set | 3820 | True | True | True | True | True |
-| finished-printed-textile-display-counter | 3804 | True | True | True | True | True |
-| natural-dye-clay-jar-cabinet | 3808 | True | True | True | True | True |
-| rolled-cloth-wooden-packing-crate | 3816 | True | True | True | True | True |
+| slug | tris | grounded | origin | budget | reimport | preview | contact |
+|---|---:|---|---|---|---|---|---|
+| teak-carved-block-display-rack | 3808 | True | True | True | True | True | True |
+| thickened-long-printing-table | 3832 | True | True | True | True | True | True |
+| indigo-vat-and-stirring-rods | 3828 | True | True | True | True | True | True |
+| pigment-tray-felt-pad-cart | 3800 | True | True | True | True | True | True |
+| block-carving-workbench | 3828 | True | True | True | True | True | True |
+| brass-studded-block-display-stand | 4044 | True | True | True | True | True | True |
+| hanging-cotton-sari-drying-rack | 3828 | True | True | True | True | True | True |
+| rinsing-wash-stone-trough | 3816 | True | True | True | True | True | True |
+| mordant-copper-pot-hearth | 3832 | True | True | True | True | True | True |
+| greige-cloth-storage-rack | 3800 | True | True | True | True | True | True |
+| pattern-tracing-pounce-table | 3824 | True | True | True | True | True | True |
+| ironing-pressing-worktable | 3812 | True | True | True | True | True | True |
+| printing-mallet-and-brush-set | 3820 | True | True | True | True | True | True |
+| finished-printed-textile-display-counter | 3804 | True | True | True | True | True | True |
+| natural-dye-clay-jar-cabinet | 3808 | True | True | True | True | True | True |
+| rolled-cloth-wooden-packing-crate | 3816 | True | True | True | True | True | True |
 
 ## Checks
 
@@ -33,6 +33,7 @@
 - Preview luminance checked: not black, not blank
 - Front faces glTF +Z; preview camera looks from the front three-quarter view
 - Mesh grounded / nonempty / no floating parts / normals / materials / export completeness
+- Contact audit: every part overlaps or sits within 2 mm of the grounded assembly
 
 ## Known simplifications
 
