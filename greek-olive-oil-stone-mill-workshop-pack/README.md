@@ -18,7 +18,7 @@
 | copper-skimmer-funnel-rack | 红铜长柄撇油勺与铜漏斗挂架 | 0.88×1.03×0.32 | 6320 |
 | stone-hearth-copper-wash-cauldron | 石砌热水烫洗橄榄灶台与铜锅 | 1.44×0.88×0.95 | 11690 |
 | stepped-glass-oil-bottle-corking-bench | 阶梯式玻璃橄榄油瓶与软木塞封装台 | 1.35×0.57×0.70 | 5480 |
-| olive-pomace-cake-drying-rack | 橄榄渣饼晾晒木格架 | 1.24×1.37×0.70 | 4876 |
+| olive-pomace-cake-drying-rack | 橄榄渣饼晾晒木格架 | 1.24×1.31×0.70 | 4876 |
 | greek-oil-lamp-tasting-cup-tray | 古希腊陶油灯与品油小陶杯托盘 | 0.86×0.12×0.86 | 3756 |
 | wooden-balance-scale-stone-weights | 木质称重杠杆秤与石砝码 | 1.10×0.97×0.28 | 9528 |
 | oak-barrel-virgin-oil-brass-tap | 橡木桶装初榨油与黄铜龙头架 | 0.89×0.68×0.61 | 11380 |
