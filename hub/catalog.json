@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T18:19:24.344Z",
+  "generatedAt": "2026-12-21T18:49:58.681Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 172,
-  "modelCount": 2524,
+  "packCount": 173,
+  "modelCount": 2540,
   "formatTotals": {
-    "glb": 2524,
+    "glb": 2540,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2242,
-    "obj": 2242
+    "fbx": 2258,
+    "obj": 2258
   },
   "packs": [
     {
@@ -98574,6 +98574,633 @@
             "fbx": 373660,
             "obj": 414723,
             "mtl": 1844
+          }
+        }
+      ]
+    },
+    {
+      "id": "venetian-murano-glassblowing-workshop-pack",
+      "name": "威尼斯穆拉诺玻璃吹制工坊包",
+      "nameEn": "Venetian Murano Glassblowing Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 02:48 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 89212,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/domed-glory-hole-glass-furnace",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "domed-glory-hole-glass-furnace",
+          "name": "穹顶砖砌玻璃炉与炉口",
+          "nameEn": "Domed Glory-Hole Glass Furnace",
+          "description": "穹顶砖砌玻璃炉与炉口（Domed Glory-Hole Glass Furnace）：暖色耐火砖穹顶熔炉坐在石砌基座上，正面圆形炉口透出橙黄炉光，铁箍环绕炉身，侧开铁门铰接在炉体上，前方铁搁板连着吹管搁架，顶部烟囱落在穹顶上。静态模型，39 个部件、11 种 PBR 材质（含 2 种自发光）",
+          "category": "熔炉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1720.0,
+            "y": 1750.0,
+            "z": 1950.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/domed-glory-hole-glass-furnace/domed-glory-hole-glass-furnace.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/domed-glory-hole-glass-furnace/domed-glory-hole-glass-furnace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/domed-glory-hole-glass-furnace/domed-glory-hole-glass-furnace.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/domed-glory-hole-glass-furnace/domed-glory-hole-glass-furnace.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/domed-glory-hole-glass-furnace/domed-glory-hole-glass-furnace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 502620,
+            "fbx": 347388,
+            "obj": 958073,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/gaffer-wooden-bench-iron-rails",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "gaffer-wooden-bench-iron-rails",
+          "name": "吹制师木凳与铁扶手轨",
+          "nameEn": "Gaffer Wooden Bench with Iron Arm Rails",
+          "description": "吹制师木凳与铁扶手轨（Gaffer Wooden Bench with Iron Arm Rails）：橡木吹制师长凳带皮垫座面与靠背，两侧长木臂上嵌着锻铁滚管轨，右侧托盘放着成形夹，左侧小搁板坐着陶杯与冷却水。静态模型，35 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 1225.0,
+            "z": 1015.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 461272,
+            "fbx": 238892,
+            "obj": 617677,
+            "mtl": 1488
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/steel-marvering-slab-table",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "steel-marvering-slab-table",
+          "name": "钢制滚料平板工作台",
+          "nameEn": "Steel Marvering Slab Table",
+          "description": "钢制滚料平板工作台（Steel Marvering Slab Table）：橡木工作台上铺着抛光钢制滚料板，板上放着湿木滚板与石墨砖，下层搁板收着备用铁杆、成形夹与湿木模块。静态模型，31 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 820.0,
+            "z": 905.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3980,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/steel-marvering-slab-table/steel-marvering-slab-table.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/steel-marvering-slab-table/steel-marvering-slab-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/steel-marvering-slab-table/steel-marvering-slab-table.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/steel-marvering-slab-table/steel-marvering-slab-table.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/steel-marvering-slab-table/steel-marvering-slab-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 281948,
+            "fbx": 180252,
+            "obj": 382594,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/blowpipe-punty-rod-floor-rack",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "blowpipe-punty-rod-floor-rack",
+          "name": "吹管与挑料杆落地架",
+          "nameEn": "Blowpipe and Punty Rod Floor Rack",
+          "description": "吹管与挑料杆落地架（Blowpipe and Punty Rod Floor Rack）：锻铁落地架立在宽脚座上，三道开槽横杆卡住吹管与挑料杆，杆脚落在底部木槽里，侧钩挂着备用成形夹。静态模型，47 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1125.0,
+            "y": 520.0,
+            "z": 1630.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 428920,
+            "fbx": 265900,
+            "obj": 601598,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/annealing-lehr-kiln-oven",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "annealing-lehr-kiln-oven",
+          "name": "退火缓冷窑炉",
+          "nameEn": "Annealing Lehr Kiln Oven",
+          "description": "退火缓冷窑炉（Annealing Lehr Kiln Oven）：红砖退火窑架在铁腿上，前后铁门闭合，观察缝透出炉光，顶部烟囱落在窑顶，入口铁搁板上坐着一只琥珀色高脚杯。静态模型，36 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "退火",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 2020.0,
+            "y": 840.0,
+            "z": 1680.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6932,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/annealing-lehr-kiln-oven/annealing-lehr-kiln-oven.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/annealing-lehr-kiln-oven/annealing-lehr-kiln-oven.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/annealing-lehr-kiln-oven/annealing-lehr-kiln-oven.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/annealing-lehr-kiln-oven/annealing-lehr-kiln-oven.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/annealing-lehr-kiln-oven/annealing-lehr-kiln-oven.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 482368,
+            "fbx": 256652,
+            "obj": 674166,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/wet-hardwood-blocks-paddle-bucket",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "wet-hardwood-blocks-paddle-bucket",
+          "name": "湿硬木模块与木铲水桶",
+          "nameEn": "Wet Hardwood Shaping Blocks and Paddle Bucket",
+          "description": "湿硬木模块与木铲水桶（Wet Hardwood Shaping Blocks and Paddle Bucket）：橡木矮凳上放着浸水木桶，桶内与台面摆着湿润硬木成形块，木铲靠在桶沿与台面上，下层搁板另放干木块与备用木铲。静态模型，24 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1020.0,
+            "y": 620.0,
+            "z": 733.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/wet-hardwood-blocks-paddle-bucket/wet-hardwood-blocks-paddle-bucket.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/wet-hardwood-blocks-paddle-bucket/wet-hardwood-blocks-paddle-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/wet-hardwood-blocks-paddle-bucket/wet-hardwood-blocks-paddle-bucket.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/wet-hardwood-blocks-paddle-bucket/wet-hardwood-blocks-paddle-bucket.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/wet-hardwood-blocks-paddle-bucket/wet-hardwood-blocks-paddle-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256556,
+            "fbx": 165548,
+            "obj": 371694,
+            "mtl": 1126
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/iron-jacks-shears-tweezers-stand",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "iron-jacks-shears-tweezers-stand",
+          "name": "铁制夹剪镊工具立架",
+          "nameEn": "Iron Jacks Shears and Tweezers Stand",
+          "description": "铁制夹剪镊工具立架（Iron Jacks Shears and Tweezers Stand）：橡木立柱架顶梁挂着铜钩，成形夹、剪刀、镊子与吹嘴以挂环扣在钩上，下层托盘放着备用夹与锉刀。静态模型，32 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 660.0,
+            "y": 420.0,
+            "z": 1070.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/iron-jacks-shears-tweezers-stand/iron-jacks-shears-tweezers-stand.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/iron-jacks-shears-tweezers-stand/iron-jacks-shears-tweezers-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/iron-jacks-shears-tweezers-stand/iron-jacks-shears-tweezers-stand.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/iron-jacks-shears-tweezers-stand/iron-jacks-shears-tweezers-stand.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/iron-jacks-shears-tweezers-stand/iron-jacks-shears-tweezers-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 335000,
+            "fbx": 207948,
+            "obj": 478973,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/wooden-ribbed-optic-dip-mold-set",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "wooden-ribbed-optic-dip-mold-set",
+          "name": "木制棱纹光学模与蘸模组",
+          "nameEn": "Wooden Ribbed Optic Mold and Dip-Mold Set",
+          "description": "木制棱纹光学模与蘸模组（Wooden Ribbed Optic Mold and Dip-Mold Set）：橡木模具箱分成两格，左格放着带铰链的两瓣棱纹光学木模与铁夹，右格坐着三只大小不同的蘸吹木模。静态模型，32 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "模具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 620.0,
+            "z": 490.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6144,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/wooden-ribbed-optic-dip-mold-set/wooden-ribbed-optic-dip-mold-set.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/wooden-ribbed-optic-dip-mold-set/wooden-ribbed-optic-dip-mold-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/wooden-ribbed-optic-dip-mold-set/wooden-ribbed-optic-dip-mold-set.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/wooden-ribbed-optic-dip-mold-set/wooden-ribbed-optic-dip-mold-set.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/wooden-ribbed-optic-dip-mold-set/wooden-ribbed-optic-dip-mold-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 400932,
+            "fbx": 228556,
+            "obj": 591126,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/millefiori-cane-tray-frit-jars",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "millefiori-cane-tray-frit-jars",
+          "name": "千花玻璃 cane 托盘与碎料罐",
+          "nameEn": "Millefiori Cane Tray and Glass Frit Jars",
+          "description": "千花玻璃 cane 托盘与碎料罐（Millefiori Cane Tray and Glass Frit Jars）：橡木小桌上放着千花玻璃 cane 切片托盘，右侧三只玻璃罐装着钴蓝、宝石红与琥珀碎料并盖着木盖，下层搁板另放一只祖母绿碎料罐。静态模型，74 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 600.0,
+            "z": 822.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5148,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/millefiori-cane-tray-frit-jars/millefiori-cane-tray-frit-jars.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/millefiori-cane-tray-frit-jars/millefiori-cane-tray-frit-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/millefiori-cane-tray-frit-jars/millefiori-cane-tray-frit-jars.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/millefiori-cane-tray-frit-jars/millefiori-cane-tray-frit-jars.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/millefiori-cane-tray-frit-jars/millefiori-cane-tray-frit-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 335100,
+            "fbx": 320988,
+            "obj": 507403,
+            "mtl": 2249
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/colored-glass-rod-storage-cradle",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "colored-glass-rod-storage-cradle",
+          "name": "彩色玻璃棒存放托架",
+          "nameEn": "Colored Glass Rod Storage Cradle",
+          "description": "彩色玻璃棒存放托架（Colored Glass Rod Storage Cradle）：双层橡木托架两端有挡板，下层与上层横杆上平放着钴蓝、宝石红、琥珀、祖母绿、金黄与水色玻璃棒，棒端套着乳白护帽。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1060.0,
+            "y": 400.0,
+            "z": 460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/colored-glass-rod-storage-cradle/colored-glass-rod-storage-cradle.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/colored-glass-rod-storage-cradle/colored-glass-rod-storage-cradle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/colored-glass-rod-storage-cradle/colored-glass-rod-storage-cradle.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/colored-glass-rod-storage-cradle/colored-glass-rod-storage-cradle.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/colored-glass-rod-storage-cradle/colored-glass-rod-storage-cradle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218580,
+            "fbx": 179004,
+            "obj": 305440,
+            "mtl": 1706
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/chandelier-arm-goblet-display-stand",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "chandelier-arm-goblet-display-stand",
+          "name": "吊灯臂与吹制高脚杯展示架",
+          "nameEn": "Chandelier Arm and Blown Goblet Display Stand",
+          "description": "吊灯臂与吹制高脚杯展示架（Chandelier Arm and Blown Goblet Display Stand）：橡木展示柱两侧搁板上坐着宝石红与钴蓝高脚杯，柱顶铜座固定着水色玻璃吊灯弯臂与烛杯，旁边另立一只琥珀高脚杯。静态模型，14 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 420.0,
+            "z": 1005.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/chandelier-arm-goblet-display-stand/chandelier-arm-goblet-display-stand.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/chandelier-arm-goblet-display-stand/chandelier-arm-goblet-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/chandelier-arm-goblet-display-stand/chandelier-arm-goblet-display-stand.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/chandelier-arm-goblet-display-stand/chandelier-arm-goblet-display-stand.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/chandelier-arm-goblet-display-stand/chandelier-arm-goblet-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190512,
+            "fbx": 149356,
+            "obj": 361199,
+            "mtl": 1513
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/coiled-vase-decanter-showcase-pedestal",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "coiled-vase-decanter-showcase-pedestal",
+          "name": "缠丝花瓶与醒酒器展示座",
+          "nameEn": "Coiled Venetian Vase and Decanter Showcase Pedestal",
+          "description": "缠丝花瓶与醒酒器展示座（Coiled Venetian Vase and Decanter Showcase Pedestal）：石砌展示座顶上坐着缠乳白玻璃丝的钴蓝花瓶，旁边是带金黄瓶塞的宝石红醒酒器，座身正面嵌着黄铜铭牌。静态模型，9 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 520.0,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/coiled-vase-decanter-showcase-pedestal/coiled-vase-decanter-showcase-pedestal.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/coiled-vase-decanter-showcase-pedestal/coiled-vase-decanter-showcase-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/coiled-vase-decanter-showcase-pedestal/coiled-vase-decanter-showcase-pedestal.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/coiled-vase-decanter-showcase-pedestal/coiled-vase-decanter-showcase-pedestal.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/coiled-vase-decanter-showcase-pedestal/coiled-vase-decanter-showcase-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 398984,
+            "fbx": 341292,
+            "obj": 1034021,
+            "mtl": 1331
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/crucible-melting-pot-tongs",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "crucible-melting-pot-tongs",
+          "name": "坩埚熔料锅与夹钳",
+          "nameEn": "Crucible Melting Pot with Tongs",
+          "description": "坩埚熔料锅与夹钳（Crucible Melting Pot with Tongs）：三足铁圈架托着陶土坩埚，锅内熔融玻璃发着橙光，盖子坐在锅沿上，侧托上平放着长柄夹钳，地面旁另放一块耐火砖。静态模型，26 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "熔制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 500.0,
+            "z": 860.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/crucible-melting-pot-tongs/crucible-melting-pot-tongs.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/crucible-melting-pot-tongs/crucible-melting-pot-tongs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/crucible-melting-pot-tongs/crucible-melting-pot-tongs.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/crucible-melting-pot-tongs/crucible-melting-pot-tongs.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/crucible-melting-pot-tongs/crucible-melting-pot-tongs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265300,
+            "fbx": 181644,
+            "obj": 402913,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/heat-shield-apron-gauntlets-stand",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "heat-shield-apron-gauntlets-stand",
+          "name": "无石棉隔热围裙与长手套架",
+          "nameEn": "Asbestos-Free Heat-Shield Apron and Gauntlets Stand",
+          "description": "无石棉隔热围裙与长手套架（Asbestos-Free Heat-Shield Apron and Gauntlets Stand）：橡木立架横杆上挂着帆布背带皮围裙与钢制隔热胸挡，下杆搭着长筒隔热手套，顶钩挂着透明面罩。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "防护",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 690.0,
+            "y": 360.0,
+            "z": 1470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3636,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/heat-shield-apron-gauntlets-stand/heat-shield-apron-gauntlets-stand.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/heat-shield-apron-gauntlets-stand/heat-shield-apron-gauntlets-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/heat-shield-apron-gauntlets-stand/heat-shield-apron-gauntlets-stand.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/heat-shield-apron-gauntlets-stand/heat-shield-apron-gauntlets-stand.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/heat-shield-apron-gauntlets-stand/heat-shield-apron-gauntlets-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 261056,
+            "fbx": 153676,
+            "obj": 347088,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/quench-trough-timber-trestle",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "quench-trough-timber-trestle",
+          "name": "木支架淬火冷却水槽",
+          "nameEn": "Water-Cooling Quench Trough on Timber Trestle",
+          "description": "木支架淬火冷却水槽（Water-Cooling Quench Trough on Timber Trestle）：双叉木支架托着长条湿木水槽，槽内是半透明冷却水，一根挑料杆横搁在槽沿上，杆端仍带着熔融玻璃珠，侧搁板上坐着木舀。静态模型，25 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "冷却",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1480.0,
+            "y": 710.0,
+            "z": 843.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/quench-trough-timber-trestle/quench-trough-timber-trestle.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/quench-trough-timber-trestle/quench-trough-timber-trestle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/quench-trough-timber-trestle/quench-trough-timber-trestle.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/quench-trough-timber-trestle/quench-trough-timber-trestle.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/quench-trough-timber-trestle/quench-trough-timber-trestle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301044,
+            "fbx": 175852,
+            "obj": 415858,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "venetian-murano-glassblowing-workshop-pack/maestro-sketch-caliper-drafting-table",
+          "packId": "venetian-murano-glassblowing-workshop-pack",
+          "packName": "威尼斯穆拉诺玻璃吹制工坊包",
+          "slug": "maestro-sketch-caliper-drafting-table",
+          "name": "匠师草图与高脚杯卡尺绘图桌",
+          "nameEn": "Maestro Sketch and Goblet-Caliper Drafting Table",
+          "description": "匠师草图与高脚杯卡尺绘图桌（Maestro Sketch and Goblet-Caliper Drafting Table）：橡木绘图桌后侧斜放着画板与器型草图，台面上有高脚杯卡尺、木尺、铅笔、墨水瓶与一只祖母绿参考杯，下层搁板放着图纸卷。静态模型，31 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设计",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
+          "dimensions": {
+            "x": 1420.0,
+            "y": 780.0,
+            "z": 1291.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../venetian-murano-glassblowing-workshop-pack/models/maestro-sketch-caliper-drafting-table/maestro-sketch-caliper-drafting-table.png",
+          "formats": {
+            "glb": "../venetian-murano-glassblowing-workshop-pack/models/maestro-sketch-caliper-drafting-table/maestro-sketch-caliper-drafting-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../venetian-murano-glassblowing-workshop-pack/models/maestro-sketch-caliper-drafting-table/maestro-sketch-caliper-drafting-table.fbx",
+            "obj": "../venetian-murano-glassblowing-workshop-pack/models/maestro-sketch-caliper-drafting-table/maestro-sketch-caliper-drafting-table.obj",
+            "mtl": "../venetian-murano-glassblowing-workshop-pack/models/maestro-sketch-caliper-drafting-table/maestro-sketch-caliper-drafting-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 296508,
+            "fbx": 193884,
+            "obj": 411598,
+            "mtl": 1849
           }
         }
       ]
