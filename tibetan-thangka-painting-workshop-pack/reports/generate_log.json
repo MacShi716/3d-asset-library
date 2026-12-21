@@ -5,8 +5,8 @@
     "name_en": "Thangka Stretcher Floor Easel",
     "category": "绷框",
     "appearance": "落地木画架上绷着涂有底料的棉布唐卡画布，木框带楔子与绷绳，托板上有水杯与画笔。",
-    "triangles": 4324,
-    "vertices": 2222,
+    "triangles": 4612,
+    "vertices": 2374,
     "materials": [
       "bristle",
       "canvas_prime",
@@ -32,6 +32,8 @@
       "BraceR",
       "Canvas",
       "Cord",
+      "CordL",
+      "CordR",
       "CupB",
       "CupR",
       "CupW",
@@ -39,6 +41,8 @@
       "FootL",
       "FootR",
       "Halo",
+      "HangerL",
+      "HangerR",
       "Lotus",
       "MidBar",
       "RearFoot",
@@ -100,13 +104,13 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 4324,
-      "fbx_triangles": 4324,
-      "obj_triangles": 4324,
-      "obj_reimport_triangles": 4324,
-      "obj_file_triangles": 4324,
+      "glb_triangles": 4612,
+      "fbx_triangles": 4612,
+      "obj_triangles": 4612,
+      "obj_reimport_triangles": 4612,
+      "obj_file_triangles": 4612,
       "degenerate_faces": 0,
-      "preview_luma": 0.526,
+      "preview_luma": 0.5261,
       "bbox_min": [
         -0.4,
         -0.3525,
@@ -352,7 +356,7 @@
     "transparent": [],
     "dimensions": {
       "x": 1.05,
-      "y": 1.001,
+      "y": 0.999,
       "z": 0.38,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -360,7 +364,7 @@
     "dimensions_mm": [
       1050.0,
       380.0,
-      1001.0
+      999.0
     ],
     "bbox_min": [
       -0.525,
@@ -370,7 +374,7 @@
     "bbox_max": [
       0.525,
       0.19,
-      1.001
+      0.999
     ],
     "qa": {
       "nonempty_exports": true,
@@ -395,7 +399,7 @@
       "obj_reimport_triangles": 9984,
       "obj_file_triangles": 9984,
       "degenerate_faces": 0,
-      "preview_luma": 0.5764,
+      "preview_luma": 0.5766,
       "bbox_min": [
         -0.525,
         -0.19,
@@ -404,7 +408,7 @@
       "bbox_max": [
         0.525,
         0.19,
-        1.001
+        0.999
       ],
       "floating": []
     },
@@ -539,7 +543,7 @@
       "obj_reimport_triangles": 4248,
       "obj_file_triangles": 4248,
       "degenerate_faces": 0,
-      "preview_luma": 0.6668,
+      "preview_luma": 0.6667,
       "bbox_min": [
         -0.39,
         -0.14,
@@ -926,7 +930,7 @@
       "obj_reimport_triangles": 4320,
       "obj_file_triangles": 4320,
       "degenerate_faces": 0,
-      "preview_luma": 0.5601,
+      "preview_luma": 0.5604,
       "bbox_min": [
         -0.66,
         -0.38,
@@ -1004,7 +1008,7 @@
     "transparent": [],
     "dimensions": {
       "x": 1.26,
-      "y": 0.855,
+      "y": 0.85,
       "z": 0.74,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1012,7 +1016,7 @@
     "dimensions_mm": [
       1260.0,
       740.0,
-      855.0
+      850.0
     ],
     "bbox_min": [
       -0.63,
@@ -1022,7 +1026,7 @@
     "bbox_max": [
       0.63,
       0.37,
-      0.855
+      0.85
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1047,7 +1051,7 @@
       "obj_reimport_triangles": 4504,
       "obj_file_triangles": 4504,
       "degenerate_faces": 0,
-      "preview_luma": 0.5737,
+      "preview_luma": 0.5742,
       "bbox_min": [
         -0.63,
         -0.37,
@@ -1056,7 +1060,7 @@
       "bbox_max": [
         0.63,
         0.37,
-        0.855
+        0.85
       ],
       "floating": []
     },
@@ -1124,7 +1128,7 @@
     "transparent": [],
     "dimensions": {
       "x": 1.36,
-      "y": 0.838,
+      "y": 0.8355,
       "z": 0.78,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1132,7 +1136,7 @@
     "dimensions_mm": [
       1360.0,
       780.0,
-      838.0
+      835.5
     ],
     "bbox_min": [
       -0.68,
@@ -1142,7 +1146,7 @@
     "bbox_max": [
       0.68,
       0.39,
-      0.838
+      0.8355
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1167,7 +1171,7 @@
       "obj_reimport_triangles": 5288,
       "obj_file_triangles": 5288,
       "degenerate_faces": 0,
-      "preview_luma": 0.5423,
+      "preview_luma": 0.5426,
       "bbox_min": [
         -0.68,
         -0.39,
@@ -1176,7 +1180,7 @@
       "bbox_max": [
         0.68,
         0.39,
-        0.838
+        0.8355
       ],
       "floating": []
     },
@@ -1250,7 +1254,7 @@
     "transparent": [],
     "dimensions": {
       "x": 1.3,
-      "y": 0.965,
+      "y": 0.959,
       "z": 0.74,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1258,7 +1262,7 @@
     "dimensions_mm": [
       1300.0,
       740.0,
-      965.0
+      959.0
     ],
     "bbox_min": [
       -0.65,
@@ -1268,7 +1272,7 @@
     "bbox_max": [
       0.65,
       0.37,
-      0.965
+      0.959
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1293,7 +1297,7 @@
       "obj_reimport_triangles": 3520,
       "obj_file_triangles": 3520,
       "degenerate_faces": 0,
-      "preview_luma": 0.5438,
+      "preview_luma": 0.5444,
       "bbox_min": [
         -0.65,
         -0.37,
@@ -1302,7 +1306,7 @@
       "bbox_max": [
         0.65,
         0.37,
-        0.965
+        0.959
       ],
       "floating": []
     },
@@ -1368,7 +1372,7 @@
     "transparent": [],
     "dimensions": {
       "x": 1.4,
-      "y": 0.813,
+      "y": 0.8095,
       "z": 0.8,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1376,7 +1380,7 @@
     "dimensions_mm": [
       1400.0,
       800.0,
-      813.0
+      809.5
     ],
     "bbox_min": [
       -0.7,
@@ -1386,7 +1390,7 @@
     "bbox_max": [
       0.7,
       0.4,
-      0.813
+      0.8095
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1411,7 +1415,7 @@
       "obj_reimport_triangles": 8580,
       "obj_file_triangles": 8580,
       "degenerate_faces": 0,
-      "preview_luma": 0.5376,
+      "preview_luma": 0.5382,
       "bbox_min": [
         -0.7,
         -0.4,
@@ -1420,7 +1424,7 @@
       "bbox_max": [
         0.7,
         0.4,
-        0.813
+        0.8095
       ],
       "floating": []
     },
@@ -1491,23 +1495,23 @@
     "dimensions": {
       "x": 1.31,
       "y": 1.415,
-      "z": 0.51,
+      "z": 0.504,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
     },
     "dimensions_mm": [
       1310.0,
-      510.0,
+      504.0,
       1415.0
     ],
     "bbox_min": [
       -0.655,
-      -0.255,
+      -0.252,
       0.0
     ],
     "bbox_max": [
       0.655,
-      0.255,
+      0.252,
       1.415
     ],
     "qa": {
@@ -1533,15 +1537,15 @@
       "obj_reimport_triangles": 3496,
       "obj_file_triangles": 3496,
       "degenerate_faces": 0,
-      "preview_luma": 0.4484,
+      "preview_luma": 0.4482,
       "bbox_min": [
         -0.655,
-        -0.255,
+        -0.252,
         0.0
       ],
       "bbox_max": [
         0.655,
-        0.255,
+        0.252,
         1.415
       ],
       "floating": []

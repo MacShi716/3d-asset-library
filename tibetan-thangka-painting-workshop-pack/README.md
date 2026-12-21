@@ -1,6 +1,6 @@
 # 藏族唐卡矿彩与木刻工坊包（tibetan-thangka-painting-workshop-pack）
 
-16 个原创程序化建模的藏族传统唐卡矿彩绘制与木刻经版工坊静态模型（合计 77108 三角面），单位米、底面贴齐 y=0、原点在底面中心、正面朝 +Z。
+16 个原创程序化建模的藏族传统唐卡矿彩绘制与木刻经版工坊静态模型（合计 77396 三角面），单位米、底面贴齐 y=0、原点在底面中心、正面朝 +Z。
 
 - 格式：每个模型 models/<slug>/ 下有 .glb（首选）、.fbx（Unity/Unreal）、.obj + .mtl、.png 预览（1024²）
 - 材质：PBR metallic-roughness 多材质槽（雪松/胡桃木、朱漆、棉布、亚麻、青金石、石绿、朱砂、土黄、绿松石、金箔、锤纹铜、铁件、锦缎等），无贴图；炭炉余烬为自发光，水面与胶液为半透明
@@ -9,7 +9,7 @@
 
 | slug | 名称 | 尺寸 (m) | 三角面 |
 |---|---|---|---|
-| thangka-stretcher-floor-easel | 唐卡绷框落地画架 | 0.80×1.47×0.70 | 4324 |
+| thangka-stretcher-floor-easel | 唐卡绷框落地画架 | 0.80×1.47×0.70 | 4612 |
 | mineral-pigment-mortar-table | 矿物颜料石臼研磨台 | 1.28×1.11×0.72 | 5708 |
 | stepped-mineral-pigment-bowl-rack | 阶梯式矿物颜料碗架 | 1.05×1.00×0.38 | 9984 |
 | fine-hair-bamboo-brush-rack | 细毫竹管画笔架 | 0.78×0.84×0.28 | 4248 |
@@ -20,7 +20,7 @@
 | sutra-woodblock-printing-table | 藏文经版印刷台 | 1.36×0.84×0.78 | 5288 |
 | woodblock-carving-workbench | 木刻雕版工作台 | 1.30×0.96×0.74 | 3520 |
 | brocade-mounting-sewing-table | 锦缎装裱缝纫台 | 1.40×0.81×0.80 | 8580 |
-| lacquered-thangka-scroll-cabinet | 漆木唐卡卷轴柜 | 1.31×1.42×0.51 | 3496 |
+| lacquered-thangka-scroll-cabinet | 漆木唐卡卷轴柜 | 1.31×1.42×0.50 | 3496 |
 | brocade-thangka-display-stand | 锦缎唐卡悬挂展架 | 0.92×1.60×0.42 | 3932 |
 | raw-mineral-ore-specimen-tray | 原矿石标本托盘 | 0.78×0.11×0.52 | 4452 |
 | painted-artist-bench-cushion | 彩绘画师矮凳与坐垫 | 1.10×0.34×0.37 | 3820 |

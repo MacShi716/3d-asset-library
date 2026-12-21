@@ -3,7 +3,7 @@
  "title_zh": "藏族唐卡矿彩与木刻工坊包",
  "title_en": "Tibetan Thangka Mineral Pigment and Woodblock Workshop Pack",
  "version": "1.0",
- "generated": "2026-12-22 03:16 CST",
+ "generated": "2026-12-22 03:31 CST",
  "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
@@ -12,7 +12,7 @@
  "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
  "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
  "count": 16,
- "triangles_total": 77108,
+ "triangles_total": 77396,
  "formats": [
   "glb",
   "fbx",
@@ -27,7 +27,7 @@
    "name_zh": "唐卡绷框落地画架",
    "name_en": "Thangka Stretcher Floor Easel",
    "category": "绷框",
-   "description": "唐卡绷框落地画架（Thangka Stretcher Floor Easel）：落地木画架上绷着涂有底料的棉布唐卡画布，木框带楔子与绷绳，托板上有水杯与画笔。静态模型，31 个部件、15 种 PBR 材质（含 0 种自发光）",
+   "description": "唐卡绷框落地画架（Thangka Stretcher Floor Easel）：落地木画架上绷着涂有底料的棉布唐卡画布，木框带楔子与绷绳，托板上有水杯与画笔。静态模型，35 个部件、15 种 PBR 材质（含 0 种自发光）",
    "appearance": "落地木画架上绷着涂有底料的棉布唐卡画布，木框带楔子与绷绳，托板上有水杯与画笔。",
    "dimensions": {
     "x": 0.8,
@@ -42,8 +42,8 @@
     1465.5
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
-   "vertices": 2222,
-   "triangles": 4324,
+   "vertices": 2374,
+   "triangles": 4612,
    "triangle_budget": 12000,
    "within_budget": true,
    "materials": 15,
@@ -76,6 +76,8 @@
     "BraceR",
     "Canvas",
     "Cord",
+    "CordL",
+    "CordR",
     "CupB",
     "CupR",
     "CupW",
@@ -83,6 +85,8 @@
     "FootL",
     "FootR",
     "Halo",
+    "HangerL",
+    "HangerR",
     "Lotus",
     "MidBar",
     "RearFoot",
@@ -129,13 +133,13 @@
     "reimport_glb_fbx_obj": true
    },
    "qa_detail": {
-    "glb_triangles": 4324,
-    "fbx_triangles": 4324,
-    "obj_triangles": 4324,
-    "obj_reimport_triangles": 4324,
-    "obj_file_triangles": 4324,
+    "glb_triangles": 4612,
+    "fbx_triangles": 4612,
+    "obj_triangles": 4612,
+    "obj_reimport_triangles": 4612,
+    "obj_file_triangles": 4612,
     "degenerate_faces": 0,
-    "preview_luma": 0.526,
+    "preview_luma": 0.5261,
     "bbox_min": [
      -0.4,
      -0.3525,
@@ -293,7 +297,7 @@
    "appearance": "三层阶梯木架上摆着青金石、石绿、朱砂、土黄、绿松石与金粉陶碗，顶上放着原矿石块。",
    "dimensions": {
     "x": 1.05,
-    "y": 1.001,
+    "y": 0.999,
     "z": 0.38,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -301,7 +305,7 @@
    "dimensions_mm": [
     1050.0,
     380.0,
-    1001.0
+    999.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 5084,
@@ -422,7 +426,7 @@
     "obj_reimport_triangles": 9984,
     "obj_file_triangles": 9984,
     "degenerate_faces": 0,
-    "preview_luma": 0.5764,
+    "preview_luma": 0.5766,
     "bbox_min": [
      -0.525,
      -0.19,
@@ -431,7 +435,7 @@
     "bbox_max": [
      0.525,
      0.19,
-     1.001
+     0.999
     ],
     "floating": []
    }
@@ -564,7 +568,7 @@
     "obj_reimport_triangles": 4248,
     "obj_file_triangles": 4248,
     "degenerate_faces": 0,
-    "preview_luma": 0.6668,
+    "preview_luma": 0.6667,
     "bbox_min": [
      -0.39,
      -0.14,
@@ -944,7 +948,7 @@
     "obj_reimport_triangles": 4320,
     "obj_file_triangles": 4320,
     "degenerate_faces": 0,
-    "preview_luma": 0.5601,
+    "preview_luma": 0.5604,
     "bbox_min": [
      -0.66,
      -0.38,
@@ -967,7 +971,7 @@
    "appearance": "描样桌上铺着亚麻底与穿孔粉本，旁边有炭粉扑袋、炭碟、压石与对照小样。",
    "dimensions": {
     "x": 1.26,
-    "y": 0.855,
+    "y": 0.85,
     "z": 0.74,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -975,7 +979,7 @@
    "dimensions_mm": [
     1260.0,
     740.0,
-    855.0
+    850.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 2310,
@@ -1065,7 +1069,7 @@
     "obj_reimport_triangles": 4504,
     "obj_file_triangles": 4504,
     "degenerate_faces": 0,
-    "preview_luma": 0.5737,
+    "preview_luma": 0.5742,
     "bbox_min": [
      -0.63,
      -0.37,
@@ -1074,7 +1078,7 @@
     "bbox_max": [
      0.63,
      0.37,
-     0.855
+     0.85
     ],
     "floating": []
    }
@@ -1088,7 +1092,7 @@
    "appearance": "印刷台上放着刻好的经版、墨台、墨辊与棕刷，旁边有印样纸，下层叠放印页。",
    "dimensions": {
     "x": 1.36,
-    "y": 0.838,
+    "y": 0.8355,
     "z": 0.78,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1096,7 +1100,7 @@
    "dimensions_mm": [
     1360.0,
     780.0,
-    838.0
+    835.5
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 2706,
@@ -1185,7 +1189,7 @@
     "obj_reimport_triangles": 5288,
     "obj_file_triangles": 5288,
     "degenerate_faces": 0,
-    "preview_luma": 0.5423,
+    "preview_luma": 0.5426,
     "bbox_min": [
      -0.68,
      -0.39,
@@ -1194,7 +1198,7 @@
     "bbox_max": [
      0.68,
      0.39,
-     0.838
+     0.8355
     ],
     "floating": []
    }
@@ -1208,7 +1212,7 @@
    "appearance": "雕版台上有半成品木版、凿刀架、木槌、圆凿与木屑，下层放备用木版。",
    "dimensions": {
     "x": 1.3,
-    "y": 0.965,
+    "y": 0.959,
     "z": 0.74,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1216,7 +1220,7 @@
    "dimensions_mm": [
     1300.0,
     740.0,
-    965.0
+    959.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 1840,
@@ -1311,7 +1315,7 @@
     "obj_reimport_triangles": 3520,
     "obj_file_triangles": 3520,
     "degenerate_faces": 0,
-    "preview_luma": 0.5438,
+    "preview_luma": 0.5444,
     "bbox_min": [
      -0.65,
      -0.37,
@@ -1320,7 +1324,7 @@
     "bbox_max": [
      0.65,
      0.37,
-     0.965
+     0.959
     ],
     "floating": []
    }
@@ -1334,7 +1338,7 @@
    "appearance": "装裱台上铺着唐卡画心与红锦、金锦、蓝绸边框，旁边有线轴、针、剪刀与锦缎卷。",
    "dimensions": {
     "x": 1.4,
-    "y": 0.813,
+    "y": 0.8095,
     "z": 0.8,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1342,7 +1346,7 @@
    "dimensions_mm": [
     1400.0,
     800.0,
-    813.0
+    809.5
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 4342,
@@ -1429,7 +1433,7 @@
     "obj_reimport_triangles": 8580,
     "obj_file_triangles": 8580,
     "degenerate_faces": 0,
-    "preview_luma": 0.5376,
+    "preview_luma": 0.5382,
     "bbox_min": [
      -0.7,
      -0.4,
@@ -1438,7 +1442,7 @@
     "bbox_max": [
      0.7,
      0.4,
-     0.813
+     0.8095
     ],
     "floating": []
    }
@@ -1453,13 +1457,13 @@
    "dimensions": {
     "x": 1.31,
     "y": 1.415,
-    "z": 0.51,
+    "z": 0.504,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
     1310.0,
-    510.0,
+    504.0,
     1415.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
@@ -1551,15 +1555,15 @@
     "obj_reimport_triangles": 3496,
     "obj_file_triangles": 3496,
     "degenerate_faces": 0,
-    "preview_luma": 0.4484,
+    "preview_luma": 0.4482,
     "bbox_min": [
      -0.655,
-     -0.255,
+     -0.252,
      0.0
     ],
     "bbox_max": [
      0.655,
-     0.255,
+     0.252,
      1.415
     ],
     "floating": []

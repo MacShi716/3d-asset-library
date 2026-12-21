@@ -1,13 +1,13 @@
 # tibetan-thangka-painting-workshop-pack QA Report
 
-- Generated: 2026-12-22 03:16 CST
+- Generated: 2026-12-22 03:31 CST
 - Models: 16
-- Triangles total: 77108
+- Triangles total: 77396
 - All pass: True
 
 | slug | tris | grounded | origin | budget | reimport | preview |
 |---|---:|---|---|---|---|---|
-| thangka-stretcher-floor-easel | 4324 | True | True | True | True | True |
+| thangka-stretcher-floor-easel | 4612 | True | True | True | True | True |
 | mineral-pigment-mortar-table | 5708 | True | True | True | True | True |
 | stepped-mineral-pigment-bowl-rack | 9984 | True | True | True | True | True |
 | fine-hair-bamboo-brush-rack | 4248 | True | True | True | True | True |
