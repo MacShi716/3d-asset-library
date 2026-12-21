@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:38:06.240Z",
+  "generatedAt": "2026-12-21T16:46:01.133Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 163,
-  "modelCount": 2380,
+  "packCount": 164,
+  "modelCount": 2396,
   "formatTotals": {
-    "glb": 2380,
+    "glb": 2396,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2098,
-    "obj": 2098
+    "fbx": 2114,
+    "obj": 2114
   },
   "packs": [
     {
@@ -92931,6 +92931,633 @@
             "fbx": 147388,
             "obj": 330551,
             "mtl": 2047
+          }
+        }
+      ]
+    },
+    {
+      "id": "czech-marionette-puppet-workshop-pack",
+      "name": "捷克提线木偶工坊 3D 资产包",
+      "nameEn": "Czech Marionette Puppet Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:44 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 70872,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "czech-marionette-puppet-workshop-pack/puppet-carving-workbench",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "puppet-carving-workbench",
+          "name": "木偶雕刻工作台",
+          "nameEn": "Puppet Carving Workbench",
+          "description": "木偶雕刻工作台（Puppet Carving Workbench）：胡桃木工作台上夹着椴木木偶头坯，旁边放着凿刀、木槌、刨花与砂纸，下层搁板另放坯料。静态模型，41 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 700.0,
+            "z": 977.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/puppet-carving-workbench/puppet-carving-workbench.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/puppet-carving-workbench/puppet-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/puppet-carving-workbench/puppet-carving-workbench.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/puppet-carving-workbench/puppet-carving-workbench.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/puppet-carving-workbench/puppet-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283116,
+            "fbx": 237692,
+            "obj": 373219,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/linden-blank-rack",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "linden-blank-rack",
+          "name": "椴木坯料架",
+          "nameEn": "Linden Blank Rack",
+          "description": "椴木坯料架（Linden Blank Rack）：四层木架上摆着椴木头坯、方料与肢段坯，供布拉格提线木偶雕刻取用。静态模型，29 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 380.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/linden-blank-rack/linden-blank-rack.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/linden-blank-rack/linden-blank-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/linden-blank-rack/linden-blank-rack.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/linden-blank-rack/linden-blank-rack.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/linden-blank-rack/linden-blank-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184080,
+            "fbx": 188636,
+            "obj": 296404,
+            "mtl": 957
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/carving-chisel-tool-set",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "carving-chisel-tool-set",
+          "name": "雕刻凿刀工具组",
+          "nameEn": "Carving Chisel Tool Set",
+          "description": "雕刻凿刀工具组（Carving Chisel Tool Set）：木托盘里摆着平凿、圆凿、木槌、磨刀石与砂纸。静态模型，40 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 682.0,
+            "y": 402.0,
+            "z": 128.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3936,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/carving-chisel-tool-set/carving-chisel-tool-set.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/carving-chisel-tool-set/carving-chisel-tool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/carving-chisel-tool-set/carving-chisel-tool-set.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/carving-chisel-tool-set/carving-chisel-tool-set.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/carving-chisel-tool-set/carving-chisel-tool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240784,
+            "fbx": 196812,
+            "obj": 261047,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/paint-and-brush-rack",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "paint-and-brush-rack",
+          "name": "彩绘颜料与画笔架",
+          "nameEn": "Paint and Brush Rack",
+          "description": "彩绘颜料与画笔架（Paint and Brush Rack）：立式木架下层放彩绘颜料罐，上层挂画笔，底座旁另放调色板。静态模型，54 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 655.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/paint-and-brush-rack/paint-and-brush-rack.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/paint-and-brush-rack/paint-and-brush-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/paint-and-brush-rack/paint-and-brush-rack.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/paint-and-brush-rack/paint-and-brush-rack.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/paint-and-brush-rack/paint-and-brush-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 159912,
+            "fbx": 229180,
+            "obj": 210510,
+            "mtl": 2771
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/marionette-control-cross",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "marionette-control-cross",
+          "name": "提线十字操控架",
+          "nameEn": "Marionette Control Cross",
+          "description": "提线十字操控架（Marionette Control Cross）：木支架上悬挂捷克式提线十字操控架，横杆与竖杆垂下多根提线与木坠。静态模型，50 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "操控",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 330.0,
+            "y": 280.0,
+            "z": 695.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4908,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/marionette-control-cross/marionette-control-cross.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/marionette-control-cross/marionette-control-cross.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/marionette-control-cross/marionette-control-cross.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/marionette-control-cross/marionette-control-cross.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/marionette-control-cross/marionette-control-cross.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 205824,
+            "fbx": 264780,
+            "obj": 350531,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/puppet-joint-hardware-box",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "puppet-joint-hardware-box",
+          "name": "木偶关节配件盒",
+          "nameEn": "Puppet Joint Hardware Box",
+          "description": "木偶关节配件盒（Puppet Joint Hardware Box）：打开的木盒分成四格，装着关节木珠、羊眼圈、皮环与连接销。静态模型，30 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 434.4,
+            "z": 342.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/puppet-joint-hardware-box/puppet-joint-hardware-box.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/puppet-joint-hardware-box/puppet-joint-hardware-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/puppet-joint-hardware-box/puppet-joint-hardware-box.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/puppet-joint-hardware-box/puppet-joint-hardware-box.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/puppet-joint-hardware-box/puppet-joint-hardware-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156196,
+            "fbx": 179180,
+            "obj": 252497,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/king-marionette",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "king-marionette",
+          "name": "国王提线木偶",
+          "nameEn": "King Marionette",
+          "description": "国王提线木偶（King Marionette）：彩绘国王提线木偶戴金冠、穿红外袍，由十字操控架与提线悬挂在木座上。静态模型，50 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "成品木偶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 312.8,
+            "y": 207.0,
+            "z": 805.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5076,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/king-marionette/king-marionette.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/king-marionette/king-marionette.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/king-marionette/king-marionette.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/king-marionette/king-marionette.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/king-marionette/king-marionette.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214252,
+            "fbx": 274460,
+            "obj": 361414,
+            "mtl": 2593
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/jester-marionette",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "jester-marionette",
+          "name": "小丑提线木偶",
+          "nameEn": "Jester Marionette",
+          "description": "小丑提线木偶（Jester Marionette）：彩绘小丑提线木偶戴双角帽与铃铛、穿菱格戏服，由十字操控架悬挂在木座上。静态模型，46 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "成品木偶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 299.2,
+            "y": 198.0,
+            "z": 770.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/jester-marionette/jester-marionette.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/jester-marionette/jester-marionette.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/jester-marionette/jester-marionette.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/jester-marionette/jester-marionette.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/jester-marionette/jester-marionette.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222612,
+            "fbx": 274076,
+            "obj": 386532,
+            "mtl": 2770
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/puppet-hanging-display-rack",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "puppet-hanging-display-rack",
+          "name": "木偶悬挂展示架",
+          "nameEn": "Puppet Hanging Display Rack",
+          "description": "木偶悬挂展示架（Puppet Hanging Display Rack）：高木架横梁挂着黄铜钩，悬挂国王、小丑与素坯三尊提线木偶，底座另放头坯。静态模型，56 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 360.0,
+            "z": 1705.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4976,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/puppet-hanging-display-rack/puppet-hanging-display-rack.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/puppet-hanging-display-rack/puppet-hanging-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/puppet-hanging-display-rack/puppet-hanging-display-rack.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/puppet-hanging-display-rack/puppet-hanging-display-rack.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/puppet-hanging-display-rack/puppet-hanging-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 227068,
+            "fbx": 283164,
+            "obj": 347920,
+            "mtl": 2411
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/mini-puppet-stage",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "mini-puppet-stage",
+          "name": "迷你木偶戏台",
+          "nameEn": "Mini Puppet Stage",
+          "description": "迷你木偶戏台（Mini Puppet Stage）：迷你拱形木偶戏台带红幕、脚灯与金色楣饰，台上立着一尊小国王提线木偶。静态模型，72 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "戏台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 720.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/mini-puppet-stage/mini-puppet-stage.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/mini-puppet-stage/mini-puppet-stage.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/mini-puppet-stage/mini-puppet-stage.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/mini-puppet-stage/mini-puppet-stage.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/mini-puppet-stage/mini-puppet-stage.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349676,
+            "fbx": 374332,
+            "obj": 511554,
+            "mtl": 3136
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/costume-sewing-table",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "costume-sewing-table",
+          "name": "戏服布料裁缝台",
+          "nameEn": "Costume Sewing Table",
+          "description": "戏服布料裁缝台（Costume Sewing Table）：裁缝台上铺着红、金、紫戏服布料，旁边有剪刀、线轴、纸样与针插，下层放布卷。静态模型，43 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1260.0,
+            "y": 680.0,
+            "z": 831.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3340,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/costume-sewing-table/costume-sewing-table.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/costume-sewing-table/costume-sewing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/costume-sewing-table/costume-sewing-table.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/costume-sewing-table/costume-sewing-table.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/costume-sewing-table/costume-sewing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 203624,
+            "fbx": 201084,
+            "obj": 219362,
+            "mtl": 2776
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/string-spool-rack",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "string-spool-rack",
+          "name": "绳线轴架",
+          "nameEn": "String Spool Rack",
+          "description": "绳线轴架（String Spool Rack）：三层木架横轴上装着十二卷提线线轴，线头自然垂下。静态模型，67 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 923.2,
+            "y": 300.0,
+            "z": 1280.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4356,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/string-spool-rack/string-spool-rack.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/string-spool-rack/string-spool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/string-spool-rack/string-spool-rack.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/string-spool-rack/string-spool-rack.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/string-spool-rack/string-spool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197388,
+            "fbx": 277932,
+            "obj": 268315,
+            "mtl": 2041
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/sanding-finishing-stool",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "sanding-finishing-stool",
+          "name": "打磨修整凳",
+          "nameEn": "Sanding Finishing Stool",
+          "description": "打磨修整凳（Sanding Finishing Stool）：矮木凳上放着待打磨的木偶头与肢段、砂纸、锉刀与木屑，旁边另有备用砂纸块。静态模型，31 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 430.0,
+            "z": 559.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3516,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/sanding-finishing-stool/sanding-finishing-stool.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/sanding-finishing-stool/sanding-finishing-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/sanding-finishing-stool/sanding-finishing-stool.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/sanding-finishing-stool/sanding-finishing-stool.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/sanding-finishing-stool/sanding-finishing-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199156,
+            "fbx": 171868,
+            "obj": 238573,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/workshop-tool-cabinet",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "workshop-tool-cabinet",
+          "name": "工坊工具柜",
+          "nameEn": "Workshop Tool Cabinet",
+          "description": "工坊工具柜（Workshop Tool Cabinet）：上层开放搁板放头坯、颜料、操控架与凿刀，下层有抽屉与柜门，顶上放戏服布与颜料罐。静态模型，37 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 536.0,
+            "z": 1655.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234424,
+            "fbx": 198812,
+            "obj": 271761,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/puppet-shop-counter",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "puppet-shop-counter",
+          "name": "木偶店铺柜台",
+          "nameEn": "Puppet Shop Counter",
+          "description": "木偶店铺柜台（Puppet Shop Counter）：蓝面板金边柜台正面朝前，台上陈列国王与小丑木偶，另有钱箱、招牌与包装盒。静态模型，42 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 780.0,
+            "z": 1260.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/puppet-shop-counter/puppet-shop-counter.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/puppet-shop-counter/puppet-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/puppet-shop-counter/puppet-shop-counter.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/puppet-shop-counter/puppet-shop-counter.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/puppet-shop-counter/puppet-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 205100,
+            "fbx": 208076,
+            "obj": 235934,
+            "mtl": 2779
+          }
+        },
+        {
+          "id": "czech-marionette-puppet-workshop-pack/finished-packing-crate",
+          "packId": "czech-marionette-puppet-workshop-pack",
+          "packName": "捷克提线木偶工坊 3D 资产包",
+          "slug": "finished-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Packing Crate",
+          "description": "成品包装木箱（Finished Packing Crate）：打开的木箱内垫纸，装着彩绘头、戏服躯干、操控架与线轴，箱盖向后掀开。静态模型，31 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 732.0,
+            "y": 717.9,
+            "z": 744.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3912,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../czech-marionette-puppet-workshop-pack/models/finished-packing-crate/finished-packing-crate.png",
+          "formats": {
+            "glb": "../czech-marionette-puppet-workshop-pack/models/finished-packing-crate/finished-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../czech-marionette-puppet-workshop-pack/models/finished-packing-crate/finished-packing-crate.fbx",
+            "obj": "../czech-marionette-puppet-workshop-pack/models/finished-packing-crate/finished-packing-crate.obj",
+            "mtl": "../czech-marionette-puppet-workshop-pack/models/finished-packing-crate/finished-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 229392,
+            "fbx": 182396,
+            "obj": 264657,
+            "mtl": 2400
           }
         }
       ]
