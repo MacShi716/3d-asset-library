@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T06:56:57.000Z",
+  "generatedAt": "2026-12-21T07:45:13.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 136,
-  "modelCount": 1948,
+  "packCount": 137,
+  "modelCount": 1964,
   "formatTotals": {
-    "glb": 1948,
+    "glb": 1964,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1666,
-    "obj": 1666
+    "fbx": 1682,
+    "obj": 1682
   },
   "packs": [
     {
@@ -76002,6 +76002,633 @@
             "fbx": 94796,
             "obj": 223742,
             "mtl": 1661
+          }
+        }
+      ]
+    },
+    {
+      "id": "violin-luthier-workshop-pack",
+      "name": "古典提琴制琴师工坊 3D 资产包",
+      "nameEn": "Classical Violin Luthier Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 15:42 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 106564,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "violin-luthier-workshop-pack/luthier-long-workbench-woodworking-vise",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "luthier-long-workbench-woodworking-vise",
+          "name": "手工制琴长工作台与木工虎钳",
+          "nameEn": "Luthier Long Workbench with Woodworking Vise",
+          "description": "手工制琴长工作台与木工虎钳（Luthier Long Workbench with Woodworking Vise）：厚实榉木长台面配四条方腿、前后横撑与下层搁板，前沿两只抽屉配黄铜拉手，左端前面装木工虎钳配钢螺杆与木手柄，右端装尾钳，台面后沿一排台面孔与木销，台面上放白坯小提琴、两把小刨、三把凿刀、木槌与铜制胶水锅，搁板上放木料与工具箱。静态模型，12 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 2000,
+            "y": 1136.5,
+            "z": 1070,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3992,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/luthier-long-workbench-woodworking-vise/luthier-long-workbench-woodworking-vise.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/luthier-long-workbench-woodworking-vise/luthier-long-workbench-woodworking-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/luthier-long-workbench-woodworking-vise/luthier-long-workbench-woodworking-vise.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/luthier-long-workbench-woodworking-vise/luthier-long-workbench-woodworking-vise.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/luthier-long-workbench-woodworking-vise/luthier-long-workbench-woodworking-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 243472,
+            "fbx": 156844,
+            "obj": 332533,
+            "mtl": 2386
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/violin-white-body-inner-mold",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "violin-white-body-inner-mold",
+          "name": "小提琴白坯琴体与木模",
+          "nameEn": "Violin White Body with Inner Mold",
+          "description": "小提琴白坯琴体与木模（Violin White Body with Inner Mold）：榉木模底板上放置小提琴形云杉内模，内模上下端与四角有小木块，内模外围一圈枫木侧板琴框，两端有夹紧木楔，左侧平放云杉白坯面板带两道 f 孔，右侧平放枫木白坯背板带中央拼缝线。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 927,
+            "y": 560,
+            "z": 54,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11888,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/violin-white-body-inner-mold/violin-white-body-inner-mold.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/violin-white-body-inner-mold/violin-white-body-inner-mold.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/violin-white-body-inner-mold/violin-white-body-inner-mold.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/violin-white-body-inner-mold/violin-white-body-inner-mold.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/violin-white-body-inner-mold/violin-white-body-inner-mold.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 438624,
+            "fbx": 301196,
+            "obj": 839190,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/cello-upright-plate-joining-clamp-rack",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "cello-upright-plate-joining-clamp-rack",
+          "name": "大提琴立式拼板夹具架",
+          "nameEn": "Cello Upright Plate Joining Clamp Rack",
+          "description": "大提琴立式拼板夹具架（Cello Upright Plate Joining Clamp Rack）：榉木立式框架配两侧立柱、底脚与上下横梁，架中竖直放置大提琴形枫木背板拼板，板中央有拼缝线，三层横向螺杆夹具从前后夹紧拼板，每层配云杉垫木与连接两侧立柱的横撑。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200,
+            "y": 500,
+            "z": 1700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/cello-upright-plate-joining-clamp-rack/cello-upright-plate-joining-clamp-rack.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/cello-upright-plate-joining-clamp-rack/cello-upright-plate-joining-clamp-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/cello-upright-plate-joining-clamp-rack/cello-upright-plate-joining-clamp-rack.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/cello-upright-plate-joining-clamp-rack/cello-upright-plate-joining-clamp-rack.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/cello-upright-plate-joining-clamp-rack/cello-upright-plate-joining-clamp-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222484,
+            "fbx": 157980,
+            "obj": 408089,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/rib-bending-iron-rib-mold",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "rib-bending-iron-rib-mold",
+          "name": "弯板电热铁与侧板模具",
+          "nameEn": "Rib Bending Iron with Rib Mold",
+          "description": "弯板电热铁与侧板模具（Rib Bending Iron with Rib Mold）：榉木工作台配下层搁板，左侧立式电热弯板铁为圆铁筒，中段有发热红光环带与圆顶盖、底座接线，右侧小提琴形榉木侧板模具外套一圈枫木侧板，模具上有六个木夹块配黄铜旋钮，台前放三条待弯侧板木条与一碗水。静态模型，8 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1300,
+            "y": 700.3,
+            "z": 1310,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/rib-bending-iron-rib-mold/rib-bending-iron-rib-mold.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/rib-bending-iron-rib-mold/rib-bending-iron-rib-mold.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/rib-bending-iron-rib-mold/rib-bending-iron-rib-mold.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/rib-bending-iron-rib-mold/rib-bending-iron-rib-mold.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/rib-bending-iron-rib-mold/rib-bending-iron-rib-mold.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 374552,
+            "fbx": 268316,
+            "obj": 680270,
+            "mtl": 2029
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/wall-mounted-violin-drying-rack",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "wall-mounted-violin-drying-rack",
+          "name": "壁挂半成品提琴干燥架",
+          "nameEn": "Wall-mounted Violin Drying Rack",
+          "description": "壁挂半成品提琴干燥架（Wall-mounted Violin Drying Rack）：胡桃木背板配两侧落地立柱与底脚，两层横杆上用黄铜挂钩吊挂九把半成品提琴，上排五把、下排四把，琴颈与涡卷琴头朝上，白坯云杉与上漆琴身交替排列，下层搁板放侧板条与琴颈木坯。静态模型，6 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1620,
+            "y": 360,
+            "z": 1500,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/wall-mounted-violin-drying-rack/wall-mounted-violin-drying-rack.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/wall-mounted-violin-drying-rack/wall-mounted-violin-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/wall-mounted-violin-drying-rack/wall-mounted-violin-drying-rack.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/wall-mounted-violin-drying-rack/wall-mounted-violin-drying-rack.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/wall-mounted-violin-drying-rack/wall-mounted-violin-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 799944,
+            "fbx": 335324,
+            "obj": 1102635,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/rosin-oil-varnish-bottle-cabinet",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "rosin-oil-varnish-bottle-cabinet",
+          "name": "天然松香与油性漆料瓶柜",
+          "nameEn": "Rosin and Oil Varnish Bottle Cabinet",
+          "description": "天然松香与油性漆料瓶柜（Rosin and Oil Varnish Bottle Cabinet）：胡桃木开放式瓶柜配顶板、侧板与背板，四层搁板上摆放琥珀色、棕色、绿色与蓝色玻璃瓶，瓶口有软木塞并贴象牙色标签，顶层摆四块金黄松香块，底层为两只带黄铜拉手的抽屉。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1160,
+            "y": 448,
+            "z": 1640,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/rosin-oil-varnish-bottle-cabinet/rosin-oil-varnish-bottle-cabinet.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/rosin-oil-varnish-bottle-cabinet/rosin-oil-varnish-bottle-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/rosin-oil-varnish-bottle-cabinet/rosin-oil-varnish-bottle-cabinet.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/rosin-oil-varnish-bottle-cabinet/rosin-oil-varnish-bottle-cabinet.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/rosin-oil-varnish-bottle-cabinet/rosin-oil-varnish-bottle-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 201232,
+            "fbx": 139580,
+            "obj": 302007,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/miniature-round-bottom-plane-chisel-rack",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "miniature-round-bottom-plane-chisel-rack",
+          "name": "全套微型圆底琴刨与凿刀架",
+          "nameEn": "Miniature Round-bottom Plane and Chisel Rack",
+          "description": "全套微型圆底琴刨与凿刀架（Miniature Round-bottom Plane and Chisel Rack）：胡桃木背板配两侧落地立柱，顶层搁板带前挡边，摆放六把微型圆底琴刨配钢刨刀与木楔，中层挂杆吊挂九把木柄凿刀配黄铜箍，下排挂五把皮柄刮刀，底层台面放三块磨刀石与工具盒。静态模型，12 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1210,
+            "y": 320,
+            "z": 1200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/miniature-round-bottom-plane-chisel-rack/miniature-round-bottom-plane-chisel-rack.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/miniature-round-bottom-plane-chisel-rack/miniature-round-bottom-plane-chisel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/miniature-round-bottom-plane-chisel-rack/miniature-round-bottom-plane-chisel-rack.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/miniature-round-bottom-plane-chisel-rack/miniature-round-bottom-plane-chisel-rack.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/miniature-round-bottom-plane-chisel-rack/miniature-round-bottom-plane-chisel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 239036,
+            "fbx": 153516,
+            "obj": 370663,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/bow-horsehair-tensioning-frame",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "bow-horsehair-tensioning-frame",
+          "name": "琴弓马尾张紧绷架",
+          "nameEn": "Bow Horsehair Tensioning Frame",
+          "description": "琴弓马尾张紧绷架（Bow Horsehair Tensioning Frame）：胡桃木底座两端立柱支撑横梁，横梁两端为固定夹头与活动张紧夹头，右端黄铜张紧手轮与木手柄，两夹头之间绷紧一束白色马尾，两端缠黑色绑线，底座上放一根微弯的弓杆、一卷马尾、一块松香与一把马尾梳。静态模型，11 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1030,
+            "y": 450,
+            "z": 460,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3424,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/bow-horsehair-tensioning-frame/bow-horsehair-tensioning-frame.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/bow-horsehair-tensioning-frame/bow-horsehair-tensioning-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/bow-horsehair-tensioning-frame/bow-horsehair-tensioning-frame.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/bow-horsehair-tensioning-frame/bow-horsehair-tensioning-frame.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/bow-horsehair-tensioning-frame/bow-horsehair-tensioning-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128120,
+            "fbx": 133932,
+            "obj": 218007,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/spruce-maple-seasoning-lumber-rack",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "spruce-maple-seasoning-lumber-rack",
+          "name": "云杉与枫木自然风干料架",
+          "nameEn": "Spruce and Maple Seasoning Lumber Rack",
+          "description": "云杉与枫木自然风干料架（Spruce and Maple Seasoning Lumber Rack）：榉木框架料架配四根立柱与底脚，三层横撑隔板上交替立放云杉与枫木楔形劈开料，每对木料背靠背略微倾斜，端部有深色年轮标记，顶部横梁前有象牙色标签牌。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1820,
+            "y": 760,
+            "z": 1900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/spruce-maple-seasoning-lumber-rack/spruce-maple-seasoning-lumber-rack.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/spruce-maple-seasoning-lumber-rack/spruce-maple-seasoning-lumber-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/spruce-maple-seasoning-lumber-rack/spruce-maple-seasoning-lumber-rack.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/spruce-maple-seasoning-lumber-rack/spruce-maple-seasoning-lumber-rack.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/spruce-maple-seasoning-lumber-rack/spruce-maple-seasoning-lumber-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242036,
+            "fbx": 145276,
+            "obj": 366319,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/classical-tripod-music-stand-trial-stool",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "classical-tripod-music-stand-trial-stool",
+          "name": "古典三脚木质谱架与试音凳",
+          "nameEn": "Classical Tripod Music Stand and Trial Stool",
+          "description": "古典三脚木质谱架与试音凳（Classical Tripod Music Stand and Trial Stool）：胡桃木三脚谱架配黄铜伸缩立杆与调节旋钮，斜面谱台带底部托边并放一张乐谱，旁边胡桃木三脚试音圆凳配皮面坐垫与黄铜调节环，凳面上放一把小提琴与一根琴弓。静态模型，10 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1433.1,
+            "y": 700,
+            "z": 1598.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4116,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/classical-tripod-music-stand-trial-stool/classical-tripod-music-stand-trial-stool.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/classical-tripod-music-stand-trial-stool/classical-tripod-music-stand-trial-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/classical-tripod-music-stand-trial-stool/classical-tripod-music-stand-trial-stool.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/classical-tripod-music-stand-trial-stool/classical-tripod-music-stand-trial-stool.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/classical-tripod-music-stand-trial-stool/classical-tripod-music-stand-trial-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222876,
+            "fbx": 156556,
+            "obj": 332059,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/handmade-violin-hard-case-display-stand",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "handmade-violin-hard-case-display-stand",
+          "name": "手工提琴硬质琴盒展示架",
+          "nameEn": "Handmade Violin Hard Case Display Stand",
+          "description": "手工提琴硬质琴盒展示架（Handmade Violin Hard Case Display Stand）：胡桃木底座配前挡条，后方两根立柱与顶横梁组成靠架，架上立靠两只小提琴形硬质琴盒，左侧为黑色琴盒、右侧为棕色皮面琴盒，盒面有黄铜包边线、皮质提手与两侧黄铜锁扣。静态模型，4 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100,
+            "y": 607.6,
+            "z": 860,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8880,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/handmade-violin-hard-case-display-stand/handmade-violin-hard-case-display-stand.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/handmade-violin-hard-case-display-stand/handmade-violin-hard-case-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/handmade-violin-hard-case-display-stand/handmade-violin-hard-case-display-stand.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/handmade-violin-hard-case-display-stand/handmade-violin-hard-case-display-stand.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/handmade-violin-hard-case-display-stand/handmade-violin-hard-case-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 290944,
+            "fbx": 232892,
+            "obj": 593806,
+            "mtl": 948
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/soundpost-setter-caliper-measuring-tray",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "soundpost-setter-caliper-measuring-tray",
+          "name": "音柱调节器与卡尺测量盘",
+          "nameEn": "Soundpost Setter and Caliper Measuring Tray",
+          "description": "音柱调节器与卡尺测量盘（Soundpost Setter and Caliper Measuring Tray）：胡桃木圆盘配绿色绒布衬垫，盘内放两把钢制音柱调节器（一把弯柄一把直柄）配木手柄，一把钢制游标卡尺带刻度与游标，一把弧形厚度卡规配黄铜滑块，三根云杉音柱小圆棒，一把带刻度的直尺与一块小提琴形模板。静态模型，7 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 640,
+            "y": 640,
+            "z": 38.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/soundpost-setter-caliper-measuring-tray/soundpost-setter-caliper-measuring-tray.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/soundpost-setter-caliper-measuring-tray/soundpost-setter-caliper-measuring-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/soundpost-setter-caliper-measuring-tray/soundpost-setter-caliper-measuring-tray.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/soundpost-setter-caliper-measuring-tray/soundpost-setter-caliper-measuring-tray.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/soundpost-setter-caliper-measuring-tray/soundpost-setter-caliper-measuring-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 274428,
+            "fbx": 204332,
+            "obj": 503468,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/carved-scroll-blank-work-clamp",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "carved-scroll-blank-work-clamp",
+          "name": "雕花琴头木坯工作夹",
+          "nameEn": "Carved Scroll Blank Work Clamp",
+          "description": "雕花琴头木坯工作夹（Carved Scroll Blank Work Clamp）：榉木底座上两块胡桃木夹颚夹住枫木琴头木坯，两根钢螺杆配木旋柄与横手柄，木坯向上伸出并在顶端雕出涡卷琴头，带弦轴箱段与内外两圈涡卷，底座旁放三把木柄雕刀与几片卷曲木屑。静态模型，7 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 700,
+            "y": 410,
+            "z": 694,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/carved-scroll-blank-work-clamp/carved-scroll-blank-work-clamp.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/carved-scroll-blank-work-clamp/carved-scroll-blank-work-clamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/carved-scroll-blank-work-clamp/carved-scroll-blank-work-clamp.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/carved-scroll-blank-work-clamp/carved-scroll-blank-work-clamp.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/carved-scroll-blank-work-clamp/carved-scroll-blank-work-clamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241968,
+            "fbx": 210908,
+            "obj": 438059,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/vintage-clockwork-wooden-metronome",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "vintage-clockwork-wooden-metronome",
+          "name": "复古发条木质节拍器",
+          "nameEn": "Vintage Clockwork Wooden Metronome",
+          "description": "复古发条木质节拍器（Vintage Clockwork Wooden Metronome）：胡桃木金字塔形外壳配方形底座与四个黄铜小球脚，正面象牙色刻度板带黑色刻度线，黄铜摆杆斜置并带可滑动摆锤，侧面伸出黄铜发条钥匙与圆环，顶部一颗黄铜小球。静态模型，7 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 240,
+            "y": 190,
+            "z": 446,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3504,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/vintage-clockwork-wooden-metronome/vintage-clockwork-wooden-metronome.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/vintage-clockwork-wooden-metronome/vintage-clockwork-wooden-metronome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/vintage-clockwork-wooden-metronome/vintage-clockwork-wooden-metronome.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/vintage-clockwork-wooden-metronome/vintage-clockwork-wooden-metronome.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/vintage-clockwork-wooden-metronome/vintage-clockwork-wooden-metronome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128148,
+            "fbx": 114444,
+            "obj": 225460,
+            "mtl": 768
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/brass-workshop-magnifier-lamp",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "brass-workshop-magnifier-lamp",
+          "name": "黄铜工坊放大镜台灯",
+          "nameEn": "Brass Workshop Magnifier Lamp",
+          "description": "黄铜工坊放大镜台灯（Brass Workshop Magnifier Lamp）：黄铜圆形底座配立杆与两个球形关节，双节黄铜摆臂向前伸出，末端为黄铜灯罩，罩内灯面发光，灯罩前方由短臂支撑一只黄铜圆环放大镜配透明玻璃镜片，底座上有黑色开关。静态模型，5 个部件、4 种 PBR 材质（含 1 种自发光）",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 280,
+            "y": 723,
+            "z": 642,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/brass-workshop-magnifier-lamp/brass-workshop-magnifier-lamp.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/brass-workshop-magnifier-lamp/brass-workshop-magnifier-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/brass-workshop-magnifier-lamp/brass-workshop-magnifier-lamp.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/brass-workshop-magnifier-lamp/brass-workshop-magnifier-lamp.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/brass-workshop-magnifier-lamp/brass-workshop-magnifier-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 216944,
+            "fbx": 205548,
+            "obj": 466531,
+            "mtl": 771
+          }
+        },
+        {
+          "id": "violin-luthier-workshop-pack/luthier-drawing-board-rulers",
+          "packId": "violin-luthier-workshop-pack",
+          "packName": "古典提琴制琴师工坊 3D 资产包",
+          "slug": "luthier-drawing-board-rulers",
+          "name": "制琴工程图纸挂板与规尺",
+          "nameEn": "Luthier Drawing Board with Rulers",
+          "description": "制琴工程图纸挂板与规尺（Luthier Drawing Board with Rulers）：榉木落地画架配斜撑脚，斜置图板上钉一张蓝色工程图纸，图纸上用白色线条绘出小提琴轮廓、中轴线与侧面尺寸视图，图板下方托板上放丁字尺、三角板、铅笔与云形曲线尺。静态模型，8 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；台灯灯面与弯板铁发热环为自发光 KHR_materials_emissive_strength，玻璃镜片与水体为半透明 BLEND）",
+          "dimensions": {
+            "x": 1300,
+            "y": 866.2,
+            "z": 1698,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5296,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../violin-luthier-workshop-pack/models/luthier-drawing-board-rulers/luthier-drawing-board-rulers.png",
+          "formats": {
+            "glb": "../violin-luthier-workshop-pack/models/luthier-drawing-board-rulers/luthier-drawing-board-rulers.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../violin-luthier-workshop-pack/models/luthier-drawing-board-rulers/luthier-drawing-board-rulers.fbx",
+            "obj": "../violin-luthier-workshop-pack/models/luthier-drawing-board-rulers/luthier-drawing-board-rulers.obj",
+            "mtl": "../violin-luthier-workshop-pack/models/luthier-drawing-board-rulers/luthier-drawing-board-rulers.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 224764,
+            "fbx": 200732,
+            "obj": 374552,
+            "mtl": 1130
           }
         }
       ]
