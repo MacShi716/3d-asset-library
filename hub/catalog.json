@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T17:02:14.655Z",
+  "generatedAt": "2026-12-21T17:13:38.178Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 166,
-  "modelCount": 2428,
+  "packCount": 167,
+  "modelCount": 2444,
   "formatTotals": {
-    "glb": 2428,
+    "glb": 2444,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2146,
-    "obj": 2146
+    "fbx": 2162,
+    "obj": 2162
   },
   "packs": [
     {
@@ -94812,6 +94812,633 @@
             "fbx": 216156,
             "obj": 500692,
             "mtl": 1672
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-marble-sculpture-workshop-pack",
+      "name": "希腊大理石雕塑工坊 3D 资产包",
+      "nameEn": "Greek Marble Sculpture Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:09 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 95724,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "greek-marble-sculpture-workshop-pack/marble-block-wooden-cradle",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "marble-block-wooden-cradle",
+          "name": "大理石荒料木托架",
+          "nameEn": "Marble Block Wooden Cradle",
+          "description": "大理石荒料木托架（Marble Block Wooden Cradle）：两根深色木滑橇托着交叉横梁，上面放着一块粗面白大理石荒料，旁边有木楔、铁撬棍与麻绳。静态模型，21 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 882.4,
+            "y": 1170.7,
+            "z": 654.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10204,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/marble-block-wooden-cradle/marble-block-wooden-cradle.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/marble-block-wooden-cradle/marble-block-wooden-cradle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/marble-block-wooden-cradle/marble-block-wooden-cradle.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/marble-block-wooden-cradle/marble-block-wooden-cradle.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/marble-block-wooden-cradle/marble-block-wooden-cradle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 534112,
+            "fbx": 307836,
+            "obj": 668797,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/sculpture-turntable-workbench",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "sculpture-turntable-workbench",
+          "name": "雕塑旋转工作台",
+          "nameEn": "Sculpture Turntable Workbench",
+          "description": "雕塑旋转工作台（Sculpture Turntable Workbench）：木工作台中央有圆形转盘，盘上立着半加工大理石坯，台面放木槌与石凿，下层搁板另放石料与陶杯。静态模型，35 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 780.0,
+            "z": 1240.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/sculpture-turntable-workbench/sculpture-turntable-workbench.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/sculpture-turntable-workbench/sculpture-turntable-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/sculpture-turntable-workbench/sculpture-turntable-workbench.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/sculpture-turntable-workbench/sculpture-turntable-workbench.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/sculpture-turntable-workbench/sculpture-turntable-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 266904,
+            "fbx": 185820,
+            "obj": 269104,
+            "mtl": 1305
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/mallet-and-chisel-set",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "mallet-and-chisel-set",
+          "name": "石雕木槌与凿子组",
+          "nameEn": "Mallet and Chisel Set",
+          "description": "石雕木槌与凿子组（Mallet and Chisel Set）：浅木托盘里放着木槌、尖凿、齿凿、扁凿与牛鼻凿，旁边有油石与铁冲。静态模型，36 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 781.0,
+            "y": 425.0,
+            "z": 108.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/mallet-and-chisel-set/mallet-and-chisel-set.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/mallet-and-chisel-set/mallet-and-chisel-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/mallet-and-chisel-set/mallet-and-chisel-set.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/mallet-and-chisel-set/mallet-and-chisel-set.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/mallet-and-chisel-set/mallet-and-chisel-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 224516,
+            "fbx": 179724,
+            "obj": 228474,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/proportion-caliper-gauge-rack",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "proportion-caliper-gauge-rack",
+          "name": "比例卡尺与量规架",
+          "nameEn": "Proportion Caliper and Gauge Rack",
+          "description": "比例卡尺与量规架（Proportion Caliper and Gauge Rack）：木架上挂着青铜比例卡尺、铁圆规与铅垂，搁板上放量杆、角尺、定点针与木尺。静态模型，23 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "测量",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/proportion-caliper-gauge-rack/proportion-caliper-gauge-rack.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/proportion-caliper-gauge-rack/proportion-caliper-gauge-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/proportion-caliper-gauge-rack/proportion-caliper-gauge-rack.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/proportion-caliper-gauge-rack/proportion-caliper-gauge-rack.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/proportion-caliper-gauge-rack/proportion-caliper-gauge-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 647784,
+            "fbx": 301932,
+            "obj": 754860,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/plaster-maquette-display-rack",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "plaster-maquette-display-rack",
+          "name": "石膏小稿陈列架",
+          "nameEn": "Plaster Maquette Display Rack",
+          "description": "石膏小稿陈列架（Plaster Maquette Display Rack）：四层木架陈列石膏胸像、柱头小稿、浮雕习作与立像草稿，供大理石放大雕刻对照。静态模型，41 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "小稿",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1000.0,
+            "y": 320.0,
+            "z": 1400.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/plaster-maquette-display-rack/plaster-maquette-display-rack.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/plaster-maquette-display-rack/plaster-maquette-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/plaster-maquette-display-rack/plaster-maquette-display-rack.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/plaster-maquette-display-rack/plaster-maquette-display-rack.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/plaster-maquette-display-rack/plaster-maquette-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 674144,
+            "fbx": 325372,
+            "obj": 688475,
+            "mtl": 951
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/unfinished-marble-bust",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "unfinished-marble-bust",
+          "name": "半成品大理石胸像",
+          "nameEn": "Unfinished Marble Bust",
+          "description": "半成品大理石胸像（Unfinished Marble Bust）：木底座上立着尚未完成的大理石胸像，面部刚起稿，后脑仍留粗坯，旁边放尖凿与木槌。静态模型，24 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "半成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 516.6,
+            "y": 403.1,
+            "z": 576.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/unfinished-marble-bust/unfinished-marble-bust.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/unfinished-marble-bust/unfinished-marble-bust.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/unfinished-marble-bust/unfinished-marble-bust.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/unfinished-marble-bust/unfinished-marble-bust.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/unfinished-marble-bust/unfinished-marble-bust.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240596,
+            "fbx": 152668,
+            "obj": 234958,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/classical-capital-carving-stand",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "classical-capital-carving-stand",
+          "name": "古典柱头雕刻台",
+          "nameEn": "Classical Capital Carving Stand",
+          "description": "古典柱头雕刻台（Classical Capital Carving Stand）：木支架上夹着正在雕刻的爱奥尼柱头，两侧有铁夹，台沿放齿凿与木槌，并散落石屑。静态模型，32 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 705.2,
+            "y": 640.2,
+            "z": 1037.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/classical-capital-carving-stand/classical-capital-carving-stand.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/classical-capital-carving-stand/classical-capital-carving-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/classical-capital-carving-stand/classical-capital-carving-stand.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/classical-capital-carving-stand/classical-capital-carving-stand.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/classical-capital-carving-stand/classical-capital-carving-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 289728,
+            "fbx": 184604,
+            "obj": 286129,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/marble-relief-panel-easel",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "marble-relief-panel-easel",
+          "name": "大理石浮雕画板架",
+          "nameEn": "Marble Relief Panel Easel",
+          "description": "大理石浮雕画板架（Marble Relief Panel Easel）：木画架托着一块微倾的大理石浮雕板，板上有回纹边饰与简化人物浮雕，底沿放扁凿。静态模型，24 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "浮雕",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 724.1,
+            "y": 709.5,
+            "z": 1214.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/marble-relief-panel-easel/marble-relief-panel-easel.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/marble-relief-panel-easel/marble-relief-panel-easel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/marble-relief-panel-easel/marble-relief-panel-easel.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/marble-relief-panel-easel/marble-relief-panel-easel.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/marble-relief-panel-easel/marble-relief-panel-easel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 311040,
+            "fbx": 178604,
+            "obj": 318266,
+            "mtl": 1129
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/polishing-and-water-bucket-bench",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "polishing-and-water-bucket-bench",
+          "name": "抛光打磨与水桶台",
+          "nameEn": "Polishing and Water Bucket Bench",
+          "description": "抛光打磨与水桶台（Polishing and Water Bucket Bench）：打磨台上放着水桶、抛光石板、磨石、布垫与海绵，下层搁板另放抹布与磨石。静态模型，18 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "打磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 640.0,
+            "z": 1031.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/polishing-and-water-bucket-bench/polishing-and-water-bucket-bench.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/polishing-and-water-bucket-bench/polishing-and-water-bucket-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/polishing-and-water-bucket-bench/polishing-and-water-bucket-bench.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/polishing-and-water-bucket-bench/polishing-and-water-bucket-bench.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/polishing-and-water-bucket-bench/polishing-and-water-bucket-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 261732,
+            "fbx": 144108,
+            "obj": 256996,
+            "mtl": 2198
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/tripod-wooden-pulley-hoist",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "tripod-wooden-pulley-hoist",
+          "name": "三脚木滑轮吊架",
+          "nameEn": "Tripod Wooden Pulley Hoist",
+          "description": "三脚木滑轮吊架（Tripod Wooden Pulley Hoist）：三根木腿撑起顶部滑轮，麻绳吊着铁钩与石料吊索，下方悬着一块大理石荒料。静态模型，15 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "搬运",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1030.0,
+            "y": 910.0,
+            "z": 1590.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/tripod-wooden-pulley-hoist/tripod-wooden-pulley-hoist.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/tripod-wooden-pulley-hoist/tripod-wooden-pulley-hoist.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/tripod-wooden-pulley-hoist/tripod-wooden-pulley-hoist.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/tripod-wooden-pulley-hoist/tripod-wooden-pulley-hoist.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/tripod-wooden-pulley-hoist/tripod-wooden-pulley-hoist.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 397036,
+            "fbx": 209484,
+            "obj": 482215,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/marble-chip-collection-bin",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "marble-chip-collection-bin",
+          "name": "碎石料收集箱",
+          "nameEn": "Marble Chip Collection Bin",
+          "description": "碎石料收集箱（Marble Chip Collection Bin）：铁箍木箱里堆着大理石碎屑与石粉，箱内靠着一把小铲。静态模型，28 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "清理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 540.0,
+            "z": 430.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/marble-chip-collection-bin/marble-chip-collection-bin.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/marble-chip-collection-bin/marble-chip-collection-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/marble-chip-collection-bin/marble-chip-collection-bin.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/marble-chip-collection-bin/marble-chip-collection-bin.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/marble-chip-collection-bin/marble-chip-collection-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 484860,
+            "fbx": 276876,
+            "obj": 585220,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/workshop-wooden-tool-cabinet",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "workshop-wooden-tool-cabinet",
+          "name": "工坊木制工具柜",
+          "nameEn": "Workshop Wooden Tool Cabinet",
+          "description": "工坊木制工具柜（Workshop Wooden Tool Cabinet）：高木柜有两只抽屉与多层搁板，摆放木槌、石凿、磨石、抹布、大理石样块与油罐。静态模型，35 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1080.0,
+            "y": 445.0,
+            "z": 1660.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/workshop-wooden-tool-cabinet/workshop-wooden-tool-cabinet.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/workshop-wooden-tool-cabinet/workshop-wooden-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/workshop-wooden-tool-cabinet/workshop-wooden-tool-cabinet.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/workshop-wooden-tool-cabinet/workshop-wooden-tool-cabinet.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/workshop-wooden-tool-cabinet/workshop-wooden-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 312852,
+            "fbx": 202876,
+            "obj": 316825,
+            "mtl": 1845
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/stone-carving-low-stool",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "stone-carving-low-stool",
+          "name": "石雕矮凳",
+          "nameEn": "Stone Carving Low Stool",
+          "description": "石雕矮凳（Stone Carving Low Stool）：低矮木凳铺着皮垫，座上放尖凿与小木槌，凳脚旁散落少量石屑。静态模型，19 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 505.3,
+            "y": 377.8,
+            "z": 522.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/stone-carving-low-stool/stone-carving-low-stool.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/stone-carving-low-stool/stone-carving-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/stone-carving-low-stool/stone-carving-low-stool.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/stone-carving-low-stool/stone-carving-low-stool.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/stone-carving-low-stool/stone-carving-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 414728,
+            "fbx": 217772,
+            "obj": 492139,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/finished-marble-statue-pedestal",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "finished-marble-statue-pedestal",
+          "name": "成品大理石雕像展台",
+          "nameEn": "Finished Marble Statue Pedestal",
+          "description": "成品大理石雕像展台（Finished Marble Statue Pedestal）：多层大理石展台上立着抛光完成的古典立像，座身嵌一块青铜铭牌。静态模型，23 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 560.0,
+            "z": 1781.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5116,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/finished-marble-statue-pedestal/finished-marble-statue-pedestal.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/finished-marble-statue-pedestal/finished-marble-statue-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/finished-marble-statue-pedestal/finished-marble-statue-pedestal.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/finished-marble-statue-pedestal/finished-marble-statue-pedestal.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/finished-marble-statue-pedestal/finished-marble-statue-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 376672,
+            "fbx": 189276,
+            "obj": 377895,
+            "mtl": 775
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/sculpture-gallery-reception-desk",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "sculpture-gallery-reception-desk",
+          "name": "雕塑画廊接待台",
+          "nameEn": "Sculpture Gallery Reception Desk",
+          "description": "雕塑画廊接待台（Sculpture Gallery Reception Desk）：木接待台覆大理石台面，台上有签名簿、小胸像、石材样片、笔筒与立牌。静态模型，22 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "接待",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1640.0,
+            "y": 780.0,
+            "z": 1080.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4592,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/sculpture-gallery-reception-desk/sculpture-gallery-reception-desk.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/sculpture-gallery-reception-desk/sculpture-gallery-reception-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/sculpture-gallery-reception-desk/sculpture-gallery-reception-desk.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/sculpture-gallery-reception-desk/sculpture-gallery-reception-desk.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/sculpture-gallery-reception-desk/sculpture-gallery-reception-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 345172,
+            "fbx": 177660,
+            "obj": 340467,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "greek-marble-sculpture-workshop-pack/reinforced-finished-goods-crate",
+          "packId": "greek-marble-sculpture-workshop-pack",
+          "packName": "希腊大理石雕塑工坊 3D 资产包",
+          "slug": "reinforced-finished-goods-crate",
+          "name": "成品加固木箱",
+          "nameEn": "Reinforced Finished Goods Crate",
+          "description": "成品加固木箱（Reinforced Finished Goods Crate）：铁角铁箍木箱打开箱盖，箱内铺麦秆并安放已抛光的大理石胸像，旁边有亚麻包布。静态模型，30 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 807.3,
+            "z": 1018.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-marble-sculpture-workshop-pack/models/reinforced-finished-goods-crate/reinforced-finished-goods-crate.png",
+          "formats": {
+            "glb": "../greek-marble-sculpture-workshop-pack/models/reinforced-finished-goods-crate/reinforced-finished-goods-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-marble-sculpture-workshop-pack/models/reinforced-finished-goods-crate/reinforced-finished-goods-crate.fbx",
+            "obj": "../greek-marble-sculpture-workshop-pack/models/reinforced-finished-goods-crate/reinforced-finished-goods-crate.obj",
+            "mtl": "../greek-marble-sculpture-workshop-pack/models/reinforced-finished-goods-crate/reinforced-finished-goods-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 462332,
+            "fbx": 228316,
+            "obj": 467108,
+            "mtl": 1305
           }
         }
       ]
