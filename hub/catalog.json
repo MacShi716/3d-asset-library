@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T17:13:38.178Z",
+  "generatedAt": "2026-12-21T17:21:07.760Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 167,
-  "modelCount": 2444,
+  "packCount": 168,
+  "modelCount": 2460,
   "formatTotals": {
-    "glb": 2444,
+    "glb": 2460,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2162,
-    "obj": 2162
+    "fbx": 2178,
+    "obj": 2178
   },
   "packs": [
     {
@@ -95439,6 +95439,633 @@
             "fbx": 228316,
             "obj": 467108,
             "mtl": 1305
+          }
+        }
+      ]
+    },
+    {
+      "id": "norwegian-wooden-boatbuilding-workshop-pack",
+      "name": "挪威传统木船工坊 3D 资产包",
+      "nameEn": "Norwegian Wooden Boatbuilding Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:18 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 83564,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/keel-building-cradle",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "keel-building-cradle",
+          "name": "船台龙骨支架",
+          "nameEn": "Keel Building Cradle",
+          "description": "船台龙骨支架（Keel Building Cradle）：双列木船台承托橡木龙骨，艏艉柱已立起，两侧有楔块、肋骨样条与木槌。静态模型，37 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "船台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1095.0,
+            "y": 2400.0,
+            "z": 739.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/keel-building-cradle/keel-building-cradle.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/keel-building-cradle/keel-building-cradle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/keel-building-cradle/keel-building-cradle.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/keel-building-cradle/keel-building-cradle.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/keel-building-cradle/keel-building-cradle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 486440,
+            "fbx": 250956,
+            "obj": 646004,
+            "mtl": 945
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/clinker-boat-hull-in-progress",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "clinker-boat-hull-in-progress",
+          "name": "搭接板木船半成品",
+          "nameEn": "Clinker Boat Hull in Progress",
+          "description": "搭接板木船半成品（Clinker Boat Hull in Progress）：峡湾搭接板木船半成品搁在垫木上，已装三列舷板与肋骨，铜铆钉沿搭缝排列，旁有待装船板。静态模型，91 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "船体",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1217.5,
+            "y": 2205.3,
+            "z": 721.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/clinker-boat-hull-in-progress/clinker-boat-hull-in-progress.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/clinker-boat-hull-in-progress/clinker-boat-hull-in-progress.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/clinker-boat-hull-in-progress/clinker-boat-hull-in-progress.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/clinker-boat-hull-in-progress/clinker-boat-hull-in-progress.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/clinker-boat-hull-in-progress/clinker-boat-hull-in-progress.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 336992,
+            "fbx": 345596,
+            "obj": 423793,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/steam-bending-box-and-boiler",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "steam-bending-box-and-boiler",
+          "name": "蒸汽弯木箱与锅炉",
+          "nameEn": "Steam Bending Box and Boiler",
+          "description": "蒸汽弯木箱与锅炉（Steam Bending Box and Boiler）：砖砌炉膛上坐着铁锅炉，软管通向长条蒸汽箱，旁边有弯木模具与刚蒸软的肋骨料。静态模型，43 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "弯木",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 2050.0,
+            "y": 1935.0,
+            "z": 1390.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/steam-bending-box-and-boiler/steam-bending-box-and-boiler.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/steam-bending-box-and-boiler/steam-bending-box-and-boiler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/steam-bending-box-and-boiler/steam-bending-box-and-boiler.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/steam-bending-box-and-boiler/steam-bending-box-and-boiler.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/steam-bending-box-and-boiler/steam-bending-box-and-boiler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 385716,
+            "fbx": 244220,
+            "obj": 498434,
+            "mtl": 2375
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/long-plane-and-axe-rack",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "long-plane-and-axe-rack",
+          "name": "长柄木工刨与斧具架",
+          "nameEn": "Long Plane and Axe Rack",
+          "description": "长柄木工刨与斧具架（Long Plane and Axe Rack）：木架上摆着长柄粗刨、短刨与拉刮刀，三把造船斧挂在横档上。静态模型，36 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1010.0,
+            "y": 620.0,
+            "z": 765.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4992,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/long-plane-and-axe-rack/long-plane-and-axe-rack.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/long-plane-and-axe-rack/long-plane-and-axe-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/long-plane-and-axe-rack/long-plane-and-axe-rack.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/long-plane-and-axe-rack/long-plane-and-axe-rack.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/long-plane-and-axe-rack/long-plane-and-axe-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371388,
+            "fbx": 214716,
+            "obj": 482607,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/pine-plank-storage-rack",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "pine-plank-storage-rack",
+          "name": "松木船板存放架",
+          "nameEn": "Pine Plank Storage Rack",
+          "description": "松木船板存放架（Pine Plank Storage Rack）：四层存放架码放松木船板，架侧还斜靠着两块备用舷板。静态模型，53 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1609.5,
+            "y": 562.2,
+            "z": 1410.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-plank-storage-rack/pine-plank-storage-rack.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-plank-storage-rack/pine-plank-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-plank-storage-rack/pine-plank-storage-rack.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-plank-storage-rack/pine-plank-storage-rack.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-plank-storage-rack/pine-plank-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 726956,
+            "fbx": 361964,
+            "obj": 988470,
+            "mtl": 945
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/copper-rivet-and-washer-tool-box",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "copper-rivet-and-washer-tool-box",
+          "name": "铜铆钉与垫圈工具盒",
+          "nameEn": "Copper Rivet and Washer Tool Box",
+          "description": "铜铆钉与垫圈工具盒（Copper Rivet and Washer Tool Box）：分隔木盒里装着铜铆钉、铜垫圈与铁钉，盒沿放着铆钉锤、顶铁与冲子。静态模型，78 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 585.0,
+            "y": 589.5,
+            "z": 484.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/copper-rivet-and-washer-tool-box/copper-rivet-and-washer-tool-box.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/copper-rivet-and-washer-tool-box/copper-rivet-and-washer-tool-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/copper-rivet-and-washer-tool-box/copper-rivet-and-washer-tool-box.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/copper-rivet-and-washer-tool-box/copper-rivet-and-washer-tool-box.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/copper-rivet-and-washer-tool-box/copper-rivet-and-washer-tool-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 323960,
+            "fbx": 310092,
+            "obj": 420477,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/oar-carving-workbench",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "oar-carving-workbench",
+          "name": "船桨雕刻工作台",
+          "nameEn": "Oar Carving Workbench",
+          "description": "船桨雕刻工作台（Oar Carving Workbench）：工作台上夹着半成品船桨，旁边有辐刨、木槌、凿刀与刨花，下层搁着桨坯。静态模型，41 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1460.0,
+            "y": 1070.0,
+            "z": 951.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/oar-carving-workbench/oar-carving-workbench.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/oar-carving-workbench/oar-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/oar-carving-workbench/oar-carving-workbench.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/oar-carving-workbench/oar-carving-workbench.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/oar-carving-workbench/oar-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300320,
+            "fbx": 206444,
+            "obj": 373636,
+            "mtl": 1484
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/finished-oar-pair-display-rack",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "finished-oar-pair-display-rack",
+          "name": "成品双桨展示架",
+          "nameEn": "Finished Oar Pair Display Rack",
+          "description": "成品双桨展示架（Finished Oar Pair Display Rack）：立式木架上展示一对成品船桨和一支舵桨，桨杆用麻绳绑扎，桨叶朝前。静态模型，27 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 396.2,
+            "z": 1550.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4100,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/finished-oar-pair-display-rack/finished-oar-pair-display-rack.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/finished-oar-pair-display-rack/finished-oar-pair-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/finished-oar-pair-display-rack/finished-oar-pair-display-rack.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/finished-oar-pair-display-rack/finished-oar-pair-display-rack.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/finished-oar-pair-display-rack/finished-oar-pair-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 296332,
+            "fbx": 176252,
+            "obj": 377614,
+            "mtl": 1481
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/pine-tar-bucket-and-brush-set",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "pine-tar-bucket-and-brush-set",
+          "name": "松焦油涂刷桶与刷组",
+          "nameEn": "Pine Tar Bucket and Brush Set",
+          "description": "松焦油涂刷桶与刷组（Pine Tar Bucket and Brush Set）：木座上放着盛松焦油的木桶、小铁油罐、三把焦油刷、搅拌棍与擦布。静态模型，39 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "涂装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 728.6,
+            "y": 494.7,
+            "z": 556.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-tar-bucket-and-brush-set/pine-tar-bucket-and-brush-set.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-tar-bucket-and-brush-set/pine-tar-bucket-and-brush-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-tar-bucket-and-brush-set/pine-tar-bucket-and-brush-set.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-tar-bucket-and-brush-set/pine-tar-bucket-and-brush-set.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/pine-tar-bucket-and-brush-set/pine-tar-bucket-and-brush-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 318408,
+            "fbx": 213468,
+            "obj": 407474,
+            "mtl": 1841
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/hemp-rope-and-rigging-winder",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "hemp-rope-and-rigging-winder",
+          "name": "麻绳与帆索绕线架",
+          "nameEn": "Hemp Rope and Rigging Winder",
+          "description": "麻绳与帆索绕线架（Hemp Rope and Rigging Winder）：手摇绕线架上缠着麻绳，地面有绳盘与帆线轴，旁边放着木笔与卷绳槌。静态模型，26 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "索具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 785.2,
+            "y": 762.5,
+            "z": 820.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/hemp-rope-and-rigging-winder/hemp-rope-and-rigging-winder.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/hemp-rope-and-rigging-winder/hemp-rope-and-rigging-winder.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/hemp-rope-and-rigging-winder/hemp-rope-and-rigging-winder.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/hemp-rope-and-rigging-winder/hemp-rope-and-rigging-winder.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/hemp-rope-and-rigging-winder/hemp-rope-and-rigging-winder.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 274748,
+            "fbx": 173452,
+            "obj": 334359,
+            "mtl": 2019
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/linen-sail-folding-table",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "linen-sail-folding-table",
+          "name": "麻布船帆折叠台",
+          "nameEn": "Linen Sail Folding Table",
+          "description": "麻布船帆折叠台（Linen Sail Folding Table）：大木案上叠着麻布船帆，案边有帆缘绳、掌垫、帆针、蜡块与桅箍，下层放着布卷。静态模型，35 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "帆装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 920.0,
+            "z": 937.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/linen-sail-folding-table/linen-sail-folding-table.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/linen-sail-folding-table/linen-sail-folding-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/linen-sail-folding-table/linen-sail-folding-table.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/linen-sail-folding-table/linen-sail-folding-table.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/linen-sail-folding-table/linen-sail-folding-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 380132,
+            "fbx": 221356,
+            "obj": 489181,
+            "mtl": 1839
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/woodworking-clamp-rack",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "woodworking-clamp-rack",
+          "name": "木工夹具挂架",
+          "nameEn": "Woodworking Clamp Rack",
+          "description": "木工夹具挂架（Woodworking Clamp Rack）：背板挂架上挂着四把铁杆夹，下层横档摆着三副木螺丝夹。静态模型，43 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 260.0,
+            "z": 1245.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/woodworking-clamp-rack/woodworking-clamp-rack.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/woodworking-clamp-rack/woodworking-clamp-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/woodworking-clamp-rack/woodworking-clamp-rack.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/woodworking-clamp-rack/woodworking-clamp-rack.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/woodworking-clamp-rack/woodworking-clamp-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 375824,
+            "fbx": 238796,
+            "obj": 495407,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/sawhorse-trestle",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "sawhorse-trestle",
+          "name": "锯木马凳",
+          "nameEn": "Sawhorse Trestle",
+          "description": "锯木马凳（Sawhorse Trestle）：双腿锯木马上搁着松木板，板上放着手锯，地面有截料与红铅笔。静态模型，47 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 1350.0,
+            "z": 884.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/sawhorse-trestle/sawhorse-trestle.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/sawhorse-trestle/sawhorse-trestle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/sawhorse-trestle/sawhorse-trestle.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/sawhorse-trestle/sawhorse-trestle.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/sawhorse-trestle/sawhorse-trestle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283000,
+            "fbx": 224396,
+            "obj": 350956,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/shavings-and-chip-bin",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "shavings-and-chip-bin",
+          "name": "刨花木屑收集箱",
+          "nameEn": "Shavings and Chip Bin",
+          "description": "刨花木屑收集箱（Shavings and Chip Bin）：铁角木箱里堆满卷曲刨花与木屑，箱边放着木铲。静态模型，46 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 907.2,
+            "y": 620.8,
+            "z": 603.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/shavings-and-chip-bin/shavings-and-chip-bin.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/shavings-and-chip-bin/shavings-and-chip-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/shavings-and-chip-bin/shavings-and-chip-bin.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/shavings-and-chip-bin/shavings-and-chip-bin.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/shavings-and-chip-bin/shavings-and-chip-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 460676,
+            "fbx": 298364,
+            "obj": 576617,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/workshop-tool-cabinet",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "workshop-tool-cabinet",
+          "name": "工坊工具柜",
+          "nameEn": "Workshop Tool Cabinet",
+          "description": "工坊工具柜（Workshop Tool Cabinet）：高柜右侧柜门打开，露出刨子、油壶、钻头与角尺，下层有抽屉，侧面挂着手锯。静态模型，47 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1190.0,
+            "y": 552.0,
+            "z": 1665.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4844,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/workshop-tool-cabinet/workshop-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 362796,
+            "fbx": 241468,
+            "obj": 467571,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "norwegian-wooden-boatbuilding-workshop-pack/wooden-boat-model-display-counter",
+          "packId": "norwegian-wooden-boatbuilding-workshop-pack",
+          "packName": "挪威传统木船工坊 3D 资产包",
+          "slug": "wooden-boat-model-display-counter",
+          "name": "木船模型陈列柜台",
+          "nameEn": "Wooden Boat Model Display Counter",
+          "description": "木船模型陈列柜台（Wooden Boat Model Display Counter）：蓝面板柜台陈列一艘搭接板小船模型、半船体样品、迷你桨、账册与铜币盘。静态模型，111 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 810.4,
+            "z": 1342.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6772,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-wooden-boatbuilding-workshop-pack/models/wooden-boat-model-display-counter/wooden-boat-model-display-counter.png",
+          "formats": {
+            "glb": "../norwegian-wooden-boatbuilding-workshop-pack/models/wooden-boat-model-display-counter/wooden-boat-model-display-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-wooden-boatbuilding-workshop-pack/models/wooden-boat-model-display-counter/wooden-boat-model-display-counter.fbx",
+            "obj": "../norwegian-wooden-boatbuilding-workshop-pack/models/wooden-boat-model-display-counter/wooden-boat-model-display-counter.obj",
+            "mtl": "../norwegian-wooden-boatbuilding-workshop-pack/models/wooden-boat-model-display-counter/wooden-boat-model-display-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 509132,
+            "fbx": 448796,
+            "obj": 663027,
+            "mtl": 2034
           }
         }
       ]
