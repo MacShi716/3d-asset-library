@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:38:32.606Z",
+  "generatedAt": "2026-12-21T14:40:12.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 151,
-  "modelCount": 2188,
+  "packCount": 152,
+  "modelCount": 2204,
   "formatTotals": {
-    "glb": 2188,
+    "glb": 2204,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1906,
-    "obj": 1906
+    "fbx": 1922,
+    "obj": 1922
   },
   "packs": [
     {
@@ -84780,6 +84780,633 @@
             "fbx": 132732,
             "obj": 261170,
             "mtl": 1846
+          }
+        }
+      ]
+    },
+    {
+      "id": "german-black-forest-cuckoo-clock-workshop-pack",
+      "name": "德国黑森林布谷鸟钟工坊 3D 资产包",
+      "nameEn": "German Black Forest Cuckoo Clock Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 14:34 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 89712,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/clockmaker-assembly-workbench",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "clockmaker-assembly-workbench",
+          "name": "布谷鸟钟组装工作台",
+          "nameEn": "Cuckoo Clock Assembly Workbench",
+          "description": "布谷鸟钟组装工作台（Cuckoo Clock Assembly Workbench）：胡桃木腿工作台上放着半装配的椴木钟壳，正面露出奶油色钟面与探头布谷鸟，台面散落黄铜齿轮、木槌与凿刀。静态模型，6 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 780.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/clockmaker-assembly-workbench/clockmaker-assembly-workbench.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/clockmaker-assembly-workbench/clockmaker-assembly-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/clockmaker-assembly-workbench/clockmaker-assembly-workbench.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/clockmaker-assembly-workbench/clockmaker-assembly-workbench.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/clockmaker-assembly-workbench/clockmaker-assembly-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342992,
+            "fbx": 199644,
+            "obj": 467887,
+            "mtl": 3278
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/bahnhaeusle-railway-cuckoo-clock",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "bahnhaeusle-railway-cuckoo-clock",
+          "name": "火车站小屋式布谷鸟钟",
+          "nameEn": "Bahnhaeusle Railway Cuckoo Clock",
+          "description": "火车站小屋式布谷鸟钟（Bahnhaeusle Railway Cuckoo Clock）：经典黑森林火车站小屋造型落地钟，木瓦屋顶、阳台与开门布谷鸟，正面圆钟面，下方垂着松果锤与钟摆。静态模型，8 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "钟表",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 544.2,
+            "y": 426.4,
+            "z": 970.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/bahnhaeusle-railway-cuckoo-clock/bahnhaeusle-railway-cuckoo-clock.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/bahnhaeusle-railway-cuckoo-clock/bahnhaeusle-railway-cuckoo-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/bahnhaeusle-railway-cuckoo-clock/bahnhaeusle-railway-cuckoo-clock.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/bahnhaeusle-railway-cuckoo-clock/bahnhaeusle-railway-cuckoo-clock.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/bahnhaeusle-railway-cuckoo-clock/bahnhaeusle-railway-cuckoo-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 374228,
+            "fbx": 222604,
+            "obj": 511402,
+            "mtl": 2746
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/carved-wooden-cuckoo-bird",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "carved-wooden-cuckoo-bird",
+          "name": "木雕布谷鸟",
+          "nameEn": "Carved Wooden Cuckoo Bird",
+          "description": "木雕布谷鸟（Carved Wooden Cuckoo Bird）：立在横木栖杆上的木雕布谷鸟，圆头尖喙、浅色胸羽与深色翅膀清晰可辨，底座旁有雕叶与松果。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "木雕",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 596.8,
+            "z": 415.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-wooden-cuckoo-bird/carved-wooden-cuckoo-bird.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-wooden-cuckoo-bird/carved-wooden-cuckoo-bird.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-wooden-cuckoo-bird/carved-wooden-cuckoo-bird.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-wooden-cuckoo-bird/carved-wooden-cuckoo-bird.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-wooden-cuckoo-bird/carved-wooden-cuckoo-bird.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169180,
+            "fbx": 141596,
+            "obj": 299175,
+            "mtl": 2206
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/pinecone-weight-pendulum-set",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "pinecone-weight-pendulum-set",
+          "name": "松果锤与钟摆组",
+          "nameEn": "Pinecone Weight and Pendulum Set",
+          "description": "松果锤与钟摆组（Pinecone Weight and Pendulum Set）：木架上用黄铜链条吊着三枚松果铸铁锤，中央是圆盘钟摆，底座盘着备用链条。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "零件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 220.0,
+            "z": 785.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/pinecone-weight-pendulum-set/pinecone-weight-pendulum-set.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/pinecone-weight-pendulum-set/pinecone-weight-pendulum-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/pinecone-weight-pendulum-set/pinecone-weight-pendulum-set.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/pinecone-weight-pendulum-set/pinecone-weight-pendulum-set.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/pinecone-weight-pendulum-set/pinecone-weight-pendulum-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 288260,
+            "fbx": 157100,
+            "obj": 355105,
+            "mtl": 1127
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/wooden-clock-gear-train-stand",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "wooden-clock-gear-train-stand",
+          "name": "木齿轮传动展示架",
+          "nameEn": "Wooden Clock Gear Train Stand",
+          "description": "木齿轮传动展示架（Wooden Clock Gear Train Stand）：橡木框架中咬合的多级木齿轮与黄铜齿轮，齿牙、轮辐与擒纵片清楚可见。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "机芯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 320.0,
+            "z": 775.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/wooden-clock-gear-train-stand/wooden-clock-gear-train-stand.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/wooden-clock-gear-train-stand/wooden-clock-gear-train-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/wooden-clock-gear-train-stand/wooden-clock-gear-train-stand.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/wooden-clock-gear-train-stand/wooden-clock-gear-train-stand.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/wooden-clock-gear-train-stand/wooden-clock-gear-train-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 290388,
+            "fbx": 122508,
+            "obj": 302286,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/linden-woodcarving-workbench",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "linden-woodcarving-workbench",
+          "name": "椴木木雕工作台",
+          "nameEn": "Linden Woodcarving Workbench",
+          "description": "椴木木雕工作台（Linden Woodcarving Workbench）：带台钳的木雕台，椴木坯上正在雕叶饰，台面排列凿刀、木槌与刨花。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 1480.0,
+            "y": 740.0,
+            "z": 1085.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/linden-woodcarving-workbench/linden-woodcarving-workbench.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/linden-woodcarving-workbench/linden-woodcarving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/linden-woodcarving-workbench/linden-woodcarving-workbench.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/linden-woodcarving-workbench/linden-woodcarving-workbench.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/linden-woodcarving-workbench/linden-woodcarving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 200628,
+            "fbx": 117036,
+            "obj": 233908,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/carving-chisel-mallet-rack",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "carving-chisel-mallet-rack",
+          "name": "木雕凿刀与木槌架",
+          "nameEn": "Carving Chisel and Mallet Rack",
+          "description": "木雕凿刀与木槌架（Carving Chisel and Mallet Rack）：立式工具架挂着八把木柄凿刀，层板上放木槌，底层横放圆凿。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 290.0,
+            "z": 746.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/carving-chisel-mallet-rack/carving-chisel-mallet-rack.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/carving-chisel-mallet-rack/carving-chisel-mallet-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/carving-chisel-mallet-rack/carving-chisel-mallet-rack.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/carving-chisel-mallet-rack/carving-chisel-mallet-rack.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/carving-chisel-mallet-rack/carving-chisel-mallet-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 176404,
+            "fbx": 90620,
+            "obj": 187049,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/cuckoo-clock-display-shelf",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "cuckoo-clock-display-shelf",
+          "name": "布谷鸟钟成品展示架",
+          "nameEn": "Cuckoo Clock Display Shelf",
+          "description": "布谷鸟钟成品展示架（Cuckoo Clock Display Shelf）：三层木架陈列多座小型布谷鸟钟，钟面、屋顶与松果锤都朝向正面。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 360.0,
+            "z": 1410.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7728,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/cuckoo-clock-display-shelf/cuckoo-clock-display-shelf.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/cuckoo-clock-display-shelf/cuckoo-clock-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/cuckoo-clock-display-shelf/cuckoo-clock-display-shelf.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/cuckoo-clock-display-shelf/cuckoo-clock-display-shelf.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/cuckoo-clock-display-shelf/cuckoo-clock-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 383252,
+            "fbx": 187372,
+            "obj": 371088,
+            "mtl": 1493
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/bellows-and-cuckoo-whistle-bench",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "bellows-and-cuckoo-whistle-bench",
+          "name": "风箱与鸟鸣哨工作台",
+          "nameEn": "Bellows and Cuckoo Whistle Bench",
+          "description": "风箱与鸟鸣哨工作台（Bellows and Cuckoo Whistle Bench）：工作台上有皮老虎风箱与一排木制布谷鸟鸣哨，旁边是待装配的木雕小鸟。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 620.0,
+            "z": 1090.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/bellows-and-cuckoo-whistle-bench/bellows-and-cuckoo-whistle-bench.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/bellows-and-cuckoo-whistle-bench/bellows-and-cuckoo-whistle-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/bellows-and-cuckoo-whistle-bench/bellows-and-cuckoo-whistle-bench.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/bellows-and-cuckoo-whistle-bench/bellows-and-cuckoo-whistle-bench.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/bellows-and-cuckoo-whistle-bench/bellows-and-cuckoo-whistle-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171876,
+            "fbx": 107916,
+            "obj": 203607,
+            "mtl": 2387
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/iron-clock-weight-chain-rack",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "iron-clock-weight-chain-rack",
+          "name": "铸铁钟锤与链条架",
+          "nameEn": "Iron Clock Weight and Chain Rack",
+          "description": "铸铁钟锤与链条架（Iron Clock Weight and Chain Rack）：铁架上交替悬挂圆柱铸铁锤与松果锤，铁链垂下，底座盘着备用链条。静态模型，3 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "零件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 304.0,
+            "z": 920.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/iron-clock-weight-chain-rack/iron-clock-weight-chain-rack.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/iron-clock-weight-chain-rack/iron-clock-weight-chain-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/iron-clock-weight-chain-rack/iron-clock-weight-chain-rack.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/iron-clock-weight-chain-rack/iron-clock-weight-chain-rack.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/iron-clock-weight-chain-rack/iron-clock-weight-chain-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332284,
+            "fbx": 177244,
+            "obj": 420588,
+            "mtl": 769
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/painted-dial-drying-rack",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "painted-dial-drying-rack",
+          "name": "彩绘钟面晾干架",
+          "nameEn": "Painted Dial Drying Rack",
+          "description": "彩绘钟面晾干架（Painted Dial Drying Rack）：三层晾架斜靠着九面彩绘钟面，罗马数字刻度与指针朝前，底座放颜料罐与画笔。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 290.0,
+            "z": 985.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6644,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/painted-dial-drying-rack/painted-dial-drying-rack.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/painted-dial-drying-rack/painted-dial-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/painted-dial-drying-rack/painted-dial-drying-rack.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/painted-dial-drying-rack/painted-dial-drying-rack.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/painted-dial-drying-rack/painted-dial-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 311560,
+            "fbx": 143340,
+            "obj": 297677,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/carved-leaf-and-crest-set",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "carved-leaf-and-crest-set",
+          "name": "雕叶与顶饰木雕套件",
+          "nameEn": "Carved Leaf and Crest Set",
+          "description": "雕叶与顶饰木雕套件（Carved Leaf and Crest Set）：椴木板上摆着钟顶叶饰冠、散落雕叶、浆果、骨质鹿角状饰件与松果。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "木雕",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 500.0,
+            "z": 289.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6296,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-leaf-and-crest-set/carved-leaf-and-crest-set.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-leaf-and-crest-set/carved-leaf-and-crest-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-leaf-and-crest-set/carved-leaf-and-crest-set.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-leaf-and-crest-set/carved-leaf-and-crest-set.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/carved-leaf-and-crest-set/carved-leaf-and-crest-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222916,
+            "fbx": 186444,
+            "obj": 425503,
+            "mtl": 1484
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/clock-movement-parts-tray",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "clock-movement-parts-tray",
+          "name": "机芯零件分拣盘",
+          "nameEn": "Clock Movement Parts Tray",
+          "description": "机芯零件分拣盘（Clock Movement Parts Tray）：毡垫托盘里分放黄铜齿轮、发条、指针、螺丝与小鸟哨管。静态模型，2 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "零件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 420.0,
+            "z": 138.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4696,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/clock-movement-parts-tray/clock-movement-parts-tray.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/clock-movement-parts-tray/clock-movement-parts-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/clock-movement-parts-tray/clock-movement-parts-tray.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/clock-movement-parts-tray/clock-movement-parts-tray.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/clock-movement-parts-tray/clock-movement-parts-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291556,
+            "fbx": 139708,
+            "obj": 334268,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/unfinished-clock-case-stack",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "unfinished-clock-case-stack",
+          "name": "未完成钟壳毛坯堆",
+          "nameEn": "Unfinished Clock Case Stack",
+          "description": "未完成钟壳毛坯堆（Unfinished Clock Case Stack）：木栈板上叠放三只未上漆椴木钟壳，正面留着钟面圆孔，旁边是屋顶板与木销箱。静态模型，3 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "半成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 700.0,
+            "z": 925.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/unfinished-clock-case-stack/unfinished-clock-case-stack.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/unfinished-clock-case-stack/unfinished-clock-case-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/unfinished-clock-case-stack/unfinished-clock-case-stack.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/unfinished-clock-case-stack/unfinished-clock-case-stack.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/unfinished-clock-case-stack/unfinished-clock-case-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 163416,
+            "fbx": 85740,
+            "obj": 185066,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/chalet-wall-cuckoo-clock",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "chalet-wall-cuckoo-clock",
+          "name": "木屋墙挂布谷鸟钟",
+          "nameEn": "Chalet Wall Cuckoo Clock",
+          "description": "木屋墙挂布谷鸟钟（Chalet Wall Cuckoo Clock）：深色木屋造型墙挂钟，木瓦陡屋顶、雕叶、阳台布谷鸟、罗马字钟面以及松果锤与钟摆。静态模型，8 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "钟表",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 556.5,
+            "y": 409.2,
+            "z": 1068.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/chalet-wall-cuckoo-clock/chalet-wall-cuckoo-clock.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/chalet-wall-cuckoo-clock/chalet-wall-cuckoo-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/chalet-wall-cuckoo-clock/chalet-wall-cuckoo-clock.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/chalet-wall-cuckoo-clock/chalet-wall-cuckoo-clock.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/chalet-wall-cuckoo-clock/chalet-wall-cuckoo-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 425444,
+            "fbx": 258620,
+            "obj": 607306,
+            "mtl": 2923
+          }
+        },
+        {
+          "id": "german-black-forest-cuckoo-clock-workshop-pack/workshop-timber-storage-cabinet",
+          "packId": "german-black-forest-cuckoo-clock-workshop-pack",
+          "packName": "德国黑森林布谷鸟钟工坊 3D 资产包",
+          "slug": "workshop-timber-storage-cabinet",
+          "name": "工坊木材储物柜",
+          "nameEn": "Workshop Timber Storage Cabinet",
+          "description": "工坊木材储物柜（Workshop Timber Storage Cabinet）：开架木柜存放椴木板与原木，顶层摆成品小钟，侧挂凿刀，柜顶有暖光油灯。静态模型，5 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 540.0,
+            "z": 1460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../german-black-forest-cuckoo-clock-workshop-pack/models/workshop-timber-storage-cabinet/workshop-timber-storage-cabinet.png",
+          "formats": {
+            "glb": "../german-black-forest-cuckoo-clock-workshop-pack/models/workshop-timber-storage-cabinet/workshop-timber-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../german-black-forest-cuckoo-clock-workshop-pack/models/workshop-timber-storage-cabinet/workshop-timber-storage-cabinet.fbx",
+            "obj": "../german-black-forest-cuckoo-clock-workshop-pack/models/workshop-timber-storage-cabinet/workshop-timber-storage-cabinet.obj",
+            "mtl": "../german-black-forest-cuckoo-clock-workshop-pack/models/workshop-timber-storage-cabinet/workshop-timber-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187184,
+            "fbx": 96908,
+            "obj": 185775,
+            "mtl": 2024
           }
         }
       ]
