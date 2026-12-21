@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-21T22:45:00.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 190,
-  "modelCount": 2812,
+  "packCount": 191,
+  "modelCount": 2828,
   "formatTotals": {
-    "glb": 2812,
+    "glb": 2828,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2530,
-    "obj": 2530
+    "fbx": 2546,
+    "obj": 2546
   },
   "packs": [
     {
@@ -109860,6 +109860,633 @@
             "fbx": 306028,
             "obj": 560809,
             "mtl": 1677
+          }
+        }
+      ]
+    },
+    {
+      "id": "spanish-toledo-damascene-blade-atelier-pack",
+      "name": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+      "nameEn": "Spanish Toledo Damascene Blade Atelier Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:58 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 75840,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/toledo-stone-charcoal-forge",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "toledo-stone-charcoal-forge",
+          "name": "托莱多砖石炭火锻炉与双动风箱台",
+          "nameEn": "Toledo Stone Charcoal Forge and Double Bellows Bench",
+          "description": "托莱多砖石炭火锻炉与双动风箱台（Toledo Stone Charcoal Forge and Double Bellows Bench）：砖石锻炉坐在灰石底座上，炉口露出炭火，铁皮烟罩接入烟囱；右侧橡木台承托双腔皮老虎风箱，铁管接入炉侧风口。静态模型，93 个部件、15 种 PBR 材质",
+          "category": "锻炉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1940.0,
+            "y": 920.0,
+            "z": 1297.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11412,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/toledo-stone-charcoal-forge.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/toledo-stone-charcoal-forge/toledo-stone-charcoal-forge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/toledo-stone-charcoal-forge/toledo-stone-charcoal-forge.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/toledo-stone-charcoal-forge/toledo-stone-charcoal-forge.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/toledo-stone-charcoal-forge/toledo-stone-charcoal-forge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 737576,
+            "fbx": 491116,
+            "obj": 1083625,
+            "mtl": 2742
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/horned-blacksmith-anvil-stump",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "horned-blacksmith-anvil-stump",
+          "name": "双角锻铁砧、橡木砧墩与铁箍底座",
+          "nameEn": "Horned Blacksmith Anvil on Hooped Oak Stump",
+          "description": "双角锻铁砧、橡木砧墩与铁箍底座（Horned Blacksmith Anvil on Hooped Oak Stump）：橡木砧墩立在厚木底座上，三道铁箍束紧墩身；双角锻砧带平面与砧角，砧面上放着锻锤与火钳。静态模型，22 个部件、6 种 PBR 材质",
+          "category": "铁砧",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 570.0,
+            "z": 970.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/horned-blacksmith-anvil-stump.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/horned-blacksmith-anvil-stump/horned-blacksmith-anvil-stump.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/horned-blacksmith-anvil-stump/horned-blacksmith-anvil-stump.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/horned-blacksmith-anvil-stump/horned-blacksmith-anvil-stump.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/horned-blacksmith-anvil-stump/horned-blacksmith-anvil-stump.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202488,
+            "fbx": 186876,
+            "obj": 501528,
+            "mtl": 1129
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/blade-quenching-oil-trough",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "blade-quenching-oil-trough",
+          "name": "锻剑长条铸铁淬火油槽与提篮架",
+          "nameEn": "Blade Quenching Oil Trough with Basket Rack",
+          "description": "锻剑长条铸铁淬火油槽与提篮架（Blade Quenching Oil Trough with Basket Rack）：长条铸铁油槽架在铁腿上，槽内是深色淬火油；上方铁架吊着提篮，槽沿另靠着备用剑坯。静态模型，45 个部件、6 种 PBR 材质",
+          "category": "淬火",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油、水或碱液为半透明）",
+          "dimensions": {
+            "x": 1760.0,
+            "y": 466.8,
+            "z": 1280.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/blade-quenching-oil-trough.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-quenching-oil-trough/blade-quenching-oil-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-quenching-oil-trough/blade-quenching-oil-trough.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-quenching-oil-trough/blade-quenching-oil-trough.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-quenching-oil-trough/blade-quenching-oil-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287484,
+            "fbx": 218060,
+            "obj": 414323,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/water-powered-grindstone-frame",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "water-powered-grindstone-frame",
+          "name": "脚踏石轮水冷开刃磨剑架",
+          "nameEn": "Foot-Treadle Water-Cooled Grindstone Frame",
+          "description": "脚踏石轮水冷开刃磨剑架（Foot-Treadle Water-Cooled Grindstone Frame）：橡木架承托石质砂轮与铁轴，轮下木槽蓄水；脚踏连杆带动曲柄，托刀架上抵着开刃剑身。静态模型，38 个部件、10 种 PBR 材质",
+          "category": "开刃",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油、水或碱液为半透明）",
+          "dimensions": {
+            "x": 1015.0,
+            "y": 890.0,
+            "z": 972.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/water-powered-grindstone-frame.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/water-powered-grindstone-frame/water-powered-grindstone-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/water-powered-grindstone-frame/water-powered-grindstone-frame.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/water-powered-grindstone-frame/water-powered-grindstone-frame.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/water-powered-grindstone-frame/water-powered-grindstone-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286152,
+            "fbx": 206956,
+            "obj": 425926,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/damascene-gold-inlay-workbench",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "damascene-gold-inlay-workbench",
+          "name": "金银错细工镶嵌工作台与夹具",
+          "nameEn": "Damascene Gold Inlay Workbench and Clamps",
+          "description": "金银错细工镶嵌工作台与夹具（Damascene Gold Inlay Workbench and Clamps）：胡桃木工作台两端装着铁夹，台心发蓝钢板上嵌着金线与银线几何纹，旁有冲子、小锤与金丝线圈。静态模型，42 个部件、13 种 PBR 材质",
+          "category": "镶嵌",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1460.0,
+            "y": 749.2,
+            "z": 975.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4188,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/damascene-gold-inlay-workbench.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-gold-inlay-workbench/damascene-gold-inlay-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-gold-inlay-workbench/damascene-gold-inlay-workbench.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-gold-inlay-workbench/damascene-gold-inlay-workbench.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-gold-inlay-workbench/damascene-gold-inlay-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248860,
+            "fbx": 213788,
+            "obj": 383263,
+            "mtl": 2389
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/steel-crosshatch-engraving-vise",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "steel-crosshatch-engraving-vise",
+          "name": "球形雕刻台虎钳与托莱多钢板夹持座",
+          "nameEn": "Ball Engraving Vise with Toledo Steel Plate Seat",
+          "description": "球形雕刻台虎钳与托莱多钢板夹持座（Ball Engraving Vise with Toledo Steel Plate Seat）：橡木底座上立着铁球台虎钳，钳口夹住刻有交叉线的钢板；座旁木座插着雕刀。静态模型，33 个部件、9 种 PBR 材质",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 440.0,
+            "y": 397.5,
+            "z": 508.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/steel-crosshatch-engraving-vise.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/steel-crosshatch-engraving-vise/steel-crosshatch-engraving-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/steel-crosshatch-engraving-vise/steel-crosshatch-engraving-vise.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/steel-crosshatch-engraving-vise/steel-crosshatch-engraving-vise.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/steel-crosshatch-engraving-vise/steel-crosshatch-engraving-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168936,
+            "fbx": 173148,
+            "obj": 306138,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/gold-wire-spool-burnisher-tray",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "gold-wire-spool-burnisher-tray",
+          "name": "24K 金丝银丝线轴、玛瑙压光刀与小锤托盘",
+          "nameEn": "Gold and Silver Wire Spool Tray with Agate Burnisher",
+          "description": "24K 金丝银丝线轴、玛瑙压光刀与小锤托盘（Gold and Silver Wire Spool Tray with Agate Burnisher）：胡桃木浅盘内放着金丝与银丝线轴、玛瑙压光刀、小锤与镊子，盘沿与底脚连成一体。静态模型，32 个部件、10 种 PBR 材质",
+          "category": "金工",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 540.0,
+            "y": 360.0,
+            "z": 110.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4740,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/gold-wire-spool-burnisher-tray.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/gold-wire-spool-burnisher-tray/gold-wire-spool-burnisher-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/gold-wire-spool-burnisher-tray/gold-wire-spool-burnisher-tray.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/gold-wire-spool-burnisher-tray/gold-wire-spool-burnisher-tray.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/gold-wire-spool-burnisher-tray/gold-wire-spool-burnisher-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 200080,
+            "fbx": 195100,
+            "obj": 422330,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/acid-bluing-patina-hearth-pot",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "acid-bluing-patina-hearth-pot",
+          "name": "铁板发蓝氧化发黑加热灶与碱液锅",
+          "nameEn": "Blade Bluing Hearth Plate and Alkali Pot",
+          "description": "铁板发蓝氧化发黑加热灶与碱液锅（Blade Bluing Hearth Plate and Alkali Pot）：砖石小灶上铺着加热铁板，板上横放发蓝剑身；铁锅盛着碱液，侧板搁着盐碟。静态模型，23 个部件、10 种 PBR 材质",
+          "category": "发蓝",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光；油、水或碱液为半透明）",
+          "dimensions": {
+            "x": 930.0,
+            "y": 612.0,
+            "z": 437.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3236,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/acid-bluing-patina-hearth-pot.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/acid-bluing-patina-hearth-pot/acid-bluing-patina-hearth-pot.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/acid-bluing-patina-hearth-pot/acid-bluing-patina-hearth-pot.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/acid-bluing-patina-hearth-pot/acid-bluing-patina-hearth-pot.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/acid-bluing-patina-hearth-pot/acid-bluing-patina-hearth-pot.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 144252,
+            "fbx": 147820,
+            "obj": 284662,
+            "mtl": 1845
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/rapier-cup-hilt-display-rack",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "rapier-cup-hilt-display-rack",
+          "name": "托莱多篮柄佩剑与长剑立式展示架",
+          "nameEn": "Toledo Cup-Hilt Rapier and Longsword Display Rack",
+          "description": "托莱多篮柄佩剑与长剑立式展示架（Toledo Cup-Hilt Rapier and Longsword Display Rack）：胡桃木立架承托两柄剑：左侧长剑配直护手，右侧篮柄佩剑带杯状护手，剑尖落入黄铜座杯。静态模型，45 个部件、10 种 PBR 材质",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 940.0,
+            "y": 380.0,
+            "z": 1385.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6716,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/rapier-cup-hilt-display-rack.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/rapier-cup-hilt-display-rack/rapier-cup-hilt-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/rapier-cup-hilt-display-rack/rapier-cup-hilt-display-rack.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/rapier-cup-hilt-display-rack/rapier-cup-hilt-display-rack.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/rapier-cup-hilt-display-rack/rapier-cup-hilt-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294864,
+            "fbx": 266348,
+            "obj": 600945,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/blacksmith-tongs-and-hammers-rack",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "blacksmith-tongs-and-hammers-rack",
+          "name": "锻剑火钳、平头锤与圆头锤铁艺挂架",
+          "nameEn": "Blacksmith Tongs and Hammer Iron Rack",
+          "description": "锻剑火钳、平头锤与圆头锤铁艺挂架（Blacksmith Tongs and Hammer Iron Rack）：锻铁立架以横杆与弯钩挂起两把火钳、平头锤与圆头锤，下层横杆搁着冲子与带头锤。静态模型，43 个部件、5 种 PBR 材质",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 340.0,
+            "z": 1160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/blacksmith-tongs-and-hammers-rack.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/blacksmith-tongs-and-hammers-rack/blacksmith-tongs-and-hammers-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/blacksmith-tongs-and-hammers-rack/blacksmith-tongs-and-hammers-rack.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/blacksmith-tongs-and-hammers-rack/blacksmith-tongs-and-hammers-rack.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/blacksmith-tongs-and-hammers-rack/blacksmith-tongs-and-hammers-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279380,
+            "fbx": 241772,
+            "obj": 520562,
+            "mtl": 950
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/blade-fuller-swage-block-stand",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "blade-fuller-swage-block-stand",
+          "name": "血槽成型铁模砧与落锤铁架",
+          "nameEn": "Blade Fuller Swage Block and Drop-Hammer Stand",
+          "description": "血槽成型铁模砧与落锤铁架（Blade Fuller Swage Block and Drop-Hammer Stand）：铁模砧开出血槽凹槽，剑坯卧在槽中；两侧导柱约束落锤，锤头落在模面上。静态模型，23 个部件、8 种 PBR 材质",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 600.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/blade-fuller-swage-block-stand.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-fuller-swage-block-stand/blade-fuller-swage-block-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-fuller-swage-block-stand/blade-fuller-swage-block-stand.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-fuller-swage-block-stand/blade-fuller-swage-block-stand.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/blade-fuller-swage-block-stand/blade-fuller-swage-block-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162560,
+            "fbx": 128012,
+            "obj": 234107,
+            "mtl": 1486
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/hilt-wire-wrapping-jig-bench",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "hilt-wire-wrapping-jig-bench",
+          "name": "剑柄铜丝缠绕与皮革包裹木马凳",
+          "nameEn": "Hilt Wire-Wrapping and Leather Jig Bench",
+          "description": "剑柄铜丝缠绕与皮革包裹木马凳（Hilt Wire-Wrapping and Leather Jig Bench）：橡木马凳上的铁夹固定剑柄芯，柄身缠着铜丝；旁有铜丝线轴、植鞣皮条与锥子。静态模型，32 个部件、8 种 PBR 材质",
+          "category": "剑柄",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 940.0,
+            "y": 262.5,
+            "z": 752.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4052,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/hilt-wire-wrapping-jig-bench.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/hilt-wire-wrapping-jig-bench/hilt-wire-wrapping-jig-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/hilt-wire-wrapping-jig-bench/hilt-wire-wrapping-jig-bench.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/hilt-wire-wrapping-jig-bench/hilt-wire-wrapping-jig-bench.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/hilt-wire-wrapping-jig-bench/hilt-wire-wrapping-jig-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187128,
+            "fbx": 178108,
+            "obj": 357511,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/damascene-shield-plate-easel",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "damascene-shield-plate-easel",
+          "name": "金银错几何纹饰铁盘与盾徽展示画架",
+          "nameEn": "Damascene Shield Plate Display Easel",
+          "description": "金银错几何纹饰铁盘与盾徽展示画架（Damascene Shield Plate Display Easel）：胡桃木画架托板上斜靠发蓝铁盘，盘面嵌金框、银十字与金环；搁板上另立一面小圆盾。静态模型，25 个部件、8 种 PBR 材质",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 640.0,
+            "y": 570.0,
+            "z": 1202.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3304,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/damascene-shield-plate-easel.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-shield-plate-easel/damascene-shield-plate-easel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-shield-plate-easel/damascene-shield-plate-easel.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-shield-plate-easel/damascene-shield-plate-easel.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/damascene-shield-plate-easel/damascene-shield-plate-easel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187676,
+            "fbx": 153052,
+            "obj": 294553,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/charcoal-bunker-and-iron-shovel",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "charcoal-bunker-and-iron-shovel",
+          "name": "木框锻造木炭储料箱与长柄铁铲",
+          "nameEn": "Charcoal Bunker and Long-Handled Iron Shovel",
+          "description": "木框锻造木炭储料箱与长柄铁铲（Charcoal Bunker and Long-Handled Iron Shovel）：橡木炭箱四壁加铁箍，箱内灰床上堆着木炭块；长柄铁铲斜靠箱沿，铲柄搭在箱口。静态模型，39 个部件、6 种 PBR 材质",
+          "category": "燃料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 870.0,
+            "y": 565.0,
+            "z": 918.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/charcoal-bunker-and-iron-shovel.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/charcoal-bunker-and-iron-shovel/charcoal-bunker-and-iron-shovel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/charcoal-bunker-and-iron-shovel/charcoal-bunker-and-iron-shovel.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/charcoal-bunker-and-iron-shovel/charcoal-bunker-and-iron-shovel.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/charcoal-bunker-and-iron-shovel/charcoal-bunker-and-iron-shovel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371040,
+            "fbx": 241580,
+            "obj": 514047,
+            "mtl": 1126
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/sword-balance-testing-stand",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "sword-balance-testing-stand",
+          "name": "剑身重心平衡与弹性校直检测木架",
+          "nameEn": "Sword Balance and Flex Testing Stand",
+          "description": "剑身重心平衡与弹性校直检测木架（Sword Balance and Flex Testing Stand）：双柱木架顶端装着钢制刀口，成品剑横担其上以测重心；底座放着校直直尺与配重铁块。静态模型，20 个部件、8 种 PBR 材质",
+          "category": "检验",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1090.0,
+            "y": 360.0,
+            "z": 764.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2332,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/sword-balance-testing-stand.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/sword-balance-testing-stand/sword-balance-testing-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/sword-balance-testing-stand/sword-balance-testing-stand.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/sword-balance-testing-stand/sword-balance-testing-stand.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/sword-balance-testing-stand/sword-balance-testing-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 141804,
+            "fbx": 115996,
+            "obj": 205822,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "spanish-toledo-damascene-blade-atelier-pack/leather-scabbard-chape-workbench",
+          "packId": "spanish-toledo-damascene-blade-atelier-pack",
+          "packName": "西班牙托莱多锻剑与金银错镶嵌工坊包",
+          "slug": "leather-scabbard-chape-workbench",
+          "name": "剑鞘植鞣皮缝制与黄铜鞘口装配工作台",
+          "nameEn": "Leather Scabbard Sewing and Brass Chape Bench",
+          "description": "剑鞘植鞣皮缝制与黄铜鞘口装配工作台（Leather Scabbard Sewing and Brass Chape Bench）：胡桃木台上铺着植鞣鞘皮与木芯，黄铜鞘口与鞘尾已就位；下层搁着装好的短鞘。静态模型，35 个部件、12 种 PBR 材质",
+          "category": "剑鞘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 680.0,
+            "z": 1000.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3752,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-toledo-damascene-blade-atelier-pack/previews/leather-scabbard-chape-workbench.png",
+          "formats": {
+            "glb": "../spanish-toledo-damascene-blade-atelier-pack/models/leather-scabbard-chape-workbench/leather-scabbard-chape-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-toledo-damascene-blade-atelier-pack/models/leather-scabbard-chape-workbench/leather-scabbard-chape-workbench.fbx",
+            "obj": "../spanish-toledo-damascene-blade-atelier-pack/models/leather-scabbard-chape-workbench/leather-scabbard-chape-workbench.obj",
+            "mtl": "../spanish-toledo-damascene-blade-atelier-pack/models/leather-scabbard-chape-workbench/leather-scabbard-chape-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 244084,
+            "fbx": 184044,
+            "obj": 342669,
+            "mtl": 2210
           }
         }
       ]
