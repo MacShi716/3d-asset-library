@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T17:13:38.178Z",
+  "generatedAt": "2026-12-21T17:49:54.518Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 167,
-  "modelCount": 2444,
+  "packCount": 168,
+  "modelCount": 2460,
   "formatTotals": {
-    "glb": 2444,
+    "glb": 2460,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2162,
-    "obj": 2162
+    "fbx": 2178,
+    "obj": 2178
   },
   "packs": [
     {
@@ -95439,6 +95439,633 @@
             "fbx": 228316,
             "obj": 467108,
             "mtl": 1305
+          }
+        }
+      ]
+    },
+    {
+      "id": "italian-violin-lutherie-workshop-pack",
+      "name": "意大利提琴制作工坊 3D 资产包",
+      "nameEn": "Italian Violin Lutherie Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:49 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 124278,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "italian-violin-lutherie-workshop-pack/luthier-hardwood-workbench",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "luthier-hardwood-workbench",
+          "name": "制琴师硬木工作台",
+          "nameEn": "Luthier Hardwood Workbench",
+          "description": "制琴师硬木工作台（Luthier Hardwood Workbench）：硬木制琴工作台带前虎钳与下层搁板，台面放云杉面板坯、枫木背板坯、小刨、刻刀与胶杯，搁板上有工具盒与半成品琴身。静态模型，39 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 1028.0,
+            "z": 955.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/luthier-hardwood-workbench/luthier-hardwood-workbench.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/luthier-hardwood-workbench/luthier-hardwood-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/luthier-hardwood-workbench/luthier-hardwood-workbench.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/luthier-hardwood-workbench/luthier-hardwood-workbench.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/luthier-hardwood-workbench/luthier-hardwood-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 405684,
+            "fbx": 272636,
+            "obj": 500004,
+            "mtl": 2402
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/rib-bending-iron-station",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "rib-bending-iron-station",
+          "name": "侧板弯板烫斗台",
+          "nameEn": "Rib Bending Iron Station",
+          "description": "侧板弯板烫斗台（Rib Bending Iron Station）：弯板工作台中央立着发热弯板铁，旁边有上下 bout 与 C 型侧板模具、枫木侧板条、木夹与湿海绵杯。静态模型，30 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "加工",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1279.8,
+            "y": 679.8,
+            "z": 1299.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10984,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/rib-bending-iron-station/rib-bending-iron-station.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/rib-bending-iron-station/rib-bending-iron-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/rib-bending-iron-station/rib-bending-iron-station.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/rib-bending-iron-station/rib-bending-iron-station.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/rib-bending-iron-station/rib-bending-iron-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1130288,
+            "fbx": 514012,
+            "obj": 1120722,
+            "mtl": 2036
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/body-mold-and-clamp-set",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "body-mold-and-clamp-set",
+          "name": "琴身内模与夹具组",
+          "nameEn": "Body Mold and Clamp Set",
+          "description": "琴身内模与夹具组（Body Mold and Clamp Set）：木底板上放着小提琴内模、角木与端木，外围一圈枫木侧板，四周用线轴夹固定，旁边有木楔与胶刷。静态模型，48 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 520.0,
+            "z": 125.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4504,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/body-mold-and-clamp-set/body-mold-and-clamp-set.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/body-mold-and-clamp-set/body-mold-and-clamp-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/body-mold-and-clamp-set/body-mold-and-clamp-set.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/body-mold-and-clamp-set/body-mold-and-clamp-set.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/body-mold-and-clamp-set/body-mold-and-clamp-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 339184,
+            "fbx": 260236,
+            "obj": 422650,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/scroll-carving-vise",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "scroll-carving-vise",
+          "name": "琴头涡卷雕刻虎钳",
+          "nameEn": "Scroll Carving Vise",
+          "description": "琴头涡卷雕刻虎钳（Scroll Carving Vise）：木虎钳夹着枫木琴颈与涡卷坯，钳口座垫皮革，底座上放雕刻刀与木屑托盘。静态模型，26 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 453.2,
+            "y": 449.5,
+            "z": 586.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/scroll-carving-vise/scroll-carving-vise.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/scroll-carving-vise/scroll-carving-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/scroll-carving-vise/scroll-carving-vise.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/scroll-carving-vise/scroll-carving-vise.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/scroll-carving-vise/scroll-carving-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1122516,
+            "fbx": 500364,
+            "obj": 1106437,
+            "mtl": 1325
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/purfling-cutter-gouge-rack",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "purfling-cutter-gouge-rack",
+          "name": "镶线槽刀与圆凿工具架",
+          "nameEn": "Purfling Cutter and Gouge Rack",
+          "description": "镶线槽刀与圆凿工具架（Purfling Cutter and Gouge Rack）：立式木架挂着镶线槽刀、线勒子、圆凿、刻刀与刮刀，下层放乌木与骨镶线条、油石与磨刀油。静态模型，42 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 779.9,
+            "y": 219.9,
+            "z": 749.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10032,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/purfling-cutter-gouge-rack/purfling-cutter-gouge-rack.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/purfling-cutter-gouge-rack/purfling-cutter-gouge-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/purfling-cutter-gouge-rack/purfling-cutter-gouge-rack.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/purfling-cutter-gouge-rack/purfling-cutter-gouge-rack.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/purfling-cutter-gouge-rack/purfling-cutter-gouge-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1033532,
+            "fbx": 524348,
+            "obj": 1032539,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/natural-varnish-bottle-brush-rack",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "natural-varnish-bottle-brush-rack",
+          "name": "天然清漆瓶与画刷架",
+          "nameEn": "Natural Varnish Bottle and Brush Rack",
+          "description": "天然清漆瓶与画刷架（Natural Varnish Bottle and Brush Rack）：三层木架摆放琥珀色天然清漆与油料玻璃瓶，顶层插着一排画刷，下层有调色板与研磨杵。静态模型，67 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "涂装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 280.0,
+            "z": 730.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/natural-varnish-bottle-brush-rack/natural-varnish-bottle-brush-rack.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/natural-varnish-bottle-brush-rack/natural-varnish-bottle-brush-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/natural-varnish-bottle-brush-rack/natural-varnish-bottle-brush-rack.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/natural-varnish-bottle-brush-rack/natural-varnish-bottle-brush-rack.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/natural-varnish-bottle-brush-rack/natural-varnish-bottle-brush-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 261328,
+            "fbx": 287724,
+            "obj": 331571,
+            "mtl": 2401
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/hide-glue-warming-station",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "hide-glue-warming-station",
+          "name": "骨胶温热锅台",
+          "nameEn": "Hide Glue Warming Station",
+          "description": "骨胶温热锅台（Hide Glue Warming Station）：小工作台上有铁炉与黄铜隔水胶锅，锅内是温热骨胶，旁边有胶刷、胶粒铁盒、温度计与揩布。静态模型，32 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "胶合",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 919.8,
+            "y": 579.8,
+            "z": 1199.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10962,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/hide-glue-warming-station/hide-glue-warming-station.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/hide-glue-warming-station/hide-glue-warming-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/hide-glue-warming-station/hide-glue-warming-station.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/hide-glue-warming-station/hide-glue-warming-station.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/hide-glue-warming-station/hide-glue-warming-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1127544,
+            "fbx": 531484,
+            "obj": 1118826,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/neck-fingerboard-clamp-rack",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "neck-fingerboard-clamp-rack",
+          "name": "琴颈与指板夹持架",
+          "nameEn": "Neck and Fingerboard Clamp Rack",
+          "description": "琴颈与指板夹持架（Neck and Fingerboard Clamp Rack）：木架上钩挂三支带涡卷的枫木琴颈，中档夹着三条乌木指板，底座放弦枕与尾枕坯。静态模型，32 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 320.0,
+            "z": 985.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/neck-fingerboard-clamp-rack/neck-fingerboard-clamp-rack.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/neck-fingerboard-clamp-rack/neck-fingerboard-clamp-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/neck-fingerboard-clamp-rack/neck-fingerboard-clamp-rack.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/neck-fingerboard-clamp-rack/neck-fingerboard-clamp-rack.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/neck-fingerboard-clamp-rack/neck-fingerboard-clamp-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286140,
+            "fbx": 201884,
+            "obj": 326390,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/violin-varnish-drying-rack",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "violin-varnish-drying-rack",
+          "name": "提琴油漆晾干吊架",
+          "nameEn": "Violin Varnish Drying Rack",
+          "description": "提琴油漆晾干吊架（Violin Varnish Drying Rack）：立式木吊架用黄铜钩挂着三把上漆小提琴，底部有接漆托盘与标签牌。静态模型，67 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "涂装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 1565.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/violin-varnish-drying-rack/violin-varnish-drying-rack.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/violin-varnish-drying-rack/violin-varnish-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/violin-varnish-drying-rack/violin-varnish-drying-rack.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/violin-varnish-drying-rack/violin-varnish-drying-rack.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/violin-varnish-drying-rack/violin-varnish-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 484224,
+            "fbx": 376972,
+            "obj": 612287,
+            "mtl": 2221
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/bridge-fitting-wooden-anvil",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "bridge-fitting-wooden-anvil",
+          "name": "琴码修整木砧",
+          "nameEn": "Bridge Fitting Wooden Anvil",
+          "description": "琴码修整木砧（Bridge Fitting Wooden Anvil）：硬木砧座上放着枫木琴码坯，旁边有修码刀、锉刀、砂纸、铅笔与黄铜样板。静态模型，18 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "装配",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 536.1,
+            "y": 319.9,
+            "z": 203.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/bridge-fitting-wooden-anvil/bridge-fitting-wooden-anvil.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/bridge-fitting-wooden-anvil/bridge-fitting-wooden-anvil.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/bridge-fitting-wooden-anvil/bridge-fitting-wooden-anvil.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/bridge-fitting-wooden-anvil/bridge-fitting-wooden-anvil.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/bridge-fitting-wooden-anvil/bridge-fitting-wooden-anvil.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 733760,
+            "fbx": 314652,
+            "obj": 709003,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/soundpost-setter-caliper-stand",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "soundpost-setter-caliper-stand",
+          "name": "音柱安装器与厚薄卡尺架",
+          "nameEn": "Soundpost Setter and Caliper Stand",
+          "description": "音柱安装器与厚薄卡尺架（Soundpost Setter and Caliper Stand）：立架上挂着 S 形音柱安装器与厚薄卡尺，搁板排列云杉音柱坯，旁边有音柱刀、反光镜与小灯。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "装配",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 619.9,
+            "y": 279.9,
+            "z": 509.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/soundpost-setter-caliper-stand/soundpost-setter-caliper-stand.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/soundpost-setter-caliper-stand/soundpost-setter-caliper-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/soundpost-setter-caliper-stand/soundpost-setter-caliper-stand.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/soundpost-setter-caliper-stand/soundpost-setter-caliper-stand.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/soundpost-setter-caliper-stand/soundpost-setter-caliper-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 977352,
+            "fbx": 432124,
+            "obj": 957383,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/bow-rehairing-workbench",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "bow-rehairing-workbench",
+          "name": "弓毛更换工作台",
+          "nameEn": "Bow Rehairing Workbench",
+          "description": "弓毛更换工作台（Bow Rehairing Workbench）：工作台上放着琴弓杆、弓毛束、乌木楔、切毛刀、松香与骨梳，下层搁板有备用弓枕与弓毛。静态模型，27 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1359.8,
+            "y": 639.8,
+            "z": 957.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/bow-rehairing-workbench/bow-rehairing-workbench.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/bow-rehairing-workbench/bow-rehairing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/bow-rehairing-workbench/bow-rehairing-workbench.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/bow-rehairing-workbench/bow-rehairing-workbench.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/bow-rehairing-workbench/bow-rehairing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1129008,
+            "fbx": 490380,
+            "obj": 1109043,
+            "mtl": 2035
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/finished-violin-display-stand",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "finished-violin-display-stand",
+          "name": "成品小提琴展示架",
+          "nameEn": "Finished Violin Display Stand",
+          "description": "成品小提琴展示架（Finished Violin Display Stand）：硬木立柱展示架托着一把琥珀漆成品小提琴，底座斜靠一把琴弓，前方有黄铜铭牌。静态模型，27 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 419.9,
+            "y": 319.9,
+            "z": 1063.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10956,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/finished-violin-display-stand/finished-violin-display-stand.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/finished-violin-display-stand/finished-violin-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/finished-violin-display-stand/finished-violin-display-stand.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/finished-violin-display-stand/finished-violin-display-stand.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/finished-violin-display-stand/finished-violin-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1135384,
+            "fbx": 524124,
+            "obj": 1136519,
+            "mtl": 2046
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/spruce-maple-plate-seasoning-rack",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "spruce-maple-plate-seasoning-rack",
+          "name": "云杉枫木音板风干架",
+          "nameEn": "Spruce and Maple Plate Seasoning Rack",
+          "description": "云杉枫木音板风干架（Spruce and Maple Plate Seasoning Rack）：多层木架立放云杉面板与枫木背板，底部有原木坯与纸标签，便于自然风干。静态模型，21 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 480.0,
+            "z": 1445.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/spruce-maple-plate-seasoning-rack/spruce-maple-plate-seasoning-rack.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/spruce-maple-plate-seasoning-rack/spruce-maple-plate-seasoning-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/spruce-maple-plate-seasoning-rack/spruce-maple-plate-seasoning-rack.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/spruce-maple-plate-seasoning-rack/spruce-maple-plate-seasoning-rack.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/spruce-maple-plate-seasoning-rack/spruce-maple-plate-seasoning-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286584,
+            "fbx": 190812,
+            "obj": 401640,
+            "mtl": 1505
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/luthier-drawer-tool-cabinet",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "luthier-drawer-tool-cabinet",
+          "name": "制琴师抽屉工具柜",
+          "nameEn": "Luthier Drawer Tool Cabinet",
+          "description": "制琴师抽屉工具柜（Luthier Drawer Tool Cabinet）：五斗硬木工具柜带黄铜拉手，柜顶放小刨、木槌、钢角尺、云杉薄板与油瓶。静态模型，20 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 959.9,
+            "y": 517.7,
+            "z": 1467.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/luthier-drawer-tool-cabinet/luthier-drawer-tool-cabinet.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/luthier-drawer-tool-cabinet/luthier-drawer-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/luthier-drawer-tool-cabinet/luthier-drawer-tool-cabinet.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/luthier-drawer-tool-cabinet/luthier-drawer-tool-cabinet.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/luthier-drawer-tool-cabinet/luthier-drawer-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1116488,
+            "fbx": 491388,
+            "obj": 1120795,
+            "mtl": 1322
+          }
+        },
+        {
+          "id": "italian-violin-lutherie-workshop-pack/hard-case-packing-bench",
+          "packId": "italian-violin-lutherie-workshop-pack",
+          "packName": "意大利提琴制作工坊 3D 资产包",
+          "slug": "hard-case-packing-bench",
+          "name": "硬壳琴盒与打包台",
+          "nameEn": "Hard Case and Packing Bench",
+          "description": "硬壳琴盒与打包台（Hard Case and Packing Bench）：打包台上打开一只皮革硬壳琴盒，内衬软布并放入成品小提琴与琴弓，旁边有绸袋、包装纸与胶带，下层放备用琴盒。静态模型，36 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 729.6,
+            "z": 1235.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3820,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../italian-violin-lutherie-workshop-pack/models/hard-case-packing-bench/hard-case-packing-bench.png",
+          "formats": {
+            "glb": "../italian-violin-lutherie-workshop-pack/models/hard-case-packing-bench/hard-case-packing-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../italian-violin-lutherie-workshop-pack/models/hard-case-packing-bench/hard-case-packing-bench.fbx",
+            "obj": "../italian-violin-lutherie-workshop-pack/models/hard-case-packing-bench/hard-case-packing-bench.obj",
+            "mtl": "../italian-violin-lutherie-workshop-pack/models/hard-case-packing-bench/hard-case-packing-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 315364,
+            "fbx": 221068,
+            "obj": 358361,
+            "mtl": 2218
           }
         }
       ]
