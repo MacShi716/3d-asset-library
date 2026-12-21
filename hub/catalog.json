@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T22:16:49.888967Z",
+  "generatedAt": "2026-12-21T22:45:00.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 188,
-  "modelCount": 2780,
+  "packCount": 191,
+  "modelCount": 2828,
   "formatTotals": {
-    "glb": 2780,
+    "glb": 2828,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2498,
-    "obj": 2498
+    "fbx": 2546,
+    "obj": 2546
   },
   "packs": [
     {
@@ -107979,6 +107979,1887 @@
             "fbx": 234876,
             "obj": 384955,
             "mtl": 1128
+          }
+        }
+      ]
+    },
+    {
+      "id": "persian-isfahan-carpet-weaving-workshop-pack",
+      "name": "波斯伊斯法罕手工地毯织造工坊包",
+      "nameEn": "Persian Isfahan Carpet Weaving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 06:20 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 75108,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/upright-persian-carpet-weaving-loom",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "upright-persian-carpet-weaving-loom",
+          "name": "立式核桃木波斯地毯织机与半成品徽章地毯",
+          "nameEn": "Upright Persian Carpet Weaving Loom",
+          "description": "立式核桃木波斯地毯织机与半成品徽章地毯（Upright Persian Carpet Weaving Loom）：立式核桃木地毯织机张着丝经，筘与综杆压在半成品伊斯法罕徽章纹样上，机前连着织匠长凳，侧架挂着茜草红、靛青与藏红花线轴。静态模型，416 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "织造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1766.0,
+            "y": 1026.0,
+            "z": 1800.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/upright-persian-carpet-weaving-loom.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 629284,
+            "fbx": 1032156,
+            "obj": 556807,
+            "mtl": 2217
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/copper-natural-dye-cauldron-hearth",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "copper-natural-dye-cauldron-hearth",
+          "name": "砖砌釉面砖灶台与茜草靛青红铜染锅",
+          "nameEn": "Brick Tile Hearth with Madder and Indigo Copper Cauldrons",
+          "description": "砖砌釉面砖灶台与茜草靛青红铜染锅（Brick Tile Hearth with Madder and Indigo Copper Cauldrons）：砖砌灶台正面贴着绿松石与象牙白釉砖，炉口炭火上坐着两口锻打红铜染锅，一锅茜草红、一锅靛青，锅沿搭着木柄铜勺。静态模型，193 个部件、17 种 PBR 材质（含 2 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1560.0,
+            "y": 970.0,
+            "z": 1390.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/copper-natural-dye-cauldron-hearth.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 363012,
+            "fbx": 542764,
+            "obj": 411628,
+            "mtl": 3118
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/dyed-wool-skein-sun-drying-frame",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "dyed-wool-skein-sun-drying-frame",
+          "name": "多色天然染色羊毛绞线木质晾晒架",
+          "nameEn": "Dyed Wool Skein Sun-Drying Frame",
+          "description": "多色天然染色羊毛绞线木质晾晒架（Dyed Wool Skein Sun-Drying Frame）：核桃木晾晒架三根横杆上挂着茜草红、靛青、藏红花金、象牙白与绿松石色的羊毛绞线，在阳光下成排滴干。静态模型，35 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1520.0,
+            "y": 539.0,
+            "z": 1550.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4656,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/dyed-wool-skein-sun-drying-frame.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189704,
+            "fbx": 206492,
+            "obj": 376817,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/carpet-beater-comb-and-shears-rack",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "carpet-beater-comb-and-shears-rack",
+          "name": "铁质打纬重梳、弯剪与割绒钩刀木挂架",
+          "nameEn": "Iron Beater Comb, Shears and Pile-Knife Rack",
+          "description": "铁质打纬重梳、弯剪与割绒钩刀木挂架（Iron Beater Comb, Shears and Pile-Knife Rack）：立式木挂架上挂着沉重的铁质打纬梳、交叉弯剪和割绒钩刀，下层搁板上还放着一把备用梳和黄铜压锤。静态模型，74 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 250.0,
+            "z": 1510.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4056,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/carpet-beater-comb-and-shears-rack.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220364,
+            "fbx": 283404,
+            "obj": 340250,
+            "mtl": 2761
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/talim-knot-pattern-graph-lectern",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "talim-knot-pattern-graph-lectern",
+          "name": "手绘地毯方格纹样图谱（Talim）木制斜谱架",
+          "nameEn": "Talim Knot-Pattern Graph Lectern",
+          "description": "手绘地毯方格纹样图谱（Talim）木制斜谱架（Talim Knot-Pattern Graph Lectern）：斜面木谱架上铺着手绘地毯方格图谱，徽章纹样按结分色，架唇放着墨水瓶、芦杆笔和黄铜镇纸。静态模型，372 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "图谱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 680.0,
+            "y": 570.4,
+            "z": 1130.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/talim-knot-pattern-graph-lectern.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 550936,
+            "fbx": 952588,
+            "obj": 530252,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/rolled-isfahan-silk-carpet-display-rack",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "rolled-isfahan-silk-carpet-display-rack",
+          "name": "波斯伊斯法罕丝毛地毯卷立式展示架",
+          "nameEn": "Rolled Isfahan Silk Carpet Display Rack",
+          "description": "波斯伊斯法罕丝毛地毯卷立式展示架（Rolled Isfahan Silk Carpet Display Rack）：立式木架的弧形托上叠放四卷伊斯法罕丝毛地毯，卷端露出徽章纹样，最下一卷展开一截纹样毯头。静态模型，153 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 439.5,
+            "z": 1430.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/rolled-isfahan-silk-carpet-display-rack.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342504,
+            "fbx": 458076,
+            "obj": 424774,
+            "mtl": 1859
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/pomegranate-madder-saffron-dye-sacks",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "pomegranate-madder-saffron-dye-sacks",
+          "name": "石榴皮、茜草根与藏红花天然染料麻袋木台",
+          "nameEn": "Pomegranate, Madder and Saffron Dye Sacks",
+          "description": "石榴皮、茜草根与藏红花天然染料麻袋木台（Pomegranate, Madder and Saffron Dye Sacks）：核桃木工作台上立着三只麻袋，分别装着石榴皮、茜草根和藏红花，台面散着石榴、铜碗和木柄舀勺。静态模型，55 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 700.0,
+            "z": 1073.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/pomegranate-madder-saffron-dye-sacks.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241408,
+            "fbx": 284108,
+            "obj": 472209,
+            "mtl": 2756
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/wooden-spindle-and-yarn-ball-basket",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "wooden-spindle-and-yarn-ball-basket",
+          "name": "手工纺锤与多色毛线球编织圆筐",
+          "nameEn": "Wooden Spindle and Yarn-Ball Basket",
+          "description": "手工纺锤与多色毛线球编织圆筐（Wooden Spindle and Yarn-Ball Basket）：箍着木圈的圆筐里堆着茜草红、靛青、藏红花与象牙白色的毛线球，几支带纺轮的手工纺锤插在线团里。静态模型，40 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "纺纱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 449.0,
+            "y": 440.0,
+            "z": 464.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/wooden-spindle-and-yarn-ball-basket.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190656,
+            "fbx": 220652,
+            "obj": 387264,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/weavers-low-wooden-bench-and-cushion",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "weavers-low-wooden-bench-and-cushion",
+          "name": "织毯匠人带织锦坐垫的实木长凳",
+          "nameEn": "Weaver's Low Wooden Bench and Brocade Cushion",
+          "description": "织毯匠人带织锦坐垫的实木长凳（Weaver's Low Wooden Bench and Brocade Cushion）：低矮核桃木长凳上铺着伊斯法罕纹样织锦坐垫，一端靠着靛蓝靠枕，凳边连着一只小踏脚凳。静态模型，191 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1370.0,
+            "y": 600.0,
+            "z": 555.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/weavers-low-wooden-bench-and-cushion.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 356208,
+            "fbx": 531148,
+            "obj": 410080,
+            "mtl": 1681
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/turquoise-tiled-carpet-washing-basin",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "turquoise-tiled-carpet-washing-basin",
+          "name": "绿松石釉砖庭院地毯漂洗石槽与木刮板",
+          "nameEn": "Turquoise-Tiled Courtyard Carpet Washing Basin",
+          "description": "绿松石釉砖庭院地毯漂洗石槽与木刮板（Turquoise-Tiled Courtyard Carpet Washing Basin）：庭院石槽内外贴着绿松石与象牙白釉砖，槽中盛着漂洗水，槽沿搭着一角徽章纹样毯和一把木刮板。静态模型，318 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 951.5,
+            "z": 500.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3944,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/turquoise-tiled-carpet-washing-basin.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 470088,
+            "fbx": 785324,
+            "obj": 395276,
+            "mtl": 2404
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/horizontal-pile-shearing-inspection-table",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "horizontal-pile-shearing-inspection-table",
+          "name": "地毯成品平剪与修边检验木工作台",
+          "nameEn": "Horizontal Pile Shearing and Inspection Table",
+          "description": "地毯成品平剪与修边检验木工作台（Horizontal Pile Shearing and Inspection Table）：宽木台上平铺着待修的伊斯法罕地毯，台上放着平剪铁剪、黄铜直尺和一排剪下的绒头。静态模型，286 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "整修",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 860.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4160,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/horizontal-pile-shearing-inspection-table.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 442680,
+            "fbx": 726252,
+            "obj": 405712,
+            "mtl": 2396
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/brass-samovar-tea-service-low-table",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "brass-samovar-tea-service-low-table",
+          "name": "工坊待客黄铜俄式茶炊与彩绘茶杯矮桌",
+          "nameEn": "Brass Samovar Tea Service on a Low Table",
+          "description": "工坊待客黄铜俄式茶炊与彩绘茶杯矮桌（Brass Samovar Tea Service on a Low Table）：矮木桌上铺着小毯和黄铜托盘，盘上立着带烟囱的俄式黄铜茶炊，旁边是彩绘茶杯和糖罐。静态模型，162 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "待客",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 923.8,
+            "y": 720.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/brass-samovar-tea-service-low-table.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 356336,
+            "fbx": 496364,
+            "obj": 465898,
+            "mtl": 2941
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/yarn-winding-swift-and-bobbin-stand",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "yarn-winding-swift-and-bobbin-stand",
+          "name": "伞形木绕线架与彩线筒立式木座",
+          "nameEn": "Umbrella Yarn Swift and Bobbin Stand",
+          "description": "伞形木绕线架与彩线筒立式木座（Umbrella Yarn Swift and Bobbin Stand）：伞形木绕线架撑开茜草红与靛青线笼，侧座上插着一排彩线筒，一根纱线从线笼牵到线筒上。静态模型，38 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "绕线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 895.0,
+            "y": 480.0,
+            "z": 1246.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/yarn-winding-swift-and-bobbin-stand.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 174100,
+            "fbx": 200476,
+            "obj": 322203,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/tassel-fringe-twisting-and-binding-bench",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "tassel-fringe-twisting-and-binding-bench",
+          "name": "地毯流苏穗子搓捻与锁边木夹台",
+          "nameEn": "Tassel Fringe Twisting and Binding Bench",
+          "description": "地毯流苏穗子搓捻与锁边木夹台（Tassel Fringe Twisting and Binding Bench）：木夹台上压着地毯边，铁夹锁住毯边，一排彩色流苏穗垂在台前，旁边是锁边线轴和铁钩。静态模型，249 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "流苏",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 550.0,
+            "z": 870.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/tassel-fringe-twisting-and-binding-bench.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402248,
+            "fbx": 647452,
+            "obj": 386862,
+            "mtl": 2759
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/silk-warp-thread-storage-cubby-cabinet",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "silk-warp-thread-storage-cubby-cabinet",
+          "name": "丝经线与彩纬线多格木质分类柜",
+          "nameEn": "Silk Warp and Weft Thread Cubby Cabinet",
+          "description": "丝经线与彩纬线多格木质分类柜（Silk Warp and Weft Thread Cubby Cabinet）：多格核桃木柜每一格都躺着一轴线筒，颜色按茜草红、靛青、藏红花金、象牙白和绿松石分开。静态模型，66 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "储线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1020.0,
+            "y": 440.0,
+            "z": 1500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5788,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/silk-warp-thread-storage-cubby-cabinet.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270276,
+            "fbx": 305868,
+            "obj": 486770,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/arched-wall-hanging-rug-sample-frame",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "arched-wall-hanging-rug-sample-frame",
+          "name": "拱形木框手工波斯纹样小毯挂架",
+          "nameEn": "Arched Frame for a Hand-Knotted Rug Sample",
+          "description": "拱形木框手工波斯纹样小毯挂架（Arched Frame for a Hand-Knotted Rug Sample）：带黄铜顶珠的拱形木框立在地上，框内挂着一幅小型伊斯法罕徽章纹样毯，下沿垂着流苏。静态模型，382 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "挂毯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 180.0,
+            "z": 1790.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/arched-wall-hanging-rug-sample-frame.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 575464,
+            "fbx": 944588,
+            "obj": 506950,
+            "mtl": 1860
+          }
+        }
+      ]
+    },
+    {
+      "id": "florentine-bookbinding-leathercraft-atelier-pack",
+      "name": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+      "nameEn": "Florentine Hand Bookbinding and Leathercraft Atelier Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:29 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 79860,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/cast-iron-standing-book-press",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "cast-iron-standing-book-press",
+          "name": "铸铁立式大螺杆古籍压书机",
+          "nameEn": "Cast-Iron Standing Book Press",
+          "description": "铸铁立式大螺杆古籍压书机（Cast-Iron Standing Book Press）：黑漆铸铁立柱与顶梁承托大螺杆，木柄横杆可旋压，下压板压着三册烫金皮革精装书与护板。静态模型，64 个部件、11 种 PBR 材质",
+          "category": "压书",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 630.0,
+            "y": 500.0,
+            "z": 1302.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/cast-iron-standing-book-press.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-standing-book-press/cast-iron-standing-book-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 587072,
+            "fbx": 447980,
+            "obj": 954806,
+            "mtl": 2061
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wooden-signature-sewing-frame",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wooden-signature-sewing-frame",
+          "name": "榉木书帖锁线穿麻绳装订架",
+          "nameEn": "Wooden Signature Sewing Frame",
+          "description": "榉木书帖锁线穿麻绳装订架（Wooden Signature Sewing Frame）：榉木底盘与双柱顶梁绷着五道麻绳，书帖靠在绳上待锁，底座放着线轴、缝针与锥座。静态模型，35 个部件、8 种 PBR 材质",
+          "category": "锁线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 280.0,
+            "z": 495.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wooden-signature-sewing-frame.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-signature-sewing-frame/wooden-signature-sewing-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225712,
+            "fbx": 180524,
+            "obj": 256178,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-gold-tooling-stove-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-gold-tooling-stove-rack",
+          "name": "黄铜烫金花轮加热炉与滚轮架",
+          "nameEn": "Brass Gold-Tooling Stove and Roll Rack",
+          "description": "黄铜烫金花轮加热炉与滚轮架（Brass Gold-Tooling Stove and Roll Rack）：小铁炉带烟囱与炉口余火，黄铜热板上放着花丝刀与烫金工具，右侧木架搁着花轮与挂具。静态模型，43 个部件、9 种 PBR 材质",
+          "category": "烫金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 640.0,
+            "y": 340.0,
+            "z": 470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3876,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-gold-tooling-stove-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-gold-tooling-stove-rack/brass-gold-tooling-stove-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253504,
+            "fbx": 211532,
+            "obj": 295716,
+            "mtl": 1681
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/paper-marbling-trough-combs",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "paper-marbling-trough-combs",
+          "name": "佛罗伦萨大理石纹浮水拓印槽与木梳架",
+          "nameEn": "Florentine Paper-Marbling Trough and Comb Rack",
+          "description": "佛罗伦萨大理石纹浮水拓印槽与木梳架（Florentine Paper-Marbling Trough and Comb Rack）：胡桃木拓印槽盛着胶矾水与红蓝绿金纹样，后沿木梳架挂着齿梳，侧板晾着一张大理石纹纸。静态模型，63 个部件、11 种 PBR 材质",
+          "category": "拓印",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 925.5,
+            "y": 447.5,
+            "z": 332.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3780,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/paper-marbling-trough-combs.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/paper-marbling-trough-combs/paper-marbling-trough-combs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294456,
+            "fbx": 265852,
+            "obj": 298843,
+            "mtl": 2066
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/cast-iron-board-shear-cutter",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "cast-iron-board-shear-cutter",
+          "name": "铸铁重型书板裁纸铡刀台",
+          "nameEn": "Cast-Iron Board Shear Cutter",
+          "description": "铸铁重型书板裁纸铡刀台（Cast-Iron Board Shear Cutter）：铸铁台面与四腿承托铡刀臂，钢刃与黄铜压纸螺杆就位，台上叠着书板，前侧接屑盘收着裁边。静态模型，29 个部件、9 种 PBR 材质",
+          "category": "裁切",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 1008.0,
+            "y": 620.0,
+            "z": 808.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/cast-iron-board-shear-cutter.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/cast-iron-board-shear-cutter/cast-iron-board-shear-cutter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302676,
+            "fbx": 186700,
+            "obj": 337288,
+            "mtl": 1684
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/leather-paring-marble-workbench",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "leather-paring-marble-workbench",
+          "name": "小牛皮削薄大理石板与装帧工作台",
+          "nameEn": "Leather-Paring Marble Workbench",
+          "description": "小牛皮削薄大理石板与装帧工作台（Leather-Paring Marble Workbench）：胡桃木工作台面嵌着大理石削皮板，板上铺着植鞣小牛皮，旁有削皮刀、骨刀与黄铜压铁，下层搁着皮卷。静态模型，30 个部件、13 种 PBR 材质",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 730.0,
+            "z": 926.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/leather-paring-marble-workbench.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/leather-paring-marble-workbench/leather-paring-marble-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 288532,
+            "fbx": 184636,
+            "obj": 303685,
+            "mtl": 2418
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wooden-lying-press-and-plough",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wooden-lying-press-and-plough",
+          "name": "双螺杆木质夹书机与切边刨架",
+          "nameEn": "Wooden Lying Press and Plough",
+          "description": "双螺杆木质夹书机与切边刨架（Wooden Lying Press and Plough）：双颊榉木夹书机以两根木螺杆夹紧烫金皮面书芯，顶上坐着切边刨与钢刃。静态模型，44 个部件、8 种 PBR 材质",
+          "category": "夹书",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 340.0,
+            "z": 380.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wooden-lying-press-and-plough.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wooden-lying-press-and-plough/wooden-lying-press-and-plough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342508,
+            "fbx": 284428,
+            "obj": 543792,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-letterpress-type-cabinet",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-letterpress-type-cabinet",
+          "name": "烫金黄铜活字与字夹抽屉木柜",
+          "nameEn": "Brass Letterpress Type Cabinet",
+          "description": "烫金黄铜活字与字夹抽屉木柜（Brass Letterpress Type Cabinet）：胡桃木多屉柜配黄铜拉手，一只抽屉拉开露出黄铜活字，柜顶放着字夹与分格活字盘。静态模型，63 个部件、5 种 PBR 材质",
+          "category": "活字",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 740.0,
+            "y": 675.0,
+            "z": 1066.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-letterpress-type-cabinet.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-letterpress-type-cabinet/brass-letterpress-type-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 557484,
+            "fbx": 336268,
+            "obj": 607115,
+            "mtl": 959
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/gilded-folio-lectern-display",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "gilded-folio-lectern-display",
+          "name": "文艺复兴鎏金皮革精装古籍展示阅书台",
+          "nameEn": "Gilded Folio Lectern Display",
+          "description": "文艺复兴鎏金皮革精装古籍展示阅书台（Gilded Folio Lectern Display）：胡桃木阅书台立柱饰鎏金环箍，斜面上展开勃艮第皮革精装对开本，封面有鎏金框与黄铜书扣。静态模型，24 个部件、7 种 PBR 材质",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 431.9,
+            "z": 1043.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/gilded-folio-lectern-display.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/gilded-folio-lectern-display/gilded-folio-lectern-display.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234012,
+            "fbx": 179244,
+            "obj": 334868,
+            "mtl": 1333
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/book-spine-backing-press",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "book-spine-backing-press",
+          "name": "书脊起脊敲打铁夹钳与铜锤台",
+          "nameEn": "Book Spine Backing Press and Hammer Bench",
+          "description": "书脊起脊敲打铁夹钳与铜锤台（Book Spine Backing Press and Hammer Bench）：木台面上铁夹钳夹住书芯露出书脊，旁放黄铜起脊锤、铁锤与骨刀。静态模型，23 个部件、10 种 PBR 材质",
+          "category": "起脊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 400.0,
+            "z": 285.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/book-spine-backing-press.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/book-spine-backing-press/book-spine-backing-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173264,
+            "fbx": 133900,
+            "obj": 186693,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/bone-folder-awl-tool-stand",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "bone-folder-awl-tool-stand",
+          "name": "骨刀、锥子、圆规与削皮刀桌面木架",
+          "nameEn": "Bone Folder, Awl, Compass and Knife Stand",
+          "description": "骨刀、锥子、圆规与削皮刀桌面木架（Bone Folder, Awl, Compass and Knife Stand）：桌面胡桃木架插着骨刀、木柄锥、削皮刀与黄铜圆规，底座另放备用骨刀、锥柄与黄铜尺。静态模型，20 个部件、9 种 PBR 材质",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 400.0,
+            "y": 160.0,
+            "z": 290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/bone-folder-awl-tool-stand.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/bone-folder-awl-tool-stand/bone-folder-awl-tool-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169864,
+            "fbx": 120316,
+            "obj": 176353,
+            "mtl": 1683
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/wheat-paste-glue-pot-tray",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "wheat-paste-glue-pot-tray",
+          "name": "手工小麦浆糊陶钵、鬃毛刷与海绵托盘",
+          "nameEn": "Wheat-Paste Pot, Bristle Brush and Sponge Tray",
+          "description": "手工小麦浆糊陶钵、鬃毛刷与海绵托盘（Wheat-Paste Pot, Bristle Brush and Sponge Tray）：胡桃木托盘盛着陶钵浆糊，旁有两支鬃毛刷、海绵、骨制浆糊刀与小水杯。静态模型，18 个部件、10 种 PBR 材质",
+          "category": "浆糊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 305.0,
+            "z": 139.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/wheat-paste-glue-pot-tray.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/wheat-paste-glue-pot-tray/wheat-paste-glue-pot-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156096,
+            "fbx": 124252,
+            "obj": 196755,
+            "mtl": 1859
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/gold-leaf-gilding-cushion-box",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "gold-leaf-gilding-cushion-box",
+          "name": "金箔切箔皮垫、防风屏与松鼠毛金箔刷盒",
+          "nameEn": "Gold-Leaf Cushion, Windscreen and Brush Box",
+          "description": "金箔切箔皮垫、防风屏与松鼠毛金箔刷盒（Gold-Leaf Cushion, Windscreen and Brush Box）：掀盖木盒内放切箔皮垫与金箔，三面纸质防风屏立起，旁有金箔刀与松鼠毛刷。静态模型，21 个部件、12 种 PBR 材质",
+          "category": "金箔",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 375.0,
+            "y": 319.8,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/gold-leaf-gilding-cushion-box.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/gold-leaf-gilding-cushion-box/gold-leaf-gilding-cushion-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194376,
+            "fbx": 133340,
+            "obj": 198587,
+            "mtl": 2232
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/rolled-calfskin-vellum-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "rolled-calfskin-vellum-rack",
+          "name": "植鞣小牛皮卷与羊皮纸立式储料架",
+          "nameEn": "Rolled Calfskin and Vellum Storage Rack",
+          "description": "植鞣小牛皮卷与羊皮纸立式储料架（Rolled Calfskin and Vellum Storage Rack）：胡桃木立架两层横杆搁着六卷植鞣小牛皮，顶梁夹着三张羊皮纸，底层另放一卷皮料。静态模型，37 个部件、13 种 PBR 材质",
+          "category": "储料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 320.0,
+            "z": 1225.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/rolled-calfskin-vellum-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/rolled-calfskin-vellum-rack/rolled-calfskin-vellum-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 311588,
+            "fbx": 233052,
+            "obj": 405493,
+            "mtl": 2435
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/brass-clasp-corner-fitting-chest",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "brass-clasp-corner-fitting-chest",
+          "name": "古籍黄铜书扣、包角与铆钉分类木盒",
+          "nameEn": "Brass Clasp, Corner and Rivet Fitting Chest",
+          "description": "古籍黄铜书扣、包角与铆钉分类木盒（Brass Clasp, Corner and Rivet Fitting Chest）：掀盖胡桃木盒内分格摆放黄铜书扣、包角、铆钉与圆泡钉，盒口有黄铜合页与锁扣。静态模型，47 个部件、6 种 PBR 材质",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 331.0,
+            "z": 255.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/brass-clasp-corner-fitting-chest.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/brass-clasp-corner-fitting-chest/brass-clasp-corner-fitting-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 314916,
+            "fbx": 251932,
+            "obj": 415450,
+            "mtl": 1137
+          }
+        },
+        {
+          "id": "florentine-bookbinding-leathercraft-atelier-pack/pressed-marbled-endpaper-drying-rack",
+          "packId": "florentine-bookbinding-leathercraft-atelier-pack",
+          "packName": "意大利佛罗伦萨手工古籍装帧与皮革烫金工坊包",
+          "slug": "pressed-marbled-endpaper-drying-rack",
+          "name": "大理石纹环衬纸多层实木晾干架",
+          "nameEn": "Marbled Endpaper Drying Rack",
+          "description": "大理石纹环衬纸多层实木晾干架（Marbled Endpaper Drying Rack）：四层实木晾架每层铺着三张彩色大理石纹环衬纸，底层另叠着待压纸页。静态模型，73 个部件、9 种 PBR 材质",
+          "category": "晾纸",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉口余火与金箔为自发光，拓印胶矾水为半透明）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 400.0,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7036,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../florentine-bookbinding-leathercraft-atelier-pack/previews/pressed-marbled-endpaper-drying-rack.png",
+          "formats": {
+            "glb": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.fbx",
+            "obj": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.obj",
+            "mtl": "../florentine-bookbinding-leathercraft-atelier-pack/models/pressed-marbled-endpaper-drying-rack/pressed-marbled-endpaper-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 518740,
+            "fbx": 351228,
+            "obj": 548238,
+            "mtl": 1703
+          }
+        }
+      ]
+    },
+    {
+      "id": "dutch-delftware-porcelain-painting-workshop-pack",
+      "name": "荷兰代尔夫特蓝陶彩绘工坊包",
+      "nameEn": "Dutch Delftware Porcelain Painting Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 06:26 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 122154,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/delft-blue-tulipiere-pyramid-vase-stand",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "delft-blue-tulipiere-pyramid-vase-stand",
+          "name": "多层宝塔式代尔夫特蓝白郁金香花插与木座",
+          "nameEn": "Delft Blue Tulipiere Pyramid Vase and Stand",
+          "description": "多层宝塔式代尔夫特蓝白郁金香花插与木座（Delft Blue Tulipiere Pyramid Vase and Stand）：胡桃木座上叠着三层带嘴的锡釉宝塔花插，钴蓝弦纹与郁金香从顶口探出。静态模型，168 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设花器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 1273.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 18792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/delft-blue-tulipiere-pyramid-vase-stand.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-blue-tulipiere-pyramid-vase-stand/delft-blue-tulipiere-pyramid-vase-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-blue-tulipiere-pyramid-vase-stand/delft-blue-tulipiere-pyramid-vase-stand.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-blue-tulipiere-pyramid-vase-stand/delft-blue-tulipiere-pyramid-vase-stand.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-blue-tulipiere-pyramid-vase-stand/delft-blue-tulipiere-pyramid-vase-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 814608,
+            "fbx": 949964,
+            "obj": 1811741,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/delftware-painter-slanted-armrest-desk",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "delftware-painter-slanted-armrest-desk",
+          "name": "彩绘匠人斜坡扶手手绘工作台与蓝白大盘",
+          "nameEn": "Delftware Painter Slanted Armrest Desk",
+          "description": "彩绘匠人斜坡扶手手绘工作台与蓝白大盘（Delftware Painter Slanted Armrest Desk）：斜坡橡木扶手工作台上搁着绘有郁金香的蓝白大盘、颜料杯与松鼠毛笔。静态模型，45 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "手绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 605.1,
+            "z": 1025.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/delftware-painter-slanted-armrest-desk.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/delftware-painter-slanted-armrest-desk/delftware-painter-slanted-armrest-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/delftware-painter-slanted-armrest-desk/delftware-painter-slanted-armrest-desk.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/delftware-painter-slanted-armrest-desk/delftware-painter-slanted-armrest-desk.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/delftware-painter-slanted-armrest-desk/delftware-painter-slanted-armrest-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 274908,
+            "fbx": 338588,
+            "obj": 650081,
+            "mtl": 2398
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/cobalt-oxide-pigment-muller-granite-slab",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "cobalt-oxide-pigment-muller-granite-slab",
+          "name": "钴蓝颜料花岗岩研磨石板、石杵与颜料碗",
+          "nameEn": "Cobalt Oxide Pigment Muller and Granite Slab",
+          "description": "钴蓝颜料花岗岩研磨石板、石杵与颜料碗（Cobalt Oxide Pigment Muller and Granite Slab）：橡木架上的花岗岩研板压着石杵，旁侧是钴蓝粉末碗与原矿碎块。静态模型，36 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 630.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4040,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/cobalt-oxide-pigment-muller-granite-slab.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/cobalt-oxide-pigment-muller-granite-slab/cobalt-oxide-pigment-muller-granite-slab.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/cobalt-oxide-pigment-muller-granite-slab/cobalt-oxide-pigment-muller-granite-slab.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/cobalt-oxide-pigment-muller-granite-slab/cobalt-oxide-pigment-muller-granite-slab.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/cobalt-oxide-pigment-muller-granite-slab/cobalt-oxide-pigment-muller-granite-slab.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173132,
+            "fbx": 218828,
+            "obj": 370281,
+            "mtl": 2044
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/tin-glaze-dipping-wooden-vat-and-tongs",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "tin-glaze-dipping-wooden-vat-and-tongs",
+          "name": "白色锡釉木质浸釉大桶、搅棒与浸釉铁夹",
+          "nameEn": "Tin-Glaze Dipping Wooden Vat and Tongs",
+          "description": "白色锡釉木质浸釉大桶、搅棒与浸釉铁夹（Tin-Glaze Dipping Wooden Vat and Tongs）：橡木箍桶盛着乳白锡釉，搅棒没入釉面，铁夹挂在桶沿，前方是滴釉板。静态模型，29 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 769.6,
+            "y": 836.6,
+            "z": 668.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/tin-glaze-dipping-wooden-vat-and-tongs.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/tin-glaze-dipping-wooden-vat-and-tongs/tin-glaze-dipping-wooden-vat-and-tongs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/tin-glaze-dipping-wooden-vat-and-tongs/tin-glaze-dipping-wooden-vat-and-tongs.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/tin-glaze-dipping-wooden-vat-and-tongs/tin-glaze-dipping-wooden-vat-and-tongs.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/tin-glaze-dipping-wooden-vat-and-tongs/tin-glaze-dipping-wooden-vat-and-tongs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172596,
+            "fbx": 207244,
+            "obj": 392710,
+            "mtl": 1312
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/delft-tile-drying-slotted-wooden-rack",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "delft-tile-drying-slotted-wooden-rack",
+          "name": "代尔夫特方形彩绘瓷砖插槽晾干木架",
+          "nameEn": "Delft Tile Drying Slotted Wooden Rack",
+          "description": "代尔夫特方形彩绘瓷砖插槽晾干木架（Delft Tile Drying Slotted Wooden Rack）：双层插槽木架晾着绘有角隅与圆心纹的方形代尔夫特瓷砖。静态模型，133 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "晾坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1110.0,
+            "y": 390.0,
+            "z": 1220.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/delft-tile-drying-slotted-wooden-rack.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-tile-drying-slotted-wooden-rack/delft-tile-drying-slotted-wooden-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-tile-drying-slotted-wooden-rack/delft-tile-drying-slotted-wooden-rack.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-tile-drying-slotted-wooden-rack/delft-tile-drying-slotted-wooden-rack.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-tile-drying-slotted-wooden-rack/delft-tile-drying-slotted-wooden-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 519500,
+            "fbx": 653532,
+            "obj": 1114549,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/banding-wheel-turntable-and-ginger-jar",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "banding-wheel-turntable-and-ginger-jar",
+          "name": "黄铜修线转盘与带盖蓝白姜罐",
+          "nameEn": "Banding Wheel Turntable and Ginger Jar",
+          "description": "黄铜修线转盘与带盖蓝白姜罐（Banding Wheel Turntable and Ginger Jar）：三足木座托着黄铜修线转盘，盘心是带盖钴蓝弦纹姜罐。静态模型，44 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "修坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 463.2,
+            "y": 379.0,
+            "z": 729.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/banding-wheel-turntable-and-ginger-jar.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/banding-wheel-turntable-and-ginger-jar/banding-wheel-turntable-and-ginger-jar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/banding-wheel-turntable-and-ginger-jar/banding-wheel-turntable-and-ginger-jar.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/banding-wheel-turntable-and-ginger-jar/banding-wheel-turntable-and-ginger-jar.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/banding-wheel-turntable-and-ginger-jar/banding-wheel-turntable-and-ginger-jar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299888,
+            "fbx": 331340,
+            "obj": 692754,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/squirrel-hair-brush-and-quill-holder-tray",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "squirrel-hair-brush-and-quill-holder-tray",
+          "name": "松鼠毛彩绘细笔架、鹅毛笔与调色瓷碟托盘",
+          "nameEn": "Squirrel-Hair Brush and Quill Holder Tray",
+          "description": "松鼠毛彩绘细笔架、鹅毛笔与调色瓷碟托盘（Squirrel-Hair Brush and Quill Holder Tray）：浅托盘里立着松鼠毛笔，鹅毛笔搁在凹槽，三只调色瓷碟盛着钴蓝。静态模型，43 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "手绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 668.0,
+            "y": 368.0,
+            "z": 267.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/squirrel-hair-brush-and-quill-holder-tray.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/squirrel-hair-brush-and-quill-holder-tray/squirrel-hair-brush-and-quill-holder-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/squirrel-hair-brush-and-quill-holder-tray/squirrel-hair-brush-and-quill-holder-tray.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/squirrel-hair-brush-and-quill-holder-tray/squirrel-hair-brush-and-quill-holder-tray.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/squirrel-hair-brush-and-quill-holder-tray/squirrel-hair-brush-and-quill-holder-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172492,
+            "fbx": 227484,
+            "obj": 325620,
+            "mtl": 2399
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/delft-apothecary-albarello-jar-shelf",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "delft-apothecary-albarello-jar-shelf",
+          "name": "代尔夫特蓝白药罐与高脚壶壁挂陈列架",
+          "nameEn": "Delft Apothecary Albarello Jar Shelf",
+          "description": "代尔夫特蓝白药罐与高脚壶壁挂陈列架（Delft Apothecary Albarello Jar Shelf）：落地式壁架陈列着束腰药罐，顶层是带把高脚壶。静态模型，181 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 960.0,
+            "y": 240.0,
+            "z": 1628.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 20780,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/delft-apothecary-albarello-jar-shelf.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-apothecary-albarello-jar-shelf/delft-apothecary-albarello-jar-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-apothecary-albarello-jar-shelf/delft-apothecary-albarello-jar-shelf.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-apothecary-albarello-jar-shelf/delft-apothecary-albarello-jar-shelf.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-apothecary-albarello-jar-shelf/delft-apothecary-albarello-jar-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 909628,
+            "fbx": 1015388,
+            "obj": 2031287,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/pounced-charcoal-stencil-pattern-board",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "pounced-charcoal-stencil-pattern-board",
+          "name": "针孔炭粉拍印纹样纸板、炭粉布包与拓印台",
+          "nameEn": "Pounced Charcoal Stencil Pattern Board",
+          "description": "针孔炭粉拍印纹样纸板、炭粉布包与拓印台（Pounced Charcoal Stencil Pattern Board）：拓印台上铺着郁金香针孔炭粉纹样纸，旁边是炭粉包、针具和已过稿的瓷砖。静态模型，65 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "纹样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 620.0,
+            "z": 865.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/pounced-charcoal-stencil-pattern-board.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/pounced-charcoal-stencil-pattern-board/pounced-charcoal-stencil-pattern-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/pounced-charcoal-stencil-pattern-board/pounced-charcoal-stencil-pattern-board.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/pounced-charcoal-stencil-pattern-board/pounced-charcoal-stencil-pattern-board.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/pounced-charcoal-stencil-pattern-board/pounced-charcoal-stencil-pattern-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 188428,
+            "fbx": 276060,
+            "obj": 324704,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/biscuit-ware-kiln-saggar-and-trivets",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "biscuit-ware-kiln-saggar-and-trivets",
+          "name": "素烧耐火匣钵、三角支钉与叠装白瓷盘",
+          "nameEn": "Biscuit-Ware Kiln Saggar and Trivets",
+          "description": "素烧耐火匣钵、三角支钉与叠装白瓷盘（Biscuit-Ware Kiln Saggar and Trivets）：红砖窑台上，匣钵内外用三角支钉叠装着素烧白瓷盘。静态模型，61 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1039.9,
+            "y": 470.0,
+            "z": 300.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4004,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/biscuit-ware-kiln-saggar-and-trivets.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/biscuit-ware-kiln-saggar-and-trivets/biscuit-ware-kiln-saggar-and-trivets.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/biscuit-ware-kiln-saggar-and-trivets/biscuit-ware-kiln-saggar-and-trivets.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/biscuit-ware-kiln-saggar-and-trivets/biscuit-ware-kiln-saggar-and-trivets.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/biscuit-ware-kiln-saggar-and-trivets/biscuit-ware-kiln-saggar-and-trivets.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218144,
+            "fbx": 272764,
+            "obj": 390243,
+            "mtl": 770
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/windmill-and-harbor-charger-plate-easel",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "windmill-and-harbor-charger-plate-easel",
+          "name": "风车海港纹代尔夫特挂盘三联木展架",
+          "nameEn": "Windmill and Harbor Charger Plate Easel",
+          "description": "风车海港纹代尔夫特挂盘三联木展架（Windmill and Harbor Charger Plate Easel）：三联木展架上斜倚三只挂盘，分别是风车、海港帆船与运河房屋。静态模型，52 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 280.0,
+            "z": 710.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/windmill-and-harbor-charger-plate-easel.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/windmill-and-harbor-charger-plate-easel/windmill-and-harbor-charger-plate-easel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/windmill-and-harbor-charger-plate-easel/windmill-and-harbor-charger-plate-easel.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/windmill-and-harbor-charger-plate-easel/windmill-and-harbor-charger-plate-easel.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/windmill-and-harbor-charger-plate-easel/windmill-and-harbor-charger-plate-easel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286216,
+            "fbx": 353212,
+            "obj": 655525,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/clay-slip-casting-plaster-mold-bench",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "clay-slip-casting-plaster-mold-bench",
+          "name": "石膏注浆模具组与橡木绑带合模工作台",
+          "nameEn": "Clay Slip-Casting Plaster Mold Bench",
+          "description": "石膏注浆模具组与橡木绑带合模工作台（Clay Slip-Casting Plaster Mold Bench）：橡木工作台上有合拢绑带的石膏模、掀开的另一套模，以及盛釉浆的陶壶。静态模型，40 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "注浆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 580.0,
+            "z": 950.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2880,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/clay-slip-casting-plaster-mold-bench.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/clay-slip-casting-plaster-mold-bench/clay-slip-casting-plaster-mold-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/clay-slip-casting-plaster-mold-bench/clay-slip-casting-plaster-mold-bench.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/clay-slip-casting-plaster-mold-bench/clay-slip-casting-plaster-mold-bench.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/clay-slip-casting-plaster-mold-bench/clay-slip-casting-plaster-mold-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 147892,
+            "fbx": 204540,
+            "obj": 270093,
+            "mtl": 2211
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/delft-canal-house-miniature-display-tray",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "delft-canal-house-miniature-display-tray",
+          "name": "代尔夫特蓝白运河小屋瓷器模型木托盘",
+          "nameEn": "Delft Canal House Miniature Display Tray",
+          "description": "代尔夫特蓝白运河小屋瓷器模型木托盘（Delft Canal House Miniature Display Tray）：木托盘上排着五座阶梯山墙的蓝白运河小屋、小桥与小船。静态模型，83 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 786.0,
+            "y": 346.0,
+            "z": 362.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/delft-canal-house-miniature-display-tray.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-canal-house-miniature-display-tray/delft-canal-house-miniature-display-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-canal-house-miniature-display-tray/delft-canal-house-miniature-display-tray.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-canal-house-miniature-display-tray/delft-canal-house-miniature-display-tray.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/delft-canal-house-miniature-display-tray/delft-canal-house-miniature-display-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 191592,
+            "fbx": 308732,
+            "obj": 308038,
+            "mtl": 1140
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/straw-packed-delftware-export-barrel",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "straw-packed-delftware-export-barrel",
+          "name": "稻草衬垫的蓝陶外贸木桶与陶瓶",
+          "nameEn": "Straw-Packed Delftware Export Barrel",
+          "description": "稻草衬垫的蓝陶外贸木桶与陶瓶（Straw-Packed Delftware Export Barrel）：鼓形箍桶以稻草衬垫着蓝白陶瓶与小罐，桶盖斜靠在外侧。静态模型，74 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 605.2,
+            "y": 605.6,
+            "z": 682.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/straw-packed-delftware-export-barrel.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/straw-packed-delftware-export-barrel/straw-packed-delftware-export-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/straw-packed-delftware-export-barrel/straw-packed-delftware-export-barrel.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/straw-packed-delftware-export-barrel/straw-packed-delftware-export-barrel.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/straw-packed-delftware-export-barrel/straw-packed-delftware-export-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 521460,
+            "fbx": 560700,
+            "obj": 1255638,
+            "mtl": 1675
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/glaze-viscosity-hydrometer-and-sieve-stand",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "glaze-viscosity-hydrometer-and-sieve-stand",
+          "name": "釉浆细铜筛、量杯与配釉木支架",
+          "nameEn": "Glaze Viscosity Hydrometer and Sieve Stand",
+          "description": "釉浆细铜筛、量杯与配釉木支架（Glaze Viscosity Hydrometer and Sieve Stand）：配釉架上悬着细铜筛，玻璃量杯里插着黄铜比重计，旁边是调釉碗。静态模型，56 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "配釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 400.0,
+            "z": 897.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4034,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/glaze-viscosity-hydrometer-and-sieve-stand.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/glaze-viscosity-hydrometer-and-sieve-stand/glaze-viscosity-hydrometer-and-sieve-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/glaze-viscosity-hydrometer-and-sieve-stand/glaze-viscosity-hydrometer-and-sieve-stand.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/glaze-viscosity-hydrometer-and-sieve-stand/glaze-viscosity-hydrometer-and-sieve-stand.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/glaze-viscosity-hydrometer-and-sieve-stand/glaze-viscosity-hydrometer-and-sieve-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194044,
+            "fbx": 268044,
+            "obj": 376310,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "dutch-delftware-porcelain-painting-workshop-pack/artisan-kiln-inspection-stool-and-lamp",
+          "packId": "dutch-delftware-porcelain-painting-workshop-pack",
+          "packName": "荷兰代尔夫特蓝陶彩绘工坊包",
+          "slug": "artisan-kiln-inspection-stool-and-lamp",
+          "name": "工坊高脚木圆凳与黄铜遮光检验台灯",
+          "nameEn": "Artisan Kiln Inspection Stool and Lamp",
+          "description": "工坊高脚木圆凳与黄铜遮光检验台灯（Artisan Kiln Inspection Stool and Lamp）：车木高脚圆凳连着黄铜检验灯，灯罩下灯泡亮着，凳面上放着一只小杯。静态模型，49 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "检验",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 360.0,
+            "z": 945.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-delftware-porcelain-painting-workshop-pack/previews/artisan-kiln-inspection-stool-and-lamp.png",
+          "formats": {
+            "glb": "../dutch-delftware-porcelain-painting-workshop-pack/models/artisan-kiln-inspection-stool-and-lamp/artisan-kiln-inspection-stool-and-lamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-delftware-porcelain-painting-workshop-pack/models/artisan-kiln-inspection-stool-and-lamp/artisan-kiln-inspection-stool-and-lamp.fbx",
+            "obj": "../dutch-delftware-porcelain-painting-workshop-pack/models/artisan-kiln-inspection-stool-and-lamp/artisan-kiln-inspection-stool-and-lamp.obj",
+            "mtl": "../dutch-delftware-porcelain-painting-workshop-pack/models/artisan-kiln-inspection-stool-and-lamp/artisan-kiln-inspection-stool-and-lamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 266636,
+            "fbx": 306028,
+            "obj": 560809,
+            "mtl": 1677
           }
         }
       ]
