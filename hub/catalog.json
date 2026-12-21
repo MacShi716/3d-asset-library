@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:56:08.884Z",
+  "generatedAt": "2026-12-21T15:04:39.536Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 154,
-  "modelCount": 2236,
+  "packCount": 155,
+  "modelCount": 2252,
   "formatTotals": {
-    "glb": 2236,
+    "glb": 2252,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1954,
-    "obj": 1954
+    "fbx": 1970,
+    "obj": 1970
   },
   "packs": [
     {
@@ -87288,6 +87288,633 @@
             "fbx": 307724,
             "obj": 758432,
             "mtl": 2214
+          }
+        }
+      ]
+    },
+    {
+      "id": "vietnamese-hoi-an-lantern-workshop-pack",
+      "name": "越南会安灯笼工坊 3D 资产包",
+      "nameEn": "Vietnamese Hoi An Lantern Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:03 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 94616,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/bamboo-frame-round-lantern",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "bamboo-frame-round-lantern",
+          "name": "竹骨圆灯笼",
+          "nameEn": "Bamboo Frame Round Lantern",
+          "description": "竹骨圆灯笼（Bamboo Frame Round Lantern）：竹骨圆灯笼立在木座上，红绸灯罩、黄花芯纹样、黄铜口圈与底部流苏清晰可见，旁边放备用竹圈与绸片。静态模型，3 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "灯笼",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 484,
+            "y": 427,
+            "z": 543,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-frame-round-lantern/bamboo-frame-round-lantern.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-frame-round-lantern/bamboo-frame-round-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-frame-round-lantern/bamboo-frame-round-lantern.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-frame-round-lantern/bamboo-frame-round-lantern.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-frame-round-lantern/bamboo-frame-round-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 269180,
+            "fbx": 202572,
+            "obj": 553278,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/collapsible-lantern-skeleton",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "collapsible-lantern-skeleton",
+          "name": "折叠灯笼骨架",
+          "nameEn": "Collapsible Lantern Skeleton",
+          "description": "折叠灯笼骨架（Collapsible Lantern Skeleton）：木板上放着收拢与撑开的两具竹骨灯笼骨架，旁边散落竹篾、竹圈与麻绳扎带。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "骨架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 567,
+            "y": 384.8,
+            "z": 418,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6940,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/collapsible-lantern-skeleton/collapsible-lantern-skeleton.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/collapsible-lantern-skeleton/collapsible-lantern-skeleton.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/collapsible-lantern-skeleton/collapsible-lantern-skeleton.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/collapsible-lantern-skeleton/collapsible-lantern-skeleton.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/collapsible-lantern-skeleton/collapsible-lantern-skeleton.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 245340,
+            "fbx": 179372,
+            "obj": 481052,
+            "mtl": 1127
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/silk-lantern-cloth-rolls",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "silk-lantern-cloth-rolls",
+          "name": "丝绸灯笼布料卷",
+          "nameEn": "Silk Lantern Cloth Rolls",
+          "description": "丝绸灯笼布料卷（Silk Lantern Cloth Rolls）：木托盘上六卷红、黄、橙、粉、绿、蓝灯笼绸，竹芯外露并用麻绳捆扎，前方摊开白绸与色点样片。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "布料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1100,
+            "y": 640,
+            "z": 149,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/silk-lantern-cloth-rolls/silk-lantern-cloth-rolls.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/silk-lantern-cloth-rolls/silk-lantern-cloth-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/silk-lantern-cloth-rolls/silk-lantern-cloth-rolls.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/silk-lantern-cloth-rolls/silk-lantern-cloth-rolls.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/silk-lantern-cloth-rolls/silk-lantern-cloth-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175884,
+            "fbx": 114220,
+            "obj": 262943,
+            "mtl": 2052
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/lantern-making-workbench",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "lantern-making-workbench",
+          "name": "灯笼制作工作台",
+          "nameEn": "Lantern Making Workbench",
+          "description": "灯笼制作工作台（Lantern Making Workbench）：木工作台上放着半成品橙绸灯笼、成束竹篾、胶锅、刷子、裁刀与备用竹圈。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1350,
+            "y": 720,
+            "z": 1144,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-making-workbench/lantern-making-workbench.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-making-workbench/lantern-making-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-making-workbench/lantern-making-workbench.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-making-workbench/lantern-making-workbench.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-making-workbench/lantern-making-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 254096,
+            "fbx": 191900,
+            "obj": 503049,
+            "mtl": 2037
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/bamboo-strip-soaking-trough",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "bamboo-strip-soaking-trough",
+          "name": "竹条浸泡木槽",
+          "nameEn": "Bamboo Strip Soaking Trough",
+          "description": "竹条浸泡木槽（Bamboo Strip Soaking Trough）：长木槽盛着清水并浸泡成排竹条，槽边放着竹捆与水舀。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1615,
+            "y": 875.2,
+            "z": 434,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4232,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-soaking-trough/bamboo-strip-soaking-trough.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-soaking-trough/bamboo-strip-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-soaking-trough/bamboo-strip-soaking-trough.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-soaking-trough/bamboo-strip-soaking-trough.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-soaking-trough/bamboo-strip-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 180016,
+            "fbx": 125436,
+            "obj": 281625,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/lantern-dye-bucket-set",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "lantern-dye-bucket-set",
+          "name": "染料桶组",
+          "nameEn": "Lantern Dye Bucket Set",
+          "description": "染料桶组（Lantern Dye Bucket Set）：木托盘上四只铁箍木桶分别盛红、黄、橙、粉染液，配搅拌竹棍与染料块。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1050,
+            "y": 580,
+            "z": 458.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4676,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-dye-bucket-set/lantern-dye-bucket-set.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-dye-bucket-set/lantern-dye-bucket-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-dye-bucket-set/lantern-dye-bucket-set.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-dye-bucket-set/lantern-dye-bucket-set.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-dye-bucket-set/lantern-dye-bucket-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 178620,
+            "fbx": 135964,
+            "obj": 289093,
+            "mtl": 2413
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/lantern-hanging-display-rack",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "lantern-hanging-display-rack",
+          "name": "灯笼悬挂展示架",
+          "nameEn": "Lantern Hanging Display Rack",
+          "description": "灯笼悬挂展示架（Lantern Hanging Display Rack）：木展示架上下两层悬挂多色会安圆灯笼，流苏朝下，正面朝向顾客。静态模型，3 个部件、16 种 PBR 材质（含 1 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1200,
+            "y": 380,
+            "z": 1510,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-hanging-display-rack/lantern-hanging-display-rack.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-hanging-display-rack/lantern-hanging-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-hanging-display-rack/lantern-hanging-display-rack.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-hanging-display-rack/lantern-hanging-display-rack.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-hanging-display-rack/lantern-hanging-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 411904,
+            "fbx": 252972,
+            "obj": 663171,
+            "mtl": 2956
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/hoi-an-street-lantern-pole",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "hoi-an-street-lantern-pole",
+          "name": "会安街边灯笼杆",
+          "nameEn": "Hoi An Street Lantern Pole",
+          "description": "会安街边灯笼杆（Hoi An Street Lantern Pole）：木杆横臂下簇挂红黄橙粉绿蓝灯笼，杆身有小招牌，底座落地。静态模型，4 个部件、15 种 PBR 材质（含 1 种自发光）",
+          "category": "街景",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 875.5,
+            "y": 335,
+            "z": 2175,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/hoi-an-street-lantern-pole/hoi-an-street-lantern-pole.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/hoi-an-street-lantern-pole/hoi-an-street-lantern-pole.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/hoi-an-street-lantern-pole/hoi-an-street-lantern-pole.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/hoi-an-street-lantern-pole/hoi-an-street-lantern-pole.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/hoi-an-street-lantern-pole/hoi-an-street-lantern-pole.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 318732,
+            "fbx": 215612,
+            "obj": 519008,
+            "mtl": 2765
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/low-lantern-making-stool",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "low-lantern-making-stool",
+          "name": "低矮制作凳",
+          "nameEn": "Low Lantern Making Stool",
+          "description": "低矮制作凳（Low Lantern Making Stool）：低矮圆木凳铺红绸坐垫，侧搁板放竹圈、裁刀与黄绸片。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 720,
+            "y": 674.4,
+            "z": 472,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/low-lantern-making-stool/low-lantern-making-stool.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/low-lantern-making-stool/low-lantern-making-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/low-lantern-making-stool/low-lantern-making-stool.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/low-lantern-making-stool/low-lantern-making-stool.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/low-lantern-making-stool/low-lantern-making-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 183764,
+            "fbx": 135212,
+            "obj": 309849,
+            "mtl": 1858
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/bamboo-strip-tool-rack",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "bamboo-strip-tool-rack",
+          "name": "竹篾工具架",
+          "nameEn": "Bamboo Strip Tool Rack",
+          "description": "竹篾工具架（Bamboo Strip Tool Rack）：立式木架挂着裁刀与锥子，层板码放竹篾，顶上放竹圈与胶罐。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 720,
+            "y": 290,
+            "z": 845,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-tool-rack/bamboo-strip-tool-rack.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-tool-rack/bamboo-strip-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-tool-rack/bamboo-strip-tool-rack.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-tool-rack/bamboo-strip-tool-rack.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/bamboo-strip-tool-rack/bamboo-strip-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 192244,
+            "fbx": 125388,
+            "obj": 306130,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/finished-lantern-wooden-crate",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "finished-lantern-wooden-crate",
+          "name": "成品灯笼木箱",
+          "nameEn": "Finished Lantern Wooden Crate",
+          "description": "成品灯笼木箱（Finished Lantern Wooden Crate）：开盖木箱内叠放红、黄、橙成品灯笼，箱盖斜靠后方，两侧有麻绳提手。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 781,
+            "y": 753.5,
+            "z": 653.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/finished-lantern-wooden-crate/finished-lantern-wooden-crate.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/finished-lantern-wooden-crate/finished-lantern-wooden-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/finished-lantern-wooden-crate/finished-lantern-wooden-crate.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/finished-lantern-wooden-crate/finished-lantern-wooden-crate.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/finished-lantern-wooden-crate/finished-lantern-wooden-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 141952,
+            "fbx": 101676,
+            "obj": 226856,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/lantern-shop-wooden-counter",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "lantern-shop-wooden-counter",
+          "name": "灯笼店铺木柜台",
+          "nameEn": "Lantern Shop Wooden Counter",
+          "description": "灯笼店铺木柜台（Lantern Shop Wooden Counter）：木柜台正面有抽屉与柜门，台面摆放多色灯笼，后方横杆再挂一排小灯笼。静态模型，2 个部件、15 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1550,
+            "y": 705,
+            "z": 1440,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8788,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-shop-wooden-counter/lantern-shop-wooden-counter.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-shop-wooden-counter/lantern-shop-wooden-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-shop-wooden-counter/lantern-shop-wooden-counter.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-shop-wooden-counter/lantern-shop-wooden-counter.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-shop-wooden-counter/lantern-shop-wooden-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 368700,
+            "fbx": 247116,
+            "obj": 602811,
+            "mtl": 2772
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/painted-lantern-sample-wall",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "painted-lantern-sample-wall",
+          "name": "彩绘灯笼样板墙",
+          "nameEn": "Painted Lantern Sample Wall",
+          "description": "彩绘灯笼样板墙（Painted Lantern Sample Wall）：木框样板墙上九幅圆形彩绘灯笼样板，竹圈镶边，花芯朝向正面。静态模型，3 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1150,
+            "y": 280,
+            "z": 1375,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5004,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/painted-lantern-sample-wall/painted-lantern-sample-wall.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/painted-lantern-sample-wall/painted-lantern-sample-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/painted-lantern-sample-wall/painted-lantern-sample-wall.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/painted-lantern-sample-wall/painted-lantern-sample-wall.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/painted-lantern-sample-wall/painted-lantern-sample-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199648,
+            "fbx": 124220,
+            "obj": 307061,
+            "mtl": 2417
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/wire-bamboo-ring-material-rack",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "wire-bamboo-ring-material-rack",
+          "name": "铁丝与竹圈材料架",
+          "nameEn": "Wire and Bamboo Ring Material Rack",
+          "description": "铁丝与竹圈材料架（Wire and Bamboo Ring Material Rack）：木架上层悬挂大小竹圈，下层地面放铁丝卷、黄铜丝卷与线轴。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 950,
+            "y": 360,
+            "z": 1200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/wire-bamboo-ring-material-rack/wire-bamboo-ring-material-rack.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/wire-bamboo-ring-material-rack/wire-bamboo-ring-material-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/wire-bamboo-ring-material-rack/wire-bamboo-ring-material-rack.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/wire-bamboo-ring-material-rack/wire-bamboo-ring-material-rack.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/wire-bamboo-ring-material-rack/wire-bamboo-ring-material-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182452,
+            "fbx": 136892,
+            "obj": 328916,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/workshop-wooden-veranda-facade",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "workshop-wooden-veranda-facade",
+          "name": "工坊木廊门面",
+          "nameEn": "Workshop Wooden Veranda Facade",
+          "description": "工坊木廊门面（Workshop Wooden Veranda Facade）：会安黄墙木廊门面，木柱、瓦檐下悬挂一排彩灯，门扇、长凳与陶盆绿植朝向街道。静态模型，8 个部件、17 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 2400,
+            "y": 1557.8,
+            "z": 2218.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6840,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/workshop-wooden-veranda-facade/workshop-wooden-veranda-facade.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/workshop-wooden-veranda-facade/workshop-wooden-veranda-facade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/workshop-wooden-veranda-facade/workshop-wooden-veranda-facade.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/workshop-wooden-veranda-facade/workshop-wooden-veranda-facade.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/workshop-wooden-veranda-facade/workshop-wooden-veranda-facade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300408,
+            "fbx": 195100,
+            "obj": 464409,
+            "mtl": 3116
+          }
+        },
+        {
+          "id": "vietnamese-hoi-an-lantern-workshop-pack/lantern-packing-workbench",
+          "packId": "vietnamese-hoi-an-lantern-workshop-pack",
+          "packName": "越南会安灯笼工坊 3D 资产包",
+          "slug": "lantern-packing-workbench",
+          "name": "灯笼包装工作台",
+          "nameEn": "Lantern Packing Workbench",
+          "description": "灯笼包装工作台（Lantern Packing Workbench）：包装台上有纸盒、收拢灯笼、包装纸、麻绳与印章，下层搁着已封箱木匣。静态模型，4 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内芯为自发光，水面与染液为半透明）",
+          "dimensions": {
+            "x": 1400,
+            "y": 740,
+            "z": 1152,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-packing-workbench/lantern-packing-workbench.png",
+          "formats": {
+            "glb": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-packing-workbench/lantern-packing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-packing-workbench/lantern-packing-workbench.fbx",
+            "obj": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-packing-workbench/lantern-packing-workbench.obj",
+            "mtl": "../vietnamese-hoi-an-lantern-workshop-pack/models/lantern-packing-workbench/lantern-packing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154236,
+            "fbx": 108828,
+            "obj": 241306,
+            "mtl": 2391
           }
         }
       ]
