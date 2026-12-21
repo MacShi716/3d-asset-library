@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T22:25:39.805Z",
+  "generatedAt": "2026-12-21T22:45:00.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 184,
-  "modelCount": 2716,
+  "packCount": 188,
+  "modelCount": 2780,
   "formatTotals": {
-    "glb": 2716,
+    "glb": 2780,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2434,
-    "obj": 2434
+    "fbx": 2498,
+    "obj": 2498
   },
   "packs": [
     {
@@ -105471,6 +105471,2514 @@
             "fbx": 575804,
             "obj": 760496,
             "mtl": 1492
+          }
+        }
+      ]
+    },
+    {
+      "id": "korean-goryeo-celadon-pottery-workshop-pack",
+      "name": "韩国高丽青瓷陶艺窑坊包",
+      "nameEn": "Korean Goryeo Celadon Pottery Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:34 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 77692,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/wooden-kick-potters-wheel",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "wooden-kick-potters-wheel",
+          "name": "传统松木脚踏拉坯陶轮与未干梅瓶胚体",
+          "nameEn": "Wooden Kick Potter's Wheel with Wet Maebyeong Body",
+          "description": "传统松木脚踏拉坯陶轮与未干梅瓶胚体（Wooden Kick Potter's Wheel with Wet Maebyeong Body）：松木脚踏拉坯陶轮带飞轮、轮盘与坐板，轮头上立着未干的梅瓶泥胚，旁侧有水碗与泥团。静态模型，13 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 780.0,
+            "z": 940.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4092,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/wooden-kick-potters-wheel/wooden-kick-potters-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 133692,
+            "fbx": 146220,
+            "obj": 294212,
+            "mtl": 1305
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-maebyeong-vase-display-pedestal",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-maebyeong-vase-display-pedestal",
+          "name": "高丽青瓷镶嵌云鹤梅瓶与木座",
+          "nameEn": "Goryeo Celadon Sanggam Maebyeong on Wooden Pedestal",
+          "description": "高丽青瓷镶嵌云鹤梅瓶与木座（Goryeo Celadon Sanggam Maebyeong on Wooden Pedestal）：木座上陈列高丽青瓷梅瓶，瓶身有白黑镶嵌弦纹与云鹤纹样。静态模型，12 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 733.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-maebyeong-vase-display-pedestal/celadon-maebyeong-vase-display-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173712,
+            "fbx": 171788,
+            "obj": 400170,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/clay-wedging-timber-workbench",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "clay-wedging-timber-workbench",
+          "name": "重型松木揉泥台与切泥弓线、瓷泥块",
+          "nameEn": "Heavy Pine Clay-Wedging Bench with Wire Cutter",
+          "description": "重型松木揉泥台与切泥弓线、瓷泥块（Heavy Pine Clay-Wedging Bench with Wire Cutter）：厚重松木揉泥台上放着瓷泥块、切泥弓线、竹刮片与水罐。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "练泥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 720.0,
+            "z": 1049.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-wedging-timber-workbench/clay-wedging-timber-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 146736,
+            "fbx": 141068,
+            "obj": 267357,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/sanggam-inlay-carving-tool-rack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "sanggam-inlay-carving-tool-rack",
+          "name": "象嵌刻花竹刀铁刮刀架与白黑化妆土碗",
+          "nameEn": "Sanggam Inlay Carving Tool Rack with Slip Bowls",
+          "description": "象嵌刻花竹刀铁刮刀架与白黑化妆土碗（Sanggam Inlay Carving Tool Rack with Slip Bowls）：立式刀架插着竹刻刀与铁刮刀，搁板上放着白化妆土与黑化妆土碗。静态模型，21 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 655.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/sanggam-inlay-carving-tool-rack/sanggam-inlay-carving-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 230980,
+            "fbx": 243004,
+            "obj": 512622,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-glaze-dipping-vat-and-stirrer",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-glaze-dipping-vat-and-stirrer",
+          "name": "青瓷釉料大缸、木搅棒与浸釉铁钳",
+          "nameEn": "Celadon Glaze Dipping Vat with Stirrer and Tongs",
+          "description": "青瓷釉料大缸、木搅棒与浸釉铁钳（Celadon Glaze Dipping Vat with Stirrer and Tongs）：大陶缸盛着半透明青瓷釉浆，木搅棒斜插缸中，铁钳搭在缸沿，旁有试釉杯。静态模型，22 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 712.0,
+            "y": 809.0,
+            "z": 810.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-glaze-dipping-vat-and-stirrer/celadon-glaze-dipping-vat-and-stirrer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149520,
+            "fbx": 177004,
+            "obj": 315419,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/tiered-greenware-drying-rack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "tiered-greenware-drying-rack",
+          "name": "多层松木阴干架与排列整齐的青瓷坯体",
+          "nameEn": "Tiered Pine Greenware Drying Rack",
+          "description": "多层松木阴干架与排列整齐的青瓷坯体（Tiered Pine Greenware Drying Rack）：四层松木阴干架上整齐排列未烧青瓷碗坯与杯坯。静态模型，34 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "阴干",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1210.0,
+            "y": 385.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/tiered-greenware-drying-rack/tiered-greenware-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181792,
+            "fbx": 207932,
+            "obj": 356646,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/stoneware-kiln-saggar-stack",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "stoneware-kiln-saggar-stack",
+          "name": "耐火陶匣钵叠摞与支钉窑具",
+          "nameEn": "Stacked Stoneware Kiln Saggars and Spur Setters",
+          "description": "耐火陶匣钵叠摞与支钉窑具（Stacked Stoneware Kiln Saggars and Spur Setters）：砖座上叠摞耐火匣钵，旁侧放着支钉、垫饼与一只侧置匣钵。静态模型，14 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 620.0,
+            "z": 475.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/stoneware-kiln-saggar-stack/stoneware-kiln-saggar-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 136236,
+            "fbx": 144028,
+            "obj": 311631,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/brick-climbing-kiln-firebox-hearth",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "brick-climbing-kiln-firebox-hearth",
+          "name": "砖砌登窑火膛炉口与松柴堆",
+          "nameEn": "Brick Climbing Kiln Firebox with Pine Firewood",
+          "description": "砖砌登窑火膛炉口与松柴堆（Brick Climbing Kiln Firebox with Pine Firewood）：砖砌登窑分膛升高，火膛炉口透出窑火，前方石 hearth 上堆着松柴。静态模型，20 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "烧成",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 1472.0,
+            "z": 1500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/brick-climbing-kiln-firebox-hearth/brick-climbing-kiln-firebox-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162160,
+            "fbx": 166204,
+            "obj": 290693,
+            "mtl": 1661
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-melon-shaped-ewer-and-basin",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-melon-shaped-ewer-and-basin",
+          "name": "青瓷瓜棱执壶与温碗套组托盘",
+          "nameEn": "Celadon Melon-Lobed Ewer and Warming Basin Set",
+          "description": "青瓷瓜棱执壶与温碗套组托盘（Celadon Melon-Lobed Ewer and Warming Basin Set）：木托盘上摆着瓜棱青瓷执壶、温碗与小杯，执壶有流、把与盖。静态模型，17 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 308.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4060,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-melon-shaped-ewer-and-basin/celadon-melon-shaped-ewer-and-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 144092,
+            "fbx": 159596,
+            "obj": 303142,
+            "mtl": 960
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/porcelain-incense-burner-workbench-stand",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "porcelain-incense-burner-workbench-stand",
+          "name": "青瓷镂空香炉与精修转盘台",
+          "nameEn": "Celadon Openwork Incense Burner on Finishing Turntable",
+          "description": "青瓷镂空香炉与精修转盘台（Celadon Openwork Incense Burner on Finishing Turntable）：精修木台上有转盘，台上立着带镂空栏板与盖纽的青瓷香炉。静态模型，27 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "精修",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 620.0,
+            "z": 1041.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/porcelain-incense-burner-workbench-stand/porcelain-incense-burner-workbench-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 153648,
+            "fbx": 184988,
+            "obj": 306751,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/mineral-glaze-grinding-mortar-mill",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "mineral-glaze-grinding-mortar-mill",
+          "name": "石质釉料研钵与木杵、原料陶罐",
+          "nameEn": "Stone Glaze Mortar with Pestle and Mineral Jars",
+          "description": "石质釉料研钵与木杵、原料陶罐（Stone Glaze Mortar with Pestle and Mineral Jars）：石研钵中盛着釉粉，木杵斜靠钵沿，旁有长石与木灰原料罐。静态模型，10 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "配釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 520.0,
+            "z": 386.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/mineral-glaze-grinding-mortar-mill/mineral-glaze-grinding-mortar-mill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132036,
+            "fbx": 143532,
+            "obj": 307803,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/pottery-trimming-caliper-and-rib-tray",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "pottery-trimming-caliper-and-rib-tray",
+          "name": "修坯木卡尺、竹刮片与海绵水盆托盘",
+          "nameEn": "Trimming Caliper, Bamboo Ribs and Sponge Tray",
+          "description": "修坯木卡尺、竹刮片与海绵水盆托盘（Trimming Caliper, Bamboo Ribs and Sponge Tray）：木托盘上放着修坯卡尺、竹刮片、海绵、水盆与待修碗坯。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "修坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 500.0,
+            "z": 106.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/pottery-trimming-caliper-and-rib-tray/pottery-trimming-caliper-and-rib-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208856,
+            "fbx": 215516,
+            "obj": 486839,
+            "mtl": 1485
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/celadon-tea-bowl-and-bottle-shelf",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "celadon-tea-bowl-and-bottle-shelf",
+          "name": "木质成品陈列架与青瓷茶碗、长颈瓶",
+          "nameEn": "Wooden Display Shelf with Celadon Tea Bowls and Bottles",
+          "description": "木质成品陈列架与青瓷茶碗、长颈瓶（Wooden Display Shelf with Celadon Tea Bowls and Bottles）：三层木架陈列青瓷茶碗，上层立着长颈青瓷瓶。静态模型，19 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1132.0,
+            "y": 407.0,
+            "z": 1519.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/celadon-tea-bowl-and-bottle-shelf/celadon-tea-bowl-and-bottle-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169428,
+            "fbx": 180396,
+            "obj": 370861,
+            "mtl": 1140
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/clay-slaking-wooden-settling-trough",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "clay-slaking-wooden-settling-trough",
+          "name": "双格木质淘洗澄泥槽与细筛",
+          "nameEn": "Twin-Bay Wooden Clay Slaking and Settling Trough",
+          "description": "双格木质淘洗澄泥槽与细筛（Twin-Bay Wooden Clay Slaking and Settling Trough）：双格木槽一侧是泥浆、一侧是澄水，槽沿搁着细筛与木桨。静态模型，16 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "澄泥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1478.0,
+            "y": 738.0,
+            "z": 402.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/clay-slaking-wooden-settling-trough/clay-slaking-wooden-settling-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158920,
+            "fbx": 137084,
+            "obj": 297708,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/kiln-stoking-iron-tongs-and-poker-stand",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "kiln-stoking-iron-tongs-and-poker-stand",
+          "name": "窑口长柄铁钳、火钩与观火孔砖架",
+          "nameEn": "Kiln Tongs, Poker and Spy-Hole Brick Stand",
+          "description": "窑口长柄铁钳、火钩与观火孔砖架（Kiln Tongs, Poker and Spy-Hole Brick Stand）：砖砌观火孔架前斜靠长柄铁钳与火钩，孔内透出余烬光。静态模型，29 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "烧窑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 372.0,
+            "z": 565.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4056,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/kiln-stoking-iron-tongs-and-poker-stand/kiln-stoking-iron-tongs-and-poker-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 155140,
+            "fbx": 191932,
+            "obj": 309780,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "korean-goryeo-celadon-pottery-workshop-pack/artisan-kiln-logbook-desk-and-glaze-tiles",
+          "packId": "korean-goryeo-celadon-pottery-workshop-pack",
+          "packName": "韩国高丽青瓷陶艺窑坊包",
+          "slug": "artisan-kiln-logbook-desk-and-glaze-tiles",
+          "name": "窑主试釉片样板架与账册木桌",
+          "nameEn": "Kiln Master's Logbook Desk and Glaze Test-Tile Rack",
+          "description": "窑主试釉片样板架与账册木桌（Kiln Master's Logbook Desk and Glaze Test-Tile Rack）：木桌上放着账册、笔与墨盂，右侧立着青瓷试釉片样板架。静态模型，24 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "窑务",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，釉浆与水面为半透明）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 620.0,
+            "z": 1215.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.png",
+          "formats": {
+            "glb": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.fbx",
+            "obj": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.obj",
+            "mtl": "../korean-goryeo-celadon-pottery-workshop-pack/models/artisan-kiln-logbook-desk-and-glaze-tiles/artisan-kiln-logbook-desk-and-glaze-tiles.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 143936,
+            "fbx": 177852,
+            "obj": 289335,
+            "mtl": 2211
+          }
+        }
+      ]
+    },
+    {
+      "id": "norwegian-viking-boatbuilding-workshop-pack",
+      "name": "挪威维京造船与木雕工坊包",
+      "nameEn": "Norwegian Viking Boatbuilding and Woodcarving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:33 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 84344,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/clinker-oak-frame-keel-trestle",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "clinker-oak-frame-keel-trestle",
+          "name": "鱼鳞搭接橡木船肋与龙骨装配木马架",
+          "nameEn": "Clinker Oak Frame and Keel Assembly Trestle",
+          "description": "鱼鳞搭接橡木船肋与龙骨装配木马架（Clinker Oak Frame and Keel Assembly Trestle）：双列橡木马架承托龙骨，五道弯曲船肋立起，右舷叠着鱼鳞搭接松木船板与铁铆钉，旁有木楔与木槌。静态模型，132 个部件、7 种 PBR 材质",
+          "category": "船台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1019.7,
+            "y": 1720.0,
+            "z": 1549.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5464,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/clinker-oak-frame-keel-trestle.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 383012,
+            "fbx": 415212,
+            "obj": 529975,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/oak-plank-steam-bend-box-boiler",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "oak-plank-steam-bend-box-boiler",
+          "name": "橡木船板蒸汽弯曲木箱与铜水锅炉",
+          "nameEn": "Oak Plank Steam-Bending Box and Copper Boiler",
+          "description": "橡木船板蒸汽弯曲木箱与铜水锅炉（Oak Plank Steam-Bending Box and Copper Boiler）：松焦油蒸汽木箱架在橡木台上，一侧红铜锅炉坐在石灶上，弯板穿入箱口，旁有水桶。静态模型，63 个部件、13 种 PBR 材质",
+          "category": "弯板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1625.0,
+            "y": 965.4,
+            "z": 1042.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/oak-plank-steam-bend-box-boiler.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349464,
+            "fbx": 263388,
+            "obj": 483102,
+            "mtl": 2385
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/viking-dragon-figurehead-carving-stand",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "viking-dragon-figurehead-carving-stand",
+          "name": "维京龙头船首雕像立式雕刻座",
+          "nameEn": "Viking Dragon Figurehead Vertical Carving Stand",
+          "description": "维京龙头船首雕像立式雕刻座（Viking Dragon Figurehead Vertical Carving Stand）：立式橡木雕刻座夹住龙头船首像，像上有角、眼、齿与鳞片，座侧搁板插着凿子。静态模型，66 个部件、10 种 PBR 材质",
+          "category": "木雕",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 900.0,
+            "z": 1435.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/viking-dragon-figurehead-carving-stand.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 410432,
+            "fbx": 286748,
+            "obj": 491287,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/pine-tar-stone-hearth-iron-pot",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "pine-tar-stone-hearth-iron-pot",
+          "name": "松焦油熬制石灶与铁锅长柄刷",
+          "nameEn": "Pine-Tar Stone Hearth, Iron Pot and Long Brush",
+          "description": "松焦油熬制石灶与铁锅长柄刷（Pine-Tar Stone Hearth, Iron Pot and Long Brush）：峡湾石灶围着铁锅熬松焦油，三脚架吊锅，长柄麻刷靠在锅沿，旁有焦油罐与柴薪。静态模型，68 个部件、13 种 PBR 材质",
+          "category": "熬炼",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 900.0,
+            "z": 874.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5300,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/pine-tar-stone-hearth-iron-pot.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 344376,
+            "fbx": 271884,
+            "obj": 485302,
+            "mtl": 2370
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/longship-rivet-forge-bellows-anvil",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "longship-rivet-forge-bellows-anvil",
+          "name": "维京长船铁铆钉锻炉风箱与小铁砧",
+          "nameEn": "Longship Rivet Forge, Bellows and Small Anvil",
+          "description": "维京长船铁铆钉锻炉风箱与小铁砧（Longship Rivet Forge, Bellows and Small Anvil）：石砌铆钉锻炉连着皮风箱，树墩上放小铁砧与铆钉盘，炉口有炭火。静态模型，75 个部件、12 种 PBR 材质",
+          "category": "锻铆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1345.2,
+            "y": 820.0,
+            "z": 527.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/longship-rivet-forge-bellows-anvil.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 333448,
+            "fbx": 283164,
+            "obj": 491347,
+            "mtl": 2199
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/shipwright-axe-crank-adze-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "shipwright-axe-crank-adze-rack",
+          "name": "宽刃船匠手斧与曲柄锛挂架",
+          "nameEn": "Shipwright Broadaxe and Cranked Adze Rack",
+          "description": "宽刃船匠手斧与曲柄锛挂架（Shipwright Broadaxe and Cranked Adze Rack）：落地木挂架上挂着宽刃船斧、曲柄锛与备用斧，下层有磨石与油布。静态模型，81 个部件、9 种 PBR 材质",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 560.0,
+            "z": 1255.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/shipwright-axe-crank-adze-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329892,
+            "fbx": 291116,
+            "obj": 495115,
+            "mtl": 1659
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/ash-oar-planing-clamp-bench",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "ash-oar-planing-clamp-bench",
+          "name": "长柄白蜡木船桨刨削夹持长凳",
+          "nameEn": "Ash Oar Planing and Clamping Bench",
+          "description": "长柄白蜡木船桨刨削夹持长凳（Ash Oar Planing and Clamping Bench）：长凳上用木夹固定白蜡木船桨，旁有木刨与刨花，凳腿落地。静态模型，78 个部件、6 种 PBR 材质",
+          "category": "桨作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1968.0,
+            "y": 422.2,
+            "z": 905.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/ash-oar-planing-clamp-bench.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 330824,
+            "fbx": 284044,
+            "obj": 496298,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hemp-hawser-ropewalk-winch",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hemp-hawser-ropewalk-winch",
+          "name": "手工绞制粗麻缆绳绞车架",
+          "nameEn": "Hand-Twisted Hemp Hawser Winch Frame",
+          "description": "手工绞制粗麻缆绳绞车架（Hand-Twisted Hemp Hawser Winch Frame）：木绞车架上卷着粗麻缆绳，铁轴带摇柄，引出的缆绳扣在木钩上，旁有麻纤维筐。静态模型，57 个部件、7 种 PBR 材质",
+          "category": "绳索",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1197.1,
+            "y": 810.0,
+            "z": 1085.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hemp-hawser-ropewalk-winch.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342488,
+            "fbx": 245212,
+            "obj": 470052,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/oakum-caulking-mallet-chisel-chest",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "oakum-caulking-mallet-chisel-chest",
+          "name": "船缝麻絮填塞木槌与铁凿工具箱",
+          "nameEn": "Oakum Caulking Mallet and Iron Chisel Chest",
+          "description": "船缝麻絮填塞木槌与铁凿工具箱（Oakum Caulking Mallet and Iron Chisel Chest）：打开的橡木工具箱内放着捻缝木槌、铁凿、麻絮卷与沥青块，箱盖后仰。静态模型，72 个部件、8 种 PBR 材质",
+          "category": "捻缝",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 760.0,
+            "y": 618.1,
+            "z": 609.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/oakum-caulking-mallet-chisel-chest.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324004,
+            "fbx": 269964,
+            "obj": 478701,
+            "mtl": 1478
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/pine-tar-linseed-hooped-barrel-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "pine-tar-linseed-hooped-barrel-rack",
+          "name": "带铁箍的松焦油与亚麻籽油橡木桶架",
+          "nameEn": "Iron-Hooped Pine-Tar and Linseed-Oil Barrel Rack",
+          "description": "带铁箍的松焦油与亚麻籽油橡木桶架（Iron-Hooped Pine-Tar and Linseed-Oil Barrel Rack）：木架上卧着两只铁箍橡木桶，分别盛松焦油与亚麻籽油，前方有铜嘴与滴盘。静态模型，52 个部件、10 种 PBR 材质",
+          "category": "涂料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 655.0,
+            "z": 815.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/pine-tar-linseed-hooped-barrel-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 343936,
+            "fbx": 236668,
+            "obj": 459948,
+            "mtl": 1836
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/brace-drill-treenail-cubby",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "brace-drill-treenail-cubby",
+          "name": "手摇曲柄木工钻与木榫储物格",
+          "nameEn": "Brace Drill and Treenail Cubby",
+          "description": "手摇曲柄木工钻与木榫储物格（Brace Drill and Treenail Cubby）：多层木格柜存放白蜡木榫，侧面挂钩挂着手摇曲柄钻，顶上有钻头托盘。静态模型，82 个部件、7 种 PBR 材质",
+          "category": "木作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 923.0,
+            "y": 370.0,
+            "z": 1120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/brace-drill-treenail-cubby.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327428,
+            "fbx": 290012,
+            "obj": 488753,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hull-plank-screw-clamp-stand",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hull-plank-screw-clamp-stand",
+          "name": "木质弯船板螺旋夹钳立架",
+          "nameEn": "Curved Hull-Plank Screw Clamp Stand",
+          "description": "木质弯船板螺旋夹钳立架（Curved Hull-Plank Screw Clamp Stand）：立架上用三道木螺旋夹钳压住弯曲船板，底部有定位木楔。静态模型，93 个部件、6 种 PBR 材质",
+          "category": "夹持",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 744.8,
+            "z": 1315.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hull-plank-screw-clamp-stand.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 338872,
+            "fbx": 316940,
+            "obj": 498383,
+            "mtl": 1122
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/painted-round-shield-gunwale-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "painted-round-shield-gunwale-rack",
+          "name": "彩绘圆盾船舷挂架与颜料钵",
+          "nameEn": "Painted Round-Shield Gunwale Rack and Pigment Bowls",
+          "description": "彩绘圆盾船舷挂架与颜料钵（Painted Round-Shield Gunwale Rack and Pigment Bowls）：船舷横木上挂着三面红赭、北欧深蓝与乳白彩绘圆盾，下层石钵盛颜料。静态模型，69 个部件、11 种 PBR 材质",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 400.0,
+            "z": 1110.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/painted-round-shield-gunwale-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340892,
+            "fbx": 272764,
+            "obj": 474805,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hull-curve-template-wall-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hull-curve-template-wall-rack",
+          "name": "船板弧度木质样板尺挂墙架",
+          "nameEn": "Hull-Curve Wooden Template Wall Rack",
+          "description": "船板弧度木质样板尺挂墙架（Hull-Curve Wooden Template Wall Rack）：落地挂架上垂着三块船板弧度木样板，横档上放备用样板、角尺与炭条。静态模型，115 个部件、8 种 PBR 材质",
+          "category": "样板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 940.0,
+            "y": 360.0,
+            "z": 1360.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hull-curve-template-wall-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 359012,
+            "fbx": 370812,
+            "obj": 513701,
+            "mtl": 1478
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/norwegian-log-splitting-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "norwegian-log-splitting-rack",
+          "name": "挪威原木劈板架与木楔",
+          "nameEn": "Norwegian Log Splitting Rack and Wooden Wedges",
+          "description": "挪威原木劈板架与木楔（Norwegian Log Splitting Rack and Wooden Wedges）：劈板架托着带树皮原木，木楔与斧头劈入木心，地上有劈开的船板料与木槌。静态模型，63 个部件、9 种 PBR 材质",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 770.0,
+            "z": 1264.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/norwegian-log-splitting-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 351748,
+            "fbx": 263180,
+            "obj": 469489,
+            "mtl": 1658
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/viking-boat-parchment-drawing-table",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "viking-boat-parchment-drawing-table",
+          "name": "维京造船图纸羊皮卷与石压块木台",
+          "nameEn": "Viking Boatbuilding Parchment Drawing Table",
+          "description": "维京造船图纸羊皮卷与石压块木台（Viking Boatbuilding Parchment Drawing Table）：木台上铺着造船羊皮图纸，四角用石压块压住，下层搁着卷轴，旁有墨角与羽笔。静态模型，83 个部件、13 种 PBR 材质",
+          "category": "图纸",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 800.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/viking-boat-parchment-drawing-table.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329168,
+            "fbx": 299532,
+            "obj": 492752,
+            "mtl": 2378
+          }
+        }
+      ]
+    },
+    {
+      "id": "viennese-violin-lutherie-workshop-pack",
+      "name": "维也纳传统提琴制琴工坊包",
+      "nameEn": "Viennese Traditional Violin Lutherie Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:51 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 67960,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/luthier-spruce-carving-workbench",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "luthier-spruce-carving-workbench",
+          "name": "制琴师双木虎钳实木工作台与半成品琴板",
+          "nameEn": "Luthier Twin-Vise Spruce Carving Workbench",
+          "description": "制琴师双木虎钳实木工作台与半成品琴板（Luthier Twin-Vise Spruce Carving Workbench）：胡桃木工作台配前后双木虎钳，台面放着半成品云杉琴板、黄铜拇指刨与弧口凿，下层搁板收着木盒与铜胶罐。静态模型，36 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 1804.0,
+            "y": 988.0,
+            "z": 898.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 325288,
+            "fbx": 260908,
+            "obj": 600197,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/violin-body-mold-and-rib-clamps",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "violin-body-mold-and-rib-clamps",
+          "name": "小提琴内模、侧板木块与一圈黄铜螺杆夹具",
+          "nameEn": "Violin Body Mold and Brass Rib Clamps",
+          "description": "小提琴内模、侧板木块与一圈黄铜螺杆夹具（Violin Body Mold and Brass Rib Clamps）：胡桃木底板上固定小提琴内模，枫木侧板围合一圈，角木与上下木块就位，外围十只黄铜螺杆夹压紧侧板。静态模型，39 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "内模",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 445.9,
+            "z": 68.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4604,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 267932,
+            "fbx": 241692,
+            "obj": 532184,
+            "mtl": 1134
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/scroll-and-pegbox-carving-cradle",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "scroll-and-pegbox-carving-cradle",
+          "name": "琴头涡卷与弦轴箱雕刻木托架",
+          "nameEn": "Scroll and Pegbox Carving Cradle",
+          "description": "琴头涡卷与弦轴箱雕刻木托架（Scroll and Pegbox Carving Cradle）：软垫木托架夹持枫木琴颈坯，弦轴箱与涡卷已粗雕成形，旁侧搁着木柄雕刻刀。静态模型，34 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 300.0,
+            "z": 120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 246224,
+            "fbx": 220396,
+            "obj": 452039,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/electric-copper-rib-bending-iron",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "electric-copper-rib-bending-iron",
+          "name": "黄铜椭圆热弯侧板烙铁座与木手柄",
+          "nameEn": "Brass Oval Rib-Bending Iron Stand",
+          "description": "黄铜椭圆热弯侧板烙铁座与木手柄（Brass Oval Rib-Bending Iron Stand）：铸铁立柱托起黄铜椭圆热弯烙铁与木手柄，发热芯呈暖光，一片枫木侧板正覆在烙铁上热弯。静态模型，15 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "热弯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 395.0,
+            "y": 260.0,
+            "z": 361.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154928,
+            "fbx": 128268,
+            "obj": 271849,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/brass-finger-planes-and-gouge-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "brass-finger-planes-and-gouge-rack",
+          "name": "制琴黄铜微型拇指刨与弧口凿斜架",
+          "nameEn": "Brass Finger Planes and Gouge Rack",
+          "description": "制琴黄铜微型拇指刨与弧口凿斜架（Brass Finger Planes and Gouge Rack）：斜置木架上排列四把黄铜拇指刨，背板槽位插着五把木柄弧口凿。静态模型，48 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 180.0,
+            "z": 420.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320712,
+            "fbx": 284668,
+            "obj": 598820,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/double-boiler-hide-glue-pot-stove",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "double-boiler-hide-glue-pot-stove",
+          "name": "铜制隔水熬煮动物皮胶锅与酒精炉座",
+          "nameEn": "Copper Double-Boiler Hide Glue Pot and Spirit Stove",
+          "description": "铜制隔水熬煮动物皮胶锅与酒精炉座（Copper Double-Boiler Hide Glue Pot and Spirit Stove）：黄铜酒精炉上坐着铜制隔水胶锅，内锅盛着琥珀色皮胶，锅沿搁着胶刷。静态模型，18 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "胶合",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 320.0,
+            "y": 280.0,
+            "z": 196.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1884,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135944,
+            "fbx": 128300,
+            "obj": 241549,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/finished-violin-varnish-drying-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "finished-violin-varnish-drying-rack",
+          "name": "悬吊式实木提琴晾漆展示架与两把提琴",
+          "nameEn": "Finished Violin Varnish Drying Rack",
+          "description": "悬吊式实木提琴晾漆展示架与两把提琴（Finished Violin Varnish Drying Rack）：实木立架横梁下用弦圈悬吊两把琥珀漆成品提琴，琴身离地晾干。静态模型，53 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "晾漆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 280.0,
+            "z": 1425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1005724,
+            "fbx": 680940,
+            "obj": 1929575,
+            "mtl": 2036
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/horsehair-violin-bow-rehairing-jig",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "horsehair-violin-bow-rehairing-jig",
+          "name": "提琴琴弓换马尾毛木制夹紧工作架",
+          "nameEn": "Horsehair Violin Bow Rehairing Jig",
+          "description": "提琴琴弓换马尾毛木制夹紧工作架（Horsehair Violin Bow Rehairing Jig）：长木座上两只铸铁夹固定弓杆，旁侧压着一束马尾毛与黄铜夹，并放有修毛刀。静态模型，22 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "琴弓",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 200.0,
+            "z": 148.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167968,
+            "fbx": 152172,
+            "obj": 302736,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/amber-spirit-varnish-bottle-tray",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "amber-spirit-varnish-bottle-tray",
+          "name": "琥珀色酒精漆与松香原料玻璃瓶木托盘",
+          "nameEn": "Amber Spirit Varnish Bottle Tray",
+          "description": "琥珀色酒精漆与松香原料玻璃瓶木托盘（Amber Spirit Varnish Bottle Tray）：带沿木托盘内立着四只琥珀酒精漆玻璃瓶，另有松香饼、枫木盒与黄铜漏斗。静态模型，25 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "油漆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 320.0,
+            "z": 123.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112956,
+            "fbx": 124076,
+            "obj": 198631,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/violin-spool-clamp-carousel-stand",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "violin-spool-clamp-carousel-stand",
+          "name": "提琴合琴木圆盘螺杆夹旋转挂架",
+          "nameEn": "Violin Spool-Clamp Carousel Stand",
+          "description": "提琴合琴木圆盘螺杆夹旋转挂架（Violin Spool-Clamp Carousel Stand）：中柱圆盘挂架上围着八只枫木圆盘黄铜螺杆夹，盘沿另垂挂备用线轴夹。静态模型，44 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 320.0,
+            "y": 320.0,
+            "z": 470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2424,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 174264,
+            "fbx": 187628,
+            "obj": 312568,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/soundpost-setter-and-thickness-caliper-stand",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "soundpost-setter-and-thickness-caliper-stand",
+          "name": "音柱安装勾与弧形测厚卡规立架",
+          "nameEn": "Soundpost Setter and Thickness Caliper Stand",
+          "description": "音柱安装勾与弧形测厚卡规立架（Soundpost Setter and Thickness Caliper Stand）：立架横臂悬挂黄铜音柱安装勾与测厚卡规，下层搁着云杉音柱坯与修刀。静态模型，21 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "装配",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 340.0,
+            "y": 200.0,
+            "z": 440.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194988,
+            "fbx": 165052,
+            "obj": 359424,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/cello-body-cradle-and-endpin-bench",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "cello-body-cradle-and-endpin-bench",
+          "name": "大提琴琴身软垫修整木托台",
+          "nameEn": "Cello Body Cradle and Endpin Bench",
+          "description": "大提琴琴身软垫修整木托台（Cello Body Cradle and Endpin Bench）：软垫木托台承托一把琥珀漆大提琴，尾柱朝前，旁侧小托盘放着刮刀。静态模型，47 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "大提琴",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 1265.8,
+            "z": 291.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8680,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 644268,
+            "fbx": 454220,
+            "obj": 1204453,
+            "mtl": 2391
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/spruce-and-maple-tonewood-seasoning-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "spruce-and-maple-tonewood-seasoning-rack",
+          "name": "云杉与虎纹枫木琴材风干叠放木架",
+          "nameEn": "Spruce and Flame-Maple Tonewood Seasoning Rack",
+          "description": "云杉与虎纹枫木琴材风干叠放木架（Spruce and Flame-Maple Tonewood Seasoning Rack）：四层木架交错叠放云杉与虎纹枫木琴材，层间用云杉隔条通风。静态模型，56 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 1040.0,
+            "y": 420.0,
+            "z": 1200.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 407320,
+            "fbx": 346252,
+            "obj": 782532,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/purfling-cutter-and-f-hole-template-board",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "purfling-cutter-and-f-hole-template-board",
+          "name": "镶线刀、F孔黄铜样板与划线工具壁挂板",
+          "nameEn": "Purfling Cutter and F-hole Template Board",
+          "description": "镶线刀、F孔黄铜样板与划线工具壁挂板（Purfling Cutter and F-hole Template Board）：落地木架托起壁板，板上挂着黄铜F孔样板、镶线刀、划线刀、锥子与分规，并夹着乌木镶线条。静态模型，27 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "样板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 160.0,
+            "z": 835.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 275632,
+            "fbx": 215404,
+            "obj": 501617,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/ebony-pegs-bridge-and-tailpiece-drawer-box",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "ebony-pegs-bridge-and-tailpiece-drawer-box",
+          "name": "乌木弦轴、琴码与拉弦板分类木盒",
+          "nameEn": "Ebony Pegs, Bridge and Tailpiece Drawer Box",
+          "description": "乌木弦轴、琴码与拉弦板分类木盒（Ebony Pegs, Bridge and Tailpiece Drawer Box）：掀盖木盒内分格摆放乌木弦轴、枫木琴码、乌木拉弦板与腮托，盒口有黄铜搭扣。静态模型，29 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 309.0,
+            "z": 349.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237760,
+            "fbx": 165372,
+            "obj": 262975,
+            "mtl": 1136
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/acoustic-tap-tuning-stand-and-tuning-forks",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "acoustic-tap-tuning-stand-and-tuning-forks",
+          "name": "琴板敲击测音木架与黄铜音叉组",
+          "nameEn": "Acoustic Tap-Tuning Stand and Tuning Forks",
+          "description": "琴板敲击测音木架与黄铜音叉组（Acoustic Tap-Tuning Stand and Tuning Forks）：软垫双柱木架托起云杉琴板，底座音叉座插着三支黄铜音叉，旁侧放着毡头敲槌。静态模型，21 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "测音",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 354.6,
+            "z": 352.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3776,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 317484,
+            "fbx": 208572,
+            "obj": 572340,
+            "mtl": 1133
+          }
+        }
+      ]
+    },
+    {
+      "id": "bohemian-crystal-glass-engraving-workshop-pack",
+      "name": "捷克波西米亚水晶雕刻工坊包",
+      "nameEn": "Bohemian Crystal Glass Engraving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 06:15 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 87028,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/copper-wheel-crystal-engraving-lathe",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "copper-wheel-crystal-engraving-lathe",
+          "name": "铸铁与黄铜铜轮水晶雕刻车床台",
+          "nameEn": "Cast-Iron and Brass Copper-Wheel Crystal Engraving Lathe",
+          "description": "铸铁与黄铜铜轮水晶雕刻车床台（Cast-Iron and Brass Copper-Wheel Crystal Engraving Lathe）：深橡木工坊台上装着铸铁床身、黄铜主轴与紫铜雕刻轮，左侧带辐条飞轮、皮带和脚踏连杆，轮上滴着铜斗里的金刚砂浆，高脚杯抵在轮缘上。静态模型，61 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻车床",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1520.0,
+            "y": 700.0,
+            "z": 1200.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7800,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 369032,
+            "fbx": 360252,
+            "obj": 559892,
+            "mtl": 2387
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/diamond-wheel-glass-cutting-bench",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "diamond-wheel-glass-cutting-bench",
+          "name": "带滴水铜斗的金刚砂轮水晶切面工位台",
+          "nameEn": "Diamond-Wheel Glass Cutting Bench with Copper Drip Hopper",
+          "description": "带滴水铜斗的金刚砂轮水晶切面工位台（Diamond-Wheel Glass Cutting Bench with Copper Drip Hopper）：橡木工位台上立着铸铁护罩与金刚砂轮，上方铜斗用细管把水滴到轮缘，台前是接水木槽，水晶毛坯搁在靠模上顶着砂轮。静态模型，41 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "切面",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 770.0,
+            "z": 1342.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 192544,
+            "fbx": 213884,
+            "obj": 271331,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/wooden-polishing-wheel-trough-stand",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "wooden-polishing-wheel-trough-stand",
+          "name": "毡轮与木轮抛光水槽工作架",
+          "nameEn": "Felt and Wood Polishing Wheel Trough Stand",
+          "description": "毡轮与木轮抛光水槽工作架（Felt and Wood Polishing Wheel Trough Stand）：落地橡木水槽里盛着水，两根立柱架着毡轮与木轮，侧面小架放着抛光膏和胭脂红陶罐。静态模型，19 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1000.0,
+            "y": 490.0,
+            "z": 960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 90316,
+            "fbx": 109324,
+            "obj": 120902,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/faceted-bohemian-crystal-decanter-set",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "faceted-bohemian-crystal-decanter-set",
+          "name": "切面波西米亚水晶醒酒器与高脚杯托盘",
+          "nameEn": "Faceted Bohemian Crystal Decanter and Goblet Tray",
+          "description": "切面波西米亚水晶醒酒器与高脚杯托盘（Faceted Bohemian Crystal Decanter and Goblet Tray）：深橡木托盘四角有脚，中央黄铜垫上立着带瓶塞的切面醒酒器，四只切面高脚杯围在四周。静态模型，16 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 420.0,
+            "z": 570.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 345852,
+            "fbx": 267324,
+            "obj": 552807,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/ruby-and-cobalt-flashed-vase-rack",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "ruby-and-cobalt-flashed-vase-rack",
+          "name": "宝石红与钴蓝套色水晶花瓶阶梯展架",
+          "nameEn": "Ruby and Cobalt Flashed Crystal Vase Stepped Rack",
+          "description": "宝石红与钴蓝套色水晶花瓶阶梯展架（Ruby and Cobalt Flashed Crystal Vase Stepped Rack）：三级深橡木阶梯展架上交错摆着无色、宝石红套色与钴蓝套色的切面花瓶，瓶颈保留透明水晶。静态模型，14 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 480.0,
+            "z": 657.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 284552,
+            "fbx": 238316,
+            "obj": 479720,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/crystal-chandelier-prism-assembly-stand",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "crystal-chandelier-prism-assembly-stand",
+          "name": "波西米亚水晶吊灯棱镜串珠组装立架",
+          "nameEn": "Bohemian Crystal Chandelier Prism Assembly Stand",
+          "description": "波西米亚水晶吊灯棱镜串珠组装立架（Bohemian Crystal Chandelier Prism Assembly Stand）：橡木立柱伸出黄铜横臂，臂下挂着串珠与尖棱镜，底座托盘上还摆着待装的棱镜、铜丝卷和钳子。静态模型，48 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "吊灯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 460.0,
+            "z": 1170.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 368088,
+            "fbx": 332732,
+            "obj": 569994,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/engraving-copper-disc-spindle-cabinet",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "engraving-copper-disc-spindle-cabinet",
+          "name": "多规格紫铜雕刻轮与心轴木质收纳架",
+          "nameEn": "Copper Engraving Disc and Spindle Cabinet",
+          "description": "多规格紫铜雕刻轮与心轴木质收纳架（Copper Engraving Disc and Spindle Cabinet）：深橡木柜分层用黄铜心轴串起大小不同的紫铜雕刻轮，下层是带铜拉手的抽屉。静态模型，64 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 760.0,
+            "y": 460.0,
+            "z": 1405.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402344,
+            "fbx": 368012,
+            "obj": 601121,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/emery-slurry-jar-and-oil-brush-tray",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "emery-slurry-jar-and-oil-brush-tray",
+          "name": "金刚砂研磨浆陶罐与油刷木托盘",
+          "nameEn": "Emery Slurry Jars and Oil Brush Tray",
+          "description": "金刚砂研磨浆陶罐与油刷木托盘（Emery Slurry Jars and Oil Brush Tray）：橡木分格托盘里放着盛金刚砂浆的陶罐、玻璃油瓶、一排油刷、研磨砣和毡布。静态模型，27 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "研磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 420.0,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 147520,
+            "fbx": 171484,
+            "obj": 218091,
+            "mtl": 2022
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/crystal-goblet-pattern-marking-turntable",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "crystal-goblet-pattern-marking-turntable",
+          "name": "水晶高脚杯分度划线转盘与铜卡规",
+          "nameEn": "Crystal Goblet Indexing Turntable and Brass Caliper",
+          "description": "水晶高脚杯分度划线转盘与铜卡规（Crystal Goblet Indexing Turntable and Brass Caliper）：橡木分度转盘外圈是黄铜刻度环，中央用铜指夹固定高脚杯，旁侧立柱上的铜卡规抵住杯腹。静态模型，38 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "划线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 400.0,
+            "z": 490.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 245980,
+            "fbx": 240428,
+            "obj": 367591,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/acid-polishing-ceramic-dipping-vat",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "acid-polishing-ceramic-dipping-vat",
+          "name": "耐酸陶瓷浸洗抛光缸与长柄夹篮",
+          "nameEn": "Acid-Polishing Ceramic Dipping Vat and Basket",
+          "description": "耐酸陶瓷浸洗抛光缸与长柄夹篮（Acid-Polishing Ceramic Dipping Vat and Basket）：铸铁三足架托着厚壁陶瓷缸，缸内是淡绿酸液，黄铜长柄夹篮浸在液面里，篮中有小件水晶。静态模型，23 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "酸抛",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 742.0,
+            "y": 514.7,
+            "z": 1222.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 364108,
+            "fbx": 281644,
+            "obj": 537338,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/annealing-crate-with-straw-packed-blanks",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "annealing-crate-with-straw-packed-blanks",
+          "name": "铺草垫的水晶玻璃毛坯退火木板箱",
+          "nameEn": "Straw-Packed Crystal Blank Annealing Crate",
+          "description": "铺草垫的水晶玻璃毛坯退火木板箱（Straw-Packed Crystal Blank Annealing Crate）：橡木板条箱底铺着交叉草垫，里面码着水晶圆柱与高脚杯毛坯，箱盖靠在后沿，两侧有绳提手。静态模型，33 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "退火",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 894.0,
+            "y": 480.0,
+            "z": 482.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4932,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217788,
+            "fbx": 221660,
+            "obj": 346972,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/illuminated-crystal-inspection-lightbox",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "illuminated-crystal-inspection-lightbox",
+          "name": "带斜坡毛玻璃面板的水晶瑕疵检视灯箱",
+          "nameEn": "Sloped Frosted-Glass Crystal Inspection Lightbox",
+          "description": "带斜坡毛玻璃面板的水晶瑕疵检视灯箱（Sloped Frosted-Glass Crystal Inspection Lightbox）：橡木灯箱顶面是斜坡毛玻璃，内部灯板发暖光，坡口小台上放着待检高脚杯，侧边有开关和落地插头。静态模型，18 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "检视",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 917.5,
+            "y": 550.0,
+            "z": 780.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 102616,
+            "fbx": 120396,
+            "obj": 138443,
+            "mtl": 1665
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/glassmakers-caliper-and-stencil-wall-board",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "glassmakers-caliper-and-stencil-wall-board",
+          "name": "水晶切割模板、游标卡尺与分规壁挂板",
+          "nameEn": "Crystal Stencil, Caliper and Divider Wall Board",
+          "description": "水晶切割模板、游标卡尺与分规壁挂板（Crystal Stencil, Caliper and Divider Wall Board）：落地支架撑着深橡木壁挂板，板上钉着高脚杯切面模板、钢游标卡尺和铜分规，下沿搁板放着小毛坯。静态模型，23 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "量具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 380.0,
+            "z": 1465.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211312,
+            "fbx": 192060,
+            "obj": 304872,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/heavy-cut-crystal-fruit-bowl-pedestal",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "heavy-cut-crystal-fruit-bowl-pedestal",
+          "name": "重切面水晶果盘与天鹅绒衬垫木座",
+          "nameEn": "Heavy-Cut Crystal Fruit Bowl on a Velvet Pedestal",
+          "description": "重切面水晶果盘与天鹅绒衬垫木座（Heavy-Cut Crystal Fruit Bowl on a Velvet Pedestal）：车削橡木座顶上垫着酒红天鹅绒，一只重切面水晶果盘坐在上面，盘沿有一圈金线，盘中有几枚切面水晶果。静态模型，7 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 399.0,
+            "y": 399.0,
+            "z": 770.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209332,
+            "fbx": 152316,
+            "obj": 317507,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/cobalt-enamel-gilding-brush-desk",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "cobalt-enamel-gilding-brush-desk",
+          "name": "描金彩绘釉料瓶与细笔木工作桌",
+          "nameEn": "Cobalt Enamel and Gilding Brush Desk",
+          "description": "描金彩绘釉料瓶与细笔木工作桌（Cobalt Enamel and Gilding Brush Desk）：深橡木工作桌的瓶架上立着钴蓝、金水和白釉瓶，细笔搁在瓷枕上，皮垫上的水晶盘口已经描上金边。静态模型，40 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "描金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 640.0,
+            "z": 912.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259732,
+            "fbx": 252908,
+            "obj": 371273,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/artisan-wooden-stool-and-water-bucket",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "artisan-wooden-stool-and-water-bucket",
+          "name": "工坊橡木圆凳与黄铜箍冷却水桶",
+          "nameEn": "Artisan Oak Stool and Brass-Hooped Water Bucket",
+          "description": "工坊橡木圆凳与黄铜箍冷却水桶（Artisan Oak Stool and Brass-Hooped Water Bucket）：橡木圆凳配着围撑，旁边是黄铜箍木桶，桶里有水，黄铜勺柄搭到凳面上，脚边有一块防滑木楔。静态模型，30 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工坊家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 796.0,
+            "y": 380.0,
+            "z": 526.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259272,
+            "fbx": 234876,
+            "obj": 384955,
+            "mtl": 1128
           }
         }
       ]
