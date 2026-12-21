@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T22:30:53.303243Z",
+  "generatedAt": "2026-12-21T22:45:00.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 188,
-  "modelCount": 2780,
+  "packCount": 189,
+  "modelCount": 2796,
   "formatTotals": {
-    "glb": 2780,
+    "glb": 2796,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2498,
-    "obj": 2498
+    "fbx": 2514,
+    "obj": 2514
   },
   "packs": [
     {
@@ -107979,6 +107979,633 @@
             "fbx": 234876,
             "obj": 384955,
             "mtl": 1128
+          }
+        }
+      ]
+    },
+    {
+      "id": "persian-isfahan-carpet-weaving-workshop-pack",
+      "name": "波斯伊斯法罕手工地毯织造工坊包",
+      "nameEn": "Persian Isfahan Carpet Weaving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 06:20 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 75108,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/upright-persian-carpet-weaving-loom",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "upright-persian-carpet-weaving-loom",
+          "name": "立式核桃木波斯地毯织机与半成品徽章地毯",
+          "nameEn": "Upright Persian Carpet Weaving Loom",
+          "description": "立式核桃木波斯地毯织机与半成品徽章地毯（Upright Persian Carpet Weaving Loom）：立式核桃木地毯织机张着丝经，筘与综杆压在半成品伊斯法罕徽章纹样上，机前连着织匠长凳，侧架挂着茜草红、靛青与藏红花线轴。静态模型，416 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "织造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1766.0,
+            "y": 1026.0,
+            "z": 1800.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/upright-persian-carpet-weaving-loom.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/upright-persian-carpet-weaving-loom/upright-persian-carpet-weaving-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 629284,
+            "fbx": 1032156,
+            "obj": 556807,
+            "mtl": 2217
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/copper-natural-dye-cauldron-hearth",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "copper-natural-dye-cauldron-hearth",
+          "name": "砖砌釉面砖灶台与茜草靛青红铜染锅",
+          "nameEn": "Brick Tile Hearth with Madder and Indigo Copper Cauldrons",
+          "description": "砖砌釉面砖灶台与茜草靛青红铜染锅（Brick Tile Hearth with Madder and Indigo Copper Cauldrons）：砖砌灶台正面贴着绿松石与象牙白釉砖，炉口炭火上坐着两口锻打红铜染锅，一锅茜草红、一锅靛青，锅沿搭着木柄铜勺。静态模型，193 个部件、17 种 PBR 材质（含 2 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1560.0,
+            "y": 970.0,
+            "z": 1390.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/copper-natural-dye-cauldron-hearth.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/copper-natural-dye-cauldron-hearth/copper-natural-dye-cauldron-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 363012,
+            "fbx": 542764,
+            "obj": 411628,
+            "mtl": 3118
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/dyed-wool-skein-sun-drying-frame",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "dyed-wool-skein-sun-drying-frame",
+          "name": "多色天然染色羊毛绞线木质晾晒架",
+          "nameEn": "Dyed Wool Skein Sun-Drying Frame",
+          "description": "多色天然染色羊毛绞线木质晾晒架（Dyed Wool Skein Sun-Drying Frame）：核桃木晾晒架三根横杆上挂着茜草红、靛青、藏红花金、象牙白与绿松石色的羊毛绞线，在阳光下成排滴干。静态模型，35 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1520.0,
+            "y": 539.0,
+            "z": 1550.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4656,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/dyed-wool-skein-sun-drying-frame.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/dyed-wool-skein-sun-drying-frame/dyed-wool-skein-sun-drying-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189704,
+            "fbx": 206492,
+            "obj": 376817,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/carpet-beater-comb-and-shears-rack",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "carpet-beater-comb-and-shears-rack",
+          "name": "铁质打纬重梳、弯剪与割绒钩刀木挂架",
+          "nameEn": "Iron Beater Comb, Shears and Pile-Knife Rack",
+          "description": "铁质打纬重梳、弯剪与割绒钩刀木挂架（Iron Beater Comb, Shears and Pile-Knife Rack）：立式木挂架上挂着沉重的铁质打纬梳、交叉弯剪和割绒钩刀，下层搁板上还放着一把备用梳和黄铜压锤。静态模型，74 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 250.0,
+            "z": 1510.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4056,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/carpet-beater-comb-and-shears-rack.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/carpet-beater-comb-and-shears-rack/carpet-beater-comb-and-shears-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220364,
+            "fbx": 283404,
+            "obj": 340250,
+            "mtl": 2761
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/talim-knot-pattern-graph-lectern",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "talim-knot-pattern-graph-lectern",
+          "name": "手绘地毯方格纹样图谱（Talim）木制斜谱架",
+          "nameEn": "Talim Knot-Pattern Graph Lectern",
+          "description": "手绘地毯方格纹样图谱（Talim）木制斜谱架（Talim Knot-Pattern Graph Lectern）：斜面木谱架上铺着手绘地毯方格图谱，徽章纹样按结分色，架唇放着墨水瓶、芦杆笔和黄铜镇纸。静态模型，372 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "图谱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 680.0,
+            "y": 570.4,
+            "z": 1130.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/talim-knot-pattern-graph-lectern.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/talim-knot-pattern-graph-lectern/talim-knot-pattern-graph-lectern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 550936,
+            "fbx": 952588,
+            "obj": 530252,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/rolled-isfahan-silk-carpet-display-rack",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "rolled-isfahan-silk-carpet-display-rack",
+          "name": "波斯伊斯法罕丝毛地毯卷立式展示架",
+          "nameEn": "Rolled Isfahan Silk Carpet Display Rack",
+          "description": "波斯伊斯法罕丝毛地毯卷立式展示架（Rolled Isfahan Silk Carpet Display Rack）：立式木架的弧形托上叠放四卷伊斯法罕丝毛地毯，卷端露出徽章纹样，最下一卷展开一截纹样毯头。静态模型，153 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 439.5,
+            "z": 1430.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/rolled-isfahan-silk-carpet-display-rack.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/rolled-isfahan-silk-carpet-display-rack/rolled-isfahan-silk-carpet-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342504,
+            "fbx": 458076,
+            "obj": 424774,
+            "mtl": 1859
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/pomegranate-madder-saffron-dye-sacks",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "pomegranate-madder-saffron-dye-sacks",
+          "name": "石榴皮、茜草根与藏红花天然染料麻袋木台",
+          "nameEn": "Pomegranate, Madder and Saffron Dye Sacks",
+          "description": "石榴皮、茜草根与藏红花天然染料麻袋木台（Pomegranate, Madder and Saffron Dye Sacks）：核桃木工作台上立着三只麻袋，分别装着石榴皮、茜草根和藏红花，台面散着石榴、铜碗和木柄舀勺。静态模型，55 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 700.0,
+            "z": 1073.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/pomegranate-madder-saffron-dye-sacks.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/pomegranate-madder-saffron-dye-sacks/pomegranate-madder-saffron-dye-sacks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241408,
+            "fbx": 284108,
+            "obj": 472209,
+            "mtl": 2756
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/wooden-spindle-and-yarn-ball-basket",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "wooden-spindle-and-yarn-ball-basket",
+          "name": "手工纺锤与多色毛线球编织圆筐",
+          "nameEn": "Wooden Spindle and Yarn-Ball Basket",
+          "description": "手工纺锤与多色毛线球编织圆筐（Wooden Spindle and Yarn-Ball Basket）：箍着木圈的圆筐里堆着茜草红、靛青、藏红花与象牙白色的毛线球，几支带纺轮的手工纺锤插在线团里。静态模型，40 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "纺纱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 449.0,
+            "y": 440.0,
+            "z": 464.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/wooden-spindle-and-yarn-ball-basket.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/wooden-spindle-and-yarn-ball-basket/wooden-spindle-and-yarn-ball-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190656,
+            "fbx": 220652,
+            "obj": 387264,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/weavers-low-wooden-bench-and-cushion",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "weavers-low-wooden-bench-and-cushion",
+          "name": "织毯匠人带织锦坐垫的实木长凳",
+          "nameEn": "Weaver's Low Wooden Bench and Brocade Cushion",
+          "description": "织毯匠人带织锦坐垫的实木长凳（Weaver's Low Wooden Bench and Brocade Cushion）：低矮核桃木长凳上铺着伊斯法罕纹样织锦坐垫，一端靠着靛蓝靠枕，凳边连着一只小踏脚凳。静态模型，191 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1370.0,
+            "y": 600.0,
+            "z": 555.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/weavers-low-wooden-bench-and-cushion.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/weavers-low-wooden-bench-and-cushion/weavers-low-wooden-bench-and-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 356208,
+            "fbx": 531148,
+            "obj": 410080,
+            "mtl": 1681
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/turquoise-tiled-carpet-washing-basin",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "turquoise-tiled-carpet-washing-basin",
+          "name": "绿松石釉砖庭院地毯漂洗石槽与木刮板",
+          "nameEn": "Turquoise-Tiled Courtyard Carpet Washing Basin",
+          "description": "绿松石釉砖庭院地毯漂洗石槽与木刮板（Turquoise-Tiled Courtyard Carpet Washing Basin）：庭院石槽内外贴着绿松石与象牙白釉砖，槽中盛着漂洗水，槽沿搭着一角徽章纹样毯和一把木刮板。静态模型，318 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 951.5,
+            "z": 500.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3944,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/turquoise-tiled-carpet-washing-basin.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/turquoise-tiled-carpet-washing-basin/turquoise-tiled-carpet-washing-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 470088,
+            "fbx": 785324,
+            "obj": 395276,
+            "mtl": 2404
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/horizontal-pile-shearing-inspection-table",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "horizontal-pile-shearing-inspection-table",
+          "name": "地毯成品平剪与修边检验木工作台",
+          "nameEn": "Horizontal Pile Shearing and Inspection Table",
+          "description": "地毯成品平剪与修边检验木工作台（Horizontal Pile Shearing and Inspection Table）：宽木台上平铺着待修的伊斯法罕地毯，台上放着平剪铁剪、黄铜直尺和一排剪下的绒头。静态模型，286 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "整修",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 860.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4160,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/horizontal-pile-shearing-inspection-table.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/horizontal-pile-shearing-inspection-table/horizontal-pile-shearing-inspection-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 442680,
+            "fbx": 726252,
+            "obj": 405712,
+            "mtl": 2396
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/brass-samovar-tea-service-low-table",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "brass-samovar-tea-service-low-table",
+          "name": "工坊待客黄铜俄式茶炊与彩绘茶杯矮桌",
+          "nameEn": "Brass Samovar Tea Service on a Low Table",
+          "description": "工坊待客黄铜俄式茶炊与彩绘茶杯矮桌（Brass Samovar Tea Service on a Low Table）：矮木桌上铺着小毯和黄铜托盘，盘上立着带烟囱的俄式黄铜茶炊，旁边是彩绘茶杯和糖罐。静态模型，162 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "待客",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 923.8,
+            "y": 720.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/brass-samovar-tea-service-low-table.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/brass-samovar-tea-service-low-table/brass-samovar-tea-service-low-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 356336,
+            "fbx": 496364,
+            "obj": 465898,
+            "mtl": 2941
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/yarn-winding-swift-and-bobbin-stand",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "yarn-winding-swift-and-bobbin-stand",
+          "name": "伞形木绕线架与彩线筒立式木座",
+          "nameEn": "Umbrella Yarn Swift and Bobbin Stand",
+          "description": "伞形木绕线架与彩线筒立式木座（Umbrella Yarn Swift and Bobbin Stand）：伞形木绕线架撑开茜草红与靛青线笼，侧座上插着一排彩线筒，一根纱线从线笼牵到线筒上。静态模型，38 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "绕线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 895.0,
+            "y": 480.0,
+            "z": 1246.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/yarn-winding-swift-and-bobbin-stand.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/yarn-winding-swift-and-bobbin-stand/yarn-winding-swift-and-bobbin-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 174100,
+            "fbx": 200476,
+            "obj": 322203,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/tassel-fringe-twisting-and-binding-bench",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "tassel-fringe-twisting-and-binding-bench",
+          "name": "地毯流苏穗子搓捻与锁边木夹台",
+          "nameEn": "Tassel Fringe Twisting and Binding Bench",
+          "description": "地毯流苏穗子搓捻与锁边木夹台（Tassel Fringe Twisting and Binding Bench）：木夹台上压着地毯边，铁夹锁住毯边，一排彩色流苏穗垂在台前，旁边是锁边线轴和铁钩。静态模型，249 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "流苏",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 550.0,
+            "z": 870.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/tassel-fringe-twisting-and-binding-bench.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/tassel-fringe-twisting-and-binding-bench/tassel-fringe-twisting-and-binding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402248,
+            "fbx": 647452,
+            "obj": 386862,
+            "mtl": 2759
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/silk-warp-thread-storage-cubby-cabinet",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "silk-warp-thread-storage-cubby-cabinet",
+          "name": "丝经线与彩纬线多格木质分类柜",
+          "nameEn": "Silk Warp and Weft Thread Cubby Cabinet",
+          "description": "丝经线与彩纬线多格木质分类柜（Silk Warp and Weft Thread Cubby Cabinet）：多格核桃木柜每一格都躺着一轴线筒，颜色按茜草红、靛青、藏红花金、象牙白和绿松石分开。静态模型，66 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "储线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1020.0,
+            "y": 440.0,
+            "z": 1500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5788,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/silk-warp-thread-storage-cubby-cabinet.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/silk-warp-thread-storage-cubby-cabinet/silk-warp-thread-storage-cubby-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270276,
+            "fbx": 305868,
+            "obj": 486770,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "persian-isfahan-carpet-weaving-workshop-pack/arched-wall-hanging-rug-sample-frame",
+          "packId": "persian-isfahan-carpet-weaving-workshop-pack",
+          "packName": "波斯伊斯法罕手工地毯织造工坊包",
+          "slug": "arched-wall-hanging-rug-sample-frame",
+          "name": "拱形木框手工波斯纹样小毯挂架",
+          "nameEn": "Arched Frame for a Hand-Knotted Rug Sample",
+          "description": "拱形木框手工波斯纹样小毯挂架（Arched Frame for a Hand-Knotted Rug Sample）：带黄铜顶珠的拱形木框立在地上，框内挂着一幅小型伊斯法罕徽章纹样毯，下沿垂着流苏。静态模型，382 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "挂毯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与余烬为自发光）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 180.0,
+            "z": 1790.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-isfahan-carpet-weaving-workshop-pack/previews/arched-wall-hanging-rug-sample-frame.png",
+          "formats": {
+            "glb": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.fbx",
+            "obj": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.obj",
+            "mtl": "../persian-isfahan-carpet-weaving-workshop-pack/models/arched-wall-hanging-rug-sample-frame/arched-wall-hanging-rug-sample-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 575464,
+            "fbx": 944588,
+            "obj": 506950,
+            "mtl": 1860
           }
         }
       ]
