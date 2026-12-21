@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T07:45:13.000Z",
+  "generatedAt": "2026-12-21T07:48:24.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 137,
-  "modelCount": 1964,
+  "packCount": 138,
+  "modelCount": 1980,
   "formatTotals": {
-    "glb": 1964,
+    "glb": 1980,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1682,
-    "obj": 1682
+    "fbx": 1698,
+    "obj": 1698
   },
   "packs": [
     {
@@ -76629,6 +76629,633 @@
             "fbx": 200732,
             "obj": 374552,
             "mtl": 1130
+          }
+        }
+      ]
+    },
+    {
+      "id": "scottish-highland-whisky-distillery-pack",
+      "name": "苏格兰高地威士忌酿酒厂 3D 资产包",
+      "nameEn": "Scottish Highland Whisky Distillery 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 15:45 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 127360,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "scottish-highland-whisky-distillery-pack/copper-swan-neck-pot-still",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "copper-swan-neck-pot-still",
+          "name": "铜质鹅颈壶式蒸馏器",
+          "nameEn": "Copper Swan-neck Pot Still",
+          "description": "铜质鹅颈壶式蒸馏器（Copper Swan-neck Pot Still）：红砖圆砌炉座配铁炉门与发光炉膛，洋葱形铜壶身带铆钉环带与黄铜人孔，壶颈收束后鼓起成洋葱头，顶部鹅颈弯管向右下斜伸入立式铜冷凝筒，冷凝筒带环带、顶管与底部出液管，炉座旁靠着铁梯。静态模型，7 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4720,
+            "y": 3124.8,
+            "z": 4483.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10810,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/copper-swan-neck-pot-still/copper-swan-neck-pot-still.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/copper-swan-neck-pot-still/copper-swan-neck-pot-still.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/copper-swan-neck-pot-still/copper-swan-neck-pot-still.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/copper-swan-neck-pot-still/copper-swan-neck-pot-still.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/copper-swan-neck-pot-still/copper-swan-neck-pot-still.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 526856,
+            "fbx": 321260,
+            "obj": 813615,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/oak-sherry-cask-aging-rack",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "oak-sherry-cask-aging-rack",
+          "name": "橡木雪莉桶多层陈年架",
+          "nameEn": "Oak Sherry Cask Aging Rack",
+          "description": "橡木雪莉桶多层陈年架（Oak Sherry Cask Aging Rack）：混凝土地坪上的深色木框架，三层横梁托轨配斜撑，每层横放三只带铁箍的橡木雪莉酒桶，桶端贴标签牌，架旁地面竖放一只酒桶。静态模型，5 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5560,
+            "y": 1600,
+            "z": 2937.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/oak-sherry-cask-aging-rack/oak-sherry-cask-aging-rack.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/oak-sherry-cask-aging-rack/oak-sherry-cask-aging-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/oak-sherry-cask-aging-rack/oak-sherry-cask-aging-rack.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/oak-sherry-cask-aging-rack/oak-sherry-cask-aging-rack.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/oak-sherry-cask-aging-rack/oak-sherry-cask-aging-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 585480,
+            "fbx": 333052,
+            "obj": 902867,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/pagoda-roof-malt-kiln",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "pagoda-roof-malt-kiln",
+          "name": "宝塔屋顶麦芽烘干窑",
+          "nameEn": "Pagoda Roof Malt Kiln",
+          "description": "宝塔屋顶麦芽烘干窑（Pagoda Roof Malt Kiln）：石砌台基上的方形石墙窑楼，正面木门配石砌门楣，墙面多扇白框玻璃窗，四坡石板屋顶向上收成平台，平台上是带百叶通风口的白色上层通风塔与小宝塔顶，塔尖铜风向标，屋角石烟囱。静态模型，9 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 6800,
+            "y": 5800,
+            "z": 9750,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/pagoda-roof-malt-kiln/pagoda-roof-malt-kiln.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/pagoda-roof-malt-kiln/pagoda-roof-malt-kiln.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/pagoda-roof-malt-kiln/pagoda-roof-malt-kiln.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/pagoda-roof-malt-kiln/pagoda-roof-malt-kiln.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/pagoda-roof-malt-kiln/pagoda-roof-malt-kiln.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240260,
+            "fbx": 115740,
+            "obj": 289328,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/malt-turning-rake-grain-pile",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "malt-turning-rake-grain-pile",
+          "name": "麦芽发芽木耙与谷堆",
+          "nameEn": "Malt Turning Rake and Grain Pile",
+          "description": "麦芽发芽木耙与谷堆（Malt Turning Rake and Grain Pile）：混凝土地面上铺着起伏的发芽大麦谷床与两堆谷堆，斜放一把长柄木耙，宽耙头下有一排竖齿插入谷层，旁边靠着木锨与黄铜温度计杆。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 6000,
+            "y": 4200,
+            "z": 1991.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/malt-turning-rake-grain-pile/malt-turning-rake-grain-pile.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/malt-turning-rake-grain-pile/malt-turning-rake-grain-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/malt-turning-rake-grain-pile/malt-turning-rake-grain-pile.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/malt-turning-rake-grain-pile/malt-turning-rake-grain-pile.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/malt-turning-rake-grain-pile/malt-turning-rake-grain-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 278728,
+            "fbx": 234828,
+            "obj": 575268,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/copper-lid-mash-tun",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "copper-lid-mash-tun",
+          "name": "铜盖糖化醪槽",
+          "nameEn": "Copper-lid Mash Tun",
+          "description": "铜盖糖化醪槽（Copper-lid Mash Tun）：石砌圆基座与铁支脚，木板拼成的圆醪槽配四道铁箍与黄铜箍，顶部铜穹顶盖带放射筋条、中央铜钮与人孔，槽身有黄铜观察窗，侧面进料铜管与正面出料阀配红色手轮，旁边铁梯。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3800,
+            "y": 4287.7,
+            "z": 3130,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5172,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/copper-lid-mash-tun/copper-lid-mash-tun.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/copper-lid-mash-tun/copper-lid-mash-tun.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/copper-lid-mash-tun/copper-lid-mash-tun.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/copper-lid-mash-tun/copper-lid-mash-tun.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/copper-lid-mash-tun/copper-lid-mash-tun.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240920,
+            "fbx": 173948,
+            "obj": 395041,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/pine-washback-fermentation-vat",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "pine-washback-fermentation-vat",
+          "name": "松木发酵大桶",
+          "nameEn": "Pine Washback Fermentation Vat",
+          "description": "松木发酵大桶（Pine Washback Fermentation Vat）：石基上高大的松木板发酵桶配五道铁箍，顶部开口露出酒液与发酵泡沫，横梁上装搅拌传动齿轮，侧面液位玻璃管，底部黄铜出料阀配红色手轮，外侧木梯。静态模型，8 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3400,
+            "y": 3500,
+            "z": 3911.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/pine-washback-fermentation-vat/pine-washback-fermentation-vat.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/pine-washback-fermentation-vat/pine-washback-fermentation-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/pine-washback-fermentation-vat/pine-washback-fermentation-vat.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/pine-washback-fermentation-vat/pine-washback-fermentation-vat.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/pine-washback-fermentation-vat/pine-washback-fermentation-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308468,
+            "fbx": 209084,
+            "obj": 462178,
+            "mtl": 1838
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/copper-worm-tub-condenser",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "copper-worm-tub-condenser",
+          "name": "铜制冷凝蛇管水箱",
+          "nameEn": "Copper Worm Tub Condenser",
+          "description": "铜制冷凝蛇管水箱（Copper Worm Tub Condenser）：石基上的木板大水箱配铁箍，箱内螺旋铜蛇管从水面上方盘旋而下，顶部铜管从一侧接入，底部出口铜管通到旁边小木桶，侧面冷水进水管配红色手轮。静态模型，8 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4660,
+            "y": 3500,
+            "z": 3519.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/copper-worm-tub-condenser/copper-worm-tub-condenser.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/copper-worm-tub-condenser/copper-worm-tub-condenser.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/copper-worm-tub-condenser/copper-worm-tub-condenser.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/copper-worm-tub-condenser/copper-worm-tub-condenser.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/copper-worm-tub-condenser/copper-worm-tub-condenser.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 359372,
+            "fbx": 269292,
+            "obj": 582321,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/highland-stone-distillery-archway",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "highland-stone-distillery-archway",
+          "name": "高地石砌酒厂拱门",
+          "nameEn": "Highland Stone Distillery Archway",
+          "description": "高地石砌酒厂拱门（Highland Stone Distillery Archway）：石板地面上两座石砌门柱，中间楔形拱石砌成半圆拱配拱顶石，拱上石墙与石板压顶，中央木质匾额，两侧铁艺壁灯，门柱前各一只木酒桶，两侧石楠花丛。静态模型，8 个部件、15 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 7018.1,
+            "y": 2830.6,
+            "z": 7610,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/highland-stone-distillery-archway/highland-stone-distillery-archway.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/highland-stone-distillery-archway/highland-stone-distillery-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/highland-stone-distillery-archway/highland-stone-distillery-archway.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/highland-stone-distillery-archway/highland-stone-distillery-archway.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/highland-stone-distillery-archway/highland-stone-distillery-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331836,
+            "fbx": 194748,
+            "obj": 476135,
+            "mtl": 2736
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/wooden-cask-two-wheel-handcart",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "wooden-cask-two-wheel-handcart",
+          "name": "木质运桶双轮手推车",
+          "nameEn": "Wooden Cask Two-wheel Handcart",
+          "description": "木质运桶双轮手推车（Wooden Cask Two-wheel Handcart）：木板车架配两侧长把手与前支腿，铁轴连接两只带铁轮缘的木辐条大轮，车上横放一只铁箍橡木酒桶并用两道麻绳固定，车尾有挡板。静态模型，6 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1670,
+            "y": 3416.1,
+            "z": 1468.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5024,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/wooden-cask-two-wheel-handcart/wooden-cask-two-wheel-handcart.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/wooden-cask-two-wheel-handcart/wooden-cask-two-wheel-handcart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/wooden-cask-two-wheel-handcart/wooden-cask-two-wheel-handcart.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/wooden-cask-two-wheel-handcart/wooden-cask-two-wheel-handcart.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/wooden-cask-two-wheel-handcart/wooden-cask-two-wheel-handcart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231604,
+            "fbx": 155964,
+            "obj": 346288,
+            "mtl": 942
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/tasting-room-oak-bar-glass-rack",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "tasting-room-oak-bar-glass-rack",
+          "name": "品酒室橡木吧台与酒杯架",
+          "nameEn": "Tasting Room Oak Bar and Glass Rack",
+          "description": "品酒室橡木吧台与酒杯架（Tasting Room Oak Bar and Glass Rack）：木地板上的橡木吧台配黄铜脚踏杆与台面前沿铜条，三只皮面吧凳，后方橡木背柜分层摆放威士忌酒瓶，上层倒挂一排高脚杯并摆放平底酒杯，吧台上有黄铜托盘、酒杯、酒瓶与冰桶。静态模型，8 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4200,
+            "y": 2770,
+            "z": 2450,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/tasting-room-oak-bar-glass-rack/tasting-room-oak-bar-glass-rack.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/tasting-room-oak-bar-glass-rack/tasting-room-oak-bar-glass-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/tasting-room-oak-bar-glass-rack/tasting-room-oak-bar-glass-rack.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/tasting-room-oak-bar-glass-rack/tasting-room-oak-bar-glass-rack.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/tasting-room-oak-bar-glass-rack/tasting-room-oak-bar-glass-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 712288,
+            "fbx": 388700,
+            "obj": 1090692,
+            "mtl": 2200
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/peat-kiln-stove-peat-stack",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "peat-kiln-stove-peat-stack",
+          "name": "泥煤烘干炉灶与泥煤块堆",
+          "nameEn": "Peat Drying Stove and Peat Stack",
+          "description": "泥煤烘干炉灶与泥煤块堆（Peat Drying Stove and Peat Stack）：石板地面上的石砌炉灶配铁炉口、发光炉膛与石烟囱，炉顶铁烘干盘盛着麦粒，旁边交错堆叠的深褐泥煤块堆与散落泥煤，铁铲与装满泥煤的柳条筐。静态模型，8 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4460,
+            "y": 3000,
+            "z": 3185,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3976,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/peat-kiln-stove-peat-stack/peat-kiln-stove-peat-stack.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/peat-kiln-stove-peat-stack/peat-kiln-stove-peat-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/peat-kiln-stove-peat-stack/peat-kiln-stove-peat-stack.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/peat-kiln-stove-peat-stack/peat-kiln-stove-peat-stack.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/peat-kiln-stove-peat-stack/peat-kiln-stove-peat-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283880,
+            "fbx": 143228,
+            "obj": 314082,
+            "mtl": 2194
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/hand-bottling-wax-seal-bench",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "hand-bottling-wax-seal-bench",
+          "name": "手工灌装与火漆封蜡工作台",
+          "nameEn": "Hand Bottling and Wax Seal Workbench",
+          "description": "手工灌装与火漆封蜡工作台（Hand Bottling and Wax Seal Workbench）：橡木长工作台配下层搁板与空瓶、木箱，台上横放带黄铜龙头的小酒桶与漏斗，一排已灌装酒瓶部分用红火漆封口，铜封蜡锅放在小炉上，旁边标签卷、软木塞碗与压塞器。静态模型，11 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2800,
+            "y": 1000,
+            "z": 1445.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/hand-bottling-wax-seal-bench/hand-bottling-wax-seal-bench.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/hand-bottling-wax-seal-bench/hand-bottling-wax-seal-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/hand-bottling-wax-seal-bench/hand-bottling-wax-seal-bench.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/hand-bottling-wax-seal-bench/hand-bottling-wax-seal-bench.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/hand-bottling-wax-seal-bench/hand-bottling-wax-seal-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342568,
+            "fbx": 248540,
+            "obj": 587088,
+            "mtl": 2201
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/barley-grain-sack-pallet",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "barley-grain-sack-pallet",
+          "name": "大麦谷物麻袋木栈板",
+          "nameEn": "Barley Grain Sacks on Wooden Pallet",
+          "description": "大麦谷物麻袋木栈板（Barley Grain Sacks on Wooden Pallet）：木栈板上底层六只扎口麻袋、上层横放三只麻袋，旁边一只开口麻袋露出大麦，配木勺与地面散落的麦粒。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3228.4,
+            "y": 1358.5,
+            "z": 1295,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5502,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/barley-grain-sack-pallet/barley-grain-sack-pallet.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/barley-grain-sack-pallet/barley-grain-sack-pallet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/barley-grain-sack-pallet/barley-grain-sack-pallet.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/barley-grain-sack-pallet/barley-grain-sack-pallet.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/barley-grain-sack-pallet/barley-grain-sack-pallet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 233868,
+            "fbx": 183484,
+            "obj": 404891,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/brass-spirit-sampler-hydrometer-rack",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "brass-spirit-sampler-hydrometer-rack",
+          "name": "酿酒师黄铜取样器与比重计架",
+          "nameEn": "Distiller Brass Sampler and Hydrometer Rack",
+          "description": "酿酒师黄铜取样器与比重计架（Distiller Brass Sampler and Hydrometer Rack）：木底座上的木架配黄铜柱头，架上竖插三支带刻度的玻璃比重计与一支黄铜取样管，底座上有铜取样杯、两只玻璃试样瓶与记录簿。静态模型，7 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1600,
+            "y": 700,
+            "z": 1285,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/brass-spirit-sampler-hydrometer-rack/brass-spirit-sampler-hydrometer-rack.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/brass-spirit-sampler-hydrometer-rack/brass-spirit-sampler-hydrometer-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/brass-spirit-sampler-hydrometer-rack/brass-spirit-sampler-hydrometer-rack.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/brass-spirit-sampler-hydrometer-rack/brass-spirit-sampler-hydrometer-rack.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/brass-spirit-sampler-hydrometer-rack/brass-spirit-sampler-hydrometer-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 351308,
+            "fbx": 273708,
+            "obj": 692290,
+            "mtl": 1839
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/whisky-oak-display-cabinet",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "whisky-oak-display-cabinet",
+          "name": "威士忌橡木陈列展柜",
+          "nameEn": "Whisky Oak Display Cabinet",
+          "description": "威士忌橡木陈列展柜（Whisky Oak Display Cabinet）：橡木玻璃展柜配木脚、顶檐与黄铜招牌，正面与两侧玻璃门，四层搁板配黄铜边条，下面三层摆放威士忌酒瓶，顶层横放小酒桶与两只酒杯。静态模型，7 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2400,
+            "y": 760,
+            "z": 2810,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/whisky-oak-display-cabinet/whisky-oak-display-cabinet.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/whisky-oak-display-cabinet/whisky-oak-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/whisky-oak-display-cabinet/whisky-oak-display-cabinet.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/whisky-oak-display-cabinet/whisky-oak-display-cabinet.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/whisky-oak-display-cabinet/whisky-oak-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 485256,
+            "fbx": 316844,
+            "obj": 864826,
+            "mtl": 2198
+          }
+        },
+        {
+          "id": "scottish-highland-whisky-distillery-pack/cast-iron-steam-pipe-valve-module",
+          "packId": "scottish-highland-whisky-distillery-pack",
+          "packName": "苏格兰高地威士忌酿酒厂 3D 资产包",
+          "slug": "cast-iron-steam-pipe-valve-module",
+          "name": "铸铁蒸汽压力管道阀门模块",
+          "nameEn": "Cast Iron Steam Pipe and Valve Module",
+          "description": "铸铁蒸汽压力管道阀门模块（Cast Iron Steam Pipe and Valve Module）：混凝土地台上的铸铁主管道配法兰与螺栓，两处管道支架，中央闸阀配红色手轮，左侧向上支管接黄铜安全阀与杠杆，右侧向前支管接截止阀配红色手轮，管侧黄铜压力表与底部疏水阀。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光 KHR_materials_emissive_strength，玻璃、酒液与水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4200,
+            "y": 1720,
+            "z": 2160,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5988,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-highland-whisky-distillery-pack/models/cast-iron-steam-pipe-valve-module/cast-iron-steam-pipe-valve-module.png",
+          "formats": {
+            "glb": "../scottish-highland-whisky-distillery-pack/models/cast-iron-steam-pipe-valve-module/cast-iron-steam-pipe-valve-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-highland-whisky-distillery-pack/models/cast-iron-steam-pipe-valve-module/cast-iron-steam-pipe-valve-module.fbx",
+            "obj": "../scottish-highland-whisky-distillery-pack/models/cast-iron-steam-pipe-valve-module/cast-iron-steam-pipe-valve-module.obj",
+            "mtl": "../scottish-highland-whisky-distillery-pack/models/cast-iron-steam-pipe-valve-module/cast-iron-steam-pipe-valve-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 284212,
+            "fbx": 196124,
+            "obj": 450346,
+            "mtl": 1482
           }
         }
       ]
