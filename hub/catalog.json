@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T17:21:07.760Z",
+  "generatedAt": "2026-12-21T17:30:11.419Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 168,
-  "modelCount": 2460,
+  "packCount": 169,
+  "modelCount": 2476,
   "formatTotals": {
-    "glb": 2460,
+    "glb": 2476,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2178,
-    "obj": 2178
+    "fbx": 2194,
+    "obj": 2194
   },
   "packs": [
     {
@@ -95439,6 +95439,633 @@
             "fbx": 228316,
             "obj": 467108,
             "mtl": 1305
+          }
+        }
+      ]
+    },
+    {
+      "id": "egyptian-papyrus-painting-workshop-pack",
+      "name": "埃及纸莎草画工坊 3D 资产包",
+      "nameEn": "Egyptian Papyrus Painting Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:28 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 62240,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/papyrus-stem-bundle-rack",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "papyrus-stem-bundle-rack",
+          "name": "纸莎草茎捆架",
+          "nameEn": "Papyrus Stem Bundle Rack",
+          "description": "纸莎草茎捆架（Papyrus Stem Bundle Rack）：木架上竖放三捆青绿纸莎草茎，茎顶有简化伞状花序，麻绳捆扎，底座旁放着割茎刀。静态模型，56 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 420.0,
+            "z": 1515.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-stem-bundle-rack/papyrus-stem-bundle-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-stem-bundle-rack/papyrus-stem-bundle-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-stem-bundle-rack/papyrus-stem-bundle-rack.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-stem-bundle-rack/papyrus-stem-bundle-rack.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-stem-bundle-rack/papyrus-stem-bundle-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 244348,
+            "fbx": 258828,
+            "obj": 297159,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/peeling-slicing-workbench",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "peeling-slicing-workbench",
+          "name": "剥皮切片工作台",
+          "nameEn": "Peeling and Slicing Workbench",
+          "description": "剥皮切片工作台（Peeling and Slicing Workbench）：剥皮切片台上铺着乳白髓芯薄条，旁边有整茎、剥下的外皮、切刀与刮刀，下层搁板存放备用髓条。静态模型，53 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1450.0,
+            "y": 720.0,
+            "z": 850.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/peeling-slicing-workbench/peeling-slicing-workbench.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/peeling-slicing-workbench/peeling-slicing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/peeling-slicing-workbench/peeling-slicing-workbench.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/peeling-slicing-workbench/peeling-slicing-workbench.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/peeling-slicing-workbench/peeling-slicing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167352,
+            "fbx": 234236,
+            "obj": 276229,
+            "mtl": 2224
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/soaking-stone-basin",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "soaking-stone-basin",
+          "name": "浸水石槽",
+          "nameEn": "Soaking Stone Basin",
+          "description": "浸水石槽（Soaking Stone Basin）：石灰岩石槽盛着半透明清水，槽内浸泡髓条并用石块压住，旁有陶勺与踏步。静态模型，28 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1460.0,
+            "y": 1030.0,
+            "z": 700.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3604,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/soaking-stone-basin/soaking-stone-basin.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/soaking-stone-basin/soaking-stone-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/soaking-stone-basin/soaking-stone-basin.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/soaking-stone-basin/soaking-stone-basin.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/soaking-stone-basin/soaking-stone-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134476,
+            "fbx": 159068,
+            "obj": 244186,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/mallet-beating-table",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "mallet-beating-table",
+          "name": "木槌捶打台",
+          "nameEn": "Mallet Beating Table",
+          "description": "木槌捶打台（Mallet Beating Table）：厚木捶打台上垫石灰石面板，纵横交错铺着纸莎草髓条，台上放木槌与备用槌头。静态模型，42 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 780.0,
+            "z": 835.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/mallet-beating-table/mallet-beating-table.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/mallet-beating-table/mallet-beating-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/mallet-beating-table/mallet-beating-table.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/mallet-beating-table/mallet-beating-table.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/mallet-beating-table/mallet-beating-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 144920,
+            "fbx": 196108,
+            "obj": 255210,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/wooden-screw-press",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "wooden-screw-press",
+          "name": "螺旋木压榨机",
+          "nameEn": "Wooden Screw Press",
+          "description": "螺旋木压榨机（Wooden Screw Press）：双柱木框螺旋压榨机压着多层湿纸莎草纸，螺杆带简化螺纹，顶部有横柄与石垫床。静态模型，34 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 780.0,
+            "z": 1480.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/wooden-screw-press/wooden-screw-press.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/wooden-screw-press/wooden-screw-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/wooden-screw-press/wooden-screw-press.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/wooden-screw-press/wooden-screw-press.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/wooden-screw-press/wooden-screw-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 249084,
+            "fbx": 210348,
+            "obj": 290128,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/papyrus-sheet-drying-rack",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "papyrus-sheet-drying-rack",
+          "name": "纸莎草纸晾晒架",
+          "nameEn": "Papyrus Sheet Drying Rack",
+          "description": "纸莎草纸晾晒架（Papyrus Sheet Drying Rack）：双层晾晒架上夹挂乳白与浅褐纸莎草纸页，横杆有木钉，适合工坊通风处摆放。静态模型，40 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1580.0,
+            "y": 509.0,
+            "z": 1585.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3732,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-sheet-drying-rack/papyrus-sheet-drying-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-sheet-drying-rack/papyrus-sheet-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-sheet-drying-rack/papyrus-sheet-drying-rack.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-sheet-drying-rack/papyrus-sheet-drying-rack.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-sheet-drying-rack/papyrus-sheet-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 145784,
+            "fbx": 199052,
+            "obj": 284111,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/stone-mill-mineral-pigment-table",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "stone-mill-mineral-pigment-table",
+          "name": "石磨矿物颜料台",
+          "nameEn": "Stone Mill Mineral Pigment Table",
+          "description": "石磨矿物颜料台（Stone Mill Mineral Pigment Table）：石磨台上有旋转石磨、研磨杵与埃及蓝、赭红、土黄、孔雀石绿、炭黑颜料堆，下层摆颜料罐。静态模型，24 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 918.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4780,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/stone-mill-mineral-pigment-table/stone-mill-mineral-pigment-table.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/stone-mill-mineral-pigment-table/stone-mill-mineral-pigment-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/stone-mill-mineral-pigment-table/stone-mill-mineral-pigment-table.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/stone-mill-mineral-pigment-table/stone-mill-mineral-pigment-table.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/stone-mill-mineral-pigment-table/stone-mill-mineral-pigment-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209940,
+            "fbx": 186060,
+            "obj": 340984,
+            "mtl": 2410
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/mineral-pigment-jar-set",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "mineral-pigment-jar-set",
+          "name": "矿物颜料陶罐组",
+          "nameEn": "Mineral Pigment Jar Set",
+          "description": "矿物颜料陶罐组（Mineral Pigment Jar Set）：木托盘上排列八只陶罐，分别盛埃及蓝、赭红、土黄、孔雀石、炭黑、金粉、白垩与红陶色颜料。静态模型，38 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 280.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3624,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/mineral-pigment-jar-set/mineral-pigment-jar-set.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/mineral-pigment-jar-set/mineral-pigment-jar-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/mineral-pigment-jar-set/mineral-pigment-jar-set.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/mineral-pigment-jar-set/mineral-pigment-jar-set.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/mineral-pigment-jar-set/mineral-pigment-jar-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247688,
+            "fbx": 223132,
+            "obj": 310410,
+            "mtl": 2398
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/reed-pen-and-brush-rack",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "reed-pen-and-brush-rack",
+          "name": "芦苇笔与画笔架",
+          "nameEn": "Reed Pen and Brush Rack",
+          "description": "芦苇笔与画笔架（Reed Pen and Brush Rack）：立架上插着芦苇笔与画笔，下层搁板放墨锭、红蓝颜料饼与洗笔陶杯。静态模型，41 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 232.0,
+            "z": 680.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/reed-pen-and-brush-rack/reed-pen-and-brush-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/reed-pen-and-brush-rack/reed-pen-and-brush-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/reed-pen-and-brush-rack/reed-pen-and-brush-rack.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/reed-pen-and-brush-rack/reed-pen-and-brush-rack.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/reed-pen-and-brush-rack/reed-pen-and-brush-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 180660,
+            "fbx": 213548,
+            "obj": 323634,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/sloped-painting-desk",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "sloped-painting-desk",
+          "name": "斜坡彩绘书画案",
+          "nameEn": "Sloped Painting Desk",
+          "description": "斜坡彩绘书画案（Sloped Painting Desk）：斜面书画案上铺着正在彩绘的纸莎草纸，旁有石调色板、芦苇笔、画笔与卷纸托。静态模型，19 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 700.0,
+            "z": 810.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3888,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/sloped-painting-desk/sloped-painting-desk.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/sloped-painting-desk/sloped-painting-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/sloped-painting-desk/sloped-painting-desk.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/sloped-painting-desk/sloped-painting-desk.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/sloped-painting-desk/sloped-painting-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 150328,
+            "fbx": 156572,
+            "obj": 272965,
+            "mtl": 2404
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/egyptian-pattern-copy-board-rack",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "egyptian-pattern-copy-board-rack",
+          "name": "古埃及纹样临摹板架",
+          "nameEn": "Egyptian Pattern Copy Board Rack",
+          "description": "古埃及纹样临摹板架（Egyptian Pattern Copy Board Rack）：木架上挂四块临摹板，用色块表示莲花、芦苇、折线与日轮等装饰纹样，供画工学徒对照。静态模型，56 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "纹样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 360.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3732,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/egyptian-pattern-copy-board-rack/egyptian-pattern-copy-board-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/egyptian-pattern-copy-board-rack/egyptian-pattern-copy-board-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/egyptian-pattern-copy-board-rack/egyptian-pattern-copy-board-rack.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/egyptian-pattern-copy-board-rack/egyptian-pattern-copy-board-rack.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/egyptian-pattern-copy-board-rack/egyptian-pattern-copy-board-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161776,
+            "fbx": 234492,
+            "obj": 266741,
+            "mtl": 1868
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/painted-papyrus-scroll-rack",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "painted-papyrus-scroll-rack",
+          "name": "彩绘纸莎草卷轴架",
+          "nameEn": "Painted Papyrus Scroll Rack",
+          "description": "彩绘纸莎草卷轴架（Painted Papyrus Scroll Rack）：三层木架存放彩绘纸莎草卷轴，每卷有芦苇轴芯与彩色束带。静态模型，52 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 380.0,
+            "z": 1305.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/painted-papyrus-scroll-rack/painted-papyrus-scroll-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/painted-papyrus-scroll-rack/painted-papyrus-scroll-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/painted-papyrus-scroll-rack/painted-papyrus-scroll-rack.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/painted-papyrus-scroll-rack/painted-papyrus-scroll-rack.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/painted-papyrus-scroll-rack/painted-papyrus-scroll-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241912,
+            "fbx": 273372,
+            "obj": 416227,
+            "mtl": 1872
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/framed-painting-display-stand",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "framed-painting-display-stand",
+          "name": "装裱画框展示架",
+          "nameEn": "Framed Painting Display Stand",
+          "description": "装裱画框展示架（Framed Painting Display Stand）：展示架上挂三幅装裱纸莎草画，木框内用色块表现天空、人物、地面与莲花。静态模型，25 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 400.0,
+            "z": 1550.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3540,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/framed-painting-display-stand/framed-painting-display-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/framed-painting-display-stand/framed-painting-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/framed-painting-display-stand/framed-painting-display-stand.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/framed-painting-display-stand/framed-painting-display-stand.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/framed-painting-display-stand/framed-painting-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 119012,
+            "fbx": 147516,
+            "obj": 234388,
+            "mtl": 2048
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/workshop-clay-lamp-and-stool-set",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "workshop-clay-lamp-and-stool-set",
+          "name": "工坊陶灯与矮凳组",
+          "nameEn": "Workshop Clay Lamp and Stool Set",
+          "description": "工坊陶灯与矮凳组（Workshop Clay Lamp and Stool Set）：亚麻席上放着三足矮凳、陶油灯与灯焰、油罐和灯芯碟，供夜间彩绘照明。静态模型，19 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 970.0,
+            "y": 480.0,
+            "z": 625.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/workshop-clay-lamp-and-stool-set/workshop-clay-lamp-and-stool-set.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/workshop-clay-lamp-and-stool-set/workshop-clay-lamp-and-stool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/workshop-clay-lamp-and-stool-set/workshop-clay-lamp-and-stool-set.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/workshop-clay-lamp-and-stool-set/workshop-clay-lamp-and-stool-set.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/workshop-clay-lamp-and-stool-set/workshop-clay-lamp-and-stool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161284,
+            "fbx": 152796,
+            "obj": 255791,
+            "mtl": 2030
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/papyrus-gallery-counter",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "papyrus-gallery-counter",
+          "name": "纸莎草画廊柜台",
+          "nameEn": "Papyrus Gallery Counter",
+          "description": "纸莎草画廊柜台（Papyrus Gallery Counter）：画廊木柜台正面有抽屉、金饰带与蓝饰带，台面陈列装裱画与卷轴，后方立着石质招牌。静态模型，26 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1660.0,
+            "y": 815.0,
+            "z": 1190.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-gallery-counter/papyrus-gallery-counter.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-gallery-counter/papyrus-gallery-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-gallery-counter/papyrus-gallery-counter.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-gallery-counter/papyrus-gallery-counter.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/papyrus-gallery-counter/papyrus-gallery-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132072,
+            "fbx": 158636,
+            "obj": 250327,
+            "mtl": 2411
+          }
+        },
+        {
+          "id": "egyptian-papyrus-painting-workshop-pack/finished-scroll-packing-crate",
+          "packId": "egyptian-papyrus-painting-workshop-pack",
+          "packName": "埃及纸莎草画工坊 3D 资产包",
+          "slug": "finished-scroll-packing-crate",
+          "name": "成品卷筒包装箱",
+          "nameEn": "Finished Scroll Packing Crate",
+          "description": "成品卷筒包装箱（Finished Scroll Packing Crate）：开盖木箱内垫亚麻布，装着六卷成品纸莎草卷轴，箱盖斜靠在后方。静态模型，25 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 820.0,
+            "y": 879.0,
+            "z": 820.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3936,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-painting-workshop-pack/models/finished-scroll-packing-crate/finished-scroll-packing-crate.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-painting-workshop-pack/models/finished-scroll-packing-crate/finished-scroll-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-painting-workshop-pack/models/finished-scroll-packing-crate/finished-scroll-packing-crate.fbx",
+            "obj": "../egyptian-papyrus-painting-workshop-pack/models/finished-scroll-packing-crate/finished-scroll-packing-crate.obj",
+            "mtl": "../egyptian-papyrus-painting-workshop-pack/models/finished-scroll-packing-crate/finished-scroll-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 142576,
+            "fbx": 168700,
+            "obj": 281746,
+            "mtl": 2046
           }
         }
       ]
