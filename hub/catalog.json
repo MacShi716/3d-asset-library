@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T08:41:35.000Z",
+  "generatedAt": "2026-12-21T09:10:56.110Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 141,
-  "modelCount": 2028,
+  "packCount": 142,
+  "modelCount": 2044,
   "formatTotals": {
-    "glb": 2028,
+    "glb": 2044,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1746,
-    "obj": 1746
+    "fbx": 1762,
+    "obj": 1762
   },
   "packs": [
     {
@@ -79137,6 +79137,633 @@
             "fbx": 222492,
             "obj": 532808,
             "mtl": 2974
+          }
+        }
+      ]
+    },
+    {
+      "id": "ottoman-turkish-hammam-bath-pack",
+      "name": "奥斯曼土耳其穹顶浴场 3D 资产包",
+      "nameEn": "Ottoman Turkish Hammam Bath 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 17:10 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 103436,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/octagonal-marble-gobektasi-platform",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "octagonal-marble-gobektasi-platform",
+          "name": "八角大理石中央加热石台",
+          "nameEn": "Octagonal Marble Gobektasi Platform",
+          "description": "八角大理石中央加热石台（Octagonal Marble Gobektasi Platform）：八角形卡拉拉大理石加热石台，下层踏步与黄铜嵌钉，台面放射浅槽与中央铜脐，外圈伊兹尼克钴蓝、松石、珊瑚与白釉马赛克边饰。静态模型，9 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "浴场核心",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2360,
+            "y": 2360,
+            "z": 415,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/octagonal-marble-gobektasi-platform/octagonal-marble-gobektasi-platform.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/octagonal-marble-gobektasi-platform/octagonal-marble-gobektasi-platform.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/octagonal-marble-gobektasi-platform/octagonal-marble-gobektasi-platform.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/octagonal-marble-gobektasi-platform/octagonal-marble-gobektasi-platform.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/octagonal-marble-gobektasi-platform/octagonal-marble-gobektasi-platform.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157996,
+            "fbx": 111308,
+            "obj": 224085,
+            "mtl": 1702
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/carved-marble-kurna-wall-basin",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "carved-marble-kurna-wall-basin",
+          "name": "雕花大理石壁挂净水盆与铜龙头",
+          "nameEn": "Carved Marble Kurna Wall Basin with Copper Tap",
+          "description": "雕花大理石壁挂净水盆与铜龙头（Carved Marble Kurna Wall Basin with Copper Tap）：石灰墙面上嵌雕花大理石壁板与边框，前方承托半圆大理石净水盆，上方紫铜弯嘴龙头配黄铜旋钮，盆沿放铜皂碟与橄榄皂，细水流落入盆心。静态模型，16 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "盥洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1160,
+            "y": 600,
+            "z": 1700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-kurna-wall-basin/carved-marble-kurna-wall-basin.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-kurna-wall-basin/carved-marble-kurna-wall-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-kurna-wall-basin/carved-marble-kurna-wall-basin.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-kurna-wall-basin/carved-marble-kurna-wall-basin.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-kurna-wall-basin/carved-marble-kurna-wall-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241092,
+            "fbx": 176668,
+            "obj": 324287,
+            "mtl": 1677
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/star-pierced-hammam-dome-section",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "star-pierced-hammam-dome-section",
+          "name": "星孔采光土耳其浴场穹顶模块",
+          "nameEn": "Star-Pierced Hammam Dome Section",
+          "description": "星孔采光土耳其浴场穹顶模块（Star-Pierced Hammam Dome Section）：八角鼓座承托石灰穹顶模块，顶部黄铜天窗与发光圆孔，两圈八角星形采光孔镶黄铜框并透出暖光，鼓座四周大理石帆拱块。静态模型，9 个部件、5 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2500,
+            "y": 2500,
+            "z": 1612.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/star-pierced-hammam-dome-section/star-pierced-hammam-dome-section.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/star-pierced-hammam-dome-section/star-pierced-hammam-dome-section.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/star-pierced-hammam-dome-section/star-pierced-hammam-dome-section.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/star-pierced-hammam-dome-section/star-pierced-hammam-dome-section.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/star-pierced-hammam-dome-section/star-pierced-hammam-dome-section.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251764,
+            "fbx": 131004,
+            "obj": 285690,
+            "mtl": 958
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/hammered-copper-tas-bath-bowls",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "hammered-copper-tas-bath-bowls",
+          "name": "锤纹铜质舀水碗与高脚铜托盘",
+          "nameEn": "Hammered Copper Tas Bath Bowls and Pedestal Tray",
+          "description": "锤纹铜质舀水碗与高脚铜托盘（Hammered Copper Tas Bath Bowls and Pedestal Tray）：高脚紫铜托盘立柱配黄铜箍，盘面锤纹凹点，托盘上三只锤纹铜舀水碗带黄铜口沿，地面另置一只深色铜碗。静态模型，8 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "浴具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 820,
+            "y": 680,
+            "z": 818,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/hammered-copper-tas-bath-bowls/hammered-copper-tas-bath-bowls.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/hammered-copper-tas-bath-bowls/hammered-copper-tas-bath-bowls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/hammered-copper-tas-bath-bowls/hammered-copper-tas-bath-bowls.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/hammered-copper-tas-bath-bowls/hammered-copper-tas-bath-bowls.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/hammered-copper-tas-bath-bowls/hammered-copper-tas-bath-bowls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 367060,
+            "fbx": 144412,
+            "obj": 332398,
+            "mtl": 774
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/iznik-floral-tile-arch-niche",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "iznik-floral-tile-arch-niche",
+          "name": "伊兹尼克花卉彩砖拱形壁龛",
+          "nameEn": "Iznik Floral Tile Arched Wall Niche",
+          "description": "伊兹尼克花卉彩砖拱形壁龛（Iznik Floral Tile Arched Wall Niche）：石灰墙面铺满伊兹尼克白、钴蓝、松石、珊瑚与翠绿彩砖，中央尖拱壁龛配金色拱券石，龛内松石背板与彩釉花瓶，墙面点缀花卉圆章。静态模型，12 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1480,
+            "y": 360,
+            "z": 2100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/iznik-floral-tile-arch-niche/iznik-floral-tile-arch-niche.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/iznik-floral-tile-arch-niche/iznik-floral-tile-arch-niche.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/iznik-floral-tile-arch-niche/iznik-floral-tile-arch-niche.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/iznik-floral-tile-arch-niche/iznik-floral-tile-arch-niche.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/iznik-floral-tile-arch-niche/iznik-floral-tile-arch-niche.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287012,
+            "fbx": 166492,
+            "obj": 432217,
+            "mtl": 1703
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/inlaid-wooden-nalin-bath-clogs",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "inlaid-wooden-nalin-bath-clogs",
+          "name": "螺钿镶嵌木质高跟浴场木屐架",
+          "nameEn": "Mother-of-Pearl Inlaid Wooden Nalin Clog Rack",
+          "description": "螺钿镶嵌木质高跟浴场木屐架（Mother-of-Pearl Inlaid Wooden Nalin Clog Rack）：胡桃木三层木屐架配黄铜横杆，陈列多双高跟木质浴场木屐，鞋面嵌螺钿方片与圆点，顶层再挂一双木屐。静态模型，12 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "浴具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 900,
+            "y": 420,
+            "z": 980,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5952,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/inlaid-wooden-nalin-bath-clogs/inlaid-wooden-nalin-bath-clogs.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/inlaid-wooden-nalin-bath-clogs/inlaid-wooden-nalin-bath-clogs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/inlaid-wooden-nalin-bath-clogs/inlaid-wooden-nalin-bath-clogs.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/inlaid-wooden-nalin-bath-clogs/inlaid-wooden-nalin-bath-clogs.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/inlaid-wooden-nalin-bath-clogs/inlaid-wooden-nalin-bath-clogs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256696,
+            "fbx": 148188,
+            "obj": 389539,
+            "mtl": 948
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/striped-peshtemal-towel-cabinet",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "striped-peshtemal-towel-cabinet",
+          "name": "条纹土耳其浴巾木质陈列柜",
+          "nameEn": "Striped Peshtemal Towel Display Cabinet",
+          "description": "条纹土耳其浴巾木质陈列柜（Striped Peshtemal Towel Display Cabinet）：开敞木质浴巾柜分三层搁板，叠放奶油、茜红、藏青与青绿条纹佩什特马尔浴巾，每层另置卷巾，右侧垂挂一条红纹浴巾，顶楣黄铜铭牌。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1121,
+            "y": 480,
+            "z": 1665,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5712,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/striped-peshtemal-towel-cabinet/striped-peshtemal-towel-cabinet.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/striped-peshtemal-towel-cabinet/striped-peshtemal-towel-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/striped-peshtemal-towel-cabinet/striped-peshtemal-towel-cabinet.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/striped-peshtemal-towel-cabinet/striped-peshtemal-towel-cabinet.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/striped-peshtemal-towel-cabinet/striped-peshtemal-towel-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240592,
+            "fbx": 147404,
+            "obj": 367851,
+            "mtl": 1496
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/brass-turkish-tea-samovar-table",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "brass-turkish-tea-samovar-table",
+          "name": "黄铜土耳其茶炊与郁金香杯桌",
+          "nameEn": "Brass Turkish Tea Samovar Table with Tulip Glasses",
+          "description": "黄铜土耳其茶炊与郁金香杯桌（Brass Turkish Tea Samovar Table with Tulip Glasses）：胡桃木茶桌配下层搁板与黄铜脚套，桌上黄铜双层茶炊与紫铜小茶壶，四只郁金香玻璃杯盛红茶置于白釉碟，旁有钴蓝糖罐与奶油色桌布。静态模型，18 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "休息区",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1050,
+            "y": 700,
+            "z": 1125,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11896,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/brass-turkish-tea-samovar-table/brass-turkish-tea-samovar-table.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/brass-turkish-tea-samovar-table/brass-turkish-tea-samovar-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/brass-turkish-tea-samovar-table/brass-turkish-tea-samovar-table.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/brass-turkish-tea-samovar-table/brass-turkish-tea-samovar-table.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/brass-turkish-tea-samovar-table/brass-turkish-tea-samovar-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 530684,
+            "fbx": 317804,
+            "obj": 720808,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/marble-arched-arcade-column",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "marble-arched-arcade-column",
+          "name": "大理石尖拱连廊立柱模块",
+          "nameEn": "Marble Pointed-Arch Arcade Column Module",
+          "description": "大理石尖拱连廊立柱模块（Marble Pointed-Arch Arcade Column Module）：双柱大理石尖拱连廊模块，柱身浅槽、柱础柱头与顶板，拱券石交错砌筑并收于钥匙石，拱肩石灰填充，柱间伊兹尼克彩砖腰线。静态模型，12 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑模块",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2200,
+            "y": 700,
+            "z": 3070,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/marble-arched-arcade-column/marble-arched-arcade-column.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/marble-arched-arcade-column/marble-arched-arcade-column.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/marble-arched-arcade-column/marble-arched-arcade-column.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/marble-arched-arcade-column/marble-arched-arcade-column.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/marble-arched-arcade-column/marble-arched-arcade-column.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 185968,
+            "fbx": 126156,
+            "obj": 269653,
+            "mtl": 1334
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/olive-soap-kese-scrub-tray",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "olive-soap-kese-scrub-tray",
+          "name": "橄榄手工皂与搓澡巾大理石托盘",
+          "nameEn": "Olive Soap and Kese Scrub Marble Tray",
+          "description": "橄榄手工皂与搓澡巾大理石托盘（Olive Soap and Kese Scrub Marble Tray）：浅口大理石托盘内摆放橄榄绿与奶油色手工皂、两只粗织搓澡巾、玻璃橄榄油瓶与带果橄榄枝。静态模型，11 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "浴具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 740,
+            "y": 740,
+            "z": 185,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7208,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/olive-soap-kese-scrub-tray/olive-soap-kese-scrub-tray.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/olive-soap-kese-scrub-tray/olive-soap-kese-scrub-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/olive-soap-kese-scrub-tray/olive-soap-kese-scrub-tray.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/olive-soap-kese-scrub-tray/olive-soap-kese-scrub-tray.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/olive-soap-kese-scrub-tray/olive-soap-kese-scrub-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 315628,
+            "fbx": 200892,
+            "obj": 428760,
+            "mtl": 1666
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/pierced-brass-hammam-floor-lantern",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "pierced-brass-hammam-floor-lantern",
+          "name": "镂空黄铜浴场落地香薰灯",
+          "nameEn": "Pierced Brass Hammam Floor Incense Lantern",
+          "description": "镂空黄铜浴场落地香薰灯（Pierced Brass Hammam Floor Incense Lantern）：八角黄铜落地灯柱，灯身星孔镂空并嵌半透明玻璃，内部烛焰自发光，穹盖与顶环收束，底座旁铜碟盛发光香树脂。静态模型，13 个部件、7 种 PBR 材质（含 2 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 490,
+            "y": 380,
+            "z": 1346.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/pierced-brass-hammam-floor-lantern/pierced-brass-hammam-floor-lantern.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/pierced-brass-hammam-floor-lantern/pierced-brass-hammam-floor-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/pierced-brass-hammam-floor-lantern/pierced-brass-hammam-floor-lantern.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/pierced-brass-hammam-floor-lantern/pierced-brass-hammam-floor-lantern.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/pierced-brass-hammam-floor-lantern/pierced-brass-hammam-floor-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 444512,
+            "fbx": 275132,
+            "obj": 630763,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/carved-marble-bather-bench",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "carved-marble-bather-bench",
+          "name": "雕花大理石浴场靠墙长凳",
+          "nameEn": "Carved Marble Hammam Bather Bench",
+          "description": "雕花大理石浴场靠墙长凳（Carved Marble Hammam Bather Bench）：靠墙大理石长凳带靠背与扶手，靠背四块浅浮雕圆章，座面放青绿卷巾与丝绒坐垫，凳腿浅刻纹样。静态模型，12 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1880,
+            "y": 560,
+            "z": 1050,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-bather-bench/carved-marble-bather-bench.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-bather-bench/carved-marble-bather-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-bather-bench/carved-marble-bather-bench.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-bather-bench/carved-marble-bather-bench.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/carved-marble-bather-bench/carved-marble-bather-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 221268,
+            "fbx": 165292,
+            "obj": 391672,
+            "mtl": 1144
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/copper-incense-brazier-censer",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "copper-incense-brazier-censer",
+          "name": "紫铜炭火熏香炉与支架",
+          "nameEn": "Copper Incense Brazier and Censer Stand",
+          "description": "紫铜炭火熏香炉与支架（Copper Incense Brazier and Censer Stand）：三足紫铜支架托起锤纹香炉，炉内炭块与自发光余烬，炉盖斜倚，旁置黄铜香钳与木香盒。静态模型，14 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "香事",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 585.9,
+            "y": 400,
+            "z": 720,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11680,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/copper-incense-brazier-censer/copper-incense-brazier-censer.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/copper-incense-brazier-censer/copper-incense-brazier-censer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/copper-incense-brazier-censer/copper-incense-brazier-censer.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/copper-incense-brazier-censer/copper-incense-brazier-censer.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/copper-incense-brazier-censer/copper-incense-brazier-censer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 537652,
+            "fbx": 306812,
+            "obj": 694164,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/velvet-relaxation-divan-lounge",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "velvet-relaxation-divan-lounge",
+          "name": "休息区丝绒软榻与靠枕组",
+          "nameEn": "Velvet Relaxation Divan Lounge with Pillows",
+          "description": "休息区丝绒软榻与靠枕组（Velvet Relaxation Divan Lounge with Pillows）：胡桃木框丝绒软榻配黄铜脚套，酒红坐垫与青绿靠背，四只软枕、两端圆枕与藏青条纹盖毯，右侧圆几放郁金香茶杯。静态模型，15 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "休息区",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 2190,
+            "y": 780,
+            "z": 790,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/velvet-relaxation-divan-lounge/velvet-relaxation-divan-lounge.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/velvet-relaxation-divan-lounge/velvet-relaxation-divan-lounge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/velvet-relaxation-divan-lounge/velvet-relaxation-divan-lounge.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/velvet-relaxation-divan-lounge/velvet-relaxation-divan-lounge.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/velvet-relaxation-divan-lounge/velvet-relaxation-divan-lounge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 370308,
+            "fbx": 238428,
+            "obj": 495875,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/wooden-lattice-changing-cubicle",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "wooden-lattice-changing-cubicle",
+          "name": "木格栅更衣隔间门与长凳",
+          "nameEn": "Wooden Lattice Changing Cubicle Door and Bench",
+          "description": "木格栅更衣隔间门与长凳（Wooden Lattice Changing Cubicle Door and Bench）：木格栅更衣隔间，正面格栅门微开，两侧与后墙上半为木棂，内设长凳、黄铜挂钩与条纹浴巾，地面一双木屐。静态模型，29 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "更衣",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1300,
+            "y": 1158,
+            "z": 2080,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4008,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/wooden-lattice-changing-cubicle/wooden-lattice-changing-cubicle.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/wooden-lattice-changing-cubicle/wooden-lattice-changing-cubicle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/wooden-lattice-changing-cubicle/wooden-lattice-changing-cubicle.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/wooden-lattice-changing-cubicle/wooden-lattice-changing-cubicle.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/wooden-lattice-changing-cubicle/wooden-lattice-changing-cubicle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 186308,
+            "fbx": 162652,
+            "obj": 270870,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "ottoman-turkish-hammam-bath-pack/copper-boiler-steam-pipe-manifold",
+          "packId": "ottoman-turkish-hammam-bath-pack",
+          "packName": "奥斯曼土耳其穹顶浴场 3D 资产包",
+          "slug": "copper-boiler-steam-pipe-manifold",
+          "name": "紫铜热水锅炉与蒸汽管道组",
+          "nameEn": "Copper Hot-Water Boiler and Steam Pipe Manifold",
+          "description": "紫铜热水锅炉与蒸汽管道组（Copper Hot-Water Boiler and Steam Pipe Manifold）：石座上紫铜立式热水锅炉配黄铜箍与穹顶，正面铁炉膛透出炭火，右侧立管接入横主管与四路支管阀门，管口升起半透明蒸汽。静态模型，22 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；星孔、烛焰与炭火为自发光 KHR_materials_emissive_strength，玻璃、水面、茶汤与蒸汽为半透明 BLEND）",
+          "dimensions": {
+            "x": 1600,
+            "y": 1100,
+            "z": 1586,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3604,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../ottoman-turkish-hammam-bath-pack/models/copper-boiler-steam-pipe-manifold/copper-boiler-steam-pipe-manifold.png",
+          "formats": {
+            "glb": "../ottoman-turkish-hammam-bath-pack/models/copper-boiler-steam-pipe-manifold/copper-boiler-steam-pipe-manifold.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../ottoman-turkish-hammam-bath-pack/models/copper-boiler-steam-pipe-manifold/copper-boiler-steam-pipe-manifold.fbx",
+            "obj": "../ottoman-turkish-hammam-bath-pack/models/copper-boiler-steam-pipe-manifold/copper-boiler-steam-pipe-manifold.obj",
+            "mtl": "../ottoman-turkish-hammam-bath-pack/models/copper-boiler-steam-pipe-manifold/copper-boiler-steam-pipe-manifold.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 255572,
+            "fbx": 156572,
+            "obj": 246734,
+            "mtl": 1855
           }
         }
       ]
