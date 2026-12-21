@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T05:35:05.000Z",
+  "generatedAt": "2026-12-21T05:42:09.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 132,
-  "modelCount": 1884,
+  "packCount": 133,
+  "modelCount": 1900,
   "formatTotals": {
-    "glb": 1884,
+    "glb": 1900,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1602,
-    "obj": 1602
+    "fbx": 1618,
+    "obj": 1618
   },
   "packs": [
     {
@@ -73494,6 +73494,633 @@
             "fbx": 178380,
             "obj": 389548,
             "mtl": 2021
+          }
+        }
+      ]
+    },
+    {
+      "id": "dunhuang-mogao-grotto-pack",
+      "name": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+      "nameEn": "Dunhuang Mogao Grotto Murals & Apsara Pavilion 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 13:39 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 116330,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "dunhuang-mogao-grotto-pack/nine-story-cliff-pavilion",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "nine-story-cliff-pavilion",
+          "name": "九层楼崖壁阁楼",
+          "nameEn": "Nine-Story Cliff Pavilion",
+          "description": "九层楼崖壁阁楼（Nine-Story Cliff Pavilion）：砂岩崖壁与两侧小龛，石台基与正面台阶，五层木构楼阁贴崖而建，每层朱红立柱、格子门窗、斗拱、挑台栏杆与灰色瓦顶飞檐，顶层攒尖与金色塔刹。静态模型，8 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 5200,
+            "y": 3670,
+            "z": 9600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13842,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/nine-story-cliff-pavilion/nine-story-cliff-pavilion.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/nine-story-cliff-pavilion/nine-story-cliff-pavilion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/nine-story-cliff-pavilion/nine-story-cliff-pavilion.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/nine-story-cliff-pavilion/nine-story-cliff-pavilion.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/nine-story-cliff-pavilion/nine-story-cliff-pavilion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 723468,
+            "fbx": 359884,
+            "obj": 1143987,
+            "mtl": 2568
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/grotto-arched-niche-door",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "grotto-arched-niche-door",
+          "name": "石窟拱形龛门",
+          "nameEn": "Grotto Arched Niche Door",
+          "description": "石窟拱形龛门（Grotto Arched Niche Door）：砂岩崖壁上的拱形龛门，泥塑门框与石绿、朱砂拱券色带，两侧蓝底飞天壁板，龛内暖赭色内壁，石坛上双重莲座、金色背光与结跏趺坐佛像。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3600,
+            "y": 1228,
+            "z": 3600,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10932,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/grotto-arched-niche-door/grotto-arched-niche-door.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/grotto-arched-niche-door/grotto-arched-niche-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/grotto-arched-niche-door/grotto-arched-niche-door.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/grotto-arched-niche-door/grotto-arched-niche-door.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/grotto-arched-niche-door/grotto-arched-niche-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 431476,
+            "fbx": 332236,
+            "obj": 828637,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/lotus-caisson-ceiling",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "lotus-caisson-ceiling",
+          "name": "莲花藻井顶",
+          "nameEn": "Lotus Caisson Ceiling",
+          "description": "莲花藻井顶（Lotus Caisson Ceiling）：木架托起的方形藻井，外圈朱砂、石绿、石青、赭石多层边框与联珠纹、垂角纹，中央石青方井内双层莲瓣与金色莲心，四角小方格内饰祥云。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "构件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2300,
+            "y": 2300,
+            "z": 1371.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/lotus-caisson-ceiling/lotus-caisson-ceiling.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/lotus-caisson-ceiling/lotus-caisson-ceiling.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/lotus-caisson-ceiling/lotus-caisson-ceiling.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/lotus-caisson-ceiling/lotus-caisson-ceiling.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/lotus-caisson-ceiling/lotus-caisson-ceiling.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 490984,
+            "fbx": 327580,
+            "obj": 881082,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/flying-apsara-painted-screen",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "flying-apsara-painted-screen",
+          "name": "飞天彩绘立屏",
+          "nameEn": "Flying Apsara Painted Screen",
+          "description": "飞天彩绘立屏（Flying Apsara Painted Screen）：木框立屏与两侧底座，赭红屏框内石青天、石绿地壁画，一幅大飞天与两幅小飞天（飘带飞扬、圆光、璎珞），周围祥云与散落莲花，边角有剥落斑块。静态模型，6 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3000,
+            "y": 700,
+            "z": 2860,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13332,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/flying-apsara-painted-screen/flying-apsara-painted-screen.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/flying-apsara-painted-screen/flying-apsara-painted-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/flying-apsara-painted-screen/flying-apsara-painted-screen.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/flying-apsara-painted-screen/flying-apsara-painted-screen.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/flying-apsara-painted-screen/flying-apsara-painted-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 522304,
+            "fbx": 417596,
+            "obj": 984595,
+            "mtl": 2029
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/donor-statue-stone-pedestal",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "donor-statue-stone-pedestal",
+          "name": "供养人石雕座",
+          "nameEn": "Donor Statue Stone Pedestal",
+          "description": "供养人石雕座（Donor Statue Stone Pedestal）：三层石须弥座与壶门纹束腰、莲瓣座，座上一男一女供养人立像（男戴幞头穿朱红圆领袍，女梳高髻穿石绿襦裙披白色披帛），双手拱于胸前，背后有墨书题记碑。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "雕塑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 1300,
+            "y": 1000,
+            "z": 2171.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/donor-statue-stone-pedestal/donor-statue-stone-pedestal.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/donor-statue-stone-pedestal/donor-statue-stone-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/donor-statue-stone-pedestal/donor-statue-stone-pedestal.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/donor-statue-stone-pedestal/donor-statue-stone-pedestal.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/donor-statue-stone-pedestal/donor-statue-stone-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 207808,
+            "fbx": 155868,
+            "obj": 365466,
+            "mtl": 2017
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/sumeru-lotus-throne",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "sumeru-lotus-throne",
+          "name": "须弥座莲台",
+          "nameEn": "Sumeru Lotus Throne",
+          "description": "须弥座莲台（Sumeru Lotus Throne）：方形石须弥座：底层叠涩与覆莲瓣，束腰四面壶门与角柱，上层叠涩出檐，顶部石绿圆座承双层仰莲（朱砂、赭石、白），莲心金色圆台。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "构件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 1500,
+            "y": 1500,
+            "z": 1270,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7920,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/sumeru-lotus-throne/sumeru-lotus-throne.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/sumeru-lotus-throne/sumeru-lotus-throne.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/sumeru-lotus-throne/sumeru-lotus-throne.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/sumeru-lotus-throne/sumeru-lotus-throne.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/sumeru-lotus-throne/sumeru-lotus-throne.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 337920,
+            "fbx": 247020,
+            "obj": 638151,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/sutra-scroll-wooden-rack",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "sutra-scroll-wooden-rack",
+          "name": "经卷木函架",
+          "nameEn": "Sutra Scroll Wooden Rack",
+          "description": "经卷木函架（Sutra Scroll Wooden Rack）：深木框架与背板、朱红顶板，四层搁板：底层与第二层放朱红/木色经函（纸签、金钮），第三层放布包经帙与绳带，顶层叠放三层卷轴经卷（木轴头）。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 1560,
+            "y": 620,
+            "z": 1905,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3916,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/sutra-scroll-wooden-rack/sutra-scroll-wooden-rack.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/sutra-scroll-wooden-rack/sutra-scroll-wooden-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/sutra-scroll-wooden-rack/sutra-scroll-wooden-rack.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/sutra-scroll-wooden-rack/sutra-scroll-wooden-rack.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/sutra-scroll-wooden-rack/sutra-scroll-wooden-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 228112,
+            "fbx": 120492,
+            "obj": 299070,
+            "mtl": 1655
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/tang-lotus-petal-lantern",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "tang-lotus-petal-lantern",
+          "name": "唐代莲瓣灯笼",
+          "nameEn": "Tang Lotus Petal Lantern",
+          "description": "唐代莲瓣灯笼（Tang Lotus Petal Lantern）：青铜束腰灯座与石绿莲瓣座圈，灯身由内外两层竖立莲瓣围成莲苞（朱砂、赭石、石绿、石青），内有暖光发光灯芯，顶部莲苞与金色宝珠，六条金链垂挂朱砂坠。静态模型，4 个部件、8 种 PBR 材质（含 1 种自发光）",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 783.9,
+            "y": 783.9,
+            "z": 1130,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8262,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/tang-lotus-petal-lantern/tang-lotus-petal-lantern.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/tang-lotus-petal-lantern/tang-lotus-petal-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/tang-lotus-petal-lantern/tang-lotus-petal-lantern.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/tang-lotus-petal-lantern/tang-lotus-petal-lantern.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/tang-lotus-petal-lantern/tang-lotus-petal-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 338092,
+            "fbx": 248636,
+            "obj": 652183,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/desert-poplar-deadwood",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "desert-poplar-deadwood",
+          "name": "沙漠胡杨枯木",
+          "nameEn": "Desert Poplar Deadwood",
+          "description": "沙漠胡杨枯木（Desert Poplar Deadwood）：圆形沙堆与散落沙石，扭曲的胡杨主干带树皮棱与树洞，外露根系，多级枯枝向四周伸展并带细小枯梢。静态模型，4 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "自然",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2880.5,
+            "y": 2200,
+            "z": 4403.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/desert-poplar-deadwood/desert-poplar-deadwood.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/desert-poplar-deadwood/desert-poplar-deadwood.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/desert-poplar-deadwood/desert-poplar-deadwood.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/desert-poplar-deadwood/desert-poplar-deadwood.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/desert-poplar-deadwood/desert-poplar-deadwood.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168732,
+            "fbx": 159836,
+            "obj": 314578,
+            "mtl": 763
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/dune-cliff-wall-module",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "dune-cliff-wall-module",
+          "name": "沙丘岩壁模块",
+          "nameEn": "Dune Cliff Wall Module",
+          "description": "沙丘岩壁模块（Dune Cliff Wall Module）：带沙纹起伏的沙丘地面，后侧层状砾岩崖壁与两个拱形小洞窟，崖脚碎石堆，前景散落砾石与三丛沙漠枯草。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "地形",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 4090.5,
+            "y": 3000,
+            "z": 3100.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/dune-cliff-wall-module/dune-cliff-wall-module.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/dune-cliff-wall-module/dune-cliff-wall-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/dune-cliff-wall-module/dune-cliff-wall-module.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/dune-cliff-wall-module/dune-cliff-wall-module.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/dune-cliff-wall-module/dune-cliff-wall-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328632,
+            "fbx": 311084,
+            "obj": 772162,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/wooden-plank-walkway-railing",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "wooden-plank-walkway-railing",
+          "name": "木质栈道栏杆",
+          "nameEn": "Wooden Plank Walkway Railing",
+          "description": "木质栈道栏杆（Wooden Plank Walkway Railing）：斜撑与立柱支撑的横梁，铺设木板的栈道面，两侧朱红栏杆（望柱、莲苞柱头、扶手、横枋与栏杆竖条）与绳箍，一端有端部栏杆。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3610,
+            "y": 1224.6,
+            "z": 2107.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4764,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/wooden-plank-walkway-railing/wooden-plank-walkway-railing.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/wooden-plank-walkway-railing/wooden-plank-walkway-railing.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/wooden-plank-walkway-railing/wooden-plank-walkway-railing.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/wooden-plank-walkway-railing/wooden-plank-walkway-railing.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/wooden-plank-walkway-railing/wooden-plank-walkway-railing.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270884,
+            "fbx": 117740,
+            "obj": 337650,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/ancient-bell-pavilion-eave",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "ancient-bell-pavilion-eave",
+          "name": "古钟亭檐角",
+          "nameEn": "Ancient Bell Pavilion",
+          "description": "古钟亭檐角（Ancient Bell Pavilion）：双层石台基，四根朱红立柱与阑额、斗拱，四角起翘的灰色瓦顶与金色宝顶，梁下悬挂青铜古钟（弦纹、乳钉、绿锈），横木撞钟槌由绳吊挂，三面栏杆。静态模型，6 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3150,
+            "y": 3150,
+            "z": 4040,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/ancient-bell-pavilion-eave/ancient-bell-pavilion-eave.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/ancient-bell-pavilion-eave/ancient-bell-pavilion-eave.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/ancient-bell-pavilion-eave/ancient-bell-pavilion-eave.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/ancient-bell-pavilion-eave/ancient-bell-pavilion-eave.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/ancient-bell-pavilion-eave/ancient-bell-pavilion-eave.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 316632,
+            "fbx": 187900,
+            "obj": 487815,
+            "mtl": 2377
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/library-cave-stone-door",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "library-cave-stone-door",
+          "name": "藏经洞石门",
+          "nameEn": "Library Cave Stone Door",
+          "description": "藏经洞石门（Library Cave Stone Door）：砾岩崖壁中的甬道门框与石门槛，双扇石门（左扇关闭、右扇绕门轴半开），门上青铜门钉与铺首、铁门肘，门内露出经卷与朱漆函盒，左侧有残存封墙砖。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3200,
+            "y": 1200,
+            "z": 3200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/library-cave-stone-door/library-cave-stone-door.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/library-cave-stone-door/library-cave-stone-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/library-cave-stone-door/library-cave-stone-door.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/library-cave-stone-door/library-cave-stone-door.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/library-cave-stone-door/library-cave-stone-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172112,
+            "fbx": 124556,
+            "obj": 258511,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/painted-pottery-jar",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "painted-pottery-jar",
+          "name": "彩绘陶罐",
+          "nameEn": "Painted Pottery Jar",
+          "description": "彩绘陶罐（Painted Pottery Jar）：木座上的陶胎鼓腹罐，墨线、朱砂、石绿彩绘环带，腹部一周石青/赭石圆点与白点纹，双耳，赭黄盖与朱砂盖钮。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 800.8,
+            "y": 800.8,
+            "z": 1195,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5310,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/painted-pottery-jar/painted-pottery-jar.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/painted-pottery-jar/painted-pottery-jar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/painted-pottery-jar/painted-pottery-jar.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/painted-pottery-jar/painted-pottery-jar.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/painted-pottery-jar/painted-pottery-jar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 233792,
+            "fbx": 172396,
+            "obj": 395249,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/incense-burner-bronze-ding",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "incense-burner-bronze-ding",
+          "name": "香炉铜鼎",
+          "nameEn": "Incense Burner Bronze Ding",
+          "description": "香炉铜鼎（Incense Burner Bronze Ding）：石座上的三足青铜鼎，鼎身弦纹与饕餮纹凸饰、绿锈，口沿两侧立耳，鼎内香灰插七支线香（顶端火星），上方升起螺旋香烟。静态模型，5 个部件、7 种 PBR 材质（含 1 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 1100,
+            "y": 1100,
+            "z": 1851.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3772,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/incense-burner-bronze-ding/incense-burner-bronze-ding.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/incense-burner-bronze-ding/incense-burner-bronze-ding.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/incense-burner-bronze-ding/incense-burner-bronze-ding.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/incense-burner-bronze-ding/incense-burner-bronze-ding.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/incense-burner-bronze-ding/incense-burner-bronze-ding.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173436,
+            "fbx": 134508,
+            "obj": 275866,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "dunhuang-mogao-grotto-pack/camel-caravan-cargo-crates",
+          "packId": "dunhuang-mogao-grotto-pack",
+          "packName": "敦煌莫高窟石窟壁画与飞天阁楼 3D 资产包",
+          "slug": "camel-caravan-cargo-crates",
+          "name": "驼队商旅货箱",
+          "nameEn": "Camel Caravan Cargo Crates",
+          "description": "驼队商旅货箱（Camel Caravan Cargo Crates）：沙地上的木货箱（铁包角、横带）叠放与绳捆，布袋与扎口，驼鞍与红毯、绳圈，卷起的朱红色地毯，藤筐中的陶罐与皮水囊。静态模型，6 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灯笼内暖光灯芯为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2227,
+            "y": 1600,
+            "z": 985,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dunhuang-mogao-grotto-pack/models/camel-caravan-cargo-crates/camel-caravan-cargo-crates.png",
+          "formats": {
+            "glb": "../dunhuang-mogao-grotto-pack/models/camel-caravan-cargo-crates/camel-caravan-cargo-crates.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dunhuang-mogao-grotto-pack/models/camel-caravan-cargo-crates/camel-caravan-cargo-crates.fbx",
+            "obj": "../dunhuang-mogao-grotto-pack/models/camel-caravan-cargo-crates/camel-caravan-cargo-crates.obj",
+            "mtl": "../dunhuang-mogao-grotto-pack/models/camel-caravan-cargo-crates/camel-caravan-cargo-crates.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173272,
+            "fbx": 135500,
+            "obj": 266541,
+            "mtl": 2020
           }
         }
       ]
