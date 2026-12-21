@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:24:20.096Z",
+  "generatedAt": "2026-12-21T20:25:40.196Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 177,
-  "modelCount": 2604,
+  "packCount": 179,
+  "modelCount": 2636,
   "formatTotals": {
-    "glb": 2604,
+    "glb": 2636,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2322,
-    "obj": 2322
+    "fbx": 2354,
+    "obj": 2354
   },
   "packs": [
     {
@@ -101082,6 +101082,1260 @@
             "fbx": 163484,
             "obj": 306426,
             "mtl": 1136
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-oaxacan-alebrije-workshop-pack",
+      "name": "墨西哥瓦哈卡彩绘木雕工坊包",
+      "nameEn": "Mexican Oaxacan Alebrije Woodcarving & Folk Painting Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 03:58 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 91588,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/copal-log-machete-chopping-block",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "copal-log-machete-chopping-block",
+          "name": "柯巴木原木与砍刀粗坯墩",
+          "nameEn": "Copal Log and Machete Chopping Block",
+          "description": "柯巴木原木与砍刀粗坯墩（Copal Log and Machete Chopping Block）：树皮树墩上横放柯巴原木，墩面搁着砍刀，旁边有木槌、靠地小原木与散落木屑。静态模型，16 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 977.0,
+            "y": 716.0,
+            "z": 651.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-log-machete-chopping-block/copal-log-machete-chopping-block.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331144,
+            "fbx": 182572,
+            "obj": 335521,
+            "mtl": 1308
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/artisan-carving-workbench-vise",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "artisan-carving-workbench-vise",
+          "name": "木工夹钳雕刻工作台",
+          "nameEn": "Artisan Carving Workbench with Vise",
+          "description": "木工夹钳雕刻工作台（Artisan Carving Workbench with Vise）：柯巴木工作台正面装着木夹钳，台面有半成品兽坯、弧口凿、木槌与刨花，下层搁板放工具盒与陶杯。静态模型，32 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1420.0,
+            "y": 890.0,
+            "z": 968.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/artisan-carving-workbench-vise/artisan-carving-workbench-vise.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231264,
+            "fbx": 186092,
+            "obj": 284955,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/curved-knife-rasp-tool-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "curved-knife-rasp-tool-rack",
+          "name": "弧刃雕刀与木锉工具架",
+          "nameEn": "Curved Knife and Rasp Tool Rack",
+          "description": "弧刃雕刀与木锉工具架（Curved Knife and Rasp Tool Rack）：落地木架的刀座插着弧刃雕刀，中档插着木锉，下档平放两把弯刀，立柱与横档互相咬合。静态模型，34 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/curved-knife-rasp-tool-rack/curved-knife-rasp-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 333024,
+            "fbx": 216172,
+            "obj": 356615,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/copal-timber-seasoning-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "copal-timber-seasoning-rack",
+          "name": "柯巴木干燥陈放木架",
+          "nameEn": "Copal Timber Seasoning Rack",
+          "description": "柯巴木干燥陈放木架（Copal Timber Seasoning Rack）：双侧木框托着四层横档，每层码放带树皮的柯巴原木段，底部有垫脚与木楔。静态模型，42 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 720.0,
+            "z": 1525.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/copal-timber-seasoning-rack/copal-timber-seasoning-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352892,
+            "fbx": 277420,
+            "obj": 447825,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/sanded-blank-figure-staging-table",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "sanded-blank-figure-staging-table",
+          "name": "砂光素坯兽形摆放台",
+          "nameEn": "Sanded Blank Figure Staging Table",
+          "description": "砂光素坯兽形摆放台（Sanded Blank Figure Staging Table）：工作台上立着打磨后的美洲豹、兔子与狐狸素坯，旁边有砂纸、砂块，下层搁着备用木坯与除尘刷。静态模型，85 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 780.0,
+            "z": 1086.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8680,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/sanded-blank-figure-staging-table/sanded-blank-figure-staging-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 447080,
+            "fbx": 477420,
+            "obj": 818529,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/pigment-grinding-metate-table",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "pigment-grinding-metate-table",
+          "name": "胭脂虫靛蓝万寿菊颜料研磨台",
+          "nameEn": "Cochineal Indigo Cempasuchil Metate Table",
+          "description": "胭脂虫靛蓝万寿菊颜料研磨台（Cochineal Indigo Cempasuchil Metate Table）：木台上放着玄武岩磨盘与磨石，盘上有胭脂红、靛蓝与万寿菊橙颜料堆，陶碗与下层玻璃罐分装天然色料。静态模型，35 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 911.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4032,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/pigment-grinding-metate-table/pigment-grinding-metate-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231672,
+            "fbx": 221852,
+            "obj": 374782,
+            "mtl": 1861
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/stepped-dye-jar-carousel-stand",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "stepped-dye-jar-carousel-stand",
+          "name": "阶梯式天然染料罐转盘架",
+          "nameEn": "Stepped Natural Dye Jar Carousel Stand",
+          "description": "阶梯式天然染料罐转盘架（Stepped Natural Dye Jar Carousel Stand）：三层圆形木盘绕中柱叠成转盘，每层摆着带盖染料罐，罐身分别是青绿、洋红、万寿菊黄与钴蓝。静态模型，60 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 560.0,
+            "z": 775.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/stepped-dye-jar-carousel-stand/stepped-dye-jar-carousel-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271664,
+            "fbx": 347404,
+            "obj": 631360,
+            "mtl": 2401
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/cactus-spine-brush-holder-tray",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "cactus-spine-brush-holder-tray",
+          "name": "仙人掌刺与细毫笔托盘",
+          "nameEn": "Cactus Spine and Hair Brush Holder Tray",
+          "description": "仙人掌刺与细毫笔托盘（Cactus Spine and Hair Brush Holder Tray）：木托盘里有插笔座、直立细毫笔、陶杯中的仙人掌刺、平放画笔与一小碟钴蓝颜料。静态模型，36 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 621.0,
+            "y": 361.0,
+            "z": 300.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/cactus-spine-brush-holder-tray/cactus-spine-brush-holder-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299104,
+            "fbx": 222044,
+            "obj": 318995,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/dot-painting-lazy-susan-desk",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "dot-painting-lazy-susan-desk",
+          "name": "细点彩绘转盘工作桌",
+          "nameEn": "Dot Painting Lazy Susan Desk",
+          "description": "细点彩绘转盘工作桌（Dot Painting Lazy Susan Desk）：工作桌中央是木转盘，盘上立着正在点彩的美洲豹彩雕，周围有颜料陶碟、画笔与洗笔水杯。静态模型，65 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 800.0,
+            "z": 1059.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5704,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/dot-painting-lazy-susan-desk/dot-painting-lazy-susan-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 328124,
+            "fbx": 350844,
+            "obj": 543144,
+            "mtl": 2575
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/primed-carving-drying-tray-rack",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "primed-carving-drying-tray-rack",
+          "name": "粉底木雕晾晒托盘架",
+          "nameEn": "Primed Carving Drying Tray Rack",
+          "description": "粉底木雕晾晒托盘架（Primed Carving Drying Tray Rack）：四层木托盘架上摆着涂了粉底的兽形素坯，顶板放着亚麻布，立柱与托盘层层咬合。静态模型，93 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "干燥",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 500.0,
+            "z": 1681.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6716,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/primed-carving-drying-tray-rack/primed-carving-drying-tray-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 419408,
+            "fbx": 445164,
+            "obj": 652601,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/painted-jaguar-alebrije-pedestal",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "painted-jaguar-alebrije-pedestal",
+          "name": "彩绘美洲豹彩雕展示座",
+          "nameEn": "Painted Jaguar Alebrije Display Pedestal",
+          "description": "彩绘美洲豹彩雕展示座（Painted Jaguar Alebrije Display Pedestal）：柯巴木方座上立着满身圆点与条纹的美洲豹彩雕，座身有青绿与万寿菊色饰带，底座前方有铭牌。静态模型，48 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 434.0,
+            "z": 1094.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/painted-jaguar-alebrije-pedestal/painted-jaguar-alebrije-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235444,
+            "fbx": 272140,
+            "obj": 427671,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/winged-dragon-alebrije-showcase",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "winged-dragon-alebrije-showcase",
+          "name": "翼龙彩雕展示架",
+          "nameEn": "Winged Dragon Alebrije Showcase Shelf",
+          "description": "翼龙彩雕展示架（Winged Dragon Alebrije Showcase Shelf）：三层木展架中层摆着带翼的龙形彩雕，下层与上层另有彩绘小兽与染料罐，背板与侧板闭合落地。静态模型，128 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 522.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11640,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/winged-dragon-alebrije-showcase/winged-dragon-alebrije-showcase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 567160,
+            "fbx": 675308,
+            "obj": 1112947,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/agave-sandpaper-beeswax-station",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "agave-sandpaper-beeswax-station",
+          "name": "龙舌兰砂纸与蜂蜡抛光台",
+          "nameEn": "Agave Sandpaper and Beeswax Polishing Station",
+          "description": "龙舌兰砂纸与蜂蜡抛光台（Agave Sandpaper and Beeswax Polishing Station）：抛光台上叠着龙舌兰纤维垫与砂纸，旁边有蜂蜡块、蜡罐、亚麻布与一只已上色彩雕。静态模型，58 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "修整",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 700.0,
+            "z": 1004.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/agave-sandpaper-beeswax-station/agave-sandpaper-beeswax-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 376228,
+            "fbx": 331948,
+            "obj": 542613,
+            "mtl": 2563
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/woven-palm-parts-storage-basket",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "woven-palm-parts-storage-basket",
+          "name": "棕榈编织零件收纳篮",
+          "nameEn": "Woven Palm Parts Storage Basket",
+          "description": "棕榈编织零件收纳篮（Woven Palm Parts Storage Basket）：落地棕榈篮里放着雕好的翅膀、尾巴与耳朵，部分零件已上青绿底色，篮沿有提手。静态模型，26 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 644.0,
+            "y": 644.0,
+            "z": 444.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5808,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/woven-palm-parts-storage-basket/woven-palm-parts-storage-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222908,
+            "fbx": 283612,
+            "obj": 526531,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/terracotta-water-bowl-wash-stand",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "terracotta-water-bowl-wash-stand",
+          "name": "陶盆清水与抹布清洗台",
+          "nameEn": "Terracotta Water Bowl Wash Stand",
+          "description": "陶盆清水与抹布清洗台（Terracotta Water Bowl Wash Stand）：木清洗台上放着三只盛水陶盆、陶壶、肥皂碟与抹布，下层搁着水桶。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 580.0,
+            "z": 994.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3924,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/terracotta-water-bowl-wash-stand/terracotta-water-bowl-wash-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253688,
+            "fbx": 219404,
+            "obj": 368686,
+            "mtl": 1661
+          }
+        },
+        {
+          "id": "mexican-oaxacan-alebrije-workshop-pack/tiered-alebrije-display-cabinet",
+          "packId": "mexican-oaxacan-alebrije-workshop-pack",
+          "packName": "墨西哥瓦哈卡彩绘木雕工坊包",
+          "slug": "tiered-alebrije-display-cabinet",
+          "name": "分层彩雕木展示柜",
+          "nameEn": "Tiered Alebrije Display Cabinet",
+          "description": "分层彩雕木展示柜（Tiered Alebrije Display Cabinet）：四层木柜里摆着美洲豹、兔子、狐狸与翼龙彩雕，层板饰有青绿与洋红边条，顶冠为万寿菊色。静态模型，122 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 520.0,
+            "z": 1720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.png",
+          "formats": {
+            "glb": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.fbx",
+            "obj": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.obj",
+            "mtl": "../mexican-oaxacan-alebrije-workshop-pack/models/tiered-alebrije-display-cabinet/tiered-alebrije-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 547768,
+            "fbx": 616716,
+            "obj": 975170,
+            "mtl": 2032
+          }
+        }
+      ]
+    },
+    {
+      "id": "indonesian-batik-wax-dyeing-workshop-pack",
+      "name": "印尼蜡染巴迪克工坊包",
+      "nameEn": "Indonesian Batik Wax-Resist Dyeing Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:09 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 59636,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/gawangan-draped-batik-frame",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "gawangan-draped-batik-frame",
+          "name": "加旺岸垂布木架",
+          "nameEn": "Gawangan Draped Batik Cloth Frame",
+          "description": "加旺岸垂布木架（Gawangan Draped Batik Cloth Frame）：柚木加旺岸画架两侧立柱与斜撑落地，竹横杆上垂挂米白棉布，布面有靛蓝与苏刚色蜡染条带和蜡点。静态模型，30 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "画架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1540.0,
+            "y": 661.9,
+            "z": 1496.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5836,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 193792,
+            "fbx": 221676,
+            "obj": 403139,
+            "mtl": 2568
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/anglo-wajan-canting-station",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "anglo-wajan-canting-station",
+          "name": "安洛炭炉与铜蜡锅工位",
+          "nameEn": "Anglo Brazier and Wajan Wax Station",
+          "description": "安洛炭炉与铜蜡锅工位（Anglo Brazier and Wajan Wax Station）：木托盘上坐着陶土安洛炭炉，炉内炭块与余烬，铜蜡锅坐在炉口盛着熔蜡，右侧笔座插着三支黄铜 canting 蜡笔，旁有蜂蜡与达玛树脂块。静态模型，37 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "熔蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158520,
+            "fbx": 182028,
+            "obj": 261175,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/tiered-bamboo-canting-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "tiered-bamboo-canting-rack",
+          "name": "三层竹制蜡笔架",
+          "nameEn": "Tiered Bamboo Canting Pen Rack",
+          "description": "三层竹制蜡笔架（Tiered Bamboo Canting Pen Rack）：竹木三层笔架立在木底座上，每层插孔坐着黄铜 canting 蜡染笔，竹柄朝上、铜嘴朝下。静态模型，72 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 297.3,
+            "z": 695.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218380,
+            "fbx": 283148,
+            "obj": 354155,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/copper-cap-stamp-display-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "copper-cap-stamp-display-rack",
+          "name": "铜 cap 印模展示架",
+          "nameEn": "Copper Cap Batik Stamp Display Rack",
+          "description": "铜 cap 印模展示架（Copper Cap Batik Stamp Display Rack）：柚木三层展示架靠背落地，每层摆放三枚带木柄的紫铜 cap 印模，顶沿有黄铜铭牌。静态模型，81 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "展示架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1010.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197676,
+            "fbx": 264604,
+            "obj": 264896,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/padded-cap-stamping-table",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "padded-cap-stamping-table",
+          "name": "软垫 cap 印花工作台",
+          "nameEn": "Padded Cap Batik Stamping Table",
+          "description": "软垫 cap 印花工作台（Padded Cap Batik Stamping Table）：柚木工作台铺深色软垫，台上有待印棉布、铜蜡盘与坐在蜡液中的 cap 印模，下层搁板收着备用布。静态模型，30 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 760.0,
+            "z": 1020.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3448,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 127652,
+            "fbx": 142060,
+            "obj": 217082,
+            "mtl": 2024
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/indigo-soga-dye-vat-pair",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "indigo-soga-dye-vat-pair",
+          "name": "靛蓝与苏刚染缸对",
+          "nameEn": "Indigo and Soga Dye Vat Pair",
+          "description": "靛蓝与苏刚染缸对（Indigo and Soga Dye Vat Pair）：木平台上并排放着两口陶缸，左缸靛蓝染液、右缸苏刚染液，木桨斜靠缸沿浸入染液，前方搁着铜勺。静态模型，14 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 780.0,
+            "z": 917.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132944,
+            "fbx": 140076,
+            "obj": 276792,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/kuali-wax-boil-hearth",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "kuali-wax-boil-hearth",
+          "name": "砖灶煮蜡脱蜡锅",
+          "nameEn": "Kuali Wax-Removal Boiling Hearth",
+          "description": "砖灶煮蜡脱蜡锅（Kuali Wax-Removal Boiling Hearth）：红砖灶膛内可见炭火，铁锅坐在灶口煮着热水，竹杆横在锅沿，苏刚色蜡染布搭在杆上准备脱蜡。静态模型，88 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "脱蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 818.0,
+            "z": 673.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209048,
+            "fbx": 295164,
+            "obj": 263136,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/beeswax-damar-storage-crate",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "beeswax-damar-storage-crate",
+          "name": "蜂蜡与达玛树脂木箱",
+          "nameEn": "Beeswax and Damar Resin Storage Crate",
+          "description": "蜂蜡与达玛树脂木箱（Beeswax and Damar Resin Storage Crate）：柚木箱开盖斜靠后沿，箱内码放琥珀色蜂蜡块与半透明达玛树脂块，竹铲搁在蜡块上，两侧有麻绳提手。静态模型，21 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 699.0,
+            "z": 668.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 109960,
+            "fbx": 116988,
+            "obj": 199571,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-rinse-drip-trough",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-rinse-drip-trough",
+          "name": "竹制漂洗滴水槽",
+          "nameEn": "Bamboo Cloth-Rinsing Drip Trough",
+          "description": "竹制漂洗滴水槽（Bamboo Cloth-Rinsing Drip Trough）：木支架上架着竹制水槽，槽内有清水，靛蓝蜡染布搭在槽沿向下滴水，地面接水木盘承接水洼。静态模型，17 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 670.0,
+            "z": 730.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 107840,
+            "fbx": 115180,
+            "obj": 205588,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-sarong-drying-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-sarong-drying-rack",
+          "name": "竹竿纱笼晾晒架",
+          "nameEn": "Bamboo Sarong Drying Pole Rack",
+          "description": "竹竿纱笼晾晒架（Bamboo Sarong Drying Pole Rack）：高竹晾架两侧立柱落地，三根横竿上分别搭着靛蓝、苏刚与米色花纹纱笼，布面垂落并贴住竹竿。静态模型，18 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1800.0,
+            "y": 762.2,
+            "z": 1750.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116196,
+            "fbx": 144268,
+            "obj": 248249,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/pattern-tracing-lightbox-desk",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "pattern-tracing-lightbox-desk",
+          "name": "描样玻璃灯箱书桌",
+          "nameEn": "Pattern-Tracing Glass Lightbox Desk",
+          "description": "描样玻璃灯箱书桌（Pattern-Tracing Glass Lightbox Desk）：柚木书桌嵌着发光玻璃灯箱，台上铺描图纸与墨线花样，旁有竹尺、铅笔与靛蓝墨碟，下层放描样本。静态模型，23 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "描样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 740.0,
+            "z": 799.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112908,
+            "fbx": 123276,
+            "obj": 202211,
+            "mtl": 2025
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/javanese-stool-pandan-mat-set",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "javanese-stool-pandan-mat-set",
+          "name": "爪哇矮凳与露兜席组",
+          "nameEn": "Javanese Stool and Pandan Mat Set",
+          "description": "爪哇矮凳与露兜席组（Javanese Stool and Pandan Mat Set）：露兜编织席铺地，矮柚木凳坐在席上，席面放着铜蜡碟、折叠蜡染布与一支 canting 蜡笔。静态模型，37 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 700.0,
+            "z": 340.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140012,
+            "fbx": 162668,
+            "obj": 224605,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/soga-turmeric-apothecary-shelf",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "soga-turmeric-apothecary-shelf",
+          "name": "苏刚姜黄染料药柜架",
+          "nameEn": "Soga Bark and Turmeric Dye Apothecary Shelf",
+          "description": "苏刚姜黄染料药柜架（Soga Bark and Turmeric Dye Apothecary Shelf）：四层柚木药柜架摆满陶罐，罐中可见苏刚树皮、姜黄、靛蓝等染料，每层前方有敞口树皮碗。静态模型，66 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 380.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187900,
+            "fbx": 235548,
+            "obj": 264333,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/cloth-pressing-folding-bench",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "cloth-pressing-folding-bench",
+          "name": "压布折叠工作台",
+          "nameEn": "Cloth-Pressing and Folding Workbench",
+          "description": "压布折叠工作台（Cloth-Pressing and Folding Workbench）：厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。静态模型，22 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1440.0,
+            "y": 820.0,
+            "z": 1148.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 113844,
+            "fbx": 121644,
+            "obj": 208401,
+            "mtl": 2027
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/batik-sarong-kain-display-stand",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "batik-sarong-kain-display-stand",
+          "name": "纱笼与长布展示架",
+          "nameEn": "Batik Sarong and Kain Panjang Display Stand",
+          "description": "纱笼与长布展示架（Batik Sarong and Kain Panjang Display Stand）：柚木展示架横杆前后分别垂挂靛蓝纱笼与苏刚长布，底座搁板上放着折叠成品布，前方有黄铜铭牌。静态模型，16 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116784,
+            "fbx": 127228,
+            "obj": 232228,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/mori-cotton-bolt-cabinet",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "mori-cotton-bolt-cabinet",
+          "name": "白坯棉布卷储柜",
+          "nameEn": "Rolled Mori Cotton Bolt Storage Cabinet",
+          "description": "白坯棉布卷储柜（Rolled Mori Cotton Bolt Storage Cabinet）：柚木储柜双门打开，四层搁板上横放白坯 mori 棉布卷，布卷套在竹芯上并贴住搁板。静态模型，40 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1517.6,
+            "y": 797.3,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149020,
+            "fbx": 168236,
+            "obj": 239083,
+            "mtl": 1308
           }
         }
       ]
