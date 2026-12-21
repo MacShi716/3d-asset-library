@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:33:15.486365Z",
+  "generatedAt": "2026-12-21T20:58:26.238586Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 180,
-  "modelCount": 2652,
+  "packCount": 181,
+  "modelCount": 2668,
   "formatTotals": {
-    "glb": 2652,
+    "glb": 2668,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2370,
-    "obj": 2370
+    "fbx": 2386,
+    "obj": 2386
   },
   "packs": [
     {
@@ -103590,6 +103590,633 @@
             "fbx": 254556,
             "obj": 420101,
             "mtl": 2928
+          }
+        }
+      ]
+    },
+    {
+      "id": "scottish-tartan-weaving-bagpipe-workshop-pack",
+      "name": "苏格兰高地格子呢织布与风笛工坊包",
+      "nameEn": "Scottish Highland Tartan Weaving and Bagpipe Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:57 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 84480,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-oak-treadle-tartan-loom",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-oak-treadle-tartan-loom",
+          "name": "高地橡木脚踏格子呢织布机",
+          "nameEn": "Highland Oak Treadle Tartan Loom",
+          "description": "高地橡木脚踏格子呢织布机（Highland Oak Treadle Tartan Loom）：高地橡木脚踏织布机张着经线与综框，卷布轴上织出半成品红绿格子呢，机前有踏板、飞梭与线轴。静态模型，195 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "织造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1577.0,
+            "y": 1239.0,
+            "z": 1600.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-oak-treadle-tartan-loom.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-oak-treadle-tartan-loom/highland-oak-treadle-tartan-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 361172,
+            "fbx": 631900,
+            "obj": 410613,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-wooden-spinning-wheel",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-wooden-spinning-wheel",
+          "name": "传统苏格兰高地木质纺车",
+          "nameEn": "Highland Wooden Spinning Wheel",
+          "description": "传统苏格兰高地木质纺车（Highland Wooden Spinning Wheel）：萨克森式高地木纺车带辐条大轮、锭翼与纱管，旁立卷着原毛的卷线杆，底座放着染色纱团。静态模型，56 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "纺纱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1325.6,
+            "y": 440.0,
+            "z": 1237.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-wooden-spinning-wheel.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-wooden-spinning-wheel/highland-wooden-spinning-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 258792,
+            "fbx": 302108,
+            "obj": 459485,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/heather-lichen-wool-dye-copper-cauldron",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "heather-lichen-wool-dye-copper-cauldron",
+          "name": "石楠花与地衣羊毛染色红铜大锅灶",
+          "nameEn": "Heather and Lichen Wool Dye Copper Cauldron",
+          "description": "石楠花与地衣羊毛染色红铜大锅灶（Heather and Lichen Wool Dye Copper Cauldron）：石砌灶膛上坐着红铜大锅，锅内是石楠紫染液与羊毛，灶沿摆着石楠花与地衣柳筐，横杆晾着彩绞。静态模型，47 个部件、22 种 PBR 材质（含 2 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 900.0,
+            "z": 1069.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4596,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/heather-lichen-wool-dye-copper-cauldron.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/heather-lichen-wool-dye-copper-cauldron/heather-lichen-wool-dye-copper-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208724,
+            "fbx": 261180,
+            "obj": 355143,
+            "mtl": 4000
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/octagonal-warping-mill-yarn-spools",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "octagonal-warping-mill-yarn-spools",
+          "name": "立式八角整经架与彩线轴",
+          "nameEn": "Octagonal Warping Mill and Yarn Spools",
+          "description": "立式八角整经架与彩线轴（Octagonal Warping Mill and Yarn Spools）：立式八角整经架绕着红绿海军蓝彩经，旁侧三层筒子架插满彩线轴，与整经架底座相连。静态模型，144 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "整经",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1630.0,
+            "y": 1140.0,
+            "z": 1670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11040,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/octagonal-warping-mill-yarn-spools.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/octagonal-warping-mill-yarn-spools/octagonal-warping-mill-yarn-spools.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 522292,
+            "fbx": 641212,
+            "obj": 868235,
+            "mtl": 1845
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/wooden-flying-shuttle-bobbin-wall-rack",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "wooden-flying-shuttle-bobbin-wall-rack",
+          "name": "木质飞梭与缠线筒墙格架",
+          "nameEn": "Wooden Flying Shuttle and Bobbin Wall Rack",
+          "description": "木质飞梭与缠线筒墙格架（Wooden Flying Shuttle and Bobbin Wall Rack）：带脚落地的木质墙格架分格摆放飞梭与彩线筒，底层抽屉露出备用纤管。静态模型，129 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "备件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1340.0,
+            "y": 280.0,
+            "z": 1670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9652,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/wooden-flying-shuttle-bobbin-wall-rack.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wooden-flying-shuttle-bobbin-wall-rack/wooden-flying-shuttle-bobbin-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 456820,
+            "fbx": 571660,
+            "obj": 759448,
+            "mtl": 2203
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/dyed-wool-skein-drying-rack",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "dyed-wool-skein-drying-rack",
+          "name": "多色染色羊毛绞线晾晒木架",
+          "nameEn": "Dyed Wool Skein Drying Rack",
+          "description": "多色染色羊毛绞线晾晒木架（Dyed Wool Skein Drying Rack）：A 字木架横杆上垂挂红、绿、海军蓝、石楠紫等染色羊毛绞，底下有接水托盘。静态模型，53 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 760.0,
+            "z": 1575.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/dyed-wool-skein-drying-rack.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/dyed-wool-skein-drying-rack/dyed-wool-skein-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197532,
+            "fbx": 258780,
+            "obj": 328220,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/ebony-bagpipe-chanter-lathe",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "ebony-bagpipe-chanter-lathe",
+          "name": "黑檀木风笛音管手工车床与车刀架",
+          "nameEn": "Ebony Bagpipe Chanter Lathe and Tool Rack",
+          "description": "黑檀木风笛音管手工车床与车刀架（Ebony Bagpipe Chanter Lathe and Tool Rack）：手工木车床两顶尖夹着黑檀木风笛音管坯，刀架旁有车刀墙架与备用黑檀木棒。静态模型，152 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "金工木作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1995.0,
+            "y": 570.0,
+            "z": 1160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/ebony-bagpipe-chanter-lathe.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/ebony-bagpipe-chanter-lathe/ebony-bagpipe-chanter-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 299092,
+            "fbx": 511516,
+            "obj": 338828,
+            "mtl": 2752
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-great-bagpipe-display-stand",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-great-bagpipe-display-stand",
+          "name": "苏格兰高地大风笛成品陈列木架",
+          "nameEn": "Highland Great Bagpipe Display Stand",
+          "description": "苏格兰高地大风笛成品陈列木架（Highland Great Bagpipe Display Stand）：木架托座上陈列成品高地大风笛：格子呢风囊罩、三支黑檀低音管、银环象牙箍与备用音管。静态模型，83 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 432.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-great-bagpipe-display-stand.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-great-bagpipe-display-stand/highland-great-bagpipe-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214516,
+            "fbx": 326172,
+            "obj": 300792,
+            "mtl": 2394
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/sheepskin-bag-sewing-binding-bench",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "sheepskin-bag-sewing-binding-bench",
+          "name": "羊皮风囊缝制与气密绑扎夹具台",
+          "nameEn": "Sheepskin Bag Sewing and Binding Bench",
+          "description": "羊皮风囊缝制与气密绑扎夹具台（Sheepskin Bag Sewing and Binding Bench）：工作台上用木夹固定羊皮风囊，旁边有蜜蜡、麻线团、锥针与已绑扎的黑檀接口。静态模型，86 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "缝制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 780.0,
+            "z": 1080.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/sheepskin-bag-sewing-binding-bench.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/sheepskin-bag-sewing-binding-bench/sheepskin-bag-sewing-binding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250708,
+            "fbx": 357436,
+            "obj": 369317,
+            "mtl": 3109
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/bagpipe-reed-cutting-clamp-box",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "bagpipe-reed-cutting-clamp-box",
+          "name": "风笛簧片削切铜夹与竹簧盒",
+          "nameEn": "Bagpipe Reed Cutting Clamp and Cane Box",
+          "description": "风笛簧片削切铜夹与竹簧盒（Bagpipe Reed Cutting Clamp and Cane Box）：案上红铜夹具夹着芦苇簧片，旁有竹制簧盒、削刀与下层成捆芦苇杆。静态模型，129 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "簧片",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 620.0,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/bagpipe-reed-cutting-clamp-box.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-reed-cutting-clamp-box/bagpipe-reed-cutting-clamp-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273736,
+            "fbx": 453212,
+            "obj": 337325,
+            "mtl": 3106
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/wool-carding-brushes-fleece-basket",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "wool-carding-brushes-fleece-basket",
+          "name": "木质羊毛梳毛刷与原毛柳条筐",
+          "nameEn": "Wool Carding Brushes and Fleece Basket",
+          "description": "木质羊毛梳毛刷与原毛柳条筐（Wool Carding Brushes and Fleece Basket）：矮凳上放着一对钉齿梳毛板，旁边柳条筐堆着米白原毛，木板把筐与凳连在一起。静态模型，122 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "梳理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1468.0,
+            "y": 556.0,
+            "z": 580.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4688,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/wool-carding-brushes-fleece-basket.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/wool-carding-brushes-fleece-basket/wool-carding-brushes-fleece-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283492,
+            "fbx": 441932,
+            "obj": 390041,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/tartan-pleat-pressing-iron-table",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "tartan-pleat-pressing-iron-table",
+          "name": "格子呢褶皱熨烫重铁熨斗台",
+          "nameEn": "Tartan Pleat Pressing Iron Table",
+          "description": "格子呢褶皱熨烫重铁熨斗台（Tartan Pleat Pressing Iron Table）：熨烫台上铺着红绿格子呢并压出褶裥，台上有两只重铁熨斗、木拍板与水碗，下层码着布卷。静态模型，164 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1600.0,
+            "y": 700.0,
+            "z": 967.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/tartan-pleat-pressing-iron-table.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-pleat-pressing-iron-table/tartan-pleat-pressing-iron-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 306172,
+            "fbx": 539516,
+            "obj": 342273,
+            "mtl": 2748
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/bagpipe-silver-ivory-ferrule-tray",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "bagpipe-silver-ivory-ferrule-tray",
+          "name": "高地风笛银环与象牙套圈工具盘",
+          "nameEn": "Bagpipe Silver and Ivory Ferrule Tray",
+          "description": "高地风笛银环与象牙套圈工具盘（Bagpipe Silver and Ivory Ferrule Tray）：分格木盘衬格子呢衬布，摆着抛光银箍、象牙套圈、锉刀与芯轴。静态模型，43 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 620.0,
+            "z": 160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3888,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/bagpipe-silver-ivory-ferrule-tray.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/bagpipe-silver-ivory-ferrule-tray/bagpipe-silver-ivory-ferrule-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 180780,
+            "fbx": 220380,
+            "obj": 294280,
+            "mtl": 2024
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/stacked-tartan-bolt-display-cabinet",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "stacked-tartan-bolt-display-cabinet",
+          "name": "叠放苏格兰格子呢布匹立式展示柜",
+          "nameEn": "Stacked Tartan Bolt Display Cabinet",
+          "description": "叠放苏格兰格子呢布匹立式展示柜（Stacked Tartan Bolt Display Cabinet）：立式橡木柜四层搁板码放红绿海军蓝格子呢布卷，侧面挂着色样卡。静态模型，63 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 500.0,
+            "z": 1717.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/stacked-tartan-bolt-display-cabinet.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/stacked-tartan-bolt-display-cabinet/stacked-tartan-bolt-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 353736,
+            "fbx": 368796,
+            "obj": 604259,
+            "mtl": 1674
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/highland-stone-peat-stove-copper-kettle",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "highland-stone-peat-stove-copper-kettle",
+          "name": "苏格兰石砌泥炭火炉与铜水壶",
+          "nameEn": "Highland Stone Peat Stove and Copper Kettle",
+          "description": "苏格兰石砌泥炭火炉与铜水壶（Highland Stone Peat Stove and Copper Kettle）：石砌泥炭炉膛燃着炭火，炉面坐着红铜水壶，旁侧石座码着泥炭砖。静态模型，103 个部件、18 种 PBR 材质（含 2 种自发光）",
+          "category": "炉灶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1445.0,
+            "y": 700.0,
+            "z": 1459.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4000,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/highland-stone-peat-stove-copper-kettle.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/highland-stone-peat-stove-copper-kettle/highland-stone-peat-stove-copper-kettle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247416,
+            "fbx": 388284,
+            "obj": 329517,
+            "mtl": 3286
+          }
+        },
+        {
+          "id": "scottish-tartan-weaving-bagpipe-workshop-pack/tartan-sett-register-desk",
+          "packId": "scottish-tartan-weaving-bagpipe-workshop-pack",
+          "packName": "苏格兰高地格子呢织布与风笛工坊包",
+          "slug": "tartan-sett-register-desk",
+          "name": "工坊木质格子呢纹样登记台与色样卡架",
+          "nameEn": "Tartan Sett Register Desk and Color Card Rack",
+          "description": "工坊木质格子呢纹样登记台与色样卡架（Tartan Sett Register Desk and Color Card Rack）：登记台摊开纹样账册，后沿立着色样卡架，台上有墨水瓶、羽笔与格子呢 sett 尺。静态模型，156 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "登记",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1650.0,
+            "y": 725.0,
+            "z": 1260.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../scottish-tartan-weaving-bagpipe-workshop-pack/previews/tartan-sett-register-desk.png",
+          "formats": {
+            "glb": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.fbx",
+            "obj": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.obj",
+            "mtl": "../scottish-tartan-weaving-bagpipe-workshop-pack/models/tartan-sett-register-desk/tartan-sett-register-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301124,
+            "fbx": 521932,
+            "obj": 341907,
+            "mtl": 3283
           }
         }
       ]
