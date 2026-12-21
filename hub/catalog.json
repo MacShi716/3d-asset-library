@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T06:53:13.000Z",
+  "generatedAt": "2026-12-21T06:56:57.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 135,
-  "modelCount": 1932,
+  "packCount": 136,
+  "modelCount": 1948,
   "formatTotals": {
-    "glb": 1932,
+    "glb": 1948,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1650,
-    "obj": 1650
+    "fbx": 1666,
+    "obj": 1666
   },
   "packs": [
     {
@@ -75375,6 +75375,633 @@
             "fbx": 173500,
             "obj": 303995,
             "mtl": 4038
+          }
+        }
+      ]
+    },
+    {
+      "id": "tibetan-himalayan-monastery-pack",
+      "name": "藏式高原寺院与转经长廊 3D 资产包",
+      "nameEn": "Tibetan Himalayan Monastery & Prayer Wheel Corridor 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 14:51 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 120262,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "tibetan-himalayan-monastery-pack/tibetan-monastery-red-white-gatehouse",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "tibetan-monastery-red-white-gatehouse",
+          "name": "藏式红白收分寺院大殿门楼",
+          "nameEn": "Tibetan Red and White Battered Monastery Gatehouse",
+          "description": "藏式红白收分寺院大殿门楼（Tibetan Red and White Battered Monastery Gatehouse）：石砌台基与正面四级石阶，下宽上窄的白色收分墙体，顶部红色边玛墙带配竖向枝条纹理，红白金三层平屋顶檐口，两根红柱撑起的彩绘门廊，双开彩绘木门配金边门框与门钉，底层与二层共十一扇黑边梯形窗，屋顶中央金顶小亭与两侧金色宝瓶，门前两座石狮座。静态模型，11 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 9000,
+            "y": 7280,
+            "z": 8700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/tibetan-monastery-red-white-gatehouse/tibetan-monastery-red-white-gatehouse.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/tibetan-monastery-red-white-gatehouse/tibetan-monastery-red-white-gatehouse.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/tibetan-monastery-red-white-gatehouse/tibetan-monastery-red-white-gatehouse.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/tibetan-monastery-red-white-gatehouse/tibetan-monastery-red-white-gatehouse.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/tibetan-monastery-red-white-gatehouse/tibetan-monastery-red-white-gatehouse.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 427400,
+            "fbx": 279772,
+            "obj": 772529,
+            "mtl": 2918
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/copper-prayer-wheel-corridor",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "copper-prayer-wheel-corridor",
+          "name": "长排铜制转经筒廊架",
+          "nameEn": "Copper Prayer Wheel Corridor",
+          "description": "长排铜制转经筒廊架（Copper Prayer Wheel Corridor）：石砌基座与石板步道，白色后墙配红色墙带，五根红漆廊柱与彩绘柱头，平屋顶三层檐口，木框架上下横梁夹持的一长排铜制转经筒，每个转经筒带黄铜环带、竖向浮雕条、顶盖与金色宝珠。静态模型，8 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 8880,
+            "y": 2880,
+            "z": 3900,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11888,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/copper-prayer-wheel-corridor/copper-prayer-wheel-corridor.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/copper-prayer-wheel-corridor/copper-prayer-wheel-corridor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/copper-prayer-wheel-corridor/copper-prayer-wheel-corridor.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/copper-prayer-wheel-corridor/copper-prayer-wheel-corridor.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/copper-prayer-wheel-corridor/copper-prayer-wheel-corridor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 632592,
+            "fbx": 305660,
+            "obj": 863767,
+            "mtl": 2922
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/tibetan-white-stupa",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "tibetan-white-stupa",
+          "name": "藏式白塔（佛塔）",
+          "nameEn": "Tibetan White Stupa",
+          "description": "藏式白塔（佛塔）（Tibetan White Stupa）：三层方形白色须弥座配赭色线脚，正面红色佛龛与金色小佛像，正面三级石阶，白色覆钵形宝瓶塔身配赭色环带，金色塔刹包括方座、十三层相轮、伞盖、白色月轮、红色日轮与金色宝珠，基座四角四座小白塔。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 4200,
+            "y": 5060,
+            "z": 6184,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3326,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/tibetan-white-stupa/tibetan-white-stupa.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/tibetan-white-stupa/tibetan-white-stupa.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/tibetan-white-stupa/tibetan-white-stupa.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/tibetan-white-stupa/tibetan-white-stupa.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/tibetan-white-stupa/tibetan-white-stupa.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149132,
+            "fbx": 121164,
+            "obj": 245586,
+            "mtl": 1482
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/five-color-prayer-flag-pole-array",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "five-color-prayer-flag-pole-array",
+          "name": "五色经幡木杆阵",
+          "nameEn": "Five-color Prayer Flag Pole Array",
+          "description": "五色经幡木杆阵（Five-color Prayer Flag Pole Array）：土黄色地面，四角与中央共五根木杆，杆脚堆石玛尼座，杆顶金色圆顶，四角木杆之间三层下垂的蓝白红绿黄五色经幡串，中央高杆向四角斜拉的经幡串，中央杆顶部一束五色竖幡。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "场景",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 6000,
+            "y": 5000,
+            "z": 6653.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3516,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/five-color-prayer-flag-pole-array/five-color-prayer-flag-pole-array.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/five-color-prayer-flag-pole-array/five-color-prayer-flag-pole-array.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/five-color-prayer-flag-pole-array/five-color-prayer-flag-pole-array.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/five-color-prayer-flag-pole-array/five-color-prayer-flag-pole-array.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/five-color-prayer-flag-pole-array/five-color-prayer-flag-pole-array.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211736,
+            "fbx": 123516,
+            "obj": 294499,
+            "mtl": 1831
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/giant-copper-butter-lamp-altar",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "giant-copper-butter-lamp-altar",
+          "name": "铜制巨型酥油灯供台",
+          "nameEn": "Giant Copper Butter Lamp Altar",
+          "description": "铜制巨型酥油灯供台（Giant Copper Butter Lamp Altar）：红漆木供台配金色台面与描金边框、蓝色前面板，中央巨型铜制酥油灯碗内盛黄色酥油与发光火焰，两侧共六盏小黄铜酥油灯配小火苗，台上糌粑供塔与一盘供果。静态模型，5 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 3200,
+            "y": 1800,
+            "z": 2000,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/giant-copper-butter-lamp-altar/giant-copper-butter-lamp-altar.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/giant-copper-butter-lamp-altar/giant-copper-butter-lamp-altar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/giant-copper-butter-lamp-altar/giant-copper-butter-lamp-altar.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/giant-copper-butter-lamp-altar/giant-copper-butter-lamp-altar.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/giant-copper-butter-lamp-altar/giant-copper-butter-lamp-altar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291712,
+            "fbx": 243788,
+            "obj": 566709,
+            "mtl": 2025
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/golden-roof-dharma-wheel-deer",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "golden-roof-dharma-wheel-deer",
+          "name": "金顶法轮双鹿饰顶",
+          "nameEn": "Golden Roof Dharma Wheel with Two Deer",
+          "description": "金顶法轮双鹿饰顶（Golden Roof Dharma Wheel with Two Deer）：红金双层屋顶脊座，中央金色八辐法轮配轮座与顶部宝珠，两侧相对卧伏的金色双鹿，鹿身横卧、前腿前伸、颈部抬起望向法轮，带分叉鹿角与耳朵。静态模型，3 个部件、2 种 PBR 材质（含 0 种自发光）",
+          "category": "装饰",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 3200,
+            "y": 900,
+            "z": 1880,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/golden-roof-dharma-wheel-deer/golden-roof-dharma-wheel-deer.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/golden-roof-dharma-wheel-deer/golden-roof-dharma-wheel-deer.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/golden-roof-dharma-wheel-deer/golden-roof-dharma-wheel-deer.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/golden-roof-dharma-wheel-deer/golden-roof-dharma-wheel-deer.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/golden-roof-dharma-wheel-deer/golden-roof-dharma-wheel-deer.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 395724,
+            "fbx": 351788,
+            "obj": 836888,
+            "mtl": 408
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/painted-door-trapezoid-window-wall",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "painted-door-trapezoid-window-wall",
+          "name": "藏式彩绘木雕门框与黑边梯形窗墙段",
+          "nameEn": "Painted Carved Door Frame and Trapezoid Window Wall Segment",
+          "description": "藏式彩绘木雕门框与黑边梯形窗墙段（Painted Carved Door Frame and Trapezoid Window Wall Segment）：石基上的白色收分墙段，顶部红色边玛带与平屋顶檐口，中央双开彩绘木门配蓝绿赭色门板与金色门饰，两侧蓝色彩绘门框立柱，门上红蓝绿金四层叠涩门楣，两侧共四扇黑边梯形窗配红色窗楣，可拼接寺院外墙。静态模型，7 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 6580,
+            "y": 1390,
+            "z": 4720,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3840,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/painted-door-trapezoid-window-wall/painted-door-trapezoid-window-wall.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/painted-door-trapezoid-window-wall/painted-door-trapezoid-window-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/painted-door-trapezoid-window-wall/painted-door-trapezoid-window-wall.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/painted-door-trapezoid-window-wall/painted-door-trapezoid-window-wall.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/painted-door-trapezoid-window-wall/painted-door-trapezoid-window-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157244,
+            "fbx": 122652,
+            "obj": 247511,
+            "mtl": 2557
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/sang-incense-stone-furnace-tower",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "sang-incense-stone-furnace-tower",
+          "name": "煨桑石砌香炉塔",
+          "nameEn": "Sang Incense Stone Furnace Tower",
+          "description": "煨桑石砌香炉塔（Sang Incense Stone Furnace Tower）：土黄色地面，三层逐层收分的石砌方塔配白色涂层带与红色边线，正面黑色炉口，顶部石板炉台与方形炉口，炉口上升起白色煨桑烟柱，旁边一束松柏枝与一只铜供碗。静态模型，7 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设施",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 2600,
+            "y": 2600,
+            "z": 2910,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/sang-incense-stone-furnace-tower/sang-incense-stone-furnace-tower.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/sang-incense-stone-furnace-tower/sang-incense-stone-furnace-tower.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/sang-incense-stone-furnace-tower/sang-incense-stone-furnace-tower.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/sang-incense-stone-furnace-tower/sang-incense-stone-furnace-tower.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/sang-incense-stone-furnace-tower/sang-incense-stone-furnace-tower.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135020,
+            "fbx": 122332,
+            "obj": 223638,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/tibetan-scripture-wooden-shelf",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "tibetan-scripture-wooden-shelf",
+          "name": "藏传经书木格经架",
+          "nameEn": "Tibetan Scripture Wooden Shelf",
+          "description": "藏传经书木格经架（Tibetan Scripture Wooden Shelf）：红漆木框架与背板，五层隔板分成三列格子，每格横放四函长条藏文经书（梵夹装），经书包有黄、红、蓝、赭色布套并贴金色标签，顶部蓝色描金檐板。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 3900,
+            "y": 855,
+            "z": 3010,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/tibetan-scripture-wooden-shelf/tibetan-scripture-wooden-shelf.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/tibetan-scripture-wooden-shelf/tibetan-scripture-wooden-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/tibetan-scripture-wooden-shelf/tibetan-scripture-wooden-shelf.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/tibetan-scripture-wooden-shelf/tibetan-scripture-wooden-shelf.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/tibetan-scripture-wooden-shelf/tibetan-scripture-wooden-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 370404,
+            "fbx": 169100,
+            "obj": 616823,
+            "mtl": 1488
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/mani-stone-cairn-carved-slabs",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "mani-stone-cairn-carved-slabs",
+          "name": "玛尼堆刻石阵",
+          "nameEn": "Mani Stone Cairn with Carved Slabs",
+          "description": "玛尼堆刻石阵（Mani Stone Cairn with Carved Slabs）：土黄色地面，中央四层环形堆叠的玛尼石堆，周围一圈斜靠的浅色刻字石板配白色与赭色六字真言刻痕，中央木杆顶部五色经幡束与金色杆顶，两侧两组小玛尼堆。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "场景",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 4000,
+            "y": 3000,
+            "z": 2920,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/mani-stone-cairn-carved-slabs/mani-stone-cairn-carved-slabs.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/mani-stone-cairn-carved-slabs/mani-stone-cairn-carved-slabs.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/mani-stone-cairn-carved-slabs/mani-stone-cairn-carved-slabs.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/mani-stone-cairn-carved-slabs/mani-stone-cairn-carved-slabs.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/mani-stone-cairn-carved-slabs/mani-stone-cairn-carved-slabs.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 219456,
+            "fbx": 207340,
+            "obj": 435097,
+            "mtl": 2192
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/copper-dharma-horn-stand",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "copper-dharma-horn-stand",
+          "name": "铜制法号与架台",
+          "nameEn": "Copper Dharma Horn Stand",
+          "description": "铜制法号与架台（Copper Dharma Horn Stand）：石板底座，红漆木架配前后横档与中间托梁，架上并排放置两支长铜法号（筒钦），法号由细端向粗端逐渐张开，末端为黄铜大喇叭口，管身三道黄铜箍，架前悬挂红黄彩带。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "器物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 3800,
+            "y": 1600,
+            "z": 1210,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/copper-dharma-horn-stand/copper-dharma-horn-stand.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/copper-dharma-horn-stand/copper-dharma-horn-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/copper-dharma-horn-stand/copper-dharma-horn-stand.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/copper-dharma-horn-stand/copper-dharma-horn-stand.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/copper-dharma-horn-stand/copper-dharma-horn-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211948,
+            "fbx": 176236,
+            "obj": 403276,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/monastery-stone-steps-low-wall",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "monastery-stone-steps-low-wall",
+          "name": "寺院石砌阶梯与矮墙",
+          "nameEn": "Monastery Stone Steps with Low Walls",
+          "description": "寺院石砌阶梯与矮墙（Monastery Stone Steps with Low Walls）：九级深浅交替的石砌台阶逐级升高，两侧随台阶升高的石砌矮墙配白色压顶石，顶端石砌平台与两侧矮墙延伸段。静态模型，3 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 4100,
+            "y": 5480,
+            "z": 2880,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/monastery-stone-steps-low-wall/monastery-stone-steps-low-wall.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/monastery-stone-steps-low-wall/monastery-stone-steps-low-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/monastery-stone-steps-low-wall/monastery-stone-steps-low-wall.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/monastery-stone-steps-low-wall/monastery-stone-steps-low-wall.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/monastery-stone-steps-low-wall/monastery-stone-steps-low-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279352,
+            "fbx": 160924,
+            "obj": 545752,
+            "mtl": 771
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/painted-eight-auspicious-offering-table",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "painted-eight-auspicious-offering-table",
+          "name": "彩绘藏式八宝供桌",
+          "nameEn": "Painted Tibetan Eight Auspicious Offering Table",
+          "description": "彩绘藏式八宝供桌（Painted Tibetan Eight Auspicious Offering Table）：红漆供桌配蓝色桌裙与金色前挡板，前挡板上八格金白红绿蓝赭橙彩绘八宝图案，桌面黄色桌布与红色垂帘，一排七只黄铜供水碗，中央铜酥油灯配发光火焰，两侧糌粑供塔与插花铜瓶。静态模型，9 个部件、17 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 2700,
+            "y": 1300,
+            "z": 1435,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10328,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/painted-eight-auspicious-offering-table/painted-eight-auspicious-offering-table.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/painted-eight-auspicious-offering-table/painted-eight-auspicious-offering-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/painted-eight-auspicious-offering-table/painted-eight-auspicious-offering-table.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/painted-eight-auspicious-offering-table/painted-eight-auspicious-offering-table.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/painted-eight-auspicious-offering-table/painted-eight-auspicious-offering-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352276,
+            "fbx": 278748,
+            "obj": 661500,
+            "mtl": 3105
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/yak-hair-tent-way-station",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "yak-hair-tent-way-station",
+          "name": "高原牦牛毛帐篷驿亭",
+          "nameEn": "Highland Yak Hair Tent Way Station",
+          "description": "高原牦牛毛帐篷驿亭（Highland Yak Hair Tent Way Station）：土黄色地面，黑色牦牛毛梯形帐篷配白色横带与红色门楣，正面深色门帘，两根中央支撑木杆与顶部横梁，四周拉绳与木桩固定，旁边一只木制打奶桶与搅拌杆。静态模型，7 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 6000,
+            "y": 5270,
+            "z": 3150,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/yak-hair-tent-way-station/yak-hair-tent-way-station.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/yak-hair-tent-way-station/yak-hair-tent-way-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/yak-hair-tent-way-station/yak-hair-tent-way-station.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/yak-hair-tent-way-station/yak-hair-tent-way-station.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/yak-hair-tent-way-station/yak-hair-tent-way-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 274200,
+            "fbx": 224012,
+            "obj": 551619,
+            "mtl": 1832
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/painted-wooden-prayer-wheel-pavilion",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "painted-wooden-prayer-wheel-pavilion",
+          "name": "木质彩绘转经亭",
+          "nameEn": "Painted Wooden Prayer Wheel Pavilion",
+          "description": "木质彩绘转经亭（Painted Wooden Prayer Wheel Pavilion）：石砌台基与正面两级石阶，四根红漆方柱配石柱础与蓝绿彩绘柱头，红漆横梁与矮栏杆，亭中央大型铜制转经筒配金色环带、竖向铜条与金色顶盖，平顶三层檐口与金色小宝顶。静态模型，7 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 4080,
+            "y": 4450,
+            "z": 4570,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8720,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/painted-wooden-prayer-wheel-pavilion/painted-wooden-prayer-wheel-pavilion.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/painted-wooden-prayer-wheel-pavilion/painted-wooden-prayer-wheel-pavilion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/painted-wooden-prayer-wheel-pavilion/painted-wooden-prayer-wheel-pavilion.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/painted-wooden-prayer-wheel-pavilion/painted-wooden-prayer-wheel-pavilion.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/painted-wooden-prayer-wheel-pavilion/painted-wooden-prayer-wheel-pavilion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302268,
+            "fbx": 235068,
+            "obj": 549596,
+            "mtl": 2558
+          }
+        },
+        {
+          "id": "tibetan-himalayan-monastery-pack/monastery-red-pillar-bracket-module",
+          "packId": "tibetan-himalayan-monastery-pack",
+          "packName": "藏式高原寺院与转经长廊 3D 资产包",
+          "slug": "monastery-red-pillar-bracket-module",
+          "name": "僧院红漆廊柱与斗拱模块",
+          "nameEn": "Monastery Red Lacquer Pillar and Bracket Module",
+          "description": "僧院红漆廊柱与斗拱模块（Monastery Red Lacquer Pillar and Bracket Module）：石砌基座，三根向上略收分的红漆方柱配八角形石柱础与金色柱环，柱头蓝绿金三层彩绘斗拱，红蓝双层横梁配金色饰线，梁上一排红漆椽头带白色端头，顶部土黄色屋面与红色檐边，可沿廊道拼接。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；酥油灯火焰为自发光 KHR_materials_emissive_strength，供水为半透明 BLEND）",
+          "dimensions": {
+            "x": 4700,
+            "y": 1600,
+            "z": 4300,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-himalayan-monastery-pack/models/monastery-red-pillar-bracket-module/monastery-red-pillar-bracket-module.png",
+          "formats": {
+            "glb": "../tibetan-himalayan-monastery-pack/models/monastery-red-pillar-bracket-module/monastery-red-pillar-bracket-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-himalayan-monastery-pack/models/monastery-red-pillar-bracket-module/monastery-red-pillar-bracket-module.fbx",
+            "obj": "../tibetan-himalayan-monastery-pack/models/monastery-red-pillar-bracket-module/monastery-red-pillar-bracket-module.obj",
+            "mtl": "../tibetan-himalayan-monastery-pack/models/monastery-red-pillar-bracket-module/monastery-red-pillar-bracket-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 146436,
+            "fbx": 94796,
+            "obj": 223742,
+            "mtl": 1661
           }
         }
       ]
