@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:11:59.000Z",
+  "generatedAt": "2026-12-21T14:35:20.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 150,
-  "modelCount": 2172,
+  "packCount": 151,
+  "modelCount": 2188,
   "formatTotals": {
-    "glb": 2172,
+    "glb": 2188,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1890,
-    "obj": 1890
+    "fbx": 1906,
+    "obj": 1906
   },
   "packs": [
     {
@@ -84780,6 +84780,633 @@
             "fbx": 132732,
             "obj": 261170,
             "mtl": 1846
+          }
+        }
+      ]
+    },
+    {
+      "id": "thai-silk-weaving-workshop-pack",
+      "name": "泰国丝绸织造工坊 3D 资产包",
+      "nameEn": "Thai Silk Weaving Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:35 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 97452,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "thai-silk-weaving-workshop-pack/thai-wooden-silk-loom",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "thai-wooden-silk-loom",
+          "name": "泰国木织机",
+          "nameEn": "Thai Wooden Silk Loom",
+          "description": "泰国木织机（Thai Wooden Silk Loom）：柚木落地木织机绷着象牙色经线，前方已织出金黄、洋红、翠绿与橘黄横条泰丝，机上放木梭与三团色丝，前方有织工矮凳与踏板。静态模型，8 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1740.0,
+            "y": 1105.0,
+            "z": 1260.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/thai-wooden-silk-loom/thai-wooden-silk-loom.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/thai-wooden-silk-loom/thai-wooden-silk-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/thai-wooden-silk-loom/thai-wooden-silk-loom.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/thai-wooden-silk-loom/thai-wooden-silk-loom.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/thai-wooden-silk-loom/thai-wooden-silk-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172560,
+            "fbx": 122988,
+            "obj": 288591,
+            "mtl": 1697
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silk-spinning-wheel",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silk-spinning-wheel",
+          "name": "丝纺车",
+          "nameEn": "Silk Spinning Wheel",
+          "description": "丝纺车（Silk Spinning Wheel）：柚木长台上装着竹辐驱动轮、锭翼与象牙色丝筒，旁侧立杆挂着生丝团，台上放金黄与洋红丝球。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1226.0,
+            "y": 490.0,
+            "z": 1278.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4852,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silk-spinning-wheel/silk-spinning-wheel.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silk-spinning-wheel/silk-spinning-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silk-spinning-wheel/silk-spinning-wheel.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silk-spinning-wheel/silk-spinning-wheel.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silk-spinning-wheel/silk-spinning-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 166692,
+            "fbx": 173372,
+            "obj": 405665,
+            "mtl": 1689
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silkworm-cocoon-basket",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silkworm-cocoon-basket",
+          "name": "蚕茧竹篮",
+          "nameEn": "Silkworm Cocoon Basket",
+          "description": "蚕茧竹篮（Silkworm Cocoon Basket）：竹篾圆篮盛满乳白与金黄椭圆蚕茧，篮沿有藤柄，篮外散落两枚茧和桑叶。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 906.3,
+            "y": 711.7,
+            "z": 586.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silkworm-cocoon-basket/silkworm-cocoon-basket.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silkworm-cocoon-basket/silkworm-cocoon-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silkworm-cocoon-basket/silkworm-cocoon-basket.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silkworm-cocoon-basket/silkworm-cocoon-basket.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silkworm-cocoon-basket/silkworm-cocoon-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342084,
+            "fbx": 309548,
+            "obj": 820854,
+            "mtl": 1321
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silk-yarn-skein-rack",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silk-yarn-skein-rack",
+          "name": "丝线绞晾架",
+          "nameEn": "Silk Yarn Skein Rack",
+          "description": "丝线绞晾架（Silk Yarn Skein Rack）：柚木双柱晾架挂着上下两排彩色丝线绞，金黄、洋红、翠绿、橘黄、靛蓝与绛红丝绞清晰可辨。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1720.0,
+            "y": 480.0,
+            "z": 1640.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silk-yarn-skein-rack/silk-yarn-skein-rack.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silk-yarn-skein-rack/silk-yarn-skein-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silk-yarn-skein-rack/silk-yarn-skein-rack.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silk-yarn-skein-rack/silk-yarn-skein-rack.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silk-yarn-skein-rack/silk-yarn-skein-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 282504,
+            "fbx": 276828,
+            "obj": 679738,
+            "mtl": 1889
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/natural-silk-dye-vats",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "natural-silk-dye-vats",
+          "name": "天然染料染缸",
+          "nameEn": "Natural Silk Dye Vats",
+          "description": "天然染料染缸（Natural Silk Dye Vats）：砖灶上并排放三口陶染缸，分别盛靛蓝、紫胶红与姜黄染液，缸沿搭着同色丝布，灶口透出炭火。静态模型，5 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1720.0,
+            "y": 960.0,
+            "z": 1066.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3274,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/natural-silk-dye-vats/natural-silk-dye-vats.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/natural-silk-dye-vats/natural-silk-dye-vats.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/natural-silk-dye-vats/natural-silk-dye-vats.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/natural-silk-dye-vats/natural-silk-dye-vats.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/natural-silk-dye-vats/natural-silk-dye-vats.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 124596,
+            "fbx": 121996,
+            "obj": 262900,
+            "mtl": 2423
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/thai-silk-fabric-rolls",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "thai-silk-fabric-rolls",
+          "name": "泰国丝绸卷",
+          "nameEn": "Thai Silk Fabric Rolls",
+          "description": "泰国丝绸卷（Thai Silk Fabric Rolls）：木托板上叠放五卷泰丝，金黄、洋红、翠绿、靛蓝与橘黄绸面微微展开，两端露出木芯。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 630.0,
+            "z": 670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/thai-silk-fabric-rolls/thai-silk-fabric-rolls.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/thai-silk-fabric-rolls/thai-silk-fabric-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/thai-silk-fabric-rolls/thai-silk-fabric-rolls.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/thai-silk-fabric-rolls/thai-silk-fabric-rolls.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/thai-silk-fabric-rolls/thai-silk-fabric-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 428424,
+            "fbx": 360828,
+            "obj": 965207,
+            "mtl": 1339
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silk-shawl-display-stand",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silk-shawl-display-stand",
+          "name": "丝绸披肩展示架",
+          "nameEn": "Silk Shawl Display Stand",
+          "description": "丝绸披肩展示架（Silk Shawl Display Stand）：柚木立架黄铜横杆上垂挂三条泰丝披肩，金黄、洋红与翠绿底色配对比色横纹和象牙色流苏。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 420.0,
+            "z": 1650.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silk-shawl-display-stand/silk-shawl-display-stand.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silk-shawl-display-stand/silk-shawl-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silk-shawl-display-stand/silk-shawl-display-stand.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silk-shawl-display-stand/silk-shawl-display-stand.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silk-shawl-display-stand/silk-shawl-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 170428,
+            "fbx": 116684,
+            "obj": 334905,
+            "mtl": 1331
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/mulberry-leaf-feeding-tray",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "mulberry-leaf-feeding-tray",
+          "name": "桑叶饲养盘",
+          "nameEn": "Mulberry Leaf Feeding Tray",
+          "description": "桑叶饲养盘（Mulberry Leaf Feeding Tray）：圆形竹编饲养盘铺着桑叶，叶上爬着乳白蚕宝宝，旁侧陶碟盛着切碎桑叶。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1176.0,
+            "y": 992.0,
+            "z": 112.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4256,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/mulberry-leaf-feeding-tray/mulberry-leaf-feeding-tray.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/mulberry-leaf-feeding-tray/mulberry-leaf-feeding-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/mulberry-leaf-feeding-tray/mulberry-leaf-feeding-tray.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/mulberry-leaf-feeding-tray/mulberry-leaf-feeding-tray.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/mulberry-leaf-feeding-tray/mulberry-leaf-feeding-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 155596,
+            "fbx": 142524,
+            "obj": 340262,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silk-reeling-basin-stand",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silk-reeling-basin-stand",
+          "name": "缫丝热水盆架",
+          "nameEn": "Silk Reeling Basin Stand",
+          "description": "缫丝热水盆架（Silk Reeling Basin Stand）：炭灶上坐着紫铜热水盆，盆中漂着蚕茧，右侧木缫丝框绕着金黄生丝，细丝从水面牵到丝框。静态模型，4 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 670.0,
+            "z": 1092.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3434,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silk-reeling-basin-stand/silk-reeling-basin-stand.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silk-reeling-basin-stand/silk-reeling-basin-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silk-reeling-basin-stand/silk-reeling-basin-stand.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silk-reeling-basin-stand/silk-reeling-basin-stand.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silk-reeling-basin-stand/silk-reeling-basin-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 121652,
+            "fbx": 127820,
+            "obj": 285614,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/bamboo-silk-drying-rack",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "bamboo-silk-drying-rack",
+          "name": "竹制晾丝架",
+          "nameEn": "Bamboo Silk Drying Rack",
+          "description": "竹制晾丝架（Bamboo Silk Drying Rack）：竹竿人字晾架横杆上挂着五束染色丝绞与绸条，金黄、洋红、象牙与翠绿相间。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1820.0,
+            "y": 622.5,
+            "z": 1560.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/bamboo-silk-drying-rack/bamboo-silk-drying-rack.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/bamboo-silk-drying-rack/bamboo-silk-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/bamboo-silk-drying-rack/bamboo-silk-drying-rack.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/bamboo-silk-drying-rack/bamboo-silk-drying-rack.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/bamboo-silk-drying-rack/bamboo-silk-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140884,
+            "fbx": 132332,
+            "obj": 299137,
+            "mtl": 1335
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/weaver-low-work-stool",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "weaver-low-work-stool",
+          "name": "织工矮凳",
+          "nameEn": "Weaver Low Work Stool",
+          "description": "织工矮凳（Weaver Low Work Stool）：柚木圆面矮凳配四腿与横撑，座上放绛红软垫和一小片金丝，前方有脚踏板。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 380.0,
+            "y": 530.0,
+            "z": 495.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 125212,
+            "fbx": 125852,
+            "obj": 291656,
+            "mtl": 957
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/shuttle-bobbin-tool-tray",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "shuttle-bobbin-tool-tray",
+          "name": "梭子线轴工具盘",
+          "nameEn": "Shuttle and Bobbin Tool Tray",
+          "description": "梭子线轴工具盘（Shuttle and Bobbin Tool Tray）：柚木浅盘里放着船形木梭、四只彩色丝线轴、黄铜穿综钩与小剪刀，还有一团丝蜡。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 400.0,
+            "z": 140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/shuttle-bobbin-tool-tray/shuttle-bobbin-tool-tray.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/shuttle-bobbin-tool-tray/shuttle-bobbin-tool-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/shuttle-bobbin-tool-tray/shuttle-bobbin-tool-tray.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/shuttle-bobbin-tool-tray/shuttle-bobbin-tool-tray.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/shuttle-bobbin-tool-tray/shuttle-bobbin-tool-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 138764,
+            "fbx": 116044,
+            "obj": 285801,
+            "mtl": 1696
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/mudmee-ikat-binding-frame",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "mudmee-ikat-binding-frame",
+          "name": "泥美扎染绑线架",
+          "nameEn": "Mudmee Ikat Binding Frame",
+          "description": "泥美扎染绑线架（Mudmee Ikat Binding Frame）：柚木立架绷紧象牙色经纱，中轴用洋红、金黄与靛蓝扎结做出泥美菱形防染纹，架脚放两碗染液。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1560.0,
+            "y": 500.0,
+            "z": 1400.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/mudmee-ikat-binding-frame/mudmee-ikat-binding-frame.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/mudmee-ikat-binding-frame/mudmee-ikat-binding-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/mudmee-ikat-binding-frame/mudmee-ikat-binding-frame.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/mudmee-ikat-binding-frame/mudmee-ikat-binding-frame.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/mudmee-ikat-binding-frame/mudmee-ikat-binding-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 370144,
+            "fbx": 238780,
+            "obj": 801377,
+            "mtl": 1697
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/pha-sin-silk-hanging-display",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "pha-sin-silk-hanging-display",
+          "name": "筒裙丝绸悬挂展示",
+          "nameEn": "Pha Sin Silk Hanging Display",
+          "description": "筒裙丝绸悬挂展示（Pha Sin Silk Hanging Display）：柚木立柱与黄铜杆上悬挂三条泰丝筒裙，洋红、绛红与翠绿裙身配金色裙头裙摆和菱形纹。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 360.0,
+            "z": 1530.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4060,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/pha-sin-silk-hanging-display/pha-sin-silk-hanging-display.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/pha-sin-silk-hanging-display/pha-sin-silk-hanging-display.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/pha-sin-silk-hanging-display/pha-sin-silk-hanging-display.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/pha-sin-silk-hanging-display/pha-sin-silk-hanging-display.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/pha-sin-silk-hanging-display/pha-sin-silk-hanging-display.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161428,
+            "fbx": 108332,
+            "obj": 314213,
+            "mtl": 1333
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/silk-merchant-folding-table",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "silk-merchant-folding-table",
+          "name": "丝绸商折桌",
+          "nameEn": "Silk Merchant Folding Table",
+          "description": "丝绸商折桌（Silk Merchant Folding Table）：柚木折腿商桌上叠放金丝与洋红绸，旁边摊开象牙色样绸、色样册和黄铜镇纸。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 710.0,
+            "z": 737.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/silk-merchant-folding-table/silk-merchant-folding-table.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/silk-merchant-folding-table/silk-merchant-folding-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/silk-merchant-folding-table/silk-merchant-folding-table.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/silk-merchant-folding-table/silk-merchant-folding-table.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/silk-merchant-folding-table/silk-merchant-folding-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 478588,
+            "fbx": 290988,
+            "obj": 659338,
+            "mtl": 1511
+          }
+        },
+        {
+          "id": "thai-silk-weaving-workshop-pack/teak-workshop-silk-cabinet",
+          "packId": "thai-silk-weaving-workshop-pack",
+          "packName": "泰国丝绸织造工坊 3D 资产包",
+          "slug": "teak-workshop-silk-cabinet",
+          "name": "柚木丝绸储柜",
+          "nameEn": "Teak Workshop Silk Cabinet",
+          "description": "柚木丝绸储柜（Teak Workshop Silk Cabinet）：柚木储柜下层三抽、上层对开门，黄铜拉手，柜顶叠放金黄、洋红与翠绿泰丝。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 535.0,
+            "z": 1540.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../thai-silk-weaving-workshop-pack/models/teak-workshop-silk-cabinet/teak-workshop-silk-cabinet.png",
+          "formats": {
+            "glb": "../thai-silk-weaving-workshop-pack/models/teak-workshop-silk-cabinet/teak-workshop-silk-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../thai-silk-weaving-workshop-pack/models/teak-workshop-silk-cabinet/teak-workshop-silk-cabinet.fbx",
+            "obj": "../thai-silk-weaving-workshop-pack/models/teak-workshop-silk-cabinet/teak-workshop-silk-cabinet.obj",
+            "mtl": "../thai-silk-weaving-workshop-pack/models/teak-workshop-silk-cabinet/teak-workshop-silk-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223532,
+            "fbx": 153916,
+            "obj": 443013,
+            "mtl": 1327
           }
         }
       ]
