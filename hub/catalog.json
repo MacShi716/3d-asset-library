@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-21T15:21:44.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 156,
-  "modelCount": 2268,
+  "packCount": 157,
+  "modelCount": 2284,
   "formatTotals": {
-    "glb": 2268,
+    "glb": 2284,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1986,
-    "obj": 1986
+    "fbx": 2002,
+    "obj": 2002
   },
   "packs": [
     {
@@ -88542,6 +88542,633 @@
             "fbx": 114924,
             "obj": 291134,
             "mtl": 1677
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-talavera-pottery-workshop-pack",
+      "name": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+      "nameEn": "Mexican Talavera Pottery Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:24 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 104576,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painted-plate",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painted-plate",
+          "name": "塔拉维拉彩绘陶盘",
+          "nameEn": "Talavera Painted Plate",
+          "description": "塔拉维拉彩绘陶盘（Talavera Painted Plate）：木托架上立着一只奶油锡釉陶盘，盘面有钴蓝边圈、黄环与花叶纹，正面朝向镜头，底座嵌着两块塔拉维拉小砖。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 220.0,
+            "z": 375.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 676844,
+            "fbx": 220012,
+            "obj": 595391,
+            "mtl": 1486
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painted-jar",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painted-jar",
+          "name": "彩绘陶罐",
+          "nameEn": "Talavera Painted Tibor Jar",
+          "description": "彩绘陶罐（Talavera Painted Tibor Jar）：墨西哥塔拉维拉鼓腹盖罐立在木座上，罐身有钴蓝、黄、绿弦纹与正面花叶，两侧有环形耳，旁有小彩碗。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 425.0,
+            "y": 420.0,
+            "z": 635.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9104,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 614424,
+            "fbx": 231468,
+            "obj": 623488,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-kick-wheel",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-kick-wheel",
+          "name": "拉坯辘轳",
+          "nameEn": "Talavera Kick Wheel",
+          "description": "拉坯辘轳（Talavera Kick Wheel）：木制脚踢辘轳配奶油色接泥盘，盘沿绘钴蓝与黄圈，盘心有未彩绘陶碗，旁有水盂、陶壶与矮凳。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 1055.0,
+            "z": 667.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4976,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 334872,
+            "fbx": 136492,
+            "obj": 312692,
+            "mtl": 2561
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/trimming-workbench",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "trimming-workbench",
+          "name": "修坯工作台",
+          "nameEn": "Trimming Workbench",
+          "description": "修坯工作台（Trimming Workbench）：松木修坯台正面嵌塔拉维拉花砖，台面放着素坯碗盘、木肋、修坯刀与海绵，下层搁着彩罐。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 730.6,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294148,
+            "fbx": 145292,
+            "obj": 340993,
+            "mtl": 2026
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/tin-glaze-storage-vat",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "tin-glaze-storage-vat",
+          "name": "釉料缸",
+          "nameEn": "Tin Glaze Storage Vat",
+          "description": "釉料缸（Tin Glaze Storage Vat）：土坯台上立着陶釉缸，缸沿绘钴蓝圈，缸内盛乳白锡釉，旁有铜勺与黄圈彩釉小罐。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "釉料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 994.5,
+            "y": 717.0,
+            "z": 782.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4036,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265956,
+            "fbx": 121980,
+            "obj": 260585,
+            "mtl": 2381
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/clay-body-pile",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "clay-body-pile",
+          "name": "陶土泥料堆",
+          "nameEn": "Puebla Clay Body Pile",
+          "description": "陶土泥料堆（Puebla Clay Body Pile）：木托盘上堆着普埃布拉红陶泥与揉好的泥块，旁有布袋、割泥线和一块塔拉维拉标记砖。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 850.0,
+            "z": 476.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276356,
+            "fbx": 110796,
+            "obj": 225292,
+            "mtl": 2560
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/stacked-saggars",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "stacked-saggars",
+          "name": "匣钵叠放",
+          "nameEn": "Stacked Saggars",
+          "description": "匣钵叠放（Stacked Saggars）：土坯垫上叠放几摞耐火匣钵，顶部搁着塔拉维拉残片与彩盘，旁有灰堆。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 900.0,
+            "z": 616.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 399404,
+            "fbx": 184636,
+            "obj": 471620,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/ware-drying-rack",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "ware-drying-rack",
+          "name": "晾坯架",
+          "nameEn": "Ware Drying Rack",
+          "description": "晾坯架（Ware Drying Rack）：松木四层晾坯架摆着素坯盘、碗与盖罐，顶层立着一只待彩绘陶盘。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "晾坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 420.0,
+            "z": 1740.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 449856,
+            "fbx": 209932,
+            "obj": 531319,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painting-workbench",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painting-workbench",
+          "name": "彩绘工作台",
+          "nameEn": "Talavera Painting Workbench",
+          "description": "彩绘工作台（Talavera Painting Workbench）：彩绘台上放着正在描花的塔拉维拉陶盘、转盘、四色矿物颜料碟、毛笔与水盂，正面嵌花砖。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 750.2,
+            "z": 1196.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 381176,
+            "fbx": 172492,
+            "obj": 386632,
+            "mtl": 2739
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/mineral-pigment-dishes",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "mineral-pigment-dishes",
+          "name": "矿物颜料碟",
+          "nameEn": "Mineral Pigment Dishes",
+          "description": "矿物颜料碟（Mineral Pigment Dishes）：木托盘里摆着七只塔拉维拉小碟，分盛钴蓝、锑黄、铜绿、锰黑、橙、白与钴蓝釉料，旁有研钵。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 500.0,
+            "z": 179.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 482636,
+            "fbx": 206844,
+            "obj": 498336,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/finished-talavera-display-shelf",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "finished-talavera-display-shelf",
+          "name": "成品彩陶陈列架",
+          "nameEn": "Finished Talavera Display Shelf",
+          "description": "成品彩陶陈列架（Finished Talavera Display Shelf）：殖民风格木架三层陈列彩盘、盖罐与彩碗，层板前沿嵌塔拉维拉花砖，顶楣有花砖徽记。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 432.7,
+            "z": 1725.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 643904,
+            "fbx": 276700,
+            "obj": 717743,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/kiln-furniture-setters",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "kiln-furniture-setters",
+          "name": "窑具垫饼",
+          "nameEn": "Kiln Furniture Setters",
+          "description": "窑具垫饼（Kiln Furniture Setters）：木板上摆着圆形垫饼、三角支钉与叠放垫饼，旁边放一只示范彩盘。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 900.0,
+            "y": 610.0,
+            "z": 106.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5952,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 411968,
+            "fbx": 148716,
+            "obj": 367394,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/clay-washing-pit",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "clay-washing-pit",
+          "name": "淘泥池",
+          "nameEn": "Clay Washing Pit",
+          "description": "淘泥池（Clay Washing Pit）：土坯淘泥池分成泥浆槽与清水槽，前沿砌塔拉维拉压顶砖，旁有木桨、提桶与踏步。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 1370.0,
+            "z": 728.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 257404,
+            "fbx": 96940,
+            "obj": 204491,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/glaze-dipping-bucket",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "glaze-dipping-bucket",
+          "name": "施釉桶",
+          "nameEn": "Glaze Dipping Bucket",
+          "description": "施釉桶（Glaze Dipping Bucket）：铁箍木桶盛乳白锡釉，桶沿绘钴蓝圈，旁有浸釉钳与待施釉素坯罐。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 800.0,
+            "z": 620.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225724,
+            "fbx": 101964,
+            "obj": 200209,
+            "mtl": 2202
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/painted-tile-sample-wall",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "painted-tile-sample-wall",
+          "name": "彩绘瓷砖样板墙",
+          "nameEn": "Painted Talavera Tile Sample Wall",
+          "description": "彩绘瓷砖样板墙（Painted Talavera Tile Sample Wall）：普埃布拉黄灰泥样板墙贴满奶油底花叶塔拉维拉砖，两侧土坯壁柱，底沿木架放着样砖。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1840.0,
+            "y": 430.0,
+            "z": 1930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9084,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 673928,
+            "fbx": 195100,
+            "obj": 544640,
+            "mtl": 2029
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/potter-tool-cabinet",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "potter-tool-cabinet",
+          "name": "陶工工具柜",
+          "nameEn": "Potter Tool Cabinet",
+          "description": "陶工工具柜（Potter Tool Cabinet）：木工具柜双门嵌塔拉维拉花砖，柜内放木肋、毛笔、海绵与围裙，柜顶摆彩盘与小盖罐。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 567.4,
+            "z": 1642.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293528,
+            "fbx": 137276,
+            "obj": 319068,
+            "mtl": 2202
           }
         }
       ]
