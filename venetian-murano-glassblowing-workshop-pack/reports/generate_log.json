@@ -125,19 +125,19 @@
     "category": "工位",
     "appearance": "橡木吹制师长凳带皮垫座面与靠背，两侧长木臂上嵌着锻铁滚管轨，右侧托盘放着成形夹，左侧小搁板坐着陶杯与冷却水。",
     "dimensions": {
-      "x": 1.28,
+      "x": 1.24,
       "y": 1.01,
       "z": 1.22,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
     },
     "dimensions_mm": [
-      1280.0,
+      1235.0,
       1225.0,
       1015.0
     ],
-    "vertices": 3256,
-    "triangles": 6372,
+    "vertices": 3352,
+    "triangles": 6560,
     "materials": [
       "ceramic",
       "iron",
@@ -179,6 +179,7 @@
       "JackB",
       "CupShelf",
       "CupStay",
+      "CupBracket",
       "WaterCup",
       "CupWater",
       "Ferrule0",
@@ -202,20 +203,20 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 6372,
-      "fbx_triangles": 6372,
-      "obj_triangles": 6372,
-      "obj_reimport_triangles": 6372,
+      "glb_triangles": 6560,
+      "fbx_triangles": 6560,
+      "obj_triangles": 6560,
+      "obj_reimport_triangles": 6560,
       "degenerate_faces": 0,
       "nonmanifold_edges": 0,
-      "preview_luma": 0.5796,
+      "preview_luma": 0.5785,
       "bbox_min": [
-        -0.64,
+        -0.6175,
         -0.6125,
         0.0
       ],
       "bbox_max": [
-        0.64,
+        0.6175,
         0.6125,
         1.015
       ],
@@ -343,21 +344,21 @@
     "name_zh": "吹管与挑料杆落地架",
     "name_en": "Blowpipe and Punty Rod Floor Rack",
     "category": "工具",
-    "appearance": "锻铁落地架立在宽脚座上，三道开槽横杆卡住吹管与挑料杆，杆脚落在底部木槽里，侧钩挂着备用成形夹。",
+    "appearance": "锻铁落地架立在宽脚座上，三道开槽横杆卡住吹管与挑料杆，杆脚落在底部木槽里，左侧托架上立着备用挑料杆。",
     "dimensions": {
-      "x": 1.12,
+      "x": 1.14,
       "y": 1.63,
       "z": 0.52,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
     },
     "dimensions_mm": [
-      1125.0,
+      1140.0,
       520.0,
       1630.0
     ],
-    "vertices": 3180,
-    "triangles": 6176,
+    "vertices": 3384,
+    "triangles": 6568,
     "materials": [
       "brass",
       "iron",
@@ -406,10 +407,13 @@
       "Rod4",
       "Collar4",
       "Tip4",
-      "HookL",
-      "JackRing",
-      "HangJack",
-      "HangJackTip",
+      "SideStay",
+      "SideShelf",
+      "SideClipLo",
+      "SideClipHi",
+      "SpareJack",
+      "SpareCollar",
+      "SpareJackTip",
       "FootCollar0",
       "FootCollar1",
       "FootCollar2",
@@ -433,20 +437,20 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 6176,
-      "fbx_triangles": 6176,
-      "obj_triangles": 6176,
-      "obj_reimport_triangles": 6176,
+      "glb_triangles": 6568,
+      "fbx_triangles": 6568,
+      "obj_triangles": 6568,
+      "obj_reimport_triangles": 6568,
       "degenerate_faces": 0,
       "nonmanifold_edges": 0,
-      "preview_luma": 0.547,
+      "preview_luma": 0.5449,
       "bbox_min": [
-        -0.5625,
+        -0.57,
         -0.26,
         0.0
       ],
       "bbox_max": [
-        0.5625,
+        0.57,
         0.26,
         1.63
       ],

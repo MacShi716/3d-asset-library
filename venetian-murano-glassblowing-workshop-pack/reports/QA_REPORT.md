@@ -1,16 +1,16 @@
 # venetian-murano-glassblowing-workshop-pack QA Report
 
-- Generated: 2026-12-22 02:48 CST
+- Generated: 2026-12-22 02:56 CST
 - Models: 16
-- Triangles total: 89212
+- Triangles total: 89792
 - All pass: True
 
 | slug | tris | grounded | origin | budget | reimport | preview |
 |---|---:|---|---|---|---|---|
 | domed-glory-hole-glass-furnace | 10396 | True | True | True | True | True |
-| gaffer-wooden-bench-iron-rails | 6372 | True | True | True | True | True |
+| gaffer-wooden-bench-iron-rails | 6560 | True | True | True | True | True |
 | steel-marvering-slab-table | 3980 | True | True | True | True | True |
-| blowpipe-punty-rod-floor-rack | 6176 | True | True | True | True | True |
+| blowpipe-punty-rod-floor-rack | 6568 | True | True | True | True | True |
 | annealing-lehr-kiln-oven | 6932 | True | True | True | True | True |
 | wet-hardwood-blocks-paddle-bucket | 3968 | True | True | True | True | True |
 | iron-jacks-shears-tweezers-stand | 5000 | True | True | True | True | True |

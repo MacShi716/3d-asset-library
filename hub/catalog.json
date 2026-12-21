@@ -1,6 +1,6 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T18:49:58.681Z",
+  "generatedAt": "2026-12-21T18:56:29.368Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
   "packCount": 173,
@@ -98583,12 +98583,12 @@
       "name": "威尼斯穆拉诺玻璃吹制工坊包",
       "nameEn": "Venetian Murano Glassblowing Workshop Pack",
       "version": "1.0",
-      "generated": "2026-12-22 02:48 CST",
+      "generated": "2026-12-22 02:56 CST",
       "unit": "m",
       "manifestKey": "models",
       "modelCount": 16,
       "watertightCount": 0,
-      "triangleTotal": 89212,
+      "triangleTotal": 89792,
       "formatsAvailable": [
         "glb",
         "fbx",
@@ -98640,17 +98640,17 @@
           "slug": "gaffer-wooden-bench-iron-rails",
           "name": "吹制师木凳与铁扶手轨",
           "nameEn": "Gaffer Wooden Bench with Iron Arm Rails",
-          "description": "吹制师木凳与铁扶手轨（Gaffer Wooden Bench with Iron Arm Rails）：橡木吹制师长凳带皮垫座面与靠背，两侧长木臂上嵌着锻铁滚管轨，右侧托盘放着成形夹，左侧小搁板坐着陶杯与冷却水。静态模型，35 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "description": "吹制师木凳与铁扶手轨（Gaffer Wooden Bench with Iron Arm Rails）：橡木吹制师长凳带皮垫座面与靠背，两侧长木臂上嵌着锻铁滚管轨，右侧托盘放着成形夹，左侧小搁板坐着陶杯与冷却水。静态模型，36 个部件、8 种 PBR 材质（含 0 种自发光）",
           "category": "工位",
           "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
           "dimensions": {
-            "x": 1280.0,
+            "x": 1235.0,
             "y": 1225.0,
             "z": 1015.0,
             "unit": "mm",
             "source": "manifest:dimensions_mm"
           },
-          "triangles": 6372,
+          "triangles": 6560,
           "trianglesSource": "manifest",
           "watertight": null,
           "preview": "../venetian-murano-glassblowing-workshop-pack/models/gaffer-wooden-bench-iron-rails/gaffer-wooden-bench-iron-rails.png",
@@ -98665,9 +98665,9 @@
           },
           "formatCount": 3,
           "bytes": {
-            "glb": 461272,
-            "fbx": 238892,
-            "obj": 617677,
+            "glb": 474300,
+            "fbx": 245724,
+            "obj": 636876,
             "mtl": 1488
           }
         },
@@ -98716,17 +98716,17 @@
           "slug": "blowpipe-punty-rod-floor-rack",
           "name": "吹管与挑料杆落地架",
           "nameEn": "Blowpipe and Punty Rod Floor Rack",
-          "description": "吹管与挑料杆落地架（Blowpipe and Punty Rod Floor Rack）：锻铁落地架立在宽脚座上，三道开槽横杆卡住吹管与挑料杆，杆脚落在底部木槽里，侧钩挂着备用成形夹。静态模型，47 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "description": "吹管与挑料杆落地架（Blowpipe and Punty Rod Floor Rack）：锻铁落地架立在宽脚座上，三道开槽横杆卡住吹管与挑料杆，杆脚落在底部木槽里，左侧托架上立着备用挑料杆。静态模型，50 个部件、7 种 PBR 材质（含 0 种自发光）",
           "category": "工具",
           "material": "PBR metallic-roughness（多材质槽，无贴图；炉口与熔融玻璃为自发光，彩色玻璃与冷却水为半透明）",
           "dimensions": {
-            "x": 1125.0,
+            "x": 1140.0,
             "y": 520.0,
             "z": 1630.0,
             "unit": "mm",
             "source": "manifest:dimensions_mm"
           },
-          "triangles": 6176,
+          "triangles": 6568,
           "trianglesSource": "manifest",
           "watertight": null,
           "preview": "../venetian-murano-glassblowing-workshop-pack/models/blowpipe-punty-rod-floor-rack/blowpipe-punty-rod-floor-rack.png",
@@ -98741,9 +98741,9 @@
           },
           "formatCount": 3,
           "bytes": {
-            "glb": 428920,
-            "fbx": 265900,
-            "obj": 601598,
+            "glb": 463404,
+            "fbx": 280700,
+            "obj": 643653,
             "mtl": 1308
           }
         },
