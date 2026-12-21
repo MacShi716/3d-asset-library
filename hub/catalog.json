@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T19:02:15.491Z",
+  "generatedAt": "2026-12-21T19:16:51.644Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 175,
-  "modelCount": 2572,
+  "packCount": 176,
+  "modelCount": 2588,
   "formatTotals": {
-    "glb": 2572,
+    "glb": 2588,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2290,
-    "obj": 2290
+    "fbx": 2306,
+    "obj": 2306
   },
   "packs": [
     {
@@ -100455,6 +100455,633 @@
             "fbx": 284476,
             "obj": 693057,
             "mtl": 1857
+          }
+        }
+      ]
+    },
+    {
+      "id": "tibetan-thangka-painting-workshop-pack",
+      "name": "藏族唐卡矿彩与木刻工坊包",
+      "nameEn": "Tibetan Thangka Mineral Pigment and Woodblock Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 03:31 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 77396,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/thangka-stretcher-floor-easel",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "thangka-stretcher-floor-easel",
+          "name": "唐卡绷框落地画架",
+          "nameEn": "Thangka Stretcher Floor Easel",
+          "description": "唐卡绷框落地画架（Thangka Stretcher Floor Easel）：落地木画架上绷着涂有底料的棉布唐卡画布，木框带楔子与绷绳，托板上有水杯与画笔。静态模型，35 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "绷框",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 705.0,
+            "z": 1465.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/thangka-stretcher-floor-easel/thangka-stretcher-floor-easel.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/thangka-stretcher-floor-easel/thangka-stretcher-floor-easel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/thangka-stretcher-floor-easel/thangka-stretcher-floor-easel.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/thangka-stretcher-floor-easel/thangka-stretcher-floor-easel.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/thangka-stretcher-floor-easel/thangka-stretcher-floor-easel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301128,
+            "fbx": 205916,
+            "obj": 409891,
+            "mtl": 2770
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/mineral-pigment-mortar-table",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "mineral-pigment-mortar-table",
+          "name": "矿物颜料石臼研磨台",
+          "nameEn": "Mineral Pigment Mortar Table",
+          "description": "矿物颜料石臼研磨台（Mineral Pigment Mortar Table）：木研磨台上放着石臼与石杵，臼内有青金石颜料，旁边有朱砂、石绿小碟、矿石与铜水杯。静态模型，39 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "研磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 720.0,
+            "z": 1112.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/mineral-pigment-mortar-table/mineral-pigment-mortar-table.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/mineral-pigment-mortar-table/mineral-pigment-mortar-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/mineral-pigment-mortar-table/mineral-pigment-mortar-table.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/mineral-pigment-mortar-table/mineral-pigment-mortar-table.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/mineral-pigment-mortar-table/mineral-pigment-mortar-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 408024,
+            "fbx": 247340,
+            "obj": 518067,
+            "mtl": 2760
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/stepped-mineral-pigment-bowl-rack",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "stepped-mineral-pigment-bowl-rack",
+          "name": "阶梯式矿物颜料碗架",
+          "nameEn": "Stepped Mineral Pigment Bowl Rack",
+          "description": "阶梯式矿物颜料碗架（Stepped Mineral Pigment Bowl Rack）：三层阶梯木架上摆着青金石、石绿、朱砂、土黄、绿松石与金粉陶碗，顶上放着原矿石块。静态模型，58 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 380.0,
+            "z": 999.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9984,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/stepped-mineral-pigment-bowl-rack/stepped-mineral-pigment-bowl-rack.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/stepped-mineral-pigment-bowl-rack/stepped-mineral-pigment-bowl-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/stepped-mineral-pigment-bowl-rack/stepped-mineral-pigment-bowl-rack.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/stepped-mineral-pigment-bowl-rack/stepped-mineral-pigment-bowl-rack.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/stepped-mineral-pigment-bowl-rack/stepped-mineral-pigment-bowl-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 693480,
+            "fbx": 387388,
+            "obj": 897417,
+            "mtl": 2409
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/fine-hair-bamboo-brush-rack",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "fine-hair-bamboo-brush-rack",
+          "name": "细毫竹管画笔架",
+          "nameEn": "Fine-Hair Bamboo Brush Rack",
+          "description": "细毫竹管画笔架（Fine-Hair Bamboo Brush Rack）：木笔架横杆上插着细毫与竹管画笔，底座放着铜水杯、陶水杯与墨碟。静态模型，49 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "画笔",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 280.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/fine-hair-bamboo-brush-rack/fine-hair-bamboo-brush-rack.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/fine-hair-bamboo-brush-rack/fine-hair-bamboo-brush-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/fine-hair-bamboo-brush-rack/fine-hair-bamboo-brush-rack.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/fine-hair-bamboo-brush-rack/fine-hair-bamboo-brush-rack.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/fine-hair-bamboo-brush-rack/fine-hair-bamboo-brush-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 304216,
+            "fbx": 235372,
+            "obj": 391598,
+            "mtl": 2213
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/yak-glue-copper-brazier",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "yak-glue-copper-brazier",
+          "name": "牦牛皮胶铜锅炭炉",
+          "nameEn": "Yak-Hide Glue Copper Brazier",
+          "description": "牦牛皮胶铜锅炭炉（Yak-Hide Glue Copper Brazier）：铁炭炉上坐着熬胶铜锅，炉内有炭火，旁边木板上放着牦牛皮胶料、铜勺与铁钳。静态模型，26 个部件、11 种 PBR 材质（含 2 种自发光）",
+          "category": "熬胶",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 655.4,
+            "y": 420.0,
+            "z": 530.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/yak-glue-copper-brazier/yak-glue-copper-brazier.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/yak-glue-copper-brazier/yak-glue-copper-brazier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/yak-glue-copper-brazier/yak-glue-copper-brazier.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/yak-glue-copper-brazier/yak-glue-copper-brazier.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/yak-glue-copper-brazier/yak-glue-copper-brazier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291692,
+            "fbx": 176524,
+            "obj": 344974,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/gold-leaf-agate-burnisher-stand",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "gold-leaf-agate-burnisher-stand",
+          "name": "金箔玛瑙压光台",
+          "nameEn": "Gold-Leaf Agate Burnisher Stand",
+          "description": "金箔玛瑙压光台（Gold-Leaf Agate Burnisher Stand）：描金台上有金箔托盘、皮垫、玛瑙压光刀架、胶矾水杯与细笔，下层放金箔册与软布。静态模型，34 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "描金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 640.0,
+            "z": 910.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3476,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/gold-leaf-agate-burnisher-stand/gold-leaf-agate-burnisher-stand.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/gold-leaf-agate-burnisher-stand/gold-leaf-agate-burnisher-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/gold-leaf-agate-burnisher-stand/gold-leaf-agate-burnisher-stand.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/gold-leaf-agate-burnisher-stand/gold-leaf-agate-burnisher-stand.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/gold-leaf-agate-burnisher-stand/gold-leaf-agate-burnisher-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250648,
+            "fbx": 181356,
+            "obj": 321590,
+            "mtl": 2396
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/proportion-grid-drafting-table",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "proportion-grid-drafting-table",
+          "name": "比例网格尺规绘图桌",
+          "nameEn": "Proportion Grid Drafting Table",
+          "description": "比例网格尺规绘图桌（Proportion Grid Drafting Table）：绘图桌上铺着比例网格纸，旁边有竹尺、圆规、角尺、墨杯与画笔，下层放着画稿卷。静态模型，40 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "起稿",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 760.0,
+            "z": 820.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/proportion-grid-drafting-table/proportion-grid-drafting-table.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/proportion-grid-drafting-table/proportion-grid-drafting-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/proportion-grid-drafting-table/proportion-grid-drafting-table.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/proportion-grid-drafting-table/proportion-grid-drafting-table.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/proportion-grid-drafting-table/proportion-grid-drafting-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 288528,
+            "fbx": 211196,
+            "obj": 384492,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/charcoal-pounce-pattern-desk",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "charcoal-pounce-pattern-desk",
+          "name": "炭粉漏版描样桌",
+          "nameEn": "Charcoal Pounce Pattern Desk",
+          "description": "炭粉漏版描样桌（Charcoal Pounce Pattern Desk）：描样桌上铺着亚麻底与穿孔粉本，旁边有炭粉扑袋、炭碟、压石与对照小样。静态模型，30 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "描样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1260.0,
+            "y": 740.0,
+            "z": 850.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4504,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/charcoal-pounce-pattern-desk/charcoal-pounce-pattern-desk.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/charcoal-pounce-pattern-desk/charcoal-pounce-pattern-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/charcoal-pounce-pattern-desk/charcoal-pounce-pattern-desk.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/charcoal-pounce-pattern-desk/charcoal-pounce-pattern-desk.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/charcoal-pounce-pattern-desk/charcoal-pounce-pattern-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294048,
+            "fbx": 186188,
+            "obj": 396373,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/sutra-woodblock-printing-table",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "sutra-woodblock-printing-table",
+          "name": "藏文经版印刷台",
+          "nameEn": "Sutra Woodblock Printing Table",
+          "description": "藏文经版印刷台（Sutra Woodblock Printing Table）：印刷台上放着刻好的经版、墨台、墨辊与棕刷，旁边有印样纸，下层叠放印页。静态模型，31 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "印刷",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 780.0,
+            "z": 835.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/sutra-woodblock-printing-table/sutra-woodblock-printing-table.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/sutra-woodblock-printing-table/sutra-woodblock-printing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/sutra-woodblock-printing-table/sutra-woodblock-printing-table.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/sutra-woodblock-printing-table/sutra-woodblock-printing-table.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/sutra-woodblock-printing-table/sutra-woodblock-printing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 254080,
+            "fbx": 208476,
+            "obj": 430038,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/woodblock-carving-workbench",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "woodblock-carving-workbench",
+          "name": "木刻雕版工作台",
+          "nameEn": "Woodblock Carving Workbench",
+          "description": "木刻雕版工作台（Woodblock Carving Workbench）：雕版台上有半成品木版、凿刀架、木槌、圆凿与木屑，下层放备用木版。静态模型，40 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "雕版",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 740.0,
+            "z": 959.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268456,
+            "fbx": 195164,
+            "obj": 332498,
+            "mtl": 956
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/brocade-mounting-sewing-table",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "brocade-mounting-sewing-table",
+          "name": "锦缎装裱缝纫台",
+          "nameEn": "Brocade Mounting Sewing Table",
+          "description": "锦缎装裱缝纫台（Brocade Mounting Sewing Table）：装裱台上铺着唐卡画心与红锦、金锦、蓝绸边框，旁边有线轴、针、剪刀与锦缎卷。静态模型，26 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "装裱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 800.0,
+            "z": 809.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/brocade-mounting-sewing-table/brocade-mounting-sewing-table.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/brocade-mounting-sewing-table/brocade-mounting-sewing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/brocade-mounting-sewing-table/brocade-mounting-sewing-table.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/brocade-mounting-sewing-table/brocade-mounting-sewing-table.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/brocade-mounting-sewing-table/brocade-mounting-sewing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 455816,
+            "fbx": 242620,
+            "obj": 713536,
+            "mtl": 2049
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/lacquered-thangka-scroll-cabinet",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "lacquered-thangka-scroll-cabinet",
+          "name": "漆木唐卡卷轴柜",
+          "nameEn": "Lacquered Thangka Scroll Cabinet",
+          "description": "漆木唐卡卷轴柜（Lacquered Thangka Scroll Cabinet）：朱漆木柜带金边顶饰与双门铜钮，侧面龛格露出锦缎包裹的唐卡卷轴。静态模型，35 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1310.0,
+            "y": 504.0,
+            "z": 1415.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3496,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/lacquered-thangka-scroll-cabinet/lacquered-thangka-scroll-cabinet.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/lacquered-thangka-scroll-cabinet/lacquered-thangka-scroll-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/lacquered-thangka-scroll-cabinet/lacquered-thangka-scroll-cabinet.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/lacquered-thangka-scroll-cabinet/lacquered-thangka-scroll-cabinet.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/lacquered-thangka-scroll-cabinet/lacquered-thangka-scroll-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 246036,
+            "fbx": 175516,
+            "obj": 328645,
+            "mtl": 1141
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/brocade-thangka-display-stand",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "brocade-thangka-display-stand",
+          "name": "锦缎唐卡悬挂展架",
+          "nameEn": "Brocade Thangka Display Stand",
+          "description": "锦缎唐卡悬挂展架（Brocade Thangka Display Stand）：木展架横杆上悬挂装裱完成的锦边唐卡，画心有金晕、莲座与色块神像，底部有坠杆与金穗。静态模型，30 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 420.0,
+            "z": 1605.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3932,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/brocade-thangka-display-stand/brocade-thangka-display-stand.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/brocade-thangka-display-stand/brocade-thangka-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/brocade-thangka-display-stand/brocade-thangka-display-stand.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/brocade-thangka-display-stand/brocade-thangka-display-stand.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/brocade-thangka-display-stand/brocade-thangka-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250772,
+            "fbx": 173500,
+            "obj": 347094,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/raw-mineral-ore-specimen-tray",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "raw-mineral-ore-specimen-tray",
+          "name": "原矿石标本托盘",
+          "nameEn": "Raw Mineral Ore Specimen Tray",
+          "description": "原矿石标本托盘（Raw Mineral Ore Specimen Tray）：木托盘衬亚麻布，摆着青金石、孔雀石、绿松石、朱砂与土黄原矿石块。静态模型，16 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 108.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4452,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/raw-mineral-ore-specimen-tray/raw-mineral-ore-specimen-tray.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/raw-mineral-ore-specimen-tray/raw-mineral-ore-specimen-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/raw-mineral-ore-specimen-tray/raw-mineral-ore-specimen-tray.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/raw-mineral-ore-specimen-tray/raw-mineral-ore-specimen-tray.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/raw-mineral-ore-specimen-tray/raw-mineral-ore-specimen-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 297000,
+            "fbx": 161004,
+            "obj": 380219,
+            "mtl": 2045
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/painted-artist-bench-cushion",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "painted-artist-bench-cushion",
+          "name": "彩绘画师矮凳与坐垫",
+          "nameEn": "Painted Artist Bench and Cushion",
+          "description": "彩绘画师矮凳与坐垫（Painted Artist Bench and Cushion）：藏式彩绘矮木凳旁连着锦面坐垫，凳上放着铜茶杯。静态模型，19 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 370.0,
+            "z": 340.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3820,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/painted-artist-bench-cushion/painted-artist-bench-cushion.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/painted-artist-bench-cushion/painted-artist-bench-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/painted-artist-bench-cushion/painted-artist-bench-cushion.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/painted-artist-bench-cushion/painted-artist-bench-cushion.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/painted-artist-bench-cushion/painted-artist-bench-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237652,
+            "fbx": 141276,
+            "obj": 329864,
+            "mtl": 1681
+          }
+        },
+        {
+          "id": "tibetan-thangka-painting-workshop-pack/cotton-canvas-dowel-scroll-rack",
+          "packId": "tibetan-thangka-painting-workshop-pack",
+          "packName": "藏族唐卡矿彩与木刻工坊包",
+          "slug": "cotton-canvas-dowel-scroll-rack",
+          "name": "棉布画布与卷轴架",
+          "nameEn": "Cotton Canvas Dowel Scroll Rack",
+          "description": "棉布画布与卷轴架（Cotton Canvas Dowel Scroll Rack）：三层木架上横放卷在竹木圆杆上的棉布画布，底座另放备用圆杆。静态模型，30 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 400.0,
+            "z": 1097.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../tibetan-thangka-painting-workshop-pack/models/cotton-canvas-dowel-scroll-rack/cotton-canvas-dowel-scroll-rack.png",
+          "formats": {
+            "glb": "../tibetan-thangka-painting-workshop-pack/models/cotton-canvas-dowel-scroll-rack/cotton-canvas-dowel-scroll-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../tibetan-thangka-painting-workshop-pack/models/cotton-canvas-dowel-scroll-rack/cotton-canvas-dowel-scroll-rack.fbx",
+            "obj": "../tibetan-thangka-painting-workshop-pack/models/cotton-canvas-dowel-scroll-rack/cotton-canvas-dowel-scroll-rack.obj",
+            "mtl": "../tibetan-thangka-painting-workshop-pack/models/cotton-canvas-dowel-scroll-rack/cotton-canvas-dowel-scroll-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218000,
+            "fbx": 163484,
+            "obj": 306426,
+            "mtl": 1136
           }
         }
       ]
