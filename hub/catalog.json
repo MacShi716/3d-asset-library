@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T15:41:12.610Z",
+  "generatedAt": "2026-12-21T15:51:33.977Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 158,
-  "modelCount": 2300,
+  "packCount": 159,
+  "modelCount": 2316,
   "formatTotals": {
-    "glb": 2300,
+    "glb": 2316,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2018,
-    "obj": 2018
+    "fbx": 2034,
+    "obj": 2034
   },
   "packs": [
     {
@@ -89796,6 +89796,633 @@
             "fbx": 153564,
             "obj": 313629,
             "mtl": 1490
+          }
+        }
+      ]
+    },
+    {
+      "id": "chinese-lacquerware-workshop-pack",
+      "name": "中国漆器工坊 3D 资产包",
+      "nameEn": "Chinese Lacquerware Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 15:50 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 94846,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "chinese-lacquerware-workshop-pack/lacquer-making-workbench",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "lacquer-making-workbench",
+          "name": "漆器制作工作台",
+          "nameEn": "Lacquer Making Workbench",
+          "description": "漆器制作工作台（Lacquer Making Workbench）：木工作台带下层搁板，台面上有红漆碗、生漆碟、木胎坯、漆刷、刮刀与揩漆布。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1420.0,
+            "y": 740.0,
+            "z": 904.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/lacquer-making-workbench/lacquer-making-workbench.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/lacquer-making-workbench/lacquer-making-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/lacquer-making-workbench/lacquer-making-workbench.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/lacquer-making-workbench/lacquer-making-workbench.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/lacquer-making-workbench/lacquer-making-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 725312,
+            "fbx": 239804,
+            "obj": 842273,
+            "mtl": 2415
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/raw-lacquer-barrels",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "raw-lacquer-barrels",
+          "name": "大漆原料桶",
+          "nameEn": "Raw Lacquer Barrels",
+          "description": "大漆原料桶（Raw Lacquer Barrels）：木垫板上立着三只开口铁箍木桶，分别盛黑漆、朱漆与生漆，旁边有桶盖、漆勺与揩布。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 832.0,
+            "z": 518.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9056,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/raw-lacquer-barrels/raw-lacquer-barrels.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/raw-lacquer-barrels/raw-lacquer-barrels.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/raw-lacquer-barrels/raw-lacquer-barrels.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/raw-lacquer-barrels/raw-lacquer-barrels.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/raw-lacquer-barrels/raw-lacquer-barrels.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 629932,
+            "fbx": 208828,
+            "obj": 635179,
+            "mtl": 1507
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/lacquer-brush-scraper-set",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "lacquer-brush-scraper-set",
+          "name": "漆刷与刮刀工具组",
+          "nameEn": "Lacquer Brush and Scraper Set",
+          "description": "漆刷与刮刀工具组（Lacquer Brush and Scraper Set）：木托盘里摆着宽窄漆刷、刮刀、刮板，以及红漆、黑漆小碟。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 420.0,
+            "z": 68.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5904,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/lacquer-brush-scraper-set/lacquer-brush-scraper-set.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/lacquer-brush-scraper-set/lacquer-brush-scraper-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/lacquer-brush-scraper-set/lacquer-brush-scraper-set.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/lacquer-brush-scraper-set/lacquer-brush-scraper-set.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/lacquer-brush-scraper-set/lacquer-brush-scraper-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 408284,
+            "fbx": 140332,
+            "obj": 419371,
+            "mtl": 1685
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/wooden-core-blank-rack",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "wooden-core-blank-rack",
+          "name": "木胎坯料架",
+          "nameEn": "Wooden Core Blank Rack",
+          "description": "木胎坯料架（Wooden Core Blank Rack）：三层木架上码放未髹漆的木胎碗、盘、盒、瓶与盖坯。静态模型，2 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 1405.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/wooden-core-blank-rack/wooden-core-blank-rack.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/wooden-core-blank-rack/wooden-core-blank-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/wooden-core-blank-rack/wooden-core-blank-rack.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/wooden-core-blank-rack/wooden-core-blank-rack.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/wooden-core-blank-rack/wooden-core-blank-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300208,
+            "fbx": 103388,
+            "obj": 329649,
+            "mtl": 779
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/shade-room-drying-rack",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "shade-room-drying-rack",
+          "name": "荫房晾漆架",
+          "nameEn": "Shade Room Drying Rack",
+          "description": "荫房晾漆架（Shade Room Drying Rack）：荫房木架两侧垂着布帘，四层搁板上晾着刚髹好的红漆与黑漆器。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "晾置",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 530.0,
+            "z": 1705.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/shade-room-drying-rack/shade-room-drying-rack.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/shade-room-drying-rack/shade-room-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/shade-room-drying-rack/shade-room-drying-rack.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/shade-room-drying-rack/shade-room-drying-rack.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/shade-room-drying-rack/shade-room-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 442700,
+            "fbx": 154044,
+            "obj": 447412,
+            "mtl": 1509
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/lacquering-low-stool",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "lacquering-low-stool",
+          "name": "髹漆矮凳",
+          "nameEn": "Lacquering Low Stool",
+          "description": "髹漆矮凳（Lacquering Low Stool）：三足矮圆凳铺着红垫，旁边小几上放着漆杯、漆刷与揩布。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 650.0,
+            "y": 400.0,
+            "z": 472.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4726,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/lacquering-low-stool/lacquering-low-stool.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/lacquering-low-stool/lacquering-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/lacquering-low-stool/lacquering-low-stool.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/lacquering-low-stool/lacquering-low-stool.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/lacquering-low-stool/lacquering-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327608,
+            "fbx": 122412,
+            "obj": 371999,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/gold-tracing-brush-dishes",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "gold-tracing-brush-dishes",
+          "name": "描金笔与颜料碟",
+          "nameEn": "Gold Tracing Brushes and Pigment Dishes",
+          "description": "描金笔与颜料碟（Gold Tracing Brushes and Pigment Dishes）：描金案上有细描金笔、金粉碟、朱砂碟、黑彩碟、金粉盒与待描红漆盒。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 460.0,
+            "z": 96.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/gold-tracing-brush-dishes/gold-tracing-brush-dishes.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/gold-tracing-brush-dishes/gold-tracing-brush-dishes.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/gold-tracing-brush-dishes/gold-tracing-brush-dishes.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/gold-tracing-brush-dishes/gold-tracing-brush-dishes.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/gold-tracing-brush-dishes/gold-tracing-brush-dishes.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349384,
+            "fbx": 131276,
+            "obj": 373023,
+            "mtl": 2063
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/carved-lacquer-semi-finished-tray",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "carved-lacquer-semi-finished-tray",
+          "name": "雕漆半成品盘",
+          "nameEn": "Carved Lacquer Semi-finished Tray",
+          "description": "雕漆半成品盘（Carved Lacquer Semi-finished Tray）：木盘中叠放分层髹漆的雕漆圆坯与半成品漆盒，旁边放雕刀与揩布。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "半成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 480.0,
+            "z": 170.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7228,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/carved-lacquer-semi-finished-tray/carved-lacquer-semi-finished-tray.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/carved-lacquer-semi-finished-tray/carved-lacquer-semi-finished-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/carved-lacquer-semi-finished-tray/carved-lacquer-semi-finished-tray.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/carved-lacquer-semi-finished-tray/carved-lacquer-semi-finished-tray.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/carved-lacquer-semi-finished-tray/carved-lacquer-semi-finished-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 497368,
+            "fbx": 175132,
+            "obj": 550689,
+            "mtl": 1867
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/finished-lacquer-box",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "finished-lacquer-box",
+          "name": "成品漆盒",
+          "nameEn": "Finished Lacquer Box",
+          "description": "成品漆盒（Finished Lacquer Box）：木座上陈列描金朱漆礼盒，金扣与包角清晰，旁边配一只黑漆小盒。静态模型，3 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 551.2,
+            "y": 340.0,
+            "z": 222.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3592,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/finished-lacquer-box/finished-lacquer-box.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/finished-lacquer-box/finished-lacquer-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/finished-lacquer-box/finished-lacquer-box.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/finished-lacquer-box/finished-lacquer-box.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/finished-lacquer-box/finished-lacquer-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256056,
+            "fbx": 95420,
+            "obj": 270914,
+            "mtl": 964
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/lacquerware-display-cabinet",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "lacquerware-display-cabinet",
+          "name": "漆器陈列柜",
+          "nameEn": "Lacquerware Display Cabinet",
+          "description": "漆器陈列柜（Lacquerware Display Cabinet）：开敞木柜分四层陈列红漆、黑漆碗盒瓶盘，柜楣与立柱饰金线。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 1700.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/lacquerware-display-cabinet/lacquerware-display-cabinet.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/lacquerware-display-cabinet/lacquerware-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/lacquerware-display-cabinet/lacquerware-display-cabinet.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/lacquerware-display-cabinet/lacquerware-display-cabinet.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/lacquerware-display-cabinet/lacquerware-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271424,
+            "fbx": 107916,
+            "obj": 300785,
+            "mtl": 1331
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/sanding-polishing-bench",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "sanding-polishing-bench",
+          "name": "打磨抛光台",
+          "nameEn": "Sanding and Polishing Bench",
+          "description": "打磨抛光台（Sanding and Polishing Bench）：抛光台上有待磨红漆碗、布垫、瓦灰与退光粉碟、水碗和磨石。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 700.0,
+            "z": 861.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/sanding-polishing-bench/sanding-polishing-bench.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/sanding-polishing-bench/sanding-polishing-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/sanding-polishing-bench/sanding-polishing-bench.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/sanding-polishing-bench/sanding-polishing-bench.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/sanding-polishing-bench/sanding-polishing-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 510552,
+            "fbx": 173996,
+            "obj": 581302,
+            "mtl": 2222
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/ash-paste-mixing-bowl",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "ash-paste-mixing-bowl",
+          "name": "灰料调制钵",
+          "nameEn": "Ash Paste Mixing Bowl",
+          "description": "灰料调制钵（Ash Paste Mixing Bowl）：木座上放大陶钵调制灰漆，钵口露出灰褐色灰料，木杵斜插其中，周围有角灰、砖灰、生漆碟与小钵。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 520.0,
+            "z": 548.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/ash-paste-mixing-bowl/ash-paste-mixing-bowl.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/ash-paste-mixing-bowl/ash-paste-mixing-bowl.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/ash-paste-mixing-bowl/ash-paste-mixing-bowl.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/ash-paste-mixing-bowl/ash-paste-mixing-bowl.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/ash-paste-mixing-bowl/ash-paste-mixing-bowl.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 370864,
+            "fbx": 132844,
+            "obj": 430137,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/core-clamp-fixture-rack",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "core-clamp-fixture-rack",
+          "name": "胎骨夹具架",
+          "nameEn": "Core Clamp Fixture Rack",
+          "description": "胎骨夹具架（Core Clamp Fixture Rack）：木架上挂着四套木夹具夹持木胎，底座上另放备用夹具与胎坯。静态模型，4 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 400.0,
+            "z": 1225.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5548,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/core-clamp-fixture-rack/core-clamp-fixture-rack.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/core-clamp-fixture-rack/core-clamp-fixture-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/core-clamp-fixture-rack/core-clamp-fixture-rack.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/core-clamp-fixture-rack/core-clamp-fixture-rack.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/core-clamp-fixture-rack/core-clamp-fixture-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 396476,
+            "fbx": 121276,
+            "obj": 378967,
+            "mtl": 772
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/workshop-storage-cabinet",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "workshop-storage-cabinet",
+          "name": "工坊储物柜",
+          "nameEn": "Workshop Storage Cabinet",
+          "description": "工坊储物柜（Workshop Storage Cabinet）：双门木柜正面朝前，柜顶放着朱漆、黑漆圆罐与揩布。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1090.0,
+            "y": 545.0,
+            "z": 1630.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 261816,
+            "fbx": 102892,
+            "obj": 293172,
+            "mtl": 1509
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/lacquerware-shop-counter",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "lacquerware-shop-counter",
+          "name": "漆器店铺柜台",
+          "nameEn": "Lacquerware Shop Counter",
+          "description": "漆器店铺柜台（Lacquerware Shop Counter）：店铺木柜台正面有抽屉与朱漆牙板，台面陈列成品漆盒漆碗，后方立着招牌。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 1610.0,
+            "y": 770.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6616,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/lacquerware-shop-counter/lacquerware-shop-counter.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/lacquerware-shop-counter/lacquerware-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/lacquerware-shop-counter/lacquerware-shop-counter.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/lacquerware-shop-counter/lacquerware-shop-counter.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/lacquerware-shop-counter/lacquerware-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 470732,
+            "fbx": 159756,
+            "obj": 537993,
+            "mtl": 1151
+          }
+        },
+        {
+          "id": "chinese-lacquerware-workshop-pack/finished-packing-crate",
+          "packId": "chinese-lacquerware-workshop-pack",
+          "packName": "中国漆器工坊 3D 资产包",
+          "slug": "finished-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Packing Crate",
+          "description": "成品包装木箱（Finished Packing Crate）：开盖木箱内垫稻草，红漆、黑漆成品盒与漆碗高出箱沿，箱盖斜靠在后方。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；朱漆与黑漆用颜色区分）",
+          "dimensions": {
+            "x": 797.1,
+            "y": 859.5,
+            "z": 386.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../chinese-lacquerware-workshop-pack/models/finished-packing-crate/finished-packing-crate.png",
+          "formats": {
+            "glb": "../chinese-lacquerware-workshop-pack/models/finished-packing-crate/finished-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../chinese-lacquerware-workshop-pack/models/finished-packing-crate/finished-packing-crate.fbx",
+            "obj": "../chinese-lacquerware-workshop-pack/models/finished-packing-crate/finished-packing-crate.obj",
+            "mtl": "../chinese-lacquerware-workshop-pack/models/finished-packing-crate/finished-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 395732,
+            "fbx": 142732,
+            "obj": 432900,
+            "mtl": 1507
           }
         }
       ]
