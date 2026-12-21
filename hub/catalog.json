@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:46:33.000Z",
+  "generatedAt": "2026-12-21T14:56:08.884Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 153,
-  "modelCount": 2220,
+  "packCount": 154,
+  "modelCount": 2236,
   "formatTotals": {
-    "glb": 2220,
+    "glb": 2236,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1938,
-    "obj": 1938
+    "fbx": 1954,
+    "obj": 1954
   },
   "packs": [
     {
@@ -86661,6 +86661,633 @@
             "fbx": 156668,
             "obj": 283801,
             "mtl": 1678
+          }
+        }
+      ]
+    },
+    {
+      "id": "jingdezhen-porcelain-kiln-workshop-pack",
+      "name": "景德镇瓷窑工坊 3D 资产包",
+      "nameEn": "Jingdezhen Porcelain Kiln Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:55 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 109912,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/blue-and-white-porcelain-vase",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "blue-and-white-porcelain-vase",
+          "name": "青花瓷瓶",
+          "nameEn": "Blue and White Porcelain Vase",
+          "description": "青花瓷瓶（Blue and White Porcelain Vase）：木座上立着天球瓶式青花瓷瓶，白釉瓶身配钴蓝弦纹、圆点与简化莲瓣，瓶口与圈足清晰。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "瓷器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 316.9,
+            "y": 318,
+            "z": 607,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10594,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 336064,
+            "fbx": 244076,
+            "obj": 682602,
+            "mtl": 1143
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/wood-fired-kiln-mouth",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "wood-fired-kiln-mouth",
+          "name": "瓷窑柴窑窑口",
+          "nameEn": "Wood-fired Porcelain Kiln Mouth",
+          "description": "瓷窑柴窑窑口（Wood-fired Porcelain Kiln Mouth）：景德镇蛋形柴窑正面窑口敞开，砖砌窑身带观察孔与烟囱，窑口透出炭火，前方堆着松柴与灰坑。静态模型，4 个部件、9 种 PBR 材质（含 2 种自发光）",
+          "category": "窑炉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1850,
+            "y": 2540.5,
+            "z": 1775,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199752,
+            "fbx": 167260,
+            "obj": 384271,
+            "mtl": 1659
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/throwing-kick-wheel",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "throwing-kick-wheel",
+          "name": "拉坯辘轳",
+          "nameEn": "Throwing Kick Wheel",
+          "description": "拉坯辘轳（Throwing Kick Wheel）：传统踢式辘轳配大木飞轮与轮头，轮头上有湿坯，旁置水碗、刮板、海绵与备用瓷土。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 995,
+            "y": 1165.8,
+            "z": 755,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4878,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/throwing-kick-wheel/throwing-kick-wheel.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/throwing-kick-wheel/throwing-kick-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/throwing-kick-wheel/throwing-kick-wheel.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/throwing-kick-wheel/throwing-kick-wheel.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/throwing-kick-wheel/throwing-kick-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 152732,
+            "fbx": 136684,
+            "obj": 341495,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/trimming-fettling-workbench",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "trimming-fettling-workbench",
+          "name": "利坯修坯工作台",
+          "nameEn": "Trimming and Fettling Workbench",
+          "description": "利坯修坯工作台（Trimming and Fettling Workbench）：木工作台上有修坯卡盘与半干碗坯，旁边放利坯刀、刮板、环形刀、卡尺和待修杯瓶。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1350,
+            "y": 720,
+            "z": 1385,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8616,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/trimming-fettling-workbench/trimming-fettling-workbench.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/trimming-fettling-workbench/trimming-fettling-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/trimming-fettling-workbench/trimming-fettling-workbench.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/trimming-fettling-workbench/trimming-fettling-workbench.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/trimming-fettling-workbench/trimming-fettling-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237048,
+            "fbx": 223468,
+            "obj": 599902,
+            "mtl": 1312
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/glaze-storage-jars",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "glaze-storage-jars",
+          "name": "釉料缸",
+          "nameEn": "Glaze Storage Jars",
+          "description": "釉料缸（Glaze Storage Jars）：双层木架上排列釉料缸，木盖与缸口露出白釉、青釉、蓝釉与钴料，旁有釉勺。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "釉料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1250,
+            "y": 590,
+            "z": 820,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5118,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-storage-jars/glaze-storage-jars.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-storage-jars/glaze-storage-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-storage-jars/glaze-storage-jars.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-storage-jars/glaze-storage-jars.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-storage-jars/glaze-storage-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197156,
+            "fbx": 142332,
+            "obj": 333719,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/porcelain-clay-pile",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "porcelain-clay-pile",
+          "name": "瓷土泥料堆",
+          "nameEn": "Porcelain Clay Pile",
+          "description": "瓷土泥料堆（Porcelain Clay Pile）：木托盘上码放高岭土砖与湿泥团，一侧盖着布巾与麻绳，并挂有料签。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1150,
+            "y": 850,
+            "z": 385,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-clay-pile/porcelain-clay-pile.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-clay-pile/porcelain-clay-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-clay-pile/porcelain-clay-pile.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-clay-pile/porcelain-clay-pile.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-clay-pile/porcelain-clay-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 142584,
+            "fbx": 117468,
+            "obj": 279795,
+            "mtl": 1670
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/stacked-saggar-boxes",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "stacked-saggar-boxes",
+          "name": "匣钵叠放",
+          "nameEn": "Stacked Saggar Boxes",
+          "description": "匣钵叠放（Stacked Saggar Boxes）：石垫上三摞匣钵高低错落，顶部扣盖，一只敞口匣钵露出碗坯，旁边斜放匣盖。静态模型，4 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1200,
+            "y": 889.4,
+            "z": 892.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6934,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/stacked-saggar-boxes/stacked-saggar-boxes.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/stacked-saggar-boxes/stacked-saggar-boxes.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/stacked-saggar-boxes/stacked-saggar-boxes.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/stacked-saggar-boxes/stacked-saggar-boxes.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/stacked-saggar-boxes/stacked-saggar-boxes.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247336,
+            "fbx": 154748,
+            "obj": 428192,
+            "mtl": 778
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/greenware-drying-rack",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "greenware-drying-rack",
+          "name": "晾坯架",
+          "nameEn": "Greenware Drying Rack",
+          "description": "晾坯架（Greenware Drying Rack）：三层木晾坯架正面摆满素烧前的碗、杯与梅瓶坯，层板带挡边，立柱落地。静态模型，2 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "晾坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1450,
+            "y": 480,
+            "z": 1710,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6582,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/greenware-drying-rack/greenware-drying-rack.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/greenware-drying-rack/greenware-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/greenware-drying-rack/greenware-drying-rack.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/greenware-drying-rack/greenware-drying-rack.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/greenware-drying-rack/greenware-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202440,
+            "fbx": 158492,
+            "obj": 405619,
+            "mtl": 773
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/blue-white-painting-bench",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "blue-white-painting-bench",
+          "name": "画坯工作台",
+          "nameEn": "Blue-and-white Painting Bench",
+          "description": "画坯工作台（Blue-and-white Painting Bench）：画坯台上有转盘白坯瓶与已画青花瓶，笔筒插着画笔，旁置钴料碟、水盂与画稿纸。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1400,
+            "y": 740,
+            "z": 1395,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-white-painting-bench/blue-white-painting-bench.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-white-painting-bench/blue-white-painting-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-white-painting-bench/blue-white-painting-bench.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-white-painting-bench/blue-white-painting-bench.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/blue-white-painting-bench/blue-white-painting-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 208804,
+            "fbx": 166204,
+            "obj": 409421,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/cobalt-pigment-dishes",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "cobalt-pigment-dishes",
+          "name": "青花颜料碟",
+          "nameEn": "Cobalt Pigment Dishes",
+          "description": "青花颜料碟（Cobalt Pigment Dishes）：木托盘里摆着多只青花颜料碟，盛不同浓淡钴料，配石臼、料饼、铜勺与滴管。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 720,
+            "y": 480,
+            "z": 134,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8330,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/cobalt-pigment-dishes/cobalt-pigment-dishes.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/cobalt-pigment-dishes/cobalt-pigment-dishes.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/cobalt-pigment-dishes/cobalt-pigment-dishes.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/cobalt-pigment-dishes/cobalt-pigment-dishes.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/cobalt-pigment-dishes/cobalt-pigment-dishes.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256808,
+            "fbx": 203420,
+            "obj": 501697,
+            "mtl": 1870
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/finished-porcelain-display-shelf",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "finished-porcelain-display-shelf",
+          "name": "成品瓷器陈列架",
+          "nameEn": "Finished Porcelain Display Shelf",
+          "description": "成品瓷器陈列架（Finished Porcelain Display Shelf）：三层木陈列架正面摆满青花碗、瓶、杯与一只青釉盖罐，背板与侧板围合。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1250,
+            "y": 400,
+            "z": 1800,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11052,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402904,
+            "fbx": 358636,
+            "obj": 962523,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/kiln-setters-and-stilts",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "kiln-setters-and-stilts",
+          "name": "窑具垫饼与支钉",
+          "nameEn": "Kiln Setters and Stilts",
+          "description": "窑具垫饼与支钉（Kiln Setters and Stilts）：木盘中叠放圆形垫饼，旁边立着三叉支钉，另有散放垫饼与标签。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 850,
+            "y": 580,
+            "z": 109,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-setters-and-stilts/kiln-setters-and-stilts.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-setters-and-stilts/kiln-setters-and-stilts.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-setters-and-stilts/kiln-setters-and-stilts.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-setters-and-stilts/kiln-setters-and-stilts.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-setters-and-stilts/kiln-setters-and-stilts.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 198224,
+            "fbx": 113948,
+            "obj": 315748,
+            "mtl": 1132
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/clay-washing-settling-pool",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "clay-washing-settling-pool",
+          "name": "淘泥池",
+          "nameEn": "Clay Washing Settling Pool",
+          "description": "淘泥池（Clay Washing Settling Pool）：砖砌淘泥池盛着泥浆与清水，底部沉泥，一侧有进浆木槽、木耙、泥桶与筛网。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1940,
+            "y": 1185,
+            "z": 815.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/clay-washing-settling-pool/clay-washing-settling-pool.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/clay-washing-settling-pool/clay-washing-settling-pool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/clay-washing-settling-pool/clay-washing-settling-pool.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/clay-washing-settling-pool/clay-washing-settling-pool.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/clay-washing-settling-pool/clay-washing-settling-pool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 280116,
+            "fbx": 163228,
+            "obj": 524128,
+            "mtl": 2030
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/glaze-dipping-barrel",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "glaze-dipping-barrel",
+          "name": "施釉浸釉桶",
+          "nameEn": "Glaze Dipping Barrel",
+          "description": "施釉浸釉桶（Glaze Dipping Barrel）：铁箍木桶盛着青釉，铁钳夹着素坯瓶浸釉，旁有待釉坯、沥釉托盘与已上釉瓶。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1066,
+            "y": 890,
+            "z": 915,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4928,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-dipping-barrel/glaze-dipping-barrel.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-dipping-barrel/glaze-dipping-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-dipping-barrel/glaze-dipping-barrel.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-dipping-barrel/glaze-dipping-barrel.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/glaze-dipping-barrel/glaze-dipping-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 163312,
+            "fbx": 139868,
+            "obj": 339843,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/porcelain-plaque-display-stand",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "porcelain-plaque-display-stand",
+          "name": "瓷板画展示架",
+          "nameEn": "Porcelain Plaque Display Stand",
+          "description": "瓷板画展示架（Porcelain Plaque Display Stand）：木展示架上并立三块瓷板画，白釉板面用钴蓝几何山水、远山与日纹装饰，正面朝外。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1150,
+            "y": 420,
+            "z": 1200,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 120056,
+            "fbx": 94924,
+            "obj": 206621,
+            "mtl": 1316
+          }
+        },
+        {
+          "id": "jingdezhen-porcelain-kiln-workshop-pack/kiln-worker-tool-cabinet",
+          "packId": "jingdezhen-porcelain-kiln-workshop-pack",
+          "packName": "景德镇瓷窑工坊 3D 资产包",
+          "slug": "kiln-worker-tool-cabinet",
+          "name": "窑工工具柜",
+          "nameEn": "Kiln Worker Tool Cabinet",
+          "description": "窑工工具柜（Kiln Worker Tool Cabinet）：敞口木工具柜分层摆放修坯拍板、窑钩、画笔、围裙、手套与小桶，正面抽屉带铜钮。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+          "dimensions": {
+            "x": 1120,
+            "y": 545,
+            "z": 1380,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.png",
+          "formats": {
+            "glb": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.fbx",
+            "obj": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.obj",
+            "mtl": "../jingdezhen-porcelain-kiln-workshop-pack/models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293532,
+            "fbx": 307724,
+            "obj": 758432,
+            "mtl": 2214
           }
         }
       ]

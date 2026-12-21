@@ -1,0 +1,1473 @@
+{
+ "name": "jingdezhen-porcelain-kiln-workshop-pack",
+ "title_zh": "景德镇瓷窑工坊 3D 资产包",
+ "title_en": "Jingdezhen Porcelain Kiln Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-21 22:55 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.2（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 109912,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "blue-and-white-porcelain-vase",
+   "name_zh": "青花瓷瓶",
+   "name_en": "Blue and White Porcelain Vase",
+   "category": "瓷器",
+   "description": "青花瓷瓶（Blue and White Porcelain Vase）：木座上立着天球瓶式青花瓷瓶，白釉瓶身配钴蓝弦纹、圆点与简化莲瓣，瓶口与圈足清晰。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上立着天球瓶式青花瓷瓶，白釉瓶身配钴蓝弦纹、圆点与简化莲瓣，瓶口与圈足清晰。",
+   "dimensions": {
+    "x": 0.3169,
+    "y": 0.607,
+    "z": 0.318,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    316.9,
+    318.0,
+    607.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 8330,
+   "triangles": 10594,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cobalt",
+    "cobalt_d",
+    "porcelain",
+    "porcelain_d",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Stand",
+    "Vase"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.glb",
+    "fbx": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.fbx",
+    "obj": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.obj",
+    "mtl": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.mtl",
+    "png": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.png"
+   },
+   "preview": "models/blue-and-white-porcelain-vase/blue-and-white-porcelain-vase.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10594,
+    "fbx_triangles": 10594,
+    "obj_triangles": 10594,
+    "obj_reimport_triangles": 10594,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7461,
+    "bbox_min": [
+     -0.1585,
+     -0.159,
+     0.0
+    ],
+    "bbox_max": [
+     0.1585,
+     0.159,
+     0.607
+    ]
+   }
+  },
+  {
+   "slug": "wood-fired-kiln-mouth",
+   "name_zh": "瓷窑柴窑窑口",
+   "name_en": "Wood-fired Porcelain Kiln Mouth",
+   "category": "窑炉",
+   "description": "瓷窑柴窑窑口（Wood-fired Porcelain Kiln Mouth）：景德镇蛋形柴窑正面窑口敞开，砖砌窑身带观察孔与烟囱，窑口透出炭火，前方堆着松柴与灰坑。静态模型，4 个部件、9 种 PBR 材质（含 2 种自发光）",
+   "appearance": "景德镇蛋形柴窑正面窑口敞开，砖砌窑身带观察孔与烟囱，窑口透出炭火，前方堆着松柴与灰坑。",
+   "dimensions": {
+    "x": 1.85,
+    "y": 1.775,
+    "z": 2.5405,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1850.0,
+    2540.5,
+    1775.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4813,
+   "triangles": 5856,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 2,
+   "transparent_materials": 0,
+   "material_names": [
+    "ash",
+    "brick",
+    "brick_d",
+    "ember",
+    "fire",
+    "iron",
+    "soot",
+    "stone",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Detail",
+    "Fire",
+    "Kiln",
+    "Wood"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.glb",
+    "fbx": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.fbx",
+    "obj": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.obj",
+    "mtl": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.mtl",
+    "png": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.png"
+   },
+   "preview": "models/wood-fired-kiln-mouth/wood-fired-kiln-mouth.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5856,
+    "fbx_triangles": 5856,
+    "obj_triangles": 5856,
+    "obj_reimport_triangles": 5856,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7009,
+    "bbox_min": [
+     -0.925,
+     -1.2702,
+     0.0
+    ],
+    "bbox_max": [
+     0.925,
+     1.2702,
+     1.775
+    ]
+   }
+  },
+  {
+   "slug": "throwing-kick-wheel",
+   "name_zh": "拉坯辘轳",
+   "name_en": "Throwing Kick Wheel",
+   "category": "设备",
+   "description": "拉坯辘轳（Throwing Kick Wheel）：传统踢式辘轳配大木飞轮与轮头，轮头上有湿坯，旁置水碗、刮板、海绵与备用瓷土。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "传统踢式辘轳配大木飞轮与轮头，轮头上有湿坯，旁置水碗、刮板、海绵与备用瓷土。",
+   "dimensions": {
+    "x": 0.995,
+    "y": 0.755,
+    "z": 1.1658,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    995.0,
+    1165.8,
+    755.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3510,
+   "triangles": 4878,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 1,
+   "material_names": [
+    "clay_wet",
+    "cloth",
+    "iron",
+    "kaolin",
+    "porcelain",
+    "water",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Base",
+    "Clay",
+    "Tools",
+    "Wheel"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/throwing-kick-wheel/throwing-kick-wheel.glb",
+    "fbx": "models/throwing-kick-wheel/throwing-kick-wheel.fbx",
+    "obj": "models/throwing-kick-wheel/throwing-kick-wheel.obj",
+    "mtl": "models/throwing-kick-wheel/throwing-kick-wheel.mtl",
+    "png": "models/throwing-kick-wheel/throwing-kick-wheel.png"
+   },
+   "preview": "models/throwing-kick-wheel/throwing-kick-wheel.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4878,
+    "fbx_triangles": 4878,
+    "obj_triangles": 4878,
+    "obj_reimport_triangles": 4878,
+    "degenerate_faces": 0,
+    "preview_luma": 0.6976,
+    "bbox_min": [
+     -0.4975,
+     -0.5829,
+     0.0
+    ],
+    "bbox_max": [
+     0.4975,
+     0.5829,
+     0.755
+    ]
+   }
+  },
+  {
+   "slug": "trimming-fettling-workbench",
+   "name_zh": "利坯修坯工作台",
+   "name_en": "Trimming and Fettling Workbench",
+   "category": "家具",
+   "description": "利坯修坯工作台（Trimming and Fettling Workbench）：木工作台上有修坯卡盘与半干碗坯，旁边放利坯刀、刮板、环形刀、卡尺和待修杯瓶。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木工作台上有修坯卡盘与半干碗坯，旁边放利坯刀、刮板、环形刀、卡尺和待修杯瓶。",
+   "dimensions": {
+    "x": 1.35,
+    "y": 1.385,
+    "z": 0.72,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1350.0,
+    720.0,
+    1385.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5488,
+   "triangles": 8616,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 7,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "bisque_d",
+    "brass",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Chips",
+    "Table",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/trimming-fettling-workbench/trimming-fettling-workbench.glb",
+    "fbx": "models/trimming-fettling-workbench/trimming-fettling-workbench.fbx",
+    "obj": "models/trimming-fettling-workbench/trimming-fettling-workbench.obj",
+    "mtl": "models/trimming-fettling-workbench/trimming-fettling-workbench.mtl",
+    "png": "models/trimming-fettling-workbench/trimming-fettling-workbench.png"
+   },
+   "preview": "models/trimming-fettling-workbench/trimming-fettling-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8616,
+    "fbx_triangles": 8616,
+    "obj_triangles": 8616,
+    "obj_reimport_triangles": 8616,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7037,
+    "bbox_min": [
+     -0.675,
+     -0.36,
+     0.0
+    ],
+    "bbox_max": [
+     0.675,
+     0.36,
+     1.385
+    ]
+   }
+  },
+  {
+   "slug": "glaze-storage-jars",
+   "name_zh": "釉料缸",
+   "name_en": "Glaze Storage Jars",
+   "category": "釉料",
+   "description": "釉料缸（Glaze Storage Jars）：双层木架上排列釉料缸，木盖与缸口露出白釉、青釉、蓝釉与钴料，旁有釉勺。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双层木架上排列釉料缸，木盖与缸口露出白釉、青釉、蓝釉与钴料，旁有釉勺。",
+   "dimensions": {
+    "x": 1.25,
+    "y": 0.82,
+    "z": 0.59,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1250.0,
+    590.0,
+    820.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4838,
+   "triangles": 5118,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "celadon",
+    "cobalt_paste",
+    "glaze_blue",
+    "glaze_white",
+    "paper",
+    "porcelain",
+    "porcelain_d",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Detail",
+    "Jars",
+    "Lids",
+    "Rack"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/glaze-storage-jars/glaze-storage-jars.glb",
+    "fbx": "models/glaze-storage-jars/glaze-storage-jars.fbx",
+    "obj": "models/glaze-storage-jars/glaze-storage-jars.obj",
+    "mtl": "models/glaze-storage-jars/glaze-storage-jars.mtl",
+    "png": "models/glaze-storage-jars/glaze-storage-jars.png"
+   },
+   "preview": "models/glaze-storage-jars/glaze-storage-jars.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5118,
+    "fbx_triangles": 5118,
+    "obj_triangles": 5118,
+    "obj_reimport_triangles": 5118,
+    "degenerate_faces": 0,
+    "preview_luma": 0.6894,
+    "bbox_min": [
+     -0.625,
+     -0.295,
+     0.0
+    ],
+    "bbox_max": [
+     0.625,
+     0.295,
+     0.82
+    ]
+   }
+  },
+  {
+   "slug": "porcelain-clay-pile",
+   "name_zh": "瓷土泥料堆",
+   "name_en": "Porcelain Clay Pile",
+   "category": "材料",
+   "description": "瓷土泥料堆（Porcelain Clay Pile）：木托盘上码放高岭土砖与湿泥团，一侧盖着布巾与麻绳，并挂有料签。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上码放高岭土砖与湿泥团，一侧盖着布巾与麻绳，并挂有料签。",
+   "dimensions": {
+    "x": 1.15,
+    "y": 0.385,
+    "z": 0.85,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1150.0,
+    850.0,
+    385.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3418,
+   "triangles": 4120,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "clay_wet",
+    "cloth",
+    "cloth_blue",
+    "kaolin",
+    "paper",
+    "rope",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Clay",
+    "Pallet",
+    "Wrap"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/porcelain-clay-pile/porcelain-clay-pile.glb",
+    "fbx": "models/porcelain-clay-pile/porcelain-clay-pile.fbx",
+    "obj": "models/porcelain-clay-pile/porcelain-clay-pile.obj",
+    "mtl": "models/porcelain-clay-pile/porcelain-clay-pile.mtl",
+    "png": "models/porcelain-clay-pile/porcelain-clay-pile.png"
+   },
+   "preview": "models/porcelain-clay-pile/porcelain-clay-pile.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4120,
+    "fbx_triangles": 4120,
+    "obj_triangles": 4120,
+    "obj_reimport_triangles": 4120,
+    "degenerate_faces": 0,
+    "preview_luma": 0.744,
+    "bbox_min": [
+     -0.575,
+     -0.425,
+     0.0
+    ],
+    "bbox_max": [
+     0.575,
+     0.425,
+     0.385
+    ]
+   }
+  },
+  {
+   "slug": "stacked-saggar-boxes",
+   "name_zh": "匣钵叠放",
+   "name_en": "Stacked Saggar Boxes",
+   "category": "窑具",
+   "description": "匣钵叠放（Stacked Saggar Boxes）：石垫上三摞匣钵高低错落，顶部扣盖，一只敞口匣钵露出碗坯，旁边斜放匣盖。静态模型，4 个部件、4 种 PBR 材质（含 0 种自发光）",
+   "appearance": "石垫上三摞匣钵高低错落，顶部扣盖，一只敞口匣钵露出碗坯，旁边斜放匣盖。",
+   "dimensions": {
+    "x": 1.2,
+    "y": 0.8925,
+    "z": 0.8894,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1200.0,
+    889.4,
+    892.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6240,
+   "triangles": 6934,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 4,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "bisque_d",
+    "porcelain",
+    "stone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Base",
+    "Lids",
+    "Saggars",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/stacked-saggar-boxes/stacked-saggar-boxes.glb",
+    "fbx": "models/stacked-saggar-boxes/stacked-saggar-boxes.fbx",
+    "obj": "models/stacked-saggar-boxes/stacked-saggar-boxes.obj",
+    "mtl": "models/stacked-saggar-boxes/stacked-saggar-boxes.mtl",
+    "png": "models/stacked-saggar-boxes/stacked-saggar-boxes.png"
+   },
+   "preview": "models/stacked-saggar-boxes/stacked-saggar-boxes.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6934,
+    "fbx_triangles": 6934,
+    "obj_triangles": 6934,
+    "obj_reimport_triangles": 6934,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7396,
+    "bbox_min": [
+     -0.6,
+     -0.4447,
+     0.0
+    ],
+    "bbox_max": [
+     0.6,
+     0.4447,
+     0.8925
+    ]
+   }
+  },
+  {
+   "slug": "greenware-drying-rack",
+   "name_zh": "晾坯架",
+   "name_en": "Greenware Drying Rack",
+   "category": "晾坯",
+   "description": "晾坯架（Greenware Drying Rack）：三层木晾坯架正面摆满素烧前的碗、杯与梅瓶坯，层板带挡边，立柱落地。静态模型，2 个部件、4 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木晾坯架正面摆满素烧前的碗、杯与梅瓶坯，层板带挡边，立柱落地。",
+   "dimensions": {
+    "x": 1.45,
+    "y": 1.71,
+    "z": 0.48,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1450.0,
+    480.0,
+    1710.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4961,
+   "triangles": 6582,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 4,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Rack",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/greenware-drying-rack/greenware-drying-rack.glb",
+    "fbx": "models/greenware-drying-rack/greenware-drying-rack.fbx",
+    "obj": "models/greenware-drying-rack/greenware-drying-rack.obj",
+    "mtl": "models/greenware-drying-rack/greenware-drying-rack.mtl",
+    "png": "models/greenware-drying-rack/greenware-drying-rack.png"
+   },
+   "preview": "models/greenware-drying-rack/greenware-drying-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6582,
+    "fbx_triangles": 6582,
+    "obj_triangles": 6582,
+    "obj_reimport_triangles": 6582,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7066,
+    "bbox_min": [
+     -0.725,
+     -0.24,
+     0.0
+    ],
+    "bbox_max": [
+     0.725,
+     0.24,
+     1.71
+    ]
+   }
+  },
+  {
+   "slug": "blue-white-painting-bench",
+   "name_zh": "画坯工作台",
+   "name_en": "Blue-and-white Painting Bench",
+   "category": "家具",
+   "description": "画坯工作台（Blue-and-white Painting Bench）：画坯台上有转盘白坯瓶与已画青花瓶，笔筒插着画笔，旁置钴料碟、水盂与画稿纸。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "画坯台上有转盘白坯瓶与已画青花瓶，笔筒插着画笔，旁置钴料碟、水盂与画稿纸。",
+   "dimensions": {
+    "x": 1.4,
+    "y": 1.395,
+    "z": 0.74,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1400.0,
+    740.0,
+    1395.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4944,
+   "triangles": 6028,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 1,
+   "material_names": [
+    "cobalt",
+    "cobalt_d",
+    "cobalt_paste",
+    "ink",
+    "paper",
+    "porcelain",
+    "porcelain_d",
+    "water",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Pigment",
+    "Table",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/blue-white-painting-bench/blue-white-painting-bench.glb",
+    "fbx": "models/blue-white-painting-bench/blue-white-painting-bench.fbx",
+    "obj": "models/blue-white-painting-bench/blue-white-painting-bench.obj",
+    "mtl": "models/blue-white-painting-bench/blue-white-painting-bench.mtl",
+    "png": "models/blue-white-painting-bench/blue-white-painting-bench.png"
+   },
+   "preview": "models/blue-white-painting-bench/blue-white-painting-bench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6028,
+    "fbx_triangles": 6028,
+    "obj_triangles": 6028,
+    "obj_reimport_triangles": 6028,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7043,
+    "bbox_min": [
+     -0.7,
+     -0.37,
+     0.0
+    ],
+    "bbox_max": [
+     0.7,
+     0.37,
+     1.395
+    ]
+   }
+  },
+  {
+   "slug": "cobalt-pigment-dishes",
+   "name_zh": "青花颜料碟",
+   "name_en": "Cobalt Pigment Dishes",
+   "category": "颜料",
+   "description": "青花颜料碟（Cobalt Pigment Dishes）：木托盘里摆着多只青花颜料碟，盛不同浓淡钴料，配石臼、料饼、铜勺与滴管。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘里摆着多只青花颜料碟，盛不同浓淡钴料，配石臼、料饼、铜勺与滴管。",
+   "dimensions": {
+    "x": 0.72,
+    "y": 0.134,
+    "z": 0.48,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    720.0,
+    480.0,
+    134.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 6130,
+   "triangles": 8330,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cobalt",
+    "cobalt_d",
+    "cobalt_paste",
+    "glaze_blue",
+    "porcelain",
+    "porcelain_d",
+    "stone",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Dishes",
+    "Tools",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.glb",
+    "fbx": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.fbx",
+    "obj": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.obj",
+    "mtl": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.mtl",
+    "png": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.png"
+   },
+   "preview": "models/cobalt-pigment-dishes/cobalt-pigment-dishes.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8330,
+    "fbx_triangles": 8330,
+    "obj_triangles": 8330,
+    "obj_reimport_triangles": 8330,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7357,
+    "bbox_min": [
+     -0.36,
+     -0.24,
+     0.0
+    ],
+    "bbox_max": [
+     0.36,
+     0.24,
+     0.134
+    ]
+   }
+  },
+  {
+   "slug": "finished-porcelain-display-shelf",
+   "name_zh": "成品瓷器陈列架",
+   "name_en": "Finished Porcelain Display Shelf",
+   "category": "展示",
+   "description": "成品瓷器陈列架（Finished Porcelain Display Shelf）：三层木陈列架正面摆满青花碗、瓶、杯与一只青釉盖罐，背板与侧板围合。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木陈列架正面摆满青花碗、瓶、杯与一只青釉盖罐，背板与侧板围合。",
+   "dimensions": {
+    "x": 1.25,
+    "y": 1.8,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1250.0,
+    400.0,
+    1800.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 10280,
+   "triangles": 11052,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "celadon",
+    "celadon_d",
+    "cobalt",
+    "cobalt_d",
+    "porcelain",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Shelf",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.glb",
+    "fbx": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.fbx",
+    "obj": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.obj",
+    "mtl": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.mtl",
+    "png": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.png"
+   },
+   "preview": "models/finished-porcelain-display-shelf/finished-porcelain-display-shelf.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 11052,
+    "fbx_triangles": 11052,
+    "obj_triangles": 11052,
+    "obj_reimport_triangles": 11052,
+    "degenerate_faces": 0,
+    "preview_luma": 0.6696,
+    "bbox_min": [
+     -0.625,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.625,
+     0.2,
+     1.8
+    ]
+   }
+  },
+  {
+   "slug": "kiln-setters-and-stilts",
+   "name_zh": "窑具垫饼与支钉",
+   "name_en": "Kiln Setters and Stilts",
+   "category": "窑具",
+   "description": "窑具垫饼与支钉（Kiln Setters and Stilts）：木盘中叠放圆形垫饼，旁边立着三叉支钉，另有散放垫饼与标签。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木盘中叠放圆形垫饼，旁边立着三叉支钉，另有散放垫饼与标签。",
+   "dimensions": {
+    "x": 0.85,
+    "y": 0.109,
+    "z": 0.58,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    850.0,
+    580.0,
+    109.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4972,
+   "triangles": 5248,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "bisque_d",
+    "kaolin",
+    "paper",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Setters",
+    "Stilts",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.glb",
+    "fbx": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.fbx",
+    "obj": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.obj",
+    "mtl": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.mtl",
+    "png": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.png"
+   },
+   "preview": "models/kiln-setters-and-stilts/kiln-setters-and-stilts.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5248,
+    "fbx_triangles": 5248,
+    "obj_triangles": 5248,
+    "obj_reimport_triangles": 5248,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7398,
+    "bbox_min": [
+     -0.425,
+     -0.29,
+     0.0
+    ],
+    "bbox_max": [
+     0.425,
+     0.29,
+     0.109
+    ]
+   }
+  },
+  {
+   "slug": "clay-washing-settling-pool",
+   "name_zh": "淘泥池",
+   "name_en": "Clay Washing Settling Pool",
+   "category": "原料",
+   "description": "淘泥池（Clay Washing Settling Pool）：砖砌淘泥池盛着泥浆与清水，底部沉泥，一侧有进浆木槽、木耙、泥桶与筛网。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "砖砌淘泥池盛着泥浆与清水，底部沉泥，一侧有进浆木槽、木耙、泥桶与筛网。",
+   "dimensions": {
+    "x": 1.94,
+    "y": 0.8159,
+    "z": 1.185,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1940.0,
+    1185.0,
+    815.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7402,
+   "triangles": 9268,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 2,
+   "material_names": [
+    "brick",
+    "brick_d",
+    "clay_slip",
+    "clay_wet",
+    "iron",
+    "mortar",
+    "stone",
+    "water",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Pool",
+    "Tools",
+    "Water"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/clay-washing-settling-pool/clay-washing-settling-pool.glb",
+    "fbx": "models/clay-washing-settling-pool/clay-washing-settling-pool.fbx",
+    "obj": "models/clay-washing-settling-pool/clay-washing-settling-pool.obj",
+    "mtl": "models/clay-washing-settling-pool/clay-washing-settling-pool.mtl",
+    "png": "models/clay-washing-settling-pool/clay-washing-settling-pool.png"
+   },
+   "preview": "models/clay-washing-settling-pool/clay-washing-settling-pool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 9268,
+    "fbx_triangles": 9268,
+    "obj_triangles": 9268,
+    "obj_reimport_triangles": 9268,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7103,
+    "bbox_min": [
+     -0.97,
+     -0.5925,
+     0.0
+    ],
+    "bbox_max": [
+     0.97,
+     0.5925,
+     0.8159
+    ]
+   }
+  },
+  {
+   "slug": "glaze-dipping-barrel",
+   "name_zh": "施釉浸釉桶",
+   "name_en": "Glaze Dipping Barrel",
+   "category": "施釉",
+   "description": "施釉浸釉桶（Glaze Dipping Barrel）：铁箍木桶盛着青釉，铁钳夹着素坯瓶浸釉，旁有待釉坯、沥釉托盘与已上釉瓶。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "铁箍木桶盛着青釉，铁钳夹着素坯瓶浸釉，旁有待釉坯、沥釉托盘与已上釉瓶。",
+   "dimensions": {
+    "x": 1.066,
+    "y": 0.915,
+    "z": 0.89,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1066.0,
+    890.0,
+    915.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3839,
+   "triangles": 4928,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "bisque_d",
+    "celadon",
+    "celadon_d",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Barrel",
+    "Glaze",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/glaze-dipping-barrel/glaze-dipping-barrel.glb",
+    "fbx": "models/glaze-dipping-barrel/glaze-dipping-barrel.fbx",
+    "obj": "models/glaze-dipping-barrel/glaze-dipping-barrel.obj",
+    "mtl": "models/glaze-dipping-barrel/glaze-dipping-barrel.mtl",
+    "png": "models/glaze-dipping-barrel/glaze-dipping-barrel.png"
+   },
+   "preview": "models/glaze-dipping-barrel/glaze-dipping-barrel.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4928,
+    "fbx_triangles": 4928,
+    "obj_triangles": 4928,
+    "obj_reimport_triangles": 4928,
+    "degenerate_faces": 0,
+    "preview_luma": 0.721,
+    "bbox_min": [
+     -0.533,
+     -0.445,
+     0.0
+    ],
+    "bbox_max": [
+     0.533,
+     0.445,
+     0.915
+    ]
+   }
+  },
+  {
+   "slug": "porcelain-plaque-display-stand",
+   "name_zh": "瓷板画展示架",
+   "name_en": "Porcelain Plaque Display Stand",
+   "category": "展示",
+   "description": "瓷板画展示架（Porcelain Plaque Display Stand）：木展示架上并立三块瓷板画，白釉板面用钴蓝几何山水、远山与日纹装饰，正面朝外。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木展示架上并立三块瓷板画，白釉板面用钴蓝几何山水、远山与日纹装饰，正面朝外。",
+   "dimensions": {
+    "x": 1.15,
+    "y": 1.2,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1150.0,
+    420.0,
+    1200.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2916,
+   "triangles": 3240,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 7,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cobalt",
+    "cobalt_d",
+    "paper",
+    "porcelain",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Detail",
+    "Plaques",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.glb",
+    "fbx": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.fbx",
+    "obj": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.obj",
+    "mtl": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.mtl",
+    "png": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.png"
+   },
+   "preview": "models/porcelain-plaque-display-stand/porcelain-plaque-display-stand.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3240,
+    "fbx_triangles": 3240,
+    "obj_triangles": 3240,
+    "obj_reimport_triangles": 3240,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7146,
+    "bbox_min": [
+     -0.575,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.575,
+     0.21,
+     1.2
+    ]
+   }
+  },
+  {
+   "slug": "kiln-worker-tool-cabinet",
+   "name_zh": "窑工工具柜",
+   "name_en": "Kiln Worker Tool Cabinet",
+   "category": "家具",
+   "description": "窑工工具柜（Kiln Worker Tool Cabinet）：敞口木工具柜分层摆放修坯拍板、窑钩、画笔、围裙、手套与小桶，正面抽屉带铜钮。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "敞口木工具柜分层摆放修坯拍板、窑钩、画笔、围裙、手套与小桶，正面抽屉带铜钮。",
+   "dimensions": {
+    "x": 1.12,
+    "y": 1.38,
+    "z": 0.545,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1120.0,
+    545.0,
+    1380.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 7032,
+   "triangles": 9120,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bisque",
+    "brass",
+    "clay_wet",
+    "cloth",
+    "cloth_blue",
+    "cobalt",
+    "iron",
+    "paper",
+    "porcelain",
+    "wood",
+    "wood_d",
+    "wood_l"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，水面与釉液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Cabinet",
+    "Detail",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.glb",
+    "fbx": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.fbx",
+    "obj": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.obj",
+    "mtl": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.mtl",
+    "png": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.png"
+   },
+   "preview": "models/kiln-worker-tool-cabinet/kiln-worker-tool-cabinet.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 9120,
+    "fbx_triangles": 9120,
+    "obj_triangles": 9120,
+    "obj_reimport_triangles": 9120,
+    "degenerate_faces": 0,
+    "preview_luma": 0.6224,
+    "bbox_min": [
+     -0.56,
+     -0.2725,
+     0.0
+    ],
+    "bbox_max": [
+     0.56,
+     0.2725,
+     1.38
+    ]
+   }
+  }
+ ]
+}
