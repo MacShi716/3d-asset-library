@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T18:19:24.344Z",
+  "generatedAt": "2026-12-21T18:24:32.164Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 172,
-  "modelCount": 2524,
+  "packCount": 173,
+  "modelCount": 2540,
   "formatTotals": {
-    "glb": 2524,
+    "glb": 2540,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2242,
-    "obj": 2242
+    "fbx": 2258,
+    "obj": 2258
   },
   "packs": [
     {
@@ -98574,6 +98574,633 @@
             "fbx": 373660,
             "obj": 414723,
             "mtl": 1844
+          }
+        }
+      ]
+    },
+    {
+      "id": "indian-block-printing-textile-workshop-pack",
+      "name": "印度手工木版印花工坊包",
+      "nameEn": "Indian Block-Printing Textile Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 02:53 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 61300,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indian-block-printing-textile-workshop-pack/teak-carved-block-display-rack",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "teak-carved-block-display-rack",
+          "name": "柚木雕版陈列架",
+          "nameEn": "Teak Carved Block Display Rack",
+          "description": "柚木雕版陈列架（Teak Carved Block Display Rack）：柚木三层陈列架上摆放雕花印版，版面有凸起纹样与黄铜定位钉，顶梁下还挂着两块备用花版。静态模型，128 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 380.0,
+            "z": 1535.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3808,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/teak-carved-block-display-rack/teak-carved-block-display-rack.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/teak-carved-block-display-rack/teak-carved-block-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/teak-carved-block-display-rack/teak-carved-block-display-rack.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/teak-carved-block-display-rack/teak-carved-block-display-rack.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/teak-carved-block-display-rack/teak-carved-block-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 262340,
+            "fbx": 442892,
+            "obj": 398692,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/thickened-long-printing-table",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "thickened-long-printing-table",
+          "name": "加厚长条印花工作台",
+          "nameEn": "Thickened Long Printing Table",
+          "description": "加厚长条印花工作台（Thickened Long Printing Table）：加厚长条木台铺毛毡与棉垫，台面摊开靛蓝印花布，旁边放雕版、木槌与颜料碗。静态模型，116 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1920.0,
+            "y": 780.0,
+            "z": 968.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/thickened-long-printing-table/thickened-long-printing-table.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/thickened-long-printing-table/thickened-long-printing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/thickened-long-printing-table/thickened-long-printing-table.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/thickened-long-printing-table/thickened-long-printing-table.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/thickened-long-printing-table/thickened-long-printing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252896,
+            "fbx": 420508,
+            "obj": 397202,
+            "mtl": 2207
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/indigo-vat-and-stirring-rods",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "indigo-vat-and-stirring-rods",
+          "name": "靛蓝染缸与搅染木棒",
+          "nameEn": "Indigo Vat and Stirring Rods",
+          "description": "靛蓝染缸与搅染木棒（Indigo Vat and Stirring Rods）：砂岩底座上立着陶土靛蓝染缸，缸内有染液，三根搅染木棒斜插其中，缸沿搭着靛蓝湿布。静态模型，82 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 900.0,
+            "z": 1232.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/indigo-vat-and-stirring-rods/indigo-vat-and-stirring-rods.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/indigo-vat-and-stirring-rods/indigo-vat-and-stirring-rods.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/indigo-vat-and-stirring-rods/indigo-vat-and-stirring-rods.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/indigo-vat-and-stirring-rods/indigo-vat-and-stirring-rods.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/indigo-vat-and-stirring-rods/indigo-vat-and-stirring-rods.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 213260,
+            "fbx": 329452,
+            "obj": 375553,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/pigment-tray-felt-pad-cart",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "pigment-tray-felt-pad-cart",
+          "name": "颜料托盘与毛毡印泥推车",
+          "nameEn": "Pigment Tray and Felt Pad Cart",
+          "description": "颜料托盘与毛毡印泥推车（Pigment Tray and Felt Pad Cart）：四轮木推车上层放颜料托盘、毛毡印泥垫与四色陶碗，下层另放备用毛毡垫。静态模型，106 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 937.3,
+            "y": 520.0,
+            "z": 720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3800,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/pigment-tray-felt-pad-cart/pigment-tray-felt-pad-cart.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/pigment-tray-felt-pad-cart/pigment-tray-felt-pad-cart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/pigment-tray-felt-pad-cart/pigment-tray-felt-pad-cart.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/pigment-tray-felt-pad-cart/pigment-tray-felt-pad-cart.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/pigment-tray-felt-pad-cart/pigment-tray-felt-pad-cart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238620,
+            "fbx": 392588,
+            "obj": 389472,
+            "mtl": 2027
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/block-carving-workbench",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "block-carving-workbench",
+          "name": "木版雕刻工作台",
+          "nameEn": "Block Carving Workbench",
+          "description": "木版雕刻工作台（Block Carving Workbench）：木工台一侧装着铁虎钳夹住待雕花版，台面放木槌、雕刀与刨花，下层搁着空白柚木版坯。静态模型，121 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 720.0,
+            "z": 1021.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/block-carving-workbench/block-carving-workbench.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/block-carving-workbench/block-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/block-carving-workbench/block-carving-workbench.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/block-carving-workbench/block-carving-workbench.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/block-carving-workbench/block-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 255752,
+            "fbx": 426828,
+            "obj": 397944,
+            "mtl": 1132
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/brass-studded-block-display-stand",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "brass-studded-block-display-stand",
+          "name": "嵌黄铜钉花版展示架",
+          "nameEn": "Brass Studded Block Display Stand",
+          "description": "嵌黄铜钉花版展示架（Brass Studded Block Display Stand）：带背板的柚木展示架分三层陈列花版，版角与版面嵌着黄铜钉，底座四角包黄铜护角。静态模型，145 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 420.0,
+            "z": 1350.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4044,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/brass-studded-block-display-stand/brass-studded-block-display-stand.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/brass-studded-block-display-stand/brass-studded-block-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/brass-studded-block-display-stand/brass-studded-block-display-stand.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/brass-studded-block-display-stand/brass-studded-block-display-stand.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/brass-studded-block-display-stand/brass-studded-block-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 286728,
+            "fbx": 496668,
+            "obj": 427866,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/hanging-cotton-sari-drying-rack",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "hanging-cotton-sari-drying-rack",
+          "name": "悬挂式棉布纱丽晾晒架",
+          "nameEn": "Hanging Cotton Sari Drying Rack",
+          "description": "悬挂式棉布纱丽晾晒架（Hanging Cotton Sari Drying Rack）：高木架上下两道横杆，用木夹与铜夹悬挂五幅印花棉布纱丽和三幅短布，布端有撞色滚边。静态模型，131 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1744.0,
+            "y": 480.0,
+            "z": 1736.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/hanging-cotton-sari-drying-rack/hanging-cotton-sari-drying-rack.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/hanging-cotton-sari-drying-rack/hanging-cotton-sari-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/hanging-cotton-sari-drying-rack/hanging-cotton-sari-drying-rack.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/hanging-cotton-sari-drying-rack/hanging-cotton-sari-drying-rack.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/hanging-cotton-sari-drying-rack/hanging-cotton-sari-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265096,
+            "fbx": 458300,
+            "obj": 401944,
+            "mtl": 2392
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/rinsing-wash-stone-trough",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "rinsing-wash-stone-trough",
+          "name": "漂洗与过水石槽",
+          "nameEn": "Rinsing and Wash Stone Trough",
+          "description": "漂洗与过水石槽（Rinsing and Wash Stone Trough）：砂岩长槽盛着半透明清水，槽内浸着靛蓝印花布，槽沿横放木桨，一侧有出水口与皂碟。静态模型，109 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1590.0,
+            "y": 860.0,
+            "z": 610.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/rinsing-wash-stone-trough/rinsing-wash-stone-trough.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/rinsing-wash-stone-trough/rinsing-wash-stone-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/rinsing-wash-stone-trough/rinsing-wash-stone-trough.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/rinsing-wash-stone-trough/rinsing-wash-stone-trough.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/rinsing-wash-stone-trough/rinsing-wash-stone-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241348,
+            "fbx": 399948,
+            "obj": 391777,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/mordant-copper-pot-hearth",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "mordant-copper-pot-hearth",
+          "name": "媒染剂煮沸铜锅灶台",
+          "nameEn": "Mordant Copper Pot Hearth",
+          "description": "媒染剂煮沸铜锅灶台（Mordant Copper Pot Hearth）：砖砌灶台上架着紫铜锅煮媒染液，灶口有炭火与木柴，旁边放锅盖、铜勺与明矾碗。静态模型，78 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "媒染",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1085.0,
+            "y": 865.0,
+            "z": 886.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/mordant-copper-pot-hearth/mordant-copper-pot-hearth.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/mordant-copper-pot-hearth/mordant-copper-pot-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/mordant-copper-pot-hearth/mordant-copper-pot-hearth.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/mordant-copper-pot-hearth/mordant-copper-pot-hearth.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/mordant-copper-pot-hearth/mordant-copper-pot-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211492,
+            "fbx": 321884,
+            "obj": 373955,
+            "mtl": 1843
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/greige-cloth-storage-rack",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "greige-cloth-storage-rack",
+          "name": "胚布布匹存放架",
+          "nameEn": "Greige Cloth Storage Rack",
+          "description": "胚布布匹存放架（Greige Cloth Storage Rack）：四层柚木架码放未染胚布与本白棉布匹，每匹用麻绳捆扎，底座旁斜靠一卷备用胚布。静态模型，126 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 466.1,
+            "z": 1590.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3800,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/greige-cloth-storage-rack/greige-cloth-storage-rack.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/greige-cloth-storage-rack/greige-cloth-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/greige-cloth-storage-rack/greige-cloth-storage-rack.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/greige-cloth-storage-rack/greige-cloth-storage-rack.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/greige-cloth-storage-rack/greige-cloth-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 258080,
+            "fbx": 438620,
+            "obj": 397064,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/pattern-tracing-pounce-table",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "pattern-tracing-pounce-table",
+          "name": "纹样描图与粉线台",
+          "nameEn": "Pattern Tracing and Pounce Table",
+          "description": "纹样描图与粉线台（Pattern Tracing and Pounce Table）：描图台上铺着纹样纸，纸面有靛蓝与茜红描线，旁边放粉线袋、炭条、样板与白粉碗。静态模型，114 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "描样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 780.0,
+            "z": 953.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/pattern-tracing-pounce-table/pattern-tracing-pounce-table.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/pattern-tracing-pounce-table/pattern-tracing-pounce-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/pattern-tracing-pounce-table/pattern-tracing-pounce-table.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/pattern-tracing-pounce-table/pattern-tracing-pounce-table.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/pattern-tracing-pounce-table/pattern-tracing-pounce-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247028,
+            "fbx": 414812,
+            "obj": 392961,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/ironing-pressing-worktable",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "ironing-pressing-worktable",
+          "name": "烫布与压平工作台",
+          "nameEn": "Ironing and Pressing Worktable",
+          "description": "烫布与压平工作台（Ironing and Pressing Worktable）：工作台铺毛毡垫，台上摊着待烫印花布与折叠成品，一侧放炭熨斗与带铜钮的压布木块。静态模型，119 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1480.0,
+            "y": 720.0,
+            "z": 987.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3812,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/ironing-pressing-worktable/ironing-pressing-worktable.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/ironing-pressing-worktable/ironing-pressing-worktable.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/ironing-pressing-worktable/ironing-pressing-worktable.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/ironing-pressing-worktable/ironing-pressing-worktable.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/ironing-pressing-worktable/ironing-pressing-worktable.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251240,
+            "fbx": 423484,
+            "obj": 395867,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/printing-mallet-and-brush-set",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "printing-mallet-and-brush-set",
+          "name": "印花木槌与刷具组",
+          "nameEn": "Printing Mallet and Brush Set",
+          "description": "印花木槌与刷具组（Printing Mallet and Brush Set）：木托盘里摆着两把印花木槌、四支不同宽度的鬃刷、一块小雕版与毛毡印泥垫。静态模型，111 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 785.0,
+            "y": 427.5,
+            "z": 118.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3820,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/printing-mallet-and-brush-set/printing-mallet-and-brush-set.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/printing-mallet-and-brush-set/printing-mallet-and-brush-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/printing-mallet-and-brush-set/printing-mallet-and-brush-set.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/printing-mallet-and-brush-set/printing-mallet-and-brush-set.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/printing-mallet-and-brush-set/printing-mallet-and-brush-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 246172,
+            "fbx": 405644,
+            "obj": 393690,
+            "mtl": 1855
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/finished-printed-textile-display-counter",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "finished-printed-textile-display-counter",
+          "name": "成品印花织物展示柜台",
+          "nameEn": "Finished Printed Textile Display Counter",
+          "description": "成品印花织物展示柜台（Finished Printed Textile Display Counter）：柚木柜台面上码着四叠成品印花布，后方铜杆挂着样品纱丽，台角立着木制价牌。静态模型，127 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "销售",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 780.0,
+            "z": 1542.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3804,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/finished-printed-textile-display-counter/finished-printed-textile-display-counter.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/finished-printed-textile-display-counter/finished-printed-textile-display-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/finished-printed-textile-display-counter/finished-printed-textile-display-counter.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/finished-printed-textile-display-counter/finished-printed-textile-display-counter.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/finished-printed-textile-display-counter/finished-printed-textile-display-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259076,
+            "fbx": 444588,
+            "obj": 398044,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/natural-dye-clay-jar-cabinet",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "natural-dye-clay-jar-cabinet",
+          "name": "天然染料陶罐柜",
+          "nameEn": "Natural Dye Clay Jar Cabinet",
+          "description": "天然染料陶罐柜（Natural Dye Clay Jar Cabinet）：双开门柚木柜打开后露出三层陶罐，分别盛靛蓝、茜草、姜黄、石榴皮、铁媒染与绿矾染料。静态模型，90 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1912.8,
+            "y": 450.0,
+            "z": 1636.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3808,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/natural-dye-clay-jar-cabinet/natural-dye-clay-jar-cabinet.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/natural-dye-clay-jar-cabinet/natural-dye-clay-jar-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/natural-dye-clay-jar-cabinet/natural-dye-clay-jar-cabinet.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/natural-dye-clay-jar-cabinet/natural-dye-clay-jar-cabinet.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/natural-dye-clay-jar-cabinet/natural-dye-clay-jar-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222536,
+            "fbx": 353852,
+            "obj": 384188,
+            "mtl": 2217
+          }
+        },
+        {
+          "id": "indian-block-printing-textile-workshop-pack/rolled-cloth-wooden-packing-crate",
+          "packId": "indian-block-printing-textile-workshop-pack",
+          "packName": "印度手工木版印花工坊包",
+          "slug": "rolled-cloth-wooden-packing-crate",
+          "name": "卷装布匹木质包装箱",
+          "nameEn": "Rolled Cloth Wooden Packing Crate",
+          "description": "卷装布匹木质包装箱（Rolled Cloth Wooden Packing Crate）：铁角加固木箱打开箱盖，箱内并排放着三卷印花布匹，布卷用麻绳捆扎，箱沿另放一卷麻绳。静态模型，80 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 862.6,
+            "z": 870.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indian-block-printing-textile-workshop-pack/models/rolled-cloth-wooden-packing-crate/rolled-cloth-wooden-packing-crate.png",
+          "formats": {
+            "glb": "../indian-block-printing-textile-workshop-pack/models/rolled-cloth-wooden-packing-crate/rolled-cloth-wooden-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indian-block-printing-textile-workshop-pack/models/rolled-cloth-wooden-packing-crate/rolled-cloth-wooden-packing-crate.fbx",
+            "obj": "../indian-block-printing-textile-workshop-pack/models/rolled-cloth-wooden-packing-crate/rolled-cloth-wooden-packing-crate.obj",
+            "mtl": "../indian-block-printing-textile-workshop-pack/models/rolled-cloth-wooden-packing-crate/rolled-cloth-wooden-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 207940,
+            "fbx": 325916,
+            "obj": 372824,
+            "mtl": 1667
           }
         }
       ]
