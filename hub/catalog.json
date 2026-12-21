@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T09:10:56.110Z",
+  "generatedAt": "2026-12-21T09:12:56.176Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 142,
-  "modelCount": 2044,
+  "packCount": 143,
+  "modelCount": 2060,
   "formatTotals": {
-    "glb": 2044,
+    "glb": 2060,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1762,
-    "obj": 1762
+    "fbx": 1778,
+    "obj": 1778
   },
   "packs": [
     {
@@ -79137,6 +79137,633 @@
             "fbx": 222492,
             "obj": 532808,
             "mtl": 2974
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiss-alpine-cheese-dairy-pack",
+      "name": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+      "nameEn": "Swiss Alpine Traditional Cheese Dairy 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 17:05 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 88832,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/copper-cheese-kettle-hearth",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "copper-cheese-kettle-hearth",
+          "name": "紫铜大奶酪锅与柴火灶台",
+          "nameEn": "Copper Cheese Kettle and Hearth",
+          "description": "紫铜大奶酪锅与柴火灶台（Copper Cheese Kettle and Hearth）：石砌砖灶配铸铁炉口与发光炭火，灶上坐铆钉紫铜大奶酪锅与黄铜箍，锅口可见乳白鲜奶液面；右侧橡木旋臂吊杆以铁钩与锅梁吊住锅体，灶旁放木搅拌桨、柴堆与铝桶。静态模型，4 个部件、17 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 1220.0,
+            "z": 1830.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5796,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/copper-cheese-kettle-hearth/copper-cheese-kettle-hearth.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/copper-cheese-kettle-hearth/copper-cheese-kettle-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/copper-cheese-kettle-hearth/copper-cheese-kettle-hearth.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/copper-cheese-kettle-hearth/copper-cheese-kettle-hearth.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/copper-cheese-kettle-hearth/copper-cheese-kettle-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 216092,
+            "fbx": 167404,
+            "obj": 500891,
+            "mtl": 3108
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/wooden-curd-harp-stirring-rack",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "wooden-curd-harp-stirring-rack",
+          "name": "木柄凝乳切割竖琴与搅拌架",
+          "nameEn": "Wooden Curd Harp and Stirring Rack",
+          "description": "木柄凝乳切割竖琴与搅拌架（Wooden Curd Harp and Stirring Rack）：云杉木双柱挂架配顶梁与中档，中央悬挂木框不锈钢丝凝乳切割竖琴（横竖钢丝网格），两侧靠放木柄搅拌桨与铜碗长柄乳清勺。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 550.0,
+            "z": 1420.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4048,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-harp-stirring-rack/wooden-curd-harp-stirring-rack.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-harp-stirring-rack/wooden-curd-harp-stirring-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-harp-stirring-rack/wooden-curd-harp-stirring-rack.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-harp-stirring-rack/wooden-curd-harp-stirring-rack.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-harp-stirring-rack/wooden-curd-harp-stirring-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154932,
+            "fbx": 106540,
+            "obj": 316750,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/spruce-cheese-aging-shelf-wheels",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "spruce-cheese-aging-shelf-wheels",
+          "name": "云杉木奶酪熟成架与大车轮奶酪",
+          "nameEn": "Spruce Cheese Aging Shelf with Wheels",
+          "description": "云杉木奶酪熟成架与大车轮奶酪（Spruce Cheese Aging Shelf with Wheels）：四柱五层云杉木熟成架配橡木挡边，各层平放多轮硬质大车轮奶酪， rind 呈焦糖色、切面金黄，部分轮面贴羊皮纸标签。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1720.0,
+            "y": 670.0,
+            "z": 1735.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4560,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/spruce-cheese-aging-shelf-wheels/spruce-cheese-aging-shelf-wheels.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/spruce-cheese-aging-shelf-wheels/spruce-cheese-aging-shelf-wheels.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/spruce-cheese-aging-shelf-wheels/spruce-cheese-aging-shelf-wheels.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/spruce-cheese-aging-shelf-wheels/spruce-cheese-aging-shelf-wheels.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/spruce-cheese-aging-shelf-wheels/spruce-cheese-aging-shelf-wheels.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 203460,
+            "fbx": 105308,
+            "obj": 363570,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/lever-weight-cheese-press",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "lever-weight-cheese-press",
+          "name": "杠杆配重传统木质压酪机",
+          "nameEn": "Traditional Lever-weight Wooden Cheese Press",
+          "description": "杠杆配重传统木质压酪机（Traditional Lever-weight Wooden Cheese Press）：橡木底座与双立柱横梁构成杠杆压酪机，台面上木箍模具盛乳白凝乳并盖压板，立式丝杆连接斜置长杠杆，远端铁杆悬挂两块石质配重。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1515.0,
+            "y": 720.0,
+            "z": 1262.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/lever-weight-cheese-press/lever-weight-cheese-press.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/lever-weight-cheese-press/lever-weight-cheese-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/lever-weight-cheese-press/lever-weight-cheese-press.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/lever-weight-cheese-press/lever-weight-cheese-press.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/lever-weight-cheese-press/lever-weight-cheese-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 121644,
+            "fbx": 96268,
+            "obj": 260718,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/brine-salting-oak-vat",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "brine-salting-oak-vat",
+          "name": "橡木盐水浸泡池与浮酪板",
+          "nameEn": "Oak Brine Salting Vat with Floating Boards",
+          "description": "橡木盐水浸泡池与浮酪板（Oak Brine Salting Vat with Floating Boards）：橡木桶板围成的盐水浸泡池配三道铁箍，池内半透明盐水上漂浮云杉浮酪板与两轮奶酪，池边放盐盒、木勺与踏阶。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工艺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1510.0,
+            "y": 1158.0,
+            "z": 812.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/brine-salting-oak-vat/brine-salting-oak-vat.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/brine-salting-oak-vat/brine-salting-oak-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/brine-salting-oak-vat/brine-salting-oak-vat.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/brine-salting-oak-vat/brine-salting-oak-vat.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/brine-salting-oak-vat/brine-salting-oak-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140684,
+            "fbx": 106460,
+            "obj": 277772,
+            "mtl": 1848
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/swiss-copper-milk-churn-cans",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "swiss-copper-milk-churn-cans",
+          "name": "瑞士铜制与铝制鲜奶运输桶组",
+          "nameEn": "Swiss Copper and Aluminum Milk Churns",
+          "description": "瑞士铜制与铝制鲜奶运输桶组（Swiss Copper and Aluminum Milk Churns）：云杉木栈板上排列四只高低不一的瑞士鲜奶运输桶，紫铜与铝本色交替，均有收肩、颈口、盖、提梁与侧耳，另附一只小铜奶罐。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "容器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1250.0,
+            "y": 720.0,
+            "z": 947.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5908,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/swiss-copper-milk-churn-cans/swiss-copper-milk-churn-cans.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/swiss-copper-milk-churn-cans/swiss-copper-milk-churn-cans.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/swiss-copper-milk-churn-cans/swiss-copper-milk-churn-cans.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/swiss-copper-milk-churn-cans/swiss-copper-milk-churn-cans.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/swiss-copper-milk-churn-cans/swiss-copper-milk-churn-cans.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 222912,
+            "fbx": 150716,
+            "obj": 476961,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/wooden-whey-skimmer-ladle-table",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "wooden-whey-skimmer-ladle-table",
+          "name": "乳清撇勺与过滤布木质操作台",
+          "nameEn": "Wooden Whey Skimmer, Ladle and Cloth Table",
+          "description": "乳清撇勺与过滤布木质操作台（Wooden Whey Skimmer, Ladle and Cloth Table）：云杉木操作台铺过滤棉布与凝乳块，台面放铜质多孔撇乳清盘、铝碗长柄勺与盛半透明乳清的陶碗，下层搁板置铝桶。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 710.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4952,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/wooden-whey-skimmer-ladle-table/wooden-whey-skimmer-ladle-table.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/wooden-whey-skimmer-ladle-table/wooden-whey-skimmer-ladle-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/wooden-whey-skimmer-ladle-table/wooden-whey-skimmer-ladle-table.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/wooden-whey-skimmer-ladle-table/wooden-whey-skimmer-ladle-table.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/wooden-whey-skimmer-ladle-table/wooden-whey-skimmer-ladle-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171372,
+            "fbx": 134332,
+            "obj": 409201,
+            "mtl": 2215
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/alpine-cowbell-leather-strap-rack",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "alpine-cowbell-leather-strap-rack",
+          "name": "阿尔卑斯铜牛铃与皮带挂架",
+          "nameEn": "Alpine Cowbell and Leather Strap Rack",
+          "description": "阿尔卑斯铜牛铃与皮带挂架（Alpine Cowbell and Leather Strap Rack）：橡木双柱挂架横梁上以皮革颈带悬挂四只大小不一的紫铜阿尔卑斯牛铃，铃口加厚、内有铁铃舌，中档另搭备用皮带。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 380.0,
+            "z": 1465.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/alpine-cowbell-leather-strap-rack/alpine-cowbell-leather-strap-rack.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/alpine-cowbell-leather-strap-rack/alpine-cowbell-leather-strap-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/alpine-cowbell-leather-strap-rack/alpine-cowbell-leather-strap-rack.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/alpine-cowbell-leather-strap-rack/alpine-cowbell-leather-strap-rack.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/alpine-cowbell-leather-strap-rack/alpine-cowbell-leather-strap-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273132,
+            "fbx": 211468,
+            "obj": 669014,
+            "mtl": 1856
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/cheese-wheel-turning-brush-cart",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "cheese-wheel-turning-brush-cart",
+          "name": "奶酪翻面擦盐木质手推车",
+          "nameEn": "Wooden Cheese Turning and Brine-brush Cart",
+          "description": "奶酪翻面擦盐木质手推车（Wooden Cheese Turning and Brine-brush Cart）：四轮橡木手推车带推把与围板，车斗内放两轮奶酪、盐碗、棉布与木背鬃毛擦盐刷，铁轴铁瓦车轮落地。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1183.0,
+            "y": 740.0,
+            "z": 1103.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/cheese-wheel-turning-brush-cart/cheese-wheel-turning-brush-cart.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/cheese-wheel-turning-brush-cart/cheese-wheel-turning-brush-cart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/cheese-wheel-turning-brush-cart/cheese-wheel-turning-brush-cart.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/cheese-wheel-turning-brush-cart/cheese-wheel-turning-brush-cart.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/cheese-wheel-turning-brush-cart/cheese-wheel-turning-brush-cart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 145616,
+            "fbx": 98348,
+            "obj": 272616,
+            "mtl": 2022
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/stone-cellar-arched-doorway",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "stone-cellar-arched-doorway",
+          "name": "石砌地窖拱门与温湿度计",
+          "nameEn": "Stone Cellar Arched Doorway with Hygrometer",
+          "description": "石砌地窖拱门与温湿度计（Stone Cellar Arched Doorway with Hygrometer）：石砌地窖拱门由侧墙、拱券石与锁石构成，橡木拼板门半掩并配铁铰链与黄铜门环，右侧木板上嵌圆形湿度表与温度计。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 585.0,
+            "z": 1870.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/stone-cellar-arched-doorway/stone-cellar-arched-doorway.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/stone-cellar-arched-doorway/stone-cellar-arched-doorway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/stone-cellar-arched-doorway/stone-cellar-arched-doorway.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/stone-cellar-arched-doorway/stone-cellar-arched-doorway.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/stone-cellar-arched-doorway/stone-cellar-arched-doorway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154504,
+            "fbx": 134540,
+            "obj": 382814,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/wooden-butter-churn-barrel",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "wooden-butter-churn-barrel",
+          "name": "手摇木桶黄油搅拌机",
+          "nameEn": "Hand-crank Wooden Butter Churn Barrel",
+          "description": "手摇木桶黄油搅拌机（Hand-crank Wooden Butter Churn Barrel）：橡木支架托起横卧橡木箍桶黄油搅拌机，铁轴一端伸出曲柄与木握把，地面陶碗盛黄油块，旁置红陶奶油壶。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 755.0,
+            "y": 680.0,
+            "z": 985.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/wooden-butter-churn-barrel/wooden-butter-churn-barrel.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/wooden-butter-churn-barrel/wooden-butter-churn-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/wooden-butter-churn-barrel/wooden-butter-churn-barrel.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/wooden-butter-churn-barrel/wooden-butter-churn-barrel.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/wooden-butter-churn-barrel/wooden-butter-churn-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220756,
+            "fbx": 171980,
+            "obj": 555871,
+            "mtl": 1675
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/cheese-tasting-fondue-counter",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "cheese-tasting-fondue-counter",
+          "name": "奶酪试吃与芝士火锅木吧台",
+          "nameEn": "Cheese Tasting and Fondue Counter",
+          "description": "奶酪试吃与芝士火锅木吧台（Cheese Tasting and Fondue Counter）：橡木吧台配黄铜脚踏杆与下层搁架，台面左侧陶制芝士火锅坐在发光酒精炉上并插钢叉，右侧胡桃木试吃板摆奶酪轮、方丁、面包与红酒杯。静态模型，3 个部件、18 种 PBR 材质（含 2 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1650.0,
+            "y": 700.0,
+            "z": 1355.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6960,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/cheese-tasting-fondue-counter/cheese-tasting-fondue-counter.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/cheese-tasting-fondue-counter/cheese-tasting-fondue-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/cheese-tasting-fondue-counter/cheese-tasting-fondue-counter.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/cheese-tasting-fondue-counter/cheese-tasting-fondue-counter.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/cheese-tasting-fondue-counter/cheese-tasting-fondue-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 257600,
+            "fbx": 185948,
+            "obj": 569702,
+            "mtl": 3292
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/swiss-raclette-melter-stand",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "swiss-raclette-melter-stand",
+          "name": "瑞士拉克莱特烤奶酪架",
+          "nameEn": "Swiss Raclette Melter Stand",
+          "description": "瑞士拉克莱特烤奶酪架（Swiss Raclette Melter Stand）：铸铁立柱烤架将半轮拉克莱特奶酪固定在钢叉上，上方加热盒发出炭火光，下方铝盘承接融化奶酪，旁置刮刀、餐盘与配菜。静态模型，4 个部件、14 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 565.0,
+            "y": 380.0,
+            "z": 600.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6336,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/swiss-raclette-melter-stand/swiss-raclette-melter-stand.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/swiss-raclette-melter-stand/swiss-raclette-melter-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/swiss-raclette-melter-stand/swiss-raclette-melter-stand.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/swiss-raclette-melter-stand/swiss-raclette-melter-stand.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/swiss-raclette-melter-stand/swiss-raclette-melter-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 188068,
+            "fbx": 155180,
+            "obj": 455214,
+            "mtl": 2573
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/wooden-curd-mold-hoops-stack",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "wooden-curd-mold-hoops-stack",
+          "name": "木质奶酪成型箍与压盖叠",
+          "nameEn": "Stacked Wooden Curd Mold Hoops and Lids",
+          "description": "木质奶酪成型箍与压盖叠（Stacked Wooden Curd Mold Hoops and Lids）：木栈板上叠放五层大型云杉成型箍与乳白凝乳，顶部压三块橡木压盖；右侧另叠三层小箍，旁置过滤布、散放木箍与石压砣。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工艺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 853.0,
+            "y": 766.0,
+            "z": 820.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-mold-hoops-stack/wooden-curd-mold-hoops-stack.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-mold-hoops-stack/wooden-curd-mold-hoops-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-mold-hoops-stack/wooden-curd-mold-hoops-stack.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-mold-hoops-stack/wooden-curd-mold-hoops-stack.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/wooden-curd-mold-hoops-stack/wooden-curd-mold-hoops-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241928,
+            "fbx": 155756,
+            "obj": 535873,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/milk-weighing-beam-scale",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "milk-weighing-beam-scale",
+          "name": "鲜奶收购吊挂杆秤与木桶架",
+          "nameEn": "Milk Collection Hanging Beam Scale",
+          "description": "鲜奶收购吊挂杆秤与木桶架（Milk Collection Hanging Beam Scale）：橡木 A 字架吊挂黄铜杆秤与滑动秤砣，秤钩以铁链吊起铝制鲜奶桶；地面配橡木箍桶、紫铜备用奶罐与收购标签。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1102.0,
+            "y": 727.0,
+            "z": 1670.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6104,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/milk-weighing-beam-scale/milk-weighing-beam-scale.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/milk-weighing-beam-scale/milk-weighing-beam-scale.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/milk-weighing-beam-scale/milk-weighing-beam-scale.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/milk-weighing-beam-scale/milk-weighing-beam-scale.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/milk-weighing-beam-scale/milk-weighing-beam-scale.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 198488,
+            "fbx": 158860,
+            "obj": 494475,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "swiss-alpine-cheese-dairy-pack/alpine-cheese-crate-sled",
+          "packId": "swiss-alpine-cheese-dairy-pack",
+          "packName": "瑞士阿尔卑斯传统奶酪工坊 3D 资产包",
+          "slug": "alpine-cheese-crate-sled",
+          "name": "阿尔卑斯木质奶酪运送雪橇",
+          "nameEn": "Alpine Wooden Cheese Transport Sled",
+          "description": "阿尔卑斯木质奶酪运送雪橇（Alpine Wooden Cheese Transport Sled）：双翘头橡木滑轨雪橇铺云杉甲板与围栏，上载三只开盖松木奶酪箱（可见车轮奶酪），配麻绳拖索、绳卷与干草垫。静态模型，2 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶膛炭火、酒精灯焰与烤架热源为自发光 KHR_materials_emissive_strength，盐水、乳清、玻璃与酒液为半透明 BLEND）",
+          "dimensions": {
+            "x": 1840.3,
+            "y": 640.0,
+            "z": 1033.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-alpine-cheese-dairy-pack/models/alpine-cheese-crate-sled/alpine-cheese-crate-sled.png",
+          "formats": {
+            "glb": "../swiss-alpine-cheese-dairy-pack/models/alpine-cheese-crate-sled/alpine-cheese-crate-sled.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-alpine-cheese-dairy-pack/models/alpine-cheese-crate-sled/alpine-cheese-crate-sled.fbx",
+            "obj": "../swiss-alpine-cheese-dairy-pack/models/alpine-cheese-crate-sled/alpine-cheese-crate-sled.obj",
+            "mtl": "../swiss-alpine-cheese-dairy-pack/models/alpine-cheese-crate-sled/alpine-cheese-crate-sled.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240840,
+            "fbx": 160348,
+            "obj": 514590,
+            "mtl": 1662
           }
         }
       ]
