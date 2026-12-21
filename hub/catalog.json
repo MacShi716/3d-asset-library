@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T15:38:16.724Z",
+  "generatedAt": "2026-12-21T15:41:12.610Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 156,
-  "modelCount": 2268,
+  "packCount": 158,
+  "modelCount": 2300,
   "formatTotals": {
-    "glb": 2268,
+    "glb": 2300,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1986,
-    "obj": 1986
+    "fbx": 2018,
+    "obj": 2018
   },
   "packs": [
     {
@@ -87915,6 +87915,1260 @@
             "fbx": 108828,
             "obj": 241306,
             "mtl": 2391
+          }
+        }
+      ]
+    },
+    {
+      "id": "korean-hanji-papermaking-workshop-pack",
+      "name": "韩国韩纸工坊 3D 资产包",
+      "nameEn": "Korean Hanji Papermaking Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:21 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 110916,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-soaking-trough",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-soaking-trough",
+          "name": "楮树皮浸泡木槽",
+          "nameEn": "Paper Mulberry Bark Soaking Trough",
+          "description": "楮树皮浸泡木槽（Paper Mulberry Bark Soaking Trough）：长方形松木浸泡槽盛着清水，槽内漂着楮树皮内外层，两端压着石块，前沿靠着木桨。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 716.8,
+            "z": 783.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3836,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-soaking-trough/dak-bark-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 129656,
+            "fbx": 111372,
+            "obj": 297921,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-steaming-cauldron",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-steaming-cauldron",
+          "name": "蒸煮楮皮大锅",
+          "nameEn": "Paper Mulberry Bark Steaming Cauldron",
+          "description": "蒸煮楮皮大锅（Paper Mulberry Bark Steaming Cauldron）：陶土灶上坐着铁锅，灶口透出炭火，锅内可见灰汁与楮皮，旁有木柴、搅拌棒与皮料捆。静态模型，6 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1234.1,
+            "y": 882.9,
+            "z": 1125.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-steaming-cauldron/dak-bark-steaming-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251980,
+            "fbx": 213836,
+            "obj": 671692,
+            "mtl": 2011
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-beating-stone-table",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-beating-stone-table",
+          "name": "捶打纸浆石台",
+          "nameEn": "Pulp Beating Stone Table",
+          "description": "捶打纸浆石台（Pulp Beating Stone Table）：厚石板工作台上堆着湿纸浆与楮皮纤维，两侧放着木槌，台沿有铁刮刀。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1180.0,
+            "y": 780.0,
+            "z": 460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-beating-stone-table/pulp-beating-stone-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 118544,
+            "fbx": 110700,
+            "obj": 300376,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-sheet-forming-bamboo-screen",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-sheet-forming-bamboo-screen",
+          "name": "抄纸竹帘",
+          "nameEn": "Hanji Sheet-Forming Bamboo Screen",
+          "description": "抄纸竹帘（Hanji Sheet-Forming Bamboo Screen）：木槽盛着纸浆，前方斜放竹帘抄纸框，帘面覆着湿韩纸，旁有木柄纸浆勺。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1060.0,
+            "y": 780.0,
+            "z": 513.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11868,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-sheet-forming-bamboo-screen/hanji-sheet-forming-bamboo-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 352892,
+            "fbx": 229532,
+            "obj": 847282,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-stirring-wooden-vat",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-stirring-wooden-vat",
+          "name": "纸浆搅拌木桶",
+          "nameEn": "Pulp Stirring Wooden Vat",
+          "description": "纸浆搅拌木桶（Pulp Stirring Wooden Vat）：铁箍松木大桶盛着纸浆，桶中插着木搅拌桨，旁有黄蜀葵粘液陶碗与竹柄勺。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1023.0,
+            "y": 920.0,
+            "z": 1170.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-stirring-wooden-vat/pulp-stirring-wooden-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279652,
+            "fbx": 220092,
+            "obj": 732609,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/wet-hanji-press-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "wet-hanji-press-rack",
+          "name": "湿纸压榨架",
+          "nameEn": "Wet Hanji Press Rack",
+          "description": "湿纸压榨架（Wet Hanji Press Rack）：双柱木压榨架以螺杆压住湿韩纸叠与隔板，底座有接水盘，旁侧压着石块。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 700.0,
+            "z": 1718.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/wet-hanji-press-rack/wet-hanji-press-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301964,
+            "fbx": 239980,
+            "obj": 784805,
+            "mtl": 1488
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-drying-board-wall",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-drying-board-wall",
+          "name": "韩纸晾干木板墙",
+          "nameEn": "Hanji Drying Board Wall",
+          "description": "韩纸晾干木板墙（Hanji Drying Board Wall）：木框墙上并排立着干燥木板，板上刷贴韩纸，右侧斜靠一块湿纸板，墙脚放着刷纸刷。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 2057.8,
+            "y": 430.3,
+            "z": 1840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4032,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-drying-board-wall/hanji-drying-board-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128576,
+            "fbx": 91404,
+            "obj": 279505,
+            "mtl": 1316
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/finished-hanji-stack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "finished-hanji-stack",
+          "name": "成品韩纸叠",
+          "nameEn": "Finished Hanji Stack",
+          "description": "成品韩纸叠（Finished Hanji Stack）：木托上整齐叠放奶油色成品韩纸，顶上有折页、镇石与裁纸刀，旁有包装纸条。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 560.0,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/finished-hanji-stack/finished-hanji-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165156,
+            "fbx": 105356,
+            "obj": 368332,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-scroll-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-scroll-rack",
+          "name": "韩纸卷轴架",
+          "nameEn": "Hanji Scroll Rack",
+          "description": "韩纸卷轴架（Hanji Scroll Rack）：三层松木架上横放韩纸卷轴，轴端有木帽，架前展开一张韩纸。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 360.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-scroll-rack/hanji-scroll-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 257788,
+            "fbx": 153548,
+            "obj": 526314,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/papermaking-tool-rack",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "papermaking-tool-rack",
+          "name": "造纸工具架",
+          "nameEn": "Papermaking Tool Rack",
+          "description": "造纸工具架（Papermaking Tool Rack）：木架挂钩上挂着木槌、纸浆桨、刷纸刷、裁刀与竹竿，层板放着陶碗、竹筛与绳卷。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 320.0,
+            "z": 1345.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6632,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/papermaking-tool-rack/papermaking-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 216212,
+            "fbx": 140732,
+            "obj": 481270,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/dak-bark-raw-bundle",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "dak-bark-raw-bundle",
+          "name": "楮皮原料捆",
+          "nameEn": "Paper Mulberry Bark Raw Bundles",
+          "description": "楮皮原料捆（Paper Mulberry Bark Raw Bundles）：木托上堆着三捆麻绳扎紧的楮树皮，内外皮分层可见，旁有散皮与剥皮小刀。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 620.0,
+            "z": 345.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/dak-bark-raw-bundle/dak-bark-raw-bundle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 313772,
+            "fbx": 199276,
+            "obj": 706151,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/pulp-filtering-bamboo-sieve",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "pulp-filtering-bamboo-sieve",
+          "name": "滤浆竹筛",
+          "nameEn": "Pulp Filtering Bamboo Sieve",
+          "description": "滤浆竹筛（Pulp Filtering Bamboo Sieve）：木架上架着竹丝滤浆筛，筛面留着纸浆团，下方陶碗承接滤液，旁有竹勺与垫纸。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 500.0,
+            "z": 610.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7080,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/pulp-filtering-bamboo-sieve/pulp-filtering-bamboo-sieve.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231696,
+            "fbx": 177228,
+            "obj": 554940,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-lantern-skeleton",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-lantern-skeleton",
+          "name": "韩纸灯笼骨架",
+          "nameEn": "Hanji Lantern Skeleton",
+          "description": "韩纸灯笼骨架（Hanji Lantern Skeleton）：竹木灯笼骨架立在木座上，正面糊着韩纸，其余棱骨外露，顶有提环，旁放备用色纸。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 562.0,
+            "y": 384.0,
+            "z": 1078.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-lantern-skeleton/hanji-lantern-skeleton.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217836,
+            "fbx": 168524,
+            "obj": 517805,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-mounting-workbench",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-mounting-workbench",
+          "name": "装裱工作台",
+          "nameEn": "Hanji Mounting Workbench",
+          "description": "装裱工作台（Hanji Mounting Workbench）：松木装裱台上铺着韩纸与托纸，台上有浆糊碗、排刷、辊筒、镇尺、直尺与裁刀。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 720.0,
+            "z": 887.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-mounting-workbench/hanji-mounting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167168,
+            "fbx": 128156,
+            "obj": 383906,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/workshop-wooden-door-window",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "workshop-wooden-door-window",
+          "name": "工坊木门窗",
+          "nameEn": "Workshop Wooden Door and Window",
+          "description": "工坊木门窗（Workshop Wooden Door and Window）：韩纸工坊木门与花格窗并立，窗格糊着韩纸，门上有黄铜门钮与木门槛石阶。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 350.0,
+            "z": 1960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225032,
+            "fbx": 176972,
+            "obj": 581465,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "korean-hanji-papermaking-workshop-pack/hanji-paper-storage-cabinet",
+          "packId": "korean-hanji-papermaking-workshop-pack",
+          "packName": "韩国韩纸工坊 3D 资产包",
+          "slug": "hanji-paper-storage-cabinet",
+          "name": "纸张储物柜",
+          "nameEn": "Hanji Paper Storage Cabinet",
+          "description": "纸张储物柜（Hanji Paper Storage Cabinet）：四屉松木柜侧格存放韩纸叠，柜顶放着纸卷与色纸，黄铜抽屉钮清晰可见。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶口炭火为自发光，水面与灰汁为半透明）",
+          "dimensions": {
+            "x": 1080.0,
+            "y": 542.0,
+            "z": 1460.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.png",
+          "formats": {
+            "glb": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.fbx",
+            "obj": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.obj",
+            "mtl": "../korean-hanji-papermaking-workshop-pack/models/hanji-paper-storage-cabinet/hanji-paper-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 126696,
+            "fbx": 114924,
+            "obj": 291134,
+            "mtl": 1677
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-talavera-pottery-workshop-pack",
+      "name": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+      "nameEn": "Mexican Talavera Pottery Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:24 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 104576,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painted-plate",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painted-plate",
+          "name": "塔拉维拉彩绘陶盘",
+          "nameEn": "Talavera Painted Plate",
+          "description": "塔拉维拉彩绘陶盘（Talavera Painted Plate）：木托架上立着一只奶油锡釉陶盘，盘面有钴蓝边圈、黄环与花叶纹，正面朝向镜头，底座嵌着两块塔拉维拉小砖。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 220.0,
+            "z": 375.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-plate/talavera-painted-plate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 676844,
+            "fbx": 220012,
+            "obj": 595391,
+            "mtl": 1486
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painted-jar",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painted-jar",
+          "name": "彩绘陶罐",
+          "nameEn": "Talavera Painted Tibor Jar",
+          "description": "彩绘陶罐（Talavera Painted Tibor Jar）：墨西哥塔拉维拉鼓腹盖罐立在木座上，罐身有钴蓝、黄、绿弦纹与正面花叶，两侧有环形耳，旁有小彩碗。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 425.0,
+            "y": 420.0,
+            "z": 635.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9104,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painted-jar/talavera-painted-jar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 614424,
+            "fbx": 231468,
+            "obj": 623488,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-kick-wheel",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-kick-wheel",
+          "name": "拉坯辘轳",
+          "nameEn": "Talavera Kick Wheel",
+          "description": "拉坯辘轳（Talavera Kick Wheel）：木制脚踢辘轳配奶油色接泥盘，盘沿绘钴蓝与黄圈，盘心有未彩绘陶碗，旁有水盂、陶壶与矮凳。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 1055.0,
+            "z": 667.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4976,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-kick-wheel/talavera-kick-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 334872,
+            "fbx": 136492,
+            "obj": 312692,
+            "mtl": 2561
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/trimming-workbench",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "trimming-workbench",
+          "name": "修坯工作台",
+          "nameEn": "Trimming Workbench",
+          "description": "修坯工作台（Trimming Workbench）：松木修坯台正面嵌塔拉维拉花砖，台面放着素坯碗盘、木肋、修坯刀与海绵，下层搁着彩罐。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 730.6,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5372,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/trimming-workbench/trimming-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294148,
+            "fbx": 145292,
+            "obj": 340993,
+            "mtl": 2026
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/tin-glaze-storage-vat",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "tin-glaze-storage-vat",
+          "name": "釉料缸",
+          "nameEn": "Tin Glaze Storage Vat",
+          "description": "釉料缸（Tin Glaze Storage Vat）：土坯台上立着陶釉缸，缸沿绘钴蓝圈，缸内盛乳白锡釉，旁有铜勺与黄圈彩釉小罐。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "釉料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 994.5,
+            "y": 717.0,
+            "z": 782.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4036,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265956,
+            "fbx": 121980,
+            "obj": 260585,
+            "mtl": 2381
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/clay-body-pile",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "clay-body-pile",
+          "name": "陶土泥料堆",
+          "nameEn": "Puebla Clay Body Pile",
+          "description": "陶土泥料堆（Puebla Clay Body Pile）：木托盘上堆着普埃布拉红陶泥与揉好的泥块，旁有布袋、割泥线和一块塔拉维拉标记砖。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 850.0,
+            "z": 476.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/clay-body-pile/clay-body-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276356,
+            "fbx": 110796,
+            "obj": 225292,
+            "mtl": 2560
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/stacked-saggars",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "stacked-saggars",
+          "name": "匣钵叠放",
+          "nameEn": "Stacked Saggars",
+          "description": "匣钵叠放（Stacked Saggars）：土坯垫上叠放几摞耐火匣钵，顶部搁着塔拉维拉残片与彩盘，旁有灰堆。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 900.0,
+            "z": 616.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/stacked-saggars/stacked-saggars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 399404,
+            "fbx": 184636,
+            "obj": 471620,
+            "mtl": 1844
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/ware-drying-rack",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "ware-drying-rack",
+          "name": "晾坯架",
+          "nameEn": "Ware Drying Rack",
+          "description": "晾坯架（Ware Drying Rack）：松木四层晾坯架摆着素坯盘、碗与盖罐，顶层立着一只待彩绘陶盘。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "晾坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 420.0,
+            "z": 1740.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/ware-drying-rack/ware-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 449856,
+            "fbx": 209932,
+            "obj": 531319,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/talavera-painting-workbench",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "talavera-painting-workbench",
+          "name": "彩绘工作台",
+          "nameEn": "Talavera Painting Workbench",
+          "description": "彩绘工作台（Talavera Painting Workbench）：彩绘台上放着正在描花的塔拉维拉陶盘、转盘、四色矿物颜料碟、毛笔与水盂，正面嵌花砖。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 750.2,
+            "z": 1196.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/talavera-painting-workbench/talavera-painting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 381176,
+            "fbx": 172492,
+            "obj": 386632,
+            "mtl": 2739
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/mineral-pigment-dishes",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "mineral-pigment-dishes",
+          "name": "矿物颜料碟",
+          "nameEn": "Mineral Pigment Dishes",
+          "description": "矿物颜料碟（Mineral Pigment Dishes）：木托盘里摆着七只塔拉维拉小碟，分盛钴蓝、锑黄、铜绿、锰黑、橙、白与钴蓝釉料，旁有研钵。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 500.0,
+            "z": 179.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/mineral-pigment-dishes/mineral-pigment-dishes.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 482636,
+            "fbx": 206844,
+            "obj": 498336,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/finished-talavera-display-shelf",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "finished-talavera-display-shelf",
+          "name": "成品彩陶陈列架",
+          "nameEn": "Finished Talavera Display Shelf",
+          "description": "成品彩陶陈列架（Finished Talavera Display Shelf）：殖民风格木架三层陈列彩盘、盖罐与彩碗，层板前沿嵌塔拉维拉花砖，顶楣有花砖徽记。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 432.7,
+            "z": 1725.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/finished-talavera-display-shelf/finished-talavera-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 643904,
+            "fbx": 276700,
+            "obj": 717743,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/kiln-furniture-setters",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "kiln-furniture-setters",
+          "name": "窑具垫饼",
+          "nameEn": "Kiln Furniture Setters",
+          "description": "窑具垫饼（Kiln Furniture Setters）：木板上摆着圆形垫饼、三角支钉与叠放垫饼，旁边放一只示范彩盘。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "窑具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 900.0,
+            "y": 610.0,
+            "z": 106.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5952,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/kiln-furniture-setters/kiln-furniture-setters.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 411968,
+            "fbx": 148716,
+            "obj": 367394,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/clay-washing-pit",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "clay-washing-pit",
+          "name": "淘泥池",
+          "nameEn": "Clay Washing Pit",
+          "description": "淘泥池（Clay Washing Pit）：土坯淘泥池分成泥浆槽与清水槽，前沿砌塔拉维拉压顶砖，旁有木桨、提桶与踏步。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 1370.0,
+            "z": 728.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/clay-washing-pit/clay-washing-pit.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 257404,
+            "fbx": 96940,
+            "obj": 204491,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/glaze-dipping-bucket",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "glaze-dipping-bucket",
+          "name": "施釉桶",
+          "nameEn": "Glaze Dipping Bucket",
+          "description": "施釉桶（Glaze Dipping Bucket）：铁箍木桶盛乳白锡釉，桶沿绘钴蓝圈，旁有浸釉钳与待施釉素坯罐。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "施釉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 800.0,
+            "z": 620.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/glaze-dipping-bucket/glaze-dipping-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225724,
+            "fbx": 101964,
+            "obj": 200209,
+            "mtl": 2202
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/painted-tile-sample-wall",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "painted-tile-sample-wall",
+          "name": "彩绘瓷砖样板墙",
+          "nameEn": "Painted Talavera Tile Sample Wall",
+          "description": "彩绘瓷砖样板墙（Painted Talavera Tile Sample Wall）：普埃布拉黄灰泥样板墙贴满奶油底花叶塔拉维拉砖，两侧土坯壁柱，底沿木架放着样砖。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1840.0,
+            "y": 430.0,
+            "z": 1930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9084,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/painted-tile-sample-wall/painted-tile-sample-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 673928,
+            "fbx": 195100,
+            "obj": 544640,
+            "mtl": 2029
+          }
+        },
+        {
+          "id": "mexican-talavera-pottery-workshop-pack/potter-tool-cabinet",
+          "packId": "mexican-talavera-pottery-workshop-pack",
+          "packName": "墨西哥塔拉维拉陶艺工坊 3D 资产包",
+          "slug": "potter-tool-cabinet",
+          "name": "陶工工具柜",
+          "nameEn": "Potter Tool Cabinet",
+          "description": "陶工工具柜（Potter Tool Cabinet）：木工具柜双门嵌塔拉维拉花砖，柜内放木肋、毛笔、海绵与围裙，柜顶摆彩盘与小盖罐。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，锡釉与水面为半透明）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 567.4,
+            "z": 1642.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.png",
+          "formats": {
+            "glb": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.fbx",
+            "obj": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.obj",
+            "mtl": "../mexican-talavera-pottery-workshop-pack/models/potter-tool-cabinet/potter-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 293528,
+            "fbx": 137276,
+            "obj": 319068,
+            "mtl": 2202
           }
         }
       ]
