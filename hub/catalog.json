@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T13:44:44.376Z",
+  "generatedAt": "2026-12-21T13:53:51.219Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 146,
-  "modelCount": 2108,
+  "packCount": 147,
+  "modelCount": 2124,
   "formatTotals": {
-    "glb": 2108,
+    "glb": 2124,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1826,
-    "obj": 1826
+    "fbx": 1842,
+    "obj": 1842
   },
   "packs": [
     {
@@ -82272,6 +82272,633 @@
             "fbx": 120396,
             "obj": 273328,
             "mtl": 3324
+          }
+        }
+      ]
+    },
+    {
+      "id": "belgian-chocolate-atelier-pack",
+      "name": "比利时巧克力工坊 3D 资产包",
+      "nameEn": "Belgian Chocolate Atelier 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 21:53 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 72744,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "belgian-chocolate-atelier-pack/marble-tempering-table",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "marble-tempering-table",
+          "name": "大理石巧克力调温工作台",
+          "nameEn": "Marble Tempering Table",
+          "description": "大理石巧克力调温工作台（Marble Tempering Table）：胡桃木支架承托厚重大理石台面，台面摊开融化巧克力浆与已调温巧克力板，配钢刮刀、探针温度计、铜量杯与可可豆。静态模型，6 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1645.7,
+            "y": 983.2,
+            "z": 935.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/marble-tempering-table/marble-tempering-table.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/marble-tempering-table/marble-tempering-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/marble-tempering-table/marble-tempering-table.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/marble-tempering-table/marble-tempering-table.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/marble-tempering-table/marble-tempering-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 166256,
+            "fbx": 157212,
+            "obj": 387062,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/copper-chocolate-melting-kettle",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "copper-chocolate-melting-kettle",
+          "name": "紫铜巧克力融化锅",
+          "nameEn": "Copper Chocolate Melting Kettle",
+          "description": "紫铜巧克力融化锅（Copper Chocolate Melting Kettle）：铸铁脚架上的紫铜隔水融化锅，炉芯发出暖光，锅内盛深色巧克力液，旁置铜盖、钢柄勺与木托上的巧克力块。静态模型，7 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1105.7,
+            "y": 843.2,
+            "z": 1150.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/copper-chocolate-melting-kettle/copper-chocolate-melting-kettle.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/copper-chocolate-melting-kettle/copper-chocolate-melting-kettle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/copper-chocolate-melting-kettle/copper-chocolate-melting-kettle.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/copper-chocolate-melting-kettle/copper-chocolate-melting-kettle.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/copper-chocolate-melting-kettle/copper-chocolate-melting-kettle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161000,
+            "fbx": 142732,
+            "obj": 373293,
+            "mtl": 2037
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/stone-melanger-grinder",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "stone-melanger-grinder",
+          "name": "石磨巧克力精研机",
+          "nameEn": "Stone Melanger Grinder",
+          "description": "石磨巧克力精研机（Stone Melanger Grinder）：铸铁底座上的花岗岩石臼，双石碾轮绕中轴研磨可可浆，顶部电机罩与黄铜轴帽，地面散落可可豆与木托盘。静态模型，8 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 986.4,
+            "y": 935.1,
+            "z": 1000.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/stone-melanger-grinder/stone-melanger-grinder.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/stone-melanger-grinder/stone-melanger-grinder.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/stone-melanger-grinder/stone-melanger-grinder.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/stone-melanger-grinder/stone-melanger-grinder.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/stone-melanger-grinder/stone-melanger-grinder.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 162656,
+            "fbx": 157308,
+            "obj": 390626,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/cocoa-bean-roasting-drum",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "cocoa-bean-roasting-drum",
+          "name": "可可豆滚筒烘焙机",
+          "nameEn": "Cocoa Bean Roasting Drum",
+          "description": "可可豆滚筒烘焙机（Cocoa Bean Roasting Drum）：钢架承托横向烘焙滚筒，紫铜端盖与黄铜箍，顶部进料斗与排气筒，下方炉膛透出炭火，右侧冷却圆盘盛烘焙豆。静态模型，9 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1275.0,
+            "y": 700.2,
+            "z": 1185.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/cocoa-bean-roasting-drum/cocoa-bean-roasting-drum.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/cocoa-bean-roasting-drum/cocoa-bean-roasting-drum.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/cocoa-bean-roasting-drum/cocoa-bean-roasting-drum.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/cocoa-bean-roasting-drum/cocoa-bean-roasting-drum.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/cocoa-bean-roasting-drum/cocoa-bean-roasting-drum.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 163548,
+            "fbx": 152028,
+            "obj": 380267,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/praline-filling-depositor",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "praline-filling-depositor",
+          "name": "果仁糖夹心注馅机",
+          "nameEn": "Praline Filling Depositor",
+          "description": "果仁糖夹心注馅机（Praline Filling Depositor）：钢框立柱支撑锥形料斗与黄铜活塞，四只注馅嘴对准聚碳酸酯模具盘中的巧克力壳，侧面有控制盒与指示灯。静态模型，9 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 775.7,
+            "y": 628.2,
+            "z": 1290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/praline-filling-depositor/praline-filling-depositor.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/praline-filling-depositor/praline-filling-depositor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/praline-filling-depositor/praline-filling-depositor.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/praline-filling-depositor/praline-filling-depositor.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/praline-filling-depositor/praline-filling-depositor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168080,
+            "fbx": 154620,
+            "obj": 376507,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/polycarbonate-mold-tray-rack",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "polycarbonate-mold-tray-rack",
+          "name": "聚碳酸酯巧克力模具架",
+          "nameEn": "Polycarbonate Mold Tray Rack",
+          "description": "聚碳酸酯巧克力模具架（Polycarbonate Mold Tray Rack）：钢制五层货架摆放半透明聚碳酸酯模具盘，盘中分别是圆形与方形黑巧、牛奶巧与白巧，一侧斜靠备用模具盘。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 925.7,
+            "y": 570.1,
+            "z": 1565.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/polycarbonate-mold-tray-rack/polycarbonate-mold-tray-rack.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/polycarbonate-mold-tray-rack/polycarbonate-mold-tray-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/polycarbonate-mold-tray-rack/polycarbonate-mold-tray-rack.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/polycarbonate-mold-tray-rack/polycarbonate-mold-tray-rack.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/polycarbonate-mold-tray-rack/polycarbonate-mold-tray-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 191104,
+            "fbx": 122844,
+            "obj": 366537,
+            "mtl": 1321
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/chocolate-fountain",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "chocolate-fountain",
+          "name": "三层巧克力喷泉",
+          "nameEn": "Chocolate Fountain",
+          "description": "三层巧克力喷泉（Chocolate Fountain）：紫铜底座与三层接浆盘，中央钢柱托起顶冠，深色巧克力沿盘沿垂落，底盘周围点缀奶油色蘸食小点。静态模型，8 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 665.0,
+            "y": 697.6,
+            "z": 825.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/chocolate-fountain/chocolate-fountain.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/chocolate-fountain/chocolate-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/chocolate-fountain/chocolate-fountain.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/chocolate-fountain/chocolate-fountain.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/chocolate-fountain/chocolate-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165396,
+            "fbx": 137228,
+            "obj": 363485,
+            "mtl": 1678
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/glass-display-cabinet-boxed-chocolates",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "glass-display-cabinet-boxed-chocolates",
+          "name": "盒装巧克力玻璃展示柜",
+          "nameEn": "Glass Display Cabinet of Boxed Chocolates",
+          "description": "盒装巧克力玻璃展示柜（Glass Display Cabinet of Boxed Chocolates）：胡桃木下柜配双开门与黄铜拉手，上层黄铜框玻璃柜三层木搁板陈列丝带礼盒与金箔巧克力盒。静态模型，8 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1205.7,
+            "y": 614.7,
+            "z": 1715.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/glass-display-cabinet-boxed-chocolates/glass-display-cabinet-boxed-chocolates.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/glass-display-cabinet-boxed-chocolates/glass-display-cabinet-boxed-chocolates.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/glass-display-cabinet-boxed-chocolates/glass-display-cabinet-boxed-chocolates.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/glass-display-cabinet-boxed-chocolates/glass-display-cabinet-boxed-chocolates.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/glass-display-cabinet-boxed-chocolates/glass-display-cabinet-boxed-chocolates.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 179956,
+            "fbx": 157244,
+            "obj": 390360,
+            "mtl": 1846
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/gift-box-wrapping-counter",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "gift-box-wrapping-counter",
+          "name": "礼盒包装工作台",
+          "nameEn": "Gift Box Wrapping Counter",
+          "description": "礼盒包装工作台（Gift Box Wrapping Counter）：橡木台面包装柜台，后方纸卷轴与彩色丝带盘，台面铺包装纸、剪刀、金箔胶带与两只已系丝带的礼盒。静态模型，6 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1565.7,
+            "y": 854.7,
+            "z": 1150.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/gift-box-wrapping-counter/gift-box-wrapping-counter.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/gift-box-wrapping-counter/gift-box-wrapping-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/gift-box-wrapping-counter/gift-box-wrapping-counter.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/gift-box-wrapping-counter/gift-box-wrapping-counter.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/gift-box-wrapping-counter/gift-box-wrapping-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165248,
+            "fbx": 156156,
+            "obj": 384961,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/cocoa-bean-burlap-sacks",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "cocoa-bean-burlap-sacks",
+          "name": "可可豆粗麻布袋堆",
+          "nameEn": "Cocoa Bean Burlap Sacks",
+          "description": "可可豆粗麻布袋堆（Cocoa Bean Burlap Sacks）：木托盘上三只扎口粗麻袋，一只袋口敞开露出可可豆，托盘边散落豆粒并配紫铜小铲。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1053.0,
+            "y": 780.0,
+            "z": 648.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/cocoa-bean-burlap-sacks/cocoa-bean-burlap-sacks.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/cocoa-bean-burlap-sacks/cocoa-bean-burlap-sacks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/cocoa-bean-burlap-sacks/cocoa-bean-burlap-sacks.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/cocoa-bean-burlap-sacks/cocoa-bean-burlap-sacks.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/cocoa-bean-burlap-sacks/cocoa-bean-burlap-sacks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 254712,
+            "fbx": 238220,
+            "obj": 678432,
+            "mtl": 1486
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/ganache-mixing-bowl-stand",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "ganache-mixing-bowl-stand",
+          "name": "甘纳许搅拌盆架",
+          "nameEn": "Ganache Mixing Bowl Stand",
+          "description": "甘纳许搅拌盆架（Ganache Mixing Bowl Stand）：钢架托起不锈钢搅拌盆，盆中是深色甘纳许，上方紫铜机头带动钢打蛋笼，旁边有奶油碗、巧克力碗与榛子木碟。静态模型，7 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 694.0,
+            "y": 573.2,
+            "z": 825.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/ganache-mixing-bowl-stand/ganache-mixing-bowl-stand.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/ganache-mixing-bowl-stand/ganache-mixing-bowl-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/ganache-mixing-bowl-stand/ganache-mixing-bowl-stand.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/ganache-mixing-bowl-stand/ganache-mixing-bowl-stand.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/ganache-mixing-bowl-stand/ganache-mixing-bowl-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 166236,
+            "fbx": 149788,
+            "obj": 379903,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/enrobing-conveyor",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "enrobing-conveyor",
+          "name": "巧克力涂层传送带",
+          "nameEn": "Enrobing Conveyor",
+          "description": "巧克力涂层传送带（Enrobing Conveyor）：长条钢架黑色传送带穿过紫铜涂层罩，罩内垂下巧克力幕帘，下方保温槽盛巧克力浆，带面上排列待涂层与已涂层巧克力。静态模型，9 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1825.7,
+            "y": 729.7,
+            "z": 1150.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/enrobing-conveyor/enrobing-conveyor.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/enrobing-conveyor/enrobing-conveyor.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/enrobing-conveyor/enrobing-conveyor.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/enrobing-conveyor/enrobing-conveyor.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/enrobing-conveyor/enrobing-conveyor.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 164416,
+            "fbx": 162588,
+            "obj": 383905,
+            "mtl": 1860
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/tasting-counter-with-stools",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "tasting-counter-with-stools",
+          "name": "品鉴柜台与圆凳",
+          "nameEn": "Tasting Counter with Stools",
+          "description": "品鉴柜台与圆凳（Tasting Counter with Stools）：大理石台面胡桃木品鉴柜台，四只瓷盘摆放松露巧克力与玻璃品尝杯，前方三张皮面圆凳，后方立金色铭牌。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1740.0,
+            "y": 1130.2,
+            "z": 1150.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/tasting-counter-with-stools/tasting-counter-with-stools.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/tasting-counter-with-stools/tasting-counter-with-stools.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/tasting-counter-with-stools/tasting-counter-with-stools.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/tasting-counter-with-stools/tasting-counter-with-stools.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/tasting-counter-with-stools/tasting-counter-with-stools.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181836,
+            "fbx": 135068,
+            "obj": 355898,
+            "mtl": 2219
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/brass-scale-and-recipe-stand",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "brass-scale-and-recipe-stand",
+          "name": "黄铜天平与配方架",
+          "nameEn": "Brass Scale and Recipe Stand",
+          "description": "黄铜天平与配方架（Brass Scale and Recipe Stand）：胡桃木底座黄铜双盘天平，左盘放砝码、右盘放可可豆，右侧黄铜配方架斜放羊皮纸配方卡。静态模型，7 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 731.7,
+            "y": 383.2,
+            "z": 426.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4284,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/brass-scale-and-recipe-stand/brass-scale-and-recipe-stand.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/brass-scale-and-recipe-stand/brass-scale-and-recipe-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/brass-scale-and-recipe-stand/brass-scale-and-recipe-stand.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/brass-scale-and-recipe-stand/brass-scale-and-recipe-stand.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/brass-scale-and-recipe-stand/brass-scale-and-recipe-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156428,
+            "fbx": 148524,
+            "obj": 364344,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/chocolate-sculpture-display-pedestal",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "chocolate-sculpture-display-pedestal",
+          "name": "巧克力雕塑展示台",
+          "nameEn": "Chocolate Sculpture Display Pedestal",
+          "description": "巧克力雕塑展示台（Chocolate Sculpture Display Pedestal）：卡拉拉风格大理石方座配金箔饰板与黄铜铭牌，座上陈列可可荚造型黑巧雕塑、白巧环与牛奶巧卷饰。静态模型，5 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 545.7,
+            "y": 611.4,
+            "z": 1260.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/chocolate-sculpture-display-pedestal/chocolate-sculpture-display-pedestal.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/chocolate-sculpture-display-pedestal/chocolate-sculpture-display-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/chocolate-sculpture-display-pedestal/chocolate-sculpture-display-pedestal.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/chocolate-sculpture-display-pedestal/chocolate-sculpture-display-pedestal.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/chocolate-sculpture-display-pedestal/chocolate-sculpture-display-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 147024,
+            "fbx": 143996,
+            "obj": 377343,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "belgian-chocolate-atelier-pack/shop-window-shelf-of-truffles",
+          "packId": "belgian-chocolate-atelier-pack",
+          "packName": "比利时巧克力工坊 3D 资产包",
+          "slug": "shop-window-shelf-of-truffles",
+          "name": "橱窗松露巧克力层架",
+          "nameEn": "Shop Window Shelf of Truffles",
+          "description": "橱窗松露巧克力层架（Shop Window Shelf of Truffles）：胡桃木四层橱窗架配黄铜挡边，每层九颗纸托松露，黑巧、牛奶巧与白巧交替排列，顶部金字招牌。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火为自发光，玻璃与聚碳酸酯模具为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 400.0,
+            "z": 1410.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5340,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../belgian-chocolate-atelier-pack/models/shop-window-shelf-of-truffles/shop-window-shelf-of-truffles.png",
+          "formats": {
+            "glb": "../belgian-chocolate-atelier-pack/models/shop-window-shelf-of-truffles/shop-window-shelf-of-truffles.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../belgian-chocolate-atelier-pack/models/shop-window-shelf-of-truffles/shop-window-shelf-of-truffles.fbx",
+            "obj": "../belgian-chocolate-atelier-pack/models/shop-window-shelf-of-truffles/shop-window-shelf-of-truffles.obj",
+            "mtl": "../belgian-chocolate-atelier-pack/models/shop-window-shelf-of-truffles/shop-window-shelf-of-truffles.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 239060,
+            "fbx": 157436,
+            "obj": 427613,
+            "mtl": 1861
           }
         }
       ]
