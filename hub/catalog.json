@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T13:42:03.138Z",
+  "generatedAt": "2026-12-21T13:44:44.376Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 145,
-  "modelCount": 2092,
+  "packCount": 146,
+  "modelCount": 2108,
   "formatTotals": {
-    "glb": 2092,
+    "glb": 2108,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1810,
-    "obj": 1810
+    "fbx": 1826,
+    "obj": 1826
   },
   "packs": [
     {
@@ -81645,6 +81645,633 @@
             "fbx": 165724,
             "obj": 386099,
             "mtl": 2045
+          }
+        }
+      ]
+    },
+    {
+      "id": "spanish-flamenco-courtyard-pack",
+      "name": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+      "nameEn": "Spanish Andalusian Flamenco Courtyard 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 21:39 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 90094,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "spanish-flamenco-courtyard-pack/andalusian-tiled-lion-fountain",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "andalusian-tiled-lion-fountain",
+          "name": "安达卢西亚彩砖庭院喷泉",
+          "nameEn": "Andalusian Tiled Lion Fountain",
+          "description": "安达卢西亚彩砖庭院喷泉（Andalusian Tiled Lion Fountain）：八角形彩砖贴面喷泉池，中央大理石立柱托起上层水钵，四只石狮头吐水，柱顶钴蓝圆球与黄铜尖饰，池内可见水面。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1940.1,
+            "y": 1940.1,
+            "z": 1410,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6198,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/andalusian-tiled-lion-fountain/andalusian-tiled-lion-fountain.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/andalusian-tiled-lion-fountain/andalusian-tiled-lion-fountain.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/andalusian-tiled-lion-fountain/andalusian-tiled-lion-fountain.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/andalusian-tiled-lion-fountain/andalusian-tiled-lion-fountain.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/andalusian-tiled-lion-fountain/andalusian-tiled-lion-fountain.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259140,
+            "fbx": 179212,
+            "obj": 438323,
+            "mtl": 2230
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/wrought-iron-balcony-railing",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "wrought-iron-balcony-railing",
+          "name": "锻铁雕花阳台护栏与花架",
+          "nameEn": "Wrought-Iron Balcony Railing",
+          "description": "锻铁雕花阳台护栏与花架（Wrought-Iron Balcony Railing）：白灰墙面配彩砖墙裙，石砌阳台板外挑，锻铁立柱、雕花涡卷与上下横杆，两侧花架摆红陶天竺葵。静态模型，4 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1740,
+            "y": 900,
+            "z": 1722,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/wrought-iron-balcony-railing/wrought-iron-balcony-railing.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/wrought-iron-balcony-railing/wrought-iron-balcony-railing.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/wrought-iron-balcony-railing/wrought-iron-balcony-railing.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/wrought-iron-balcony-railing/wrought-iron-balcony-railing.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/wrought-iron-balcony-railing/wrought-iron-balcony-railing.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 409600,
+            "fbx": 262876,
+            "obj": 700347,
+            "mtl": 2949
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/wooden-flamenco-tablao-stage",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "wooden-flamenco-tablao-stage",
+          "name": "木质弗拉门戈踢踏舞台",
+          "nameEn": "Wooden Flamenco Tablao Stage",
+          "description": "木质弗拉门戈踢踏舞台（Wooden Flamenco Tablao Stage）：浅橡木板舞台带深色裙板与黄铜包边，正面两级台阶，台面摆乐手圆凳、折叠红披肩与琴盒，台前铺彩砖。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "舞台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 2384,
+            "y": 2227.2,
+            "z": 500,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5008,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/wooden-flamenco-tablao-stage/wooden-flamenco-tablao-stage.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/wooden-flamenco-tablao-stage/wooden-flamenco-tablao-stage.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/wooden-flamenco-tablao-stage/wooden-flamenco-tablao-stage.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/wooden-flamenco-tablao-stage/wooden-flamenco-tablao-stage.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/wooden-flamenco-tablao-stage/wooden-flamenco-tablao-stage.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234224,
+            "fbx": 146956,
+            "obj": 352571,
+            "mtl": 2411
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/spanish-classical-guitar-stand",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "spanish-classical-guitar-stand",
+          "name": "西班牙古典吉他与木质琴架",
+          "nameEn": "Spanish Classical Guitar and Stand",
+          "description": "西班牙古典吉他与木质琴架（Spanish Classical Guitar and Stand）：浅色云杉面板古典吉他斜靠橡木 A 字琴架，琴身有音孔与彩环，琴颈连琴头与黄铜弦轴，六弦清晰可见。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 378.2,
+            "y": 390.9,
+            "z": 1182.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3948,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/spanish-classical-guitar-stand/spanish-classical-guitar-stand.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/spanish-classical-guitar-stand/spanish-classical-guitar-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/spanish-classical-guitar-stand/spanish-classical-guitar-stand.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/spanish-classical-guitar-stand/spanish-classical-guitar-stand.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/spanish-classical-guitar-stand/spanish-classical-guitar-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 164368,
+            "fbx": 133276,
+            "obj": 283160,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/cajon-percussion-castanets-bench",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "cajon-percussion-castanets-bench",
+          "name": "卡洪鼓、响板与乐手木凳",
+          "nameEn": "Cajon, Castanets and Musician Bench",
+          "description": "卡洪鼓、响板与乐手木凳（Cajon, Castanets and Musician Bench）：橡木卡洪鼓配皮革坐垫与背面音孔，旁侧乐手长凳上摆响板、沙锤与谱纸，凳腿有锻铁箍。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "乐器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1065,
+            "y": 331,
+            "z": 535,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3664,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/cajon-percussion-castanets-bench/cajon-percussion-castanets-bench.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/cajon-percussion-castanets-bench/cajon-percussion-castanets-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/cajon-percussion-castanets-bench/cajon-percussion-castanets-bench.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/cajon-percussion-castanets-bench/cajon-percussion-castanets-bench.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/cajon-percussion-castanets-bench/cajon-percussion-castanets-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161848,
+            "fbx": 114332,
+            "obj": 253860,
+            "mtl": 2580
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/terracotta-geranium-wall-pots",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "terracotta-geranium-wall-pots",
+          "name": "红陶壁挂天竺葵花盆墙组",
+          "nameEn": "Terracotta Geranium Wall Pots",
+          "description": "红陶壁挂天竺葵花盆墙组（Terracotta Geranium Wall Pots）：白墙彩砖墙裙上，六只红陶花盆由锻铁托架悬挂，盆中天竺葵开花，两侧垂下绿藤。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1740,
+            "y": 367.2,
+            "z": 1700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 14616,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/terracotta-geranium-wall-pots/terracotta-geranium-wall-pots.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/terracotta-geranium-wall-pots/terracotta-geranium-wall-pots.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/terracotta-geranium-wall-pots/terracotta-geranium-wall-pots.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/terracotta-geranium-wall-pots/terracotta-geranium-wall-pots.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/terracotta-geranium-wall-pots/terracotta-geranium-wall-pots.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 574320,
+            "fbx": 354828,
+            "obj": 1012728,
+            "mtl": 2411
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/azulejo-ceramic-tile-archway",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "azulejo-ceramic-tile-archway",
+          "name": "阿苏莱茹彩绘瓷砖庭院拱门",
+          "nameEn": "Azulejo Ceramic Tile Courtyard Archway",
+          "description": "阿苏莱茹彩绘瓷砖庭院拱门（Azulejo Ceramic Tile Courtyard Archway）：双柱石座拱门，门墩与门楣贴蓝黄白彩砖，拱券由灰泥券石与蓝白内券组成，门槛铺大理石与彩砖。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1900,
+            "y": 460,
+            "z": 2060,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/azulejo-ceramic-tile-archway/azulejo-ceramic-tile-archway.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/azulejo-ceramic-tile-archway/azulejo-ceramic-tile-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/azulejo-ceramic-tile-archway/azulejo-ceramic-tile-archway.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/azulejo-ceramic-tile-archway/azulejo-ceramic-tile-archway.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/azulejo-ceramic-tile-archway/azulejo-ceramic-tile-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217284,
+            "fbx": 91788,
+            "obj": 267279,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/wrought-iron-street-lantern-bracket",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "wrought-iron-street-lantern-bracket",
+          "name": "锻铁雕花庭院壁灯架",
+          "nameEn": "Wrought-Iron Courtyard Lantern Bracket",
+          "description": "锻铁雕花庭院壁灯架（Wrought-Iron Courtyard Lantern Bracket）：彩砖墙面上锻铁雕花托臂伸出六角玻璃壁灯，灯内烛火自发光，黄铜铆钉与涡卷装饰。静态模型，3 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 740,
+            "y": 760,
+            "z": 1550,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3740,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/wrought-iron-street-lantern-bracket/wrought-iron-street-lantern-bracket.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/wrought-iron-street-lantern-bracket/wrought-iron-street-lantern-bracket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/wrought-iron-street-lantern-bracket/wrought-iron-street-lantern-bracket.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/wrought-iron-street-lantern-bracket/wrought-iron-street-lantern-bracket.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/wrought-iron-street-lantern-bracket/wrought-iron-street-lantern-bracket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 159848,
+            "fbx": 119164,
+            "obj": 259322,
+            "mtl": 2042
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/carved-wooden-shutter-window",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "carved-wooden-shutter-window",
+          "name": "雕花百叶木窗与窗台",
+          "nameEn": "Carved Wooden Shutter Window",
+          "description": "雕花百叶木窗与窗台（Carved Wooden Shutter Window）：白墙彩砖窗洞配石窗台，两侧雕花百叶木窗打开，窗台红陶花槽种天竺葵，窗玻璃半透明。静态模型，5 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1560,
+            "y": 350,
+            "z": 1700,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/carved-wooden-shutter-window/carved-wooden-shutter-window.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/carved-wooden-shutter-window/carved-wooden-shutter-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/carved-wooden-shutter-window/carved-wooden-shutter-window.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/carved-wooden-shutter-window/carved-wooden-shutter-window.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/carved-wooden-shutter-window/carved-wooden-shutter-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 312040,
+            "fbx": 204412,
+            "obj": 506119,
+            "mtl": 3122
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/bistro-iron-table-tapas-set",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "bistro-iron-table-tapas-set",
+          "name": "锻铁庭院圆桌与塔帕斯餐具",
+          "nameEn": "Bistro Iron Table and Tapas Set",
+          "description": "锻铁庭院圆桌与塔帕斯餐具（Bistro Iron Table and Tapas Set）：黑色锻铁圆桌三脚落地，两侧锻铁靠背椅，桌面摆塔帕斯盘、橄榄、面包、奶酪、雪莉酒杯与酒瓶。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1560,
+            "y": 860,
+            "z": 990,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7500,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/bistro-iron-table-tapas-set/bistro-iron-table-tapas-set.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/bistro-iron-table-tapas-set/bistro-iron-table-tapas-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/bistro-iron-table-tapas-set/bistro-iron-table-tapas-set.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/bistro-iron-table-tapas-set/bistro-iron-table-tapas-set.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/bistro-iron-table-tapas-set/bistro-iron-table-tapas-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300044,
+            "fbx": 205612,
+            "obj": 518362,
+            "mtl": 2406
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/sherry-wine-barrel-tasting-table",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "sherry-wine-barrel-tasting-table",
+          "name": "赫雷斯雪莉酒桶立式品酒桌",
+          "nameEn": "Sherry Barrel Tasting Table",
+          "description": "赫雷斯雪莉酒桶立式品酒桌（Sherry Barrel Tasting Table）：立式橡木雪莉酒桶箍铁环，桶顶圆桌摆雪莉酒杯、酒瓶与橄榄盘，旁侧配橡木圆凳。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1128.5,
+            "y": 824,
+            "z": 1230,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3768,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/sherry-wine-barrel-tasting-table/sherry-wine-barrel-tasting-table.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/sherry-wine-barrel-tasting-table/sherry-wine-barrel-tasting-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/sherry-wine-barrel-tasting-table/sherry-wine-barrel-tasting-table.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/sherry-wine-barrel-tasting-table/sherry-wine-barrel-tasting-table.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/sherry-wine-barrel-tasting-table/sherry-wine-barrel-tasting-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156408,
+            "fbx": 114972,
+            "obj": 256937,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/andalusian-hanging-lace-shawl-rack",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "andalusian-hanging-lace-shawl-rack",
+          "name": "马尼拉披肩与折扇展示架",
+          "nameEn": "Manila Shawl and Fan Display Rack",
+          "description": "马尼拉披肩与折扇展示架（Manila Shawl and Fan Display Rack）：橡木立架悬挂红色马尼拉披肩与金色绣花边，下沿白色流苏，横杆上陈列折扇，底座叠放蕾丝披肩。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200,
+            "y": 420,
+            "z": 1575,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/andalusian-hanging-lace-shawl-rack/andalusian-hanging-lace-shawl-rack.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/andalusian-hanging-lace-shawl-rack/andalusian-hanging-lace-shawl-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/andalusian-hanging-lace-shawl-rack/andalusian-hanging-lace-shawl-rack.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/andalusian-hanging-lace-shawl-rack/andalusian-hanging-lace-shawl-rack.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/andalusian-hanging-lace-shawl-rack/andalusian-hanging-lace-shawl-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 227748,
+            "fbx": 153100,
+            "obj": 369790,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/stone-courtyard-well-iron-pulley",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "stone-courtyard-well-iron-pulley",
+          "name": "石砌庭院古井与锻铁滑轮",
+          "nameEn": "Stone Courtyard Well with Iron Pulley",
+          "description": "石砌庭院古井与锻铁滑轮（Stone Courtyard Well with Iron Pulley）：石砌圆井配井水，橡木立柱与横梁，锻铁滑轮吊木桶，红陶瓦双坡顶，井壁贴彩砖。静态模型，6 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1340,
+            "y": 1340,
+            "z": 1810,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/stone-courtyard-well-iron-pulley/stone-courtyard-well-iron-pulley.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/stone-courtyard-well-iron-pulley/stone-courtyard-well-iron-pulley.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/stone-courtyard-well-iron-pulley/stone-courtyard-well-iron-pulley.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/stone-courtyard-well-iron-pulley/stone-courtyard-well-iron-pulley.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/stone-courtyard-well-iron-pulley/stone-courtyard-well-iron-pulley.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171584,
+            "fbx": 126572,
+            "obj": 272095,
+            "mtl": 2400
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/clay-amphora-olive-tree-urn",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "clay-amphora-olive-tree-urn",
+          "name": "陶制双耳大瓶与橄榄树盆",
+          "nameEn": "Clay Amphora and Olive Tree Urn",
+          "description": "陶制双耳大瓶与橄榄树盆（Clay Amphora and Olive Tree Urn）：陶土双耳大瓶绘蓝黄彩带，旁侧红陶盆栽橄榄树，树冠层叠绿叶并点缀橄榄果。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1232.5,
+            "y": 596,
+            "z": 1232,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/clay-amphora-olive-tree-urn/clay-amphora-olive-tree-urn.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/clay-amphora-olive-tree-urn/clay-amphora-olive-tree-urn.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/clay-amphora-olive-tree-urn/clay-amphora-olive-tree-urn.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/clay-amphora-olive-tree-urn/clay-amphora-olive-tree-urn.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/clay-amphora-olive-tree-urn/clay-amphora-olive-tree-urn.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134732,
+            "fbx": 113276,
+            "obj": 243417,
+            "mtl": 1863
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/wrought-iron-garden-gate-arch",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "wrought-iron-garden-gate-arch",
+          "name": "锻铁藤蔓花纹庭院拱门栅栏",
+          "nameEn": "Wrought-Iron Garden Gate Arch",
+          "description": "锻铁藤蔓花纹庭院拱门栅栏（Wrought-Iron Garden Gate Arch）：白灰门柱贴彩砖，锻铁双开门带藤蔓涡卷，上方锻铁拱券与黄铜尖饰，石门槛落地。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1840,
+            "y": 300,
+            "z": 2485,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/wrought-iron-garden-gate-arch/wrought-iron-garden-gate-arch.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/wrought-iron-garden-gate-arch/wrought-iron-garden-gate-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/wrought-iron-garden-gate-arch/wrought-iron-garden-gate-arch.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/wrought-iron-garden-gate-arch/wrought-iron-garden-gate-arch.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/wrought-iron-garden-gate-arch/wrought-iron-garden-gate-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 233712,
+            "fbx": 140540,
+            "obj": 360064,
+            "mtl": 1866
+          }
+        },
+        {
+          "id": "spanish-flamenco-courtyard-pack/tiled-courtyard-bench-planter",
+          "packId": "spanish-flamenco-courtyard-pack",
+          "packName": "西班牙安达卢西亚弗拉门戈庭院 3D 资产包",
+          "slug": "tiled-courtyard-bench-planter",
+          "name": "彩砖贴面庭院转角长凳",
+          "nameEn": "Tiled Courtyard Corner Bench Planter",
+          "description": "彩砖贴面庭院转角长凳（Tiled Courtyard Corner Bench Planter）：L 形石凳正面与侧面贴彩砖，低靠背，转角红陶花槽栽灌木与天竺葵，座面放红金靠垫。静态模型，5 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；壁灯烛火为自发光，水面与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1770,
+            "y": 1430,
+            "z": 850,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3552,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../spanish-flamenco-courtyard-pack/models/tiled-courtyard-bench-planter/tiled-courtyard-bench-planter.png",
+          "formats": {
+            "glb": "../spanish-flamenco-courtyard-pack/models/tiled-courtyard-bench-planter/tiled-courtyard-bench-planter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../spanish-flamenco-courtyard-pack/models/tiled-courtyard-bench-planter/tiled-courtyard-bench-planter.fbx",
+            "obj": "../spanish-flamenco-courtyard-pack/models/tiled-courtyard-bench-planter/tiled-courtyard-bench-planter.obj",
+            "mtl": "../spanish-flamenco-courtyard-pack/models/tiled-courtyard-bench-planter/tiled-courtyard-bench-planter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196508,
+            "fbx": 120396,
+            "obj": 273328,
+            "mtl": 3324
           }
         }
       ]
