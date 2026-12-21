@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:29:26.350Z",
+  "generatedAt": "2026-12-21T16:38:06.240Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 162,
-  "modelCount": 2364,
+  "packCount": 163,
+  "modelCount": 2380,
   "formatTotals": {
-    "glb": 2364,
+    "glb": 2380,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2082,
-    "obj": 2082
+    "fbx": 2098,
+    "obj": 2098
   },
   "packs": [
     {
@@ -92304,6 +92304,633 @@
             "fbx": 178348,
             "obj": 402822,
             "mtl": 2387
+          }
+        }
+      ]
+    },
+    {
+      "id": "moroccan-leather-craft-workshop-pack",
+      "name": "摩洛哥皮革工艺工坊 3D 资产包",
+      "nameEn": "Moroccan Leather Craft Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:32 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 58216,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-dye-vat-set",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-dye-vat-set",
+          "name": "皮革染缸组",
+          "nameEn": "Leather Dye Vat Set",
+          "description": "皮革染缸组（Leather Dye Vat Set）：石台上立着四口石灰染缸，分别盛藏红花黄、罂粟红、靛蓝与薄荷绿染液，缸沿有木桨，旁边有石灰桶与木勺。静态模型，9 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "染制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1460.0,
+            "y": 1100.0,
+            "z": 808.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279568,
+            "fbx": 171036,
+            "obj": 375705,
+            "mtl": 1865
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/tanning-wooden-trough",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "tanning-wooden-trough",
+          "name": "鞣制木槽",
+          "nameEn": "Tanning Wooden Trough",
+          "description": "鞣制木槽（Tanning Wooden Trough）：长木鞣槽盛着鞣液，一张生皮搭在前沿，后方有晾杆，槽边放刮刀与压石。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "鞣制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1520.0,
+            "y": 627.5,
+            "z": 810.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 242764,
+            "fbx": 131324,
+            "obj": 341895,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-drying-rack",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-drying-rack",
+          "name": "皮革晾晒架",
+          "nameEn": "Leather Drying Rack",
+          "description": "皮革晾晒架（Leather Drying Rack）：双柱木架上下两层用铜钉挂着黄、本色、红、蓝、绿等染色皮张。静态模型，10 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "晾置",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 460.0,
+            "z": 1720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3448,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247828,
+            "fbx": 163196,
+            "obj": 332305,
+            "mtl": 1875
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/skiving-workbench",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "skiving-workbench",
+          "name": "削皮工作台",
+          "nameEn": "Skiving Workbench",
+          "description": "削皮工作台（Skiving Workbench）：削皮台上铺着待削皮料与皮条，放着削皮刀、磨石，下层搁板有砧板与油罐。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 700.0,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3536,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250300,
+            "fbx": 129036,
+            "obj": 349860,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/embossing-stamp-tool-set",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "embossing-stamp-tool-set",
+          "name": "压花模具与工具组",
+          "nameEn": "Embossing Stamp and Tool Set",
+          "description": "压花模具与工具组（Embossing Stamp and Tool Set）：木托盘里立着七枚铜压花模，旁边有木槌与已压出纹样的皮样。静态模型，11 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 460.0,
+            "z": 151.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3444,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 241732,
+            "fbx": 146844,
+            "obj": 334807,
+            "mtl": 1144
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-stitching-pony-stool",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-stitching-pony-stool",
+          "name": "缝皮马鞍夹凳",
+          "nameEn": "Leather Stitching Pony Stool",
+          "description": "缝皮马鞍夹凳（Leather Stitching Pony Stool）：木凳上装着马鞍式缝皮夹，夹着皮片，座面上有锥子、蜡线团与针盒。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 400.0,
+            "z": 770.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3464,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 243552,
+            "fbx": 127900,
+            "obj": 337556,
+            "mtl": 1497
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/dyed-leather-roll-rack",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "dyed-leather-roll-rack",
+          "name": "彩染皮卷架",
+          "nameEn": "Dyed Leather Roll Rack",
+          "description": "彩染皮卷架（Dyed Leather Roll Rack）：三层木架上横放九卷彩染皮革，颜色包括黄、红、蓝、绿、本色与深褐。静态模型，7 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 400.0,
+            "z": 1385.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3588,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248044,
+            "fbx": 176300,
+            "obj": 343838,
+            "mtl": 2060
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/natural-dye-jars",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "natural-dye-jars",
+          "name": "天然染料坛",
+          "nameEn": "Natural Dye Jars",
+          "description": "天然染料坛（Natural Dye Jars）：木座上摆着七只陶坛，坛口露出黄、红、蓝、绿、褐染料与石灰，旁边有小碟与木勺。静态模型，9 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1111.7,
+            "y": 638.2,
+            "z": 415.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 227544,
+            "fbx": 188764,
+            "obj": 322194,
+            "mtl": 2054
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-cutting-table",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-cutting-table",
+          "name": "皮具裁剪台",
+          "nameEn": "Leather Cutting Table",
+          "description": "皮具裁剪台（Leather Cutting Table）：裁剪台上铺着整张皮料与纸样，放着裁刀、铜尺与压石，下层有边角料。静态模型，11 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 820.0,
+            "z": 960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3528,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251512,
+            "fbx": 130876,
+            "obj": 349383,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/brass-stud-buckle-tool-box",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "brass-stud-buckle-tool-box",
+          "name": "铜钉与搭扣工具盒",
+          "nameEn": "Brass Stud and Buckle Tool Box",
+          "description": "铜钉与搭扣工具盒（Brass Stud and Buckle Tool Box）：开盖分格木盒里放着铜钉、铜搭扣、冲子与小锤。静态模型，12 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 575.1,
+            "z": 481.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3476,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248228,
+            "fbx": 174204,
+            "obj": 326082,
+            "mtl": 953
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/babouche-slipper-display-rack",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "babouche-slipper-display-rack",
+          "name": "摩洛哥皮拖鞋展示架",
+          "nameEn": "Moroccan Babouche Slipper Display Rack",
+          "description": "摩洛哥皮拖鞋展示架（Moroccan Babouche Slipper Display Rack）：三层木架上陈列十二双尖头摩洛哥皮拖鞋，鞋面有黄、红、蓝、绿等染色。静态模型，9 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 400.0,
+            "z": 1325.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 374788,
+            "fbx": 268876,
+            "obj": 511087,
+            "mtl": 1877
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/handmade-leather-bag-rack",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "handmade-leather-bag-rack",
+          "name": "手工皮包成品架",
+          "nameEn": "Handmade Leather Bag Rack",
+          "description": "手工皮包成品架（Handmade Leather Bag Rack）：横杆上挂着四只手工皮包，下层搁板放着皮袋与小袋。静态模型，12 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 420.0,
+            "z": 1485.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3444,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 245812,
+            "fbx": 160028,
+            "obj": 318377,
+            "mtl": 1873
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-drum-cushion-display",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-drum-cushion-display",
+          "name": "皮鼓与坐垫陈列台",
+          "nameEn": "Leather Drum and Cushion Display",
+          "description": "皮鼓与坐垫陈列台（Leather Drum and Cushion Display）：矮台上陈列皮面鼓与三只彩染皮坐垫，坐垫上有几何纹样色块。静态模型，11 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 620.0,
+            "z": 445.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 245924,
+            "fbx": 137836,
+            "obj": 304252,
+            "mtl": 2057
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/workshop-storage-cabinet",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "workshop-storage-cabinet",
+          "name": "工坊储物柜",
+          "nameEn": "Workshop Storage Cabinet",
+          "description": "工坊储物柜（Workshop Storage Cabinet）：双门雪松木柜正面朝前，铜拉手清晰，柜顶放着染料坛与揩布。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1140.0,
+            "y": 595.0,
+            "z": 1780.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3316,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234040,
+            "fbx": 122476,
+            "obj": 322557,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/leather-shop-counter",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "leather-shop-counter",
+          "name": "皮革店铺柜台",
+          "nameEn": "Leather Shop Counter",
+          "description": "皮革店铺柜台（Leather Shop Counter）：店铺木柜台正面有抽屉与彩釉牙板，台面陈列皮拖鞋与皮包，后方立着招牌。静态模型，12 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 1640.0,
+            "y": 802.5,
+            "z": 1560.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 249972,
+            "fbx": 171356,
+            "obj": 326772,
+            "mtl": 2058
+          }
+        },
+        {
+          "id": "moroccan-leather-craft-workshop-pack/finished-goods-packing-crate",
+          "packId": "moroccan-leather-craft-workshop-pack",
+          "packName": "摩洛哥皮革工艺工坊 3D 资产包",
+          "slug": "finished-goods-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Goods Packing Crate",
+          "description": "成品包装木箱（Finished Goods Packing Crate）：开盖木箱内垫衬布，装着皮包、皮拖鞋与小袋，箱盖斜靠在后方。静态模型，12 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 832.8,
+            "z": 612.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3424,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.png",
+          "formats": {
+            "glb": "../moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.fbx",
+            "obj": "../moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.obj",
+            "mtl": "../moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 246632,
+            "fbx": 147388,
+            "obj": 330551,
+            "mtl": 2047
           }
         }
       ]
