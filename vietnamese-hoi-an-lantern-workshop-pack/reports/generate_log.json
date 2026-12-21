@@ -1,0 +1,1043 @@
+[
+  {
+    "slug": "bamboo-frame-round-lantern",
+    "name_zh": "竹骨圆灯笼",
+    "name_en": "Bamboo Frame Round Lantern",
+    "category": "灯笼",
+    "appearance": "竹骨圆灯笼立在木座上，红绸灯罩、黄花芯纹样、黄铜口圈与底部流苏清晰可见，旁边放备用竹圈与绸片。",
+    "dimensions": {
+      "x": 0.484,
+      "y": 0.543,
+      "z": 0.427,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      484.0,
+      427.0,
+      543.0
+    ],
+    "vertices": 6552,
+    "triangles": 7900,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "ink",
+      "rope",
+      "silk_red",
+      "silk_yellow",
+      "wood"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Detail",
+      "Lantern",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7583,
+    "reimport": {
+      "glb": 7900,
+      "fbx": 7900,
+      "obj": 7900
+    },
+    "obj_tris": 7900
+  },
+  {
+    "slug": "collapsible-lantern-skeleton",
+    "name_zh": "折叠灯笼骨架",
+    "name_en": "Collapsible Lantern Skeleton",
+    "category": "骨架",
+    "appearance": "木板上放着收拢与撑开的两具竹骨灯笼骨架，旁边散落竹篾、竹圈与麻绳扎带。",
+    "dimensions": {
+      "x": 0.567,
+      "y": 0.418,
+      "z": 0.3848,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      567.0,
+      384.8,
+      418.0
+    ],
+    "vertices": 6056,
+    "triangles": 6940,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "rope",
+      "wood",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Base",
+      "Folded",
+      "Open",
+      "Parts"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.782,
+    "reimport": {
+      "glb": 6940,
+      "fbx": 6940,
+      "obj": 6940
+    },
+    "obj_tris": 6940
+  },
+  {
+    "slug": "silk-lantern-cloth-rolls",
+    "name_zh": "丝绸灯笼布料卷",
+    "name_en": "Silk Lantern Cloth Rolls",
+    "category": "布料",
+    "appearance": "木托盘上六卷红、黄、橙、粉、绿、蓝灯笼绸，竹芯外露并用麻绳捆扎，前方摊开白绸与色点样片。",
+    "dimensions": {
+      "x": 1.1,
+      "y": 0.149,
+      "z": 0.64,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1100.0,
+      640.0,
+      149.0
+    ],
+    "vertices": 4256,
+    "triangles": 4072,
+    "materials": [
+      "bamboo",
+      "rope",
+      "silk_blue",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_red",
+      "silk_white",
+      "silk_yellow",
+      "wood",
+      "wood_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Cloth",
+      "Detail",
+      "Rolls",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7925,
+    "reimport": {
+      "glb": 4072,
+      "fbx": 4072,
+      "obj": 4072
+    },
+    "obj_tris": 4072
+  },
+  {
+    "slug": "lantern-making-workbench",
+    "name_zh": "灯笼制作工作台",
+    "name_en": "Lantern Making Workbench",
+    "category": "家具",
+    "appearance": "木工作台上放着半成品橙绸灯笼、成束竹篾、胶锅、刷子、裁刀与备用竹圈。",
+    "dimensions": {
+      "x": 1.35,
+      "y": 1.144,
+      "z": 0.72,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1350.0,
+      720.0,
+      1144.0
+    ],
+    "vertices": 6150,
+    "triangles": 7196,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "ink",
+      "iron",
+      "silk_orange",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Materials",
+      "Table",
+      "Tools",
+      "Work"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7417,
+    "reimport": {
+      "glb": 7196,
+      "fbx": 7196,
+      "obj": 7196
+    },
+    "obj_tris": 7196
+  },
+  {
+    "slug": "bamboo-strip-soaking-trough",
+    "name_zh": "竹条浸泡木槽",
+    "name_en": "Bamboo Strip Soaking Trough",
+    "category": "材料",
+    "appearance": "长木槽盛着清水并浸泡成排竹条，槽边放着竹捆与水舀。",
+    "dimensions": {
+      "x": 1.615,
+      "y": 0.434,
+      "z": 0.8752,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1615.0,
+      875.2,
+      434.0
+    ],
+    "vertices": 4509,
+    "triangles": 4232,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "iron",
+      "rope",
+      "water",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 1,
+    "parts": [
+      "Bamboo",
+      "Detail",
+      "Stand",
+      "Trough",
+      "Water"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7726,
+    "reimport": {
+      "glb": 4232,
+      "fbx": 4232,
+      "obj": 4232
+    },
+    "obj_tris": 4232
+  },
+  {
+    "slug": "lantern-dye-bucket-set",
+    "name_zh": "染料桶组",
+    "name_en": "Lantern Dye Bucket Set",
+    "category": "染色",
+    "appearance": "木托盘上四只铁箍木桶分别盛红、黄、橙、粉染液，配搅拌竹棍与染料块。",
+    "dimensions": {
+      "x": 1.05,
+      "y": 0.4586,
+      "z": 0.58,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1050.0,
+      580.0,
+      458.6
+    ],
+    "vertices": 4256,
+    "triangles": 4676,
+    "materials": [
+      "bamboo",
+      "dye_orange",
+      "dye_pink",
+      "dye_red",
+      "dye_yellow",
+      "iron",
+      "silk_orange",
+      "silk_pink",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 4,
+    "parts": [
+      "Buckets",
+      "Dye",
+      "Powders",
+      "Tools",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7743,
+    "reimport": {
+      "glb": 4676,
+      "fbx": 4676,
+      "obj": 4676
+    },
+    "obj_tris": 4676
+  },
+  {
+    "slug": "lantern-hanging-display-rack",
+    "name_zh": "灯笼悬挂展示架",
+    "name_en": "Lantern Hanging Display Rack",
+    "category": "展示",
+    "appearance": "木展示架上下两层悬挂多色会安圆灯笼，流苏朝下，正面朝向顾客。",
+    "dimensions": {
+      "x": 1.2,
+      "y": 1.51,
+      "z": 0.38,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1200.0,
+      380.0,
+      1510.0
+    ],
+    "vertices": 10475,
+    "triangles": 9948,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "rope",
+      "silk_blue",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_purple",
+      "silk_red",
+      "silk_white",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Hang",
+      "Lanterns",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7518,
+    "reimport": {
+      "glb": 9948,
+      "fbx": 9948,
+      "obj": 9948
+    },
+    "obj_tris": 9948
+  },
+  {
+    "slug": "hoi-an-street-lantern-pole",
+    "name_zh": "会安街边灯笼杆",
+    "name_en": "Hoi An Street Lantern Pole",
+    "category": "街景",
+    "appearance": "木杆横臂下簇挂红黄橙粉绿蓝灯笼，杆身有小招牌，底座落地。",
+    "dimensions": {
+      "x": 0.8755,
+      "y": 2.175,
+      "z": 0.335,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      875.5,
+      335.0,
+      2175.0
+    ],
+    "vertices": 7943,
+    "triangles": 7828,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "iron",
+      "rope",
+      "silk_blue",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Detail",
+      "Hang",
+      "Lanterns",
+      "Pole"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7675,
+    "reimport": {
+      "glb": 7828,
+      "fbx": 7828,
+      "obj": 7828
+    },
+    "obj_tris": 7828
+  },
+  {
+    "slug": "low-lantern-making-stool",
+    "name_zh": "低矮制作凳",
+    "name_en": "Low Lantern Making Stool",
+    "category": "家具",
+    "appearance": "低矮圆木凳铺红绸坐垫，侧搁板放竹圈、裁刀与黄绸片。",
+    "dimensions": {
+      "x": 0.72,
+      "y": 0.472,
+      "z": 0.6744,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      720.0,
+      674.4,
+      472.0
+    ],
+    "vertices": 4426,
+    "triangles": 4576,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "iron",
+      "rope",
+      "silk_orange",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Detail",
+      "Stool",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7766,
+    "reimport": {
+      "glb": 4576,
+      "fbx": 4576,
+      "obj": 4576
+    },
+    "obj_tris": 4576
+  },
+  {
+    "slug": "bamboo-strip-tool-rack",
+    "name_zh": "竹篾工具架",
+    "name_en": "Bamboo Strip Tool Rack",
+    "category": "工具",
+    "appearance": "立式木架挂着裁刀与锥子，层板码放竹篾，顶上放竹圈与胶罐。",
+    "dimensions": {
+      "x": 0.72,
+      "y": 0.845,
+      "z": 0.29,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      720.0,
+      290.0,
+      845.0
+    ],
+    "vertices": 4875,
+    "triangles": 4660,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "iron",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Bamboo",
+      "Rack",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7102,
+    "reimport": {
+      "glb": 4660,
+      "fbx": 4660,
+      "obj": 4660
+    },
+    "obj_tris": 4660
+  },
+  {
+    "slug": "finished-lantern-wooden-crate",
+    "name_zh": "成品灯笼木箱",
+    "name_en": "Finished Lantern Wooden Crate",
+    "category": "包装",
+    "appearance": "开盖木箱内叠放红、黄、橙成品灯笼，箱盖斜靠后方，两侧有麻绳提手。",
+    "dimensions": {
+      "x": 0.781,
+      "y": 0.6533,
+      "z": 0.7535,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      781.0,
+      753.5,
+      653.3
+    ],
+    "vertices": 3514,
+    "triangles": 3308,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "rope",
+      "silk_orange",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Crate",
+      "Detail",
+      "Lanterns"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7189,
+    "reimport": {
+      "glb": 3308,
+      "fbx": 3308,
+      "obj": 3308
+    },
+    "obj_tris": 3308
+  },
+  {
+    "slug": "lantern-shop-wooden-counter",
+    "name_zh": "灯笼店铺木柜台",
+    "name_en": "Lantern Shop Wooden Counter",
+    "category": "家具",
+    "appearance": "木柜台正面有抽屉与柜门，台面摆放多色灯笼，后方横杆再挂一排小灯笼。",
+    "dimensions": {
+      "x": 1.55,
+      "y": 1.44,
+      "z": 0.705,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1550.0,
+      705.0,
+      1440.0
+    ],
+    "vertices": 9359,
+    "triangles": 8788,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "rope",
+      "silk_blue",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_purple",
+      "silk_red",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Counter",
+      "Display"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7032,
+    "reimport": {
+      "glb": 8788,
+      "fbx": 8788,
+      "obj": 8788
+    },
+    "obj_tris": 8788
+  },
+  {
+    "slug": "painted-lantern-sample-wall",
+    "name_zh": "彩绘灯笼样板墙",
+    "name_en": "Painted Lantern Sample Wall",
+    "category": "展示",
+    "appearance": "木框样板墙上九幅圆形彩绘灯笼样板，竹圈镶边，花芯朝向正面。",
+    "dimensions": {
+      "x": 1.15,
+      "y": 1.375,
+      "z": 0.28,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1150.0,
+      280.0,
+      1375.0
+    ],
+    "vertices": 4896,
+    "triangles": 5004,
+    "materials": [
+      "bamboo",
+      "ink",
+      "silk_blue",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_purple",
+      "silk_red",
+      "silk_white",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Board",
+      "Samples",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7356,
+    "reimport": {
+      "glb": 5004,
+      "fbx": 5004,
+      "obj": 5004
+    },
+    "obj_tris": 5004
+  },
+  {
+    "slug": "wire-bamboo-ring-material-rack",
+    "name_zh": "铁丝与竹圈材料架",
+    "name_en": "Wire and Bamboo Ring Material Rack",
+    "category": "材料",
+    "appearance": "木架上层悬挂大小竹圈，下层地面放铁丝卷、黄铜丝卷与线轴。",
+    "dimensions": {
+      "x": 0.95,
+      "y": 1.2,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      950.0,
+      360.0,
+      1200.0
+    ],
+    "vertices": 4464,
+    "triangles": 5212,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "iron",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Rack",
+      "Rings",
+      "Wire"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7576,
+    "reimport": {
+      "glb": 5212,
+      "fbx": 5212,
+      "obj": 5212
+    },
+    "obj_tris": 5212
+  },
+  {
+    "slug": "workshop-wooden-veranda-facade",
+    "name_zh": "工坊木廊门面",
+    "name_en": "Workshop Wooden Veranda Facade",
+    "category": "建筑",
+    "appearance": "会安黄墙木廊门面，木柱、瓦檐下悬挂一排彩灯，门扇、长凳与陶盆绿植朝向街道。",
+    "dimensions": {
+      "x": 2.4,
+      "y": 2.2183,
+      "z": 1.5578,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      2400.0,
+      1557.8,
+      2218.3
+    ],
+    "vertices": 7439,
+    "triangles": 6840,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "leaf",
+      "rope",
+      "silk_green",
+      "silk_orange",
+      "silk_pink",
+      "silk_red",
+      "silk_yellow",
+      "tile",
+      "wall",
+      "wall_d",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Detail",
+      "Door",
+      "Floor",
+      "Frame",
+      "Furniture",
+      "Lanterns",
+      "Roof",
+      "Wall"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.6882,
+    "reimport": {
+      "glb": 6840,
+      "fbx": 6840,
+      "obj": 6840
+    },
+    "obj_tris": 6840
+  },
+  {
+    "slug": "lantern-packing-workbench",
+    "name_zh": "灯笼包装工作台",
+    "name_en": "Lantern Packing Workbench",
+    "category": "家具",
+    "appearance": "包装台上有纸盒、收拢灯笼、包装纸、麻绳与印章，下层搁着已封箱木匣。",
+    "dimensions": {
+      "x": 1.4,
+      "y": 1.152,
+      "z": 0.74,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1400.0,
+      740.0,
+      1152.0
+    ],
+    "vertices": 3704,
+    "triangles": 3436,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "glow",
+      "ink",
+      "paper",
+      "rope",
+      "silk_red",
+      "silk_white",
+      "silk_yellow",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Lanterns",
+      "Pack",
+      "Table",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7415,
+    "reimport": {
+      "glb": 3436,
+      "fbx": 3436,
+      "obj": 3436
+    },
+    "obj_tris": 3436
+  }
+]
