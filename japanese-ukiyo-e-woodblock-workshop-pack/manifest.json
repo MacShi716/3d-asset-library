@@ -1,0 +1,1515 @@
+{
+ "name": "japanese-ukiyo-e-woodblock-workshop-pack",
+ "title_zh": "日本浮世绘木版画工坊 3D 资产包",
+ "title_en": "Japanese Ukiyo-e Woodblock Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-21 23:37 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.0（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 93670,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "woodblock-carving-workbench",
+   "name_zh": "雕版工作台",
+   "name_en": "Woodblock Carving Workbench",
+   "category": "工作台",
+   "description": "雕版工作台（Woodblock Carving Workbench）：厚木雕版台上放着樱木版木、三把雕刻刀、木槌与刨花，下层搁板可放备用版木。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "厚木雕版台上放着樱木版木、三把雕刻刀、木槌与刨花，下层搁板可放备用版木。",
+   "dimensions": {
+    "x": 1.22,
+    "y": 0.93,
+    "z": 0.68,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1220.0,
+    680.0,
+    930.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2572,
+   "triangles": 4984,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cherry",
+    "cherry_d",
+    "ink",
+    "iron",
+    "stone",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Block",
+    "Shavings",
+    "Table",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/woodblock-carving-workbench/woodblock-carving-workbench.glb",
+    "fbx": "models/woodblock-carving-workbench/woodblock-carving-workbench.fbx",
+    "obj": "models/woodblock-carving-workbench/woodblock-carving-workbench.obj",
+    "mtl": "models/woodblock-carving-workbench/woodblock-carving-workbench.mtl",
+    "png": "models/woodblock-carving-workbench/woodblock-carving-workbench.png"
+   },
+   "preview": "models/woodblock-carving-workbench/woodblock-carving-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4984,
+    "fbx_triangles": 4984,
+    "obj_triangles": 4984,
+    "obj_reimport_triangles": 4984,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7835,
+    "bbox_min": [
+     -0.61,
+     -0.34,
+     0.0
+    ],
+    "bbox_max": [
+     0.61,
+     0.34,
+     0.93
+    ]
+   }
+  },
+  {
+   "slug": "cherry-wood-carved-block",
+   "name_zh": "樱木雕版",
+   "name_en": "Cherry Wood Carved Block",
+   "category": "版木",
+   "description": "樱木雕版（Cherry Wood Carved Block）：木座上放着樱木雕版，版面有富士山、旭日与波浪的简化浮雕，旁边斜靠一块备用版木。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上放着樱木雕版，版面有富士山、旭日与波浪的简化浮雕，旁边斜靠一块备用版木。",
+   "dimensions": {
+    "x": 0.4598,
+    "y": 0.1341,
+    "z": 0.3198,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    459.8,
+    319.8,
+    134.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4754,
+   "triangles": 9472,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cherry",
+    "cherry_d",
+    "green",
+    "indigo",
+    "ink",
+    "prussian",
+    "vermillion",
+    "wood"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Block",
+    "Relief",
+    "Spare",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cherry-wood-carved-block/cherry-wood-carved-block.glb",
+    "fbx": "models/cherry-wood-carved-block/cherry-wood-carved-block.fbx",
+    "obj": "models/cherry-wood-carved-block/cherry-wood-carved-block.obj",
+    "mtl": "models/cherry-wood-carved-block/cherry-wood-carved-block.mtl",
+    "png": "models/cherry-wood-carved-block/cherry-wood-carved-block.png"
+   },
+   "preview": "models/cherry-wood-carved-block/cherry-wood-carved-block.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 9472,
+    "fbx_triangles": 9472,
+    "obj_triangles": 9472,
+    "obj_reimport_triangles": 9472,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8288,
+    "bbox_min": [
+     -0.2299,
+     -0.1599,
+     0.0
+    ],
+    "bbox_max": [
+     0.2299,
+     0.1599,
+     0.1341
+    ]
+   }
+  },
+  {
+   "slug": "woodblock-storage-rack",
+   "name_zh": "版木存放架",
+   "name_en": "Woodblock Storage Rack",
+   "category": "存放",
+   "description": "版木存放架（Woodblock Storage Rack）：四层木架竖放多块樱木与杂木版木，每块侧面贴有和纸标签。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "四层木架竖放多块樱木与杂木版木，每块侧面贴有和纸标签。",
+   "dimensions": {
+    "x": 1.16,
+    "y": 1.575,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1160.0,
+    400.0,
+    1575.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3640,
+   "triangles": 7020,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cherry",
+    "cherry_d",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Blocks",
+    "Frame",
+    "Shelves"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/woodblock-storage-rack/woodblock-storage-rack.glb",
+    "fbx": "models/woodblock-storage-rack/woodblock-storage-rack.fbx",
+    "obj": "models/woodblock-storage-rack/woodblock-storage-rack.obj",
+    "mtl": "models/woodblock-storage-rack/woodblock-storage-rack.mtl",
+    "png": "models/woodblock-storage-rack/woodblock-storage-rack.png"
+   },
+   "preview": "models/woodblock-storage-rack/woodblock-storage-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7020,
+    "fbx_triangles": 7020,
+    "obj_triangles": 7020,
+    "obj_reimport_triangles": 7020,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7652,
+    "bbox_min": [
+     -0.58,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.58,
+     0.2,
+     1.575
+    ]
+   }
+  },
+  {
+   "slug": "carving-knife-tool-set",
+   "name_zh": "雕刻刀工具组",
+   "name_en": "Carving Knife Tool Set",
+   "category": "工具",
+   "description": "雕刻刀工具组（Carving Knife Tool Set）：木托盘上排列五把浮世绘雕刻刀与一把木槌，刀身有黄铜箍，旁侧放磨刀石。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上排列五把浮世绘雕刻刀与一把木槌，刀身有黄铜箍，旁侧放磨刀石。",
+   "dimensions": {
+    "x": 0.64,
+    "y": 0.089,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    640.0,
+    360.0,
+    89.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1740,
+   "triangles": 3400,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "iron",
+    "stone",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Knives",
+    "Mallet",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/carving-knife-tool-set/carving-knife-tool-set.glb",
+    "fbx": "models/carving-knife-tool-set/carving-knife-tool-set.fbx",
+    "obj": "models/carving-knife-tool-set/carving-knife-tool-set.obj",
+    "mtl": "models/carving-knife-tool-set/carving-knife-tool-set.mtl",
+    "png": "models/carving-knife-tool-set/carving-knife-tool-set.png"
+   },
+   "preview": "models/carving-knife-tool-set/carving-knife-tool-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3400,
+    "fbx_triangles": 3400,
+    "obj_triangles": 3400,
+    "obj_reimport_triangles": 3400,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8333,
+    "bbox_min": [
+     -0.32,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.32,
+     0.18,
+     0.089
+    ]
+   }
+  },
+  {
+   "slug": "suri-printing-table",
+   "name_zh": "摺り印刷台",
+   "name_en": "Suri Printing Table",
+   "category": "印刷",
+   "description": "摺り印刷台（Suri Printing Table）：低矮摺り台上铺着樱木版与和纸，旁边有马连、颜料碟、刷子、纸堆与糊碗。静态模型，7 个部件、15 种 PBR 材质（含 0 种自发光）",
+   "appearance": "低矮摺り台上铺着樱木版与和纸，旁边有马连、颜料碟、刷子、纸堆与糊碗。",
+   "dimensions": {
+    "x": 1.36,
+    "y": 0.7154,
+    "z": 0.78,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1360.0,
+    780.0,
+    715.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3592,
+   "triangles": 7088,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 15,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bamboo",
+    "bamboo_d",
+    "brass",
+    "ceramic",
+    "cherry",
+    "indigo",
+    "ink",
+    "paste",
+    "prussian",
+    "rope",
+    "vermillion",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Baren",
+    "Block",
+    "Brushes",
+    "Dishes",
+    "Paper",
+    "Paste",
+    "Table"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/suri-printing-table/suri-printing-table.glb",
+    "fbx": "models/suri-printing-table/suri-printing-table.fbx",
+    "obj": "models/suri-printing-table/suri-printing-table.obj",
+    "mtl": "models/suri-printing-table/suri-printing-table.mtl",
+    "png": "models/suri-printing-table/suri-printing-table.png"
+   },
+   "preview": "models/suri-printing-table/suri-printing-table.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7088,
+    "fbx_triangles": 7088,
+    "obj_triangles": 7088,
+    "obj_reimport_triangles": 7088,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7917,
+    "bbox_min": [
+     -0.68,
+     -0.39,
+     0.0
+    ],
+    "bbox_max": [
+     0.68,
+     0.39,
+     0.7154
+    ]
+   }
+  },
+  {
+   "slug": "baren-rubbing-tool",
+   "name_zh": "马连擦印工具",
+   "name_en": "Baren Rubbing Tool",
+   "category": "工具",
+   "description": "马连擦印工具（Baren Rubbing Tool）：木板上放着大小两只马连，竹皮盘绕成擦印面，旁边有备用竹圈与和纸垫片。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木板上放着大小两只马连，竹皮盘绕成擦印面，旁边有备用竹圈与和纸垫片。",
+   "dimensions": {
+    "x": 0.42,
+    "y": 0.0618,
+    "z": 0.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    420.0,
+    280.0,
+    61.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3552,
+   "triangles": 7080,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bamboo",
+    "bamboo_d",
+    "rope",
+    "washi",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Baren",
+    "Board",
+    "Coil",
+    "Spare"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/baren-rubbing-tool/baren-rubbing-tool.glb",
+    "fbx": "models/baren-rubbing-tool/baren-rubbing-tool.fbx",
+    "obj": "models/baren-rubbing-tool/baren-rubbing-tool.obj",
+    "mtl": "models/baren-rubbing-tool/baren-rubbing-tool.mtl",
+    "png": "models/baren-rubbing-tool/baren-rubbing-tool.png"
+   },
+   "preview": "models/baren-rubbing-tool/baren-rubbing-tool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7080,
+    "fbx_triangles": 7080,
+    "obj_triangles": 7080,
+    "obj_reimport_triangles": 7080,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8428,
+    "bbox_min": [
+     -0.21,
+     -0.14,
+     0.0
+    ],
+    "bbox_max": [
+     0.21,
+     0.14,
+     0.0618
+    ]
+   }
+  },
+  {
+   "slug": "pigment-grinding-mortar",
+   "name_zh": "颜料研磨钵",
+   "name_en": "Pigment Grinding Mortar",
+   "category": "颜料",
+   "description": "颜料研磨钵（Pigment Grinding Mortar）：陶钵中盛着靛蓝颜料，石杵斜靠钵沿，旁边有朱红、黄色颜料堆、墨条与小碟。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "陶钵中盛着靛蓝颜料，石杵斜靠钵沿，旁边有朱红、黄色颜料堆、墨条与小碟。",
+   "dimensions": {
+    "x": 0.46,
+    "y": 0.1938,
+    "z": 0.34,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    460.0,
+    340.0,
+    193.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2352,
+   "triangles": 4660,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "ceramic",
+    "ceramic_d",
+    "indigo",
+    "ink",
+    "prussian",
+    "stone",
+    "vermillion",
+    "wood",
+    "yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Base",
+    "Dish",
+    "Ink",
+    "Mortar",
+    "Pestle",
+    "Pigment"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/pigment-grinding-mortar/pigment-grinding-mortar.glb",
+    "fbx": "models/pigment-grinding-mortar/pigment-grinding-mortar.fbx",
+    "obj": "models/pigment-grinding-mortar/pigment-grinding-mortar.obj",
+    "mtl": "models/pigment-grinding-mortar/pigment-grinding-mortar.mtl",
+    "png": "models/pigment-grinding-mortar/pigment-grinding-mortar.png"
+   },
+   "preview": "models/pigment-grinding-mortar/pigment-grinding-mortar.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4660,
+    "fbx_triangles": 4660,
+    "obj_triangles": 4660,
+    "obj_reimport_triangles": 4660,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8301,
+    "bbox_min": [
+     -0.23,
+     -0.17,
+     0.0
+    ],
+    "bbox_max": [
+     0.23,
+     0.17,
+     0.1938
+    ]
+   }
+  },
+  {
+   "slug": "washi-paper-stack",
+   "name_zh": "和纸纸堆",
+   "name_en": "Washi Paper Stack",
+   "category": "纸料",
+   "description": "和纸纸堆（Washi Paper Stack）：木底板上叠着多层和纸，上面压着木板与石镇，边角露出一张试色纸。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木底板上叠着多层和纸，上面压着木板与石镇，边角露出一张试色纸。",
+   "dimensions": {
+    "x": 0.5198,
+    "y": 0.1761,
+    "z": 0.3798,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    519.8,
+    379.8,
+    176.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4316,
+   "triangles": 8560,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "indigo",
+    "stone",
+    "washi",
+    "washi_d",
+    "wood",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Board",
+    "Press",
+    "Sheets",
+    "Weight"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/washi-paper-stack/washi-paper-stack.glb",
+    "fbx": "models/washi-paper-stack/washi-paper-stack.fbx",
+    "obj": "models/washi-paper-stack/washi-paper-stack.obj",
+    "mtl": "models/washi-paper-stack/washi-paper-stack.mtl",
+    "png": "models/washi-paper-stack/washi-paper-stack.png"
+   },
+   "preview": "models/washi-paper-stack/washi-paper-stack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8560,
+    "fbx_triangles": 8560,
+    "obj_triangles": 8560,
+    "obj_reimport_triangles": 8560,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8324,
+    "bbox_min": [
+     -0.2599,
+     -0.1899,
+     0.0
+    ],
+    "bbox_max": [
+     0.2599,
+     0.1899,
+     0.1761
+    ]
+   }
+  },
+  {
+   "slug": "paper-drying-rack",
+   "name_zh": "晾纸架",
+   "name_en": "Paper Drying Rack",
+   "category": "晾晒",
+   "description": "晾纸架（Paper Drying Rack）：木框晾纸架上用木夹挂着四张刚印好的浮世绘，纸面有旭日、富士与波浪色块。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木框晾纸架上用木夹挂着四张刚印好的浮世绘，纸面有旭日、富士与波浪色块。",
+   "dimensions": {
+    "x": 1.28,
+    "y": 1.465,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1280.0,
+    420.0,
+    1465.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3308,
+   "triangles": 6516,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "indigo",
+    "ink",
+    "prussian",
+    "vermillion",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h",
+    "yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Base",
+    "Clips",
+    "Frame",
+    "Sheets"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/paper-drying-rack/paper-drying-rack.glb",
+    "fbx": "models/paper-drying-rack/paper-drying-rack.fbx",
+    "obj": "models/paper-drying-rack/paper-drying-rack.obj",
+    "mtl": "models/paper-drying-rack/paper-drying-rack.mtl",
+    "png": "models/paper-drying-rack/paper-drying-rack.png"
+   },
+   "preview": "models/paper-drying-rack/paper-drying-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6516,
+    "fbx_triangles": 6516,
+    "obj_triangles": 6516,
+    "obj_reimport_triangles": 6516,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7896,
+    "bbox_min": [
+     -0.64,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.64,
+     0.21,
+     1.465
+    ]
+   }
+  },
+  {
+   "slug": "brush-and-paste-brush-set",
+   "name_zh": "刷子与糊刷组",
+   "name_en": "Brush and Paste Brush Set",
+   "category": "工具",
+   "description": "刷子与糊刷组（Brush and Paste Brush Set）：木座上插着圆刷与宽幅糊刷，前方陶碗盛着浆糊，旁边放试刷纸。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上插着圆刷与宽幅糊刷，前方陶碗盛着浆糊，旁边放试刷纸。",
+   "dimensions": {
+    "x": 0.48,
+    "y": 0.2274,
+    "z": 0.24,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    480.0,
+    240.0,
+    227.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1716,
+   "triangles": 3340,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bamboo",
+    "brass",
+    "ceramic",
+    "ink",
+    "paste",
+    "washi",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Brushes",
+    "Hake",
+    "Paste",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.glb",
+    "fbx": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.fbx",
+    "obj": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.obj",
+    "mtl": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.mtl",
+    "png": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.png"
+   },
+   "preview": "models/brush-and-paste-brush-set/brush-and-paste-brush-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3340,
+    "fbx_triangles": 3340,
+    "obj_triangles": 3340,
+    "obj_reimport_triangles": 3340,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8192,
+    "bbox_min": [
+     -0.24,
+     -0.12,
+     0.0
+    ],
+    "bbox_max": [
+     0.24,
+     0.12,
+     0.2274
+    ]
+   }
+  },
+  {
+   "slug": "finished-ukiyo-e-display-rack",
+   "name_zh": "成品浮世绘展示架",
+   "name_en": "Finished Ukiyo-e Display Rack",
+   "category": "展示",
+   "description": "成品浮世绘展示架（Finished Ukiyo-e Display Rack）：双层木展示架上立着六幅成品浮世绘，画面用旭日、富士与波浪色块表示。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双层木展示架上立着六幅成品浮世绘，画面用旭日、富士与波浪色块表示。",
+   "dimensions": {
+    "x": 1.18,
+    "y": 1.505,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1180.0,
+    360.0,
+    1505.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4542,
+   "triangles": 8964,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "green",
+    "indigo",
+    "ink",
+    "prussian",
+    "vermillion",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h",
+    "yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Base",
+    "Frame",
+    "Prints",
+    "Shelf"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.glb",
+    "fbx": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.fbx",
+    "obj": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.obj",
+    "mtl": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.mtl",
+    "png": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.png"
+   },
+   "preview": "models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8964,
+    "fbx_triangles": 8964,
+    "obj_triangles": 8964,
+    "obj_reimport_triangles": 8964,
+    "degenerate_faces": 0,
+    "preview_luma": 0.787,
+    "bbox_min": [
+     -0.59,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.59,
+     0.18,
+     1.505
+    ]
+   }
+  },
+  {
+   "slug": "printer-low-stool",
+   "name_zh": "印刷工矮凳",
+   "name_en": "Printer Low Stool",
+   "category": "家具",
+   "description": "印刷工矮凳（Printer Low Stool）：四腿矮凳铺着靛蓝坐垫，旁边小托盘放着马连与颜料碟，方便坐姿摺り。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "四腿矮凳铺着靛蓝坐垫，旁边小托盘放着马连与颜料碟，方便坐姿摺り。",
+   "dimensions": {
+    "x": 0.55,
+    "y": 0.4,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    550.0,
+    400.0,
+    400.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2316,
+   "triangles": 4580,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bamboo",
+    "bamboo_d",
+    "ceramic",
+    "cushion",
+    "indigo",
+    "rope",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Cushion",
+    "Legs",
+    "Seat",
+    "Stretch",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/printer-low-stool/printer-low-stool.glb",
+    "fbx": "models/printer-low-stool/printer-low-stool.fbx",
+    "obj": "models/printer-low-stool/printer-low-stool.obj",
+    "mtl": "models/printer-low-stool/printer-low-stool.mtl",
+    "png": "models/printer-low-stool/printer-low-stool.png"
+   },
+   "preview": "models/printer-low-stool/printer-low-stool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4580,
+    "fbx_triangles": 4580,
+    "obj_triangles": 4580,
+    "obj_reimport_triangles": 4580,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8029,
+    "bbox_min": [
+     -0.275,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.275,
+     0.2,
+     0.4
+    ]
+   }
+  },
+  {
+   "slug": "color-mixing-dish-set",
+   "name_zh": "调色碟组",
+   "name_en": "Color Mixing Dish Set",
+   "category": "颜料",
+   "description": "调色碟组（Color Mixing Dish Set）：木托盘上摆着七只陶碟，分盛靛蓝、普鲁士蓝、朱红、黄、绿、墨与浆糊，旁有墨条与细刷。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘上摆着七只陶碟，分盛靛蓝、普鲁士蓝、朱红、黄、绿、墨与浆糊，旁有墨条与细刷。",
+   "dimensions": {
+    "x": 0.64,
+    "y": 0.1616,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    640.0,
+    420.0,
+    161.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2148,
+   "triangles": 4216,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "bamboo",
+    "brass",
+    "ceramic",
+    "green",
+    "indigo",
+    "ink",
+    "paste",
+    "prussian",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Brush",
+    "Dishes",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/color-mixing-dish-set/color-mixing-dish-set.glb",
+    "fbx": "models/color-mixing-dish-set/color-mixing-dish-set.fbx",
+    "obj": "models/color-mixing-dish-set/color-mixing-dish-set.obj",
+    "mtl": "models/color-mixing-dish-set/color-mixing-dish-set.mtl",
+    "png": "models/color-mixing-dish-set/color-mixing-dish-set.png"
+   },
+   "preview": "models/color-mixing-dish-set/color-mixing-dish-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4216,
+    "fbx_triangles": 4216,
+    "obj_triangles": 4216,
+    "obj_reimport_triangles": 4216,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8318,
+    "bbox_min": [
+     -0.32,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.32,
+     0.21,
+     0.1616
+    ]
+   }
+  },
+  {
+   "slug": "workshop-wooden-counter",
+   "name_zh": "工坊木柜台",
+   "name_en": "Workshop Wooden Counter",
+   "category": "店铺",
+   "description": "工坊木柜台（Workshop Wooden Counter）：木柜台正面有三只抽屉与一扇柜门，台面上立着两幅浮世绘、纸叠与一盏暖光小灯。静态模型，6 个部件、10 种 PBR 材质（含 1 种自发光）",
+   "appearance": "木柜台正面有三只抽屉与一扇柜门，台面上立着两幅浮世绘、纸叠与一盏暖光小灯。",
+   "dimensions": {
+    "x": 1.56,
+    "y": 1.25,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1560.0,
+    700.0,
+    1250.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2077,
+   "triangles": 4078,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 1,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "glow",
+    "indigo",
+    "ink",
+    "prussian",
+    "vermillion",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Body",
+    "Display",
+    "Door",
+    "Drawers",
+    "Plinth",
+    "Top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-wooden-counter/workshop-wooden-counter.glb",
+    "fbx": "models/workshop-wooden-counter/workshop-wooden-counter.fbx",
+    "obj": "models/workshop-wooden-counter/workshop-wooden-counter.obj",
+    "mtl": "models/workshop-wooden-counter/workshop-wooden-counter.mtl",
+    "png": "models/workshop-wooden-counter/workshop-wooden-counter.png"
+   },
+   "preview": "models/workshop-wooden-counter/workshop-wooden-counter.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4078,
+    "fbx_triangles": 4078,
+    "obj_triangles": 4078,
+    "obj_reimport_triangles": 4078,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7733,
+    "bbox_min": [
+     -0.78,
+     -0.35,
+     0.0
+    ],
+    "bbox_max": [
+     0.78,
+     0.35,
+     1.25
+    ]
+   }
+  },
+  {
+   "slug": "print-shop-facade",
+   "name_zh": "版画店铺门面",
+   "name_en": "Print Shop Facade",
+   "category": "建筑",
+   "description": "版画店铺门面（Print Shop Facade）：木构店铺门面挂着暖帘与两幅浮世绘，两侧纸灯笼发光，门内可见柜台与石阶。静态模型，12 个部件、14 种 PBR 材质（含 1 种自发光）",
+   "appearance": "木构店铺门面挂着暖帘与两幅浮世绘，两侧纸灯笼发光，门内可见柜台与石阶。",
+   "dimensions": {
+    "x": 2.34,
+    "y": 1.96,
+    "z": 1.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2340.0,
+    1400.0,
+    1960.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2982,
+   "triangles": 5840,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 14,
+   "emissive_materials": 1,
+   "transparent_materials": 0,
+   "material_names": [
+    "glow",
+    "indigo",
+    "ink",
+    "noren",
+    "plaster",
+    "prussian",
+    "rope",
+    "stone",
+    "vermillion",
+    "washi",
+    "wood",
+    "wood_d",
+    "wood_h",
+    "yellow"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Beam",
+    "Counter",
+    "Floor",
+    "Frame",
+    "Hangers",
+    "Lantern",
+    "Noren",
+    "Prints",
+    "Roof",
+    "Sign",
+    "Step",
+    "Wall"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/print-shop-facade/print-shop-facade.glb",
+    "fbx": "models/print-shop-facade/print-shop-facade.fbx",
+    "obj": "models/print-shop-facade/print-shop-facade.obj",
+    "mtl": "models/print-shop-facade/print-shop-facade.mtl",
+    "png": "models/print-shop-facade/print-shop-facade.png"
+   },
+   "preview": "models/print-shop-facade/print-shop-facade.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5840,
+    "fbx_triangles": 5840,
+    "obj_triangles": 5840,
+    "obj_reimport_triangles": 5840,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7626,
+    "bbox_min": [
+     -1.17,
+     -0.7,
+     0.0
+    ],
+    "bbox_max": [
+     1.17,
+     0.7,
+     1.96
+    ]
+   }
+  },
+  {
+   "slug": "finished-print-packing-crate",
+   "name_zh": "成品版画包装箱",
+   "name_en": "Finished Print Packing Crate",
+   "category": "包装",
+   "description": "成品版画包装箱（Finished Print Packing Crate）：木箱盖斜开，箱内叠着成品版画与包装纸，箱口绕着麻绳，面上贴朱红标签。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木箱盖斜开，箱内叠着成品版画与包装纸，箱口绕着麻绳，面上贴朱红标签。",
+   "dimensions": {
+    "x": 0.74,
+    "y": 0.6916,
+    "z": 0.706,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    740.0,
+    706.0,
+    691.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1972,
+   "triangles": 3872,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "prussian",
+    "rope",
+    "vermillion",
+    "washi",
+    "washi_d",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Crate",
+    "Label",
+    "Lid",
+    "Prints",
+    "Rope",
+    "Wrap"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-print-packing-crate/finished-print-packing-crate.glb",
+    "fbx": "models/finished-print-packing-crate/finished-print-packing-crate.fbx",
+    "obj": "models/finished-print-packing-crate/finished-print-packing-crate.obj",
+    "mtl": "models/finished-print-packing-crate/finished-print-packing-crate.mtl",
+    "png": "models/finished-print-packing-crate/finished-print-packing-crate.png"
+   },
+   "preview": "models/finished-print-packing-crate/finished-print-packing-crate.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3872,
+    "fbx_triangles": 3872,
+    "obj_triangles": 3872,
+    "obj_reimport_triangles": 3872,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7786,
+    "bbox_min": [
+     -0.37,
+     -0.353,
+     0.0
+    ],
+    "bbox_max": [
+     0.37,
+     0.353,
+     0.6916
+    ]
+   }
+  }
+ ]
+}

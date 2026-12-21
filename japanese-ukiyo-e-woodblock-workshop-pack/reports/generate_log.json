@@ -1,0 +1,1187 @@
+[
+  {
+    "slug": "woodblock-carving-workbench",
+    "name_zh": "雕版工作台",
+    "name_en": "Woodblock Carving Workbench",
+    "category": "工作台",
+    "appearance": "厚木雕版台上放着樱木版木、三把雕刻刀、木槌与刨花，下层搁板可放备用版木。",
+    "dimensions": {
+      "x": 1.22,
+      "y": 0.93,
+      "z": 0.68,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1220.0,
+      680.0,
+      930.0
+    ],
+    "vertices": 2572,
+    "triangles": 4984,
+    "materials": [
+      "brass",
+      "cherry",
+      "cherry_d",
+      "ink",
+      "iron",
+      "stone",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Block",
+      "Shavings",
+      "Table",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7835,
+    "reimport": {
+      "glb": 4984,
+      "fbx": 4984,
+      "obj": 4984
+    },
+    "obj_tris": 4984,
+    "bbox_min": [
+      -0.61,
+      -0.34,
+      0.0
+    ],
+    "bbox_max": [
+      0.61,
+      0.34,
+      0.93
+    ]
+  },
+  {
+    "slug": "cherry-wood-carved-block",
+    "name_zh": "樱木雕版",
+    "name_en": "Cherry Wood Carved Block",
+    "category": "版木",
+    "appearance": "木座上放着樱木雕版，版面有富士山、旭日与波浪的简化浮雕，旁边斜靠一块备用版木。",
+    "dimensions": {
+      "x": 0.4598,
+      "y": 0.1341,
+      "z": 0.3198,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      459.8,
+      319.8,
+      134.1
+    ],
+    "vertices": 4754,
+    "triangles": 9472,
+    "materials": [
+      "cherry",
+      "cherry_d",
+      "green",
+      "indigo",
+      "ink",
+      "prussian",
+      "vermillion",
+      "wood"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Block",
+      "Relief",
+      "Spare",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8288,
+    "reimport": {
+      "glb": 9472,
+      "fbx": 9472,
+      "obj": 9472
+    },
+    "obj_tris": 9472,
+    "bbox_min": [
+      -0.2299,
+      -0.1599,
+      0.0
+    ],
+    "bbox_max": [
+      0.2299,
+      0.1599,
+      0.1341
+    ]
+  },
+  {
+    "slug": "woodblock-storage-rack",
+    "name_zh": "版木存放架",
+    "name_en": "Woodblock Storage Rack",
+    "category": "存放",
+    "appearance": "四层木架竖放多块樱木与杂木版木，每块侧面贴有和纸标签。",
+    "dimensions": {
+      "x": 1.16,
+      "y": 1.575,
+      "z": 0.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1160.0,
+      400.0,
+      1575.0
+    ],
+    "vertices": 3640,
+    "triangles": 7020,
+    "materials": [
+      "cherry",
+      "cherry_d",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Blocks",
+      "Frame",
+      "Shelves"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7652,
+    "reimport": {
+      "glb": 7020,
+      "fbx": 7020,
+      "obj": 7020
+    },
+    "obj_tris": 7020,
+    "bbox_min": [
+      -0.58,
+      -0.2,
+      0.0
+    ],
+    "bbox_max": [
+      0.58,
+      0.2,
+      1.575
+    ]
+  },
+  {
+    "slug": "carving-knife-tool-set",
+    "name_zh": "雕刻刀工具组",
+    "name_en": "Carving Knife Tool Set",
+    "category": "工具",
+    "appearance": "木托盘上排列五把浮世绘雕刻刀与一把木槌，刀身有黄铜箍，旁侧放磨刀石。",
+    "dimensions": {
+      "x": 0.64,
+      "y": 0.089,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      640.0,
+      360.0,
+      89.0
+    ],
+    "vertices": 1740,
+    "triangles": 3400,
+    "materials": [
+      "brass",
+      "iron",
+      "stone",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Knives",
+      "Mallet",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8333,
+    "reimport": {
+      "glb": 3400,
+      "fbx": 3400,
+      "obj": 3400
+    },
+    "obj_tris": 3400,
+    "bbox_min": [
+      -0.32,
+      -0.18,
+      0.0
+    ],
+    "bbox_max": [
+      0.32,
+      0.18,
+      0.089
+    ]
+  },
+  {
+    "slug": "suri-printing-table",
+    "name_zh": "摺り印刷台",
+    "name_en": "Suri Printing Table",
+    "category": "印刷",
+    "appearance": "低矮摺り台上铺着樱木版与和纸，旁边有马连、颜料碟、刷子、纸堆与糊碗。",
+    "dimensions": {
+      "x": 1.36,
+      "y": 0.7154,
+      "z": 0.78,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1360.0,
+      780.0,
+      715.4
+    ],
+    "vertices": 3592,
+    "triangles": 7088,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "brass",
+      "ceramic",
+      "cherry",
+      "indigo",
+      "ink",
+      "paste",
+      "prussian",
+      "rope",
+      "vermillion",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Baren",
+      "Block",
+      "Brushes",
+      "Dishes",
+      "Paper",
+      "Paste",
+      "Table"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7917,
+    "reimport": {
+      "glb": 7088,
+      "fbx": 7088,
+      "obj": 7088
+    },
+    "obj_tris": 7088,
+    "bbox_min": [
+      -0.68,
+      -0.39,
+      0.0
+    ],
+    "bbox_max": [
+      0.68,
+      0.39,
+      0.7154
+    ]
+  },
+  {
+    "slug": "baren-rubbing-tool",
+    "name_zh": "马连擦印工具",
+    "name_en": "Baren Rubbing Tool",
+    "category": "工具",
+    "appearance": "木板上放着大小两只马连，竹皮盘绕成擦印面，旁边有备用竹圈与和纸垫片。",
+    "dimensions": {
+      "x": 0.42,
+      "y": 0.0618,
+      "z": 0.28,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      420.0,
+      280.0,
+      61.8
+    ],
+    "vertices": 3552,
+    "triangles": 7080,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "rope",
+      "washi",
+      "wood",
+      "wood_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Baren",
+      "Board",
+      "Coil",
+      "Spare"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8428,
+    "reimport": {
+      "glb": 7080,
+      "fbx": 7080,
+      "obj": 7080
+    },
+    "obj_tris": 7080,
+    "bbox_min": [
+      -0.21,
+      -0.14,
+      0.0
+    ],
+    "bbox_max": [
+      0.21,
+      0.14,
+      0.0618
+    ]
+  },
+  {
+    "slug": "pigment-grinding-mortar",
+    "name_zh": "颜料研磨钵",
+    "name_en": "Pigment Grinding Mortar",
+    "category": "颜料",
+    "appearance": "陶钵中盛着靛蓝颜料，石杵斜靠钵沿，旁边有朱红、黄色颜料堆、墨条与小碟。",
+    "dimensions": {
+      "x": 0.46,
+      "y": 0.1938,
+      "z": 0.34,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      460.0,
+      340.0,
+      193.8
+    ],
+    "vertices": 2352,
+    "triangles": 4660,
+    "materials": [
+      "ceramic",
+      "ceramic_d",
+      "indigo",
+      "ink",
+      "prussian",
+      "stone",
+      "vermillion",
+      "wood",
+      "yellow"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Base",
+      "Dish",
+      "Ink",
+      "Mortar",
+      "Pestle",
+      "Pigment"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8301,
+    "reimport": {
+      "glb": 4660,
+      "fbx": 4660,
+      "obj": 4660
+    },
+    "obj_tris": 4660,
+    "bbox_min": [
+      -0.23,
+      -0.17,
+      0.0
+    ],
+    "bbox_max": [
+      0.23,
+      0.17,
+      0.1938
+    ]
+  },
+  {
+    "slug": "washi-paper-stack",
+    "name_zh": "和纸纸堆",
+    "name_en": "Washi Paper Stack",
+    "category": "纸料",
+    "appearance": "木底板上叠着多层和纸，上面压着木板与石镇，边角露出一张试色纸。",
+    "dimensions": {
+      "x": 0.5198,
+      "y": 0.1761,
+      "z": 0.3798,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      519.8,
+      379.8,
+      176.1
+    ],
+    "vertices": 4316,
+    "triangles": 8560,
+    "materials": [
+      "indigo",
+      "stone",
+      "washi",
+      "washi_d",
+      "wood",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Board",
+      "Press",
+      "Sheets",
+      "Weight"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8324,
+    "reimport": {
+      "glb": 8560,
+      "fbx": 8560,
+      "obj": 8560
+    },
+    "obj_tris": 8560,
+    "bbox_min": [
+      -0.2599,
+      -0.1899,
+      0.0
+    ],
+    "bbox_max": [
+      0.2599,
+      0.1899,
+      0.1761
+    ]
+  },
+  {
+    "slug": "paper-drying-rack",
+    "name_zh": "晾纸架",
+    "name_en": "Paper Drying Rack",
+    "category": "晾晒",
+    "appearance": "木框晾纸架上用木夹挂着四张刚印好的浮世绘，纸面有旭日、富士与波浪色块。",
+    "dimensions": {
+      "x": 1.28,
+      "y": 1.465,
+      "z": 0.42,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1280.0,
+      420.0,
+      1465.0
+    ],
+    "vertices": 3308,
+    "triangles": 6516,
+    "materials": [
+      "indigo",
+      "ink",
+      "prussian",
+      "vermillion",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yellow"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Base",
+      "Clips",
+      "Frame",
+      "Sheets"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7896,
+    "reimport": {
+      "glb": 6516,
+      "fbx": 6516,
+      "obj": 6516
+    },
+    "obj_tris": 6516,
+    "bbox_min": [
+      -0.64,
+      -0.21,
+      0.0
+    ],
+    "bbox_max": [
+      0.64,
+      0.21,
+      1.465
+    ]
+  },
+  {
+    "slug": "brush-and-paste-brush-set",
+    "name_zh": "刷子与糊刷组",
+    "name_en": "Brush and Paste Brush Set",
+    "category": "工具",
+    "appearance": "木座上插着圆刷与宽幅糊刷，前方陶碗盛着浆糊，旁边放试刷纸。",
+    "dimensions": {
+      "x": 0.48,
+      "y": 0.2274,
+      "z": 0.24,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      480.0,
+      240.0,
+      227.4
+    ],
+    "vertices": 1716,
+    "triangles": 3340,
+    "materials": [
+      "bamboo",
+      "brass",
+      "ceramic",
+      "ink",
+      "paste",
+      "washi",
+      "wood",
+      "wood_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Brushes",
+      "Hake",
+      "Paste",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8192,
+    "reimport": {
+      "glb": 3340,
+      "fbx": 3340,
+      "obj": 3340
+    },
+    "obj_tris": 3340,
+    "bbox_min": [
+      -0.24,
+      -0.12,
+      0.0
+    ],
+    "bbox_max": [
+      0.24,
+      0.12,
+      0.2274
+    ]
+  },
+  {
+    "slug": "finished-ukiyo-e-display-rack",
+    "name_zh": "成品浮世绘展示架",
+    "name_en": "Finished Ukiyo-e Display Rack",
+    "category": "展示",
+    "appearance": "双层木展示架上立着六幅成品浮世绘，画面用旭日、富士与波浪色块表示。",
+    "dimensions": {
+      "x": 1.18,
+      "y": 1.505,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1180.0,
+      360.0,
+      1505.0
+    ],
+    "vertices": 4542,
+    "triangles": 8964,
+    "materials": [
+      "green",
+      "indigo",
+      "ink",
+      "prussian",
+      "vermillion",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yellow"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Base",
+      "Frame",
+      "Prints",
+      "Shelf"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.787,
+    "reimport": {
+      "glb": 8964,
+      "fbx": 8964,
+      "obj": 8964
+    },
+    "obj_tris": 8964,
+    "bbox_min": [
+      -0.59,
+      -0.18,
+      0.0
+    ],
+    "bbox_max": [
+      0.59,
+      0.18,
+      1.505
+    ]
+  },
+  {
+    "slug": "printer-low-stool",
+    "name_zh": "印刷工矮凳",
+    "name_en": "Printer Low Stool",
+    "category": "家具",
+    "appearance": "四腿矮凳铺着靛蓝坐垫，旁边小托盘放着马连与颜料碟，方便坐姿摺り。",
+    "dimensions": {
+      "x": 0.55,
+      "y": 0.4,
+      "z": 0.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      550.0,
+      400.0,
+      400.0
+    ],
+    "vertices": 2316,
+    "triangles": 4580,
+    "materials": [
+      "bamboo",
+      "bamboo_d",
+      "ceramic",
+      "cushion",
+      "indigo",
+      "rope",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Cushion",
+      "Legs",
+      "Seat",
+      "Stretch",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8029,
+    "reimport": {
+      "glb": 4580,
+      "fbx": 4580,
+      "obj": 4580
+    },
+    "obj_tris": 4580,
+    "bbox_min": [
+      -0.275,
+      -0.2,
+      0.0
+    ],
+    "bbox_max": [
+      0.275,
+      0.2,
+      0.4
+    ]
+  },
+  {
+    "slug": "color-mixing-dish-set",
+    "name_zh": "调色碟组",
+    "name_en": "Color Mixing Dish Set",
+    "category": "颜料",
+    "appearance": "木托盘上摆着七只陶碟，分盛靛蓝、普鲁士蓝、朱红、黄、绿、墨与浆糊，旁有墨条与细刷。",
+    "dimensions": {
+      "x": 0.64,
+      "y": 0.1616,
+      "z": 0.42,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      640.0,
+      420.0,
+      161.6
+    ],
+    "vertices": 2148,
+    "triangles": 4216,
+    "materials": [
+      "bamboo",
+      "brass",
+      "ceramic",
+      "green",
+      "indigo",
+      "ink",
+      "paste",
+      "prussian",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "yellow"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Brush",
+      "Dishes",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.8318,
+    "reimport": {
+      "glb": 4216,
+      "fbx": 4216,
+      "obj": 4216
+    },
+    "obj_tris": 4216,
+    "bbox_min": [
+      -0.32,
+      -0.21,
+      0.0
+    ],
+    "bbox_max": [
+      0.32,
+      0.21,
+      0.1616
+    ]
+  },
+  {
+    "slug": "workshop-wooden-counter",
+    "name_zh": "工坊木柜台",
+    "name_en": "Workshop Wooden Counter",
+    "category": "店铺",
+    "appearance": "木柜台正面有三只抽屉与一扇柜门，台面上立着两幅浮世绘、纸叠与一盏暖光小灯。",
+    "dimensions": {
+      "x": 1.56,
+      "y": 1.25,
+      "z": 0.7,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1560.0,
+      700.0,
+      1250.0
+    ],
+    "vertices": 2077,
+    "triangles": 4078,
+    "materials": [
+      "brass",
+      "glow",
+      "indigo",
+      "ink",
+      "prussian",
+      "vermillion",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Body",
+      "Display",
+      "Door",
+      "Drawers",
+      "Plinth",
+      "Top"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7733,
+    "reimport": {
+      "glb": 4078,
+      "fbx": 4078,
+      "obj": 4078
+    },
+    "obj_tris": 4078,
+    "bbox_min": [
+      -0.78,
+      -0.35,
+      0.0
+    ],
+    "bbox_max": [
+      0.78,
+      0.35,
+      1.25
+    ]
+  },
+  {
+    "slug": "print-shop-facade",
+    "name_zh": "版画店铺门面",
+    "name_en": "Print Shop Facade",
+    "category": "建筑",
+    "appearance": "木构店铺门面挂着暖帘与两幅浮世绘，两侧纸灯笼发光，门内可见柜台与石阶。",
+    "dimensions": {
+      "x": 2.34,
+      "y": 1.96,
+      "z": 1.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      2340.0,
+      1400.0,
+      1960.0
+    ],
+    "vertices": 2982,
+    "triangles": 5840,
+    "materials": [
+      "glow",
+      "indigo",
+      "ink",
+      "noren",
+      "plaster",
+      "prussian",
+      "rope",
+      "stone",
+      "vermillion",
+      "washi",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yellow"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Beam",
+      "Counter",
+      "Floor",
+      "Frame",
+      "Hangers",
+      "Lantern",
+      "Noren",
+      "Prints",
+      "Roof",
+      "Sign",
+      "Step",
+      "Wall"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7626,
+    "reimport": {
+      "glb": 5840,
+      "fbx": 5840,
+      "obj": 5840
+    },
+    "obj_tris": 5840,
+    "bbox_min": [
+      -1.17,
+      -0.7,
+      0.0
+    ],
+    "bbox_max": [
+      1.17,
+      0.7,
+      1.96
+    ]
+  },
+  {
+    "slug": "finished-print-packing-crate",
+    "name_zh": "成品版画包装箱",
+    "name_en": "Finished Print Packing Crate",
+    "category": "包装",
+    "appearance": "木箱盖斜开，箱内叠着成品版画与包装纸，箱口绕着麻绳，面上贴朱红标签。",
+    "dimensions": {
+      "x": 0.74,
+      "y": 0.6916,
+      "z": 0.706,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      740.0,
+      706.0,
+      691.6
+    ],
+    "vertices": 1972,
+    "triangles": 3872,
+    "materials": [
+      "prussian",
+      "rope",
+      "vermillion",
+      "washi",
+      "washi_d",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Crate",
+      "Label",
+      "Lid",
+      "Prints",
+      "Rope",
+      "Wrap"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7786,
+    "reimport": {
+      "glb": 3872,
+      "fbx": 3872,
+      "obj": 3872
+    },
+    "obj_tris": 3872,
+    "bbox_min": [
+      -0.37,
+      -0.353,
+      0.0
+    ],
+    "bbox_max": [
+      0.37,
+      0.353,
+      0.6916
+    ]
+  }
+]
