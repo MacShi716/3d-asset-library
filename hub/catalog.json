@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T13:38:54.000Z",
+  "generatedAt": "2026-12-21T13:42:03.138Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 144,
-  "modelCount": 2076,
+  "packCount": 145,
+  "modelCount": 2092,
   "formatTotals": {
-    "glb": 2076,
+    "glb": 2092,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1794,
-    "obj": 1794
+    "fbx": 1810,
+    "obj": 1810
   },
   "packs": [
     {
@@ -80391,6 +80391,633 @@
             "fbx": 156572,
             "obj": 246734,
             "mtl": 1855
+          }
+        }
+      ]
+    },
+    {
+      "id": "mongolian-ger-nomad-camp-pack",
+      "name": "蒙古包游牧营地 3D 资产包",
+      "nameEn": "Mongolian Ger Nomad Camp 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 21:36 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 114516,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "mongolian-ger-nomad-camp-pack/felt-ger-painted-door",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "felt-ger-painted-door",
+          "name": "彩绘木门羊毛毡蒙古包",
+          "nameEn": "Felt Ger with Painted Wooden Door",
+          "description": "彩绘木门羊毛毡蒙古包（Felt Ger with Painted Wooden Door）：圆形羊毛毡帐壁配赭色毡裙与三道毛绳箍，正面红框彩绘木门、黄铜门钮与木门槛，锥形白毡顶露出椽杆，顶部木制天窗圈与辐条，四周拉绳固定地钉。静态模型，6 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5826.2,
+            "y": 5889.3,
+            "z": 2595.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10644,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/felt-ger-painted-door/felt-ger-painted-door.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/felt-ger-painted-door/felt-ger-painted-door.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/felt-ger-painted-door/felt-ger-painted-door.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/felt-ger-painted-door/felt-ger-painted-door.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/felt-ger-painted-door/felt-ger-painted-door.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 433380,
+            "fbx": 280924,
+            "obj": 947035,
+            "mtl": 2777
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/ger-interior-stove-beds",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "ger-interior-stove-beds",
+          "name": "蒙古包内景火炉与木床",
+          "nameEn": "Ger Interior with Stove and Beds",
+          "description": "蒙古包内景火炉与木床（Ger Interior with Stove and Beds）：剖开的圆形木地板与后侧毡墙格栅，中央铸铁圆炉配发光炉口、铜壶与通顶烟囱，两侧木床铺白毡与蓝红毛毯，前方矮桌摆奶茶碗，后方彩绘木箱，双红柱托起天窗椽架。静态模型，6 个部件、19 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4800.0,
+            "y": 4977.2,
+            "z": 2420.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/ger-interior-stove-beds/ger-interior-stove-beds.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/ger-interior-stove-beds/ger-interior-stove-beds.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/ger-interior-stove-beds/ger-interior-stove-beds.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/ger-interior-stove-beds/ger-interior-stove-beds.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/ger-interior-stove-beds/ger-interior-stove-beds.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 421124,
+            "fbx": 302428,
+            "obj": 973429,
+            "mtl": 3496
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/cast-iron-stove-chimney",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "cast-iron-stove-chimney",
+          "name": "铸铁圆炉与烟囱",
+          "nameEn": "Cast-Iron Stove with Chimney",
+          "description": "铸铁圆炉与烟囱（Cast-Iron Stove with Chimney）：四脚铸铁圆炉配炉门与发光炭火，炉顶坐铜壶，竖直烟囱经弯头折向一侧，旁置拨火棍、木柄煤铲与短柴。静态模型，5 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1038.4,
+            "y": 620.0,
+            "z": 2235.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/cast-iron-stove-chimney/cast-iron-stove-chimney.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/cast-iron-stove-chimney/cast-iron-stove-chimney.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/cast-iron-stove-chimney/cast-iron-stove-chimney.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/cast-iron-stove-chimney/cast-iron-stove-chimney.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/cast-iron-stove-chimney/cast-iron-stove-chimney.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308892,
+            "fbx": 241484,
+            "obj": 786897,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/painted-wooden-chest",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "painted-wooden-chest",
+          "name": "彩绘木质衣箱",
+          "nameEn": "Painted Wooden Storage Chest",
+          "description": "彩绘木质衣箱（Painted Wooden Storage Chest）：朱红箱体配金边与彩绘方格，正面黄铜锁扣与环柄，箱盖绘蓝底金十字纹，盖上放奶茶碗与蓝毡巾，深色木底座。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 690.0,
+            "z": 740.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3856,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/painted-wooden-chest/painted-wooden-chest.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/painted-wooden-chest/painted-wooden-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/painted-wooden-chest/painted-wooden-chest.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/painted-wooden-chest/painted-wooden-chest.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/painted-wooden-chest/painted-wooden-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 150408,
+            "fbx": 113548,
+            "obj": 302380,
+            "mtl": 2057
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/low-carved-table-milk-tea",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "low-carved-table-milk-tea",
+          "name": "雕边矮桌与奶茶碗",
+          "nameEn": "Low Carved Table with Milk Tea Bowls",
+          "description": "雕边矮桌与奶茶碗（Low Carved Table with Milk Tea Bowls）：浅木矮桌前沿红底金格雕边，桌面五只木碗盛奶茶，中央铜壶配黄铜盖，一侧蓝漆保温瓶，木盘上放白色奶豆腐。静态模型，5 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 720.0,
+            "z": 523.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10816,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/low-carved-table-milk-tea/low-carved-table-milk-tea.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/low-carved-table-milk-tea/low-carved-table-milk-tea.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/low-carved-table-milk-tea/low-carved-table-milk-tea.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/low-carved-table-milk-tea/low-carved-table-milk-tea.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/low-carved-table-milk-tea/low-carved-table-milk-tea.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 339320,
+            "fbx": 264108,
+            "obj": 867612,
+            "mtl": 2404
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/felt-rug-stack",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "felt-rug-stack",
+          "name": "羊毛毡毯叠与卷毯",
+          "nameEn": "Stacked Felt Rugs with Rolled Rug",
+          "description": "羊毛毡毯叠与卷毯（Stacked Felt Rugs with Rolled Rug）：深色木托板上叠放多层彩边羊毛毡毯，顶层白毡四角蓝饰，上面横放一卷红毡毯并以麻绳捆扎。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1620.0,
+            "y": 1120.0,
+            "z": 427.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/felt-rug-stack/felt-rug-stack.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/felt-rug-stack/felt-rug-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/felt-rug-stack/felt-rug-stack.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/felt-rug-stack/felt-rug-stack.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/felt-rug-stack/felt-rug-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189744,
+            "fbx": 135420,
+            "obj": 392943,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/horse-saddle-tack-stand",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "horse-saddle-tack-stand",
+          "name": "马鞍与挽具木架",
+          "nameEn": "Horse Saddle and Tack Stand",
+          "description": "马鞍与挽具木架（Horse Saddle and Tack Stand）：木底座斜撑立柱托起横梁，梁上放鞍垫与块面马鞍，两侧垂挂铁马镫，侧架挂皮质笼头与缰绳。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 490.0,
+            "z": 1400.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6992,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/horse-saddle-tack-stand/horse-saddle-tack-stand.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/horse-saddle-tack-stand/horse-saddle-tack-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/horse-saddle-tack-stand/horse-saddle-tack-stand.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/horse-saddle-tack-stand/horse-saddle-tack-stand.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/horse-saddle-tack-stand/horse-saddle-tack-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226880,
+            "fbx": 185308,
+            "obj": 536579,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/hitching-post-with-rope",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "hitching-post-with-rope",
+          "name": "拴马桩与盘绳",
+          "nameEn": "Hitching Post with Coiled Rope",
+          "description": "拴马桩与盘绳（Hitching Post with Coiled Rope）：石座木桩配上下铁箍与铁环，桩身缠绕麻绳并垂下一截，地面盘绳，旁放拴马石坠与短木橛。静态模型，4 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "装备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 849.6,
+            "y": 695.6,
+            "z": 1430.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/hitching-post-with-rope/hitching-post-with-rope.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/hitching-post-with-rope/hitching-post-with-rope.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/hitching-post-with-rope/hitching-post-with-rope.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/hitching-post-with-rope/hitching-post-with-rope.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/hitching-post-with-rope/hitching-post-with-rope.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161276,
+            "fbx": 137228,
+            "obj": 372583,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/wooden-ox-cart",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "wooden-ox-cart",
+          "name": "木制勒勒车",
+          "nameEn": "Wooden Ox Cart",
+          "description": "木制勒勒车（Wooden Ox Cart）：浅木车厢配两侧挡板，双辕向前伸出并带横梁铁环，大木轮包铁瓦与辐条，车厢内放奶桶与毡包。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1760.0,
+            "y": 3582.0,
+            "z": 1183.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3736,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/wooden-ox-cart/wooden-ox-cart.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/wooden-ox-cart/wooden-ox-cart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/wooden-ox-cart/wooden-ox-cart.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/wooden-ox-cart/wooden-ox-cart.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/wooden-ox-cart/wooden-ox-cart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158860,
+            "fbx": 116684,
+            "obj": 314872,
+            "mtl": 1310
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/milk-churn-and-buckets",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "milk-churn-and-buckets",
+          "name": "搅奶桶与奶桶组",
+          "nameEn": "Milk Churn and Bucket Set",
+          "description": "搅奶桶与奶桶组（Milk Churn and Bucket Set）：高身木箍搅奶桶插着木杵，旁置带提梁的木桶与铁皮奶桶，另有铜盖小奶罐、木托盘与圆形奶饼。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 967.9,
+            "y": 815.0,
+            "z": 995.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10760,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/milk-churn-and-buckets/milk-churn-and-buckets.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/milk-churn-and-buckets/milk-churn-and-buckets.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/milk-churn-and-buckets/milk-churn-and-buckets.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/milk-churn-and-buckets/milk-churn-and-buckets.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/milk-churn-and-buckets/milk-churn-and-buckets.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 321204,
+            "fbx": 263564,
+            "obj": 855460,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/airag-leather-bag-paddle",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "airag-leather-bag-paddle",
+          "name": "马奶酒皮囊与搅棒",
+          "nameEn": "Airag Leather Bag with Paddle",
+          "description": "马奶酒皮囊与搅棒（Airag Leather Bag with Paddle）：木座上立锥形皮囊，囊身两道绳箍与缝线，顶部木塞，右侧立长柄搅棒，左侧小几放花纹木碗。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 890.0,
+            "y": 640.0,
+            "z": 1246.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/airag-leather-bag-paddle/airag-leather-bag-paddle.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/airag-leather-bag-paddle/airag-leather-bag-paddle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/airag-leather-bag-paddle/airag-leather-bag-paddle.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/airag-leather-bag-paddle/airag-leather-bag-paddle.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/airag-leather-bag-paddle/airag-leather-bag-paddle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 316180,
+            "fbx": 283340,
+            "obj": 865285,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/felt-drying-frame",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "felt-drying-frame",
+          "name": "羊毛毡晾晒木架",
+          "nameEn": "Felt Drying Frame",
+          "description": "羊毛毡晾晒木架（Felt Drying Frame）：四柱木框拉绳固定地钉，框上晾挂两大幅白毡，横杆压条，地面放卷起的蓝毡与白毡及一只木碗。静态模型，5 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2340.0,
+            "y": 820.0,
+            "z": 1555.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3236,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/felt-drying-frame/felt-drying-frame.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/felt-drying-frame/felt-drying-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/felt-drying-frame/felt-drying-frame.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/felt-drying-frame/felt-drying-frame.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/felt-drying-frame/felt-drying-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135964,
+            "fbx": 111868,
+            "obj": 268949,
+            "mtl": 1860
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/firewood-dung-fuel-pile",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "firewood-dung-fuel-pile",
+          "name": "柴薪与干粪燃料堆",
+          "nameEn": "Firewood and Dried Dung Fuel Pile",
+          "description": "柴薪与干粪燃料堆（Firewood and Dried Dung Fuel Pile）：木框内码放深浅相间的圆木柴，右侧叠放扁圆干粪饼，框后靠着藤篮，地面放绳圈。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "燃料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1632.0,
+            "y": 885.3,
+            "z": 500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/firewood-dung-fuel-pile/firewood-dung-fuel-pile.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/firewood-dung-fuel-pile/firewood-dung-fuel-pile.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/firewood-dung-fuel-pile/firewood-dung-fuel-pile.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/firewood-dung-fuel-pile/firewood-dung-fuel-pile.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/firewood-dung-fuel-pile/firewood-dung-fuel-pile.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 148448,
+            "fbx": 107932,
+            "obj": 283015,
+            "mtl": 1298
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/camp-lantern-on-post",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "camp-lantern-on-post",
+          "name": "营地灯柱与玻璃马灯",
+          "nameEn": "Camp Lantern on a Wooden Post",
+          "description": "营地灯柱与玻璃马灯（Camp Lantern on a Wooden Post）：石座木柱伸出横臂，吊挂铁皮顶盖玻璃马灯，灯芯自发光，柱身钉红漆木牌，柱脚放绳圈。静态模型，4 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 667.2,
+            "y": 415.7,
+            "z": 2075.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/camp-lantern-on-post/camp-lantern-on-post.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/camp-lantern-on-post/camp-lantern-on-post.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/camp-lantern-on-post/camp-lantern-on-post.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/camp-lantern-on-post/camp-lantern-on-post.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/camp-lantern-on-post/camp-lantern-on-post.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 230472,
+            "fbx": 197116,
+            "obj": 590848,
+            "mtl": 2021
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/sheep-pen-fence-section",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "sheep-pen-fence-section",
+          "name": "羊圈木栅栏段",
+          "nameEn": "Sheep Pen Fence Section",
+          "description": "羊圈木栅栏段（Sheep Pen Fence Section）：石础木桩之间架三道横杆，中央木板门配铁环拉手与门闩，右侧木槽盛半透明饮水，左侧短桩系绳。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "围栏",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2460.0,
+            "y": 678.7,
+            "z": 1205.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/sheep-pen-fence-section/sheep-pen-fence-section.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/sheep-pen-fence-section/sheep-pen-fence-section.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/sheep-pen-fence-section/sheep-pen-fence-section.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/sheep-pen-fence-section/sheep-pen-fence-section.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/sheep-pen-fence-section/sheep-pen-fence-section.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 146620,
+            "fbx": 114316,
+            "obj": 284877,
+            "mtl": 1660
+          }
+        },
+        {
+          "id": "mongolian-ger-nomad-camp-pack/deel-clothing-rack",
+          "packId": "mongolian-ger-nomad-camp-pack",
+          "packName": "蒙古包游牧营地 3D 资产包",
+          "slug": "deel-clothing-rack",
+          "name": "蒙古袍挂架",
+          "nameEn": "Deel Clothing Rack",
+          "description": "蒙古袍挂架（Deel Clothing Rack）：木架横杆挂蓝、红、绿三件交领蒙古袍并束金腰带，杆上挂皮环，顶上放毡帽与蓝帽，架侧立木杖，底座放靴子。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与马灯火焰为自发光 KHR_materials_emissive_strength，灯罩玻璃与饮水槽水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 420.0,
+            "z": 1740.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../mongolian-ger-nomad-camp-pack/models/deel-clothing-rack/deel-clothing-rack.png",
+          "formats": {
+            "glb": "../mongolian-ger-nomad-camp-pack/models/deel-clothing-rack/deel-clothing-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../mongolian-ger-nomad-camp-pack/models/deel-clothing-rack/deel-clothing-rack.fbx",
+            "obj": "../mongolian-ger-nomad-camp-pack/models/deel-clothing-rack/deel-clothing-rack.obj",
+            "mtl": "../mongolian-ger-nomad-camp-pack/models/deel-clothing-rack/deel-clothing-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 311360,
+            "fbx": 267564,
+            "obj": 796282,
+            "mtl": 2774
           }
         }
       ]
