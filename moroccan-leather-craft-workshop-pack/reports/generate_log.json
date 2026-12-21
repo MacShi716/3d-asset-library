@@ -1,0 +1,1616 @@
+[
+  {
+    "slug": "leather-dye-vat-set",
+    "name_zh": "皮革染缸组",
+    "name_en": "Leather Dye Vat Set",
+    "category": "染制",
+    "appearance": "石台上立着四口石灰染缸，分别盛藏红花黄、罂粟红、靛蓝与薄荷绿染液，缸沿有木桨，旁边有石灰桶与木勺。",
+    "dimensions": {
+      "x": 1.46,
+      "y": 0.8082,
+      "z": 1.1,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1460.0,
+      1100.0,
+      808.2
+    ],
+    "vertices": 2236,
+    "triangles": 4392,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "lime",
+      "plaster",
+      "stone"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "blade",
+      "lime",
+      "lime_bucket",
+      "liquid",
+      "paddle",
+      "plinth",
+      "rim",
+      "scoop",
+      "vat"
+    ],
+    "bbox_min_blender": [
+      -0.73,
+      -0.55,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.73,
+      0.55,
+      0.8082
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-dye-vat-set/leather-dye-vat-set.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4392,
+      "fbx_triangles": 4392,
+      "obj_triangles": 4392,
+      "obj_reimport_triangles": 4392,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7798,
+      "bbox_min": [
+        -0.73,
+        -0.55,
+        0.0
+      ],
+      "bbox_max": [
+        0.73,
+        0.55,
+        0.8082
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "tanning-wooden-trough",
+    "name_zh": "鞣制木槽",
+    "name_en": "Tanning Wooden Trough",
+    "category": "鞣制",
+    "appearance": "长木鞣槽盛着鞣液，一张生皮搭在前沿，后方有晾杆，槽边放刮刀与压石。",
+    "dimensions": {
+      "x": 1.52,
+      "y": 0.81,
+      "z": 0.6275,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1520.0,
+      627.5,
+      810.0
+    ],
+    "vertices": 1764,
+    "triangles": 3468,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_henna",
+      "iron",
+      "leather",
+      "leather_n",
+      "stone"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "base",
+      "beam",
+      "floor",
+      "handle",
+      "hide",
+      "hide_fold",
+      "liquor",
+      "post_l",
+      "post_r",
+      "scraper",
+      "wall_b",
+      "wall_f"
+    ],
+    "bbox_min_blender": [
+      -0.76,
+      -0.3138,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.76,
+      0.3137,
+      0.81
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/tanning-wooden-trough/tanning-wooden-trough.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3468,
+      "fbx_triangles": 3468,
+      "obj_triangles": 3468,
+      "obj_reimport_triangles": 3468,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7713,
+      "bbox_min": [
+        -0.76,
+        -0.3138,
+        0.0
+      ],
+      "bbox_max": [
+        0.76,
+        0.3137,
+        0.81
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "leather-drying-rack",
+    "name_zh": "皮革晾晒架",
+    "name_en": "Leather Drying Rack",
+    "category": "晾置",
+    "appearance": "双柱木架上下两层用铜钉挂着黄、本色、红、蓝、绿等染色皮张。",
+    "dimensions": {
+      "x": 1.36,
+      "y": 1.72,
+      "z": 0.46,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1360.0,
+      460.0,
+      1720.0
+    ],
+    "vertices": 1780,
+    "triangles": 3448,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "dye_henna",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "foot_l",
+      "foot_r",
+      "hide",
+      "lower",
+      "mid",
+      "peg",
+      "post_l",
+      "post_r",
+      "strap",
+      "top"
+    ],
+    "bbox_min_blender": [
+      -0.68,
+      -0.23,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.68,
+      0.23,
+      1.72
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drying-rack/leather-drying-rack.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3448,
+      "fbx_triangles": 3448,
+      "obj_triangles": 3448,
+      "obj_reimport_triangles": 3448,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7769,
+      "bbox_min": [
+        -0.68,
+        -0.23,
+        0.0
+      ],
+      "bbox_max": [
+        0.68,
+        0.23,
+        1.72
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "skiving-workbench",
+    "name_zh": "削皮工作台",
+    "name_en": "Skiving Workbench",
+    "category": "家具",
+    "appearance": "削皮台上铺着待削皮料与皮条，放着削皮刀、磨石，下层搁板有砧板与油罐。",
+    "dimensions": {
+      "x": 1.36,
+      "y": 0.93,
+      "z": 0.7,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1360.0,
+      700.0,
+      930.0
+    ],
+    "vertices": 1796,
+    "triangles": 3536,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "ceramic",
+      "iron",
+      "leather",
+      "leather_n",
+      "stone"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "apron",
+      "board",
+      "hide",
+      "khandle",
+      "knife",
+      "leg",
+      "oil",
+      "shelf",
+      "stone",
+      "strip",
+      "top"
+    ],
+    "bbox_min_blender": [
+      -0.68,
+      -0.35,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.68,
+      0.35,
+      0.93
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/skiving-workbench/skiving-workbench.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3536,
+      "fbx_triangles": 3536,
+      "obj_triangles": 3536,
+      "obj_reimport_triangles": 3536,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7749,
+      "bbox_min": [
+        -0.68,
+        -0.35,
+        0.0
+      ],
+      "bbox_max": [
+        0.68,
+        0.35,
+        0.93
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "embossing-stamp-tool-set",
+    "name_zh": "压花模具与工具组",
+    "name_en": "Embossing Stamp and Tool Set",
+    "category": "工具",
+    "appearance": "木托盘里立着七枚铜压花模，旁边有木槌与已压出纹样的皮样。",
+    "dimensions": {
+      "x": 0.78,
+      "y": 0.151,
+      "z": 0.46,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      780.0,
+      460.0,
+      151.0
+    ],
+    "vertices": 1768,
+    "triangles": 3444,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "dye_poppy",
+      "leather",
+      "zellige_gold"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "face",
+      "mallet_handle",
+      "mallet_head",
+      "motif",
+      "rim_b",
+      "rim_f",
+      "rim_l",
+      "rim_r",
+      "sample",
+      "stamp",
+      "tray"
+    ],
+    "bbox_min_blender": [
+      -0.39,
+      -0.23,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.39,
+      0.23,
+      0.151
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/embossing-stamp-tool-set/embossing-stamp-tool-set.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3444,
+      "fbx_triangles": 3444,
+      "obj_triangles": 3444,
+      "obj_reimport_triangles": 3444,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7961,
+      "bbox_min": [
+        -0.39,
+        -0.23,
+        0.0
+      ],
+      "bbox_max": [
+        0.39,
+        0.23,
+        0.151
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "leather-stitching-pony-stool",
+    "name_zh": "缝皮马鞍夹凳",
+    "name_en": "Leather Stitching Pony Stool",
+    "category": "家具",
+    "appearance": "木凳上装着马鞍式缝皮夹，夹着皮片，座面上有锥子、蜡线团与针盒。",
+    "dimensions": {
+      "x": 0.42,
+      "y": 0.77,
+      "z": 0.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      420.0,
+      400.0,
+      770.0
+    ],
+    "vertices": 1760,
+    "triangles": 3464,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "iron",
+      "leather",
+      "leather_d",
+      "thread"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "awl",
+      "jaw_l",
+      "jaw_r",
+      "knob",
+      "leather",
+      "leg",
+      "needle_case",
+      "screw",
+      "seat",
+      "stretcher",
+      "thread"
+    ],
+    "bbox_min_blender": [
+      -0.21,
+      -0.2,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.21,
+      0.2,
+      0.77
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-stitching-pony-stool/leather-stitching-pony-stool.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3464,
+      "fbx_triangles": 3464,
+      "obj_triangles": 3464,
+      "obj_reimport_triangles": 3464,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7818,
+      "bbox_min": [
+        -0.21,
+        -0.2,
+        0.0
+      ],
+      "bbox_max": [
+        0.21,
+        0.2,
+        0.77
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "dyed-leather-roll-rack",
+    "name_zh": "彩染皮卷架",
+    "name_en": "Dyed Leather Roll Rack",
+    "category": "坯料",
+    "appearance": "三层木架上横放九卷彩染皮革，颜色包括黄、红、蓝、绿、本色与深褐。",
+    "dimensions": {
+      "x": 1.2,
+      "y": 1.385,
+      "z": 0.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1200.0,
+      400.0,
+      1385.0
+    ],
+    "vertices": 1856,
+    "triangles": 3588,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_henna",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d",
+      "leather_n"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "base",
+      "core",
+      "roll",
+      "shelf",
+      "side_l",
+      "side_r",
+      "top"
+    ],
+    "bbox_min_blender": [
+      -0.6,
+      -0.2,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.6,
+      0.2,
+      1.385
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/dyed-leather-roll-rack/dyed-leather-roll-rack.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3588,
+      "fbx_triangles": 3588,
+      "obj_triangles": 3588,
+      "obj_reimport_triangles": 3588,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7531,
+      "bbox_min": [
+        -0.6,
+        -0.2,
+        0.0
+      ],
+      "bbox_max": [
+        0.6,
+        0.2,
+        1.385
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "natural-dye-jars",
+    "name_zh": "天然染料坛",
+    "name_en": "Natural Dye Jars",
+    "category": "原料",
+    "appearance": "木座上摆着七只陶坛，坛口露出黄、红、蓝、绿、褐染料与石灰，旁边有小碟与木勺。",
+    "dimensions": {
+      "x": 1.1117,
+      "y": 0.415,
+      "z": 0.6382,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1111.7,
+      638.2,
+      415.0
+    ],
+    "vertices": 1844,
+    "triangles": 3532,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "ceramic",
+      "ceramic_w",
+      "dye_henna",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "lime"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "band",
+      "base",
+      "bowl_a",
+      "bowl_b",
+      "jar",
+      "lid",
+      "neck",
+      "pigment",
+      "scoop"
+    ],
+    "bbox_min_blender": [
+      -0.5559,
+      -0.3191,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.5559,
+      0.3191,
+      0.415
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/natural-dye-jars/natural-dye-jars.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3532,
+      "fbx_triangles": 3532,
+      "obj_triangles": 3532,
+      "obj_reimport_triangles": 3532,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7949,
+      "bbox_min": [
+        -0.5559,
+        -0.3191,
+        0.0
+      ],
+      "bbox_max": [
+        0.5559,
+        0.3191,
+        0.415
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "leather-cutting-table",
+    "name_zh": "皮具裁剪台",
+    "name_en": "Leather Cutting Table",
+    "category": "家具",
+    "appearance": "裁剪台上铺着整张皮料与纸样，放着裁刀、铜尺与压石，下层有边角料。",
+    "dimensions": {
+      "x": 1.5,
+      "y": 0.96,
+      "z": 0.82,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1500.0,
+      820.0,
+      960.0
+    ],
+    "vertices": 1792,
+    "triangles": 3528,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "iron",
+      "leather",
+      "leather_n",
+      "paper",
+      "stone"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "hide",
+      "khandle",
+      "knife",
+      "leg",
+      "offcut",
+      "pattern",
+      "ruler",
+      "shelf",
+      "top",
+      "weight_a",
+      "weight_b"
+    ],
+    "bbox_min_blender": [
+      -0.75,
+      -0.41,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.75,
+      0.41,
+      0.96
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-cutting-table/leather-cutting-table.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3528,
+      "fbx_triangles": 3528,
+      "obj_triangles": 3528,
+      "obj_reimport_triangles": 3528,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7737,
+      "bbox_min": [
+        -0.75,
+        -0.41,
+        0.0
+      ],
+      "bbox_max": [
+        0.75,
+        0.41,
+        0.96
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "brass-stud-buckle-tool-box",
+    "name_zh": "铜钉与搭扣工具盒",
+    "name_en": "Brass Stud and Buckle Tool Box",
+    "category": "工具",
+    "appearance": "开盖分格木盒里放着铜钉、铜搭扣、冲子与小锤。",
+    "dimensions": {
+      "x": 0.62,
+      "y": 0.4816,
+      "z": 0.5751,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      620.0,
+      575.1,
+      481.6
+    ],
+    "vertices": 1800,
+    "triangles": 3476,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "iron"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "base",
+      "buckle",
+      "div_x",
+      "div_y",
+      "hammer_h",
+      "hammer_head",
+      "lid",
+      "punch",
+      "stud",
+      "wall_b",
+      "wall_f",
+      "wall_l"
+    ],
+    "bbox_min_blender": [
+      -0.31,
+      -0.2875,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.31,
+      0.2875,
+      0.4816
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3476,
+      "fbx_triangles": 3476,
+      "obj_triangles": 3476,
+      "obj_reimport_triangles": 3476,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7392,
+      "bbox_min": [
+        -0.31,
+        -0.2875,
+        0.0
+      ],
+      "bbox_max": [
+        0.31,
+        0.2875,
+        0.4816
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "babouche-slipper-display-rack",
+    "name_zh": "摩洛哥皮拖鞋展示架",
+    "name_en": "Moroccan Babouche Slipper Display Rack",
+    "category": "陈列",
+    "appearance": "三层木架上陈列十二双尖头摩洛哥皮拖鞋，鞋面有黄、红、蓝、绿等染色。",
+    "dimensions": {
+      "x": 1.16,
+      "y": 1.325,
+      "z": 0.4,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1160.0,
+      400.0,
+      1325.0
+    ],
+    "vertices": 2744,
+    "triangles": 5268,
+    "materials": [
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_henna",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "bab__heel",
+      "bab__sole",
+      "bab__toe",
+      "bab__vamp",
+      "base",
+      "shelf_.",
+      "side_l",
+      "side_r",
+      "top"
+    ],
+    "bbox_min_blender": [
+      -0.58,
+      -0.2,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.58,
+      0.2,
+      1.325
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/babouche-slipper-display-rack/babouche-slipper-display-rack.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 5268,
+      "fbx_triangles": 5268,
+      "obj_triangles": 5268,
+      "obj_reimport_triangles": 5268,
+      "degenerate_faces": 0,
+      "preview_luma": 0.754,
+      "bbox_min": [
+        -0.58,
+        -0.2,
+        0.0
+      ],
+      "bbox_max": [
+        0.58,
+        0.2,
+        1.325
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "handmade-leather-bag-rack",
+    "name_zh": "手工皮包成品架",
+    "name_en": "Handmade Leather Bag Rack",
+    "category": "陈列",
+    "appearance": "横杆上挂着四只手工皮包，下层搁板放着皮袋与小袋。",
+    "dimensions": {
+      "x": 1.2,
+      "y": 1.485,
+      "z": 0.42,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1200.0,
+      420.0,
+      1485.0
+    ],
+    "vertices": 1768,
+    "triangles": 3444,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_indigo",
+      "dye_mint",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "bag__body",
+      "bag__flap",
+      "bag__ring",
+      "bag__strap",
+      "base",
+      "hook",
+      "post_l",
+      "post_r",
+      "pouch_a",
+      "pouch_b",
+      "rail",
+      "shelf"
+    ],
+    "bbox_min_blender": [
+      -0.6,
+      -0.21,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.6,
+      0.21,
+      1.485
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/handmade-leather-bag-rack/handmade-leather-bag-rack.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3444,
+      "fbx_triangles": 3444,
+      "obj_triangles": 3444,
+      "obj_reimport_triangles": 3444,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7692,
+      "bbox_min": [
+        -0.6,
+        -0.21,
+        0.0
+      ],
+      "bbox_max": [
+        0.6,
+        0.21,
+        1.485
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "leather-drum-cushion-display",
+    "name_zh": "皮鼓与坐垫陈列台",
+    "name_en": "Leather Drum and Cushion Display",
+    "category": "陈列",
+    "appearance": "矮台上陈列皮面鼓与三只彩染皮坐垫，坐垫上有几何纹样色块。",
+    "dimensions": {
+      "x": 1.2,
+      "y": 0.4452,
+      "z": 0.62,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1200.0,
+      620.0,
+      445.2
+    ],
+    "vertices": 1744,
+    "triangles": 3420,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_indigo",
+      "dye_poppy",
+      "dye_saffron",
+      "leather_n",
+      "thread",
+      "zellige",
+      "zellige_gold"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "cush_a",
+      "cush_b",
+      "cush_c",
+      "drum_body",
+      "drum_head",
+      "drum_rim",
+      "lace",
+      "motif_a",
+      "motif_b",
+      "plinth",
+      "top"
+    ],
+    "bbox_min_blender": [
+      -0.6,
+      -0.31,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.6,
+      0.31,
+      0.4452
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-drum-cushion-display/leather-drum-cushion-display.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3420,
+      "fbx_triangles": 3420,
+      "obj_triangles": 3420,
+      "obj_reimport_triangles": 3420,
+      "degenerate_faces": 0,
+      "preview_luma": 0.785,
+      "bbox_min": [
+        -0.6,
+        -0.31,
+        0.0
+      ],
+      "bbox_max": [
+        0.6,
+        0.31,
+        0.4452
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "workshop-storage-cabinet",
+    "name_zh": "工坊储物柜",
+    "name_en": "Workshop Storage Cabinet",
+    "category": "家具",
+    "appearance": "双门雪松木柜正面朝前，铜拉手清晰，柜顶放着染料坛与揩布。",
+    "dimensions": {
+      "x": 1.14,
+      "y": 1.78,
+      "z": 0.595,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1140.0,
+      595.0,
+      1780.0
+    ],
+    "vertices": 1684,
+    "triangles": 3316,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "ceramic",
+      "ceramic_w",
+      "cloth",
+      "dye_indigo"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "body",
+      "cloth",
+      "crown",
+      "door_l",
+      "door_r",
+      "jar_a",
+      "jar_b",
+      "jar_c",
+      "knob_l",
+      "knob_r",
+      "panel_l",
+      "panel_r"
+    ],
+    "bbox_min_blender": [
+      -0.57,
+      -0.2975,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.57,
+      0.2975,
+      1.78
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/workshop-storage-cabinet/workshop-storage-cabinet.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3316,
+      "fbx_triangles": 3316,
+      "obj_triangles": 3316,
+      "obj_reimport_triangles": 3316,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7651,
+      "bbox_min": [
+        -0.57,
+        -0.2975,
+        0.0
+      ],
+      "bbox_max": [
+        0.57,
+        0.2975,
+        1.78
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "leather-shop-counter",
+    "name_zh": "皮革店铺柜台",
+    "name_en": "Leather Shop Counter",
+    "category": "店铺",
+    "appearance": "店铺木柜台正面有抽屉与彩釉牙板，台面陈列皮拖鞋与皮包，后方立着招牌。",
+    "dimensions": {
+      "x": 1.64,
+      "y": 1.56,
+      "z": 0.8025,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1640.0,
+      802.5,
+      1560.0
+    ],
+    "vertices": 1792,
+    "triangles": 3468,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "dye_indigo",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d",
+      "zellige",
+      "zellige_gold"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "apron",
+      "b_body",
+      "b_flap",
+      "b_ring",
+      "b_strap",
+      "body",
+      "drawer",
+      "gold_line",
+      "knob",
+      "plinth",
+      "s_heel",
+      "s_sole"
+    ],
+    "bbox_min_blender": [
+      -0.82,
+      -0.4012,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.82,
+      0.4013,
+      1.56
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/leather-shop-counter/leather-shop-counter.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3468,
+      "fbx_triangles": 3468,
+      "obj_triangles": 3468,
+      "obj_reimport_triangles": 3468,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7495,
+      "bbox_min": [
+        -0.82,
+        -0.4012,
+        0.0
+      ],
+      "bbox_max": [
+        0.82,
+        0.4013,
+        1.56
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  {
+    "slug": "finished-goods-packing-crate",
+    "name_zh": "成品包装木箱",
+    "name_en": "Finished Goods Packing Crate",
+    "category": "包装",
+    "appearance": "开盖木箱内垫衬布，装着皮包、皮拖鞋与小袋，箱盖斜靠在后方。",
+    "dimensions": {
+      "x": 0.78,
+      "y": 0.6124,
+      "z": 0.8328,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      780.0,
+      832.8,
+      612.4
+    ],
+    "vertices": 1752,
+    "triangles": 3424,
+    "materials": [
+      "brass",
+      "cedar",
+      "cedar_d",
+      "cedar_h",
+      "cloth",
+      "dye_indigo",
+      "dye_poppy",
+      "dye_saffron",
+      "leather",
+      "leather_d",
+      "paper"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "floor",
+      "label",
+      "lid",
+      "pack_bag_body",
+      "pack_bag_flap",
+      "pack_bag_ring",
+      "pack_bag_strap",
+      "pack_s_heel",
+      "pack_s_sole",
+      "pack_s_toe",
+      "pack_s_vamp",
+      "pouch"
+    ],
+    "bbox_min_blender": [
+      -0.39,
+      -0.4164,
+      0.0
+    ],
+    "bbox_max_blender": [
+      0.39,
+      0.4164,
+      0.6124
+    ],
+    "files": {
+      "glb": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.glb",
+      "fbx": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.fbx",
+      "obj": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.obj",
+      "png": "/agent/repos/3d-asset-library/moroccan-leather-craft-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.png"
+    },
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3424,
+      "fbx_triangles": 3424,
+      "obj_triangles": 3424,
+      "obj_reimport_triangles": 3424,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7451,
+      "bbox_min": [
+        -0.39,
+        -0.4164,
+        0.0
+      ],
+      "bbox_max": [
+        0.39,
+        0.4164,
+        0.6124
+      ],
+      "preview_size": [
+        1024,
+        1024
+      ]
+    }
+  }
+]

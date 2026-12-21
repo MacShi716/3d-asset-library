@@ -1,0 +1,1672 @@
+{
+ "name": "moroccan-leather-craft-workshop-pack",
+ "title_zh": "摩洛哥皮革工艺工坊 3D 资产包",
+ "title_en": "Moroccan Leather Craft Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-22 00:32 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.2 LTS（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 58216,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "leather-dye-vat-set",
+   "name_zh": "皮革染缸组",
+   "name_en": "Leather Dye Vat Set",
+   "category": "染制",
+   "description": "皮革染缸组（Leather Dye Vat Set）：石台上立着四口石灰染缸，分别盛藏红花黄、罂粟红、靛蓝与薄荷绿染液，缸沿有木桨，旁边有石灰桶与木勺。静态模型，9 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "石台上立着四口石灰染缸，分别盛藏红花黄、罂粟红、靛蓝与薄荷绿染液，缸沿有木桨，旁边有石灰桶与木勺。",
+   "dimensions": {
+    "x": 1.46,
+    "y": 0.8082,
+    "z": 1.1,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1460.0,
+    1100.0,
+    808.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2236,
+   "triangles": 4392,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "lime",
+    "plaster",
+    "stone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "blade",
+    "lime",
+    "lime_bucket",
+    "liquid",
+    "paddle",
+    "plinth",
+    "rim",
+    "scoop",
+    "vat"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-dye-vat-set/leather-dye-vat-set.glb",
+    "fbx": "models/leather-dye-vat-set/leather-dye-vat-set.fbx",
+    "obj": "models/leather-dye-vat-set/leather-dye-vat-set.obj",
+    "mtl": "models/leather-dye-vat-set/leather-dye-vat-set.mtl",
+    "png": "models/leather-dye-vat-set/leather-dye-vat-set.png"
+   },
+   "preview": "models/leather-dye-vat-set/leather-dye-vat-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4392,
+    "fbx_triangles": 4392,
+    "obj_triangles": 4392,
+    "obj_reimport_triangles": 4392,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7798,
+    "bbox_min": [
+     -0.73,
+     -0.55,
+     0.0
+    ],
+    "bbox_max": [
+     0.73,
+     0.55,
+     0.8082
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "tanning-wooden-trough",
+   "name_zh": "鞣制木槽",
+   "name_en": "Tanning Wooden Trough",
+   "category": "鞣制",
+   "description": "鞣制木槽（Tanning Wooden Trough）：长木鞣槽盛着鞣液，一张生皮搭在前沿，后方有晾杆，槽边放刮刀与压石。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "长木鞣槽盛着鞣液，一张生皮搭在前沿，后方有晾杆，槽边放刮刀与压石。",
+   "dimensions": {
+    "x": 1.52,
+    "y": 0.81,
+    "z": 0.6275,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1520.0,
+    627.5,
+    810.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1764,
+   "triangles": 3468,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_henna",
+    "iron",
+    "leather",
+    "leather_n",
+    "stone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "base",
+    "beam",
+    "floor",
+    "handle",
+    "hide",
+    "hide_fold",
+    "liquor",
+    "post_l",
+    "post_r",
+    "scraper",
+    "wall_b",
+    "wall_f"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/tanning-wooden-trough/tanning-wooden-trough.glb",
+    "fbx": "models/tanning-wooden-trough/tanning-wooden-trough.fbx",
+    "obj": "models/tanning-wooden-trough/tanning-wooden-trough.obj",
+    "mtl": "models/tanning-wooden-trough/tanning-wooden-trough.mtl",
+    "png": "models/tanning-wooden-trough/tanning-wooden-trough.png"
+   },
+   "preview": "models/tanning-wooden-trough/tanning-wooden-trough.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3468,
+    "fbx_triangles": 3468,
+    "obj_triangles": 3468,
+    "obj_reimport_triangles": 3468,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7713,
+    "bbox_min": [
+     -0.76,
+     -0.3138,
+     0.0
+    ],
+    "bbox_max": [
+     0.76,
+     0.3137,
+     0.81
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "leather-drying-rack",
+   "name_zh": "皮革晾晒架",
+   "name_en": "Leather Drying Rack",
+   "category": "晾置",
+   "description": "皮革晾晒架（Leather Drying Rack）：双柱木架上下两层用铜钉挂着黄、本色、红、蓝、绿等染色皮张。静态模型，10 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双柱木架上下两层用铜钉挂着黄、本色、红、蓝、绿等染色皮张。",
+   "dimensions": {
+    "x": 1.36,
+    "y": 1.72,
+    "z": 0.46,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1360.0,
+    460.0,
+    1720.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1780,
+   "triangles": 3448,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "dye_henna",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "foot_l",
+    "foot_r",
+    "hide",
+    "lower",
+    "mid",
+    "peg",
+    "post_l",
+    "post_r",
+    "strap",
+    "top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-drying-rack/leather-drying-rack.glb",
+    "fbx": "models/leather-drying-rack/leather-drying-rack.fbx",
+    "obj": "models/leather-drying-rack/leather-drying-rack.obj",
+    "mtl": "models/leather-drying-rack/leather-drying-rack.mtl",
+    "png": "models/leather-drying-rack/leather-drying-rack.png"
+   },
+   "preview": "models/leather-drying-rack/leather-drying-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3448,
+    "fbx_triangles": 3448,
+    "obj_triangles": 3448,
+    "obj_reimport_triangles": 3448,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7769,
+    "bbox_min": [
+     -0.68,
+     -0.23,
+     0.0
+    ],
+    "bbox_max": [
+     0.68,
+     0.23,
+     1.72
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "skiving-workbench",
+   "name_zh": "削皮工作台",
+   "name_en": "Skiving Workbench",
+   "category": "家具",
+   "description": "削皮工作台（Skiving Workbench）：削皮台上铺着待削皮料与皮条，放着削皮刀、磨石，下层搁板有砧板与油罐。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "削皮台上铺着待削皮料与皮条，放着削皮刀、磨石，下层搁板有砧板与油罐。",
+   "dimensions": {
+    "x": 1.36,
+    "y": 0.93,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1360.0,
+    700.0,
+    930.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1796,
+   "triangles": 3536,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "ceramic",
+    "iron",
+    "leather",
+    "leather_n",
+    "stone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "apron",
+    "board",
+    "hide",
+    "khandle",
+    "knife",
+    "leg",
+    "oil",
+    "shelf",
+    "stone",
+    "strip",
+    "top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/skiving-workbench/skiving-workbench.glb",
+    "fbx": "models/skiving-workbench/skiving-workbench.fbx",
+    "obj": "models/skiving-workbench/skiving-workbench.obj",
+    "mtl": "models/skiving-workbench/skiving-workbench.mtl",
+    "png": "models/skiving-workbench/skiving-workbench.png"
+   },
+   "preview": "models/skiving-workbench/skiving-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3536,
+    "fbx_triangles": 3536,
+    "obj_triangles": 3536,
+    "obj_reimport_triangles": 3536,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7749,
+    "bbox_min": [
+     -0.68,
+     -0.35,
+     0.0
+    ],
+    "bbox_max": [
+     0.68,
+     0.35,
+     0.93
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "embossing-stamp-tool-set",
+   "name_zh": "压花模具与工具组",
+   "name_en": "Embossing Stamp and Tool Set",
+   "category": "工具",
+   "description": "压花模具与工具组（Embossing Stamp and Tool Set）：木托盘里立着七枚铜压花模，旁边有木槌与已压出纹样的皮样。静态模型，11 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘里立着七枚铜压花模，旁边有木槌与已压出纹样的皮样。",
+   "dimensions": {
+    "x": 0.78,
+    "y": 0.151,
+    "z": 0.46,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    780.0,
+    460.0,
+    151.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1768,
+   "triangles": 3444,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "dye_poppy",
+    "leather",
+    "zellige_gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "face",
+    "mallet_handle",
+    "mallet_head",
+    "motif",
+    "rim_b",
+    "rim_f",
+    "rim_l",
+    "rim_r",
+    "sample",
+    "stamp",
+    "tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.glb",
+    "fbx": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.fbx",
+    "obj": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.obj",
+    "mtl": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.mtl",
+    "png": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.png"
+   },
+   "preview": "models/embossing-stamp-tool-set/embossing-stamp-tool-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3444,
+    "fbx_triangles": 3444,
+    "obj_triangles": 3444,
+    "obj_reimport_triangles": 3444,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7961,
+    "bbox_min": [
+     -0.39,
+     -0.23,
+     0.0
+    ],
+    "bbox_max": [
+     0.39,
+     0.23,
+     0.151
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "leather-stitching-pony-stool",
+   "name_zh": "缝皮马鞍夹凳",
+   "name_en": "Leather Stitching Pony Stool",
+   "category": "家具",
+   "description": "缝皮马鞍夹凳（Leather Stitching Pony Stool）：木凳上装着马鞍式缝皮夹，夹着皮片，座面上有锥子、蜡线团与针盒。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木凳上装着马鞍式缝皮夹，夹着皮片，座面上有锥子、蜡线团与针盒。",
+   "dimensions": {
+    "x": 0.42,
+    "y": 0.77,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    420.0,
+    400.0,
+    770.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1760,
+   "triangles": 3464,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "iron",
+    "leather",
+    "leather_d",
+    "thread"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "awl",
+    "jaw_l",
+    "jaw_r",
+    "knob",
+    "leather",
+    "leg",
+    "needle_case",
+    "screw",
+    "seat",
+    "stretcher",
+    "thread"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.glb",
+    "fbx": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.fbx",
+    "obj": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.obj",
+    "mtl": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.mtl",
+    "png": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.png"
+   },
+   "preview": "models/leather-stitching-pony-stool/leather-stitching-pony-stool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3464,
+    "fbx_triangles": 3464,
+    "obj_triangles": 3464,
+    "obj_reimport_triangles": 3464,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7818,
+    "bbox_min": [
+     -0.21,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.21,
+     0.2,
+     0.77
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "dyed-leather-roll-rack",
+   "name_zh": "彩染皮卷架",
+   "name_en": "Dyed Leather Roll Rack",
+   "category": "坯料",
+   "description": "彩染皮卷架（Dyed Leather Roll Rack）：三层木架上横放九卷彩染皮革，颜色包括黄、红、蓝、绿、本色与深褐。静态模型，7 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木架上横放九卷彩染皮革，颜色包括黄、红、蓝、绿、本色与深褐。",
+   "dimensions": {
+    "x": 1.2,
+    "y": 1.385,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1200.0,
+    400.0,
+    1385.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1856,
+   "triangles": 3588,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_henna",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d",
+    "leather_n"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "base",
+    "core",
+    "roll",
+    "shelf",
+    "side_l",
+    "side_r",
+    "top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.glb",
+    "fbx": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.fbx",
+    "obj": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.obj",
+    "mtl": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.mtl",
+    "png": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.png"
+   },
+   "preview": "models/dyed-leather-roll-rack/dyed-leather-roll-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3588,
+    "fbx_triangles": 3588,
+    "obj_triangles": 3588,
+    "obj_reimport_triangles": 3588,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7531,
+    "bbox_min": [
+     -0.6,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.6,
+     0.2,
+     1.385
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "natural-dye-jars",
+   "name_zh": "天然染料坛",
+   "name_en": "Natural Dye Jars",
+   "category": "原料",
+   "description": "天然染料坛（Natural Dye Jars）：木座上摆着七只陶坛，坛口露出黄、红、蓝、绿、褐染料与石灰，旁边有小碟与木勺。静态模型，9 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上摆着七只陶坛，坛口露出黄、红、蓝、绿、褐染料与石灰，旁边有小碟与木勺。",
+   "dimensions": {
+    "x": 1.1117,
+    "y": 0.415,
+    "z": 0.6382,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1111.7,
+    638.2,
+    415.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1844,
+   "triangles": 3532,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "ceramic",
+    "ceramic_w",
+    "dye_henna",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "lime"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "band",
+    "base",
+    "bowl_a",
+    "bowl_b",
+    "jar",
+    "lid",
+    "neck",
+    "pigment",
+    "scoop"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/natural-dye-jars/natural-dye-jars.glb",
+    "fbx": "models/natural-dye-jars/natural-dye-jars.fbx",
+    "obj": "models/natural-dye-jars/natural-dye-jars.obj",
+    "mtl": "models/natural-dye-jars/natural-dye-jars.mtl",
+    "png": "models/natural-dye-jars/natural-dye-jars.png"
+   },
+   "preview": "models/natural-dye-jars/natural-dye-jars.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3532,
+    "fbx_triangles": 3532,
+    "obj_triangles": 3532,
+    "obj_reimport_triangles": 3532,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7949,
+    "bbox_min": [
+     -0.5559,
+     -0.3191,
+     0.0
+    ],
+    "bbox_max": [
+     0.5559,
+     0.3191,
+     0.415
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "leather-cutting-table",
+   "name_zh": "皮具裁剪台",
+   "name_en": "Leather Cutting Table",
+   "category": "家具",
+   "description": "皮具裁剪台（Leather Cutting Table）：裁剪台上铺着整张皮料与纸样，放着裁刀、铜尺与压石，下层有边角料。静态模型，11 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "裁剪台上铺着整张皮料与纸样，放着裁刀、铜尺与压石，下层有边角料。",
+   "dimensions": {
+    "x": 1.5,
+    "y": 0.96,
+    "z": 0.82,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    820.0,
+    960.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1792,
+   "triangles": 3528,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "iron",
+    "leather",
+    "leather_n",
+    "paper",
+    "stone"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "hide",
+    "khandle",
+    "knife",
+    "leg",
+    "offcut",
+    "pattern",
+    "ruler",
+    "shelf",
+    "top",
+    "weight_a",
+    "weight_b"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-cutting-table/leather-cutting-table.glb",
+    "fbx": "models/leather-cutting-table/leather-cutting-table.fbx",
+    "obj": "models/leather-cutting-table/leather-cutting-table.obj",
+    "mtl": "models/leather-cutting-table/leather-cutting-table.mtl",
+    "png": "models/leather-cutting-table/leather-cutting-table.png"
+   },
+   "preview": "models/leather-cutting-table/leather-cutting-table.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3528,
+    "fbx_triangles": 3528,
+    "obj_triangles": 3528,
+    "obj_reimport_triangles": 3528,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7737,
+    "bbox_min": [
+     -0.75,
+     -0.41,
+     0.0
+    ],
+    "bbox_max": [
+     0.75,
+     0.41,
+     0.96
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "brass-stud-buckle-tool-box",
+   "name_zh": "铜钉与搭扣工具盒",
+   "name_en": "Brass Stud and Buckle Tool Box",
+   "category": "工具",
+   "description": "铜钉与搭扣工具盒（Brass Stud and Buckle Tool Box）：开盖分格木盒里放着铜钉、铜搭扣、冲子与小锤。静态模型，12 个部件、5 种 PBR 材质（含 0 种自发光）",
+   "appearance": "开盖分格木盒里放着铜钉、铜搭扣、冲子与小锤。",
+   "dimensions": {
+    "x": 0.62,
+    "y": 0.4816,
+    "z": 0.5751,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    620.0,
+    575.1,
+    481.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1800,
+   "triangles": 3476,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 5,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "iron"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "base",
+    "buckle",
+    "div_x",
+    "div_y",
+    "hammer_h",
+    "hammer_head",
+    "lid",
+    "punch",
+    "stud",
+    "wall_b",
+    "wall_f",
+    "wall_l"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.glb",
+    "fbx": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.fbx",
+    "obj": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.obj",
+    "mtl": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.mtl",
+    "png": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.png"
+   },
+   "preview": "models/brass-stud-buckle-tool-box/brass-stud-buckle-tool-box.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3476,
+    "fbx_triangles": 3476,
+    "obj_triangles": 3476,
+    "obj_reimport_triangles": 3476,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7392,
+    "bbox_min": [
+     -0.31,
+     -0.2875,
+     0.0
+    ],
+    "bbox_max": [
+     0.31,
+     0.2875,
+     0.4816
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "babouche-slipper-display-rack",
+   "name_zh": "摩洛哥皮拖鞋展示架",
+   "name_en": "Moroccan Babouche Slipper Display Rack",
+   "category": "陈列",
+   "description": "摩洛哥皮拖鞋展示架（Moroccan Babouche Slipper Display Rack）：三层木架上陈列十二双尖头摩洛哥皮拖鞋，鞋面有黄、红、蓝、绿等染色。静态模型，9 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木架上陈列十二双尖头摩洛哥皮拖鞋，鞋面有黄、红、蓝、绿等染色。",
+   "dimensions": {
+    "x": 1.16,
+    "y": 1.325,
+    "z": 0.4,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1160.0,
+    400.0,
+    1325.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2744,
+   "triangles": 5268,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_henna",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "bab__heel",
+    "bab__sole",
+    "bab__toe",
+    "bab__vamp",
+    "base",
+    "shelf_.",
+    "side_l",
+    "side_r",
+    "top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.glb",
+    "fbx": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.fbx",
+    "obj": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.obj",
+    "mtl": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.mtl",
+    "png": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.png"
+   },
+   "preview": "models/babouche-slipper-display-rack/babouche-slipper-display-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5268,
+    "fbx_triangles": 5268,
+    "obj_triangles": 5268,
+    "obj_reimport_triangles": 5268,
+    "degenerate_faces": 0,
+    "preview_luma": 0.754,
+    "bbox_min": [
+     -0.58,
+     -0.2,
+     0.0
+    ],
+    "bbox_max": [
+     0.58,
+     0.2,
+     1.325
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "handmade-leather-bag-rack",
+   "name_zh": "手工皮包成品架",
+   "name_en": "Handmade Leather Bag Rack",
+   "category": "陈列",
+   "description": "手工皮包成品架（Handmade Leather Bag Rack）：横杆上挂着四只手工皮包，下层搁板放着皮袋与小袋。静态模型，12 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "横杆上挂着四只手工皮包，下层搁板放着皮袋与小袋。",
+   "dimensions": {
+    "x": 1.2,
+    "y": 1.485,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1200.0,
+    420.0,
+    1485.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1768,
+   "triangles": 3444,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_indigo",
+    "dye_mint",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "bag__body",
+    "bag__flap",
+    "bag__ring",
+    "bag__strap",
+    "base",
+    "hook",
+    "post_l",
+    "post_r",
+    "pouch_a",
+    "pouch_b",
+    "rail",
+    "shelf"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.glb",
+    "fbx": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.fbx",
+    "obj": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.obj",
+    "mtl": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.mtl",
+    "png": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.png"
+   },
+   "preview": "models/handmade-leather-bag-rack/handmade-leather-bag-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3444,
+    "fbx_triangles": 3444,
+    "obj_triangles": 3444,
+    "obj_reimport_triangles": 3444,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7692,
+    "bbox_min": [
+     -0.6,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.6,
+     0.21,
+     1.485
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "leather-drum-cushion-display",
+   "name_zh": "皮鼓与坐垫陈列台",
+   "name_en": "Leather Drum and Cushion Display",
+   "category": "陈列",
+   "description": "皮鼓与坐垫陈列台（Leather Drum and Cushion Display）：矮台上陈列皮面鼓与三只彩染皮坐垫，坐垫上有几何纹样色块。静态模型，11 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "矮台上陈列皮面鼓与三只彩染皮坐垫，坐垫上有几何纹样色块。",
+   "dimensions": {
+    "x": 1.2,
+    "y": 0.4452,
+    "z": 0.62,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1200.0,
+    620.0,
+    445.2
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1744,
+   "triangles": 3420,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_indigo",
+    "dye_poppy",
+    "dye_saffron",
+    "leather_n",
+    "thread",
+    "zellige",
+    "zellige_gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "cush_a",
+    "cush_b",
+    "cush_c",
+    "drum_body",
+    "drum_head",
+    "drum_rim",
+    "lace",
+    "motif_a",
+    "motif_b",
+    "plinth",
+    "top"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-drum-cushion-display/leather-drum-cushion-display.glb",
+    "fbx": "models/leather-drum-cushion-display/leather-drum-cushion-display.fbx",
+    "obj": "models/leather-drum-cushion-display/leather-drum-cushion-display.obj",
+    "mtl": "models/leather-drum-cushion-display/leather-drum-cushion-display.mtl",
+    "png": "models/leather-drum-cushion-display/leather-drum-cushion-display.png"
+   },
+   "preview": "models/leather-drum-cushion-display/leather-drum-cushion-display.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3420,
+    "fbx_triangles": 3420,
+    "obj_triangles": 3420,
+    "obj_reimport_triangles": 3420,
+    "degenerate_faces": 0,
+    "preview_luma": 0.785,
+    "bbox_min": [
+     -0.6,
+     -0.31,
+     0.0
+    ],
+    "bbox_max": [
+     0.6,
+     0.31,
+     0.4452
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "workshop-storage-cabinet",
+   "name_zh": "工坊储物柜",
+   "name_en": "Workshop Storage Cabinet",
+   "category": "家具",
+   "description": "工坊储物柜（Workshop Storage Cabinet）：双门雪松木柜正面朝前，铜拉手清晰，柜顶放着染料坛与揩布。静态模型，12 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双门雪松木柜正面朝前，铜拉手清晰，柜顶放着染料坛与揩布。",
+   "dimensions": {
+    "x": 1.14,
+    "y": 1.78,
+    "z": 0.595,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1140.0,
+    595.0,
+    1780.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1684,
+   "triangles": 3316,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "ceramic",
+    "ceramic_w",
+    "cloth",
+    "dye_indigo"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "body",
+    "cloth",
+    "crown",
+    "door_l",
+    "door_r",
+    "jar_a",
+    "jar_b",
+    "jar_c",
+    "knob_l",
+    "knob_r",
+    "panel_l",
+    "panel_r"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-storage-cabinet/workshop-storage-cabinet.glb",
+    "fbx": "models/workshop-storage-cabinet/workshop-storage-cabinet.fbx",
+    "obj": "models/workshop-storage-cabinet/workshop-storage-cabinet.obj",
+    "mtl": "models/workshop-storage-cabinet/workshop-storage-cabinet.mtl",
+    "png": "models/workshop-storage-cabinet/workshop-storage-cabinet.png"
+   },
+   "preview": "models/workshop-storage-cabinet/workshop-storage-cabinet.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3316,
+    "fbx_triangles": 3316,
+    "obj_triangles": 3316,
+    "obj_reimport_triangles": 3316,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7651,
+    "bbox_min": [
+     -0.57,
+     -0.2975,
+     0.0
+    ],
+    "bbox_max": [
+     0.57,
+     0.2975,
+     1.78
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "leather-shop-counter",
+   "name_zh": "皮革店铺柜台",
+   "name_en": "Leather Shop Counter",
+   "category": "店铺",
+   "description": "皮革店铺柜台（Leather Shop Counter）：店铺木柜台正面有抽屉与彩釉牙板，台面陈列皮拖鞋与皮包，后方立着招牌。静态模型，12 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "店铺木柜台正面有抽屉与彩釉牙板，台面陈列皮拖鞋与皮包，后方立着招牌。",
+   "dimensions": {
+    "x": 1.64,
+    "y": 1.56,
+    "z": 0.8025,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1640.0,
+    802.5,
+    1560.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1792,
+   "triangles": 3468,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "dye_indigo",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d",
+    "zellige",
+    "zellige_gold"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "apron",
+    "b_body",
+    "b_flap",
+    "b_ring",
+    "b_strap",
+    "body",
+    "drawer",
+    "gold_line",
+    "knob",
+    "plinth",
+    "s_heel",
+    "s_sole"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/leather-shop-counter/leather-shop-counter.glb",
+    "fbx": "models/leather-shop-counter/leather-shop-counter.fbx",
+    "obj": "models/leather-shop-counter/leather-shop-counter.obj",
+    "mtl": "models/leather-shop-counter/leather-shop-counter.mtl",
+    "png": "models/leather-shop-counter/leather-shop-counter.png"
+   },
+   "preview": "models/leather-shop-counter/leather-shop-counter.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3468,
+    "fbx_triangles": 3468,
+    "obj_triangles": 3468,
+    "obj_reimport_triangles": 3468,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7495,
+    "bbox_min": [
+     -0.82,
+     -0.4012,
+     0.0
+    ],
+    "bbox_max": [
+     0.82,
+     0.4013,
+     1.56
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  },
+  {
+   "slug": "finished-goods-packing-crate",
+   "name_zh": "成品包装木箱",
+   "name_en": "Finished Goods Packing Crate",
+   "category": "包装",
+   "description": "成品包装木箱（Finished Goods Packing Crate）：开盖木箱内垫衬布，装着皮包、皮拖鞋与小袋，箱盖斜靠在后方。静态模型，12 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "开盖木箱内垫衬布，装着皮包、皮拖鞋与小袋，箱盖斜靠在后方。",
+   "dimensions": {
+    "x": 0.78,
+    "y": 0.6124,
+    "z": 0.8328,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    780.0,
+    832.8,
+    612.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1752,
+   "triangles": 3424,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cedar",
+    "cedar_d",
+    "cedar_h",
+    "cloth",
+    "dye_indigo",
+    "dye_poppy",
+    "dye_saffron",
+    "leather",
+    "leather_d",
+    "paper"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；彩染皮革用黄、红、蓝、绿纯色材质区分）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "floor",
+    "label",
+    "lid",
+    "pack_bag_body",
+    "pack_bag_flap",
+    "pack_bag_ring",
+    "pack_bag_strap",
+    "pack_s_heel",
+    "pack_s_sole",
+    "pack_s_toe",
+    "pack_s_vamp",
+    "pouch"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-goods-packing-crate/finished-goods-packing-crate.glb",
+    "fbx": "models/finished-goods-packing-crate/finished-goods-packing-crate.fbx",
+    "obj": "models/finished-goods-packing-crate/finished-goods-packing-crate.obj",
+    "mtl": "models/finished-goods-packing-crate/finished-goods-packing-crate.mtl",
+    "png": "models/finished-goods-packing-crate/finished-goods-packing-crate.png"
+   },
+   "preview": "models/finished-goods-packing-crate/finished-goods-packing-crate.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3424,
+    "fbx_triangles": 3424,
+    "obj_triangles": 3424,
+    "obj_reimport_triangles": 3424,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7451,
+    "bbox_min": [
+     -0.39,
+     -0.4164,
+     0.0
+    ],
+    "bbox_max": [
+     0.39,
+     0.4164,
+     0.6124
+    ],
+    "preview_size": [
+     1024,
+     1024
+    ]
+   }
+  }
+ ]
+}
