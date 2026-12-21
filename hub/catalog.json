@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T18:19:24.344Z",
+  "generatedAt": "2026-12-21T19:00:49.144Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 172,
-  "modelCount": 2524,
+  "packCount": 173,
+  "modelCount": 2540,
   "formatTotals": {
-    "glb": 2524,
+    "glb": 2540,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2242,
-    "obj": 2242
+    "fbx": 2258,
+    "obj": 2258
   },
   "packs": [
     {
@@ -98574,6 +98574,633 @@
             "fbx": 373660,
             "obj": 414723,
             "mtl": 1844
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-perfumery-alembic-workshop-pack",
+      "name": "法国格拉斯香水蒸馏工坊包",
+      "nameEn": "French Grasse Perfumery & Alembic Distillation Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 02:55 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 128268,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "french-perfumery-alembic-workshop-pack/copper-swan-neck-alembic-still",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "copper-swan-neck-alembic-still",
+          "name": "砖灶铜鹅颈蒸馏器",
+          "nameEn": "Copper Swan-Neck Alembic Still",
+          "description": "砖灶铜鹅颈蒸馏器（Copper Swan-Neck Alembic Still）：红砖灶台上坐着紫铜葫芦形蒸馏釜，洋葱头罩接黄铜箍，鹅颈管弯入带蛇管的冷却桶，馏出液滴入木凳上的玻璃收集瓶，灶口可见炭火。静态模型，169 个部件、16 种 PBR 材质（含 2 种自发光）",
+          "category": "蒸馏设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1600.0,
+            "y": 790.0,
+            "z": 1166.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10080,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/copper-swan-neck-alembic-still/copper-swan-neck-alembic-still.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/copper-swan-neck-alembic-still/copper-swan-neck-alembic-still.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/copper-swan-neck-alembic-still/copper-swan-neck-alembic-still.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/copper-swan-neck-alembic-still/copper-swan-neck-alembic-still.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/copper-swan-neck-alembic-still/copper-swan-neck-alembic-still.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 502876,
+            "fbx": 695884,
+            "obj": 820026,
+            "mtl": 2926
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/stepped-perfumer-organ",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "stepped-perfumer-organ",
+          "name": "阶梯式调香风琴柜",
+          "nameEn": "Stepped Perfumer Organ",
+          "description": "阶梯式调香风琴柜（Stepped Perfumer Organ）：胡桃木阶梯式调香风琴柜，四层阶梯架配黄铜护栏，整齐排列琥珀、水晶、钴蓝与翠绿香精瓶，下层双柜抽屉，台面铺皮革垫并放配方册、试香纸与墨水瓶。静态模型，130 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1560.0,
+            "y": 1085.0,
+            "z": 1500.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/stepped-perfumer-organ/stepped-perfumer-organ.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/stepped-perfumer-organ/stepped-perfumer-organ.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/stepped-perfumer-organ/stepped-perfumer-organ.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/stepped-perfumer-organ/stepped-perfumer-organ.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/stepped-perfumer-organ/stepped-perfumer-organ.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 512784,
+            "fbx": 588892,
+            "obj": 839024,
+            "mtl": 2955
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/enfleurage-chassis-press-stack",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "enfleurage-chassis-press-stack",
+          "name": "脂吸法木框压榨叠",
+          "nameEn": "Enfleurage Chassis Press Stack",
+          "description": "脂吸法木框压榨叠（Enfleurage Chassis Press Stack）：橡木立柱压榨架内叠放多层脂吸木框，每层嵌玻璃板并铺油脂与玫瑰、茉莉花瓣，顶部木螺杆与横杆压板压紧花框，底座旁靠着备用木框。静态模型，93 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "萃取设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 709.1,
+            "z": 1271.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10132,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/enfleurage-chassis-press-stack/enfleurage-chassis-press-stack.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/enfleurage-chassis-press-stack/enfleurage-chassis-press-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/enfleurage-chassis-press-stack/enfleurage-chassis-press-stack.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/enfleurage-chassis-press-stack/enfleurage-chassis-press-stack.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/enfleurage-chassis-press-stack/enfleurage-chassis-press-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 406228,
+            "fbx": 492380,
+            "obj": 756013,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/apothecary-brass-balance-scale",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "apothecary-brass-balance-scale",
+          "name": "黄铜药剂天平秤",
+          "nameEn": "Apothecary Brass Balance Scale",
+          "description": "黄铜药剂天平秤（Apothecary Brass Balance Scale）：胡桃木底座嵌大理石垫的黄铜药剂天平，立柱承横梁与指针，两侧黄铜链环悬挂秤盘，右盘放砝码，左盘放玻璃香精小瓶，底座上另列备用砝码。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "计量器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 524.0,
+            "y": 220.0,
+            "z": 516.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/apothecary-brass-balance-scale/apothecary-brass-balance-scale.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/apothecary-brass-balance-scale/apothecary-brass-balance-scale.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/apothecary-brass-balance-scale/apothecary-brass-balance-scale.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/apothecary-brass-balance-scale/apothecary-brass-balance-scale.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/apothecary-brass-balance-scale/apothecary-brass-balance-scale.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182660,
+            "fbx": 207036,
+            "obj": 319284,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/florentine-separator-flask-stand",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "florentine-separator-flask-stand",
+          "name": "佛罗伦萨分油瓶座架",
+          "nameEn": "Florentine Separator Flask Stand",
+          "description": "佛罗伦萨分油瓶座架（Florentine Separator Flask Stand）：橡木立柱座架以黄铜托环承托玻璃佛罗伦萨分油瓶，瓶内下层花露、上层精油，侧口弯管通向底座上的玻璃烧杯，瓶颈塞软木塞。静态模型，18 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "蒸馏设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 280.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/florentine-separator-flask-stand/florentine-separator-flask-stand.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/florentine-separator-flask-stand/florentine-separator-flask-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/florentine-separator-flask-stand/florentine-separator-flask-stand.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/florentine-separator-flask-stand/florentine-separator-flask-stand.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/florentine-separator-flask-stand/florentine-separator-flask-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300420,
+            "fbx": 293628,
+            "obj": 732317,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/botanical-maceration-carboys-rack",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "botanical-maceration-carboys-rack",
+          "name": "橡木架玻璃浸渍坛",
+          "nameEn": "Botanical Maceration Carboys on Oak Rack",
+          "description": "橡木架玻璃浸渍坛（Botanical Maceration Carboys on Oak Rack）：双层橡木浸渍架承托五只玻璃大坛，坛身坐在木托环上并箍黄铜带，内盛琥珀、薰衣草、玫瑰与花露浸液，坛口塞软木塞。静态模型，37 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "浸渍设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 460.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/botanical-maceration-carboys-rack/botanical-maceration-carboys-rack.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/botanical-maceration-carboys-rack/botanical-maceration-carboys-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/botanical-maceration-carboys-rack/botanical-maceration-carboys-rack.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/botanical-maceration-carboys-rack/botanical-maceration-carboys-rack.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/botanical-maceration-carboys-rack/botanical-maceration-carboys-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190296,
+            "fbx": 213980,
+            "obj": 327545,
+            "mtl": 2403
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/marble-mortar-pestle-botanicals",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "marble-mortar-pestle-botanicals",
+          "name": "大理石研钵与干花",
+          "nameEn": "Marble Mortar and Pestle with Botanicals",
+          "description": "大理石研钵与干花（Marble Mortar and Pestle with Botanicals）：卡拉拉大理石案板上放置大理石研钵，研杵斜靠钵内，钵中与案板上散着干薰衣草束、玫瑰与粉红花瓣，旁有黄铜小勺。静态模型，57 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "研磨器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 380.0,
+            "z": 320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3508,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/marble-mortar-pestle-botanicals/marble-mortar-pestle-botanicals.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/marble-mortar-pestle-botanicals/marble-mortar-pestle-botanicals.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/marble-mortar-pestle-botanicals/marble-mortar-pestle-botanicals.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/marble-mortar-pestle-botanicals/marble-mortar-pestle-botanicals.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/marble-mortar-pestle-botanicals/marble-mortar-pestle-botanicals.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181872,
+            "fbx": 253980,
+            "obj": 287413,
+            "mtl": 1495
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/copper-funnel-linen-filter-stand",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "copper-funnel-linen-filter-stand",
+          "name": "铜漏斗亚麻过滤架",
+          "nameEn": "Copper Funnel and Linen Filter Stand",
+          "description": "铜漏斗亚麻过滤架（Copper Funnel and Linen Filter Stand）：橡木双柱过滤架以黄铜环承托紫铜漏斗，漏斗内铺亚麻滤布并翻出沿口，滤液滴入下层搁板上的玻璃瓶。静态模型，15 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "过滤设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 320.0,
+            "z": 680.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9808,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/copper-funnel-linen-filter-stand/copper-funnel-linen-filter-stand.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/copper-funnel-linen-filter-stand/copper-funnel-linen-filter-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/copper-funnel-linen-filter-stand/copper-funnel-linen-filter-stand.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/copper-funnel-linen-filter-stand/copper-funnel-linen-filter-stand.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/copper-funnel-linen-filter-stand/copper-funnel-linen-filter-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279524,
+            "fbx": 283004,
+            "obj": 685624,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/crystal-flacon-display-cabinet",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "crystal-flacon-display-cabinet",
+          "name": "水晶香水瓶展示柜",
+          "nameEn": "Crystal Flacon Display Cabinet",
+          "description": "水晶香水瓶展示柜（Crystal Flacon Display Cabinet）：胡桃木玻璃展示柜配黄铜门框与圆拉手，四层搁板铺酒红丝绒，陈列切割水晶香水瓶与球形瓶塞，瓶内盛金色与玫瑰色香液。静态模型，69 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 960.0,
+            "y": 455.0,
+            "z": 1410.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6620,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/crystal-flacon-display-cabinet/crystal-flacon-display-cabinet.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/crystal-flacon-display-cabinet/crystal-flacon-display-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/crystal-flacon-display-cabinet/crystal-flacon-display-cabinet.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/crystal-flacon-display-cabinet/crystal-flacon-display-cabinet.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/crystal-flacon-display-cabinet/crystal-flacon-display-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 283972,
+            "fbx": 350172,
+            "obj": 536252,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/brass-pipette-blotter-caddy",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "brass-pipette-blotter-caddy",
+          "name": "黄铜移液管试香纸匣",
+          "nameEn": "Brass Pipette and Smelling-Strip Caddy",
+          "description": "黄铜移液管试香纸匣（Brass Pipette and Smelling-Strip Caddy）：胡桃木分隔提匣配黄铜提手，左侧木座插着六支黄铜移液管与玻璃球囊，右侧插槽立着试香纸条，另一格放黄铜样品碟与钢镊。静态模型，39 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 280.0,
+            "z": 322.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/brass-pipette-blotter-caddy/brass-pipette-blotter-caddy.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/brass-pipette-blotter-caddy/brass-pipette-blotter-caddy.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/brass-pipette-blotter-caddy/brass-pipette-blotter-caddy.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/brass-pipette-blotter-caddy/brass-pipette-blotter-caddy.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/brass-pipette-blotter-caddy/brass-pipette-blotter-caddy.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 179448,
+            "fbx": 220588,
+            "obj": 354837,
+            "mtl": 1670
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/wax-seal-ribbon-bottling-station",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "wax-seal-ribbon-bottling-station",
+          "name": "火漆丝带装瓶台",
+          "nameEn": "Wax-Seal and Silk-Ribbon Bottling Station",
+          "description": "火漆丝带装瓶台（Wax-Seal and Silk-Ribbon Bottling Station）：橡木装瓶工作台，台面有铜火漆锅与酒精焰、黄铜印章座、待封香水瓶，右侧丝带线轴架绕粉红丝带，下层搁板放已系丝带蝴蝶结的成品瓶。静态模型，55 个部件、19 种 PBR 材质（含 1 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 620.0,
+            "z": 980.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4182,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/wax-seal-ribbon-bottling-station/wax-seal-ribbon-bottling-station.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/wax-seal-ribbon-bottling-station/wax-seal-ribbon-bottling-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/wax-seal-ribbon-bottling-station/wax-seal-ribbon-bottling-station.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/wax-seal-ribbon-bottling-station/wax-seal-ribbon-bottling-station.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/wax-seal-ribbon-bottling-station/wax-seal-ribbon-bottling-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211704,
+            "fbx": 264540,
+            "obj": 331777,
+            "mtl": 3476
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/provence-lavender-harvest-basket",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "provence-lavender-harvest-basket",
+          "name": "普罗旺斯薰衣草采收篮",
+          "nameEn": "Provence Lavender Harvest Basket",
+          "description": "普罗旺斯薰衣草采收篮（Provence Lavender Harvest Basket）：橡木垫板上放着柳条编织采收篮，篮沿与提手完整相连，篮中满盛普罗旺斯干薰衣草束，旁有较小花瓣篮盛着玫瑰花瓣。静态模型，76 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "采收器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 653.0,
+            "y": 481.5,
+            "z": 491.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/provence-lavender-harvest-basket/provence-lavender-harvest-basket.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/provence-lavender-harvest-basket/provence-lavender-harvest-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/provence-lavender-harvest-basket/provence-lavender-harvest-basket.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/provence-lavender-harvest-basket/provence-lavender-harvest-basket.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/provence-lavender-harvest-basket/provence-lavender-harvest-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 414528,
+            "fbx": 454172,
+            "obj": 799188,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/dried-botanical-hanging-rack",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "dried-botanical-hanging-rack",
+          "name": "干花吊挂晾架",
+          "nameEn": "Dried Botanical Hanging Drying Rack",
+          "description": "干花吊挂晾架（Dried Botanical Hanging Drying Rack）：橡木双柱晾架立在横脚上，三层横杆挂铁钩与麻绳，倒挂薰衣草束、玫瑰花与茉莉花束，便于阴干保存香料。静态模型，154 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1060.0,
+            "y": 420.0,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11608,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/dried-botanical-hanging-rack/dried-botanical-hanging-rack.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/dried-botanical-hanging-rack/dried-botanical-hanging-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/dried-botanical-hanging-rack/dried-botanical-hanging-rack.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/dried-botanical-hanging-rack/dried-botanical-hanging-rack.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/dried-botanical-hanging-rack/dried-botanical-hanging-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 548848,
+            "fbx": 704028,
+            "obj": 950101,
+            "mtl": 2026
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/oak-essence-barrel-brass-spigot",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "oak-essence-barrel-brass-spigot",
+          "name": "橡木香精桶与铜龙头",
+          "nameEn": "Oak Essence Barrel with Brass Spigot",
+          "description": "橡木香精桶与铜龙头（Oak Essence Barrel with Brass Spigot）：橡木香精桶卧在木托架上，桶身箍铁环，顶上有软木塞，前端装黄铜龙头，托架前搁板上放着盛香液的品尝杯。静态模型，25 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "储存器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 820.0,
+            "y": 468.0,
+            "z": 625.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/oak-essence-barrel-brass-spigot/oak-essence-barrel-brass-spigot.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/oak-essence-barrel-brass-spigot/oak-essence-barrel-brass-spigot.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/oak-essence-barrel-brass-spigot/oak-essence-barrel-brass-spigot.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/oak-essence-barrel-brass-spigot/oak-essence-barrel-brass-spigot.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/oak-essence-barrel-brass-spigot/oak-essence-barrel-brass-spigot.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327076,
+            "fbx": 303996,
+            "obj": 712675,
+            "mtl": 1666
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/perfumer-formula-ledger-desk",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "perfumer-formula-ledger-desk",
+          "name": "调香师配方账册书桌",
+          "nameEn": "Perfumer Formula Ledger Desk",
+          "description": "调香师配方账册书桌（Perfumer Formula Ledger Desk）：胡桃木调香书桌铺开皮面配方账册，旁有墨水瓶、羽毛笔座、吸墨垫与三只香精小瓶，右侧黄铜烛台燃烛，下层搁板叠放皮面配方书。静态模型，46 个部件、16 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 715.0,
+            "z": 1070.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8774,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/perfumer-formula-ledger-desk/perfumer-formula-ledger-desk.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/perfumer-formula-ledger-desk/perfumer-formula-ledger-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/perfumer-formula-ledger-desk/perfumer-formula-ledger-desk.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/perfumer-formula-ledger-desk/perfumer-formula-ledger-desk.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/perfumer-formula-ledger-desk/perfumer-formula-ledger-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 312160,
+            "fbx": 330236,
+            "obj": 660688,
+            "mtl": 2949
+          }
+        },
+        {
+          "id": "french-perfumery-alembic-workshop-pack/glass-bell-jar-scent-dome",
+          "packId": "french-perfumery-alembic-workshop-pack",
+          "packName": "法国格拉斯香水蒸馏工坊包",
+          "slug": "glass-bell-jar-scent-dome",
+          "name": "玻璃钟罩香样罩",
+          "nameEn": "Glass Bell-Jar Scent Sample Dome",
+          "description": "玻璃钟罩香样罩（Glass Bell-Jar Scent Sample Dome）：胡桃木圆座上嵌黄铜承圈与酒红丝绒垫，玻璃钟罩扣合其上并饰黄铜顶钮，罩内陈列黄铜香碟花瓣、试香纸与水晶香样瓶。静态模型，19 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示器具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火、酒精灯焰与烛焰为自发光，玻璃、水晶与香液为半透明）",
+          "dimensions": {
+            "x": 352.0,
+            "y": 352.0,
+            "z": 410.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9820,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-alembic-workshop-pack/models/glass-bell-jar-scent-dome/glass-bell-jar-scent-dome.png",
+          "formats": {
+            "glb": "../french-perfumery-alembic-workshop-pack/models/glass-bell-jar-scent-dome/glass-bell-jar-scent-dome.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-alembic-workshop-pack/models/glass-bell-jar-scent-dome/glass-bell-jar-scent-dome.fbx",
+            "obj": "../french-perfumery-alembic-workshop-pack/models/glass-bell-jar-scent-dome/glass-bell-jar-scent-dome.obj",
+            "mtl": "../french-perfumery-alembic-workshop-pack/models/glass-bell-jar-scent-dome/glass-bell-jar-scent-dome.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291820,
+            "fbx": 284476,
+            "obj": 693057,
+            "mtl": 1857
           }
         }
       ]
