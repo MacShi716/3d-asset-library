@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T05:42:09.000Z",
+  "generatedAt": "2026-12-21T06:15:10.977Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 133,
-  "modelCount": 1900,
+  "packCount": 134,
+  "modelCount": 1916,
   "formatTotals": {
-    "glb": 1900,
+    "glb": 1916,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1618,
-    "obj": 1618
+    "fbx": 1634,
+    "obj": 1634
   },
   "packs": [
     {
@@ -74121,6 +74121,633 @@
             "fbx": 135500,
             "obj": 266541,
             "mtl": 2020
+          }
+        }
+      ]
+    },
+    {
+      "id": "kyoto-bamboo-zen-temple-pack",
+      "name": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+      "nameEn": "Kyoto Arashiyama Bamboo Zen Temple & Karesansui Garden 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 14:13 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 102750,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/zen-temple-wooden-sanmon-gate",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "zen-temple-wooden-sanmon-gate",
+          "name": "禅寺木构山门",
+          "nameEn": "Zen Temple Wooden Sanmon Gate",
+          "description": "禅寺木构山门（Zen Temple Wooden Sanmon Gate）：石台基与正面三级石阶，前后两排共八根木柱配柱础，横梁与朱红斗拱，中央双开深色木门配金色门钉，两侧白灰格子板墙，黑漆匾额，灰色曲面瓦顶双坡屋面配瓦垄、封檐板与两端鸱尾状翘脊，两侧白灰矮墙。静态模型，8 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 7800,
+            "y": 4485,
+            "z": 5734.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/zen-temple-wooden-sanmon-gate/zen-temple-wooden-sanmon-gate.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/zen-temple-wooden-sanmon-gate/zen-temple-wooden-sanmon-gate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/zen-temple-wooden-sanmon-gate/zen-temple-wooden-sanmon-gate.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/zen-temple-wooden-sanmon-gate/zen-temple-wooden-sanmon-gate.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/zen-temple-wooden-sanmon-gate/zen-temple-wooden-sanmon-gate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 276404,
+            "fbx": 162476,
+            "obj": 388952,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/karesansui-white-sand-garden-module",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "karesansui-white-sand-garden-module",
+          "name": "枯山水白砂石庭模块",
+          "nameEn": "Karesansui White Sand Garden Module",
+          "description": "枯山水白砂石庭模块（Karesansui White Sand Garden Module）：石框围合的长方形白砂庭，砂面耙出平行细砂纹，五组大小庭石配苔藓垫，主石与次石周围耙出同心圆砂纹，适合拼接禅寺枯山水庭院。静态模型，5 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 6320,
+            "y": 4520,
+            "z": 1100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/karesansui-white-sand-garden-module/karesansui-white-sand-garden-module.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/karesansui-white-sand-garden-module/karesansui-white-sand-garden-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/karesansui-white-sand-garden-module/karesansui-white-sand-garden-module.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/karesansui-white-sand-garden-module/karesansui-white-sand-garden-module.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/karesansui-white-sand-garden-module/karesansui-white-sand-garden-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 179404,
+            "fbx": 155916,
+            "obj": 341631,
+            "mtl": 939
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/moss-garden-stone-lantern",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "moss-garden-stone-lantern",
+          "name": "苔藓庭院石灯笼",
+          "nameEn": "Moss Garden Stone Lantern",
+          "description": "苔藓庭院石灯笼（Moss Garden Stone Lantern）：方形苔藓地面与苔藓石，两块飞石，中央春日型石灯笼：八角基座、石柱、中台、六角火袋配暖光发光窗、六角笠顶与宝珠。静态模型，3 个部件、5 种 PBR 材质（含 1 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1800,
+            "y": 1800,
+            "z": 2075,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3376,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/moss-garden-stone-lantern/moss-garden-stone-lantern.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/moss-garden-stone-lantern/moss-garden-stone-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/moss-garden-stone-lantern/moss-garden-stone-lantern.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/moss-garden-stone-lantern/moss-garden-stone-lantern.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/moss-garden-stone-lantern/moss-garden-stone-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 118536,
+            "fbx": 132684,
+            "obj": 267812,
+            "mtl": 943
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/shishi-odoshi-bamboo-water-basin",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "shishi-odoshi-bamboo-water-basin",
+          "name": "鹿威竹制惊鹿水钵",
+          "nameEn": "Shishi-odoshi Bamboo Water Basin",
+          "description": "鹿威竹制惊鹿水钵（Shishi-odoshi Bamboo Water Basin）：苔藓地面，圆形石水钵与水面，支点石与两根竹立柱加横轴，倾斜的竹制惊鹿筒前端翘起、后端抵地，后方竹筧引水管与立柱支架，周围点缀庭石。静态模型，7 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2200,
+            "y": 1780,
+            "z": 1100,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/shishi-odoshi-bamboo-water-basin/shishi-odoshi-bamboo-water-basin.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/shishi-odoshi-bamboo-water-basin/shishi-odoshi-bamboo-water-basin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/shishi-odoshi-bamboo-water-basin/shishi-odoshi-bamboo-water-basin.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/shishi-odoshi-bamboo-water-basin/shishi-odoshi-bamboo-water-basin.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/shishi-odoshi-bamboo-water-basin/shishi-odoshi-bamboo-water-basin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 119980,
+            "fbx": 134348,
+            "obj": 246369,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/arched-wooden-taiko-bridge",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "arched-wooden-taiko-bridge",
+          "name": "拱形木质太鼓桥",
+          "nameEn": "Arched Wooden Taiko Bridge",
+          "description": "拱形木质太鼓桥（Arched Wooden Taiko Bridge）：两端石桥墩，高拱弧形木桥面配横向板缝，两侧红色拱梁，两侧朱红栏杆配望柱、柱头圆顶与上下两道弧形扶手。静态模型，4 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5300,
+            "y": 1900,
+            "z": 2360,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/arched-wooden-taiko-bridge/arched-wooden-taiko-bridge.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/arched-wooden-taiko-bridge/arched-wooden-taiko-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/arched-wooden-taiko-bridge/arched-wooden-taiko-bridge.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/arched-wooden-taiko-bridge/arched-wooden-taiko-bridge.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/arched-wooden-taiko-bridge/arched-wooden-taiko-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 200432,
+            "fbx": 127404,
+            "obj": 300363,
+            "mtl": 767
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/arashiyama-bamboo-cluster-module",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "arashiyama-bamboo-cluster-module",
+          "name": "岚山成簇翠竹模块",
+          "nameEn": "Arashiyama Bamboo Cluster Module",
+          "description": "岚山成簇翠竹模块（Arashiyama Bamboo Cluster Module）：方形苔藓地面，十二根高低不一、略带倾斜的翠竹与黄绿竹竿，竹节环，中上部伸出竹枝与细长竹叶簇，地面散落竹叶与庭石，适合拼接竹林小径。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2652.8,
+            "y": 2200,
+            "z": 6039.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13740,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/arashiyama-bamboo-cluster-module/arashiyama-bamboo-cluster-module.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/arashiyama-bamboo-cluster-module/arashiyama-bamboo-cluster-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/arashiyama-bamboo-cluster-module/arashiyama-bamboo-cluster-module.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/arashiyama-bamboo-cluster-module/arashiyama-bamboo-cluster-module.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/arashiyama-bamboo-cluster-module/arashiyama-bamboo-cluster-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 785760,
+            "fbx": 502396,
+            "obj": 1317708,
+            "mtl": 1306
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/ema-prayer-wooden-rack",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "ema-prayer-wooden-rack",
+          "name": "绘马祈愿木架",
+          "nameEn": "Ema Prayer Plaque Rack",
+          "description": "绘马祈愿木架（Ema Prayer Plaque Rack）：石基座，两根木立柱与后斜撑，三道横杆，上方灰色瓦顶小屋顶配翘脊，每道横杆下用红绳悬挂九块五角形桧木绘马，绘马上有红色祈愿签。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3582,
+            "y": 1410,
+            "z": 3174.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/ema-prayer-wooden-rack/ema-prayer-wooden-rack.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/ema-prayer-wooden-rack/ema-prayer-wooden-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/ema-prayer-wooden-rack/ema-prayer-wooden-rack.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/ema-prayer-wooden-rack/ema-prayer-wooden-rack.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/ema-prayer-wooden-rack/ema-prayer-wooden-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175888,
+            "fbx": 107916,
+            "obj": 237239,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/tatami-tearoom-shoji-veranda",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "tatami-tearoom-shoji-veranda",
+          "name": "榻榻米茶室障子门廊",
+          "nameEn": "Tatami Tearoom Shoji Veranda",
+          "description": "榻榻米茶室障子门廊（Tatami Tearoom Shoji Veranda）：架空木地板台基配石础与石踏步，外侧木板缘侧，室内五张榻榻米配深色缘边，木柱框架，正面两扇与侧面障子推拉门配木格，背面与右侧土墙，灰色曲面瓦顶，室内铁风炉、铁壶与漆碗。静态模型，11 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5482,
+            "y": 4510,
+            "z": 4804.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/tatami-tearoom-shoji-veranda/tatami-tearoom-shoji-veranda.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/tatami-tearoom-shoji-veranda/tatami-tearoom-shoji-veranda.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/tatami-tearoom-shoji-veranda/tatami-tearoom-shoji-veranda.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/tatami-tearoom-shoji-veranda/tatami-tearoom-shoji-veranda.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/tatami-tearoom-shoji-veranda/tatami-tearoom-shoji-veranda.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 236368,
+            "fbx": 154060,
+            "obj": 322294,
+            "mtl": 2384
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/bronze-bonsho-bell-striker-frame",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "bronze-bonsho-bell-striker-frame",
+          "name": "铜制梵钟与撞木架",
+          "nameEn": "Bronze Bonsho Bell and Striker Frame",
+          "description": "铜制梵钟与撞木架（Bronze Bonsho Bell and Striker Frame）：石台基与白砂地面，四根木柱配柱础石，纵横梁，灰色曲面瓦顶钟楼，中央悬挂青铜梵钟配绿锈环带与乳钉，顶部龙钮与铁吊杆，前方麻绳悬挂的横木撞木。静态模型，5 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3982,
+            "y": 2910,
+            "z": 4464.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5706,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/bronze-bonsho-bell-striker-frame/bronze-bonsho-bell-striker-frame.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/bronze-bonsho-bell-striker-frame/bronze-bonsho-bell-striker-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/bronze-bonsho-bell-striker-frame/bronze-bonsho-bell-striker-frame.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/bronze-bonsho-bell-striker-frame/bronze-bonsho-bell-striker-frame.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/bronze-bonsho-bell-striker-frame/bronze-bonsho-bell-striker-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 285336,
+            "fbx": 162156,
+            "obj": 401104,
+            "mtl": 2016
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/temizuya-purification-pavilion",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "temizuya-purification-pavilion",
+          "name": "手水舍净手亭",
+          "nameEn": "Temizuya Purification Pavilion",
+          "description": "手水舍净手亭（Temizuya Purification Pavilion）：石基座与碎石地面，四根木柱配柱础，横梁，四坡曲面瓦顶配垂脊与宝顶，中央长方形花岗石手水槽与水面，后方竹筧出水口与立竹引水管、细水流，槽上横杆挂四只竹柄杓。静态模型，8 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 4267.1,
+            "y": 3874.2,
+            "z": 3880,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/temizuya-purification-pavilion/temizuya-purification-pavilion.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/temizuya-purification-pavilion/temizuya-purification-pavilion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/temizuya-purification-pavilion/temizuya-purification-pavilion.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/temizuya-purification-pavilion/temizuya-purification-pavilion.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/temizuya-purification-pavilion/temizuya-purification-pavilion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 134820,
+            "fbx": 117612,
+            "obj": 238707,
+            "mtl": 2563
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/red-maple-garden-ancient-tree",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "red-maple-garden-ancient-tree",
+          "name": "红枫庭院古树",
+          "nameEn": "Red Maple Garden Ancient Tree",
+          "description": "红枫庭院古树（Red Maple Garden Ancient Tree）：苔藓地面，弯曲的深色树干与外露板根，七条分枝，层层叠叠的红、橙、黄色枫叶团簇，地面散落枫叶与庭石。静态模型，5 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "植物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 5059.3,
+            "y": 3670.9,
+            "z": 4188.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3584,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/red-maple-garden-ancient-tree/red-maple-garden-ancient-tree.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/red-maple-garden-ancient-tree/red-maple-garden-ancient-tree.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/red-maple-garden-ancient-tree/red-maple-garden-ancient-tree.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/red-maple-garden-ancient-tree/red-maple-garden-ancient-tree.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/red-maple-garden-ancient-tree/red-maple-garden-ancient-tree.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 171036,
+            "fbx": 174236,
+            "obj": 356194,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/stone-stepping-path-module",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "stone-stepping-path-module",
+          "name": "青石飞石小径模块",
+          "nameEn": "Stone Stepping Path Module",
+          "description": "青石飞石小径模块（Stone Stepping Path Module）：长条苔藓地面，七块略带弯曲排列的扁平青石飞石，苔藓石点缀，两端各一根细竹，可首尾拼接成庭院小径。静态模型，3 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2258.6,
+            "y": 4248.9,
+            "z": 2660,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8752,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/stone-stepping-path-module/stone-stepping-path-module.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/stone-stepping-path-module/stone-stepping-path-module.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/stone-stepping-path-module/stone-stepping-path-module.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/stone-stepping-path-module/stone-stepping-path-module.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/stone-stepping-path-module/stone-stepping-path-module.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308008,
+            "fbx": 321420,
+            "obj": 705308,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/omamori-sales-wooden-cabinet",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "omamori-sales-wooden-cabinet",
+          "name": "御守授与所木柜",
+          "nameEn": "Omamori Sales Wooden Cabinet",
+          "description": "御守授与所木柜（Omamori Sales Wooden Cabinet）：石基座，木柜主体，正面四层五列展示格，格内悬挂红、白、金、绿、橙色御守配挂绳，前方桧木柜台与漆盒，灰色瓦顶小屋顶，屋檐下悬挂白底红字授与所招牌。静态模型，7 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2682,
+            "y": 1510,
+            "z": 3144.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12272,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/omamori-sales-wooden-cabinet/omamori-sales-wooden-cabinet.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/omamori-sales-wooden-cabinet/omamori-sales-wooden-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/omamori-sales-wooden-cabinet/omamori-sales-wooden-cabinet.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/omamori-sales-wooden-cabinet/omamori-sales-wooden-cabinet.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/omamori-sales-wooden-cabinet/omamori-sales-wooden-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 492816,
+            "fbx": 290828,
+            "obj": 781924,
+            "mtl": 2559
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/kenninji-woven-bamboo-fence",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "kenninji-woven-bamboo-fence",
+          "name": "竹编庭院建仁寺垣",
+          "nameEn": "Kenninji Woven Bamboo Garden Fence",
+          "description": "竹编庭院建仁寺垣（Kenninji Woven Bamboo Garden Fence）：石基座，三十根竖向割竹并排，三根竹立柱，前后三道横押竹交错固定，顶部横向压竹，立柱处麻绳绑扎结。静态模型，5 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "庭院",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3900,
+            "y": 400,
+            "z": 2090,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/kenninji-woven-bamboo-fence/kenninji-woven-bamboo-fence.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/kenninji-woven-bamboo-fence/kenninji-woven-bamboo-fence.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/kenninji-woven-bamboo-fence/kenninji-woven-bamboo-fence.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/kenninji-woven-bamboo-fence/kenninji-woven-bamboo-fence.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/kenninji-woven-bamboo-fence/kenninji-woven-bamboo-fence.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 345344,
+            "fbx": 228844,
+            "obj": 594413,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/stone-jizo-small-niche",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "stone-jizo-small-niche",
+          "name": "石雕地藏小龛",
+          "nameEn": "Stone Jizo Small Niche",
+          "description": "石雕地藏小龛（Stone Jizo Small Niche）：石台基与座台，两侧石柱与后壁组成的石龛，灰色瓦顶小屋顶，龛内石雕地藏立像配圆头、红色围涎与垂布，手持锡杖配铜环，前方两只供花花瓶与小烛台。静态模型，6 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1682,
+            "y": 1155,
+            "z": 2454.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8304,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/stone-jizo-small-niche/stone-jizo-small-niche.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/stone-jizo-small-niche/stone-jizo-small-niche.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/stone-jizo-small-niche/stone-jizo-small-niche.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/stone-jizo-small-niche/stone-jizo-small-niche.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/stone-jizo-small-niche/stone-jizo-small-niche.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 284612,
+            "fbx": 242428,
+            "obj": 554073,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "kyoto-bamboo-zen-temple-pack/paper-andon-floor-lantern",
+          "packId": "kyoto-bamboo-zen-temple-pack",
+          "packName": "京都岚山竹林禅寺与枯山水庭院 3D 资产包",
+          "slug": "paper-andon-floor-lantern",
+          "name": "纸糊行灯地灯",
+          "nameEn": "Paper Andon Floor Lantern",
+          "description": "纸糊行灯地灯（Paper Andon Floor Lantern）：深色木底座，四角木框立柱，四面暖光自发光和纸灯罩配横向木格条，上下木框，顶部木盖与漆顶钮。静态模型，4 个部件、3 种 PBR 材质（含 1 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；石灯笼火袋与行灯和纸为暖光自发光 KHR_materials_emissive_strength，水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 540,
+            "y": 540,
+            "z": 1055,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../kyoto-bamboo-zen-temple-pack/models/paper-andon-floor-lantern/paper-andon-floor-lantern.png",
+          "formats": {
+            "glb": "../kyoto-bamboo-zen-temple-pack/models/paper-andon-floor-lantern/paper-andon-floor-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../kyoto-bamboo-zen-temple-pack/models/paper-andon-floor-lantern/paper-andon-floor-lantern.fbx",
+            "obj": "../kyoto-bamboo-zen-temple-pack/models/paper-andon-floor-lantern/paper-andon-floor-lantern.obj",
+            "mtl": "../kyoto-bamboo-zen-temple-pack/models/paper-andon-floor-lantern/paper-andon-floor-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 287796,
+            "fbx": 162108,
+            "obj": 534000,
+            "mtl": 593
           }
         }
       ]
