@@ -3,7 +3,7 @@
  "title_zh": "意大利提琴制作工坊 3D 资产包",
  "title_en": "Italian Violin Lutherie Workshop 3D Asset Pack",
  "version": "1.0",
- "generated": "2026-12-22 01:49 CST",
+ "generated": "2026-12-22 02:10 CST",
  "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
  "unit": "m",
  "units": "m（1 单位 = 1 米）",
@@ -12,7 +12,7 @@
  "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
  "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
  "count": 16,
- "triangles_total": 124278,
+ "triangles_total": 126538,
  "formats": [
   "glb",
   "fbx",
@@ -31,15 +31,15 @@
    "appearance": "硬木制琴工作台带前虎钳与下层搁板，台面放云杉面板坯、枫木背板坯、小刨、刻刀与胶杯，搁板上有工具盒与半成品琴身。",
    "dimensions": {
     "x": 1.62,
-    "y": 0.955,
-    "z": 1.028,
+    "y": 0.952,
+    "z": 0.923,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
     1620.0,
-    1028.0,
-    955.0
+    923.0,
+    952.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 2772,
@@ -141,16 +141,16 @@
     "obj_triangles": 5392,
     "obj_reimport_triangles": 5392,
     "degenerate_faces": 0,
-    "preview_luma": 0.7881,
+    "preview_luma": 0.7877,
     "bbox_min": [
      -0.81,
-     -0.514,
+     -0.4615,
      0.0
     ],
     "bbox_max": [
      0.81,
-     0.514,
-     0.955
+     0.4615,
+     0.952
     ]
    }
   },
@@ -262,7 +262,7 @@
     "obj_triangles": 10984,
     "obj_reimport_triangles": 10984,
     "degenerate_faces": 0,
-    "preview_luma": 0.8091,
+    "preview_luma": 0.8092,
     "bbox_min": [
      -0.6399,
      -0.3399,
@@ -284,7 +284,7 @@
    "appearance": "木底板上放着小提琴内模、角木与端木，外围一圈枫木侧板，四周用线轴夹固定，旁边有木楔与胶刷。",
    "dimensions": {
     "x": 0.72,
-    "y": 0.125,
+    "y": 0.105,
     "z": 0.52,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -292,7 +292,7 @@
    "dimensions_mm": [
     720.0,
     520.0,
-    125.0
+    105.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 2348,
@@ -398,7 +398,7 @@
     "obj_triangles": 4504,
     "obj_reimport_triangles": 4504,
     "degenerate_faces": 0,
-    "preview_luma": 0.906,
+    "preview_luma": 0.9068,
     "bbox_min": [
      -0.36,
      -0.26,
@@ -407,7 +407,7 @@
     "bbox_max": [
      0.36,
      0.26,
-     0.125
+     0.105
     ]
    }
   },
@@ -419,16 +419,16 @@
    "description": "琴头涡卷雕刻虎钳（Scroll Carving Vise）：木虎钳夹着枫木琴颈与涡卷坯，钳口座垫皮革，底座上放雕刻刀与木屑托盘。静态模型，26 个部件、7 种 PBR 材质（含 0 种自发光）",
    "appearance": "木虎钳夹着枫木琴颈与涡卷坯，钳口座垫皮革，底座上放雕刻刀与木屑托盘。",
    "dimensions": {
-    "x": 0.4532,
-    "y": 0.5869,
+    "x": 0.4505,
+    "y": 0.4969,
     "z": 0.4495,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
-    453.2,
+    450.5,
     449.5,
-    586.9
+    496.9
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 5534,
@@ -511,16 +511,16 @@
     "obj_triangles": 10968,
     "obj_reimport_triangles": 10968,
     "degenerate_faces": 0,
-    "preview_luma": 0.9132,
+    "preview_luma": 0.9303,
     "bbox_min": [
-     -0.2266,
+     -0.2253,
      -0.2247,
      0.0
     ],
     "bbox_max": [
-     0.2266,
+     0.2253,
      0.2247,
-     0.5869
+     0.4969
     ]
    }
   },
@@ -643,7 +643,7 @@
     "obj_triangles": 10032,
     "obj_reimport_triangles": 10032,
     "degenerate_faces": 0,
-    "preview_luma": 0.8596,
+    "preview_luma": 0.8595,
     "bbox_min": [
      -0.39,
      -0.11,
@@ -803,7 +803,7 @@
     "obj_triangles": 3532,
     "obj_reimport_triangles": 3532,
     "degenerate_faces": 0,
-    "preview_luma": 0.866,
+    "preview_luma": 0.8659,
     "bbox_min": [
      -0.35,
      -0.14,
@@ -825,7 +825,7 @@
    "appearance": "小工作台上有铁炉与黄铜隔水胶锅，锅内是温热骨胶，旁边有胶刷、胶粒铁盒、温度计与揩布。",
    "dimensions": {
     "x": 0.9198,
-    "y": 1.1995,
+    "y": 1.1595,
     "z": 0.5798,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -833,7 +833,7 @@
    "dimensions_mm": [
     919.8,
     579.8,
-    1199.5
+    1159.5
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 5545,
@@ -925,7 +925,7 @@
     "obj_triangles": 10962,
     "obj_reimport_triangles": 10962,
     "degenerate_faces": 0,
-    "preview_luma": 0.8124,
+    "preview_luma": 0.8159,
     "bbox_min": [
      -0.4599,
      -0.2899,
@@ -934,7 +934,7 @@
     "bbox_max": [
      0.4599,
      0.2899,
-     1.1995
+     1.1595
     ]
    }
   },
@@ -1046,7 +1046,7 @@
     "obj_triangles": 3612,
     "obj_reimport_triangles": 3612,
     "degenerate_faces": 0,
-    "preview_luma": 0.847,
+    "preview_luma": 0.8471,
     "bbox_min": [
      -0.43,
      -0.16,
@@ -1064,23 +1064,23 @@
    "name_zh": "提琴油漆晾干吊架",
    "name_en": "Violin Varnish Drying Rack",
    "category": "涂装",
-   "description": "提琴油漆晾干吊架（Violin Varnish Drying Rack）：立式木吊架用黄铜钩挂着三把上漆小提琴，底部有接漆托盘与标签牌。静态模型，67 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "description": "提琴油漆晾干吊架（Violin Varnish Drying Rack）：立式木吊架用黄铜钩挂着三把上漆小提琴，底部有接漆托盘与标签牌。静态模型，70 个部件、12 种 PBR 材质（含 0 种自发光）",
    "appearance": "立式木吊架用黄铜钩挂着三把上漆小提琴，底部有接漆托盘与标签牌。",
    "dimensions": {
     "x": 1.1,
     "y": 1.565,
-    "z": 0.42,
+    "z": 0.428,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
     1100.0,
-    420.0,
+    428.0,
     1565.0
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
-   "vertices": 3404,
-   "triangles": 6552,
+   "vertices": 3788,
+   "triangles": 7320,
    "triangle_budget": 12000,
    "within_budget": true,
    "materials": 12,
@@ -1169,9 +1169,12 @@
     "HangHook0",
     "HangHook1",
     "HangHook2",
+    "HangLoop0",
+    "HangLoop1",
+    "HangLoop2",
     "Label"
    ],
-   "part_count": 67,
+   "part_count": 70,
    "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
    "watertight": null,
    "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
@@ -1200,20 +1203,20 @@
     "reimport_glb_fbx_obj": true
    },
    "qa_detail": {
-    "glb_triangles": 6552,
-    "fbx_triangles": 6552,
-    "obj_triangles": 6552,
-    "obj_reimport_triangles": 6552,
+    "glb_triangles": 7320,
+    "fbx_triangles": 7320,
+    "obj_triangles": 7320,
+    "obj_reimport_triangles": 7320,
     "degenerate_faces": 0,
-    "preview_luma": 0.7958,
+    "preview_luma": 0.7959,
     "bbox_min": [
      -0.55,
-     -0.21,
+     -0.214,
      0.0
     ],
     "bbox_max": [
      0.55,
-     0.21,
+     0.214,
      1.565
     ]
    }
@@ -1226,14 +1229,14 @@
    "description": "琴码修整木砧（Bridge Fitting Wooden Anvil）：硬木砧座上放着枫木琴码坯，旁边有修码刀、锉刀、砂纸、铅笔与黄铜样板。静态模型，18 个部件、8 种 PBR 材质（含 0 种自发光）",
    "appearance": "硬木砧座上放着枫木琴码坯，旁边有修码刀、锉刀、砂纸、铅笔与黄铜样板。",
    "dimensions": {
-    "x": 0.5361,
+    "x": 0.5357,
     "y": 0.2039,
     "z": 0.3199,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
    },
    "dimensions_mm": [
-    536.1,
+    535.7,
     319.9,
     203.9
    ],
@@ -1311,14 +1314,14 @@
     "obj_triangles": 7152,
     "obj_reimport_triangles": 7152,
     "degenerate_faces": 0,
-    "preview_luma": 0.934,
+    "preview_luma": 0.9341,
     "bbox_min": [
-     -0.268,
+     -0.2679,
      -0.1599,
      0.0
     ],
     "bbox_max": [
-     0.268,
+     0.2679,
      0.1599,
      0.2039
     ]
@@ -1329,7 +1332,7 @@
    "name_zh": "音柱安装器与厚薄卡尺架",
    "name_en": "Soundpost Setter and Caliper Stand",
    "category": "装配",
-   "description": "音柱安装器与厚薄卡尺架（Soundpost Setter and Caliper Stand）：立架上挂着 S 形音柱安装器与厚薄卡尺，搁板排列云杉音柱坯，旁边有音柱刀、反光镜与小灯。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "description": "音柱安装器与厚薄卡尺架（Soundpost Setter and Caliper Stand）：立架上挂着 S 形音柱安装器与厚薄卡尺，搁板排列云杉音柱坯，旁边有音柱刀、反光镜与小灯。静态模型，27 个部件、8 种 PBR 材质（含 0 种自发光）",
    "appearance": "立架上挂着 S 形音柱安装器与厚薄卡尺，搁板排列云杉音柱坯，旁边有音柱刀、反光镜与小灯。",
    "dimensions": {
     "x": 0.6199,
@@ -1344,8 +1347,8 @@
     509.9
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
-   "vertices": 4786,
-   "triangles": 9480,
+   "vertices": 5536,
+   "triangles": 10972,
    "triangle_budget": 12000,
    "within_budget": true,
    "materials": 8,
@@ -1367,6 +1370,8 @@
     "CaliperBeam",
     "CaliperJawA",
     "CaliperJawB",
+    "CaliperLoop",
+    "CaliperPeg",
     "CaliperSlide",
     "Dial",
     "DialPin",
@@ -1383,12 +1388,14 @@
     "SetterB",
     "SetterC",
     "SetterHandle",
+    "SetterLoop",
+    "SetterPeg",
     "SetterTip",
     "StandBack",
     "StandBase",
     "StandShelf"
    ],
-   "part_count": 23,
+   "part_count": 27,
    "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
    "watertight": null,
    "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
@@ -1417,12 +1424,12 @@
     "reimport_glb_fbx_obj": true
    },
    "qa_detail": {
-    "glb_triangles": 9480,
-    "fbx_triangles": 9480,
-    "obj_triangles": 9480,
-    "obj_reimport_triangles": 9480,
+    "glb_triangles": 10972,
+    "fbx_triangles": 10972,
+    "obj_triangles": 10972,
+    "obj_reimport_triangles": 10972,
     "degenerate_faces": 0,
-    "preview_luma": 0.8926,
+    "preview_luma": 0.8927,
     "bbox_min": [
      -0.31,
      -0.14,
@@ -1444,7 +1451,7 @@
    "appearance": "工作台上放着琴弓杆、弓毛束、乌木楔、切毛刀、松香与骨梳，下层搁板有备用弓枕与弓毛。",
    "dimensions": {
     "x": 1.3598,
-    "y": 0.9571,
+    "y": 0.9321,
     "z": 0.6398,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1452,7 +1459,7 @@
    "dimensions_mm": [
     1359.8,
     639.8,
-    957.1
+    932.1
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 5536,
@@ -1540,7 +1547,7 @@
     "obj_triangles": 10964,
     "obj_reimport_triangles": 10964,
     "degenerate_faces": 0,
-    "preview_luma": 0.8073,
+    "preview_luma": 0.8076,
     "bbox_min": [
      -0.6799,
      -0.3199,
@@ -1549,7 +1556,7 @@
     "bbox_max": [
      0.6799,
      0.3199,
-     0.9571
+     0.9321
     ]
    }
   },
@@ -1562,7 +1569,7 @@
    "appearance": "硬木立柱展示架托着一把琥珀漆成品小提琴，底座斜靠一把琴弓，前方有黄铜铭牌。",
    "dimensions": {
     "x": 0.4199,
-    "y": 1.0631,
+    "y": 1.0831,
     "z": 0.3199,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1570,7 +1577,7 @@
    "dimensions_mm": [
     419.9,
     319.9,
-    1063.1
+    1083.1
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 5530,
@@ -1658,7 +1665,7 @@
     "obj_triangles": 10956,
     "obj_reimport_triangles": 10956,
     "degenerate_faces": 0,
-    "preview_luma": 0.8469,
+    "preview_luma": 0.8448,
     "bbox_min": [
      -0.2099,
      -0.1599,
@@ -1667,7 +1674,7 @@
     "bbox_max": [
      0.2099,
      0.1599,
-     1.0631
+     1.0831
     ]
    }
   },
@@ -1896,7 +1903,7 @@
    "appearance": "打包台上打开一只皮革硬壳琴盒，内衬软布并放入成品小提琴与琴弓，旁边有绸袋、包装纸与胶带，下层放备用琴盒。",
    "dimensions": {
     "x": 1.4,
-    "y": 1.2352,
+    "y": 1.2152,
     "z": 0.7296,
     "unit": "m",
     "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1904,7 +1911,7 @@
    "dimensions_mm": [
     1400.0,
     729.6,
-    1235.2
+    1215.2
    ],
    "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
    "vertices": 1980,
@@ -2002,7 +2009,7 @@
     "obj_triangles": 3820,
     "obj_reimport_triangles": 3820,
     "degenerate_faces": 0,
-    "preview_luma": 0.7884,
+    "preview_luma": 0.7894,
     "bbox_min": [
      -0.7,
      -0.3648,
@@ -2011,7 +2018,7 @@
     "bbox_max": [
      0.7,
      0.3648,
-     1.2352
+     1.2152
     ]
    }
   }

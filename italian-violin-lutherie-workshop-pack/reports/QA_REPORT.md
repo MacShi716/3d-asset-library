@@ -1,8 +1,8 @@
 # italian-violin-lutherie-workshop-pack QA Report
 
-- Generated: 2026-12-22 01:49 CST
+- Generated: 2026-12-22 02:10 CST
 - Models: 16
-- Triangles total: 124278
+- Triangles total: 126538
 - All pass: True
 
 | slug | tris | grounded | origin | budget | reimport | preview |
@@ -15,9 +15,9 @@
 | natural-varnish-bottle-brush-rack | 3532 | True | True | True | True | True |
 | hide-glue-warming-station | 10962 | True | True | True | True | True |
 | neck-fingerboard-clamp-rack | 3612 | True | True | True | True | True |
-| violin-varnish-drying-rack | 6552 | True | True | True | True | True |
+| violin-varnish-drying-rack | 7320 | True | True | True | True | True |
 | bridge-fitting-wooden-anvil | 7152 | True | True | True | True | True |
-| soundpost-setter-caliper-stand | 9480 | True | True | True | True | True |
+| soundpost-setter-caliper-stand | 10972 | True | True | True | True | True |
 | bow-rehairing-workbench | 10964 | True | True | True | True | True |
 | finished-violin-display-stand | 10956 | True | True | True | True | True |
 | spruce-maple-plate-seasoning-rack | 4396 | True | True | True | True | True |
@@ -33,6 +33,7 @@
 - Preview luminance checked: not black, not blank
 - Front faces glTF +Z; preview camera looks from the front three-quarter view
 - Mesh non-empty, normals present, materials assigned, export files complete
+- Contact check: hanging cords meet violin scrolls, rack tools sit on pegs, necks hang on hooks, fingerboard clamps sit on the rail, glue-station ware sits on the table, vise pads clamp the neck blank
 
 ## Known simplifications
 
