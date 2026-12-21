@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T17:51:47.180Z",
+  "generatedAt": "2026-12-21T18:11:19.180Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 170,
-  "modelCount": 2492,
+  "packCount": 171,
+  "modelCount": 2508,
   "formatTotals": {
-    "glb": 2492,
+    "glb": 2508,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2210,
-    "obj": 2210
+    "fbx": 2226,
+    "obj": 2226
   },
   "packs": [
     {
@@ -96693,6 +96693,633 @@
             "fbx": 448796,
             "obj": 663027,
             "mtl": 2034
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiss-mechanical-watchmaking-workshop-pack",
+      "name": "瑞士机械制表工坊 3D 资产包",
+      "nameEn": "Swiss Mechanical Watchmaking Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:45 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 86926,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/watchmaker-wooden-workbench",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "watchmaker-wooden-workbench",
+          "name": "制表师木质工作台",
+          "nameEn": "Watchmaker Wooden Workbench",
+          "description": "制表师木质工作台（Watchmaker Wooden Workbench）：枫木制表工作台铺着绿绒垫，前方有皮革扶手托，右侧三层胡桃木抽屉，后挡工具杆挂着彩色柄螺丝刀，台面放目镜、镊子、机芯与齿轮，下层搁板收着玻璃零件罐。静态模型，66 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 1460.0,
+            "y": 760.0,
+            "z": 1100.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7712,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-wooden-workbench/watchmaker-wooden-workbench.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-wooden-workbench/watchmaker-wooden-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-wooden-workbench/watchmaker-wooden-workbench.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-wooden-workbench/watchmaker-wooden-workbench.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-wooden-workbench/watchmaker-wooden-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 512896,
+            "fbx": 405180,
+            "obj": 734693,
+            "mtl": 2756
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/precision-miniature-lathe",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "precision-miniature-lathe",
+          "name": "精密微型车床",
+          "nameEn": "Precision Miniature Lathe",
+          "description": "精密微型车床（Precision Miniature Lathe）：胡桃木底座上的精密微型车床，铸铁床身与钢导轨，左侧主轴箱与三爪卡盘，右侧尾座顶尖，中部刀架与手轮，后方白色电机与皮带轮。静态模型，45 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "机床",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 940.0,
+            "y": 360.0,
+            "z": 250.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5820,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-miniature-lathe/precision-miniature-lathe.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-miniature-lathe/precision-miniature-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-miniature-lathe/precision-miniature-lathe.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-miniature-lathe/precision-miniature-lathe.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-miniature-lathe/precision-miniature-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 384792,
+            "fbx": 296092,
+            "obj": 547846,
+            "mtl": 2209
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/magnifier-lamp-and-loupe-stand",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "magnifier-lamp-and-loupe-stand",
+          "name": "放大镜台灯与目镜架",
+          "nameEn": "Magnifier Lamp and Loupe Stand",
+          "description": "放大镜台灯与目镜架（Magnifier Lamp and Loupe Stand）：加重圆底座的双节臂放大镜台灯，灯头带环形透镜与自发光灯圈，旁边另有木座黄铜柱目镜架。静态模型，33 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 490.0,
+            "y": 320.0,
+            "z": 478.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4824,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/magnifier-lamp-and-loupe-stand/magnifier-lamp-and-loupe-stand.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/magnifier-lamp-and-loupe-stand/magnifier-lamp-and-loupe-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/magnifier-lamp-and-loupe-stand/magnifier-lamp-and-loupe-stand.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/magnifier-lamp-and-loupe-stand/magnifier-lamp-and-loupe-stand.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/magnifier-lamp-and-loupe-stand/magnifier-lamp-and-loupe-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 223556,
+            "fbx": 241084,
+            "obj": 439202,
+            "mtl": 2390
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/movement-holder-clamp",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "movement-holder-clamp",
+          "name": "机芯夹持座",
+          "nameEn": "Movement Holder Clamp",
+          "description": "机芯夹持座（Movement Holder Clamp）：胡桃木底座与黄铜转盘上的机芯夹持座，两侧钢爪与皮垫夹住镍色机芯，左右黄铜丝杆与黑色旋钮可调节。静态模型，38 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 248.0,
+            "y": 180.0,
+            "z": 91.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4356,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/movement-holder-clamp/movement-holder-clamp.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/movement-holder-clamp/movement-holder-clamp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/movement-holder-clamp/movement-holder-clamp.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/movement-holder-clamp/movement-holder-clamp.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/movement-holder-clamp/movement-holder-clamp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238388,
+            "fbx": 235516,
+            "obj": 402320,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/escapement-display-stand",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "escapement-display-stand",
+          "name": "擒纵机构展示架",
+          "nameEn": "Escapement Display Stand",
+          "description": "擒纵机构展示架（Escapement Display Stand）：胡桃木底座与黄铜立柱托起展示板，板上放大瑞士杠杆擒纵：钢质擒纵轮、叉瓦、金摆轮与游丝。静态模型，32 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 360.0,
+            "y": 220.0,
+            "z": 310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/escapement-display-stand/escapement-display-stand.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/escapement-display-stand/escapement-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/escapement-display-stand/escapement-display-stand.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/escapement-display-stand/escapement-display-stand.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/escapement-display-stand/escapement-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248452,
+            "fbx": 222780,
+            "obj": 405976,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/gear-and-mainspring-storage-rack",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "gear-and-mainspring-storage-rack",
+          "name": "齿轮与发条收纳架",
+          "nameEn": "Gear and Mainspring Storage Rack",
+          "description": "齿轮与发条收纳架（Gear and Mainspring Storage Rack）：枫木三层收纳架用黄铜销挂着不同齿数的金铜齿轮，底层抽屉上方摆着发条盒与钢发条。静态模型，55 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 740.0,
+            "y": 300.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7940,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/gear-and-mainspring-storage-rack/gear-and-mainspring-storage-rack.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/gear-and-mainspring-storage-rack/gear-and-mainspring-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/gear-and-mainspring-storage-rack/gear-and-mainspring-storage-rack.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/gear-and-mainspring-storage-rack/gear-and-mainspring-storage-rack.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/gear-and-mainspring-storage-rack/gear-and-mainspring-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 458520,
+            "fbx": 379996,
+            "obj": 747166,
+            "mtl": 1492
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/balance-wheel-calibration-stand",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "balance-wheel-calibration-stand",
+          "name": "摆轮校准架",
+          "nameEn": "Balance Wheel Calibration Stand",
+          "description": "摆轮校准架（Balance Wheel Calibration Stand）：胡桃木底座上的摆轮校准架，两侧钢座托起平行刃口，金摆轮与游丝置于刃口上，旁边有镊子与水平泡。静态模型，34 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "校准",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 300.0,
+            "y": 200.0,
+            "z": 133.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/balance-wheel-calibration-stand/balance-wheel-calibration-stand.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/balance-wheel-calibration-stand/balance-wheel-calibration-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/balance-wheel-calibration-stand/balance-wheel-calibration-stand.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/balance-wheel-calibration-stand/balance-wheel-calibration-stand.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/balance-wheel-calibration-stand/balance-wheel-calibration-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 275248,
+            "fbx": 236204,
+            "obj": 434247,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/precision-oiler-and-oil-cup-set",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "precision-oiler-and-oil-cup-set",
+          "name": "精密点油器与油杯组",
+          "nameEn": "Precision Oiler and Oil Cup Set",
+          "description": "精密点油器与油杯组（Precision Oiler and Oil Cup Set）：胡桃木托盘内放四只玻璃油杯（琥珀与红色表油）和四支精密点油笔，另有一小块接油木芯。静态模型，51 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "润滑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 440.0,
+            "y": 300.0,
+            "z": 84.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5092,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-oiler-and-oil-cup-set/precision-oiler-and-oil-cup-set.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-oiler-and-oil-cup-set/precision-oiler-and-oil-cup-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-oiler-and-oil-cup-set/precision-oiler-and-oil-cup-set.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-oiler-and-oil-cup-set/precision-oiler-and-oil-cup-set.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-oiler-and-oil-cup-set/precision-oiler-and-oil-cup-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 294384,
+            "fbx": 299276,
+            "obj": 479169,
+            "mtl": 2582
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/ultrasonic-cleaner",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "ultrasonic-cleaner",
+          "name": "超声波清洗机",
+          "nameEn": "Ultrasonic Cleaner",
+          "description": "超声波清洗机（Ultrasonic Cleaner）：白色外壳超声波清洗机，不锈钢槽内有清洗液与网篮，篮中放齿轮与机芯，盖板斜开，前面板有自发光显示屏与旋钮。静态模型，35 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 380.0,
+            "y": 377.8,
+            "z": 355.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4576,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/ultrasonic-cleaner/ultrasonic-cleaner.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/ultrasonic-cleaner/ultrasonic-cleaner.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/ultrasonic-cleaner/ultrasonic-cleaner.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/ultrasonic-cleaner/ultrasonic-cleaner.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/ultrasonic-cleaner/ultrasonic-cleaner.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 282552,
+            "fbx": 239948,
+            "obj": 424956,
+            "mtl": 2578
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/precision-screwdriver-carousel",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "precision-screwdriver-carousel",
+          "name": "精密螺丝刀转盘架",
+          "nameEn": "Precision Screwdriver Carousel",
+          "description": "精密螺丝刀转盘架（Precision Screwdriver Carousel）：胡桃木圆底座与黄铜立柱托起转盘，十支彩色柄精密螺丝刀竖直插在盘孔中，底座周围另插备用批头。静态模型，67 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 220.0,
+            "y": 240.0,
+            "z": 265.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4308,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-screwdriver-carousel/precision-screwdriver-carousel.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-screwdriver-carousel/precision-screwdriver-carousel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-screwdriver-carousel/precision-screwdriver-carousel.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-screwdriver-carousel/precision-screwdriver-carousel.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/precision-screwdriver-carousel/precision-screwdriver-carousel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 236528,
+            "fbx": 313068,
+            "obj": 414501,
+            "mtl": 2225
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/pocket-watch-display-stand",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "pocket-watch-display-stand",
+          "name": "怀表展示立架",
+          "nameEn": "Pocket Watch Display Stand",
+          "description": "怀表展示立架（Pocket Watch Display Stand）：三层胡桃木怀表立架配黄铜立柱，丝绒垫上陈列六枚开面怀表，可见表盘、指针、表冠与表梁。静态模型，71 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 220.0,
+            "z": 344.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7620,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/pocket-watch-display-stand/pocket-watch-display-stand.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/pocket-watch-display-stand/pocket-watch-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/pocket-watch-display-stand/pocket-watch-display-stand.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/pocket-watch-display-stand/pocket-watch-display-stand.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/pocket-watch-display-stand/pocket-watch-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 390144,
+            "fbx": 409868,
+            "obj": 719541,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/brass-glass-dome-mantel-clock",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "brass-glass-dome-mantel-clock",
+          "name": "黄铜钟罩座钟",
+          "nameEn": "Brass Glass Dome Mantel Clock",
+          "description": "黄铜钟罩座钟（Brass Glass Dome Mantel Clock）：胡桃木圆座上的黄铜座钟，白色表盘与指针朝前，侧面可见齿轮，整钟罩在半透明玻璃钟罩内，顶部有黄铜尖饰。静态模型，41 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 260.0,
+            "y": 280.0,
+            "z": 374.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4738,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/brass-glass-dome-mantel-clock/brass-glass-dome-mantel-clock.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/brass-glass-dome-mantel-clock/brass-glass-dome-mantel-clock.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/brass-glass-dome-mantel-clock/brass-glass-dome-mantel-clock.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/brass-glass-dome-mantel-clock/brass-glass-dome-mantel-clock.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/brass-glass-dome-mantel-clock/brass-glass-dome-mantel-clock.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218884,
+            "fbx": 249116,
+            "obj": 428703,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/dustproof-parts-sorting-tray",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "dustproof-parts-sorting-tray",
+          "name": "防尘零件分类托盘",
+          "nameEn": "Dustproof Parts Sorting Tray",
+          "description": "防尘零件分类托盘（Dustproof Parts Sorting Tray）：胡桃木分类托盘铺海军蓝绒布并分成多格，格内放齿轮、螺丝、红宝石轴承、发条与摆轮，半透明防尘盖斜开。静态模型，40 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 425.3,
+            "z": 168.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/dustproof-parts-sorting-tray/dustproof-parts-sorting-tray.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/dustproof-parts-sorting-tray/dustproof-parts-sorting-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/dustproof-parts-sorting-tray/dustproof-parts-sorting-tray.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/dustproof-parts-sorting-tray/dustproof-parts-sorting-tray.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/dustproof-parts-sorting-tray/dustproof-parts-sorting-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 230264,
+            "fbx": 239996,
+            "obj": 391712,
+            "mtl": 2029
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/watch-timing-machine",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "watch-timing-machine",
+          "name": "校表仪",
+          "nameEn": "Watch Timing Machine",
+          "description": "校表仪（Watch Timing Machine）：白色校表仪机身带自发光波形屏、按键与打印纸，右侧拾音臂夹持一枚金壳腕表进行日差检测。静态模型，37 个部件、15 种 PBR 材质（含 2 种自发光）",
+          "category": "检测",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 390.0,
+            "z": 218.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/watch-timing-machine/watch-timing-machine.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/watch-timing-machine/watch-timing-machine.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/watch-timing-machine/watch-timing-machine.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/watch-timing-machine/watch-timing-machine.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/watch-timing-machine/watch-timing-machine.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251128,
+            "fbx": 235036,
+            "obj": 389156,
+            "mtl": 2747
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/strap-removal-and-case-press-set",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "strap-removal-and-case-press-set",
+          "name": "表带拆卸与压盖工具组",
+          "nameEn": "Strap Removal and Case Press Tool Set",
+          "description": "表带拆卸与压盖工具组（Strap Removal and Case Press Tool Set）：绿绒托盘上放着手扳压盖机、生耳批、开盖刀、压盖模具与一段皮带及表扣。静态模型，41 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 340.0,
+            "z": 199.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4100,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/strap-removal-and-case-press-set/strap-removal-and-case-press-set.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/strap-removal-and-case-press-set/strap-removal-and-case-press-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/strap-removal-and-case-press-set/strap-removal-and-case-press-set.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/strap-removal-and-case-press-set/strap-removal-and-case-press-set.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/strap-removal-and-case-press-set/strap-removal-and-case-press-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237024,
+            "fbx": 241020,
+            "obj": 382667,
+            "mtl": 2395
+          }
+        },
+        {
+          "id": "swiss-mechanical-watchmaking-workshop-pack/watchmaker-drawer-tool-cabinet",
+          "packId": "swiss-mechanical-watchmaking-workshop-pack",
+          "packName": "瑞士机械制表工坊 3D 资产包",
+          "slug": "watchmaker-drawer-tool-cabinet",
+          "name": "制表师抽屉工具柜",
+          "nameEn": "Watchmaker Drawer Tool Cabinet",
+          "description": "制表师抽屉工具柜（Watchmaker Drawer Tool Cabinet）：胡桃木制表师抽屉柜共十八只小抽屉与黄铜拉手，中间一只抽屉拉开露出齿轮与螺丝刀，枫木台面铺绿绒并放目镜、镊子与齿轮。静态模型，65 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；屏幕与灯圈为自发光，玻璃与表油为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 580.0,
+            "z": 1190.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-drawer-tool-cabinet/watchmaker-drawer-tool-cabinet.png",
+          "formats": {
+            "glb": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-drawer-tool-cabinet/watchmaker-drawer-tool-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-drawer-tool-cabinet/watchmaker-drawer-tool-cabinet.fbx",
+            "obj": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-drawer-tool-cabinet/watchmaker-drawer-tool-cabinet.obj",
+            "mtl": "../swiss-mechanical-watchmaking-workshop-pack/models/watchmaker-drawer-tool-cabinet/watchmaker-drawer-tool-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 559624,
+            "fbx": 414748,
+            "obj": 787167,
+            "mtl": 2031
           }
         }
       ]
