@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T13:53:51.219Z",
+  "generatedAt": "2026-12-21T14:01:54.729Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 147,
-  "modelCount": 2124,
+  "packCount": 148,
+  "modelCount": 2140,
   "formatTotals": {
-    "glb": 2124,
+    "glb": 2140,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1842,
-    "obj": 1842
+    "fbx": 1858,
+    "obj": 1858
   },
   "packs": [
     {
@@ -82899,6 +82899,633 @@
             "fbx": 157436,
             "obj": 427613,
             "mtl": 1861
+          }
+        }
+      ]
+    },
+    {
+      "id": "portuguese-azulejo-tile-workshop-pack",
+      "name": "葡萄牙花砖工坊 3D 资产包",
+      "nameEn": "Portuguese Azulejo Tile Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:01 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 78640,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/wood-fired-azulejo-kiln",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "wood-fired-azulejo-kiln",
+          "name": "木柴烧成花砖窑",
+          "nameEn": "Wood-Fired Azulejo Kiln",
+          "description": "木柴烧成花砖窑（Wood-Fired Azulejo Kiln）：砖砌花砖窑配拱形炉口、铁炉门、烟囱与炭火，装窑口露出素坯砖，窑旁有柴堆与灰桶。静态模型，5 个部件、14 种 PBR 材质（含 2 种自发光）",
+          "category": "窑炉",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1756.0,
+            "y": 1686.0,
+            "z": 1540.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5920,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/wood-fired-azulejo-kiln/wood-fired-azulejo-kiln.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/wood-fired-azulejo-kiln/wood-fired-azulejo-kiln.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/wood-fired-azulejo-kiln/wood-fired-azulejo-kiln.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/wood-fired-azulejo-kiln/wood-fired-azulejo-kiln.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/wood-fired-azulejo-kiln/wood-fired-azulejo-kiln.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 406668,
+            "fbx": 192556,
+            "obj": 577808,
+            "mtl": 2573
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/biscuit-tile-drying-rack",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "biscuit-tile-drying-rack",
+          "name": "素坯花砖晾坯架",
+          "nameEn": "Bisque Tile Drying Rack",
+          "description": "素坯花砖晾坯架（Bisque Tile Drying Rack）：松木多层晾坯架，搁板上竖放陶土坯与素烧花砖，顶部挂亚麻湿布。静态模型，2 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "晾坯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1680.0,
+            "y": 620.0,
+            "z": 1624.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3384,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/biscuit-tile-drying-rack/biscuit-tile-drying-rack.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/biscuit-tile-drying-rack/biscuit-tile-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/biscuit-tile-drying-rack/biscuit-tile-drying-rack.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/biscuit-tile-drying-rack/biscuit-tile-drying-rack.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/biscuit-tile-drying-rack/biscuit-tile-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 238876,
+            "fbx": 121612,
+            "obj": 317600,
+            "mtl": 2590
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/tin-glaze-storage-vat",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "tin-glaze-storage-vat",
+          "name": "锡釉釉料大缸",
+          "nameEn": "Tin-Glaze Storage Vat",
+          "description": "锡釉釉料大缸（Tin-Glaze Storage Vat）：木座上的陶釉缸盛半透明锡釉，铁箍加固，旁有搅拌桨、沥釉托盘与量釉陶罐。静态模型，3 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "釉料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1439.1,
+            "y": 840.0,
+            "z": 1159.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3412,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/tin-glaze-storage-vat/tin-glaze-storage-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 232592,
+            "fbx": 138700,
+            "obj": 276260,
+            "mtl": 2405
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/azulejo-painting-workbench",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "azulejo-painting-workbench",
+          "name": "花砖彩绘工作台",
+          "nameEn": "Azulejo Painting Workbench",
+          "description": "花砖彩绘工作台（Azulejo Painting Workbench）：橡木画砖台摆放待绘白砖、钴蓝花砖、颜料碟、水盂与画笔，背板挂样砖，旁有圆凳。静态模型，4 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 1140.0,
+            "z": 1080.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-painting-workbench/azulejo-painting-workbench.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-painting-workbench/azulejo-painting-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-painting-workbench/azulejo-painting-workbench.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-painting-workbench/azulejo-painting-workbench.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-painting-workbench/azulejo-painting-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 236152,
+            "fbx": 133020,
+            "obj": 302184,
+            "mtl": 3156
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/azulejo-pattern-sample-wall",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "azulejo-pattern-sample-wall",
+          "name": "花砖纹样样板墙",
+          "nameEn": "Azulejo Pattern Sample Wall",
+          "description": "花砖纹样样板墙（Azulejo Pattern Sample Wall）：白灰样板墙满贴蓝黄绿锰紫几何花砖，石基座与木托板上放散砖样品。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1780.0,
+            "y": 400.0,
+            "z": 1900.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10516,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-pattern-sample-wall/azulejo-pattern-sample-wall.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-pattern-sample-wall/azulejo-pattern-sample-wall.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-pattern-sample-wall/azulejo-pattern-sample-wall.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-pattern-sample-wall/azulejo-pattern-sample-wall.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-pattern-sample-wall/azulejo-pattern-sample-wall.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 719652,
+            "fbx": 311164,
+            "obj": 1026956,
+            "mtl": 2235
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/terracotta-clay-biscuit-stack",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "terracotta-clay-biscuit-stack",
+          "name": "陶土坯与素烧砖堆",
+          "nameEn": "Clay and Bisque Tile Stack",
+          "description": "陶土坯与素烧砖堆（Clay and Bisque Tile Stack）：木托盘上码放湿陶土块、素烧砖垛与揉好的泥团，旁有割泥线和水碗。静态模型，5 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 1135.0,
+            "z": 495.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/terracotta-clay-biscuit-stack/terracotta-clay-biscuit-stack.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/terracotta-clay-biscuit-stack/terracotta-clay-biscuit-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/terracotta-clay-biscuit-stack/terracotta-clay-biscuit-stack.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/terracotta-clay-biscuit-stack/terracotta-clay-biscuit-stack.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/terracotta-clay-biscuit-stack/terracotta-clay-biscuit-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220732,
+            "fbx": 137132,
+            "obj": 328424,
+            "mtl": 2954
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/mineral-pigment-jar-rack",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "mineral-pigment-jar-rack",
+          "name": "矿物颜料罐陈列架",
+          "nameEn": "Mineral Pigment Jar Rack",
+          "description": "矿物颜料罐陈列架（Mineral Pigment Jar Rack）：橡木多层架摆满钴蓝、锑黄、铜绿等矿物颜料陶罐，底层有石臼、研杵与黄铜勺。静态模型，3 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1080.0,
+            "y": 395.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/mineral-pigment-jar-rack/mineral-pigment-jar-rack.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/mineral-pigment-jar-rack/mineral-pigment-jar-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/mineral-pigment-jar-rack/mineral-pigment-jar-rack.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/mineral-pigment-jar-rack/mineral-pigment-jar-rack.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/mineral-pigment-jar-rack/mineral-pigment-jar-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 437472,
+            "fbx": 237068,
+            "obj": 614794,
+            "mtl": 3144
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/tile-cutting-nipping-table",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "tile-cutting-nipping-table",
+          "name": "花砖切割修边台",
+          "nameEn": "Tile Cutting and Nipping Table",
+          "description": "花砖切割修边台（Tile Cutting and Nipping Table）：橡木切割台配钢轨划砖器、修边钳、黄铜尺与碎砖托盘，桌下有水桶。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "加工",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 1035.0,
+            "z": 1080.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/tile-cutting-nipping-table/tile-cutting-nipping-table.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/tile-cutting-nipping-table/tile-cutting-nipping-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/tile-cutting-nipping-table/tile-cutting-nipping-table.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/tile-cutting-nipping-table/tile-cutting-nipping-table.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/tile-cutting-nipping-table/tile-cutting-nipping-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235232,
+            "fbx": 125820,
+            "obj": 316466,
+            "mtl": 2588
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/finished-azulejo-crate",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "finished-azulejo-crate",
+          "name": "成品花砖木箱",
+          "nameEn": "Finished Azulejo Shipping Crate",
+          "description": "成品花砖木箱（Finished Azulejo Shipping Crate）：松木箱内层叠成品花砖，箱盖斜靠，两侧麻绳提手，箱面有钴蓝唛头。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1000.0,
+            "y": 923.3,
+            "z": 531.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/finished-azulejo-crate/finished-azulejo-crate.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/finished-azulejo-crate/finished-azulejo-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/finished-azulejo-crate/finished-azulejo-crate.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/finished-azulejo-crate/finished-azulejo-crate.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/finished-azulejo-crate/finished-azulejo-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 681244,
+            "fbx": 293836,
+            "obj": 992834,
+            "mtl": 2229
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/azulejo-workshop-arched-doorway",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "azulejo-workshop-arched-doorway",
+          "name": "花砖工坊拱门",
+          "nameEn": "Azulejo Workshop Arched Doorway",
+          "description": "花砖工坊拱门（Azulejo Workshop Arched Doorway）：白灰石拱门两侧贴花砖墙裙，拱脚有石基，门楣挂橡木工坊牌匾。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1800.0,
+            "y": 435.0,
+            "z": 2230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4340,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-workshop-arched-doorway/azulejo-workshop-arched-doorway.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-workshop-arched-doorway/azulejo-workshop-arched-doorway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-workshop-arched-doorway/azulejo-workshop-arched-doorway.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-workshop-arched-doorway/azulejo-workshop-arched-doorway.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-workshop-arched-doorway/azulejo-workshop-arched-doorway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301328,
+            "fbx": 147116,
+            "obj": 418681,
+            "mtl": 1864
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/clay-slab-wedging-table",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "clay-slab-wedging-table",
+          "name": "陶土揉泥压坯台",
+          "nameEn": "Clay Wedging and Slab Table",
+          "description": "陶土揉泥压坯台（Clay Wedging and Slab Table）：厚橡木揉泥台铺石膏板，台上有湿泥团、擀面杖、压坯木框、割泥线与水桶。静态模型，5 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 1085.0,
+            "z": 1160.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/clay-slab-wedging-table/clay-slab-wedging-table.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/clay-slab-wedging-table/clay-slab-wedging-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/clay-slab-wedging-table/clay-slab-wedging-table.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/clay-slab-wedging-table/clay-slab-wedging-table.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/clay-slab-wedging-table/clay-slab-wedging-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214392,
+            "fbx": 137036,
+            "obj": 315178,
+            "mtl": 3132
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/stencil-pouncing-cartoon-table",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "stencil-pouncing-cartoon-table",
+          "name": "粉本镂空描样台",
+          "nameEn": "Stencil Pouncing Cartoon Table",
+          "description": "粉本镂空描样台（Stencil Pouncing Cartoon Table）：松木描样台铺打孔粉本，配粉扑袋、炭条、转印白砖与成卷图稿，旁有木凳。静态模型，6 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1485.0,
+            "y": 1135.0,
+            "z": 945.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/stencil-pouncing-cartoon-table/stencil-pouncing-cartoon-table.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/stencil-pouncing-cartoon-table/stencil-pouncing-cartoon-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/stencil-pouncing-cartoon-table/stencil-pouncing-cartoon-table.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/stencil-pouncing-cartoon-table/stencil-pouncing-cartoon-table.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/stencil-pouncing-cartoon-table/stencil-pouncing-cartoon-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 219936,
+            "fbx": 131420,
+            "obj": 304888,
+            "mtl": 2945
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/glaze-dip-drain-station",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "glaze-dip-drain-station",
+          "name": "浸釉沥干工位",
+          "nameEn": "Glaze Dip and Drain Station",
+          "description": "浸釉沥干工位（Glaze Dip and Drain Station）：石座釉槽盛半透明锡釉，铁钳浸砖，右侧木架分层沥干已上釉花砖。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "釉料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1888.2,
+            "y": 960.0,
+            "z": 1195.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/glaze-dip-drain-station/glaze-dip-drain-station.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/glaze-dip-drain-station/glaze-dip-drain-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/glaze-dip-drain-station/glaze-dip-drain-station.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/glaze-dip-drain-station/glaze-dip-drain-station.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/glaze-dip-drain-station/glaze-dip-drain-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226544,
+            "fbx": 123212,
+            "obj": 303035,
+            "mtl": 2219
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/wooden-tile-press-mold-bench",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "wooden-tile-press-mold-bench",
+          "name": "木制压砖模具台",
+          "nameEn": "Wooden Tile Press and Mold Bench",
+          "description": "木制压砖模具台（Wooden Tile Press and Mold Bench）：橡木台中央是螺杆压砖机与木模具，旁有备用模具、湿泥团、素坯砖与木槌。静态模型，6 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "成型",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 1045.0,
+            "z": 1580.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/wooden-tile-press-mold-bench/wooden-tile-press-mold-bench.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/wooden-tile-press-mold-bench/wooden-tile-press-mold-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/wooden-tile-press-mold-bench/wooden-tile-press-mold-bench.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/wooden-tile-press-mold-bench/wooden-tile-press-mold-bench.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/wooden-tile-press-mold-bench/wooden-tile-press-mold-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226592,
+            "fbx": 133532,
+            "obj": 311000,
+            "mtl": 2769
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/cobalt-oxide-grinding-mill",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "cobalt-oxide-grinding-mill",
+          "name": "钴蓝颜料石磨",
+          "nameEn": "Cobalt Oxide Grinding Mill",
+          "description": "钴蓝颜料石磨（Cobalt Oxide Grinding Mill）：石磨盘研磨钴蓝粉，木摇柄与中轴，旁有矿石块、粉碗、黄铜筛与木勺。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1251.5,
+            "y": 1105.0,
+            "z": 599.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3252,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/cobalt-oxide-grinding-mill/cobalt-oxide-grinding-mill.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/cobalt-oxide-grinding-mill/cobalt-oxide-grinding-mill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/cobalt-oxide-grinding-mill/cobalt-oxide-grinding-mill.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/cobalt-oxide-grinding-mill/cobalt-oxide-grinding-mill.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/cobalt-oxide-grinding-mill/cobalt-oxide-grinding-mill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199860,
+            "fbx": 132140,
+            "obj": 295792,
+            "mtl": 2774
+          }
+        },
+        {
+          "id": "portuguese-azulejo-tile-workshop-pack/azulejo-shop-display-counter",
+          "packId": "portuguese-azulejo-tile-workshop-pack",
+          "packName": "葡萄牙花砖工坊 3D 资产包",
+          "slug": "azulejo-shop-display-counter",
+          "name": "花砖成品展示柜台",
+          "nameEn": "Azulejo Shop Display Counter",
+          "description": "花砖成品展示柜台（Azulejo Shop Display Counter）：橡木柜台正面满贴花砖，台面立样砖架，后栏挂样砖，并有包装纸卷与钱箱。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；窑炉炭火为自发光，锡釉、水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1680.0,
+            "y": 710.0,
+            "z": 1365.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-shop-display-counter/azulejo-shop-display-counter.png",
+          "formats": {
+            "glb": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-shop-display-counter/azulejo-shop-display-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-shop-display-counter/azulejo-shop-display-counter.fbx",
+            "obj": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-shop-display-counter/azulejo-shop-display-counter.obj",
+            "mtl": "../portuguese-azulejo-tile-workshop-pack/models/azulejo-shop-display-counter/azulejo-shop-display-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 486868,
+            "fbx": 226428,
+            "obj": 667471,
+            "mtl": 2408
           }
         }
       ]
