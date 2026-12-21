@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T08:40:58.000Z",
+  "generatedAt": "2026-12-21T08:41:35.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 140,
-  "modelCount": 2012,
+  "packCount": 141,
+  "modelCount": 2028,
   "formatTotals": {
-    "glb": 2012,
+    "glb": 2028,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1730,
-    "obj": 1730
+    "fbx": 1746,
+    "obj": 1746
   },
   "packs": [
     {
@@ -78510,6 +78510,633 @@
             "fbx": 139772,
             "obj": 402904,
             "mtl": 2442
+          }
+        }
+      ]
+    },
+    {
+      "id": "french-perfumery-atelier-pack",
+      "name": "法国格拉斯古典调香师工坊 3D 资产包",
+      "nameEn": "French Grasse Classical Perfumery Atelier 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 16:39 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 103676,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "french-perfumery-atelier-pack/walnut-perfumer-organ-desk",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "walnut-perfumer-organ-desk",
+          "name": "胡桃木阶梯式调香风琴台",
+          "nameEn": "Walnut Perfumer Organ Desk",
+          "description": "胡桃木阶梯式调香风琴台（Walnut Perfumer Organ Desk）：双侧四抽屉底座配黄铜环拉手，宽大胡桃木台面嵌深棕皮革书写垫，后方与左右斜翼四层阶梯式风琴架配黄铜护栏，整齐排列数十只琥珀、钴蓝、水晶与翠绿玻璃调香药剂瓶，桌面摆配方本、黄铜试香纸夹与实验烧杯。静态模型，6 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1700,
+            "y": 940,
+            "z": 1327.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 12154,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/walnut-perfumer-organ-desk/walnut-perfumer-organ-desk.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/walnut-perfumer-organ-desk/walnut-perfumer-organ-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/walnut-perfumer-organ-desk/walnut-perfumer-organ-desk.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/walnut-perfumer-organ-desk/walnut-perfumer-organ-desk.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/walnut-perfumer-organ-desk/walnut-perfumer-organ-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 698108,
+            "fbx": 336924,
+            "obj": 940539,
+            "mtl": 3323
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/copper-essential-oil-alembic",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "copper-essential-oil-alembic",
+          "name": "紫铜精油水蒸气蒸馏器",
+          "nameEn": "Copper Essential Oil Alembic",
+          "description": "紫铜精油水蒸气蒸馏器（Copper Essential Oil Alembic）：石砌炉座配铸铁炉门与发光炭火，铆钉紫铜洋葱形蒸馏釜与穹顶，顶部鹅颈弯管弧伸入铸铁四脚架上的铜制冷凝水桶，桶内可见露出水面的螺旋铜蛇管与冷却水，右侧木凳上放锥形玻璃接液瓶。静态模型，6 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1544,
+            "y": 671.5,
+            "z": 1608.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/copper-essential-oil-alembic/copper-essential-oil-alembic.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/copper-essential-oil-alembic/copper-essential-oil-alembic.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/copper-essential-oil-alembic/copper-essential-oil-alembic.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/copper-essential-oil-alembic/copper-essential-oil-alembic.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/copper-essential-oil-alembic/copper-essential-oil-alembic.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303352,
+            "fbx": 216156,
+            "obj": 458603,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/wooden-enfleurage-frame-stack",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "wooden-enfleurage-frame-stack",
+          "name": "木质脂吸法鲜花萃取框叠",
+          "nameEn": "Wooden Enfleurage Frame Stack",
+          "description": "木质脂吸法鲜花萃取框叠（Wooden Enfleurage Frame Stack）：木质托盘上微错位叠放七层带黄铜包角与木手柄的脂吸法玻璃木框（châssis），每层铺乳白香脂，顶层敞开铺满格拉斯五月玫瑰花瓣与茉莉花，一旁斜靠独立萃取框并配刮脂木刀。静态模型，8 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工艺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 966.9,
+            "y": 578.3,
+            "z": 700.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/wooden-enfleurage-frame-stack/wooden-enfleurage-frame-stack.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/wooden-enfleurage-frame-stack/wooden-enfleurage-frame-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/wooden-enfleurage-frame-stack/wooden-enfleurage-frame-stack.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/wooden-enfleurage-frame-stack/wooden-enfleurage-frame-stack.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/wooden-enfleurage-frame-stack/wooden-enfleurage-frame-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327784,
+            "fbx": 202572,
+            "obj": 466691,
+            "mtl": 2028
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/brass-apothecary-analytical-balance",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "brass-apothecary-analytical-balance",
+          "name": "黄铜高精度调香天平",
+          "nameEn": "Brass Apothecary Analytical Balance",
+          "description": "黄铜高精度调香天平（Brass Apothecary Analytical Balance）：带黄铜调平脚与半开砝码抽屉的胡桃木阶梯底座，中央车削黄铜立柱配象牙白刻度盘，平衡横梁两端三股铜杆悬吊一对黄铜称盘，左盘置琥珀精油小瓶、右盘置黄铜克码。静态模型，7 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 520,
+            "y": 349,
+            "z": 480,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/brass-apothecary-analytical-balance/brass-apothecary-analytical-balance.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/brass-apothecary-analytical-balance/brass-apothecary-analytical-balance.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/brass-apothecary-analytical-balance/brass-apothecary-analytical-balance.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/brass-apothecary-analytical-balance/brass-apothecary-analytical-balance.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/brass-apothecary-analytical-balance/brass-apothecary-analytical-balance.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 172032,
+            "fbx": 130828,
+            "obj": 248527,
+            "mtl": 2046
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/amber-oil-bottle-tiered-rack",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "amber-oil-bottle-tiered-rack",
+          "name": "琥珀色精油滴管瓶分层架",
+          "nameEn": "Amber Oil Bottle Tiered Rack",
+          "description": "琥珀色精油滴管瓶分层架（Amber Oil Bottle Tiered Rack）：四层阶梯胡桃木展架配黄铜防滑护栏与顶部黄铜铭牌，分层陈列二十四只不同规格的琥珀与钴蓝玻璃精油滴管瓶，均带螺纹滴管胶头与羊皮纸标签。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 780,
+            "y": 347.5,
+            "z": 516,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9884,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/amber-oil-bottle-tiered-rack/amber-oil-bottle-tiered-rack.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/amber-oil-bottle-tiered-rack/amber-oil-bottle-tiered-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/amber-oil-bottle-tiered-rack/amber-oil-bottle-tiered-rack.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/amber-oil-bottle-tiered-rack/amber-oil-bottle-tiered-rack.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/amber-oil-bottle-tiered-rack/amber-oil-bottle-tiered-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 534716,
+            "fbx": 263212,
+            "obj": 733727,
+            "mtl": 1685
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/crystal-flacon-atomiser-tray",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "crystal-flacon-atomiser-tray",
+          "name": "切割水晶香水瓶与气囊喷头盘",
+          "nameEn": "Crystal Flacon and Atomiser Tray",
+          "description": "切割水晶香水瓶与气囊喷头盘（Crystal Flacon and Atomiser Tray）：四球脚大理石黄铜护栏拱柄托盘上陈列五款造型各异的切割水晶香水瓶（八角、梨形、巴卡拉方体、竖纹柱形），内盛金黄与玫瑰色香液，其中两款配复古法式黄铜喷头、编织金绳与酒红丝绒气囊流苏，附黄铜漏斗。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "器皿",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 504,
+            "y": 310,
+            "z": 238.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3748,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/crystal-flacon-atomiser-tray/crystal-flacon-atomiser-tray.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/crystal-flacon-atomiser-tray/crystal-flacon-atomiser-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/crystal-flacon-atomiser-tray/crystal-flacon-atomiser-tray.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/crystal-flacon-atomiser-tray/crystal-flacon-atomiser-tray.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/crystal-flacon-atomiser-tray/crystal-flacon-atomiser-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190344,
+            "fbx": 134316,
+            "obj": 289845,
+            "mtl": 1883
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/glass-pipette-blotter-beaker-tray",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "glass-pipette-blotter-beaker-tray",
+          "name": "玻璃移液管、试香纸与烧杯盘",
+          "nameEn": "Glass Pipette, Blotter and Beaker Tray",
+          "description": "玻璃移液管、试香纸与烧杯盘（Glass Pipette, Blotter and Beaker Tray）：双铜柄胡桃木实验托盘上配立式移液管架与六支胶头玻璃移液管、三只刻度玻璃烧杯与一只锥形瓶、玻璃搅拌棒、黄铜扇形试香纸夹插七条白色试香纸以及白瓷滴液碟。静态模型，7 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "实验",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 597,
+            "y": 360,
+            "z": 326.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/glass-pipette-blotter-beaker-tray/glass-pipette-blotter-beaker-tray.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/glass-pipette-blotter-beaker-tray/glass-pipette-blotter-beaker-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/glass-pipette-blotter-beaker-tray/glass-pipette-blotter-beaker-tray.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/glass-pipette-blotter-beaker-tray/glass-pipette-blotter-beaker-tray.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/glass-pipette-blotter-beaker-tray/glass-pipette-blotter-beaker-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 170788,
+            "fbx": 124428,
+            "obj": 241333,
+            "mtl": 2593
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/lavender-rose-wicker-baskets",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "lavender-rose-wicker-baskets",
+          "name": "干薰衣草与玫瑰花瓣藤编采摘篮",
+          "nameEn": "Lavender and Rose Wicker Baskets",
+          "description": "干薰衣草与玫瑰花瓣藤编采摘篮（Lavender and Rose Wicker Baskets）：低矮橡木采摘台上的两只编织藤篮：左宽口双耳篮盛满挺立的普罗旺斯紫色薰衣草穗，右拱柄高腰篮溢满粉红与深红五月玫瑰花瓣与花蕾，篮前斜放捆扎干薰衣草束与黄铜修枝剪。静态模型，7 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1036,
+            "y": 640,
+            "z": 592,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9042,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/lavender-rose-wicker-baskets/lavender-rose-wicker-baskets.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/lavender-rose-wicker-baskets/lavender-rose-wicker-baskets.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/lavender-rose-wicker-baskets/lavender-rose-wicker-baskets.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/lavender-rose-wicker-baskets/lavender-rose-wicker-baskets.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/lavender-rose-wicker-baskets/lavender-rose-wicker-baskets.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 420276,
+            "fbx": 314556,
+            "obj": 710177,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/porcelain-mortar-resin-jars",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "porcelain-mortar-resin-jars",
+          "name": "瓷质研钵与香料树脂罐",
+          "nameEn": "Porcelain Mortar and Resin Jars",
+          "description": "瓷质研钵与香料树脂罐（Porcelain Mortar and Resin Jars）：胡桃木药剂托板上摆青边白釉瓷质研钵、斜靠研杵与碾碎的琥珀树脂，配青花金边带盖白瓷药罐、透明软木塞玻璃乳香泪滴罐、插满香草豆荚的敞口琥珀罐与黄铜量勺。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 600,
+            "y": 400,
+            "z": 310,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3424,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/porcelain-mortar-resin-jars/porcelain-mortar-resin-jars.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/porcelain-mortar-resin-jars/porcelain-mortar-resin-jars.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/porcelain-mortar-resin-jars/porcelain-mortar-resin-jars.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/porcelain-mortar-resin-jars/porcelain-mortar-resin-jars.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/porcelain-mortar-resin-jars/porcelain-mortar-resin-jars.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184304,
+            "fbx": 151676,
+            "obj": 291940,
+            "mtl": 2229
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/cast-iron-flower-petal-press",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "cast-iron-flower-petal-press",
+          "name": "铸铁花瓣压榨机",
+          "nameEn": "Cast-iron Flower Petal Press",
+          "description": "铸铁花瓣压榨机（Cast-iron Flower Petal Press）：三脚铸铁基座与带黄铜导流嘴的接液盆，橡木条配铁箍的圆柱滤笼内压玫瑰花瓣饼，铸铁拱形龙门架贯穿钢制梯形丝杆与顶部双木柄重型铸铁手轮，导流嘴下置玻璃接液壶。静态模型，8 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 524,
+            "y": 594,
+            "z": 999,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5992,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/cast-iron-flower-petal-press/cast-iron-flower-petal-press.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/cast-iron-flower-petal-press/cast-iron-flower-petal-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/cast-iron-flower-petal-press/cast-iron-flower-petal-press.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/cast-iron-flower-petal-press/cast-iron-flower-petal-press.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/cast-iron-flower-petal-press/cast-iron-flower-petal-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302228,
+            "fbx": 186892,
+            "obj": 438761,
+            "mtl": 1672
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/glass-maceration-carboy-stand",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "glass-maceration-carboy-stand",
+          "name": "木架玻璃陈化大坛组",
+          "nameEn": "Glass Maceration Carboy Stand",
+          "description": "木架玻璃陈化大坛组（Glass Maceration Carboy Stand）：带两侧 X 形斜撑的深色橡木双层承重架，下层托环坐两只大号绿/琥珀色手吹玻璃陈化坛（dame-jeanne），上层置三只中号陈化坛，内盛金黄与玫瑰色香精原液，带软木火漆封口、批次标签与黄铜放液龙头。静态模型，4 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1175,
+            "y": 455,
+            "z": 1158,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5988,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/glass-maceration-carboy-stand/glass-maceration-carboy-stand.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/glass-maceration-carboy-stand/glass-maceration-carboy-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/glass-maceration-carboy-stand/glass-maceration-carboy-stand.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/glass-maceration-carboy-stand/glass-maceration-carboy-stand.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/glass-maceration-carboy-stand/glass-maceration-carboy-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 301504,
+            "fbx": 181228,
+            "obj": 420737,
+            "mtl": 2958
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/botanical-fragrance-chart-easel",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "botanical-fragrance-chart-easel",
+          "name": "黄铜框植物香调图谱画架",
+          "nameEn": "Botanical Fragrance Chart Easel",
+          "description": "黄铜框植物香调图谱画架（Botanical Fragrance Chart Easel）：法式 A 字胡桃木画架配黄铜脚套与顶部铰链饰冠，斜托黄铜雕花框装裱的羊皮纸植物香调金字塔图谱，浮雕呈现前调柑橘金、中调玫瑰粉、后调琥珀棕三层与底部四枚香料色标。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 720,
+            "y": 692,
+            "z": 1661.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/botanical-fragrance-chart-easel/botanical-fragrance-chart-easel.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/botanical-fragrance-chart-easel/botanical-fragrance-chart-easel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/botanical-fragrance-chart-easel/botanical-fragrance-chart-easel.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/botanical-fragrance-chart-easel/botanical-fragrance-chart-easel.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/botanical-fragrance-chart-easel/botanical-fragrance-chart-easel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 265144,
+            "fbx": 192940,
+            "obj": 416355,
+            "mtl": 2232
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/luxury-perfume-gift-box-cabinet",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "luxury-perfume-gift-box-cabinet",
+          "name": "丝带香水礼盒展示柜",
+          "nameEn": "Luxury Perfume Gift Box Cabinet",
+          "description": "丝带香水礼盒展示柜（Luxury Perfume Gift Box Cabinet）：巴黎精品香氛店胡桃木玻璃高立展柜，下设双门储物柜、上为三层丝绒背板玻璃展示橱与金色店招檐口，陈列奶油白、酒红与祖母绿丝带蝴蝶结香水礼盒及切割水晶香水瓶。静态模型，5 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100,
+            "y": 510,
+            "z": 1696,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5936,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/luxury-perfume-gift-box-cabinet/luxury-perfume-gift-box-cabinet.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/luxury-perfume-gift-box-cabinet/luxury-perfume-gift-box-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/luxury-perfume-gift-box-cabinet/luxury-perfume-gift-box-cabinet.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/luxury-perfume-gift-box-cabinet/luxury-perfume-gift-box-cabinet.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/luxury-perfume-gift-box-cabinet/luxury-perfume-gift-box-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 325560,
+            "fbx": 212156,
+            "obj": 445090,
+            "mtl": 2802
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/ceramic-florentine-oil-separator",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "ceramic-florentine-oil-separator",
+          "name": "陶瓷佛罗伦萨精油分离瓶",
+          "nameEn": "Ceramic Florentine Oil Separator",
+          "description": "陶瓷佛罗伦萨精油分离瓶（Ceramic Florentine Oil Separator）：阶梯胡桃木台座与黄铜抱箍支架稳固青边白瓷与透视玻璃复合的佛罗伦萨分离瓶，瓶内可见下层清澈花露与上层金黄精油双层分层，左侧底部 S 形鹅颈瓷管与右侧高位铜嘴分别滴入左右玻璃烧杯。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "仪器",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 480,
+            "y": 300,
+            "z": 551,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11296,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/ceramic-florentine-oil-separator/ceramic-florentine-oil-separator.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/ceramic-florentine-oil-separator/ceramic-florentine-oil-separator.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/ceramic-florentine-oil-separator/ceramic-florentine-oil-separator.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/ceramic-florentine-oil-separator/ceramic-florentine-oil-separator.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/ceramic-florentine-oil-separator/ceramic-florentine-oil-separator.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 378440,
+            "fbx": 305900,
+            "obj": 756007,
+            "mtl": 2230
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/wax-seal-foil-labeling-bench",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "wax-seal-foil-labeling-bench",
+          "name": "火漆封口与烫金贴标工作台",
+          "nameEn": "Wax Seal and Foil Labeling Bench",
+          "description": "火漆封口与烫金贴标工作台（Wax Seal and Foil Labeling Bench）：带下层储物板与双抽屉的胡桃木工作台，下层置烫金箔卷、麻绳轴与礼盒坯；台面左侧为带发光火苗的黄铜酒精熔蜡炉、紫铜熔蜡勺、红金火漆棒与木柄铜印章，中央置烫金标签叠与铸铁黄铜压滚架，右侧列四只封蜡香水瓶。静态模型，6 个部件、21 种 PBR 材质（含 1 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1360,
+            "y": 680,
+            "z": 1024.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/wax-seal-foil-labeling-bench/wax-seal-foil-labeling-bench.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/wax-seal-foil-labeling-bench/wax-seal-foil-labeling-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/wax-seal-foil-labeling-bench/wax-seal-foil-labeling-bench.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/wax-seal-foil-labeling-bench/wax-seal-foil-labeling-bench.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/wax-seal-foil-labeling-bench/wax-seal-foil-labeling-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 235860,
+            "fbx": 160380,
+            "obj": 329664,
+            "mtl": 3852
+          }
+        },
+        {
+          "id": "french-perfumery-atelier-pack/velvet-fragrance-consultation-set",
+          "packId": "french-perfumery-atelier-pack",
+          "packName": "法国格拉斯古典调香师工坊 3D 资产包",
+          "slug": "velvet-fragrance-consultation-set",
+          "name": "丝绒香氛定制咨询桌椅",
+          "nameEn": "Velvet Fragrance Consultation Set",
+          "description": "丝绒香氛定制咨询桌椅（Velvet Fragrance Consultation Set）：中央铜边卡拉拉大理石圆桌配车削胡桃木四爪底座，桌面陈列气囊喷头水晶试香瓶、皮面香氛定制档案簿与玫瑰白瓷小花瓶，两侧对称摆放两把带黄铜脚套与外侧铜饰条的酒红丝绒弧背法式沙龙扶手椅。静态模型，5 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉膛炭火与酒精灯焰为自发光 KHR_materials_emissive_strength，水晶、琥珀/钴蓝玻璃与香液/花露为半透明 BLEND）",
+          "dimensions": {
+            "x": 1936,
+            "y": 760,
+            "z": 927,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../french-perfumery-atelier-pack/models/velvet-fragrance-consultation-set/velvet-fragrance-consultation-set.png",
+          "formats": {
+            "glb": "../french-perfumery-atelier-pack/models/velvet-fragrance-consultation-set/velvet-fragrance-consultation-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../french-perfumery-atelier-pack/models/velvet-fragrance-consultation-set/velvet-fragrance-consultation-set.fbx",
+            "obj": "../french-perfumery-atelier-pack/models/velvet-fragrance-consultation-set/velvet-fragrance-consultation-set.obj",
+            "mtl": "../french-perfumery-atelier-pack/models/velvet-fragrance-consultation-set/velvet-fragrance-consultation-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 308748,
+            "fbx": 222492,
+            "obj": 532808,
+            "mtl": 2974
           }
         }
       ]
