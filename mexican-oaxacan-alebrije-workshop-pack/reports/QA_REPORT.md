@@ -1,8 +1,8 @@
 # mexican-oaxacan-alebrije-workshop-pack QA Report
 
-- Generated: 2026-12-22 03:46 CST
+- Generated: 2026-12-22 03:58 CST
 - Models: 16
-- Triangles total: 89188
+- Triangles total: 91588
 - All pass: True
 
 | slug | tris | grounded | origin | budget | reimport | preview |
@@ -10,7 +10,7 @@
 | copal-log-machete-chopping-block | 3452 | True | True | True | True | True |
 | artisan-carving-workbench-vise | 3020 | True | True | True | True | True |
 | curved-knife-rasp-tool-rack | 3672 | True | True | True | True | True |
-| copal-timber-seasoning-rack | 3288 | True | True | True | True | True |
+| copal-timber-seasoning-rack | 4584 | True | True | True | True | True |
 | sanded-blank-figure-staging-table | 8680 | True | True | True | True | True |
 | pigment-grinding-metate-table | 4032 | True | True | True | True | True |
 | stepped-dye-jar-carousel-stand | 6704 | True | True | True | True | True |
@@ -20,7 +20,7 @@
 | painted-jaguar-alebrije-pedestal | 4580 | True | True | True | True | True |
 | winged-dragon-alebrije-showcase | 11640 | True | True | True | True | True |
 | agave-sandpaper-beeswax-station | 5684 | True | True | True | True | True |
-| woven-palm-parts-storage-basket | 4704 | True | True | True | True | True |
+| woven-palm-parts-storage-basket | 5808 | True | True | True | True | True |
 | terracotta-water-bowl-wash-stand | 3924 | True | True | True | True | True |
 | tiered-alebrije-display-cabinet | 10128 | True | True | True | True | True |
 

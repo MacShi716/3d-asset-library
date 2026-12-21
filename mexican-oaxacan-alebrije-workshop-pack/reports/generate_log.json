@@ -200,7 +200,7 @@
       "obj_reimport_triangles": 3020,
       "obj_file_triangles": 3020,
       "degenerate_faces": 0,
-      "preview_luma": 0.5971,
+      "preview_luma": 0.597,
       "bbox_min": [
         -0.71,
         -0.445,
@@ -352,8 +352,8 @@
     "name_en": "Copal Timber Seasoning Rack",
     "category": "备料",
     "appearance": "双侧木框托着四层横档，每层码放带树皮的柯巴原木段，底部有垫脚与木楔。",
-    "triangles": 3288,
-    "vertices": 1728,
+    "triangles": 4584,
+    "vertices": 2400,
     "materials": [
       "bark",
       "copal",
@@ -375,6 +375,14 @@
       "Bark3_0",
       "Bark3_1",
       "Bark3_2",
+      "BeamL0",
+      "BeamL1",
+      "BeamL2",
+      "BeamL3",
+      "BeamR0",
+      "BeamR1",
+      "BeamR2",
+      "BeamR3",
       "CapL",
       "CapR",
       "FootL",
@@ -403,12 +411,16 @@
       "RailF1",
       "RailF2",
       "RailF3",
+      "Shelf0",
+      "Shelf1",
+      "Shelf2",
+      "Shelf3",
       "WedgeL",
       "WedgeR"
     ],
     "dimensions": {
       "x": 1.22,
-      "y": 1.462,
+      "y": 1.525,
       "z": 0.72,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -416,7 +428,7 @@
     "dimensions_mm": [
       1220.0,
       720.0,
-      1462.0
+      1525.0
     ],
     "bbox_min": [
       -0.61,
@@ -426,7 +438,7 @@
     "bbox_max": [
       0.61,
       0.36,
-      1.4623
+      1.525
     ],
     "qa": {
       "nonempty_exports": true,
@@ -445,13 +457,13 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 3288,
-      "fbx_triangles": 3288,
-      "obj_triangles": 3288,
-      "obj_reimport_triangles": 3288,
-      "obj_file_triangles": 3288,
+      "glb_triangles": 4584,
+      "fbx_triangles": 4584,
+      "obj_triangles": 4584,
+      "obj_reimport_triangles": 4584,
+      "obj_file_triangles": 4584,
       "degenerate_faces": 0,
-      "preview_luma": 0.592,
+      "preview_luma": 0.5873,
       "bbox_min": [
         -0.61,
         -0.36,
@@ -460,7 +472,7 @@
       "bbox_max": [
         0.61,
         0.36,
-        1.4623
+        1.525
       ],
       "floating": []
     },
@@ -1034,7 +1046,7 @@
       "obj_reimport_triangles": 3260,
       "obj_file_triangles": 3260,
       "degenerate_faces": 0,
-      "preview_luma": 0.6339,
+      "preview_luma": 0.634,
       "bbox_min": [
         -0.3105,
         -0.1805,
@@ -1151,7 +1163,7 @@
     ],
     "dimensions": {
       "x": 1.2,
-      "y": 1.066,
+      "y": 1.059,
       "z": 0.8,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1159,7 +1171,7 @@
     "dimensions_mm": [
       1200.0,
       800.0,
-      1066.0
+      1059.0
     ],
     "bbox_min": [
       -0.6,
@@ -1169,7 +1181,7 @@
     "bbox_max": [
       0.6,
       0.4,
-      1.0655
+      1.0595
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1203,7 +1215,7 @@
       "bbox_max": [
         0.6,
         0.4,
-        1.0655
+        1.0595
       ],
       "floating": []
     },
@@ -1332,7 +1344,7 @@
     ],
     "dimensions": {
       "x": 1.2,
-      "y": 1.685,
+      "y": 1.681,
       "z": 0.5,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1340,7 +1352,7 @@
     "dimensions_mm": [
       1200.0,
       500.0,
-      1685.0
+      1681.0
     ],
     "bbox_min": [
       -0.6,
@@ -1350,7 +1362,7 @@
     "bbox_max": [
       0.6,
       0.25,
-      1.685
+      1.681
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1375,7 +1387,7 @@
       "obj_reimport_triangles": 6716,
       "obj_file_triangles": 6716,
       "degenerate_faces": 0,
-      "preview_luma": 0.5963,
+      "preview_luma": 0.5962,
       "bbox_min": [
         -0.6,
         -0.25,
@@ -1384,7 +1396,7 @@
       "bbox_max": [
         0.6,
         0.25,
-        1.685
+        1.681
       ],
       "floating": []
     },
@@ -1886,7 +1898,7 @@
       "obj_reimport_triangles": 5684,
       "obj_file_triangles": 5684,
       "degenerate_faces": 0,
-      "preview_luma": 0.5938,
+      "preview_luma": 0.5937,
       "bbox_min": [
         -0.62,
         -0.35,
@@ -1916,8 +1928,8 @@
     "name_en": "Woven Palm Parts Storage Basket",
     "category": "收纳",
     "appearance": "落地棕榈篮里放着雕好的翅膀、尾巴与耳朵，部分零件已上青绿底色，篮沿有提手。",
-    "triangles": 4704,
-    "vertices": 2388,
+    "triangles": 5808,
+    "vertices": 2964,
     "materials": [
       "copal",
       "copal_d",
@@ -1945,6 +1957,18 @@
       "PWingD5",
       "PWingD6",
       "PWingD7",
+      "Rib0",
+      "Rib1",
+      "Rib10",
+      "Rib11",
+      "Rib2",
+      "Rib3",
+      "Rib4",
+      "Rib5",
+      "Rib6",
+      "Rib7",
+      "Rib8",
+      "Rib9",
       "Rim",
       "Tail1",
       "Tail2",
@@ -1953,13 +1977,15 @@
       "Weave2",
       "Weave3",
       "Weave4",
+      "Weave5",
+      "Weave6",
       "Wing1",
       "Wing2",
       "Wing3"
     ],
     "dimensions": {
       "x": 0.644,
-      "y": 0.452,
+      "y": 0.444,
       "z": 0.644,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -1967,7 +1993,7 @@
     "dimensions_mm": [
       644.0,
       644.0,
-      452.0
+      444.0
     ],
     "bbox_min": [
       -0.322,
@@ -1977,7 +2003,7 @@
     "bbox_max": [
       0.322,
       0.322,
-      0.452
+      0.444
     ],
     "qa": {
       "nonempty_exports": true,
@@ -1996,13 +2022,13 @@
       "reimport_glb_fbx_obj": true
     },
     "qa_detail": {
-      "glb_triangles": 4704,
-      "fbx_triangles": 4704,
-      "obj_triangles": 4704,
-      "obj_reimport_triangles": 4704,
-      "obj_file_triangles": 4704,
+      "glb_triangles": 5808,
+      "fbx_triangles": 5808,
+      "obj_triangles": 5808,
+      "obj_reimport_triangles": 5808,
+      "obj_file_triangles": 5808,
       "degenerate_faces": 0,
-      "preview_luma": 0.6161,
+      "preview_luma": 0.6164,
       "bbox_min": [
         -0.322,
         -0.322,
@@ -2011,7 +2037,7 @@
       "bbox_max": [
         0.322,
         0.322,
-        0.452
+        0.444
       ],
       "floating": []
     },
@@ -2084,7 +2110,7 @@
     ],
     "dimensions": {
       "x": 1.1,
-      "y": 1.005,
+      "y": 0.994,
       "z": 0.58,
       "unit": "m",
       "axes": "glTF Y 向上：x 宽、y 高、z 深"
@@ -2092,7 +2118,7 @@
     "dimensions_mm": [
       1100.0,
       580.0,
-      1005.0
+      994.0
     ],
     "bbox_min": [
       -0.55,
@@ -2102,7 +2128,7 @@
     "bbox_max": [
       0.55,
       0.29,
-      1.005
+      0.9945
     ],
     "qa": {
       "nonempty_exports": true,
@@ -2127,7 +2153,7 @@
       "obj_reimport_triangles": 3924,
       "obj_file_triangles": 3924,
       "degenerate_faces": 0,
-      "preview_luma": 0.5884,
+      "preview_luma": 0.5888,
       "bbox_min": [
         -0.55,
         -0.29,
@@ -2136,7 +2162,7 @@
       "bbox_max": [
         0.55,
         0.29,
-        1.005
+        0.9945
       ],
       "floating": []
     },
