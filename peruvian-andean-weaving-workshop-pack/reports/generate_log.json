@@ -1,0 +1,992 @@
+[
+  {
+    "slug": "backstrap-loom-frame",
+    "name_zh": "腰织机架",
+    "triangles": 3224,
+    "vertices": 1704,
+    "materials": [
+      "bone",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_orange",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Cloth",
+      "Frame",
+      "Loom",
+      "Strap",
+      "Tools",
+      "Warp"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3224,
+      "fbx_triangles": 3224,
+      "obj_triangles": 3224,
+      "obj_reimport_triangles": 3224,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7525,
+      "bbox_min": [
+        -0.68,
+        -0.19,
+        0.0
+      ],
+      "bbox_max": [
+        0.68,
+        0.19,
+        0.855
+      ]
+    }
+  },
+  {
+    "slug": "hand-crank-spinning-frame",
+    "name_zh": "手摇纺纱架",
+    "triangles": 3068,
+    "vertices": 1578,
+    "materials": [
+      "fleece",
+      "fleece_b",
+      "iron",
+      "rope",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_ochre"
+    ],
+    "parts": [
+      "Crank",
+      "Drive",
+      "Fiber",
+      "Flyer",
+      "Stand",
+      "Wheel"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3068,
+      "fbx_triangles": 3068,
+      "obj_triangles": 3068,
+      "obj_reimport_triangles": 3068,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7424,
+      "bbox_min": [
+        -0.361,
+        -0.1825,
+        0.0
+      ],
+      "bbox_max": [
+        0.361,
+        0.1825,
+        0.81
+      ]
+    }
+  },
+  {
+    "slug": "alpaca-raw-wool-basket",
+    "name_zh": "羊驼毛原毛筐",
+    "triangles": 3052,
+    "vertices": 1548,
+    "materials": [
+      "fleece",
+      "fleece_b",
+      "fleece_k",
+      "rope",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream"
+    ],
+    "parts": [
+      "Basket",
+      "Fleece",
+      "Handle"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3052,
+      "fbx_triangles": 3052,
+      "obj_triangles": 3052,
+      "obj_reimport_triangles": 3052,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7503,
+      "bbox_min": [
+        -0.345,
+        -0.345,
+        0.0
+      ],
+      "bbox_max": [
+        0.345,
+        0.345,
+        0.814
+      ]
+    }
+  },
+  {
+    "slug": "natural-dye-clay-boiler",
+    "name_zh": "天然染色陶锅炉",
+    "triangles": 3408,
+    "vertices": 1848,
+    "materials": [
+      "adobe",
+      "ash",
+      "clay",
+      "clay_d",
+      "cochineal",
+      "dye",
+      "ember",
+      "fire",
+      "stone",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "parts": [
+      "Chimney",
+      "Dye",
+      "Fire",
+      "Pot",
+      "Stove",
+      "Tools",
+      "Wood"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3408,
+      "fbx_triangles": 3408,
+      "obj_triangles": 3408,
+      "obj_reimport_triangles": 3408,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7411,
+      "bbox_min": [
+        -0.5412,
+        -0.3306,
+        0.0
+      ],
+      "bbox_max": [
+        0.5412,
+        0.3306,
+        0.9747
+      ]
+    }
+  },
+  {
+    "slug": "cochineal-plant-dye-jar-set",
+    "name_zh": "胭脂虫与植物染料罐组",
+    "triangles": 4708,
+    "vertices": 2430,
+    "materials": [
+      "clay",
+      "clay_d",
+      "cochineal",
+      "indigo",
+      "mordant",
+      "plant_g",
+      "plant_y",
+      "wood",
+      "wood_h",
+      "yarn_crimson",
+      "yarn_orange",
+      "yarn_purple"
+    ],
+    "parts": [
+      "Dish",
+      "Dye",
+      "Jars",
+      "Tools",
+      "Tray"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4708,
+      "fbx_triangles": 4708,
+      "obj_triangles": 4708,
+      "obj_reimport_triangles": 4708,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7589,
+      "bbox_min": [
+        -0.4338,
+        -0.2675,
+        0.0
+      ],
+      "bbox_max": [
+        0.4338,
+        0.2675,
+        0.228
+      ]
+    }
+  },
+  {
+    "slug": "colored-yarn-drying-rack",
+    "name_zh": "彩线晾晒架",
+    "triangles": 6516,
+    "vertices": 3336,
+    "materials": [
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_black",
+      "yarn_brown",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Rack",
+      "Yarn"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 6516,
+      "fbx_triangles": 6516,
+      "obj_triangles": 6516,
+      "obj_reimport_triangles": 6516,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7489,
+      "bbox_min": [
+        -0.84,
+        -0.14,
+        0.0
+      ],
+      "bbox_max": [
+        0.84,
+        0.14,
+        1.56
+      ]
+    }
+  },
+  {
+    "slug": "winding-shuttle-tool-box",
+    "name_zh": "绕线木梭与工具盒",
+    "triangles": 3752,
+    "vertices": 2036,
+    "materials": [
+      "bone",
+      "brass",
+      "iron",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Bobbins",
+      "Box",
+      "Lid",
+      "Shuttles",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3752,
+      "fbx_triangles": 3752,
+      "obj_triangles": 3752,
+      "obj_reimport_triangles": 3752,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7403,
+      "bbox_min": [
+        -0.31,
+        -0.2523,
+        0.0
+      ],
+      "bbox_max": [
+        0.31,
+        0.2523,
+        0.3154
+      ]
+    }
+  },
+  {
+    "slug": "colored-yarn-ball-rack",
+    "name_zh": "彩绒毛线球架",
+    "triangles": 11484,
+    "vertices": 5788,
+    "materials": [
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_black",
+      "yarn_brown",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Balls",
+      "Rack"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 11484,
+      "fbx_triangles": 11484,
+      "obj_triangles": 11484,
+      "obj_reimport_triangles": 11484,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7377,
+      "bbox_min": [
+        -0.55,
+        -0.16,
+        0.0
+      ],
+      "bbox_max": [
+        0.55,
+        0.16,
+        1.225
+      ]
+    }
+  },
+  {
+    "slug": "weaver-low-work-stool",
+    "name_zh": "织布低矮工作凳",
+    "triangles": 4668,
+    "vertices": 2376,
+    "materials": [
+      "cloth",
+      "rope",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Basket",
+      "Cushion",
+      "Foot",
+      "Legs",
+      "Seat",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4668,
+      "fbx_triangles": 4668,
+      "obj_triangles": 4668,
+      "obj_reimport_triangles": 4668,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7584,
+      "bbox_min": [
+        -0.406,
+        -0.21,
+        0.0
+      ],
+      "bbox_max": [
+        0.406,
+        0.21,
+        0.423
+      ]
+    }
+  },
+  {
+    "slug": "andean-geometric-tapestry-stand",
+    "name_zh": "安第斯几何纹挂毯架",
+    "triangles": 4512,
+    "vertices": 2520,
+    "materials": [
+      "brass",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_black",
+      "yarn_brown",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Stand",
+      "Tapestry"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4512,
+      "fbx_triangles": 4512,
+      "obj_triangles": 4512,
+      "obj_reimport_triangles": 4512,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7456,
+      "bbox_min": [
+        -0.61,
+        -0.1375,
+        0.0
+      ],
+      "bbox_max": [
+        0.61,
+        0.1375,
+        1.575
+      ]
+    }
+  },
+  {
+    "slug": "handmade-poncho-display-stand",
+    "name_zh": "手工斗篷展示架",
+    "triangles": 3248,
+    "vertices": 1762,
+    "materials": [
+      "brass",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_black",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Poncho",
+      "Props",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3248,
+      "fbx_triangles": 3248,
+      "obj_triangles": 3248,
+      "obj_reimport_triangles": 3248,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7438,
+      "bbox_min": [
+        -0.4,
+        -0.18,
+        0.0
+      ],
+      "bbox_max": [
+        0.4,
+        0.18,
+        1.575
+      ]
+    }
+  },
+  {
+    "slug": "colored-yarn-storage-cabinet",
+    "name_zh": "彩色毛线储物柜",
+    "triangles": 6300,
+    "vertices": 3208,
+    "materials": [
+      "clay",
+      "paper",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_black",
+      "yarn_brown",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Cabinet",
+      "Shelves",
+      "Top",
+      "Yarn"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 6300,
+      "fbx_triangles": 6300,
+      "obj_triangles": 6300,
+      "obj_reimport_triangles": 6300,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7255,
+      "bbox_min": [
+        -0.55,
+        -0.23,
+        0.0
+      ],
+      "bbox_max": [
+        0.55,
+        0.23,
+        1.69
+      ]
+    }
+  },
+  {
+    "slug": "weaving-pattern-board-rack",
+    "name_zh": "织布纹样木板架",
+    "triangles": 3492,
+    "vertices": 1928,
+    "materials": [
+      "bone",
+      "cloth",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_brown",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Boards",
+      "Rack",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 3492,
+      "fbx_triangles": 3492,
+      "obj_triangles": 3492,
+      "obj_reimport_triangles": 3492,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7454,
+      "bbox_min": [
+        -0.525,
+        -0.175,
+        0.0
+      ],
+      "bbox_max": [
+        0.525,
+        0.175,
+        1.37
+      ]
+    }
+  },
+  {
+    "slug": "workshop-wooden-worktable",
+    "name_zh": "工坊木案台",
+    "triangles": 4392,
+    "vertices": 2240,
+    "materials": [
+      "bone",
+      "cloth",
+      "paper",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Cloth",
+      "Shelf",
+      "Table",
+      "Tools",
+      "Yarn"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4392,
+      "fbx_triangles": 4392,
+      "obj_triangles": 4392,
+      "obj_reimport_triangles": 4392,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7482,
+      "bbox_min": [
+        -0.67,
+        -0.35,
+        0.0
+      ],
+      "bbox_max": [
+        0.67,
+        0.35,
+        1.015
+      ]
+    }
+  },
+  {
+    "slug": "textile-shop-counter",
+    "name_zh": "织物店铺柜台",
+    "triangles": 4612,
+    "vertices": 2452,
+    "materials": [
+      "brass",
+      "clay",
+      "paper",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_orange",
+      "yarn_purple",
+      "yarn_red",
+      "yarn_teal"
+    ],
+    "parts": [
+      "Counter",
+      "Goods",
+      "Ledger",
+      "Sign"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4612,
+      "fbx_triangles": 4612,
+      "obj_triangles": 4612,
+      "obj_reimport_triangles": 4612,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7324,
+      "bbox_min": [
+        -0.82,
+        -0.385,
+        0.0
+      ],
+      "bbox_max": [
+        0.82,
+        0.385,
+        1.27
+      ]
+    }
+  },
+  {
+    "slug": "finished-textile-packing-crate",
+    "name_zh": "成品包装木箱",
+    "triangles": 4116,
+    "vertices": 2184,
+    "materials": [
+      "iron",
+      "paper",
+      "rope",
+      "wood",
+      "wood_d",
+      "wood_h",
+      "yarn_cream",
+      "yarn_crimson",
+      "yarn_gold",
+      "yarn_green",
+      "yarn_indigo",
+      "yarn_ochre",
+      "yarn_orange",
+      "yarn_red"
+    ],
+    "parts": [
+      "Crate",
+      "Goods",
+      "Label",
+      "Lid",
+      "Packing",
+      "Rope"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "qa_detail": {
+      "glb_triangles": 4116,
+      "fbx_triangles": 4116,
+      "obj_triangles": 4116,
+      "obj_reimport_triangles": 4116,
+      "degenerate_faces": 0,
+      "preview_luma": 0.7267,
+      "bbox_min": [
+        -0.416,
+        -0.4497,
+        0.0
+      ],
+      "bbox_max": [
+        0.416,
+        0.4497,
+        1.0125
+      ]
+    }
+  }
+]
