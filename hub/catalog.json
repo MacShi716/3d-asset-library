@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T21:34:05.710871Z",
+  "generatedAt": "2026-12-21T21:45:57.095906Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 183,
-  "modelCount": 2700,
+  "packCount": 184,
+  "modelCount": 2716,
   "formatTotals": {
-    "glb": 2700,
+    "glb": 2716,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2418,
-    "obj": 2418
+    "fbx": 2434,
+    "obj": 2434
   },
   "packs": [
     {
@@ -105471,6 +105471,633 @@
             "fbx": 575804,
             "obj": 760496,
             "mtl": 1492
+          }
+        }
+      ]
+    },
+    {
+      "id": "norwegian-viking-boatbuilding-workshop-pack",
+      "name": "挪威维京造船与木雕工坊包",
+      "nameEn": "Norwegian Viking Boatbuilding and Woodcarving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:33 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 84344,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/clinker-oak-frame-keel-trestle",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "clinker-oak-frame-keel-trestle",
+          "name": "鱼鳞搭接橡木船肋与龙骨装配木马架",
+          "nameEn": "Clinker Oak Frame and Keel Assembly Trestle",
+          "description": "鱼鳞搭接橡木船肋与龙骨装配木马架（Clinker Oak Frame and Keel Assembly Trestle）：双列橡木马架承托龙骨，五道弯曲船肋立起，右舷叠着鱼鳞搭接松木船板与铁铆钉，旁有木楔与木槌。静态模型，132 个部件、7 种 PBR 材质",
+          "category": "船台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1019.7,
+            "y": 1720.0,
+            "z": 1549.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5464,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/clinker-oak-frame-keel-trestle.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/clinker-oak-frame-keel-trestle/clinker-oak-frame-keel-trestle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 383012,
+            "fbx": 415212,
+            "obj": 529975,
+            "mtl": 1304
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/oak-plank-steam-bend-box-boiler",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "oak-plank-steam-bend-box-boiler",
+          "name": "橡木船板蒸汽弯曲木箱与铜水锅炉",
+          "nameEn": "Oak Plank Steam-Bending Box and Copper Boiler",
+          "description": "橡木船板蒸汽弯曲木箱与铜水锅炉（Oak Plank Steam-Bending Box and Copper Boiler）：松焦油蒸汽木箱架在橡木台上，一侧红铜锅炉坐在石灶上，弯板穿入箱口，旁有水桶。静态模型，63 个部件、13 种 PBR 材质",
+          "category": "弯板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1625.0,
+            "y": 965.4,
+            "z": 1042.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5276,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/oak-plank-steam-bend-box-boiler.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/oak-plank-steam-bend-box-boiler/oak-plank-steam-bend-box-boiler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349464,
+            "fbx": 263388,
+            "obj": 483102,
+            "mtl": 2385
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/viking-dragon-figurehead-carving-stand",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "viking-dragon-figurehead-carving-stand",
+          "name": "维京龙头船首雕像立式雕刻座",
+          "nameEn": "Viking Dragon Figurehead Vertical Carving Stand",
+          "description": "维京龙头船首雕像立式雕刻座（Viking Dragon Figurehead Vertical Carving Stand）：立式橡木雕刻座夹住龙头船首像，像上有角、眼、齿与鳞片，座侧搁板插着凿子。静态模型，66 个部件、10 种 PBR 材质",
+          "category": "木雕",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 900.0,
+            "z": 1435.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/viking-dragon-figurehead-carving-stand.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-dragon-figurehead-carving-stand/viking-dragon-figurehead-carving-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 410432,
+            "fbx": 286748,
+            "obj": 491287,
+            "mtl": 1842
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/pine-tar-stone-hearth-iron-pot",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "pine-tar-stone-hearth-iron-pot",
+          "name": "松焦油熬制石灶与铁锅长柄刷",
+          "nameEn": "Pine-Tar Stone Hearth, Iron Pot and Long Brush",
+          "description": "松焦油熬制石灶与铁锅长柄刷（Pine-Tar Stone Hearth, Iron Pot and Long Brush）：峡湾石灶围着铁锅熬松焦油，三脚架吊锅，长柄麻刷靠在锅沿，旁有焦油罐与柴薪。静态模型，68 个部件、13 种 PBR 材质",
+          "category": "熬炼",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 900.0,
+            "z": 874.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5300,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/pine-tar-stone-hearth-iron-pot.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-stone-hearth-iron-pot/pine-tar-stone-hearth-iron-pot.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 344376,
+            "fbx": 271884,
+            "obj": 485302,
+            "mtl": 2370
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/longship-rivet-forge-bellows-anvil",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "longship-rivet-forge-bellows-anvil",
+          "name": "维京长船铁铆钉锻炉风箱与小铁砧",
+          "nameEn": "Longship Rivet Forge, Bellows and Small Anvil",
+          "description": "维京长船铁铆钉锻炉风箱与小铁砧（Longship Rivet Forge, Bellows and Small Anvil）：石砌铆钉锻炉连着皮风箱，树墩上放小铁砧与铆钉盘，炉口有炭火。静态模型，75 个部件、12 种 PBR 材质",
+          "category": "锻铆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1345.2,
+            "y": 820.0,
+            "z": 527.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/longship-rivet-forge-bellows-anvil.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/longship-rivet-forge-bellows-anvil/longship-rivet-forge-bellows-anvil.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 333448,
+            "fbx": 283164,
+            "obj": 491347,
+            "mtl": 2199
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/shipwright-axe-crank-adze-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "shipwright-axe-crank-adze-rack",
+          "name": "宽刃船匠手斧与曲柄锛挂架",
+          "nameEn": "Shipwright Broadaxe and Cranked Adze Rack",
+          "description": "宽刃船匠手斧与曲柄锛挂架（Shipwright Broadaxe and Cranked Adze Rack）：落地木挂架上挂着宽刃船斧、曲柄锛与备用斧，下层有磨石与油布。静态模型，81 个部件、9 种 PBR 材质",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 560.0,
+            "z": 1255.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/shipwright-axe-crank-adze-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/shipwright-axe-crank-adze-rack/shipwright-axe-crank-adze-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329892,
+            "fbx": 291116,
+            "obj": 495115,
+            "mtl": 1659
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/ash-oar-planing-clamp-bench",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "ash-oar-planing-clamp-bench",
+          "name": "长柄白蜡木船桨刨削夹持长凳",
+          "nameEn": "Ash Oar Planing and Clamping Bench",
+          "description": "长柄白蜡木船桨刨削夹持长凳（Ash Oar Planing and Clamping Bench）：长凳上用木夹固定白蜡木船桨，旁有木刨与刨花，凳腿落地。静态模型，78 个部件、6 种 PBR 材质",
+          "category": "桨作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1968.0,
+            "y": 422.2,
+            "z": 905.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/ash-oar-planing-clamp-bench.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/ash-oar-planing-clamp-bench/ash-oar-planing-clamp-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 330824,
+            "fbx": 284044,
+            "obj": 496298,
+            "mtl": 1123
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hemp-hawser-ropewalk-winch",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hemp-hawser-ropewalk-winch",
+          "name": "手工绞制粗麻缆绳绞车架",
+          "nameEn": "Hand-Twisted Hemp Hawser Winch Frame",
+          "description": "手工绞制粗麻缆绳绞车架（Hand-Twisted Hemp Hawser Winch Frame）：木绞车架上卷着粗麻缆绳，铁轴带摇柄，引出的缆绳扣在木钩上，旁有麻纤维筐。静态模型，57 个部件、7 种 PBR 材质",
+          "category": "绳索",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1197.1,
+            "y": 810.0,
+            "z": 1085.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hemp-hawser-ropewalk-winch.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hemp-hawser-ropewalk-winch/hemp-hawser-ropewalk-winch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 342488,
+            "fbx": 245212,
+            "obj": 470052,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/oakum-caulking-mallet-chisel-chest",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "oakum-caulking-mallet-chisel-chest",
+          "name": "船缝麻絮填塞木槌与铁凿工具箱",
+          "nameEn": "Oakum Caulking Mallet and Iron Chisel Chest",
+          "description": "船缝麻絮填塞木槌与铁凿工具箱（Oakum Caulking Mallet and Iron Chisel Chest）：打开的橡木工具箱内放着捻缝木槌、铁凿、麻絮卷与沥青块，箱盖后仰。静态模型，72 个部件、8 种 PBR 材质",
+          "category": "捻缝",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 760.0,
+            "y": 618.1,
+            "z": 609.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/oakum-caulking-mallet-chisel-chest.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/oakum-caulking-mallet-chisel-chest/oakum-caulking-mallet-chisel-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324004,
+            "fbx": 269964,
+            "obj": 478701,
+            "mtl": 1478
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/pine-tar-linseed-hooped-barrel-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "pine-tar-linseed-hooped-barrel-rack",
+          "name": "带铁箍的松焦油与亚麻籽油橡木桶架",
+          "nameEn": "Iron-Hooped Pine-Tar and Linseed-Oil Barrel Rack",
+          "description": "带铁箍的松焦油与亚麻籽油橡木桶架（Iron-Hooped Pine-Tar and Linseed-Oil Barrel Rack）：木架上卧着两只铁箍橡木桶，分别盛松焦油与亚麻籽油，前方有铜嘴与滴盘。静态模型，52 个部件、10 种 PBR 材质",
+          "category": "涂料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 655.0,
+            "z": 815.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/pine-tar-linseed-hooped-barrel-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/pine-tar-linseed-hooped-barrel-rack/pine-tar-linseed-hooped-barrel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 343936,
+            "fbx": 236668,
+            "obj": 459948,
+            "mtl": 1836
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/brace-drill-treenail-cubby",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "brace-drill-treenail-cubby",
+          "name": "手摇曲柄木工钻与木榫储物格",
+          "nameEn": "Brace Drill and Treenail Cubby",
+          "description": "手摇曲柄木工钻与木榫储物格（Brace Drill and Treenail Cubby）：多层木格柜存放白蜡木榫，侧面挂钩挂着手摇曲柄钻，顶上有钻头托盘。静态模型，82 个部件、7 种 PBR 材质",
+          "category": "木作",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 923.0,
+            "y": 370.0,
+            "z": 1120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/brace-drill-treenail-cubby.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/brace-drill-treenail-cubby/brace-drill-treenail-cubby.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327428,
+            "fbx": 290012,
+            "obj": 488753,
+            "mtl": 1303
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hull-plank-screw-clamp-stand",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hull-plank-screw-clamp-stand",
+          "name": "木质弯船板螺旋夹钳立架",
+          "nameEn": "Curved Hull-Plank Screw Clamp Stand",
+          "description": "木质弯船板螺旋夹钳立架（Curved Hull-Plank Screw Clamp Stand）：立架上用三道木螺旋夹钳压住弯曲船板，底部有定位木楔。静态模型，93 个部件、6 种 PBR 材质",
+          "category": "夹持",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 744.8,
+            "z": 1315.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hull-plank-screw-clamp-stand.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-plank-screw-clamp-stand/hull-plank-screw-clamp-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 338872,
+            "fbx": 316940,
+            "obj": 498383,
+            "mtl": 1122
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/painted-round-shield-gunwale-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "painted-round-shield-gunwale-rack",
+          "name": "彩绘圆盾船舷挂架与颜料钵",
+          "nameEn": "Painted Round-Shield Gunwale Rack and Pigment Bowls",
+          "description": "彩绘圆盾船舷挂架与颜料钵（Painted Round-Shield Gunwale Rack and Pigment Bowls）：船舷横木上挂着三面红赭、北欧深蓝与乳白彩绘圆盾，下层石钵盛颜料。静态模型，69 个部件、11 种 PBR 材质",
+          "category": "彩绘",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 400.0,
+            "z": 1110.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/painted-round-shield-gunwale-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/painted-round-shield-gunwale-rack/painted-round-shield-gunwale-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340892,
+            "fbx": 272764,
+            "obj": 474805,
+            "mtl": 2023
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/hull-curve-template-wall-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "hull-curve-template-wall-rack",
+          "name": "船板弧度木质样板尺挂墙架",
+          "nameEn": "Hull-Curve Wooden Template Wall Rack",
+          "description": "船板弧度木质样板尺挂墙架（Hull-Curve Wooden Template Wall Rack）：落地挂架上垂着三块船板弧度木样板，横档上放备用样板、角尺与炭条。静态模型，115 个部件、8 种 PBR 材质",
+          "category": "样板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 940.0,
+            "y": 360.0,
+            "z": 1360.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5292,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/hull-curve-template-wall-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/hull-curve-template-wall-rack/hull-curve-template-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 359012,
+            "fbx": 370812,
+            "obj": 513701,
+            "mtl": 1478
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/norwegian-log-splitting-rack",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "norwegian-log-splitting-rack",
+          "name": "挪威原木劈板架与木楔",
+          "nameEn": "Norwegian Log Splitting Rack and Wooden Wedges",
+          "description": "挪威原木劈板架与木楔（Norwegian Log Splitting Rack and Wooden Wedges）：劈板架托着带树皮原木，木楔与斧头劈入木心，地上有劈开的船板料与木槌。静态模型，63 个部件、9 种 PBR 材质",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 770.0,
+            "z": 1264.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/norwegian-log-splitting-rack.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/norwegian-log-splitting-rack/norwegian-log-splitting-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 351748,
+            "fbx": 263180,
+            "obj": 469489,
+            "mtl": 1658
+          }
+        },
+        {
+          "id": "norwegian-viking-boatbuilding-workshop-pack/viking-boat-parchment-drawing-table",
+          "packId": "norwegian-viking-boatbuilding-workshop-pack",
+          "packName": "挪威维京造船与木雕工坊包",
+          "slug": "viking-boat-parchment-drawing-table",
+          "name": "维京造船图纸羊皮卷与石压块木台",
+          "nameEn": "Viking Boatbuilding Parchment Drawing Table",
+          "description": "维京造船图纸羊皮卷与石压块木台（Viking Boatbuilding Parchment Drawing Table）：木台上铺着造船羊皮图纸，四角用石压块压住，下层搁着卷轴，旁有墨角与羽笔。静态模型，83 个部件、13 种 PBR 材质",
+          "category": "图纸",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与炭火为自发光）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 800.0,
+            "z": 890.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../norwegian-viking-boatbuilding-workshop-pack/previews/viking-boat-parchment-drawing-table.png",
+          "formats": {
+            "glb": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.fbx",
+            "obj": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.obj",
+            "mtl": "../norwegian-viking-boatbuilding-workshop-pack/models/viking-boat-parchment-drawing-table/viking-boat-parchment-drawing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329168,
+            "fbx": 299532,
+            "obj": 492752,
+            "mtl": 2378
           }
         }
       ]
