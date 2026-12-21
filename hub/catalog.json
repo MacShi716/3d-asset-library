@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:25:40.196Z",
+  "generatedAt": "2026-12-21T20:33:15.486365Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 179,
-  "modelCount": 2636,
+  "packCount": 180,
+  "modelCount": 2652,
   "formatTotals": {
-    "glb": 2636,
+    "glb": 2652,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2354,
-    "obj": 2354
+    "fbx": 2370,
+    "obj": 2370
   },
   "packs": [
     {
@@ -102963,6 +102963,633 @@
             "fbx": 218572,
             "obj": 338157,
             "mtl": 2226
+          }
+        }
+      ]
+    },
+    {
+      "id": "greek-olive-oil-stone-mill-workshop-pack",
+      "name": "希腊爱琴海橄榄油石磨榨油坊包",
+      "nameEn": "Greek Aegean Olive Oil Stone Mill Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:31 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 115266,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/greek-trapetum-olive-stone-mill",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "greek-trapetum-olive-stone-mill",
+          "name": "古希腊花岗岩双轮旋转橄榄石磨",
+          "nameEn": "Greek Trapetum Twin-Wheel Olive Stone Mill",
+          "description": "古希腊花岗岩双轮旋转橄榄石磨（Greek Trapetum Twin-Wheel Olive Stone Mill）：圆形花岗岩 Trapetum 石磨槽配中央立柱、两扇竖立磨轮与木推杆，槽内有橄榄果与果泥，旁侧石嘴下接着陶钵。静态模型，61 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "碾磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1920.0,
+            "y": 1640.0,
+            "z": 1239.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-trapetum-olive-stone-mill/greek-trapetum-olive-stone-mill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271572,
+            "fbx": 353740,
+            "obj": 599549,
+            "mtl": 1858
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/oak-twin-screw-olive-oil-press",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "oak-twin-screw-olive-oil-press",
+          "name": "重型橡木双螺杆榨油压机",
+          "nameEn": "Heavy Oak Twin-Screw Olive Oil Press",
+          "description": "重型橡木双螺杆榨油压机（Heavy Oak Twin-Screw Olive Oil Press）：石灰石榨床上立着橡木双螺杆压机，螺杆下叠放圆形草编榨油饼垫，床沿油槽积着金绿橄榄油。静态模型，64 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "压榨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1480.0,
+            "y": 1080.0,
+            "z": 1815.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10832,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-twin-screw-olive-oil-press/oak-twin-screw-olive-oil-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 310588,
+            "fbx": 400636,
+            "obj": 750153,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/carved-stone-oil-water-settling-tank",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "carved-stone-oil-water-settling-tank",
+          "name": "石雕双格油水分离沉淀槽",
+          "nameEn": "Carved Stone Dual-Chamber Oil-Water Settling Tank",
+          "description": "石雕双格油水分离沉淀槽（Carved Stone Dual-Chamber Oil-Water Settling Tank）：石灰石双格沉淀槽，左格浮着橄榄油，右格是油脚与清水，正面刻回纹，槽边搁铜勺并接着陶罐。静态模型，36 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "分离",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1704.7,
+            "y": 1106.8,
+            "z": 692.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/carved-stone-oil-water-settling-tank/carved-stone-oil-water-settling-tank.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154656,
+            "fbx": 209468,
+            "obj": 302940,
+            "mtl": 1862
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/terracotta-pithos-oil-jar-stand",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "terracotta-pithos-oil-jar-stand",
+          "name": "陶土尖底储油双耳瓮与石座",
+          "nameEn": "Terracotta Pithos Oil Jar with Stone Stand",
+          "description": "陶土尖底储油双耳瓮与石座（Terracotta Pithos Oil Jar with Stone Stand）：大型赤陶尖底 Pithos 双耳储油瓮坐在石灰石三足环座上，瓮口可见橄榄油，旁有铜舀与小陶杯。静态模型，39 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 662.0,
+            "y": 640.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4528,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/terracotta-pithos-oil-jar-stand/terracotta-pithos-oil-jar-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157816,
+            "fbx": 212796,
+            "obj": 309451,
+            "mtl": 1511
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/woven-olive-harvest-basket",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "woven-olive-harvest-basket",
+          "name": "编织橄榄采摘篮与带枝青黑橄榄",
+          "nameEn": "Woven Olive Harvest Basket with Branch Olives",
+          "description": "编织橄榄采摘篮与带枝青黑橄榄（Woven Olive Harvest Basket with Branch Olives）：棕榈编织采摘篮盛满青橄榄、黑橄榄与带叶枝条，篮沿有提手，旁边亚麻布上散落几颗橄榄。静态模型，98 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "采收",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 663.0,
+            "y": 546.0,
+            "z": 462.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/woven-olive-harvest-basket/woven-olive-harvest-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 349800,
+            "fbx": 495612,
+            "obj": 760672,
+            "mtl": 1853
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/palm-fiber-oil-filter-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "palm-fiber-oil-filter-rack",
+          "name": "棕榈茅草圆滤油垫立架",
+          "nameEn": "Palm and Thatch Circular Oil-Filter Rack",
+          "description": "棕榈茅草圆滤油垫立架（Palm and Thatch Circular Oil-Filter Rack）：橡木立架横杆上悬挂多层圆形棕榈与茅草滤油垫，下方石盘承接金绿油液并滴入陶罐。静态模型，36 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "过滤",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 960.0,
+            "y": 640.0,
+            "z": 1415.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/palm-fiber-oil-filter-rack/palm-fiber-oil-filter-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 127004,
+            "fbx": 194924,
+            "obj": 285080,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/copper-skimmer-funnel-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "copper-skimmer-funnel-rack",
+          "name": "红铜长柄撇油勺与铜漏斗挂架",
+          "nameEn": "Copper Skimmer and Funnel Tool Rack",
+          "description": "红铜长柄撇油勺与铜漏斗挂架（Copper Skimmer and Funnel Tool Rack）：木挂架上挂着红铜长柄撇油勺、铜舀与铜漏斗，层板另放铜量杯、备用漏斗与滤布。静态模型，20 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 320.0,
+            "z": 1030.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6320,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/copper-skimmer-funnel-rack/copper-skimmer-funnel-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 177032,
+            "fbx": 201980,
+            "obj": 433282,
+            "mtl": 1131
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stone-hearth-copper-wash-cauldron",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stone-hearth-copper-wash-cauldron",
+          "name": "石砌热水烫洗橄榄灶台与铜锅",
+          "nameEn": "Stone Hearth with Copper Olive-Washing Cauldron",
+          "description": "石砌热水烫洗橄榄灶台与铜锅（Stone Hearth with Copper Olive-Washing Cauldron）：石灰石灶台拱形火膛燃着炭火，台面坐着盛热水的红铜锅，侧台藤篮装着待洗青橄榄。静态模型，31 个部件、13 种 PBR 材质（含 2 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1435.3,
+            "y": 950.9,
+            "z": 876.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11690,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stone-hearth-copper-wash-cauldron/stone-hearth-copper-wash-cauldron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320012,
+            "fbx": 362780,
+            "obj": 835427,
+            "mtl": 2398
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stepped-glass-oil-bottle-corking-bench",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stepped-glass-oil-bottle-corking-bench",
+          "name": "阶梯式玻璃橄榄油瓶与软木塞封装台",
+          "nameEn": "Stepped Glass Olive-Oil Bottle Corking Bench",
+          "description": "阶梯式玻璃橄榄油瓶与软木塞封装台（Stepped Glass Olive-Oil Bottle Corking Bench）：三级橡木阶梯台上排列软木塞玻璃油瓶，右侧有压塞器，旁边陶碗盛着备用软木塞。静态模型，62 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "封装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1350.0,
+            "y": 700.0,
+            "z": 567.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-glass-oil-bottle-corking-bench/stepped-glass-oil-bottle-corking-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182168,
+            "fbx": 289900,
+            "obj": 385973,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/olive-pomace-cake-drying-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "olive-pomace-cake-drying-rack",
+          "name": "橄榄渣饼晾晒木格架",
+          "nameEn": "Olive Pomace Cake Drying Rack",
+          "description": "橄榄渣饼晾晒木格架（Olive Pomace Cake Drying Rack）：四层木格晾架上摆着圆形橄榄渣饼，架脚旁靠着备用渣饼与一只小木匣。静态模型，58 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1243.4,
+            "y": 705.0,
+            "z": 1310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4876,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/olive-pomace-cake-drying-rack/olive-pomace-cake-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 159868,
+            "fbx": 259420,
+            "obj": 326425,
+            "mtl": 769
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/greek-oil-lamp-tasting-cup-tray",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "greek-oil-lamp-tasting-cup-tray",
+          "name": "古希腊陶油灯与品油小陶杯托盘",
+          "nameEn": "Greek Clay Oil-Lamp and Tasting-Cup Tray",
+          "description": "古希腊陶油灯与品油小陶杯托盘（Greek Clay Oil-Lamp and Tasting-Cup Tray）：橡木托盘铺亚麻布，摆着三盏点燃的希腊陶油灯、品油小陶杯、黑橄榄与一小块麦饼。静态模型，33 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "品鉴",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 856.0,
+            "y": 856.0,
+            "z": 115.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/greek-oil-lamp-tasting-cup-tray/greek-oil-lamp-tasting-cup-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 128216,
+            "fbx": 183484,
+            "obj": 262980,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/wooden-balance-scale-stone-weights",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "wooden-balance-scale-stone-weights",
+          "name": "木质称重杠杆秤与石砝码",
+          "nameEn": "Wooden Balance Scale with Stone Weights",
+          "description": "木质称重杠杆秤与石砝码（Wooden Balance Scale with Stone Weights）：橡木立柱杠杆秤两端铜盘分别盛着橄榄与石砝码，底座另放大小石权。静态模型，30 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "计量",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 280.0,
+            "z": 966.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9528,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-balance-scale-stone-weights/wooden-balance-scale-stone-weights.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 256132,
+            "fbx": 293676,
+            "obj": 647314,
+            "mtl": 1676
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/oak-barrel-virgin-oil-brass-tap",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "oak-barrel-virgin-oil-brass-tap",
+          "name": "橡木桶装初榨油与黄铜龙头架",
+          "nameEn": "Oak Barrel of Virgin Oil with Brass Tap Cradle",
+          "description": "橡木桶装初榨油与黄铜龙头架（Oak Barrel of Virgin Oil with Brass Tap Cradle）：铁箍橡木桶横卧在木托架上，桶头装着黄铜龙头，下方陶钵接着初榨橄榄油。静态模型，20 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 886.8,
+            "y": 612.8,
+            "z": 675.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11380,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/oak-barrel-virgin-oil-brass-tap/oak-barrel-virgin-oil-brass-tap.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 291440,
+            "fbx": 301180,
+            "obj": 750223,
+            "mtl": 1493
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/stepped-terracotta-amphora-wall-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "stepped-terracotta-amphora-wall-rack",
+          "name": "石阶式陶土双耳油罐墙架",
+          "nameEn": "Stepped Terracotta Amphora Wall Rack",
+          "description": "石阶式陶土双耳油罐墙架（Stepped Terracotta Amphora Wall Rack）：石灰石墙面前有四级木搁板，摆着由大到小的赤陶双耳油罐，底座另侧放一只陶罐。静态模型，195 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "储存",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 680.0,
+            "z": 1450.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9348,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/stepped-terracotta-amphora-wall-rack/stepped-terracotta-amphora-wall-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 406588,
+            "fbx": 728604,
+            "obj": 689387,
+            "mtl": 1145
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/wooden-olive-leaf-winnowing-sieve",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "wooden-olive-leaf-winnowing-sieve",
+          "name": "木质橄榄去叶风选筛槽",
+          "nameEn": "Wooden Olive Leaf Winnowing Sieve Trough",
+          "description": "木质橄榄去叶风选筛槽（Wooden Olive Leaf Winnowing Sieve Trough）：带腿木筛槽铺着草秆筛网，网上摊着青黑橄榄与叶片，下层布盘接着落下的叶子，槽边有木铲。静态模型，84 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "清选",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1370.0,
+            "y": 740.9,
+            "z": 665.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/wooden-olive-leaf-winnowing-sieve/wooden-olive-leaf-winnowing-sieve.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175100,
+            "fbx": 323212,
+            "obj": 301790,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "greek-olive-oil-stone-mill-workshop-pack/workshop-ledger-desk-wax-seal-rack",
+          "packId": "greek-olive-oil-stone-mill-workshop-pack",
+          "packName": "希腊爱琴海橄榄油石磨榨油坊包",
+          "slug": "workshop-ledger-desk-wax-seal-rack",
+          "name": "工坊木质记账讲台与腊封油样架",
+          "nameEn": "Workshop Ledger Desk and Wax-Seal Sample Rack",
+          "description": "工坊木质记账讲台与腊封油样架（Workshop Ledger Desk and Wax-Seal Sample Rack）：橡木记账桌上放着羊皮账册、墨罐与火漆印，右侧小架陈列腊封玻璃油样瓶，下层也收着封样。静态模型，41 个部件、16 种 PBR 材质（含 1 种自发光）",
+          "category": "账房",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；灶火与灯焰为自发光，橄榄油、水面与玻璃为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 620.0,
+            "z": 1100.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6124,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.png",
+          "formats": {
+            "glb": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.fbx",
+            "obj": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.obj",
+            "mtl": "../greek-olive-oil-stone-mill-workshop-pack/models/workshop-ledger-desk-wax-seal-rack/workshop-ledger-desk-wax-seal-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194036,
+            "fbx": 254556,
+            "obj": 420101,
+            "mtl": 2928
           }
         }
       ]
