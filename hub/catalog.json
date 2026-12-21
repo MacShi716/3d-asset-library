@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T15:04:39.536Z",
+  "generatedAt": "2026-12-21T15:38:16.724Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 155,
-  "modelCount": 2252,
+  "packCount": 156,
+  "modelCount": 2268,
   "formatTotals": {
-    "glb": 2252,
+    "glb": 2268,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1970,
-    "obj": 1970
+    "fbx": 1986,
+    "obj": 1986
   },
   "packs": [
     {
@@ -87915,6 +87915,633 @@
             "fbx": 108828,
             "obj": 241306,
             "mtl": 2391
+          }
+        }
+      ]
+    },
+    {
+      "id": "japanese-ukiyo-e-woodblock-workshop-pack",
+      "name": "日本浮世绘木版画工坊 3D 资产包",
+      "nameEn": "Japanese Ukiyo-e Woodblock Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 23:37 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 93670,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/woodblock-carving-workbench",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "woodblock-carving-workbench",
+          "name": "雕版工作台",
+          "nameEn": "Woodblock Carving Workbench",
+          "description": "雕版工作台（Woodblock Carving Workbench）：厚木雕版台上放着樱木版木、三把雕刻刀、木槌与刨花，下层搁板可放备用版木。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1220,
+            "y": 680,
+            "z": 930,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4984,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-carving-workbench/woodblock-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 406788,
+            "fbx": 177964,
+            "obj": 417010,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/cherry-wood-carved-block",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "cherry-wood-carved-block",
+          "name": "樱木雕版",
+          "nameEn": "Cherry Wood Carved Block",
+          "description": "樱木雕版（Cherry Wood Carved Block）：木座上放着樱木雕版，版面有富士山、旭日与波浪的简化浮雕，旁边斜靠一块备用版木。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "版木",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 459.8,
+            "y": 319.8,
+            "z": 134.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9472,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/cherry-wood-carved-block/cherry-wood-carved-block.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/cherry-wood-carved-block/cherry-wood-carved-block.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/cherry-wood-carved-block/cherry-wood-carved-block.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/cherry-wood-carved-block/cherry-wood-carved-block.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/cherry-wood-carved-block/cherry-wood-carved-block.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 812440,
+            "fbx": 350300,
+            "obj": 836431,
+            "mtl": 1493
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/woodblock-storage-rack",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "woodblock-storage-rack",
+          "name": "版木存放架",
+          "nameEn": "Woodblock Storage Rack",
+          "description": "版木存放架（Woodblock Storage Rack）：四层木架竖放多块樱木与杂木版木，每块侧面贴有和纸标签。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1160,
+            "y": 400,
+            "z": 1575,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7020,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-storage-rack/woodblock-storage-rack.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-storage-rack/woodblock-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-storage-rack/woodblock-storage-rack.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-storage-rack/woodblock-storage-rack.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/woodblock-storage-rack/woodblock-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 607988,
+            "fbx": 209996,
+            "obj": 551312,
+            "mtl": 1129
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/carving-knife-tool-set",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "carving-knife-tool-set",
+          "name": "雕刻刀工具组",
+          "nameEn": "Carving Knife Tool Set",
+          "description": "雕刻刀工具组（Carving Knife Tool Set）：木托盘上排列五把浮世绘雕刻刀与一把木槌，刀身有黄铜箍，旁侧放磨刀石。静态模型，3 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 640,
+            "y": 360,
+            "z": 89,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/carving-knife-tool-set/carving-knife-tool-set.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/carving-knife-tool-set/carving-knife-tool-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/carving-knife-tool-set/carving-knife-tool-set.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/carving-knife-tool-set/carving-knife-tool-set.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/carving-knife-tool-set/carving-knife-tool-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 278560,
+            "fbx": 132092,
+            "obj": 271130,
+            "mtl": 1124
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/suri-printing-table",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "suri-printing-table",
+          "name": "摺り印刷台",
+          "nameEn": "Suri Printing Table",
+          "description": "摺り印刷台（Suri Printing Table）：低矮摺り台上铺着樱木版与和纸，旁边有马连、颜料碟、刷子、纸堆与糊碗。静态模型，7 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "印刷",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1360,
+            "y": 780,
+            "z": 715.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/suri-printing-table/suri-printing-table.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/suri-printing-table/suri-printing-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/suri-printing-table/suri-printing-table.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/suri-printing-table/suri-printing-table.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/suri-printing-table/suri-printing-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 569956,
+            "fbx": 262700,
+            "obj": 600627,
+            "mtl": 2748
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/baren-rubbing-tool",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "baren-rubbing-tool",
+          "name": "马连擦印工具",
+          "nameEn": "Baren Rubbing Tool",
+          "description": "马连擦印工具（Baren Rubbing Tool）：木板上放着大小两只马连，竹皮盘绕成擦印面，旁边有备用竹圈与和纸垫片。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 420,
+            "y": 280,
+            "z": 61.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7080,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/baren-rubbing-tool/baren-rubbing-tool.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/baren-rubbing-tool/baren-rubbing-tool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/baren-rubbing-tool/baren-rubbing-tool.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/baren-rubbing-tool/baren-rubbing-tool.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/baren-rubbing-tool/baren-rubbing-tool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 549712,
+            "fbx": 252268,
+            "obj": 588683,
+            "mtl": 1126
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/pigment-grinding-mortar",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "pigment-grinding-mortar",
+          "name": "颜料研磨钵",
+          "nameEn": "Pigment Grinding Mortar",
+          "description": "颜料研磨钵（Pigment Grinding Mortar）：陶钵中盛着靛蓝颜料，石杵斜靠钵沿，旁边有朱红、黄色颜料堆、墨条与小碟。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 460,
+            "y": 340,
+            "z": 193.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4660,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/pigment-grinding-mortar/pigment-grinding-mortar.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/pigment-grinding-mortar/pigment-grinding-mortar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/pigment-grinding-mortar/pigment-grinding-mortar.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/pigment-grinding-mortar/pigment-grinding-mortar.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/pigment-grinding-mortar/pigment-grinding-mortar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 355864,
+            "fbx": 184716,
+            "obj": 394974,
+            "mtl": 1674
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/washi-paper-stack",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "washi-paper-stack",
+          "name": "和纸纸堆",
+          "nameEn": "Washi Paper Stack",
+          "description": "和纸纸堆（Washi Paper Stack）：木底板上叠着多层和纸，上面压着木板与石镇，边角露出一张试色纸。静态模型，4 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "纸料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 519.8,
+            "y": 379.8,
+            "z": 176.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8560,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/washi-paper-stack/washi-paper-stack.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/washi-paper-stack/washi-paper-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/washi-paper-stack/washi-paper-stack.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/washi-paper-stack/washi-paper-stack.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/washi-paper-stack/washi-paper-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 855840,
+            "fbx": 294988,
+            "obj": 689732,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/paper-drying-rack",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "paper-drying-rack",
+          "name": "晾纸架",
+          "nameEn": "Paper Drying Rack",
+          "description": "晾纸架（Paper Drying Rack）：木框晾纸架上用木夹挂着四张刚印好的浮世绘，纸面有旭日、富士与波浪色块。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1280,
+            "y": 420,
+            "z": 1465,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6516,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/paper-drying-rack/paper-drying-rack.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/paper-drying-rack/paper-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/paper-drying-rack/paper-drying-rack.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/paper-drying-rack/paper-drying-rack.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/paper-drying-rack/paper-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 512972,
+            "fbx": 235308,
+            "obj": 498406,
+            "mtl": 1670
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/brush-and-paste-brush-set",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "brush-and-paste-brush-set",
+          "name": "刷子与糊刷组",
+          "nameEn": "Brush and Paste Brush Set",
+          "description": "刷子与糊刷组（Brush and Paste Brush Set）：木座上插着圆刷与宽幅糊刷，前方陶碗盛着浆糊，旁边放试刷纸。静态模型，4 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 480,
+            "y": 240,
+            "z": 227.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3340,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/brush-and-paste-brush-set/brush-and-paste-brush-set.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/brush-and-paste-brush-set/brush-and-paste-brush-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/brush-and-paste-brush-set/brush-and-paste-brush-set.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/brush-and-paste-brush-set/brush-and-paste-brush-set.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/brush-and-paste-brush-set/brush-and-paste-brush-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247404,
+            "fbx": 129116,
+            "obj": 265339,
+            "mtl": 1483
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/finished-ukiyo-e-display-rack",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "finished-ukiyo-e-display-rack",
+          "name": "成品浮世绘展示架",
+          "nameEn": "Finished Ukiyo-e Display Rack",
+          "description": "成品浮世绘展示架（Finished Ukiyo-e Display Rack）：双层木展示架上立着六幅成品浮世绘，画面用旭日、富士与波浪色块表示。静态模型，4 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1180,
+            "y": 360,
+            "z": 1505,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8964,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-ukiyo-e-display-rack/finished-ukiyo-e-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 687532,
+            "fbx": 312572,
+            "obj": 679691,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/printer-low-stool",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "printer-low-stool",
+          "name": "印刷工矮凳",
+          "nameEn": "Printer Low Stool",
+          "description": "印刷工矮凳（Printer Low Stool）：四腿矮凳铺着靛蓝坐垫，旁边小托盘放着马连与颜料碟，方便坐姿摺り。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 550,
+            "y": 400,
+            "z": 400,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/printer-low-stool/printer-low-stool.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/printer-low-stool/printer-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/printer-low-stool/printer-low-stool.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/printer-low-stool/printer-low-stool.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/printer-low-stool/printer-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 365324,
+            "fbx": 172412,
+            "obj": 381520,
+            "mtl": 1669
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/color-mixing-dish-set",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "color-mixing-dish-set",
+          "name": "调色碟组",
+          "nameEn": "Color Mixing Dish Set",
+          "description": "调色碟组（Color Mixing Dish Set）：木托盘上摆着七只陶碟，分盛靛蓝、普鲁士蓝、朱红、黄、绿、墨与浆糊，旁有墨条与细刷。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 640,
+            "y": 420,
+            "z": 161.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4216,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/color-mixing-dish-set/color-mixing-dish-set.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/color-mixing-dish-set/color-mixing-dish-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/color-mixing-dish-set/color-mixing-dish-set.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/color-mixing-dish-set/color-mixing-dish-set.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/color-mixing-dish-set/color-mixing-dish-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 289752,
+            "fbx": 150524,
+            "obj": 318000,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/workshop-wooden-counter",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "workshop-wooden-counter",
+          "name": "工坊木柜台",
+          "nameEn": "Workshop Wooden Counter",
+          "description": "工坊木柜台（Workshop Wooden Counter）：木柜台正面有三只抽屉与一扇柜门，台面上立着两幅浮世绘、纸叠与一盏暖光小灯。静态模型，6 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 1560,
+            "y": 700,
+            "z": 1250,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4078,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/workshop-wooden-counter/workshop-wooden-counter.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/workshop-wooden-counter/workshop-wooden-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/workshop-wooden-counter/workshop-wooden-counter.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/workshop-wooden-counter/workshop-wooden-counter.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/workshop-wooden-counter/workshop-wooden-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 323572,
+            "fbx": 163628,
+            "obj": 328648,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/print-shop-facade",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "print-shop-facade",
+          "name": "版画店铺门面",
+          "nameEn": "Print Shop Facade",
+          "description": "版画店铺门面（Print Shop Facade）：木构店铺门面挂着暖帘与两幅浮世绘，两侧纸灯笼发光，门内可见柜台与石阶。静态模型，12 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 2340,
+            "y": 1400,
+            "z": 1960,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5840,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/print-shop-facade/print-shop-facade.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/print-shop-facade/print-shop-facade.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/print-shop-facade/print-shop-facade.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/print-shop-facade/print-shop-facade.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/print-shop-facade/print-shop-facade.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 496172,
+            "fbx": 230908,
+            "obj": 496602,
+            "mtl": 2561
+          }
+        },
+        {
+          "id": "japanese-ukiyo-e-woodblock-workshop-pack/finished-print-packing-crate",
+          "packId": "japanese-ukiyo-e-woodblock-workshop-pack",
+          "packName": "日本浮世绘木版画工坊 3D 资产包",
+          "slug": "finished-print-packing-crate",
+          "name": "成品版画包装箱",
+          "nameEn": "Finished Print Packing Crate",
+          "description": "成品版画包装箱（Finished Print Packing Crate）：木箱盖斜开，箱内叠着成品版画与包装纸，箱口绕着麻绳，面上贴朱红标签。静态模型，6 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；店铺灯笼为自发光）",
+          "dimensions": {
+            "x": 740,
+            "y": 706,
+            "z": 691.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-print-packing-crate/finished-print-packing-crate.png",
+          "formats": {
+            "glb": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-print-packing-crate/finished-print-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-print-packing-crate/finished-print-packing-crate.fbx",
+            "obj": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-print-packing-crate/finished-print-packing-crate.obj",
+            "mtl": "../japanese-ukiyo-e-woodblock-workshop-pack/models/finished-print-packing-crate/finished-print-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 314008,
+            "fbx": 153564,
+            "obj": 313629,
+            "mtl": 1490
           }
         }
       ]
