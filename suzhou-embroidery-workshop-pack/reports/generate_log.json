@@ -1,0 +1,1305 @@
+[
+  {
+    "slug": "embroidery-hoop-stand",
+    "name_zh": "刺绣绷架",
+    "name_en": "Embroidery Hoop Stand",
+    "category": "绷架",
+    "appearance": "落地木绷架撑起圆形绣绷，绷面上绷着米色绸底与简化花瓣绣样，底座旁放备用绷圈与线团。",
+    "dimensions": {
+      "x": 0.48,
+      "y": 0.739,
+      "z": 0.28,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      480.0,
+      280.0,
+      739.0
+    ],
+    "vertices": 2116,
+    "triangles": 4152,
+    "materials": [
+      "brass",
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "peach",
+      "silk",
+      "thread_red",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Accessories",
+      "Hoop",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7994,
+    "reimport": {
+      "glb": 4152,
+      "fbx": 4152,
+      "obj": 4152
+    },
+    "obj_tris": 4152,
+    "bbox_min": [
+      -0.24,
+      -0.14,
+      0.0
+    ],
+    "bbox_max": [
+      0.24,
+      0.14,
+      0.739
+    ],
+    "files": {
+      "glb": "models/embroidery-hoop-stand/embroidery-hoop-stand.glb",
+      "fbx": "models/embroidery-hoop-stand/embroidery-hoop-stand.fbx",
+      "obj": "models/embroidery-hoop-stand/embroidery-hoop-stand.obj",
+      "mtl": "models/embroidery-hoop-stand/embroidery-hoop-stand.mtl",
+      "png": "models/embroidery-hoop-stand/embroidery-hoop-stand.png"
+    }
+  },
+  {
+    "slug": "double-sided-embroidery-hoop-stand",
+    "name_zh": "双面绣绷架",
+    "name_en": "Double-sided Embroidery Hoop Stand",
+    "category": "绷架",
+    "appearance": "立柱式双面绣绷架，前后两面绷绸并各有简化绣样，便于表现苏州双面绣。",
+    "dimensions": {
+      "x": 0.52,
+      "y": 0.84,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      520.0,
+      360.0,
+      840.0
+    ],
+    "vertices": 3232,
+    "triangles": 6352,
+    "materials": [
+      "brass",
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "paper",
+      "peach",
+      "silk",
+      "thread_blue",
+      "thread_gold",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Accessories",
+      "DoubleHoop",
+      "Stand"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7926,
+    "reimport": {
+      "glb": 6352,
+      "fbx": 6352,
+      "obj": 6352
+    },
+    "obj_tris": 6352,
+    "bbox_min": [
+      -0.26,
+      -0.18,
+      0.0
+    ],
+    "bbox_max": [
+      0.26,
+      0.18,
+      0.84
+    ],
+    "files": {
+      "glb": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.glb",
+      "fbx": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.fbx",
+      "obj": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.obj",
+      "mtl": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.mtl",
+      "png": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.png"
+    }
+  },
+  {
+    "slug": "silk-thread-spool-rack",
+    "name_zh": "绣线线轴架",
+    "name_en": "Silk Thread Spool Rack",
+    "category": "线架",
+    "appearance": "三层木架插满彩色丝线线轴，线轴有木芯、绕线与上下挡片。",
+    "dimensions": {
+      "x": 0.72,
+      "y": 0.834,
+      "z": 0.28,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      720.0,
+      280.0,
+      834.0
+    ],
+    "vertices": 3560,
+    "triangles": 6612,
+    "materials": [
+      "thread_blue",
+      "thread_cyan",
+      "thread_gold",
+      "thread_green",
+      "thread_orange",
+      "thread_pink",
+      "thread_purple",
+      "thread_red",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Rack",
+      "Spools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7576,
+    "reimport": {
+      "glb": 6612,
+      "fbx": 6612,
+      "obj": 6612
+    },
+    "obj_tris": 6612,
+    "bbox_min": [
+      -0.36,
+      -0.14,
+      0.0
+    ],
+    "bbox_max": [
+      0.36,
+      0.14,
+      0.834
+    ],
+    "files": {
+      "glb": "models/silk-thread-spool-rack/silk-thread-spool-rack.glb",
+      "fbx": "models/silk-thread-spool-rack/silk-thread-spool-rack.fbx",
+      "obj": "models/silk-thread-spool-rack/silk-thread-spool-rack.obj",
+      "mtl": "models/silk-thread-spool-rack/silk-thread-spool-rack.mtl",
+      "png": "models/silk-thread-spool-rack/silk-thread-spool-rack.png"
+    }
+  },
+  {
+    "slug": "silk-thread-color-sample-rack",
+    "name_zh": "丝线色样架",
+    "name_en": "Silk Thread Color Sample Rack",
+    "category": "线架",
+    "appearance": "立式色样架挂着两排丝线色卡与线束，覆盖红橙金绿青蓝紫粉等绣线色。",
+    "dimensions": {
+      "x": 0.86,
+      "y": 1.095,
+      "z": 0.26,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      860.0,
+      260.0,
+      1095.0
+    ],
+    "vertices": 2456,
+    "triangles": 4700,
+    "materials": [
+      "gold",
+      "indigo",
+      "ink",
+      "jade",
+      "lotus",
+      "paper",
+      "peach",
+      "silk",
+      "thread_blue",
+      "thread_cyan",
+      "thread_gold",
+      "thread_green",
+      "thread_orange",
+      "thread_pink",
+      "thread_purple",
+      "thread_red",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Rack",
+      "Samples"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.77,
+    "reimport": {
+      "glb": 4700,
+      "fbx": 4700,
+      "obj": 4700
+    },
+    "obj_tris": 4700,
+    "bbox_min": [
+      -0.43,
+      -0.13,
+      0.0
+    ],
+    "bbox_max": [
+      0.43,
+      0.13,
+      1.095
+    ],
+    "files": {
+      "glb": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.glb",
+      "fbx": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.fbx",
+      "obj": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.obj",
+      "mtl": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.mtl",
+      "png": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.png"
+    }
+  },
+  {
+    "slug": "embroidery-needle-tool-box",
+    "name_zh": "绣针工具盒",
+    "name_en": "Embroidery Needle Tool Box",
+    "category": "工具",
+    "appearance": "打开的木工具盒内放绣针纸卡、小剪刀、顶针、蜡块与零线。",
+    "dimensions": {
+      "x": 0.445,
+      "y": 0.2328,
+      "z": 0.3703,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      445.0,
+      370.3,
+      232.8
+    ],
+    "vertices": 1578,
+    "triangles": 3028,
+    "materials": [
+      "brass",
+      "gold",
+      "iron",
+      "paper",
+      "silk",
+      "thread_blue",
+      "thread_red",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Box",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7947,
+    "reimport": {
+      "glb": 3028,
+      "fbx": 3028,
+      "obj": 3028
+    },
+    "obj_tris": 3028,
+    "bbox_min": [
+      -0.2225,
+      -0.1852,
+      0.0
+    ],
+    "bbox_max": [
+      0.2225,
+      0.1852,
+      0.2328
+    ],
+    "files": {
+      "glb": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.glb",
+      "fbx": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.fbx",
+      "obj": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.obj",
+      "mtl": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.mtl",
+      "png": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.png"
+    }
+  },
+  {
+    "slug": "embroidery-workbench",
+    "name_zh": "刺绣工作台",
+    "name_en": "Embroidery Workbench",
+    "category": "工作台",
+    "appearance": "刺绣工作台上支着绣绷，桌面摆线轴、剪刀、绸片与针盅，下层搁板放备用绸料。",
+    "dimensions": {
+      "x": 1.28,
+      "y": 1.154,
+      "z": 0.7,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1280.0,
+      700.0,
+      1154.0
+    ],
+    "vertices": 2928,
+    "triangles": 5676,
+    "materials": [
+      "brass",
+      "gauze",
+      "gold",
+      "indigo",
+      "iron",
+      "jade",
+      "lotus",
+      "peach",
+      "silk",
+      "thread_blue",
+      "thread_gold",
+      "thread_green",
+      "thread_pink",
+      "thread_red",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Hoop",
+      "ShelfItems",
+      "Table",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7497,
+    "reimport": {
+      "glb": 5676,
+      "fbx": 5676,
+      "obj": 5676
+    },
+    "obj_tris": 5676,
+    "bbox_min": [
+      -0.64,
+      -0.35,
+      0.0
+    ],
+    "bbox_max": [
+      0.64,
+      0.35,
+      1.154
+    ],
+    "files": {
+      "glb": "models/embroidery-workbench/embroidery-workbench.glb",
+      "fbx": "models/embroidery-workbench/embroidery-workbench.fbx",
+      "obj": "models/embroidery-workbench/embroidery-workbench.obj",
+      "mtl": "models/embroidery-workbench/embroidery-workbench.mtl",
+      "png": "models/embroidery-workbench/embroidery-workbench.png"
+    }
+  },
+  {
+    "slug": "embroiderer-low-stool",
+    "name_zh": "绣工矮凳",
+    "name_en": "Embroiderer Low Stool",
+    "category": "坐具",
+    "appearance": "带软垫的绣工矮凳，旁边有线篓、线团与脚踏。",
+    "dimensions": {
+      "x": 0.63,
+      "y": 0.39,
+      "z": 0.44,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      630.0,
+      440.0,
+      390.0
+    ],
+    "vertices": 2048,
+    "triangles": 3988,
+    "materials": [
+      "cushion",
+      "paper",
+      "thread_blue",
+      "thread_green",
+      "thread_red",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Basket",
+      "Stool"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.806,
+    "reimport": {
+      "glb": 3988,
+      "fbx": 3988,
+      "obj": 3988
+    },
+    "obj_tris": 3988,
+    "bbox_min": [
+      -0.315,
+      -0.22,
+      0.0
+    ],
+    "bbox_max": [
+      0.315,
+      0.22,
+      0.39
+    ],
+    "files": {
+      "glb": "models/embroiderer-low-stool/embroiderer-low-stool.glb",
+      "fbx": "models/embroiderer-low-stool/embroiderer-low-stool.fbx",
+      "obj": "models/embroiderer-low-stool/embroiderer-low-stool.obj",
+      "mtl": "models/embroiderer-low-stool/embroiderer-low-stool.mtl",
+      "png": "models/embroiderer-low-stool/embroiderer-low-stool.png"
+    }
+  },
+  {
+    "slug": "silk-gauze-base-rolls",
+    "name_zh": "绸纱底料卷",
+    "name_en": "Silk and Gauze Base Rolls",
+    "category": "材料",
+    "appearance": "低架上横放绸缎与纱底料卷，另有一卷立放的粉色绸料。",
+    "dimensions": {
+      "x": 0.92,
+      "y": 0.44,
+      "z": 0.36,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      920.0,
+      360.0,
+      440.0
+    ],
+    "vertices": 3008,
+    "triangles": 5904,
+    "materials": [
+      "gauze",
+      "jade",
+      "lotus",
+      "peach",
+      "silk",
+      "silk_cream",
+      "thread_gold",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Rack",
+      "Rolls"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7812,
+    "reimport": {
+      "glb": 5904,
+      "fbx": 5904,
+      "obj": 5904
+    },
+    "obj_tris": 5904,
+    "bbox_min": [
+      -0.46,
+      -0.18,
+      0.0
+    ],
+    "bbox_max": [
+      0.46,
+      0.18,
+      0.44
+    ],
+    "files": {
+      "glb": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.glb",
+      "fbx": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.fbx",
+      "obj": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.obj",
+      "mtl": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.mtl",
+      "png": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.png"
+    }
+  },
+  {
+    "slug": "finished-embroidery-display-rack",
+    "name_zh": "成品刺绣展示架",
+    "name_en": "Finished Embroidery Display Rack",
+    "category": "展示",
+    "appearance": "双层展示架挂着多幅装框成品刺绣，框内是简化花鸟绣样。",
+    "dimensions": {
+      "x": 1.1,
+      "y": 1.335,
+      "z": 0.32,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1100.0,
+      320.0,
+      1335.0
+    ],
+    "vertices": 3780,
+    "triangles": 7360,
+    "materials": [
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "peach",
+      "rosewood",
+      "silk",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Embroideries",
+      "Rack"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7555,
+    "reimport": {
+      "glb": 7360,
+      "fbx": 7360,
+      "obj": 7360
+    },
+    "obj_tris": 7360,
+    "bbox_min": [
+      -0.55,
+      -0.16,
+      0.0
+    ],
+    "bbox_max": [
+      0.55,
+      0.16,
+      1.335
+    ],
+    "files": {
+      "glb": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.glb",
+      "fbx": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.fbx",
+      "obj": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.obj",
+      "mtl": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.mtl",
+      "png": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.png"
+    }
+  },
+  {
+    "slug": "embroidery-folding-screen",
+    "name_zh": "刺绣屏风",
+    "name_en": "Embroidery Folding Screen",
+    "category": "展示",
+    "appearance": "三扇折屏以铜铰连接，屏心绷绸并绣有花与鱼的简化图案。",
+    "dimensions": {
+      "x": 1.2394,
+      "y": 1.4,
+      "z": 0.16,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1239.4,
+      160.0,
+      1400.0
+    ],
+    "vertices": 2864,
+    "triangles": 5568,
+    "materials": [
+      "brass",
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "peach",
+      "rosewood",
+      "silk_cream",
+      "vermillion",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Hinges",
+      "Motifs",
+      "Panels"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7517,
+    "reimport": {
+      "glb": 5568,
+      "fbx": 5568,
+      "obj": 5568
+    },
+    "obj_tris": 5568,
+    "bbox_min": [
+      -0.6197,
+      -0.08,
+      0.0
+    ],
+    "bbox_max": [
+      0.6197,
+      0.08,
+      1.4
+    ],
+    "files": {
+      "glb": "models/embroidery-folding-screen/embroidery-folding-screen.glb",
+      "fbx": "models/embroidery-folding-screen/embroidery-folding-screen.fbx",
+      "obj": "models/embroidery-folding-screen/embroidery-folding-screen.obj",
+      "mtl": "models/embroidery-folding-screen/embroidery-folding-screen.mtl",
+      "png": "models/embroidery-folding-screen/embroidery-folding-screen.png"
+    }
+  },
+  {
+    "slug": "sketch-design-workbench",
+    "name_zh": "绘稿工作台",
+    "name_en": "Sketch Design Workbench",
+    "category": "工作台",
+    "appearance": "绘稿台上放画稿、描稿纱、毛笔、砚台、镇纸与尺，下层放纸叠与画册。",
+    "dimensions": {
+      "x": 1.22,
+      "y": 0.96,
+      "z": 0.68,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1220.0,
+      680.0,
+      960.0
+    ],
+    "vertices": 1628,
+    "triangles": 3108,
+    "materials": [
+      "brass",
+      "gauze",
+      "indigo",
+      "ink",
+      "iron",
+      "jade",
+      "paper",
+      "silk",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Drawings",
+      "ShelfItems",
+      "Table",
+      "Tools"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7537,
+    "reimport": {
+      "glb": 3108,
+      "fbx": 3108,
+      "obj": 3108
+    },
+    "obj_tris": 3108,
+    "bbox_min": [
+      -0.61,
+      -0.34,
+      0.0
+    ],
+    "bbox_max": [
+      0.61,
+      0.34,
+      0.96
+    ],
+    "files": {
+      "glb": "models/sketch-design-workbench/sketch-design-workbench.glb",
+      "fbx": "models/sketch-design-workbench/sketch-design-workbench.fbx",
+      "obj": "models/sketch-design-workbench/sketch-design-workbench.obj",
+      "mtl": "models/sketch-design-workbench/sketch-design-workbench.mtl",
+      "png": "models/sketch-design-workbench/sketch-design-workbench.png"
+    }
+  },
+  {
+    "slug": "thread-cabinet",
+    "name_zh": "线柜",
+    "name_en": "Thread Cabinet",
+    "category": "柜架",
+    "appearance": "多抽屉线柜，每屉有铜拉手与色标，柜顶放线罐、线轴与账册。",
+    "dimensions": {
+      "x": 0.78,
+      "y": 1.36,
+      "z": 0.406,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      780.0,
+      406.0,
+      1360.0
+    ],
+    "vertices": 4312,
+    "triangles": 8312,
+    "materials": [
+      "brass",
+      "indigo",
+      "silk",
+      "thread_blue",
+      "thread_cyan",
+      "thread_gold",
+      "thread_green",
+      "thread_orange",
+      "thread_pink",
+      "thread_purple",
+      "thread_red",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Cabinet",
+      "Drawers",
+      "TopItems"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7327,
+    "reimport": {
+      "glb": 8312,
+      "fbx": 8312,
+      "obj": 8312
+    },
+    "obj_tris": 8312,
+    "bbox_min": [
+      -0.39,
+      -0.203,
+      0.0
+    ],
+    "bbox_max": [
+      0.39,
+      0.203,
+      1.36
+    ],
+    "files": {
+      "glb": "models/thread-cabinet/thread-cabinet.glb",
+      "fbx": "models/thread-cabinet/thread-cabinet.fbx",
+      "obj": "models/thread-cabinet/thread-cabinet.obj",
+      "mtl": "models/thread-cabinet/thread-cabinet.mtl",
+      "png": "models/thread-cabinet/thread-cabinet.png"
+    }
+  },
+  {
+    "slug": "hoop-storage-rack",
+    "name_zh": "绷圈存放架",
+    "name_en": "Hoop Storage Rack",
+    "category": "绷架",
+    "appearance": "三层存放架斜靠着大小不同的内外绷圈，便于按尺寸取用。",
+    "dimensions": {
+      "x": 0.7,
+      "y": 0.964,
+      "z": 0.3,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      700.0,
+      300.0,
+      964.0
+    ],
+    "vertices": 5216,
+    "triangles": 10404,
+    "materials": [
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Hoops",
+      "Rack"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7448,
+    "reimport": {
+      "glb": 10404,
+      "fbx": 10404,
+      "obj": 10404
+    },
+    "obj_tris": 10404,
+    "bbox_min": [
+      -0.35,
+      -0.15,
+      0.0
+    ],
+    "bbox_max": [
+      0.35,
+      0.15,
+      0.964
+    ],
+    "files": {
+      "glb": "models/hoop-storage-rack/hoop-storage-rack.glb",
+      "fbx": "models/hoop-storage-rack/hoop-storage-rack.fbx",
+      "obj": "models/hoop-storage-rack/hoop-storage-rack.obj",
+      "mtl": "models/hoop-storage-rack/hoop-storage-rack.mtl",
+      "png": "models/hoop-storage-rack/hoop-storage-rack.png"
+    }
+  },
+  {
+    "slug": "embroidery-shop-counter",
+    "name_zh": "刺绣店铺柜台",
+    "name_en": "Embroidery Shop Counter",
+    "category": "店铺",
+    "appearance": "店铺木柜台带抽屉，台面陈列装框绣品、礼盒、账册与简易算盘。",
+    "dimensions": {
+      "x": 1.5,
+      "y": 1.33,
+      "z": 0.66,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      1500.0,
+      660.0,
+      1330.0
+    ],
+    "vertices": 2620,
+    "triangles": 5084,
+    "materials": [
+      "brass",
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "peach",
+      "rosewood",
+      "silk",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Counter",
+      "Display"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7096,
+    "reimport": {
+      "glb": 5084,
+      "fbx": 5084,
+      "obj": 5084
+    },
+    "obj_tris": 5084,
+    "bbox_min": [
+      -0.75,
+      -0.33,
+      0.0
+    ],
+    "bbox_max": [
+      0.75,
+      0.33,
+      1.33
+    ],
+    "files": {
+      "glb": "models/embroidery-shop-counter/embroidery-shop-counter.glb",
+      "fbx": "models/embroidery-shop-counter/embroidery-shop-counter.fbx",
+      "obj": "models/embroidery-shop-counter/embroidery-shop-counter.obj",
+      "mtl": "models/embroidery-shop-counter/embroidery-shop-counter.mtl",
+      "png": "models/embroidery-shop-counter/embroidery-shop-counter.png"
+    }
+  },
+  {
+    "slug": "workshop-wooden-door-window",
+    "name_zh": "工坊木门窗",
+    "name_en": "Workshop Wooden Door and Window",
+    "category": "建筑",
+    "appearance": "江南工坊木门窗立面，含半开木门、花格窗、匾额与门侧灯笼。",
+    "dimensions": {
+      "x": 2.28,
+      "y": 2.14,
+      "z": 0.42,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      2280.0,
+      420.0,
+      2140.0
+    ],
+    "vertices": 1880,
+    "triangles": 3628,
+    "materials": [
+      "brass",
+      "glow",
+      "gold",
+      "silk",
+      "vermillion",
+      "wall",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 1,
+    "transparent": 0,
+    "parts": [
+      "Door",
+      "Extras",
+      "Structure",
+      "Windows"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7151,
+    "reimport": {
+      "glb": 3628,
+      "fbx": 3628,
+      "obj": 3628
+    },
+    "obj_tris": 3628,
+    "bbox_min": [
+      -1.14,
+      -0.21,
+      0.0
+    ],
+    "bbox_max": [
+      1.14,
+      0.21,
+      2.14
+    ],
+    "files": {
+      "glb": "models/workshop-wooden-door-window/workshop-wooden-door-window.glb",
+      "fbx": "models/workshop-wooden-door-window/workshop-wooden-door-window.fbx",
+      "obj": "models/workshop-wooden-door-window/workshop-wooden-door-window.obj",
+      "mtl": "models/workshop-wooden-door-window/workshop-wooden-door-window.mtl",
+      "png": "models/workshop-wooden-door-window/workshop-wooden-door-window.png"
+    }
+  },
+  {
+    "slug": "finished-embroidery-packing-box",
+    "name_zh": "成品包装盒",
+    "name_en": "Finished Embroidery Packing Box",
+    "category": "包装",
+    "appearance": "打开的木包装盒内衬棉纸，放着折叠绣品、丝带、朱印与卡片。",
+    "dimensions": {
+      "x": 0.54,
+      "y": 0.3801,
+      "z": 0.5915,
+      "unit": "m",
+      "axes": "glTF Y 向上：x 宽、y 高、z 深"
+    },
+    "dimensions_mm": [
+      540.0,
+      591.5,
+      380.1
+    ],
+    "vertices": 1820,
+    "triangles": 3540,
+    "materials": [
+      "brass",
+      "gold",
+      "indigo",
+      "jade",
+      "lotus",
+      "paper",
+      "peach",
+      "silk",
+      "silk_cream",
+      "thread_blue",
+      "thread_red",
+      "vermillion",
+      "wood",
+      "wood_d",
+      "wood_h"
+    ],
+    "emissive": 0,
+    "transparent": 0,
+    "parts": [
+      "Box",
+      "Contents"
+    ],
+    "qa": {
+      "nonempty_exports": true,
+      "fbx_binary_header": true,
+      "no_nan": true,
+      "grounded_y0": true,
+      "no_broken_faces": true,
+      "no_floating_parts": true,
+      "materials_ok": true,
+      "uv_present": true,
+      "tris_match_obj": true,
+      "origin_bottom_center": true,
+      "tris_budget_3k_12k": true,
+      "real_scale": true,
+      "preview_not_black": true,
+      "reimport_glb_fbx_obj": true
+    },
+    "preview_luma": 0.7632,
+    "reimport": {
+      "glb": 3540,
+      "fbx": 3540,
+      "obj": 3540
+    },
+    "obj_tris": 3540,
+    "bbox_min": [
+      -0.27,
+      -0.2958,
+      0.0
+    ],
+    "bbox_max": [
+      0.27,
+      0.2958,
+      0.3801
+    ],
+    "files": {
+      "glb": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.glb",
+      "fbx": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.fbx",
+      "obj": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.obj",
+      "mtl": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.mtl",
+      "png": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.png"
+    }
+  }
+]
