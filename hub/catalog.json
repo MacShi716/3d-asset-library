@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T14:08:23.878Z",
+  "generatedAt": "2026-12-21T14:11:59.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 149,
-  "modelCount": 2156,
+  "packCount": 150,
+  "modelCount": 2172,
   "formatTotals": {
-    "glb": 2156,
+    "glb": 2172,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1874,
-    "obj": 1874
+    "fbx": 1890,
+    "obj": 1890
   },
   "packs": [
     {
@@ -83531,6 +83531,633 @@
       ]
     },
     {
+      "id": "dutch-zaanse-windmill-mill-pack",
+      "name": "荷兰赞斯风车磨坊 3D 资产包",
+      "nameEn": "Dutch Zaanse Windmill Mill 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 22:05 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 73652,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/zaanse-smock-windmill",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "zaanse-smock-windmill",
+          "name": "赞斯罩式风车主体",
+          "nameEn": "Zaanse Smock Windmill Body",
+          "description": "赞斯罩式风车主体（Zaanse Smock Windmill Body）：八角形砖石基座上立深绿色木罩塔身，环廊带白色栏杆，茅草风帽配风轴轮毂与四翼格子风叶，后方有尾舵杆与调向风轮，正面木门与分格窗。静态模型，123 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 3050.0,
+            "y": 3239.8,
+            "z": 4245.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/zaanse-smock-windmill/zaanse-smock-windmill.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/zaanse-smock-windmill/zaanse-smock-windmill.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/zaanse-smock-windmill/zaanse-smock-windmill.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/zaanse-smock-windmill/zaanse-smock-windmill.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/zaanse-smock-windmill/zaanse-smock-windmill.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 277480,
+            "fbx": 478476,
+            "obj": 412801,
+            "mtl": 2752
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/lattice-windmill-sail-rack",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "lattice-windmill-sail-rack",
+          "name": "格子风车叶片与存放架",
+          "nameEn": "Lattice Windmill Sails on Storage Rack",
+          "description": "格子风车叶片与存放架（Lattice Windmill Sails on Storage Rack）：橡木存放架上安装铁毂与四翼格子风车叶片，每翼有主梁、前缘板、横档与局部帆布，翼尖涂赞斯绿。静态模型，70 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1907.8,
+            "y": 1400.0,
+            "z": 2533.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3340,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/lattice-windmill-sail-rack/lattice-windmill-sail-rack.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/lattice-windmill-sail-rack/lattice-windmill-sail-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/lattice-windmill-sail-rack/lattice-windmill-sail-rack.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/lattice-windmill-sail-rack/lattice-windmill-sail-rack.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/lattice-windmill-sail-rack/lattice-windmill-sail-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184344,
+            "fbx": 303164,
+            "obj": 293159,
+            "mtl": 1489
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/millstone-grinding-stand",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "millstone-grinding-stand",
+          "name": "上下磨盘与磨盘木座",
+          "nameEn": "Millstone Pair on Wooden Tun Stand",
+          "description": "上下磨盘与磨盘木座（Millstone Pair on Wooden Tun Stand）：铁箍橡木磨盘座上放置带环形磨沟的下磨盘与上磨盘，外围木围板，顶部粮斗与给料靴，旁侧立柱吊臂用于翻磨。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 1350.0,
+            "z": 1240.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4436,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/millstone-grinding-stand/millstone-grinding-stand.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/millstone-grinding-stand/millstone-grinding-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/millstone-grinding-stand/millstone-grinding-stand.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/millstone-grinding-stand/millstone-grinding-stand.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/millstone-grinding-stand/millstone-grinding-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184920,
+            "fbx": 256604,
+            "obj": 400213,
+            "mtl": 1660
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/burlap-grain-sack-stack",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "burlap-grain-sack-stack",
+          "name": "麻布粮袋堆与木栈板",
+          "nameEn": "Burlap Grain Sack Stack on Pallet",
+          "description": "麻布粮袋堆与木栈板（Burlap Grain Sack Stack on Pallet）：木栈板上叠放扎口麻布粮袋，袋口露出麦粒，旁侧开口粮袋、木舀勺与散落谷粒。静态模型，44 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1163.0,
+            "y": 1086.3,
+            "z": 1172.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/burlap-grain-sack-stack/burlap-grain-sack-stack.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/burlap-grain-sack-stack/burlap-grain-sack-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/burlap-grain-sack-stack/burlap-grain-sack-stack.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/burlap-grain-sack-stack/burlap-grain-sack-stack.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/burlap-grain-sack-stack/burlap-grain-sack-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 255700,
+            "fbx": 382348,
+            "obj": 647856,
+            "mtl": 1300
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/wooden-mill-cogwheel-gear",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "wooden-mill-cogwheel-gear",
+          "name": "木齿轮与灯笼齿轮传动架",
+          "nameEn": "Wooden Mill Cogwheel and Lantern Gear Frame",
+          "description": "木齿轮与灯笼齿轮传动架（Wooden Mill Cogwheel and Lantern Gear Frame）：橡木机架上安装大型木齿冠轮、铁轴、小齿轮与灯笼齿轮，齿牙与轮辐清晰可辨。静态模型，54 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1450.0,
+            "y": 990.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3760,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/wooden-mill-cogwheel-gear/wooden-mill-cogwheel-gear.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/wooden-mill-cogwheel-gear/wooden-mill-cogwheel-gear.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/wooden-mill-cogwheel-gear/wooden-mill-cogwheel-gear.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/wooden-mill-cogwheel-gear/wooden-mill-cogwheel-gear.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/wooden-mill-cogwheel-gear/wooden-mill-cogwheel-gear.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 189188,
+            "fbx": 278012,
+            "obj": 338448,
+            "mtl": 763
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/miller-oak-workbench",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "miller-oak-workbench",
+          "name": "磨坊橡木工作台与工具",
+          "nameEn": "Miller Oak Workbench with Tools",
+          "description": "磨坊橡木工作台与工具（Miller Oak Workbench with Tools）：橡木工作台带台钳与下层搁板，台面摆木槌、凿子、面粉碗、木铲、账册与砝码，搁板上有样袋与油壶。静态模型，24 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1699.3,
+            "y": 700.0,
+            "z": 1020.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/miller-oak-workbench/miller-oak-workbench.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/miller-oak-workbench/miller-oak-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/miller-oak-workbench/miller-oak-workbench.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/miller-oak-workbench/miller-oak-workbench.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/miller-oak-workbench/miller-oak-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 126424,
+            "fbx": 209324,
+            "obj": 296219,
+            "mtl": 1660
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/miller-watchmans-cottage",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "miller-watchmans-cottage",
+          "name": "风车看守人小屋",
+          "nameEn": "Miller Watchman's Cottage",
+          "description": "风车看守人小屋（Miller Watchman's Cottage）：荷兰阶梯山墙看守小屋，砖砌勒脚、灰泥墙、红瓦屋顶与烟囱，绿色木门、白框窗与百叶，门前石阶、花箱与木鞋长凳。静态模型，38 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2220.0,
+            "y": 2040.0,
+            "z": 2470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4196,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/miller-watchmans-cottage/miller-watchmans-cottage.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/miller-watchmans-cottage/miller-watchmans-cottage.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/miller-watchmans-cottage/miller-watchmans-cottage.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/miller-watchmans-cottage/miller-watchmans-cottage.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/miller-watchmans-cottage/miller-watchmans-cottage.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 160720,
+            "fbx": 273644,
+            "obj": 346312,
+            "mtl": 2569
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/canal-timber-footbridge",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "canal-timber-footbridge",
+          "name": "运河木人行桥",
+          "nameEn": "Canal Timber Footbridge",
+          "description": "运河木人行桥（Canal Timber Footbridge）：木板桥面跨过运河水面，石砌桥台、木栏杆与铁箍，两岸泥岸与草地，桥侧有系船铁环。静态模型，40 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2680.0,
+            "y": 1200.0,
+            "z": 965.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5676,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/canal-timber-footbridge/canal-timber-footbridge.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/canal-timber-footbridge/canal-timber-footbridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/canal-timber-footbridge/canal-timber-footbridge.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/canal-timber-footbridge/canal-timber-footbridge.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/canal-timber-footbridge/canal-timber-footbridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199264,
+            "fbx": 338764,
+            "obj": 456464,
+            "mtl": 1297
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/painted-dutch-wooden-klompen",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "painted-dutch-wooden-klompen",
+          "name": "彩绘荷兰木鞋一对",
+          "nameEn": "Pair of Painted Dutch Wooden Klompen",
+          "description": "彩绘荷兰木鞋一对（Pair of Painted Dutch Wooden Klompen）：木座上摆放一双上翘鞋头的荷兰木鞋，鞋身淡黄，绘有蓝红白民俗圆点与色带，鞋口可见木腔。静态模型，19 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 443.7,
+            "z": 235.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/painted-dutch-wooden-klompen/painted-dutch-wooden-klompen.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/painted-dutch-wooden-klompen/painted-dutch-wooden-klompen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/painted-dutch-wooden-klompen/painted-dutch-wooden-klompen.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/painted-dutch-wooden-klompen/painted-dutch-wooden-klompen.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/painted-dutch-wooden-klompen/painted-dutch-wooden-klompen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 155748,
+            "fbx": 231852,
+            "obj": 411157,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/gouda-cheese-handcart",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "gouda-cheese-handcart",
+          "name": "豪达奶酪搬运手推车",
+          "nameEn": "Gouda Cheese Transport Handcart",
+          "description": "豪达奶酪搬运手推车（Gouda Cheese Transport Handcart）：四轮橡木手推车带围板与推把，车斗内码放红蜡皮黄色奶酪轮，配垫布与黄铜印章。静态模型，41 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "运输",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1564.1,
+            "y": 790.0,
+            "z": 733.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/gouda-cheese-handcart/gouda-cheese-handcart.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/gouda-cheese-handcart/gouda-cheese-handcart.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/gouda-cheese-handcart/gouda-cheese-handcart.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/gouda-cheese-handcart/gouda-cheese-handcart.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/gouda-cheese-handcart/gouda-cheese-handcart.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 168076,
+            "fbx": 247324,
+            "obj": 335036,
+            "mtl": 1307
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/grain-hopper-flour-chute",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "grain-hopper-flour-chute",
+          "name": "粮斗与面粉溜槽架",
+          "nameEn": "Grain Hopper and Flour Chute Stand",
+          "description": "粮斗与面粉溜槽架（Grain Hopper and Flour Chute Stand）：四腿木架承托方形粮斗，斗内可见谷物，下方给料靴与斜溜槽通向接料麻袋，侧面有放料手柄。静态模型，18 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 1307.0,
+            "z": 1590.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/grain-hopper-flour-chute/grain-hopper-flour-chute.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/grain-hopper-flour-chute/grain-hopper-flour-chute.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/grain-hopper-flour-chute/grain-hopper-flour-chute.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/grain-hopper-flour-chute/grain-hopper-flour-chute.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/grain-hopper-flour-chute/grain-hopper-flour-chute.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 175528,
+            "fbx": 312700,
+            "obj": 479462,
+            "mtl": 1659
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/flour-bolting-sifter-chest",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "flour-bolting-sifter-chest",
+          "name": "面粉筛粉木箱与手摇柄",
+          "nameEn": "Flour Bolting Sifter Chest with Crank",
+          "description": "面粉筛粉木箱与手摇柄（Flour Bolting Sifter Chest with Crank）：封闭橡木筛粉箱带盖板、观察门与侧面手摇柄，出粉口堆着面粉，旁靠两扇绷布粉筛与木铲。静态模型，16 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1615.9,
+            "y": 752.1,
+            "z": 840.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3772,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/flour-bolting-sifter-chest/flour-bolting-sifter-chest.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/flour-bolting-sifter-chest/flour-bolting-sifter-chest.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/flour-bolting-sifter-chest/flour-bolting-sifter-chest.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/flour-bolting-sifter-chest/flour-bolting-sifter-chest.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/flour-bolting-sifter-chest/flour-bolting-sifter-chest.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 117924,
+            "fbx": 208844,
+            "obj": 284953,
+            "mtl": 1297
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/wooden-flour-storage-bin",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "wooden-flour-storage-bin",
+          "name": "木制面粉储存箱与木铲",
+          "nameEn": "Wooden Flour Storage Bin with Scoop",
+          "description": "木制面粉储存箱与木铲（Wooden Flour Storage Bin with Scoop）：开盖木面粉箱内盛白色面粉堆，木铲插在粉中，箱侧有标签板，旁边放扎口面袋与少量撒粉。静态模型，14 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1364.0,
+            "y": 923.2,
+            "z": 1251.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/wooden-flour-storage-bin/wooden-flour-storage-bin.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/wooden-flour-storage-bin/wooden-flour-storage-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/wooden-flour-storage-bin/wooden-flour-storage-bin.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/wooden-flour-storage-bin/wooden-flour-storage-bin.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/wooden-flour-storage-bin/wooden-flour-storage-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 110804,
+            "fbx": 190588,
+            "obj": 307983,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/windmill-gallery-stage-deck",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "windmill-gallery-stage-deck",
+          "name": "风车环廊平台与木梯",
+          "nameEn": "Windmill Gallery Stage Deck and Stair",
+          "description": "风车环廊平台与木梯（Windmill Gallery Stage Deck and Stair）：八角形风车环廊平台由绿色立柱支撑，白色栏杆与扶手，正面木梯可登上平台，台面铺放射木板。静态模型，54 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 2500.0,
+            "y": 2695.1,
+            "z": 1090.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4112,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/windmill-gallery-stage-deck/windmill-gallery-stage-deck.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/windmill-gallery-stage-deck/windmill-gallery-stage-deck.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/windmill-gallery-stage-deck/windmill-gallery-stage-deck.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/windmill-gallery-stage-deck/windmill-gallery-stage-deck.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/windmill-gallery-stage-deck/windmill-gallery-stage-deck.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 181996,
+            "fbx": 305548,
+            "obj": 363023,
+            "mtl": 965
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/canal-mooring-bollard-cluster",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "canal-mooring-bollard-cluster",
+          "name": "运河木系缆桩与缆绳组",
+          "nameEn": "Canal Wooden Mooring Bollard Cluster",
+          "description": "运河木系缆桩与缆绳组（Canal Wooden Mooring Bollard Cluster）：石砌码头上立三根高低不一的木系缆桩，桩身缠麻绳并挂铁环，地面有缆绳盘，前方可见运河水面。静态模型，28 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1700.0,
+            "y": 1320.0,
+            "z": 990.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5280,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/canal-mooring-bollard-cluster/canal-mooring-bollard-cluster.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/canal-mooring-bollard-cluster/canal-mooring-bollard-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/canal-mooring-bollard-cluster/canal-mooring-bollard-cluster.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/canal-mooring-bollard-cluster/canal-mooring-bollard-cluster.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/canal-mooring-bollard-cluster/canal-mooring-bollard-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199932,
+            "fbx": 270620,
+            "obj": 472832,
+            "mtl": 1299
+          }
+        },
+        {
+          "id": "dutch-zaanse-windmill-mill-pack/thatched-mill-tool-shed",
+          "packId": "dutch-zaanse-windmill-mill-pack",
+          "packName": "荷兰赞斯风车磨坊 3D 资产包",
+          "slug": "thatched-mill-tool-shed",
+          "name": "茅草磨坊工具棚",
+          "nameEn": "Thatched Mill Tool Shed",
+          "description": "茅草磨坊工具棚（Thatched Mill Tool Shed）：三面围合的赞斯绿木棚覆茅草坡顶，棚内靠放木耙与扫帚，斜立备用磨盘，地面有粮袋与发光黄铜油灯。静态模型，36 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；油灯火焰为自发光，窗玻璃与运河水面为半透明 BLEND）",
+          "dimensions": {
+            "x": 1920.0,
+            "y": 1336.9,
+            "z": 1830.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../dutch-zaanse-windmill-mill-pack/models/thatched-mill-tool-shed/thatched-mill-tool-shed.png",
+          "formats": {
+            "glb": "../dutch-zaanse-windmill-mill-pack/models/thatched-mill-tool-shed/thatched-mill-tool-shed.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../dutch-zaanse-windmill-mill-pack/models/thatched-mill-tool-shed/thatched-mill-tool-shed.fbx",
+            "obj": "../dutch-zaanse-windmill-mill-pack/models/thatched-mill-tool-shed/thatched-mill-tool-shed.obj",
+            "mtl": "../dutch-zaanse-windmill-mill-pack/models/thatched-mill-tool-shed/thatched-mill-tool-shed.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209620,
+            "fbx": 357868,
+            "obj": 503464,
+            "mtl": 2215
+          }
+        }
+      ]
+    },
+    {
       "id": "indonesian-batik-workshop-pack",
       "name": "印尼峇迪蜡染工坊 3D 资产包",
       "nameEn": "Indonesian Batik Workshop 3D Asset Pack",
@@ -84158,7 +84785,5 @@
       ]
     }
   ],
-  "warnings": [
-    "skip ad-games: no manifest.json (未完工或非资产包)"
-  ]
+  "warnings": []
 }
