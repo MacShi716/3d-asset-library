@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T19:16:51.644Z",
+  "generatedAt": "2026-12-21T20:24:20.096Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 176,
-  "modelCount": 2588,
+  "packCount": 177,
+  "modelCount": 2604,
   "formatTotals": {
-    "glb": 2588,
+    "glb": 2604,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2306,
-    "obj": 2306
+    "fbx": 2322,
+    "obj": 2322
   },
   "packs": [
     {
@@ -101082,6 +101082,633 @@
             "fbx": 163484,
             "obj": 306426,
             "mtl": 1136
+          }
+        }
+      ]
+    },
+    {
+      "id": "egyptian-papyrus-making-scribe-workshop-pack",
+      "name": "埃及纸莎草造纸与书吏工坊包",
+      "nameEn": "Egyptian Papyrus Making and Scribe Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:24 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 74852,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-papyrus-reed-soaking-trough",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-papyrus-reed-soaking-trough",
+          "name": "尼罗河纸莎草芦苇浸泡石槽",
+          "nameEn": "Nile Papyrus Reed Soaking Trough",
+          "description": "尼罗河纸莎草芦苇浸泡石槽（Nile Papyrus Reed Soaking Trough）：砂岩浸泡石槽架在四只石脚上，槽内蓄水并横卧青绿纸莎草茎，槽沿搁着木桨，侧台另放一捆晒干芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "浸泡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1510.0,
+            "y": 940.0,
+            "z": 617.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 358340,
+            "fbx": 297340,
+            "obj": 541052,
+            "mtl": 2230
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-strip-weave-press-frame",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-strip-weave-press-frame",
+          "name": "纸莎草条交错编织压制木框",
+          "nameEn": "Papyrus Strip Weave Press Frame",
+          "description": "纸莎草条交错编织压制木框（Papyrus Strip Weave Press Frame）：雪松木框上交错铺着金黄与青绿纸莎草条，压板上压着两块砂岩重石，四角打入木楔。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 660.0,
+            "z": 816.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 462928,
+            "fbx": 241484,
+            "obj": 629339,
+            "mtl": 1702
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/twin-screw-stone-paper-press",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "twin-screw-stone-paper-press",
+          "name": "双螺杆重石压纸机",
+          "nameEn": "Twin-Screw Stone Paper Press",
+          "description": "双螺杆重石压纸机（Twin-Screw Stone Paper Press）：双螺杆木压机立在石座上，黄铜螺母与横柄压住上压板，板上叠放砂岩重石，底座旁另放备用纸页。静态模型，40 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 720.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340572,
+            "fbx": 276012,
+            "obj": 665110,
+            "mtl": 1514
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/river-pebble-ivory-burnish-table",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "river-pebble-ivory-burnish-table",
+          "name": "河卵石象牙抛光磨纸台",
+          "nameEn": "River Pebble and Ivory Burnishing Table",
+          "description": "河卵石象牙抛光磨纸台（River Pebble and Ivory Burnishing Table）：砂岩台面上铺着纸莎草纸，光滑河卵石与象牙磨棒压在纸面，下层搁板放备用卵石、亚麻垫与纸页。静态模型，24 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 843.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252980,
+            "fbx": 172876,
+            "obj": 392083,
+            "mtl": 1872
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-painted-writing-desk",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-painted-writing-desk",
+          "name": "书吏低矮彩绘木写字台",
+          "nameEn": "Scribe Painted Writing Desk",
+          "description": "书吏低矮彩绘木写字台（Scribe Painted Writing Desk）：低矮彩绘雪松写字台上有芦苇笔槽、纸莎草纸、黑红墨块与水盂，下层搁着卷轴与亚麻布。静态模型，34 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "书写",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 680.0,
+            "z": 425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 341812,
+            "fbx": 217372,
+            "obj": 474934,
+            "mtl": 2763
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/mineral-ink-grinding-slab-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "mineral-ink-grinding-slab-rack",
+          "name": "黑红矿物墨研石板与墨块架",
+          "nameEn": "Black and Red Mineral Ink Grinding Slab Rack",
+          "description": "黑红矿物墨研石板与墨块架（Black and Red Mineral Ink Grinding Slab Rack）：木座上嵌着研墨石板与研杵，旁侧双柱墨块架分层摆放黑墨与红赭墨块，底座上有水盂与亚麻擦布。静态模型，24 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "研墨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 491.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252824,
+            "fbx": 160492,
+            "obj": 344426,
+            "mtl": 2034
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/reed-pen-cutter-water-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "reed-pen-cutter-water-stand",
+          "name": "芦苇笔削切与水盂托架",
+          "nameEn": "Reed Pen Cutter and Water Pot Stand",
+          "description": "芦苇笔削切与水盂托架（Reed Pen Cutter and Water Pot Stand）：托架底座上放着削笔木板、黄铜小刀与陶水盂，立柱横杆用绳环挂着削好的芦苇笔。静态模型，38 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 430.0,
+            "z": 545.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237064,
+            "fbx": 204540,
+            "obj": 350890,
+            "mtl": 2762
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-scroll-jar-storage-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-scroll-jar-storage-stand",
+          "name": "成品纸莎草卷轴存放瓮与立架",
+          "nameEn": "Papyrus Scroll Jar Storage Stand",
+          "description": "成品纸莎草卷轴存放瓮与立架（Papyrus Scroll Jar Storage Stand）：双层雪松立架上摆着五只泥陶存放瓮，瓮内竖放成品卷轴，彩绘瓮盖与黄铜钮一一对应。静态模型，49 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 460.0,
+            "z": 1140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324792,
+            "fbx": 268812,
+            "obj": 551342,
+            "mtl": 2239
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/hieroglyph-pigment-shell-bowl-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "hieroglyph-pigment-shell-bowl-rack",
+          "name": "象形文字彩绘颜料贝壳陶钵阶梯架",
+          "nameEn": "Hieroglyph Pigment Shell and Bowl Step Rack",
+          "description": "象形文字彩绘颜料贝壳陶钵阶梯架（Hieroglyph Pigment Shell and Bowl Step Rack）：三层阶梯木架上交替摆放陶钵与贝壳，盛着青金石、孔雀石、红赭与黑墨，背板挂着象形文字色牌。静态模型，38 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237548,
+            "fbx": 210924,
+            "obj": 397055,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/horizontal-reed-mat-drying-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "horizontal-reed-mat-drying-rack",
+          "name": "水平晾晒芦苇编帘架",
+          "nameEn": "Horizontal Reed Mat Drying Rack",
+          "description": "水平晾晒芦苇编帘架（Horizontal Reed Mat Drying Rack）：水平木架上绷着芦苇编帘，帘面摊着两张晾晒纸莎草纸并用河卵石压角，下横杆另搁一捆备用芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 655.0,
+            "z": 886.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268932,
+            "fbx": 256252,
+            "obj": 354955,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-clay-water-jar-ladle",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-clay-water-jar-ladle",
+          "name": "尼罗河泥陶水罐与木勺",
+          "nameEn": "Nile Clay Water Jar and Wooden Ladle",
+          "description": "尼罗河泥陶水罐与木勺（Nile Clay Water Jar and Wooden Ladle）：木托盘上立着彩绘泥陶水罐，木勺搁在罐口，旁边有小水杯与一团备用泥料。静态模型，26 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "用水",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 603.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169640,
+            "fbx": 170444,
+            "obj": 330927,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-stem-bundle-standing-barrel",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-stem-bundle-standing-barrel",
+          "name": "纸莎草原茎捆扎立桶",
+          "nameEn": "Papyrus Stem Bundle Standing Barrel",
+          "description": "纸莎草原茎捆扎立桶（Papyrus Stem Bundle Standing Barrel）：黄铜箍木桶里竖插成捆青绿纸莎草原茎，茎顶有伞状花序，麻绳上下捆扎，桶侧木座放着割茎刀。静态模型，146 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 771.0,
+            "y": 602.0,
+            "z": 1362.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371220,
+            "fbx": 548844,
+            "obj": 612543,
+            "mtl": 1505
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-folding-stool-linen-cushion",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-folding-stool-linen-cushion",
+          "name": "书吏折叠木凳与亚麻坐垫",
+          "nameEn": "Scribe Folding Stool with Linen Cushion",
+          "description": "书吏折叠木凳与亚麻坐垫（Scribe Folding Stool with Linen Cushion）：交叉折叠雪松木凳以黄铜轴连接，座面铺亚麻坐垫与赭色彩带，垫上放着小布囊。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 540.0,
+            "y": 348.5,
+            "z": 633.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251420,
+            "fbx": 161612,
+            "obj": 360148,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/cylinder-seal-beeswax-box",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "cylinder-seal-beeswax-box",
+          "name": "滚筒印章与蜂蜡封缄盒",
+          "nameEn": "Cylinder Seal and Beeswax Sealing Box",
+          "description": "滚筒印章与蜂蜡封缄盒（Cylinder Seal and Beeswax Sealing Box）：雪松封缄盒内衬亚麻托盘，摆着三枚彩石滚筒印章、蜂蜡块与麻绳，盒侧陶碟盛着软蜡。静态模型，31 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "封缄",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 680.0,
+            "y": 390.0,
+            "z": 211.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270476,
+            "fbx": 192124,
+            "obj": 389333,
+            "mtl": 2577
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/painted-lotus-capital-lamp-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "painted-lotus-capital-lamp-stand",
+          "name": "彩绘莲花柱头工坊灯台",
+          "nameEn": "Painted Lotus Capital Workshop Lamp Stand",
+          "description": "彩绘莲花柱头工坊灯台（Painted Lotus Capital Workshop Lamp Stand）：砂岩柱身绘有青金、红赭与孔雀石环带，莲花柱头上托着陶油灯与火苗，柱础旁放着备用油罐。静态模型，36 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 1129.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165496,
+            "fbx": 200396,
+            "obj": 322439,
+            "mtl": 2405
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/finished-scroll-display-ramp",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "finished-scroll-display-ramp",
+          "name": "成品长卷展示斜坡台",
+          "nameEn": "Finished Scroll Display Ramp",
+          "description": "成品长卷展示斜坡台（Finished Scroll Display Ramp）：斜坡展台上展开成品纸莎草长卷，两端卷轴与河卵石压纸，台前有象形文字铭牌。静态模型，45 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 620.0,
+            "z": 377.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 263400,
+            "fbx": 218572,
+            "obj": 338157,
+            "mtl": 2226
           }
         }
       ]
