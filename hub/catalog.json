@@ -3,15 +3,15 @@
   "generatedAt": "2026-12-21T21:46:45.165508Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 185,
-  "modelCount": 2732,
+  "packCount": 186,
+  "modelCount": 2748,
   "formatTotals": {
-    "glb": 2732,
+    "glb": 2748,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2450,
-    "obj": 2450
+    "fbx": 2466,
+    "obj": 2466
   },
   "packs": [
     {
@@ -106725,6 +106725,633 @@
             "fbx": 299532,
             "obj": 492752,
             "mtl": 2378
+          }
+        }
+      ]
+    },
+    {
+      "id": "viennese-violin-lutherie-workshop-pack",
+      "name": "维也纳传统提琴制琴工坊包",
+      "nameEn": "Viennese Traditional Violin Lutherie Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:51 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 67960,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/luthier-spruce-carving-workbench",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "luthier-spruce-carving-workbench",
+          "name": "制琴师双木虎钳实木工作台与半成品琴板",
+          "nameEn": "Luthier Twin-Vise Spruce Carving Workbench",
+          "description": "制琴师双木虎钳实木工作台与半成品琴板（Luthier Twin-Vise Spruce Carving Workbench）：胡桃木工作台配前后双木虎钳，台面放着半成品云杉琴板、黄铜拇指刨与弧口凿，下层搁板收着木盒与铜胶罐。静态模型，36 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 1804.0,
+            "y": 988.0,
+            "z": 898.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4388,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/luthier-spruce-carving-workbench/luthier-spruce-carving-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 325288,
+            "fbx": 260908,
+            "obj": 600197,
+            "mtl": 1854
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/violin-body-mold-and-rib-clamps",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "violin-body-mold-and-rib-clamps",
+          "name": "小提琴内模、侧板木块与一圈黄铜螺杆夹具",
+          "nameEn": "Violin Body Mold and Brass Rib Clamps",
+          "description": "小提琴内模、侧板木块与一圈黄铜螺杆夹具（Violin Body Mold and Brass Rib Clamps）：胡桃木底板上固定小提琴内模，枫木侧板围合一圈，角木与上下木块就位，外围十只黄铜螺杆夹压紧侧板。静态模型，39 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "内模",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 445.9,
+            "z": 68.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4604,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/violin-body-mold-and-rib-clamps/violin-body-mold-and-rib-clamps.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 267932,
+            "fbx": 241692,
+            "obj": 532184,
+            "mtl": 1134
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/scroll-and-pegbox-carving-cradle",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "scroll-and-pegbox-carving-cradle",
+          "name": "琴头涡卷与弦轴箱雕刻木托架",
+          "nameEn": "Scroll and Pegbox Carving Cradle",
+          "description": "琴头涡卷与弦轴箱雕刻木托架（Scroll and Pegbox Carving Cradle）：软垫木托架夹持枫木琴颈坯，弦轴箱与涡卷已粗雕成形，旁侧搁着木柄雕刻刀。静态模型，34 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 460.0,
+            "y": 300.0,
+            "z": 120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3268,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/scroll-and-pegbox-carving-cradle/scroll-and-pegbox-carving-cradle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 246224,
+            "fbx": 220396,
+            "obj": 452039,
+            "mtl": 2032
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/electric-copper-rib-bending-iron",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "electric-copper-rib-bending-iron",
+          "name": "黄铜椭圆热弯侧板烙铁座与木手柄",
+          "nameEn": "Brass Oval Rib-Bending Iron Stand",
+          "description": "黄铜椭圆热弯侧板烙铁座与木手柄（Brass Oval Rib-Bending Iron Stand）：铸铁立柱托起黄铜椭圆热弯烙铁与木手柄，发热芯呈暖光，一片枫木侧板正覆在烙铁上热弯。静态模型，15 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "热弯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 395.0,
+            "y": 260.0,
+            "z": 361.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2088,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/electric-copper-rib-bending-iron/electric-copper-rib-bending-iron.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 154928,
+            "fbx": 128268,
+            "obj": 271849,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/brass-finger-planes-and-gouge-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "brass-finger-planes-and-gouge-rack",
+          "name": "制琴黄铜微型拇指刨与弧口凿斜架",
+          "nameEn": "Brass Finger Planes and Gouge Rack",
+          "description": "制琴黄铜微型拇指刨与弧口凿斜架（Brass Finger Planes and Gouge Rack）：斜置木架上排列四把黄铜拇指刨，背板槽位插着五把木柄弧口凿。静态模型，48 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 180.0,
+            "z": 420.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4396,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/brass-finger-planes-and-gouge-rack/brass-finger-planes-and-gouge-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320712,
+            "fbx": 284668,
+            "obj": 598820,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/double-boiler-hide-glue-pot-stove",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "double-boiler-hide-glue-pot-stove",
+          "name": "铜制隔水熬煮动物皮胶锅与酒精炉座",
+          "nameEn": "Copper Double-Boiler Hide Glue Pot and Spirit Stove",
+          "description": "铜制隔水熬煮动物皮胶锅与酒精炉座（Copper Double-Boiler Hide Glue Pot and Spirit Stove）：黄铜酒精炉上坐着铜制隔水胶锅，内锅盛着琥珀色皮胶，锅沿搁着胶刷。静态模型，18 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "胶合",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 320.0,
+            "y": 280.0,
+            "z": 196.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1884,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/double-boiler-hide-glue-pot-stove/double-boiler-hide-glue-pot-stove.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135944,
+            "fbx": 128300,
+            "obj": 241549,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/finished-violin-varnish-drying-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "finished-violin-varnish-drying-rack",
+          "name": "悬吊式实木提琴晾漆展示架与两把提琴",
+          "nameEn": "Finished Violin Varnish Drying Rack",
+          "description": "悬吊式实木提琴晾漆展示架与两把提琴（Finished Violin Varnish Drying Rack）：实木立架横梁下用弦圈悬吊两把琥珀漆成品提琴，琴身离地晾干。静态模型，53 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "晾漆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 280.0,
+            "z": 1425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 13892,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/finished-violin-varnish-drying-rack/finished-violin-varnish-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 1005724,
+            "fbx": 680940,
+            "obj": 1929575,
+            "mtl": 2036
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/horsehair-violin-bow-rehairing-jig",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "horsehair-violin-bow-rehairing-jig",
+          "name": "提琴琴弓换马尾毛木制夹紧工作架",
+          "nameEn": "Horsehair Violin Bow Rehairing Jig",
+          "description": "提琴琴弓换马尾毛木制夹紧工作架（Horsehair Violin Bow Rehairing Jig）：长木座上两只铸铁夹固定弓杆，旁侧压着一束马尾毛与黄铜夹，并放有修毛刀。静态模型，22 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "琴弓",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 200.0,
+            "z": 148.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/horsehair-violin-bow-rehairing-jig/horsehair-violin-bow-rehairing-jig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167968,
+            "fbx": 152172,
+            "obj": 302736,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/amber-spirit-varnish-bottle-tray",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "amber-spirit-varnish-bottle-tray",
+          "name": "琥珀色酒精漆与松香原料玻璃瓶木托盘",
+          "nameEn": "Amber Spirit Varnish Bottle Tray",
+          "description": "琥珀色酒精漆与松香原料玻璃瓶木托盘（Amber Spirit Varnish Bottle Tray）：带沿木托盘内立着四只琥珀酒精漆玻璃瓶，另有松香饼、枫木盒与黄铜漏斗。静态模型，25 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "油漆",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 320.0,
+            "z": 123.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/amber-spirit-varnish-bottle-tray/amber-spirit-varnish-bottle-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112956,
+            "fbx": 124076,
+            "obj": 198631,
+            "mtl": 1494
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/violin-spool-clamp-carousel-stand",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "violin-spool-clamp-carousel-stand",
+          "name": "提琴合琴木圆盘螺杆夹旋转挂架",
+          "nameEn": "Violin Spool-Clamp Carousel Stand",
+          "description": "提琴合琴木圆盘螺杆夹旋转挂架（Violin Spool-Clamp Carousel Stand）：中柱圆盘挂架上围着八只枫木圆盘黄铜螺杆夹，盘沿另垂挂备用线轴夹。静态模型，44 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "夹具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 320.0,
+            "y": 320.0,
+            "z": 470.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2424,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/violin-spool-clamp-carousel-stand/violin-spool-clamp-carousel-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 174264,
+            "fbx": 187628,
+            "obj": 312568,
+            "mtl": 1317
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/soundpost-setter-and-thickness-caliper-stand",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "soundpost-setter-and-thickness-caliper-stand",
+          "name": "音柱安装勾与弧形测厚卡规立架",
+          "nameEn": "Soundpost Setter and Thickness Caliper Stand",
+          "description": "音柱安装勾与弧形测厚卡规立架（Soundpost Setter and Thickness Caliper Stand）：立架横臂悬挂黄铜音柱安装勾与测厚卡规，下层搁着云杉音柱坯与修刀。静态模型，21 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "装配",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 340.0,
+            "y": 200.0,
+            "z": 440.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/soundpost-setter-and-thickness-caliper-stand/soundpost-setter-and-thickness-caliper-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194988,
+            "fbx": 165052,
+            "obj": 359424,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/cello-body-cradle-and-endpin-bench",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "cello-body-cradle-and-endpin-bench",
+          "name": "大提琴琴身软垫修整木托台",
+          "nameEn": "Cello Body Cradle and Endpin Bench",
+          "description": "大提琴琴身软垫修整木托台（Cello Body Cradle and Endpin Bench）：软垫木托台承托一把琥珀漆大提琴，尾柱朝前，旁侧小托盘放着刮刀。静态模型，47 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "大提琴",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 1265.8,
+            "z": 291.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8680,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/cello-body-cradle-and-endpin-bench/cello-body-cradle-and-endpin-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 644268,
+            "fbx": 454220,
+            "obj": 1204453,
+            "mtl": 2391
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/spruce-and-maple-tonewood-seasoning-rack",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "spruce-and-maple-tonewood-seasoning-rack",
+          "name": "云杉与虎纹枫木琴材风干叠放木架",
+          "nameEn": "Spruce and Flame-Maple Tonewood Seasoning Rack",
+          "description": "云杉与虎纹枫木琴材风干叠放木架（Spruce and Flame-Maple Tonewood Seasoning Rack）：四层木架交错叠放云杉与虎纹枫木琴材，层间用云杉隔条通风。静态模型，56 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "备料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 1040.0,
+            "y": 420.0,
+            "z": 1200.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/spruce-and-maple-tonewood-seasoning-rack/spruce-and-maple-tonewood-seasoning-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 407320,
+            "fbx": 346252,
+            "obj": 782532,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/purfling-cutter-and-f-hole-template-board",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "purfling-cutter-and-f-hole-template-board",
+          "name": "镶线刀、F孔黄铜样板与划线工具壁挂板",
+          "nameEn": "Purfling Cutter and F-hole Template Board",
+          "description": "镶线刀、F孔黄铜样板与划线工具壁挂板（Purfling Cutter and F-hole Template Board）：落地木架托起壁板，板上挂着黄铜F孔样板、镶线刀、划线刀、锥子与分规，并夹着乌木镶线条。静态模型，27 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "样板",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 160.0,
+            "z": 835.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/purfling-cutter-and-f-hole-template-board/purfling-cutter-and-f-hole-template-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 275632,
+            "fbx": 215404,
+            "obj": 501617,
+            "mtl": 1314
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/ebony-pegs-bridge-and-tailpiece-drawer-box",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "ebony-pegs-bridge-and-tailpiece-drawer-box",
+          "name": "乌木弦轴、琴码与拉弦板分类木盒",
+          "nameEn": "Ebony Pegs, Bridge and Tailpiece Drawer Box",
+          "description": "乌木弦轴、琴码与拉弦板分类木盒（Ebony Pegs, Bridge and Tailpiece Drawer Box）：掀盖木盒内分格摆放乌木弦轴、枫木琴码、乌木拉弦板与腮托，盒口有黄铜搭扣。静态模型，29 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "配件",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 309.0,
+            "z": 349.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/ebony-pegs-bridge-and-tailpiece-drawer-box/ebony-pegs-bridge-and-tailpiece-drawer-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237760,
+            "fbx": 165372,
+            "obj": 262975,
+            "mtl": 1136
+          }
+        },
+        {
+          "id": "viennese-violin-lutherie-workshop-pack/acoustic-tap-tuning-stand-and-tuning-forks",
+          "packId": "viennese-violin-lutherie-workshop-pack",
+          "packName": "维也纳传统提琴制琴工坊包",
+          "slug": "acoustic-tap-tuning-stand-and-tuning-forks",
+          "name": "琴板敲击测音木架与黄铜音叉组",
+          "nameEn": "Acoustic Tap-Tuning Stand and Tuning Forks",
+          "description": "琴板敲击测音木架与黄铜音叉组（Acoustic Tap-Tuning Stand and Tuning Forks）：软垫双柱木架托起云杉琴板，底座音叉座插着三支黄铜音叉，旁侧放着毡头敲槌。静态模型，21 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "测音",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；热弯烙铁与酒精炉为自发光，酒精漆、皮胶与玻璃为半透明）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 354.6,
+            "z": 352.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3776,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.png",
+          "formats": {
+            "glb": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.fbx",
+            "obj": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.obj",
+            "mtl": "../viennese-violin-lutherie-workshop-pack/models/acoustic-tap-tuning-stand-and-tuning-forks/acoustic-tap-tuning-stand-and-tuning-forks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 317484,
+            "fbx": 208572,
+            "obj": 572340,
+            "mtl": 1133
           }
         }
       ]
