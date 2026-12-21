@@ -1,0 +1,1521 @@
+{
+ "name": "suzhou-embroidery-workshop-pack",
+ "title_zh": "苏州刺绣工坊 3D 资产包",
+ "title_en": "Suzhou Embroidery Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-22 00:02 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.2（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 87416,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "embroidery-hoop-stand",
+   "name_zh": "刺绣绷架",
+   "name_en": "Embroidery Hoop Stand",
+   "category": "绷架",
+   "description": "刺绣绷架（Embroidery Hoop Stand）：落地木绷架撑起圆形绣绷，绷面上绷着米色绸底与简化花瓣绣样，底座旁放备用绷圈与线团。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "落地木绷架撑起圆形绣绷，绷面上绷着米色绸底与简化花瓣绣样，底座旁放备用绷圈与线团。",
+   "dimensions": {
+    "x": 0.48,
+    "y": 0.739,
+    "z": 0.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    480.0,
+    280.0,
+    739.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2116,
+   "triangles": 4152,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "peach",
+    "silk",
+    "thread_red",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Accessories",
+    "Hoop",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroidery-hoop-stand/embroidery-hoop-stand.glb",
+    "fbx": "models/embroidery-hoop-stand/embroidery-hoop-stand.fbx",
+    "obj": "models/embroidery-hoop-stand/embroidery-hoop-stand.obj",
+    "mtl": "models/embroidery-hoop-stand/embroidery-hoop-stand.mtl",
+    "png": "models/embroidery-hoop-stand/embroidery-hoop-stand.png"
+   },
+   "preview": "models/embroidery-hoop-stand/embroidery-hoop-stand.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4152,
+    "fbx_triangles": 4152,
+    "obj_triangles": 4152,
+    "obj_reimport_triangles": 4152,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7994,
+    "bbox_min": [
+     -0.24,
+     -0.14,
+     0.0
+    ],
+    "bbox_max": [
+     0.24,
+     0.14,
+     0.739
+    ]
+   }
+  },
+  {
+   "slug": "double-sided-embroidery-hoop-stand",
+   "name_zh": "双面绣绷架",
+   "name_en": "Double-sided Embroidery Hoop Stand",
+   "category": "绷架",
+   "description": "双面绣绷架（Double-sided Embroidery Hoop Stand）：立柱式双面绣绷架，前后两面绷绸并各有简化绣样，便于表现苏州双面绣。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+   "appearance": "立柱式双面绣绷架，前后两面绷绸并各有简化绣样，便于表现苏州双面绣。",
+   "dimensions": {
+    "x": 0.52,
+    "y": 0.84,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    520.0,
+    360.0,
+    840.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3232,
+   "triangles": 6352,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 14,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "paper",
+    "peach",
+    "silk",
+    "thread_blue",
+    "thread_gold",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Accessories",
+    "DoubleHoop",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.glb",
+    "fbx": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.fbx",
+    "obj": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.obj",
+    "mtl": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.mtl",
+    "png": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.png"
+   },
+   "preview": "models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6352,
+    "fbx_triangles": 6352,
+    "obj_triangles": 6352,
+    "obj_reimport_triangles": 6352,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7926,
+    "bbox_min": [
+     -0.26,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.26,
+     0.18,
+     0.84
+    ]
+   }
+  },
+  {
+   "slug": "silk-thread-spool-rack",
+   "name_zh": "绣线线轴架",
+   "name_en": "Silk Thread Spool Rack",
+   "category": "线架",
+   "description": "绣线线轴架（Silk Thread Spool Rack）：三层木架插满彩色丝线线轴，线轴有木芯、绕线与上下挡片。静态模型，2 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木架插满彩色丝线线轴，线轴有木芯、绕线与上下挡片。",
+   "dimensions": {
+    "x": 0.72,
+    "y": 0.834,
+    "z": 0.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    720.0,
+    280.0,
+    834.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3560,
+   "triangles": 6612,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "thread_blue",
+    "thread_cyan",
+    "thread_gold",
+    "thread_green",
+    "thread_orange",
+    "thread_pink",
+    "thread_purple",
+    "thread_red",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Rack",
+    "Spools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/silk-thread-spool-rack/silk-thread-spool-rack.glb",
+    "fbx": "models/silk-thread-spool-rack/silk-thread-spool-rack.fbx",
+    "obj": "models/silk-thread-spool-rack/silk-thread-spool-rack.obj",
+    "mtl": "models/silk-thread-spool-rack/silk-thread-spool-rack.mtl",
+    "png": "models/silk-thread-spool-rack/silk-thread-spool-rack.png"
+   },
+   "preview": "models/silk-thread-spool-rack/silk-thread-spool-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6612,
+    "fbx_triangles": 6612,
+    "obj_triangles": 6612,
+    "obj_reimport_triangles": 6612,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7576,
+    "bbox_min": [
+     -0.36,
+     -0.14,
+     0.0
+    ],
+    "bbox_max": [
+     0.36,
+     0.14,
+     0.834
+    ]
+   }
+  },
+  {
+   "slug": "silk-thread-color-sample-rack",
+   "name_zh": "丝线色样架",
+   "name_en": "Silk Thread Color Sample Rack",
+   "category": "线架",
+   "description": "丝线色样架（Silk Thread Color Sample Rack）：立式色样架挂着两排丝线色卡与线束，覆盖红橙金绿青蓝紫粉等绣线色。静态模型，2 个部件、20 种 PBR 材质（含 0 种自发光）",
+   "appearance": "立式色样架挂着两排丝线色卡与线束，覆盖红橙金绿青蓝紫粉等绣线色。",
+   "dimensions": {
+    "x": 0.86,
+    "y": 1.095,
+    "z": 0.26,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    860.0,
+    260.0,
+    1095.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2456,
+   "triangles": 4700,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 20,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "gold",
+    "indigo",
+    "ink",
+    "jade",
+    "lotus",
+    "paper",
+    "peach",
+    "silk",
+    "thread_blue",
+    "thread_cyan",
+    "thread_gold",
+    "thread_green",
+    "thread_orange",
+    "thread_pink",
+    "thread_purple",
+    "thread_red",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Rack",
+    "Samples"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.glb",
+    "fbx": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.fbx",
+    "obj": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.obj",
+    "mtl": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.mtl",
+    "png": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.png"
+   },
+   "preview": "models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4700,
+    "fbx_triangles": 4700,
+    "obj_triangles": 4700,
+    "obj_reimport_triangles": 4700,
+    "degenerate_faces": 0,
+    "preview_luma": 0.77,
+    "bbox_min": [
+     -0.43,
+     -0.13,
+     0.0
+    ],
+    "bbox_max": [
+     0.43,
+     0.13,
+     1.095
+    ]
+   }
+  },
+  {
+   "slug": "embroidery-needle-tool-box",
+   "name_zh": "绣针工具盒",
+   "name_en": "Embroidery Needle Tool Box",
+   "category": "工具",
+   "description": "绣针工具盒（Embroidery Needle Tool Box）：打开的木工具盒内放绣针纸卡、小剪刀、顶针、蜡块与零线。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "打开的木工具盒内放绣针纸卡、小剪刀、顶针、蜡块与零线。",
+   "dimensions": {
+    "x": 0.445,
+    "y": 0.2328,
+    "z": 0.3703,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    445.0,
+    370.3,
+    232.8
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1578,
+   "triangles": 3028,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "iron",
+    "paper",
+    "silk",
+    "thread_blue",
+    "thread_red",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Box",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.glb",
+    "fbx": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.fbx",
+    "obj": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.obj",
+    "mtl": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.mtl",
+    "png": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.png"
+   },
+   "preview": "models/embroidery-needle-tool-box/embroidery-needle-tool-box.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3028,
+    "fbx_triangles": 3028,
+    "obj_triangles": 3028,
+    "obj_reimport_triangles": 3028,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7947,
+    "bbox_min": [
+     -0.2225,
+     -0.1852,
+     0.0
+    ],
+    "bbox_max": [
+     0.2225,
+     0.1852,
+     0.2328
+    ]
+   }
+  },
+  {
+   "slug": "embroidery-workbench",
+   "name_zh": "刺绣工作台",
+   "name_en": "Embroidery Workbench",
+   "category": "工作台",
+   "description": "刺绣工作台（Embroidery Workbench）：刺绣工作台上支着绣绷，桌面摆线轴、剪刀、绸片与针盅，下层搁板放备用绸料。静态模型，4 个部件、18 种 PBR 材质（含 0 种自发光）",
+   "appearance": "刺绣工作台上支着绣绷，桌面摆线轴、剪刀、绸片与针盅，下层搁板放备用绸料。",
+   "dimensions": {
+    "x": 1.28,
+    "y": 1.154,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1280.0,
+    700.0,
+    1154.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2928,
+   "triangles": 5676,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 18,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gauze",
+    "gold",
+    "indigo",
+    "iron",
+    "jade",
+    "lotus",
+    "peach",
+    "silk",
+    "thread_blue",
+    "thread_gold",
+    "thread_green",
+    "thread_pink",
+    "thread_red",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Hoop",
+    "ShelfItems",
+    "Table",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroidery-workbench/embroidery-workbench.glb",
+    "fbx": "models/embroidery-workbench/embroidery-workbench.fbx",
+    "obj": "models/embroidery-workbench/embroidery-workbench.obj",
+    "mtl": "models/embroidery-workbench/embroidery-workbench.mtl",
+    "png": "models/embroidery-workbench/embroidery-workbench.png"
+   },
+   "preview": "models/embroidery-workbench/embroidery-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5676,
+    "fbx_triangles": 5676,
+    "obj_triangles": 5676,
+    "obj_reimport_triangles": 5676,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7497,
+    "bbox_min": [
+     -0.64,
+     -0.35,
+     0.0
+    ],
+    "bbox_max": [
+     0.64,
+     0.35,
+     1.154
+    ]
+   }
+  },
+  {
+   "slug": "embroiderer-low-stool",
+   "name_zh": "绣工矮凳",
+   "name_en": "Embroiderer Low Stool",
+   "category": "坐具",
+   "description": "绣工矮凳（Embroiderer Low Stool）：带软垫的绣工矮凳，旁边有线篓、线团与脚踏。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+   "appearance": "带软垫的绣工矮凳，旁边有线篓、线团与脚踏。",
+   "dimensions": {
+    "x": 0.63,
+    "y": 0.39,
+    "z": 0.44,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    630.0,
+    440.0,
+    390.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2048,
+   "triangles": 3988,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 8,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cushion",
+    "paper",
+    "thread_blue",
+    "thread_green",
+    "thread_red",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Basket",
+    "Stool"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroiderer-low-stool/embroiderer-low-stool.glb",
+    "fbx": "models/embroiderer-low-stool/embroiderer-low-stool.fbx",
+    "obj": "models/embroiderer-low-stool/embroiderer-low-stool.obj",
+    "mtl": "models/embroiderer-low-stool/embroiderer-low-stool.mtl",
+    "png": "models/embroiderer-low-stool/embroiderer-low-stool.png"
+   },
+   "preview": "models/embroiderer-low-stool/embroiderer-low-stool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3988,
+    "fbx_triangles": 3988,
+    "obj_triangles": 3988,
+    "obj_reimport_triangles": 3988,
+    "degenerate_faces": 0,
+    "preview_luma": 0.806,
+    "bbox_min": [
+     -0.315,
+     -0.22,
+     0.0
+    ],
+    "bbox_max": [
+     0.315,
+     0.22,
+     0.39
+    ]
+   }
+  },
+  {
+   "slug": "silk-gauze-base-rolls",
+   "name_zh": "绸纱底料卷",
+   "name_en": "Silk and Gauze Base Rolls",
+   "category": "材料",
+   "description": "绸纱底料卷（Silk and Gauze Base Rolls）：低架上横放绸缎与纱底料卷，另有一卷立放的粉色绸料。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "低架上横放绸缎与纱底料卷，另有一卷立放的粉色绸料。",
+   "dimensions": {
+    "x": 0.92,
+    "y": 0.44,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    920.0,
+    360.0,
+    440.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3008,
+   "triangles": 5904,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "gauze",
+    "jade",
+    "lotus",
+    "peach",
+    "silk",
+    "silk_cream",
+    "thread_gold",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Rack",
+    "Rolls"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.glb",
+    "fbx": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.fbx",
+    "obj": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.obj",
+    "mtl": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.mtl",
+    "png": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.png"
+   },
+   "preview": "models/silk-gauze-base-rolls/silk-gauze-base-rolls.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5904,
+    "fbx_triangles": 5904,
+    "obj_triangles": 5904,
+    "obj_reimport_triangles": 5904,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7812,
+    "bbox_min": [
+     -0.46,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.46,
+     0.18,
+     0.44
+    ]
+   }
+  },
+  {
+   "slug": "finished-embroidery-display-rack",
+   "name_zh": "成品刺绣展示架",
+   "name_en": "Finished Embroidery Display Rack",
+   "category": "展示",
+   "description": "成品刺绣展示架（Finished Embroidery Display Rack）：双层展示架挂着多幅装框成品刺绣，框内是简化花鸟绣样。静态模型，2 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "双层展示架挂着多幅装框成品刺绣，框内是简化花鸟绣样。",
+   "dimensions": {
+    "x": 1.1,
+    "y": 1.335,
+    "z": 0.32,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1100.0,
+    320.0,
+    1335.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3780,
+   "triangles": 7360,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "peach",
+    "rosewood",
+    "silk",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Embroideries",
+    "Rack"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.glb",
+    "fbx": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.fbx",
+    "obj": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.obj",
+    "mtl": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.mtl",
+    "png": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.png"
+   },
+   "preview": "models/finished-embroidery-display-rack/finished-embroidery-display-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7360,
+    "fbx_triangles": 7360,
+    "obj_triangles": 7360,
+    "obj_reimport_triangles": 7360,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7555,
+    "bbox_min": [
+     -0.55,
+     -0.16,
+     0.0
+    ],
+    "bbox_max": [
+     0.55,
+     0.16,
+     1.335
+    ]
+   }
+  },
+  {
+   "slug": "embroidery-folding-screen",
+   "name_zh": "刺绣屏风",
+   "name_en": "Embroidery Folding Screen",
+   "category": "展示",
+   "description": "刺绣屏风（Embroidery Folding Screen）：三扇折屏以铜铰连接，屏心绷绸并绣有花与鱼的简化图案。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三扇折屏以铜铰连接，屏心绷绸并绣有花与鱼的简化图案。",
+   "dimensions": {
+    "x": 1.2394,
+    "y": 1.4,
+    "z": 0.16,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1239.4,
+    160.0,
+    1400.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2864,
+   "triangles": 5568,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "peach",
+    "rosewood",
+    "silk_cream",
+    "vermillion",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Hinges",
+    "Motifs",
+    "Panels"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroidery-folding-screen/embroidery-folding-screen.glb",
+    "fbx": "models/embroidery-folding-screen/embroidery-folding-screen.fbx",
+    "obj": "models/embroidery-folding-screen/embroidery-folding-screen.obj",
+    "mtl": "models/embroidery-folding-screen/embroidery-folding-screen.mtl",
+    "png": "models/embroidery-folding-screen/embroidery-folding-screen.png"
+   },
+   "preview": "models/embroidery-folding-screen/embroidery-folding-screen.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5568,
+    "fbx_triangles": 5568,
+    "obj_triangles": 5568,
+    "obj_reimport_triangles": 5568,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7517,
+    "bbox_min": [
+     -0.6197,
+     -0.08,
+     0.0
+    ],
+    "bbox_max": [
+     0.6197,
+     0.08,
+     1.4
+    ]
+   }
+  },
+  {
+   "slug": "sketch-design-workbench",
+   "name_zh": "绘稿工作台",
+   "name_en": "Sketch Design Workbench",
+   "category": "工作台",
+   "description": "绘稿工作台（Sketch Design Workbench）：绘稿台上放画稿、描稿纱、毛笔、砚台、镇纸与尺，下层放纸叠与画册。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "绘稿台上放画稿、描稿纱、毛笔、砚台、镇纸与尺，下层放纸叠与画册。",
+   "dimensions": {
+    "x": 1.22,
+    "y": 0.96,
+    "z": 0.68,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1220.0,
+    680.0,
+    960.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1628,
+   "triangles": 3108,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gauze",
+    "indigo",
+    "ink",
+    "iron",
+    "jade",
+    "paper",
+    "silk",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Drawings",
+    "ShelfItems",
+    "Table",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/sketch-design-workbench/sketch-design-workbench.glb",
+    "fbx": "models/sketch-design-workbench/sketch-design-workbench.fbx",
+    "obj": "models/sketch-design-workbench/sketch-design-workbench.obj",
+    "mtl": "models/sketch-design-workbench/sketch-design-workbench.mtl",
+    "png": "models/sketch-design-workbench/sketch-design-workbench.png"
+   },
+   "preview": "models/sketch-design-workbench/sketch-design-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3108,
+    "fbx_triangles": 3108,
+    "obj_triangles": 3108,
+    "obj_reimport_triangles": 3108,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7537,
+    "bbox_min": [
+     -0.61,
+     -0.34,
+     0.0
+    ],
+    "bbox_max": [
+     0.61,
+     0.34,
+     0.96
+    ]
+   }
+  },
+  {
+   "slug": "thread-cabinet",
+   "name_zh": "线柜",
+   "name_en": "Thread Cabinet",
+   "category": "柜架",
+   "description": "线柜（Thread Cabinet）：多抽屉线柜，每屉有铜拉手与色标，柜顶放线罐、线轴与账册。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+   "appearance": "多抽屉线柜，每屉有铜拉手与色标，柜顶放线罐、线轴与账册。",
+   "dimensions": {
+    "x": 0.78,
+    "y": 1.36,
+    "z": 0.406,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    780.0,
+    406.0,
+    1360.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4312,
+   "triangles": 8312,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 14,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "indigo",
+    "silk",
+    "thread_blue",
+    "thread_cyan",
+    "thread_gold",
+    "thread_green",
+    "thread_orange",
+    "thread_pink",
+    "thread_purple",
+    "thread_red",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Cabinet",
+    "Drawers",
+    "TopItems"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/thread-cabinet/thread-cabinet.glb",
+    "fbx": "models/thread-cabinet/thread-cabinet.fbx",
+    "obj": "models/thread-cabinet/thread-cabinet.obj",
+    "mtl": "models/thread-cabinet/thread-cabinet.mtl",
+    "png": "models/thread-cabinet/thread-cabinet.png"
+   },
+   "preview": "models/thread-cabinet/thread-cabinet.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8312,
+    "fbx_triangles": 8312,
+    "obj_triangles": 8312,
+    "obj_reimport_triangles": 8312,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7327,
+    "bbox_min": [
+     -0.39,
+     -0.203,
+     0.0
+    ],
+    "bbox_max": [
+     0.39,
+     0.203,
+     1.36
+    ]
+   }
+  },
+  {
+   "slug": "hoop-storage-rack",
+   "name_zh": "绷圈存放架",
+   "name_en": "Hoop Storage Rack",
+   "category": "绷架",
+   "description": "绷圈存放架（Hoop Storage Rack）：三层存放架斜靠着大小不同的内外绷圈，便于按尺寸取用。静态模型，2 个部件、3 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层存放架斜靠着大小不同的内外绷圈，便于按尺寸取用。",
+   "dimensions": {
+    "x": 0.7,
+    "y": 0.964,
+    "z": 0.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    700.0,
+    300.0,
+    964.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5216,
+   "triangles": 10404,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 3,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Hoops",
+    "Rack"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/hoop-storage-rack/hoop-storage-rack.glb",
+    "fbx": "models/hoop-storage-rack/hoop-storage-rack.fbx",
+    "obj": "models/hoop-storage-rack/hoop-storage-rack.obj",
+    "mtl": "models/hoop-storage-rack/hoop-storage-rack.mtl",
+    "png": "models/hoop-storage-rack/hoop-storage-rack.png"
+   },
+   "preview": "models/hoop-storage-rack/hoop-storage-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10404,
+    "fbx_triangles": 10404,
+    "obj_triangles": 10404,
+    "obj_reimport_triangles": 10404,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7448,
+    "bbox_min": [
+     -0.35,
+     -0.15,
+     0.0
+    ],
+    "bbox_max": [
+     0.35,
+     0.15,
+     0.964
+    ]
+   }
+  },
+  {
+   "slug": "embroidery-shop-counter",
+   "name_zh": "刺绣店铺柜台",
+   "name_en": "Embroidery Shop Counter",
+   "category": "店铺",
+   "description": "刺绣店铺柜台（Embroidery Shop Counter）：店铺木柜台带抽屉，台面陈列装框绣品、礼盒、账册与简易算盘。静态模型，2 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "店铺木柜台带抽屉，台面陈列装框绣品、礼盒、账册与简易算盘。",
+   "dimensions": {
+    "x": 1.5,
+    "y": 1.33,
+    "z": 0.66,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1500.0,
+    660.0,
+    1330.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2620,
+   "triangles": 5084,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "peach",
+    "rosewood",
+    "silk",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Counter",
+    "Display"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/embroidery-shop-counter/embroidery-shop-counter.glb",
+    "fbx": "models/embroidery-shop-counter/embroidery-shop-counter.fbx",
+    "obj": "models/embroidery-shop-counter/embroidery-shop-counter.obj",
+    "mtl": "models/embroidery-shop-counter/embroidery-shop-counter.mtl",
+    "png": "models/embroidery-shop-counter/embroidery-shop-counter.png"
+   },
+   "preview": "models/embroidery-shop-counter/embroidery-shop-counter.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5084,
+    "fbx_triangles": 5084,
+    "obj_triangles": 5084,
+    "obj_reimport_triangles": 5084,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7096,
+    "bbox_min": [
+     -0.75,
+     -0.33,
+     0.0
+    ],
+    "bbox_max": [
+     0.75,
+     0.33,
+     1.33
+    ]
+   }
+  },
+  {
+   "slug": "workshop-wooden-door-window",
+   "name_zh": "工坊木门窗",
+   "name_en": "Workshop Wooden Door and Window",
+   "category": "建筑",
+   "description": "工坊木门窗（Workshop Wooden Door and Window）：江南工坊木门窗立面，含半开木门、花格窗、匾额与门侧灯笼。静态模型，4 个部件、9 种 PBR 材质（含 1 种自发光）",
+   "appearance": "江南工坊木门窗立面，含半开木门、花格窗、匾额与门侧灯笼。",
+   "dimensions": {
+    "x": 2.28,
+    "y": 2.14,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    2280.0,
+    420.0,
+    2140.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1880,
+   "triangles": 3628,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 1,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "glow",
+    "gold",
+    "silk",
+    "vermillion",
+    "wall",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Door",
+    "Extras",
+    "Structure",
+    "Windows"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-wooden-door-window/workshop-wooden-door-window.glb",
+    "fbx": "models/workshop-wooden-door-window/workshop-wooden-door-window.fbx",
+    "obj": "models/workshop-wooden-door-window/workshop-wooden-door-window.obj",
+    "mtl": "models/workshop-wooden-door-window/workshop-wooden-door-window.mtl",
+    "png": "models/workshop-wooden-door-window/workshop-wooden-door-window.png"
+   },
+   "preview": "models/workshop-wooden-door-window/workshop-wooden-door-window.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3628,
+    "fbx_triangles": 3628,
+    "obj_triangles": 3628,
+    "obj_reimport_triangles": 3628,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7151,
+    "bbox_min": [
+     -1.14,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     1.14,
+     0.21,
+     2.14
+    ]
+   }
+  },
+  {
+   "slug": "finished-embroidery-packing-box",
+   "name_zh": "成品包装盒",
+   "name_en": "Finished Embroidery Packing Box",
+   "category": "包装",
+   "description": "成品包装盒（Finished Embroidery Packing Box）：打开的木包装盒内衬棉纸，放着折叠绣品、丝带、朱印与卡片。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+   "appearance": "打开的木包装盒内衬棉纸，放着折叠绣品、丝带、朱印与卡片。",
+   "dimensions": {
+    "x": 0.54,
+    "y": 0.3801,
+    "z": 0.5915,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    540.0,
+    591.5,
+    380.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1820,
+   "triangles": 3540,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 15,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "gold",
+    "indigo",
+    "jade",
+    "lotus",
+    "paper",
+    "peach",
+    "silk",
+    "silk_cream",
+    "thread_blue",
+    "thread_red",
+    "vermillion",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Box",
+    "Contents"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.glb",
+    "fbx": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.fbx",
+    "obj": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.obj",
+    "mtl": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.mtl",
+    "png": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.png"
+   },
+   "preview": "models/finished-embroidery-packing-box/finished-embroidery-packing-box.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3540,
+    "fbx_triangles": 3540,
+    "obj_triangles": 3540,
+    "obj_reimport_triangles": 3540,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7632,
+    "bbox_min": [
+     -0.27,
+     -0.2958,
+     0.0
+    ],
+    "bbox_max": [
+     0.27,
+     0.2958,
+     0.3801
+    ]
+   }
+  }
+ ]
+}

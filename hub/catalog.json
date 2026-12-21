@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:04:18.588Z",
+  "generatedAt": "2026-12-21T16:05:40.923Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 160,
-  "modelCount": 2332,
+  "packCount": 161,
+  "modelCount": 2348,
   "formatTotals": {
-    "glb": 2332,
+    "glb": 2348,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2050,
-    "obj": 2050
+    "fbx": 2066,
+    "obj": 2066
   },
   "packs": [
     {
@@ -90423,6 +90423,633 @@
             "fbx": 142732,
             "obj": 432900,
             "mtl": 1507
+          }
+        }
+      ]
+    },
+    {
+      "id": "suzhou-embroidery-workshop-pack",
+      "name": "苏州刺绣工坊 3D 资产包",
+      "nameEn": "Suzhou Embroidery Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:02 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 87416,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroidery-hoop-stand",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroidery-hoop-stand",
+          "name": "刺绣绷架",
+          "nameEn": "Embroidery Hoop Stand",
+          "description": "刺绣绷架（Embroidery Hoop Stand）：落地木绷架撑起圆形绣绷，绷面上绷着米色绸底与简化花瓣绣样，底座旁放备用绷圈与线团。静态模型，3 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "绷架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 480.0,
+            "y": 280.0,
+            "z": 739.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4152,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroidery-hoop-stand/embroidery-hoop-stand.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroidery-hoop-stand/embroidery-hoop-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroidery-hoop-stand/embroidery-hoop-stand.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroidery-hoop-stand/embroidery-hoop-stand.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroidery-hoop-stand/embroidery-hoop-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182036,
+            "fbx": 122940,
+            "obj": 344353,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/double-sided-embroidery-hoop-stand",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "double-sided-embroidery-hoop-stand",
+          "name": "双面绣绷架",
+          "nameEn": "Double-sided Embroidery Hoop Stand",
+          "description": "双面绣绷架（Double-sided Embroidery Hoop Stand）：立柱式双面绣绷架，前后两面绷绸并各有简化绣样，便于表现苏州双面绣。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "绷架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 360.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/double-sided-embroidery-hoop-stand/double-sided-embroidery-hoop-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247584,
+            "fbx": 175436,
+            "obj": 517057,
+            "mtl": 2573
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/silk-thread-spool-rack",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "silk-thread-spool-rack",
+          "name": "绣线线轴架",
+          "nameEn": "Silk Thread Spool Rack",
+          "description": "绣线线轴架（Silk Thread Spool Rack）：三层木架插满彩色丝线线轴，线轴有木芯、绕线与上下挡片。静态模型，2 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "线架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 280.0,
+            "z": 834.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/silk-thread-spool-rack/silk-thread-spool-rack.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/silk-thread-spool-rack/silk-thread-spool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/silk-thread-spool-rack/silk-thread-spool-rack.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/silk-thread-spool-rack/silk-thread-spool-rack.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/silk-thread-spool-rack/silk-thread-spool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 332016,
+            "fbx": 141916,
+            "obj": 559024,
+            "mtl": 2077
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/silk-thread-color-sample-rack",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "silk-thread-color-sample-rack",
+          "name": "丝线色样架",
+          "nameEn": "Silk Thread Color Sample Rack",
+          "description": "丝线色样架（Silk Thread Color Sample Rack）：立式色样架挂着两排丝线色卡与线束，覆盖红橙金绿青蓝紫粉等绣线色。静态模型，2 个部件、20 种 PBR 材质（含 0 种自发光）",
+          "category": "线架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 260.0,
+            "z": 1095.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4700,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/silk-thread-color-sample-rack/silk-thread-color-sample-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331488,
+            "fbx": 125244,
+            "obj": 377041,
+            "mtl": 3672
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroidery-needle-tool-box",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroidery-needle-tool-box",
+          "name": "绣针工具盒",
+          "nameEn": "Embroidery Needle Tool Box",
+          "description": "绣针工具盒（Embroidery Needle Tool Box）：打开的木工具盒内放绣针纸卡、小剪刀、顶针、蜡块与零线。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 445.0,
+            "y": 370.3,
+            "z": 232.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroidery-needle-tool-box/embroidery-needle-tool-box.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroidery-needle-tool-box/embroidery-needle-tool-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroidery-needle-tool-box/embroidery-needle-tool-box.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroidery-needle-tool-box/embroidery-needle-tool-box.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroidery-needle-tool-box/embroidery-needle-tool-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 178108,
+            "fbx": 93084,
+            "obj": 249859,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroidery-workbench",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroidery-workbench",
+          "name": "刺绣工作台",
+          "nameEn": "Embroidery Workbench",
+          "description": "刺绣工作台（Embroidery Workbench）：刺绣工作台上支着绣绷，桌面摆线轴、剪刀、绸片与针盅，下层搁板放备用绸料。静态模型，4 个部件、18 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 700.0,
+            "z": 1154.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5676,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroidery-workbench/embroidery-workbench.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroidery-workbench/embroidery-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroidery-workbench/embroidery-workbench.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroidery-workbench/embroidery-workbench.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroidery-workbench/embroidery-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271776,
+            "fbx": 162652,
+            "obj": 484435,
+            "mtl": 3308
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroiderer-low-stool",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroiderer-low-stool",
+          "name": "绣工矮凳",
+          "nameEn": "Embroiderer Low Stool",
+          "description": "绣工矮凳（Embroiderer Low Stool）：带软垫的绣工矮凳，旁边有线篓、线团与脚踏。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 630.0,
+            "y": 440.0,
+            "z": 390.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3988,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroiderer-low-stool/embroiderer-low-stool.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroiderer-low-stool/embroiderer-low-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroiderer-low-stool/embroiderer-low-stool.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroiderer-low-stool/embroiderer-low-stool.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroiderer-low-stool/embroiderer-low-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 196064,
+            "fbx": 107308,
+            "obj": 323588,
+            "mtl": 1503
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/silk-gauze-base-rolls",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "silk-gauze-base-rolls",
+          "name": "绸纱底料卷",
+          "nameEn": "Silk and Gauze Base Rolls",
+          "description": "绸纱底料卷（Silk and Gauze Base Rolls）：低架上横放绸缎与纱底料卷，另有一卷立放的粉色绸料。静态模型，2 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "材料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 360.0,
+            "z": 440.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5904,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/silk-gauze-base-rolls/silk-gauze-base-rolls.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/silk-gauze-base-rolls/silk-gauze-base-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/silk-gauze-base-rolls/silk-gauze-base-rolls.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/silk-gauze-base-rolls/silk-gauze-base-rolls.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/silk-gauze-base-rolls/silk-gauze-base-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240952,
+            "fbx": 145212,
+            "obj": 484292,
+            "mtl": 1849
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/finished-embroidery-display-rack",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "finished-embroidery-display-rack",
+          "name": "成品刺绣展示架",
+          "nameEn": "Finished Embroidery Display Rack",
+          "description": "成品刺绣展示架（Finished Embroidery Display Rack）：双层展示架挂着多幅装框成品刺绣，框内是简化花鸟绣样。静态模型，2 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 320.0,
+            "z": 1335.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7360,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-display-rack/finished-embroidery-display-rack.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-display-rack/finished-embroidery-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-display-rack/finished-embroidery-display-rack.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-display-rack/finished-embroidery-display-rack.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-display-rack/finished-embroidery-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302092,
+            "fbx": 194412,
+            "obj": 564906,
+            "mtl": 2030
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroidery-folding-screen",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroidery-folding-screen",
+          "name": "刺绣屏风",
+          "nameEn": "Embroidery Folding Screen",
+          "description": "刺绣屏风（Embroidery Folding Screen）：三扇折屏以铜铰连接，屏心绷绸并绣有花与鱼的简化图案。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 1239.4,
+            "y": 160.0,
+            "z": 1400.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5568,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroidery-folding-screen/embroidery-folding-screen.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroidery-folding-screen/embroidery-folding-screen.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroidery-folding-screen/embroidery-folding-screen.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroidery-folding-screen/embroidery-folding-screen.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroidery-folding-screen/embroidery-folding-screen.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 224976,
+            "fbx": 152188,
+            "obj": 439418,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/sketch-design-workbench",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "sketch-design-workbench",
+          "name": "绘稿工作台",
+          "nameEn": "Sketch Design Workbench",
+          "description": "绘稿工作台（Sketch Design Workbench）：绘稿台上放画稿、描稿纱、毛笔、砚台、镇纸与尺，下层放纸叠与画册。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 680.0,
+            "z": 960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3108,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/sketch-design-workbench/sketch-design-workbench.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/sketch-design-workbench/sketch-design-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/sketch-design-workbench/sketch-design-workbench.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/sketch-design-workbench/sketch-design-workbench.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/sketch-design-workbench/sketch-design-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217208,
+            "fbx": 100316,
+            "obj": 267236,
+            "mtl": 2202
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/thread-cabinet",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "thread-cabinet",
+          "name": "线柜",
+          "nameEn": "Thread Cabinet",
+          "description": "线柜（Thread Cabinet）：多抽屉线柜，每屉有铜拉手与色标，柜顶放线罐、线轴与账册。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "柜架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 406.0,
+            "z": 1360.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/thread-cabinet/thread-cabinet.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/thread-cabinet/thread-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/thread-cabinet/thread-cabinet.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/thread-cabinet/thread-cabinet.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/thread-cabinet/thread-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 593916,
+            "fbx": 177788,
+            "obj": 657595,
+            "mtl": 2613
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/hoop-storage-rack",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "hoop-storage-rack",
+          "name": "绷圈存放架",
+          "nameEn": "Hoop Storage Rack",
+          "description": "绷圈存放架（Hoop Storage Rack）：三层存放架斜靠着大小不同的内外绷圈，便于按尺寸取用。静态模型，2 个部件、3 种 PBR 材质（含 0 种自发光）",
+          "category": "绷架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 300.0,
+            "z": 964.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10404,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/hoop-storage-rack/hoop-storage-rack.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/hoop-storage-rack/hoop-storage-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/hoop-storage-rack/hoop-storage-rack.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/hoop-storage-rack/hoop-storage-rack.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/hoop-storage-rack/hoop-storage-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 398656,
+            "fbx": 289148,
+            "obj": 860276,
+            "mtl": 593
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/embroidery-shop-counter",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "embroidery-shop-counter",
+          "name": "刺绣店铺柜台",
+          "nameEn": "Embroidery Shop Counter",
+          "description": "刺绣店铺柜台（Embroidery Shop Counter）：店铺木柜台带抽屉，台面陈列装框绣品、礼盒、账册与简易算盘。静态模型，2 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 1500.0,
+            "y": 660.0,
+            "z": 1330.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5084,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/embroidery-shop-counter/embroidery-shop-counter.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/embroidery-shop-counter/embroidery-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/embroidery-shop-counter/embroidery-shop-counter.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/embroidery-shop-counter/embroidery-shop-counter.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/embroidery-shop-counter/embroidery-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 253640,
+            "fbx": 139804,
+            "obj": 398442,
+            "mtl": 2209
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/workshop-wooden-door-window",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "workshop-wooden-door-window",
+          "name": "工坊木门窗",
+          "nameEn": "Workshop Wooden Door and Window",
+          "description": "工坊木门窗（Workshop Wooden Door and Window）：江南工坊木门窗立面，含半开木门、花格窗、匾额与门侧灯笼。静态模型，4 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 2280.0,
+            "y": 420.0,
+            "z": 2140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/workshop-wooden-door-window/workshop-wooden-door-window.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 249208,
+            "fbx": 102972,
+            "obj": 300737,
+            "mtl": 1667
+          }
+        },
+        {
+          "id": "suzhou-embroidery-workshop-pack/finished-embroidery-packing-box",
+          "packId": "suzhou-embroidery-workshop-pack",
+          "packName": "苏州刺绣工坊 3D 资产包",
+          "slug": "finished-embroidery-packing-box",
+          "name": "成品包装盒",
+          "nameEn": "Finished Embroidery Packing Box",
+          "description": "成品包装盒（Finished Embroidery Packing Box）：打开的木包装盒内衬棉纸，放着折叠绣品、丝带、朱印与卡片。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；工坊灯笼为自发光）",
+          "dimensions": {
+            "x": 540.0,
+            "y": 591.5,
+            "z": 380.1,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3540,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-packing-box/finished-embroidery-packing-box.png",
+          "formats": {
+            "glb": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-packing-box/finished-embroidery-packing-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-packing-box/finished-embroidery-packing-box.fbx",
+            "obj": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-packing-box/finished-embroidery-packing-box.obj",
+            "mtl": "../suzhou-embroidery-workshop-pack/models/finished-embroidery-packing-box/finished-embroidery-packing-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 190820,
+            "fbx": 110172,
+            "obj": 282013,
+            "mtl": 2755
           }
         }
       ]
