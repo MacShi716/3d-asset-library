@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:57:25.149Z",
+  "generatedAt": "2026-12-21T17:02:14.655Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 165,
-  "modelCount": 2412,
+  "packCount": 166,
+  "modelCount": 2428,
   "formatTotals": {
-    "glb": 2412,
+    "glb": 2428,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2130,
-    "obj": 2130
+    "fbx": 2146,
+    "obj": 2146
   },
   "packs": [
     {
@@ -94185,6 +94185,633 @@
             "fbx": 121324,
             "obj": 339552,
             "mtl": 2590
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkish-copperware-smithing-workshop-pack",
+      "name": "土耳其铜器锻造工坊 3D 资产包",
+      "nameEn": "Turkish Copperware Smithing Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 01:00 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 69968,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-forging-workbench",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-forging-workbench",
+          "name": "锻铜工作台",
+          "nameEn": "Copper Forging Workbench",
+          "description": "锻铜工作台（Copper Forging Workbench）：厚木锻铜台上放着红铜片、锻锤、小铁桩、皮垫与半成品铜碗，下层搁板收着边角料。静态模型，30 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "锻造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1420.0,
+            "y": 720.0,
+            "z": 1120.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-forging-workbench/copper-forging-workbench.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-forging-workbench/copper-forging-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-forging-workbench/copper-forging-workbench.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-forging-workbench/copper-forging-workbench.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-forging-workbench/copper-forging-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 188532,
+            "fbx": 167180,
+            "obj": 300393,
+            "mtl": 1675
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/charcoal-annealing-furnace",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "charcoal-annealing-furnace",
+          "name": "炭火退火炉",
+          "nameEn": "Charcoal Annealing Furnace",
+          "description": "炭火退火炉（Charcoal Annealing Furnace）：砖砌炭火退火炉正面开口露出炭火，炉顶坐着铜壶，旁边有风箱、火钳与木炭堆。静态模型，23 个部件、12 种 PBR 材质（含 2 种自发光）",
+          "category": "退火",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 975.0,
+            "z": 1350.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/charcoal-annealing-furnace/charcoal-annealing-furnace.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/charcoal-annealing-furnace/charcoal-annealing-furnace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/charcoal-annealing-furnace/charcoal-annealing-furnace.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/charcoal-annealing-furnace/charcoal-annealing-furnace.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/charcoal-annealing-furnace/charcoal-annealing-furnace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 157868,
+            "fbx": 149324,
+            "obj": 287517,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-anvil-stake-set",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-anvil-stake-set",
+          "name": "铜砧与铁桩组",
+          "nameEn": "Copper Anvil and Stake Set",
+          "description": "铜砧与铁桩组（Copper Anvil and Stake Set）：木墩上立着平面砧、蘑菇桩、T 形桩与鸟嘴桩，砧面上放着待锻铜片，旁边靠着备用铁桩。静态模型，24 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "锻造",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 764.8,
+            "y": 600.0,
+            "z": 730.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-anvil-stake-set/copper-anvil-stake-set.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-anvil-stake-set/copper-anvil-stake-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-anvil-stake-set/copper-anvil-stake-set.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-anvil-stake-set/copper-anvil-stake-set.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-anvil-stake-set/copper-anvil-stake-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135352,
+            "fbx": 147996,
+            "obj": 279078,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/hammer-chisel-tool-rack",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "hammer-chisel-tool-rack",
+          "name": "锻锤与凿花工具架",
+          "nameEn": "Hammer and Chisel Tool Rack",
+          "description": "锻锤与凿花工具架（Hammer and Chisel Tool Rack）：立式木架上层挂着大小锻锤，中层插着凿花冲子，下层靠着雕花錾子。静态模型，45 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 280.0,
+            "z": 1175.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3120,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/hammer-chisel-tool-rack/hammer-chisel-tool-rack.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/hammer-chisel-tool-rack/hammer-chisel-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/hammer-chisel-tool-rack/hammer-chisel-tool-rack.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/hammer-chisel-tool-rack/hammer-chisel-tool-rack.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/hammer-chisel-tool-rack/hammer-chisel-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218252,
+            "fbx": 199036,
+            "obj": 301400,
+            "mtl": 1133
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-sheet-blank-rack",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-sheet-blank-rack",
+          "name": "红铜片坯料架",
+          "nameEn": "Copper Sheet Blank Rack",
+          "description": "红铜片坯料架（Copper Sheet Blank Rack）：木架隔槽里竖插红铜片，前沿斜靠圆形铜坯，顶梁下有色块标牌。静态模型，28 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "坯料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 1265.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-sheet-blank-rack/copper-sheet-blank-rack.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-sheet-blank-rack/copper-sheet-blank-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-sheet-blank-rack/copper-sheet-blank-rack.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-sheet-blank-rack/copper-sheet-blank-rack.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-sheet-blank-rack/copper-sheet-blank-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169344,
+            "fbx": 157228,
+            "obj": 293467,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/tinning-flux-pot-station",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "tinning-flux-pot-station",
+          "name": "镀锡助熔锅台",
+          "nameEn": "Tinning Flux Pot Station",
+          "description": "镀锡助熔锅台（Tinning Flux Pot Station）：镀锡台上有熔锡锅、助熔剂锅与硇砂碗，铜壶内壁露出锡层，旁边放铁钳与锡条。静态模型，23 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "镀锡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 700.0,
+            "z": 1020.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3220,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/tinning-flux-pot-station/tinning-flux-pot-station.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/tinning-flux-pot-station/tinning-flux-pot-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/tinning-flux-pot-station/tinning-flux-pot-station.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/tinning-flux-pot-station/tinning-flux-pot-station.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/tinning-flux-pot-station/tinning-flux-pot-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 164656,
+            "fbx": 149596,
+            "obj": 291898,
+            "mtl": 2384
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/turkish-cezve-coffee-pot-set",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "turkish-cezve-coffee-pot-set",
+          "name": "土耳其长柄铜咖啡壶组",
+          "nameEn": "Turkish Long-Handle Copper Coffee Pot Set",
+          "description": "土耳其长柄铜咖啡壶组（Turkish Long-Handle Copper Coffee Pot Set）：木座上摆着四把大小不同的长柄铜咖啡壶，旁边有两只小铜杯。静态模型，16 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 444.0,
+            "z": 207.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/turkish-cezve-coffee-pot-set/turkish-cezve-coffee-pot-set.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/turkish-cezve-coffee-pot-set/turkish-cezve-coffee-pot-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/turkish-cezve-coffee-pot-set/turkish-cezve-coffee-pot-set.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/turkish-cezve-coffee-pot-set/turkish-cezve-coffee-pot-set.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/turkish-cezve-coffee-pot-set/turkish-cezve-coffee-pot-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 136808,
+            "fbx": 131996,
+            "obj": 306895,
+            "mtl": 952
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/engraved-copper-tray",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "engraved-copper-tray",
+          "name": "雕花铜托盘",
+          "nameEn": "Engraved Copper Tray",
+          "description": "雕花铜托盘（Engraved Copper Tray）：木托上放着宽沿雕花铜托盘，盘心有弦纹与圆点纹，盘上搁着一把小铜咖啡壶。静态模型，28 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 620.0,
+            "z": 147.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/engraved-copper-tray/engraved-copper-tray.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/engraved-copper-tray/engraved-copper-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/engraved-copper-tray/engraved-copper-tray.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/engraved-copper-tray/engraved-copper-tray.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/engraved-copper-tray/engraved-copper-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194388,
+            "fbx": 197164,
+            "obj": 441110,
+            "mtl": 779
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-kettle-basin-set",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-kettle-basin-set",
+          "name": "大铜水壶与铜盆组",
+          "nameEn": "Copper Kettle and Basin Set",
+          "description": "大铜水壶与铜盆组（Copper Kettle and Basin Set）：木台上立着带提梁的大铜水壶，右侧叠放三只大小铜盆。静态模型，13 个部件、4 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 620.0,
+            "z": 632.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4260,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-kettle-basin-set/copper-kettle-basin-set.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-kettle-basin-set/copper-kettle-basin-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-kettle-basin-set/copper-kettle-basin-set.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-kettle-basin-set/copper-kettle-basin-set.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-kettle-basin-set/copper-kettle-basin-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 161076,
+            "fbx": 140044,
+            "obj": 381730,
+            "mtl": 777
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-lantern-incense-rack",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-lantern-incense-rack",
+          "name": "铜灯笼与香炉架",
+          "nameEn": "Copper Lantern and Incense Rack",
+          "description": "铜灯笼与香炉架（Copper Lantern and Incense Rack）：木架横梁下挂着三盏铜灯笼，底层摆着三只铜香炉。静态模型，35 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 360.0,
+            "z": 1405.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-lantern-incense-rack/copper-lantern-incense-rack.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-lantern-incense-rack/copper-lantern-incense-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-lantern-incense-rack/copper-lantern-incense-rack.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-lantern-incense-rack/copper-lantern-incense-rack.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-lantern-incense-rack/copper-lantern-incense-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 167412,
+            "fbx": 186716,
+            "obj": 321683,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/polishing-workbench",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "polishing-workbench",
+          "name": "抛光打磨台",
+          "nameEn": "Polishing Workbench",
+          "description": "抛光打磨台（Polishing Workbench）：抛光台上有布轮与机座，旁边放磨料碗、抛光布、红粉块和已擦亮的铜器。静态模型，32 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 680.0,
+            "z": 1140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/polishing-workbench/polishing-workbench.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/polishing-workbench/polishing-workbench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/polishing-workbench/polishing-workbench.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/polishing-workbench/polishing-workbench.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/polishing-workbench/polishing-workbench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 240424,
+            "fbx": 219116,
+            "obj": 478912,
+            "mtl": 2384
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copper-scrap-bin",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copper-scrap-bin",
+          "name": "铜屑收集箱",
+          "nameEn": "Copper Scrap Bin",
+          "description": "铜屑收集箱（Copper Scrap Bin）：木箱里堆着红铜边角料与铜屑，箱沿有铁箍，旁边搁着小铲。静态模型，28 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工坊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 640.0,
+            "y": 500.0,
+            "z": 346.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3140,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copper-scrap-bin/copper-scrap-bin.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copper-scrap-bin/copper-scrap-bin.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copper-scrap-bin/copper-scrap-bin.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copper-scrap-bin/copper-scrap-bin.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copper-scrap-bin/copper-scrap-bin.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173056,
+            "fbx": 159964,
+            "obj": 288836,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/artisan-low-round-stool",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "artisan-low-round-stool",
+          "name": "工匠低矮圆凳",
+          "nameEn": "Artisan Low Round Stool",
+          "description": "工匠低矮圆凳（Artisan Low Round Stool）：三腿低矮圆凳，座面有红垫与铜箍铆钉，适合坐在铁桩前锻打。静态模型，24 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工坊",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 410.0,
+            "y": 410.0,
+            "z": 408.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/artisan-low-round-stool/artisan-low-round-stool.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/artisan-low-round-stool/artisan-low-round-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/artisan-low-round-stool/artisan-low-round-stool.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/artisan-low-round-stool/artisan-low-round-stool.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/artisan-low-round-stool/artisan-low-round-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 142896,
+            "fbx": 159420,
+            "obj": 332436,
+            "mtl": 1135
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/finished-copperware-display-shelf",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "finished-copperware-display-shelf",
+          "name": "成品铜器陈列架",
+          "nameEn": "Finished Copperware Display Shelf",
+          "description": "成品铜器陈列架（Finished Copperware Display Shelf）：三层木架陈列雕花托盘、长柄铜壶、铜盆、灯笼与香炉。静态模型，53 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 400.0,
+            "z": 1605.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10352,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/finished-copperware-display-shelf/finished-copperware-display-shelf.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/finished-copperware-display-shelf/finished-copperware-display-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/finished-copperware-display-shelf/finished-copperware-display-shelf.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/finished-copperware-display-shelf/finished-copperware-display-shelf.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/finished-copperware-display-shelf/finished-copperware-display-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 417372,
+            "fbx": 378732,
+            "obj": 955817,
+            "mtl": 1316
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/copperware-shop-counter",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "copperware-shop-counter",
+          "name": "铜器店铺柜台",
+          "nameEn": "Copperware Shop Counter",
+          "description": "铜器店铺柜台（Copperware Shop Counter）：店铺木柜台正面有抽屉与铜饰带，台面陈列托盘与铜壶，后方立着招牌。静态模型，38 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 1660.0,
+            "y": 818.0,
+            "z": 1620.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6876,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/copperware-shop-counter/copperware-shop-counter.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/copperware-shop-counter/copperware-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/copperware-shop-counter/copperware-shop-counter.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/copperware-shop-counter/copperware-shop-counter.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/copperware-shop-counter/copperware-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303424,
+            "fbx": 263356,
+            "obj": 632501,
+            "mtl": 1495
+          }
+        },
+        {
+          "id": "turkish-copperware-smithing-workshop-pack/finished-goods-packing-crate",
+          "packId": "turkish-copperware-smithing-workshop-pack",
+          "packName": "土耳其铜器锻造工坊 3D 资产包",
+          "slug": "finished-goods-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Goods Packing Crate",
+          "description": "成品包装木箱（Finished Goods Packing Crate）：开盖木箱内垫衬布，装着铜托盘、长柄壶与小铜壶，箱盖斜靠在后方。静态模型，31 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；红铜、镀锡与炭火用分色材质区分）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 763.5,
+            "z": 809.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5460,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../turkish-copperware-smithing-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.png",
+          "formats": {
+            "glb": "../turkish-copperware-smithing-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../turkish-copperware-smithing-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.fbx",
+            "obj": "../turkish-copperware-smithing-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.obj",
+            "mtl": "../turkish-copperware-smithing-workshop-pack/models/finished-goods-packing-crate/finished-goods-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 247624,
+            "fbx": 216156,
+            "obj": 500692,
+            "mtl": 1672
           }
         }
       ]
