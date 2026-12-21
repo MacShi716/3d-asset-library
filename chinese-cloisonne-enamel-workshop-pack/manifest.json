@@ -1,0 +1,1491 @@
+{
+ "name": "chinese-cloisonne-enamel-workshop-pack",
+ "title_zh": "景泰蓝掐丝珐琅工坊 3D 资产包",
+ "title_en": "Chinese Cloisonne Enamel Workshop 3D Asset Pack",
+ "version": "1.0",
+ "generated": "2026-12-22 00:02 CST",
+ "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+ "unit": "m",
+ "units": "m（1 单位 = 1 米）",
+ "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+ "generator": "Blender 4.0（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+ "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+ "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+ "count": 16,
+ "triangles_total": 99848,
+ "formats": [
+  "glb",
+  "fbx",
+  "obj"
+ ],
+ "all_pass": true,
+ "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+ "contact_sheet": "previews/contact_sheet.png",
+ "models": [
+  {
+   "slug": "copper-body-forming-workbench",
+   "name_zh": "铜胎制作工作台",
+   "name_en": "Copper Body Forming Workbench",
+   "category": "工作台",
+   "description": "铜胎制作工作台（Copper Body Forming Workbench）：厚木工作台上放着铜片、铜胎碗坯、铁砧桩、木槌、展延锤与沙袋，下层搁板另放铜片。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "厚木工作台上放着铜片、铜胎碗坯、铁砧桩、木槌、展延锤与沙袋，下层搁板另放铜片。",
+   "dimensions": {
+    "x": 1.32,
+    "y": 1.0065,
+    "z": 0.7,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1320.0,
+    700.0,
+    1006.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1774,
+   "triangles": 3388,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cloth",
+    "copper",
+    "copper_d",
+    "copper_h",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Sheet",
+    "Table",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/copper-body-forming-workbench/copper-body-forming-workbench.glb",
+    "fbx": "models/copper-body-forming-workbench/copper-body-forming-workbench.fbx",
+    "obj": "models/copper-body-forming-workbench/copper-body-forming-workbench.obj",
+    "mtl": "models/copper-body-forming-workbench/copper-body-forming-workbench.mtl",
+    "png": "models/copper-body-forming-workbench/copper-body-forming-workbench.png"
+   },
+   "preview": "models/copper-body-forming-workbench/copper-body-forming-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3388,
+    "fbx_triangles": 3388,
+    "obj_triangles": 3388,
+    "obj_reimport_triangles": 3388,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8027,
+    "bbox_min": [
+     -0.66,
+     -0.35,
+     0.0
+    ],
+    "bbox_max": [
+     0.66,
+     0.35,
+     1.0065
+    ]
+   }
+  },
+  {
+   "slug": "cloisonne-wire-tool-set",
+   "name_zh": "掐丝工具组",
+   "name_en": "Cloisonne Wire Tool Set",
+   "category": "工具",
+   "description": "掐丝工具组（Cloisonne Wire Tool Set）：木托盘里摆着掐丝钳、镊子、剪丝钳、拨丝铲、粘丝蜡碟与铜丝线轴。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘里摆着掐丝钳、镊子、剪丝钳、拨丝铲、粘丝蜡碟与铜丝线轴。",
+   "dimensions": {
+    "x": 0.62,
+    "y": 0.1354,
+    "z": 0.36,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    620.0,
+    360.0,
+    135.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2426,
+   "triangles": 4668,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "copper",
+    "copper_d",
+    "copper_h",
+    "enamel_w",
+    "iron",
+    "wax",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Tools",
+    "Tray",
+    "Wire"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.glb",
+    "fbx": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.fbx",
+    "obj": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.obj",
+    "mtl": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.mtl",
+    "png": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.png"
+   },
+   "preview": "models/cloisonne-wire-tool-set/cloisonne-wire-tool-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4668,
+    "fbx_triangles": 4668,
+    "obj_triangles": 4668,
+    "obj_reimport_triangles": 4668,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8497,
+    "bbox_min": [
+     -0.31,
+     -0.18,
+     0.0
+    ],
+    "bbox_max": [
+     0.31,
+     0.18,
+     0.1354
+    ]
+   }
+  },
+  {
+   "slug": "copper-wire-spool-rack",
+   "name_zh": "铜丝线轴架",
+   "name_en": "Copper Wire Spool Rack",
+   "category": "材料",
+   "description": "铜丝线轴架（Copper Wire Spool Rack）：三层木架横轴上挂着十二卷粗细不同的铜丝线轴，底座落地。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木架横轴上挂着十二卷粗细不同的铜丝线轴，底座落地。",
+   "dimensions": {
+    "x": 1.05,
+    "y": 1.26,
+    "z": 0.38,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1050.0,
+    380.0,
+    1260.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5168,
+   "triangles": 10104,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "copper",
+    "copper_h",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Rack",
+    "Spools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/copper-wire-spool-rack/copper-wire-spool-rack.glb",
+    "fbx": "models/copper-wire-spool-rack/copper-wire-spool-rack.fbx",
+    "obj": "models/copper-wire-spool-rack/copper-wire-spool-rack.obj",
+    "mtl": "models/copper-wire-spool-rack/copper-wire-spool-rack.mtl",
+    "png": "models/copper-wire-spool-rack/copper-wire-spool-rack.png"
+   },
+   "preview": "models/copper-wire-spool-rack/copper-wire-spool-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10104,
+    "fbx_triangles": 10104,
+    "obj_triangles": 10104,
+    "obj_reimport_triangles": 10104,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8022,
+    "bbox_min": [
+     -0.525,
+     -0.19,
+     0.0
+    ],
+    "bbox_max": [
+     0.525,
+     0.19,
+     1.26
+    ]
+   }
+  },
+  {
+   "slug": "enamel-pigment-dish-set",
+   "name_zh": "点蓝颜料碟组",
+   "name_en": "Enamel Pigment Dish Set",
+   "category": "颜料",
+   "description": "点蓝颜料碟组（Enamel Pigment Dish Set）：木托盘中排列八只点蓝釉料碟，盛景泰蓝、深蓝、孔雀蓝、白、红、黄与金粉，旁有水盂与点蓝笔。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木托盘中排列八只点蓝釉料碟，盛景泰蓝、深蓝、孔雀蓝、白、红、黄与金粉，旁有水盂与点蓝笔。",
+   "dimensions": {
+    "x": 0.7,
+    "y": 0.076,
+    "z": 0.47,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    700.0,
+    470.0,
+    76.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1848,
+   "triangles": 3420,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 11,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "enamel",
+    "enamel_d",
+    "enamel_r",
+    "enamel_t",
+    "enamel_w",
+    "enamel_y",
+    "gold",
+    "iron",
+    "wood",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Dishes",
+    "Tools",
+    "Tray"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.glb",
+    "fbx": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.fbx",
+    "obj": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.obj",
+    "mtl": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.mtl",
+    "png": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.png"
+   },
+   "preview": "models/enamel-pigment-dish-set/enamel-pigment-dish-set.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3420,
+    "fbx_triangles": 3420,
+    "obj_triangles": 3420,
+    "obj_reimport_triangles": 3420,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8583,
+    "bbox_min": [
+     -0.35,
+     -0.235,
+     0.0
+    ],
+    "bbox_max": [
+     0.35,
+     0.235,
+     0.076
+    ]
+   }
+  },
+  {
+   "slug": "enamel-firing-kiln",
+   "name_zh": "烧蓝窑炉",
+   "name_en": "Enamel Firing Kiln",
+   "category": "窑炉",
+   "description": "烧蓝窑炉（Enamel Firing Kiln）：砖砌烧蓝窑正面窑口敞开，窑膛透出炉火，窑内放着待烧景泰蓝瓶，旁有烟囱、木柴与火铲。静态模型，4 个部件、15 种 PBR 材质（含 2 种自发光）",
+   "appearance": "砖砌烧蓝窑正面窑口敞开，窑膛透出炉火，窑内放着待烧景泰蓝瓶，旁有烟囱、木柴与火铲。",
+   "dimensions": {
+    "x": 1.4093,
+    "y": 1.3063,
+    "z": 1.04,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1409.3,
+    1040.0,
+    1306.3
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 4289,
+   "triangles": 8376,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 15,
+   "emissive_materials": 2,
+   "transparent_materials": 0,
+   "material_names": [
+    "ash",
+    "brick",
+    "brick_d",
+    "ember",
+    "enamel",
+    "enamel_w",
+    "fire",
+    "gold",
+    "gold_d",
+    "iron",
+    "soot",
+    "stone",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Detail",
+    "Fire",
+    "Kiln",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/enamel-firing-kiln/enamel-firing-kiln.glb",
+    "fbx": "models/enamel-firing-kiln/enamel-firing-kiln.fbx",
+    "obj": "models/enamel-firing-kiln/enamel-firing-kiln.obj",
+    "mtl": "models/enamel-firing-kiln/enamel-firing-kiln.mtl",
+    "png": "models/enamel-firing-kiln/enamel-firing-kiln.png"
+   },
+   "preview": "models/enamel-firing-kiln/enamel-firing-kiln.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 8376,
+    "fbx_triangles": 8376,
+    "obj_triangles": 8376,
+    "obj_reimport_triangles": 8376,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7839,
+    "bbox_min": [
+     -0.7047,
+     -0.52,
+     0.0
+    ],
+    "bbox_max": [
+     0.7047,
+     0.52,
+     1.3063
+    ]
+   }
+  },
+  {
+   "slug": "polishing-workbench",
+   "name_zh": "打磨抛光台",
+   "name_en": "Polishing Workbench",
+   "category": "工作台",
+   "description": "打磨抛光台（Polishing Workbench）：抛光台上有布轮抛光机、磨石、抛光膏与软布，台上立着已烧成的景泰蓝瓶。静态模型，4 个部件、13 种 PBR 材质（含 0 种自发光）",
+   "appearance": "抛光台上有布轮抛光机、磨石、抛光膏与软布，台上立着已烧成的景泰蓝瓶。",
+   "dimensions": {
+    "x": 1.3,
+    "y": 1.12,
+    "z": 0.68,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1300.0,
+    680.0,
+    1120.0
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3891,
+   "triangles": 7640,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 13,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "ash",
+    "brass",
+    "cloth",
+    "cloth_b",
+    "enamel",
+    "enamel_w",
+    "gold",
+    "gold_d",
+    "iron",
+    "stone",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Table",
+    "Tools",
+    "Ware",
+    "Wheel"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/polishing-workbench/polishing-workbench.glb",
+    "fbx": "models/polishing-workbench/polishing-workbench.fbx",
+    "obj": "models/polishing-workbench/polishing-workbench.obj",
+    "mtl": "models/polishing-workbench/polishing-workbench.mtl",
+    "png": "models/polishing-workbench/polishing-workbench.png"
+   },
+   "preview": "models/polishing-workbench/polishing-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7640,
+    "fbx_triangles": 7640,
+    "obj_triangles": 7640,
+    "obj_reimport_triangles": 7640,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8006,
+    "bbox_min": [
+     -0.65,
+     -0.34,
+     0.0
+    ],
+    "bbox_max": [
+     0.65,
+     0.34,
+     1.12
+    ]
+   }
+  },
+  {
+   "slug": "gilding-bath",
+   "name_zh": "镀金槽",
+   "name_en": "Gilding Bath",
+   "category": "镀金",
+   "description": "镀金槽（Gilding Bath）：木架上的铜槽盛着金色镀液，横杆吊着正在镀金的景泰蓝瓶，旁有金阳极、夹具与电源盒。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木架上的铜槽盛着金色镀液，横杆吊着正在镀金的景泰蓝瓶，旁有金阳极、夹具与电源盒。",
+   "dimensions": {
+    "x": 0.92,
+    "y": 1.1925,
+    "z": 0.58,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    920.0,
+    580.0,
+    1192.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3795,
+   "triangles": 7432,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 0,
+   "transparent_materials": 1,
+   "material_names": [
+    "brass",
+    "copper",
+    "copper_d",
+    "enamel",
+    "enamel_w",
+    "gold",
+    "gold_d",
+    "iron",
+    "liquid",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Stand",
+    "Tank",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/gilding-bath/gilding-bath.glb",
+    "fbx": "models/gilding-bath/gilding-bath.fbx",
+    "obj": "models/gilding-bath/gilding-bath.obj",
+    "mtl": "models/gilding-bath/gilding-bath.mtl",
+    "png": "models/gilding-bath/gilding-bath.png"
+   },
+   "preview": "models/gilding-bath/gilding-bath.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 7432,
+    "fbx_triangles": 7432,
+    "obj_triangles": 7432,
+    "obj_reimport_triangles": 7432,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7926,
+    "bbox_min": [
+     -0.46,
+     -0.29,
+     0.0
+    ],
+    "bbox_max": [
+     0.46,
+     0.29,
+     1.1925
+    ]
+   }
+  },
+  {
+   "slug": "cloisonne-vase",
+   "name_zh": "景泰蓝花瓶",
+   "name_en": "Cloisonne Vase",
+   "category": "成品",
+   "description": "景泰蓝花瓶（Cloisonne Vase）：木座上立着梅瓶式景泰蓝花瓶，蓝釉瓶身配金色掐丝弦纹、金口沿与简化金花点。静态模型，2 个部件、6 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上立着梅瓶式景泰蓝花瓶，蓝釉瓶身配金色掐丝弦纹、金口沿与简化金花点。",
+   "dimensions": {
+    "x": 0.28,
+    "y": 0.5225,
+    "z": 0.28,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    280.0,
+    280.0,
+    522.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3235,
+   "triangles": 6396,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 6,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "enamel",
+    "enamel_w",
+    "gold",
+    "gold_d",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Stand",
+    "Vase"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cloisonne-vase/cloisonne-vase.glb",
+    "fbx": "models/cloisonne-vase/cloisonne-vase.fbx",
+    "obj": "models/cloisonne-vase/cloisonne-vase.obj",
+    "mtl": "models/cloisonne-vase/cloisonne-vase.mtl",
+    "png": "models/cloisonne-vase/cloisonne-vase.png"
+   },
+   "preview": "models/cloisonne-vase/cloisonne-vase.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 6396,
+    "fbx_triangles": 6396,
+    "obj_triangles": 6396,
+    "obj_reimport_triangles": 6396,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8282,
+    "bbox_min": [
+     -0.14,
+     -0.14,
+     0.0
+    ],
+    "bbox_max": [
+     0.14,
+     0.14,
+     0.5225
+    ]
+   }
+  },
+  {
+   "slug": "cloisonne-lidded-jar",
+   "name_zh": "景泰蓝盖罐",
+   "name_en": "Cloisonne Lidded Jar",
+   "category": "成品",
+   "description": "景泰蓝盖罐（Cloisonne Lidded Jar）：木座上放着景泰蓝盖罐，蓝釉罐身配金色弦纹，盖顶有金钮。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木座上放着景泰蓝盖罐，蓝釉罐身配金色弦纹，盖顶有金钮。",
+   "dimensions": {
+    "x": 0.3,
+    "y": 0.4176,
+    "z": 0.3,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    300.0,
+    300.0,
+    417.6
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2727,
+   "triangles": 5388,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 5,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "enamel",
+    "enamel_d",
+    "gold",
+    "wood",
+    "wood_d"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Jar",
+    "Stand"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.glb",
+    "fbx": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.fbx",
+    "obj": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.obj",
+    "mtl": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.mtl",
+    "png": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.png"
+   },
+   "preview": "models/cloisonne-lidded-jar/cloisonne-lidded-jar.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5388,
+    "fbx_triangles": 5388,
+    "obj_triangles": 5388,
+    "obj_reimport_triangles": 5388,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8327,
+    "bbox_min": [
+     -0.15,
+     -0.15,
+     0.0
+    ],
+    "bbox_max": [
+     0.15,
+     0.15,
+     0.4176
+    ]
+   }
+  },
+  {
+   "slug": "finished-cloisonne-display-shelf",
+   "name_zh": "成品陈列架",
+   "name_en": "Finished Cloisonne Display Shelf",
+   "category": "展示",
+   "description": "成品陈列架（Finished Cloisonne Display Shelf）：三层木陈列架正面摆满景泰蓝瓶与盖罐，背板与侧板围合。静态模型，2 个部件、7 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木陈列架正面摆满景泰蓝瓶与盖罐，背板与侧板围合。",
+   "dimensions": {
+    "x": 1.26,
+    "y": 1.7205,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1260.0,
+    420.0,
+    1720.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5582,
+   "triangles": 10968,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 7,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "enamel",
+    "enamel_d",
+    "enamel_t",
+    "gold",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Shelf",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.glb",
+    "fbx": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.fbx",
+    "obj": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.obj",
+    "mtl": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.mtl",
+    "png": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.png"
+   },
+   "preview": "models/finished-cloisonne-display-shelf/finished-cloisonne-display-shelf.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10968,
+    "fbx_triangles": 10968,
+    "obj_triangles": 10968,
+    "obj_reimport_triangles": 10968,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7702,
+    "bbox_min": [
+     -0.63,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.63,
+     0.21,
+     1.7205
+    ]
+   }
+  },
+  {
+   "slug": "copper-blank-storage-rack",
+   "name_zh": "铜胎坯料架",
+   "name_en": "Copper Blank Storage Rack",
+   "category": "坯料",
+   "description": "铜胎坯料架（Copper Blank Storage Rack）：三层木架摆放未掐丝的铜胎瓶坯与罐坯，底层另码铜片。静态模型，2 个部件、5 种 PBR 材质（含 0 种自发光）",
+   "appearance": "三层木架摆放未掐丝的铜胎瓶坯与罐坯，底层另码铜片。",
+   "dimensions": {
+    "x": 1.16,
+    "y": 1.4875,
+    "z": 0.42,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1160.0,
+    420.0,
+    1487.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2532,
+   "triangles": 4660,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 5,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "copper",
+    "copper_h",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Blanks",
+    "Rack"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/copper-blank-storage-rack/copper-blank-storage-rack.glb",
+    "fbx": "models/copper-blank-storage-rack/copper-blank-storage-rack.fbx",
+    "obj": "models/copper-blank-storage-rack/copper-blank-storage-rack.obj",
+    "mtl": "models/copper-blank-storage-rack/copper-blank-storage-rack.mtl",
+    "png": "models/copper-blank-storage-rack/copper-blank-storage-rack.png"
+   },
+   "preview": "models/copper-blank-storage-rack/copper-blank-storage-rack.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4660,
+    "fbx_triangles": 4660,
+    "obj_triangles": 4660,
+    "obj_reimport_triangles": 4660,
+    "degenerate_faces": 0,
+    "preview_luma": 0.791,
+    "bbox_min": [
+     -0.58,
+     -0.21,
+     0.0
+    ],
+    "bbox_max": [
+     0.58,
+     0.21,
+     1.4875
+    ]
+   }
+  },
+  {
+   "slug": "soldering-workbench",
+   "name_zh": "焊丝工作台",
+   "name_en": "Soldering Workbench",
+   "category": "工作台",
+   "description": "焊丝工作台（Soldering Workbench）：焊丝台上有台钳、焊枪火焰、焊剂碟、铜丝轴与正在粘丝的铜胎瓶坯。静态模型，4 个部件、12 种 PBR 材质（含 1 种自发光）",
+   "appearance": "焊丝台上有台钳、焊枪火焰、焊剂碟、铜丝轴与正在粘丝的铜胎瓶坯。",
+   "dimensions": {
+    "x": 1.26,
+    "y": 1.0101,
+    "z": 0.66,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1260.0,
+    660.0,
+    1010.1
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1762,
+   "triangles": 3364,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 12,
+   "emissive_materials": 1,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "charcoal",
+    "copper",
+    "copper_d",
+    "copper_h",
+    "enamel_w",
+    "fire",
+    "iron",
+    "wax",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Fire",
+    "Table",
+    "Tools",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/soldering-workbench/soldering-workbench.glb",
+    "fbx": "models/soldering-workbench/soldering-workbench.fbx",
+    "obj": "models/soldering-workbench/soldering-workbench.obj",
+    "mtl": "models/soldering-workbench/soldering-workbench.mtl",
+    "png": "models/soldering-workbench/soldering-workbench.png"
+   },
+   "preview": "models/soldering-workbench/soldering-workbench.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3364,
+    "fbx_triangles": 3364,
+    "obj_triangles": 3364,
+    "obj_reimport_triangles": 3364,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8046,
+    "bbox_min": [
+     -0.63,
+     -0.33,
+     0.0
+    ],
+    "bbox_max": [
+     0.63,
+     0.33,
+     1.0101
+    ]
+   }
+  },
+  {
+   "slug": "artisan-low-stool",
+   "name_zh": "工匠矮凳",
+   "name_en": "Artisan Low Stool",
+   "category": "家具",
+   "description": "工匠矮凳（Artisan Low Stool）：四腿木矮凳配蓝布软垫，旁有脚垫与备用铜丝轴。静态模型，3 个部件、10 种 PBR 材质（含 0 种自发光）",
+   "appearance": "四腿木矮凳配蓝布软垫，旁有脚垫与备用铜丝轴。",
+   "dimensions": {
+    "x": 0.693,
+    "y": 0.4345,
+    "z": 0.5055,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    693.0,
+    505.5,
+    434.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 1864,
+   "triangles": 3632,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 10,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cloth",
+    "cloth_b",
+    "copper",
+    "copper_d",
+    "copper_h",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Detail",
+    "Legs",
+    "Seat"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/artisan-low-stool/artisan-low-stool.glb",
+    "fbx": "models/artisan-low-stool/artisan-low-stool.fbx",
+    "obj": "models/artisan-low-stool/artisan-low-stool.obj",
+    "mtl": "models/artisan-low-stool/artisan-low-stool.mtl",
+    "png": "models/artisan-low-stool/artisan-low-stool.png"
+   },
+   "preview": "models/artisan-low-stool/artisan-low-stool.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 3632,
+    "fbx_triangles": 3632,
+    "obj_triangles": 3632,
+    "obj_reimport_triangles": 3632,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8346,
+    "bbox_min": [
+     -0.3465,
+     -0.2528,
+     0.0
+    ],
+    "bbox_max": [
+     0.3465,
+     0.2528,
+     0.4345
+    ]
+   }
+  },
+  {
+   "slug": "workshop-tool-cabinet",
+   "name_zh": "工坊工具柜",
+   "name_en": "Workshop Tool Cabinet",
+   "category": "家具",
+   "description": "工坊工具柜（Workshop Tool Cabinet）：木工具柜上层敞开放掐丝工具、线轴与釉碟，下层抽屉带铜钮，柜顶摆小瓶。静态模型，3 个部件、14 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木工具柜上层敞开放掐丝工具、线轴与釉碟，下层抽屉带铜钮，柜顶摆小瓶。",
+   "dimensions": {
+    "x": 1.14,
+    "y": 1.5915,
+    "z": 0.524,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1140.0,
+    524.0,
+    1591.5
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 5232,
+   "triangles": 10224,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 14,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "brass",
+    "cloth",
+    "copper",
+    "copper_d",
+    "copper_h",
+    "enamel",
+    "enamel_d",
+    "enamel_w",
+    "gold",
+    "gold_d",
+    "iron",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Cabinet",
+    "Detail",
+    "Tools"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/workshop-tool-cabinet/workshop-tool-cabinet.glb",
+    "fbx": "models/workshop-tool-cabinet/workshop-tool-cabinet.fbx",
+    "obj": "models/workshop-tool-cabinet/workshop-tool-cabinet.obj",
+    "mtl": "models/workshop-tool-cabinet/workshop-tool-cabinet.mtl",
+    "png": "models/workshop-tool-cabinet/workshop-tool-cabinet.png"
+   },
+   "preview": "models/workshop-tool-cabinet/workshop-tool-cabinet.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 10224,
+    "fbx_triangles": 10224,
+    "obj_triangles": 10224,
+    "obj_reimport_triangles": 10224,
+    "degenerate_faces": 0,
+    "preview_luma": 0.7804,
+    "bbox_min": [
+     -0.57,
+     -0.262,
+     0.0
+    ],
+    "bbox_max": [
+     0.57,
+     0.262,
+     1.5915
+    ]
+   }
+  },
+  {
+   "slug": "cloisonne-shop-counter",
+   "name_zh": "景泰蓝店铺柜台",
+   "name_en": "Cloisonne Shop Counter",
+   "category": "店铺",
+   "description": "景泰蓝店铺柜台（Cloisonne Shop Counter）：木柜台正面嵌蓝釉金边面板，台面陈列景泰蓝瓶罐、账本与招牌。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木柜台正面嵌蓝釉金边面板，台面陈列景泰蓝瓶罐、账本与招牌。",
+   "dimensions": {
+    "x": 1.6,
+    "y": 1.2359,
+    "z": 0.76,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    1600.0,
+    760.0,
+    1235.9
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 3039,
+   "triangles": 5952,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cloth_b",
+    "enamel",
+    "enamel_d",
+    "gold",
+    "paper",
+    "stone",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Counter",
+    "Detail",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/cloisonne-shop-counter/cloisonne-shop-counter.glb",
+    "fbx": "models/cloisonne-shop-counter/cloisonne-shop-counter.fbx",
+    "obj": "models/cloisonne-shop-counter/cloisonne-shop-counter.obj",
+    "mtl": "models/cloisonne-shop-counter/cloisonne-shop-counter.mtl",
+    "png": "models/cloisonne-shop-counter/cloisonne-shop-counter.png"
+   },
+   "preview": "models/cloisonne-shop-counter/cloisonne-shop-counter.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 5952,
+    "fbx_triangles": 5952,
+    "obj_triangles": 5952,
+    "obj_reimport_triangles": 5952,
+    "degenerate_faces": 0,
+    "preview_luma": 0.784,
+    "bbox_min": [
+     -0.8,
+     -0.38,
+     0.0
+    ],
+    "bbox_max": [
+     0.8,
+     0.38,
+     1.2359
+    ]
+   }
+  },
+  {
+   "slug": "finished-ware-packing-crate",
+   "name_zh": "成品包装木箱",
+   "name_en": "Finished Ware Packing Crate",
+   "category": "包装",
+   "description": "成品包装木箱（Finished Ware Packing Crate）：木箱盖斜开，箱内垫纸并放入景泰蓝瓶与盖罐，箱口绕麻绳并贴蓝釉标签。静态模型，3 个部件、9 种 PBR 材质（含 0 种自发光）",
+   "appearance": "木箱盖斜开，箱内垫纸并放入景泰蓝瓶与盖罐，箱口绕麻绳并贴蓝釉标签。",
+   "dimensions": {
+    "x": 0.72,
+    "y": 0.8314,
+    "z": 0.7348,
+    "unit": "m",
+    "axes": "glTF Y 向上：x 宽、y 高、z 深"
+   },
+   "dimensions_mm": [
+    720.0,
+    734.8,
+    831.4
+   ],
+   "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+   "vertices": 2166,
+   "triangles": 4236,
+   "triangle_budget": 12000,
+   "within_budget": true,
+   "materials": 9,
+   "emissive_materials": 0,
+   "transparent_materials": 0,
+   "material_names": [
+    "cloth_b",
+    "enamel",
+    "enamel_d",
+    "gold",
+    "paper",
+    "rope",
+    "wood",
+    "wood_d",
+    "wood_h"
+   ],
+   "material": "PBR metallic-roughness（多材质槽，无贴图；窑火为自发光，镀金液为半透明）",
+   "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+   "parts": [
+    "Crate",
+    "Packing",
+    "Ware"
+   ],
+   "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+   "watertight": null,
+   "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+   "files": {
+    "glb": "models/finished-ware-packing-crate/finished-ware-packing-crate.glb",
+    "fbx": "models/finished-ware-packing-crate/finished-ware-packing-crate.fbx",
+    "obj": "models/finished-ware-packing-crate/finished-ware-packing-crate.obj",
+    "mtl": "models/finished-ware-packing-crate/finished-ware-packing-crate.mtl",
+    "png": "models/finished-ware-packing-crate/finished-ware-packing-crate.png"
+   },
+   "preview": "models/finished-ware-packing-crate/finished-ware-packing-crate.png",
+   "qa": {
+    "nonempty_exports": true,
+    "fbx_binary_header": true,
+    "no_nan": true,
+    "grounded_y0": true,
+    "no_broken_faces": true,
+    "no_floating_parts": true,
+    "materials_ok": true,
+    "uv_present": true,
+    "tris_match_obj": true,
+    "origin_bottom_center": true,
+    "tris_budget_3k_12k": true,
+    "real_scale": true,
+    "preview_not_black": true,
+    "reimport_glb_fbx_obj": true
+   },
+   "qa_detail": {
+    "glb_triangles": 4236,
+    "fbx_triangles": 4236,
+    "obj_triangles": 4236,
+    "obj_reimport_triangles": 4236,
+    "degenerate_faces": 0,
+    "preview_luma": 0.8051,
+    "bbox_min": [
+     -0.36,
+     -0.3674,
+     0.0
+    ],
+    "bbox_max": [
+     0.36,
+     0.3674,
+     0.8314
+    ]
+   }
+  }
+ ]
+}
