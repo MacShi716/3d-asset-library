@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T13:41:09.989Z",
+  "generatedAt": "2026-12-21T13:44:44.376Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 145,
-  "modelCount": 2092,
+  "packCount": 146,
+  "modelCount": 2108,
   "formatTotals": {
-    "glb": 2092,
+    "glb": 2108,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1810,
-    "obj": 1810
+    "fbx": 1826,
+    "obj": 1826
   },
   "packs": [
     {
@@ -81018,6 +81018,633 @@
             "fbx": 267564,
             "obj": 796282,
             "mtl": 2774
+          }
+        }
+      ]
+    },
+    {
+      "id": "persian-carpet-weaving-workshop-pack",
+      "name": "波斯地毯编织工坊 3D 资产包",
+      "nameEn": "Persian Carpet Weaving Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 21:38 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 142142,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "persian-carpet-weaving-workshop-pack/vertical-wooden-carpet-loom",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "vertical-wooden-carpet-loom",
+          "name": "立式木织机与半成品地毯",
+          "nameEn": "Vertical Wooden Carpet Loom",
+          "description": "立式木织机与半成品地毯（Vertical Wooden Carpet Loom）：两根胡桃木立柱与上下横梁构成立式波斯毯织机，象牙色经线垂挂，下半幅已织出海军蓝、茜红、金黄与青绿横条及中央菱形团花，底部留流苏；前方橡木织工凳上放打纬梳与三团色纱。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1920.0,
+            "y": 720.0,
+            "z": 2300.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11322,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/vertical-wooden-carpet-loom/vertical-wooden-carpet-loom.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/vertical-wooden-carpet-loom/vertical-wooden-carpet-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/vertical-wooden-carpet-loom/vertical-wooden-carpet-loom.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/vertical-wooden-carpet-loom/vertical-wooden-carpet-loom.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/vertical-wooden-carpet-loom/vertical-wooden-carpet-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 455740,
+            "fbx": 332092,
+            "obj": 839163,
+            "mtl": 2601
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/horizontal-flat-loom",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "horizontal-flat-loom",
+          "name": "卧式平纹织机",
+          "nameEn": "Horizontal Flat Loom",
+          "description": "卧式平纹织机（Horizontal Flat Loom）：四脚胡桃木卧式平织机绷紧象牙色经线，近身一侧已织出茜红、海军蓝、金黄与青绿相间的平纹基里姆，中央嵌菱形金饰；机上放木梭、色纱团与打纬板。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1740.0,
+            "y": 825.0,
+            "z": 565.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/horizontal-flat-loom/horizontal-flat-loom.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/horizontal-flat-loom/horizontal-flat-loom.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/horizontal-flat-loom/horizontal-flat-loom.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/horizontal-flat-loom/horizontal-flat-loom.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/horizontal-flat-loom/horizontal-flat-loom.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194816,
+            "fbx": 156652,
+            "obj": 364138,
+            "mtl": 2238
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/wool-yarn-skein-drying-rack",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "wool-yarn-skein-drying-rack",
+          "name": "羊毛纱绞晾晒架",
+          "nameEn": "Wool Yarn Skein Drying Rack",
+          "description": "羊毛纱绞晾晒架（Wool Yarn Skein Drying Rack）：双柱三横杆胡桃木晾纱架带斜撑底座，十八绞茜红、靛蓝、姜黄、青绿、绛紫与本白羊毛纱绞成对垂挂，麻绳套在横杆上便于阴干定色。静态模型，2 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "工艺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1680.0,
+            "y": 589.9,
+            "z": 1700.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9828,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/wool-yarn-skein-drying-rack/wool-yarn-skein-drying-rack.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/wool-yarn-skein-drying-rack/wool-yarn-skein-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/wool-yarn-skein-drying-rack/wool-yarn-skein-drying-rack.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/wool-yarn-skein-drying-rack/wool-yarn-skein-drying-rack.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/wool-yarn-skein-drying-rack/wool-yarn-skein-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 702080,
+            "fbx": 314988,
+            "obj": 748803,
+            "mtl": 2224
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/indigo-madder-dye-vats",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "indigo-madder-dye-vats",
+          "name": "靛蓝与茜草染缸砖灶",
+          "nameEn": "Indigo and Madder Dye Vats on Brick Stove",
+          "description": "靛蓝与茜草染缸砖灶（Indigo and Madder Dye Vats on Brick Stove）：红砖砌染坊灶台配铸铁炉门与发光炭火，石板上坐两口紫铜染缸，左缸靛蓝染液、右缸茜草红染液，缸沿黄铜箍，木搅棒斜靠缸口，右侧短烟囱出烟。静态模型，3 个部件、13 种 PBR 材质（含 2 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1550.0,
+            "y": 940.0,
+            "z": 1616.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10968,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/indigo-madder-dye-vats/indigo-madder-dye-vats.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 445460,
+            "fbx": 312588,
+            "obj": 784895,
+            "mtl": 2389
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/copper-dye-pots",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "copper-dye-pots",
+          "name": "紫铜染锅一组",
+          "nameEn": "Copper Dye Pots",
+          "description": "紫铜染锅一组（Copper Dye Pots）：橡木托板上摆五口大小不一的紫铜染锅，黄铜口沿与双耳，三口带铜盖铜钮，敞口锅内可见靛蓝、茜红与茶色染液，旁置紫铜长柄勺。静态模型，5 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "器皿",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 700.0,
+            "z": 355.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4180,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/copper-dye-pots/copper-dye-pots.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/copper-dye-pots/copper-dye-pots.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/copper-dye-pots/copper-dye-pots.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/copper-dye-pots/copper-dye-pots.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/copper-dye-pots/copper-dye-pots.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279880,
+            "fbx": 154908,
+            "obj": 327233,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/wool-spinning-wheel",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "wool-spinning-wheel",
+          "name": "羊毛纺车",
+          "nameEn": "Wool Spinning Wheel",
+          "description": "羊毛纺车（Wool Spinning Wheel）：胡桃木长凳式传统纺车，左侧橡木大轮配十根辐条与轮毂，麻绳传动带连向右侧黄铜锭翼与本白纱筒，立杆上插一团原羊毛，下方有踏板与铁连杆。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1195.0,
+            "y": 411.2,
+            "z": 1137.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10176,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/wool-spinning-wheel/wool-spinning-wheel.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/wool-spinning-wheel/wool-spinning-wheel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/wool-spinning-wheel/wool-spinning-wheel.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/wool-spinning-wheel/wool-spinning-wheel.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/wool-spinning-wheel/wool-spinning-wheel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 425304,
+            "fbx": 344556,
+            "obj": 738499,
+            "mtl": 1666
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/wool-carding-bench",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "wool-carding-bench",
+          "name": "羊毛梳理工作台",
+          "nameEn": "Wool Carding Bench",
+          "description": "羊毛梳理工作台（Wool Carding Bench）：橡木双层梳理台，台面放一对皮带齿面的木柄梳理板，旁边堆本白、浅褐与乳白米梳理羊毛；下层搁板下有藤编羊毛筐。静态模型，4 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 550.0,
+            "z": 786.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11326,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/wool-carding-bench/wool-carding-bench.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/wool-carding-bench/wool-carding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/wool-carding-bench/wool-carding-bench.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/wool-carding-bench/wool-carding-bench.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/wool-carding-bench/wool-carding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 440132,
+            "fbx": 333452,
+            "obj": 832654,
+            "mtl": 1668
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/knotted-pile-carpet-rolls",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "knotted-pile-carpet-rolls",
+          "name": "打结绒毯卷堆垛",
+          "nameEn": "Stacked Knotted-Pile Carpet Rolls",
+          "description": "打结绒毯卷堆垛（Stacked Knotted-Pile Carpet Rolls）：松木托盘上错落叠放六卷打结绒波斯毯，茜红、海军蓝、青绿、金黄与本白毯身，卷端露出对比色边饰与木轴芯，每卷两道麻绳捆扎。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1575.0,
+            "y": 700.0,
+            "z": 882.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/knotted-pile-carpet-rolls/knotted-pile-carpet-rolls.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/knotted-pile-carpet-rolls/knotted-pile-carpet-rolls.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/knotted-pile-carpet-rolls/knotted-pile-carpet-rolls.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/knotted-pile-carpet-rolls/knotted-pile-carpet-rolls.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/knotted-pile-carpet-rolls/knotted-pile-carpet-rolls.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199780,
+            "fbx": 120364,
+            "obj": 250108,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/prayer-rug-display-stand",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "prayer-rug-display-stand",
+          "name": "礼拜毯展示架",
+          "nameEn": "Prayer Rug Display Stand",
+          "description": "礼拜毯展示架（Prayer Rug Display Stand）：胡桃木 A 字展示架配黄铜顶饰，悬挂海军蓝边茜红地礼拜毯，毯心象牙色开光内有金色米哈拉布尖拱与青绿内龛，底边垂本白流苏，架脚旁叠一方绛红小毯。静态模型，3 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 880.0,
+            "y": 460.0,
+            "z": 1720.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/prayer-rug-display-stand/prayer-rug-display-stand.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/prayer-rug-display-stand/prayer-rug-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/prayer-rug-display-stand/prayer-rug-display-stand.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/prayer-rug-display-stand/prayer-rug-display-stand.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/prayer-rug-display-stand/prayer-rug-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 318764,
+            "fbx": 327756,
+            "obj": 761726,
+            "mtl": 2058
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/carpet-merchant-folding-table",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "carpet-merchant-folding-table",
+          "name": "地毯商折桌与纹样册",
+          "nameEn": "Carpet Merchant Folding Table with Pattern Book",
+          "description": "地毯商折桌与纹样册（Carpet Merchant Folding Table with Pattern Book）：交叉腿折叠胡桃木商桌，皮面纹样册摊开露出茜红与海军蓝几何小样，桌面另放青绿与本白地毯样片、黄铜镇纸与玻璃放大镜，便于向客人展示结型与配色。静态模型，4 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 700.0,
+            "z": 668.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/carpet-merchant-folding-table/carpet-merchant-folding-table.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/carpet-merchant-folding-table/carpet-merchant-folding-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/carpet-merchant-folding-table/carpet-merchant-folding-table.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/carpet-merchant-folding-table/carpet-merchant-folding-table.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/carpet-merchant-folding-table/carpet-merchant-folding-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 415784,
+            "fbx": 353292,
+            "obj": 781619,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/brass-tea-set-low-table",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "brass-tea-set-low-table",
+          "name": "矮几黄铜茶具",
+          "nameEn": "Brass Tea Set on Low Table",
+          "description": "矮几黄铜茶具（Brass Tea Set on Low Table）：波斯工坊待客用胡桃木矮方几，黄铜圆托盘上置球形铜壶、壶盖宝顶、弯嘴与耳柄，四只带耳小茶杯盛茶色茶汤，中央糖罐盛方糖。静态模型，5 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈设",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 850.0,
+            "y": 850.0,
+            "z": 572.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11322,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/brass-tea-set-low-table/brass-tea-set-low-table.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/brass-tea-set-low-table/brass-tea-set-low-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/brass-tea-set-low-table/brass-tea-set-low-table.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/brass-tea-set-low-table/brass-tea-set-low-table.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/brass-tea-set-low-table/brass-tea-set-low-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 481156,
+            "fbx": 368508,
+            "obj": 829799,
+            "mtl": 1129
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/carved-wooden-stool-cushion",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "carved-wooden-stool-cushion",
+          "name": "雕木圆凳与坐垫",
+          "nameEn": "Carved Wooden Stool and Cushion",
+          "description": "雕木圆凳与坐垫（Carved Wooden Stool and Cushion）：四腿雕木圆凳，车削腿肚与环形横枨，座面嵌浅浮雕木圈；上置绛红圆坐垫，中央金蓝菱形纹，四角垂金色绒球。静态模型，2 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 450.0,
+            "y": 450.0,
+            "z": 526.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11064,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/carved-wooden-stool-cushion/carved-wooden-stool-cushion.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/carved-wooden-stool-cushion/carved-wooden-stool-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/carved-wooden-stool-cushion/carved-wooden-stool-cushion.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/carved-wooden-stool-cushion/carved-wooden-stool-cushion.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/carved-wooden-stool-cushion/carved-wooden-stool-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 456684,
+            "fbx": 353036,
+            "obj": 803826,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/wool-bale-stack",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "wool-bale-stack",
+          "name": "羊毛包堆垛",
+          "nameEn": "Wool Bale Stack",
+          "description": "羊毛包堆垛（Wool Bale Stack）：松木托盘上码放六包压紧原羊毛，本白、乳白与浅褐包身，每包十字麻绳捆扎并露出深色打包带，上层两包略错位便于叉取。静态模型，3 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 900.0,
+            "z": 1240.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11324,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/wool-bale-stack/wool-bale-stack.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/wool-bale-stack/wool-bale-stack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/wool-bale-stack/wool-bale-stack.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/wool-bale-stack/wool-bale-stack.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/wool-bale-stack/wool-bale-stack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 302044,
+            "fbx": 276156,
+            "obj": 766679,
+            "mtl": 945
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/scissors-comb-tool-tray",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "scissors-comb-tool-tray",
+          "name": "剪刀与梳齿工具盘",
+          "nameEn": "Scissors and Comb Tool Tray",
+          "description": "剪刀与梳齿工具盘（Scissors and Comb Tool Tray）：橡木浅盘内放黄铜指环地毯剪、钢齿打纬梳、割绒刀与木柄锥针，另有茜红与靛蓝小纱团，供织毯修边与打结使用。静态模型，5 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 400.0,
+            "z": 125.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/scissors-comb-tool-tray/scissors-comb-tool-tray.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/scissors-comb-tool-tray/scissors-comb-tool-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/scissors-comb-tool-tray/scissors-comb-tool-tray.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/scissors-comb-tool-tray/scissors-comb-tool-tray.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/scissors-comb-tool-tray/scissors-comb-tool-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 199892,
+            "fbx": 183404,
+            "obj": 371207,
+            "mtl": 1673
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/geometric-medallion-carpet",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "geometric-medallion-carpet",
+          "name": "几何团花平铺地毯",
+          "nameEn": "Geometric Medallion Carpet Laid Flat",
+          "description": "几何团花平铺地毯（Geometric Medallion Carpet Laid Flat）：平铺的几何团花波斯毯，海军蓝外缘、茜红主边与象牙色内框，中央八角金蓝青团花，四角六边饰，长边金菱短边青菱连续纹，两端本白流苏。静态模型，5 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 2100.0,
+            "y": 1660.0,
+            "z": 69.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/geometric-medallion-carpet/geometric-medallion-carpet.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/geometric-medallion-carpet/geometric-medallion-carpet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/geometric-medallion-carpet/geometric-medallion-carpet.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/geometric-medallion-carpet/geometric-medallion-carpet.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/geometric-medallion-carpet/geometric-medallion-carpet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 353020,
+            "fbx": 246444,
+            "obj": 685013,
+            "mtl": 1154
+          }
+        },
+        {
+          "id": "persian-carpet-weaving-workshop-pack/workshop-arched-doorway",
+          "packId": "persian-carpet-weaving-workshop-pack",
+          "packName": "波斯地毯编织工坊 3D 资产包",
+          "slug": "workshop-arched-doorway",
+          "name": "工坊拱门与瓷砖框",
+          "nameEn": "Workshop Arched Doorway with Tile Frame",
+          "description": "工坊拱门与瓷砖框（Workshop Arched Doorway with Tile Frame）：石灰抹面门垛承石砌半圆拱，门框贴青绿、钴蓝、白与金彩釉砖，石门槛上立微开的胡桃木双肚板门，黄铜门钮与铁合页，呈现波斯地毯工坊入口。静态模型，4 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；染灶炭火为自发光 KHR_materials_emissive_strength，染液、茶汤与玻璃为半透明 BLEND）",
+          "dimensions": {
+            "x": 1580.0,
+            "y": 360.0,
+            "z": 2750.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5136,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../persian-carpet-weaving-workshop-pack/models/workshop-arched-doorway/workshop-arched-doorway.png",
+          "formats": {
+            "glb": "../persian-carpet-weaving-workshop-pack/models/workshop-arched-doorway/workshop-arched-doorway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../persian-carpet-weaving-workshop-pack/models/workshop-arched-doorway/workshop-arched-doorway.fbx",
+            "obj": "../persian-carpet-weaving-workshop-pack/models/workshop-arched-doorway/workshop-arched-doorway.obj",
+            "mtl": "../persian-carpet-weaving-workshop-pack/models/workshop-arched-doorway/workshop-arched-doorway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 207916,
+            "fbx": 165724,
+            "obj": 386099,
+            "mtl": 2045
           }
         }
       ]
