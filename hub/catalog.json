@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:58:26.238586Z",
+  "generatedAt": "2026-12-21T21:02:51.388264Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 181,
-  "modelCount": 2668,
+  "packCount": 182,
+  "modelCount": 2684,
   "formatTotals": {
-    "glb": 2668,
+    "glb": 2684,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2386,
-    "obj": 2386
+    "fbx": 2402,
+    "obj": 2402
   },
   "packs": [
     {
@@ -104217,6 +104217,633 @@
             "fbx": 521932,
             "obj": 341907,
             "mtl": 3283
+          }
+        }
+      ]
+    },
+    {
+      "id": "moroccan-fez-leather-tannery-workshop-pack",
+      "name": "摩洛哥菲斯皮革染坊工坊包",
+      "nameEn": "Moroccan Fez Leather Tannery Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 05:01 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 120206,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/fez-honeycomb-lime-dye-pit-cluster",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "fez-honeycomb-lime-dye-pit-cluster",
+          "name": "菲斯蜂窝石灰染料圆池组",
+          "nameEn": "Fez Honeycomb Lime and Dye Pit Cluster",
+          "description": "菲斯蜂窝石灰染料圆池组（Fez Honeycomb Lime and Dye Pit Cluster）：石砌台面上蜂窝排布下沉陶土圆池，池内有石灰与番红花、靛蓝、石榴、罂粟染液，池沿搭着生皮与搅杆。静态模型，58 个部件、19 种 PBR 材质（含 0 种自发光）",
+          "category": "染池",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1840.0,
+            "y": 1640.0,
+            "z": 930.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8536,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/fez-honeycomb-lime-dye-pit-cluster.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/fez-honeycomb-lime-dye-pit-cluster/fez-honeycomb-lime-dye-pit-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/fez-honeycomb-lime-dye-pit-cluster/fez-honeycomb-lime-dye-pit-cluster.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/fez-honeycomb-lime-dye-pit-cluster/fez-honeycomb-lime-dye-pit-cluster.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/fez-honeycomb-lime-dye-pit-cluster/fez-honeycomb-lime-dye-pit-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 317964,
+            "fbx": 356924,
+            "obj": 640274,
+            "mtl": 3503
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/cedar-incline-hide-scraping-beam",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "cedar-incline-hide-scraping-beam",
+          "name": "倾斜拱形雪松刮皮凳",
+          "nameEn": "Inclined Cedar Hide Scraping Beam",
+          "description": "倾斜拱形雪松刮皮凳（Inclined Cedar Hide Scraping Beam）：倾斜拱形雪松刮皮梁架在木腿上，梁面铺生山羊皮，双柄弯刮刀搁在皮面，下层横撑另放备用刮刀。静态模型，19 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "刮皮",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1092.0,
+            "y": 655.0,
+            "z": 859.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11684,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/cedar-incline-hide-scraping-beam.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/cedar-incline-hide-scraping-beam/cedar-incline-hide-scraping-beam.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/cedar-incline-hide-scraping-beam/cedar-incline-hide-scraping-beam.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/cedar-incline-hide-scraping-beam/cedar-incline-hide-scraping-beam.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/cedar-incline-hide-scraping-beam/cedar-incline-hide-scraping-beam.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 300940,
+            "fbx": 304572,
+            "obj": 790294,
+            "mtl": 1139
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/open-air-goat-hide-drying-rack",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "open-air-goat-hide-drying-rack",
+          "name": "露天山羊皮晾晒绳架",
+          "nameEn": "Open-air Goat Hide Drying Rope Rack",
+          "description": "露天山羊皮晾晒绳架（Open-air Goat Hide Drying Rope Rack）：雪松木晾架前后横杆之间绷着麻绳，彩色与生山羊皮用木夹挂在绳上晾晒。静态模型，42 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 680.0,
+            "z": 1550.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/open-air-goat-hide-drying-rack.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/open-air-goat-hide-drying-rack/open-air-goat-hide-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/open-air-goat-hide-drying-rack/open-air-goat-hide-drying-rack.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/open-air-goat-hide-drying-rack/open-air-goat-hide-drying-rack.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/open-air-goat-hide-drying-rack/open-air-goat-hide-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 225160,
+            "fbx": 265228,
+            "obj": 514149,
+            "mtl": 2226
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/natural-dye-sack-copper-ladle-table",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "natural-dye-sack-copper-ladle-table",
+          "name": "天然染料麻袋铜舀勺台",
+          "nameEn": "Natural Dye Sack and Copper Ladle Table",
+          "description": "天然染料麻袋铜舀勺台（Natural Dye Sack and Copper Ladle Table）：雪松木台上摆着番红花、石榴皮、靛蓝与罂粟红染料麻袋，袋口露出染料，旁边有铜舀勺与陶罐。静态模型，42 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1299.0,
+            "y": 720.0,
+            "z": 1127.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4092,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/natural-dye-sack-copper-ladle-table.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/natural-dye-sack-copper-ladle-table/natural-dye-sack-copper-ladle-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/natural-dye-sack-copper-ladle-table/natural-dye-sack-copper-ladle-table.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/natural-dye-sack-copper-ladle-table/natural-dye-sack-copper-ladle-table.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/natural-dye-sack-copper-ladle-table/natural-dye-sack-copper-ladle-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 176984,
+            "fbx": 235628,
+            "obj": 312275,
+            "mtl": 2039
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/tall-clay-soak-jar-wooden-paddle",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "tall-clay-soak-jar-wooden-paddle",
+          "name": "高腰陶土浸泡瓮与木桨",
+          "nameEn": "Tall Clay Soak Jar with Wooden Paddle",
+          "description": "高腰陶土浸泡瓮与木桨（Tall Clay Soak Jar with Wooden Paddle）：高腰陶土瓮盛着石榴红浸液，木搅拌桨斜插瓮中，瓮沿搭着浸泡生皮，旁边另有小陶瓮。静态模型，8 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "浸泡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 820.0,
+            "y": 579.0,
+            "z": 1170.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4600,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/tall-clay-soak-jar-wooden-paddle.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/tall-clay-soak-jar-wooden-paddle/tall-clay-soak-jar-wooden-paddle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/tall-clay-soak-jar-wooden-paddle/tall-clay-soak-jar-wooden-paddle.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/tall-clay-soak-jar-wooden-paddle/tall-clay-soak-jar-wooden-paddle.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/tall-clay-soak-jar-wooden-paddle/tall-clay-soak-jar-wooden-paddle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 135416,
+            "fbx": 138412,
+            "obj": 316002,
+            "mtl": 1499
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/brass-rivet-leather-stitching-pony",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "brass-rivet-leather-stitching-pony",
+          "name": "黄铜铆钉缝皮木马夹钳",
+          "nameEn": "Brass Rivet Leather Stitching Pony",
+          "description": "黄铜铆钉缝皮木马夹钳（Brass Rivet Leather Stitching Pony）：摩洛哥缝皮木马带黄铜铆钉夹口，夹着绛红皮件，脚踏皮带连到地面踏板，座面放骨锥与蜡线轴。静态模型，22 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "缝制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 332.0,
+            "y": 640.0,
+            "z": 775.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/brass-rivet-leather-stitching-pony.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-rivet-leather-stitching-pony/brass-rivet-leather-stitching-pony.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-rivet-leather-stitching-pony/brass-rivet-leather-stitching-pony.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-rivet-leather-stitching-pony/brass-rivet-leather-stitching-pony.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-rivet-leather-stitching-pony/brass-rivet-leather-stitching-pony.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 271344,
+            "fbx": 299772,
+            "obj": 767186,
+            "mtl": 1501
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/hardwood-embossing-roller-tool-rack",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "hardwood-embossing-roller-tool-rack",
+          "name": "硬木压花滚轮工具架",
+          "nameEn": "Hardwood Embossing Roller Tool Rack",
+          "description": "硬木压花滚轮工具架（Hardwood Embossing Roller Tool Rack）：硬木工具架三层搁板上横放雕纹压花滚轮与木柄，底层立着黄铜压花印章。静态模型，89 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "压花",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 980.0,
+            "y": 360.0,
+            "z": 1175.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8532,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/hardwood-embossing-roller-tool-rack.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/hardwood-embossing-roller-tool-rack/hardwood-embossing-roller-tool-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/hardwood-embossing-roller-tool-rack/hardwood-embossing-roller-tool-rack.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/hardwood-embossing-roller-tool-rack/hardwood-embossing-roller-tool-rack.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/hardwood-embossing-roller-tool-rack/hardwood-embossing-roller-tool-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 361676,
+            "fbx": 439724,
+            "obj": 667285,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/marble-skiving-slab-crescent-knife",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "marble-skiving-slab-crescent-knife",
+          "name": "大理石削薄板与月牙刀",
+          "nameEn": "Marble Skiving Slab and Crescent Knife",
+          "description": "大理石削薄板与月牙刀（Marble Skiving Slab and Crescent Knife）：木座上铺大理石削薄板，板上放鞣制皮与削下的皮条，月牙刀搁在木刀座上，旁有阿甘油铜碟。静态模型，15 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "削薄",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 620.0,
+            "z": 221.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4432,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/marble-skiving-slab-crescent-knife.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/marble-skiving-slab-crescent-knife/marble-skiving-slab-crescent-knife.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/marble-skiving-slab-crescent-knife/marble-skiving-slab-crescent-knife.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/marble-skiving-slab-crescent-knife/marble-skiving-slab-crescent-knife.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/marble-skiving-slab-crescent-knife/marble-skiving-slab-crescent-knife.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 138896,
+            "fbx": 147948,
+            "obj": 304913,
+            "mtl": 2216
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/atlas-cedar-tanning-drum-vat",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "atlas-cedar-tanning-drum-vat",
+          "name": "阿特拉斯雪松鞣制大圆桶",
+          "nameEn": "Atlas Cedar Tanning Drum Vat",
+          "description": "阿特拉斯雪松鞣制大圆桶（Atlas Cedar Tanning Drum Vat）：雪松木鞣制大圆桶卧在木托架上，桶身箍着黄铜环，端面有摇柄，旁边陶桶装着树皮鞣料。静态模型，18 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "鞣制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1234.0,
+            "y": 777.0,
+            "z": 770.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10364,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/atlas-cedar-tanning-drum-vat.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/atlas-cedar-tanning-drum-vat/atlas-cedar-tanning-drum-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/atlas-cedar-tanning-drum-vat/atlas-cedar-tanning-drum-vat.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/atlas-cedar-tanning-drum-vat/atlas-cedar-tanning-drum-vat.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/atlas-cedar-tanning-drum-vat/atlas-cedar-tanning-drum-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 279608,
+            "fbx": 275388,
+            "obj": 703068,
+            "mtl": 1315
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/rolled-goatskin-vertical-cubby-rack",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "rolled-goatskin-vertical-cubby-rack",
+          "name": "多色山羊皮卷立式格架",
+          "nameEn": "Rolled Goatskin Vertical Cubby Rack",
+          "description": "多色山羊皮卷立式格架（Rolled Goatskin Vertical Cubby Rack）：立式木格架分层码放卷成筒的番红花、石榴红、靛蓝与本色山羊皮，每卷扎着麻绳。静态模型，73 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 380.0,
+            "z": 1425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5804,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/rolled-goatskin-vertical-cubby-rack.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/rolled-goatskin-vertical-cubby-rack/rolled-goatskin-vertical-cubby-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/rolled-goatskin-vertical-cubby-rack/rolled-goatskin-vertical-cubby-rack.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/rolled-goatskin-vertical-cubby-rack/rolled-goatskin-vertical-cubby-rack.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/rolled-goatskin-vertical-cubby-rack/rolled-goatskin-vertical-cubby-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 273408,
+            "fbx": 341900,
+            "obj": 455180,
+            "mtl": 2226
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/foot-dyeing-tub-stone-treadle",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "foot-dyeing-tub-stone-treadle",
+          "name": "脚踩染色木桶与石踏板",
+          "nameEn": "Foot Dyeing Tub and Stone Treadle",
+          "description": "脚踩染色木桶与石踏板（Foot Dyeing Tub and Stone Treadle）：矮雪松染色木桶盛着靛蓝染液，桶内有生皮与压皮木块，旁边是工匠站立的石踏板。静态模型，11 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 990.0,
+            "y": 802.0,
+            "z": 820.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7654,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/foot-dyeing-tub-stone-treadle.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/foot-dyeing-tub-stone-treadle/foot-dyeing-tub-stone-treadle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/foot-dyeing-tub-stone-treadle/foot-dyeing-tub-stone-treadle.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/foot-dyeing-tub-stone-treadle/foot-dyeing-tub-stone-treadle.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/foot-dyeing-tub-stone-treadle/foot-dyeing-tub-stone-treadle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 213152,
+            "fbx": 200828,
+            "obj": 513799,
+            "mtl": 1502
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/brass-filigree-fez-lantern-stand",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "brass-filigree-fez-lantern-stand",
+          "name": "黄铜镂空菲斯染坊吊灯架",
+          "nameEn": "Brass Filigree Fez Tannery Lantern Stand",
+          "description": "黄铜镂空菲斯染坊吊灯架（Brass Filigree Fez Tannery Lantern Stand）：黄铜立杆挑出弯臂，链环吊着镂空灯笼，灯罩内有暖色灯芯，底座落在地面。静态模型，44 个部件、3 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 584.0,
+            "y": 440.0,
+            "z": 1512.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 10880,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/brass-filigree-fez-lantern-stand.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-filigree-fez-lantern-stand/brass-filigree-fez-lantern-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-filigree-fez-lantern-stand/brass-filigree-fez-lantern-stand.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-filigree-fez-lantern-stand/brass-filigree-fez-lantern-stand.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/brass-filigree-fez-lantern-stand/brass-filigree-fez-lantern-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 357980,
+            "fbx": 352076,
+            "obj": 769718,
+            "mtl": 594
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/beeswax-argan-polish-copper-brazier",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "beeswax-argan-polish-copper-brazier",
+          "name": "蜂蜡阿甘油上光铜锅炭炉",
+          "nameEn": "Beeswax and Argan Polish Copper Brazier",
+          "description": "蜂蜡阿甘油上光铜锅炭炉（Beeswax and Argan Polish Copper Brazier）：石座炭炉上坐着铜锅，锅内融化蜂蜡，旁边有蜂蜡块、阿甘油瓶与擦拭皮布。静态模型，22 个部件、10 种 PBR 材质（含 1 种自发光）",
+          "category": "上光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 480.0,
+            "z": 508.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/beeswax-argan-polish-copper-brazier.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/beeswax-argan-polish-copper-brazier/beeswax-argan-polish-copper-brazier.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/beeswax-argan-polish-copper-brazier/beeswax-argan-polish-copper-brazier.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/beeswax-argan-polish-copper-brazier/beeswax-argan-polish-copper-brazier.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/beeswax-argan-polish-copper-brazier/beeswax-argan-polish-copper-brazier.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220532,
+            "fbx": 211980,
+            "obj": 483115,
+            "mtl": 1852
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/zellige-mosaic-hide-wash-trough",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "zellige-mosaic-hide-wash-trough",
+          "name": "几何马赛克洗皮石槽",
+          "nameEn": "Zellige Mosaic Hide Wash Trough",
+          "description": "几何马赛克洗皮石槽（Zellige Mosaic Hide Wash Trough）：石砌洗皮槽正面贴几何马赛克砖，槽内有清水与浸泡生皮，侧面有陶土出水口。静态模型，54 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "清洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1295.0,
+            "y": 840.0,
+            "z": 310.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4028,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/zellige-mosaic-hide-wash-trough.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/zellige-mosaic-hide-wash-trough/zellige-mosaic-hide-wash-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/zellige-mosaic-hide-wash-trough/zellige-mosaic-hide-wash-trough.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/zellige-mosaic-hide-wash-trough/zellige-mosaic-hide-wash-trough.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/zellige-mosaic-hide-wash-trough/zellige-mosaic-hide-wash-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 173900,
+            "fbx": 231516,
+            "obj": 279190,
+            "mtl": 1692
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/waxed-thread-bone-awl-tray",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "waxed-thread-bone-awl-tray",
+          "name": "缝线蜡绳与骨锥托盘",
+          "nameEn": "Waxed Thread and Bone Awl Tray",
+          "description": "缝线蜡绳与骨锥托盘（Waxed Thread and Bone Awl Tray）：雪松托盘里分格摆放彩色蜡线轴、骨锥、钢针铜碟与蜂蜡块。静态模型，32 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 725.0,
+            "y": 465.0,
+            "z": 89.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11128,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/waxed-thread-bone-awl-tray.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/waxed-thread-bone-awl-tray/waxed-thread-bone-awl-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/waxed-thread-bone-awl-tray/waxed-thread-bone-awl-tray.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/waxed-thread-bone-awl-tray/waxed-thread-bone-awl-tray.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/waxed-thread-bone-awl-tray/waxed-thread-bone-awl-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 329200,
+            "fbx": 355020,
+            "obj": 880134,
+            "mtl": 2398
+          }
+        },
+        {
+          "id": "moroccan-fez-leather-tannery-workshop-pack/babouche-waterskin-arched-niche-rack",
+          "packId": "moroccan-fez-leather-tannery-workshop-pack",
+          "packName": "摩洛哥菲斯皮革染坊工坊包",
+          "slug": "babouche-waterskin-arched-niche-rack",
+          "name": "拖鞋皮囊拱形壁龛架",
+          "nameEn": "Babouche and Waterskin Arched Niche Rack",
+          "description": "拖鞋皮囊拱形壁龛架（Babouche and Waterskin Arched Niche Rack）：陶土拱形壁龛内三层木搁板陈列彩色摩洛哥拖鞋，顶层放皮囊与小皮袋。静态模型，40 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炭火为自发光，染液与水面为半透明）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 430.0,
+            "z": 1490.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4880,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../moroccan-fez-leather-tannery-workshop-pack/previews/babouche-waterskin-arched-niche-rack.png",
+          "formats": {
+            "glb": "../moroccan-fez-leather-tannery-workshop-pack/models/babouche-waterskin-arched-niche-rack/babouche-waterskin-arched-niche-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../moroccan-fez-leather-tannery-workshop-pack/models/babouche-waterskin-arched-niche-rack/babouche-waterskin-arched-niche-rack.fbx",
+            "obj": "../moroccan-fez-leather-tannery-workshop-pack/models/babouche-waterskin-arched-niche-rack/babouche-waterskin-arched-niche-rack.obj",
+            "mtl": "../moroccan-fez-leather-tannery-workshop-pack/models/babouche-waterskin-arched-niche-rack/babouche-waterskin-arched-niche-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 184144,
+            "fbx": 245740,
+            "obj": 396954,
+            "mtl": 2229
           }
         }
       ]
