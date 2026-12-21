@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T20:32:04.583822Z",
+  "generatedAt": "2026-12-21T20:33:15.486365Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 178,
-  "modelCount": 2620,
+  "packCount": 180,
+  "modelCount": 2652,
   "formatTotals": {
-    "glb": 2620,
+    "glb": 2652,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2338,
-    "obj": 2338
+    "fbx": 2370,
+    "obj": 2370
   },
   "packs": [
     {
@@ -101709,6 +101709,1260 @@
             "fbx": 616716,
             "obj": 975170,
             "mtl": 2032
+          }
+        }
+      ]
+    },
+    {
+      "id": "indonesian-batik-wax-dyeing-workshop-pack",
+      "name": "印尼蜡染巴迪克工坊包",
+      "nameEn": "Indonesian Batik Wax-Resist Dyeing Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:09 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 59636,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/gawangan-draped-batik-frame",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "gawangan-draped-batik-frame",
+          "name": "加旺岸垂布木架",
+          "nameEn": "Gawangan Draped Batik Cloth Frame",
+          "description": "加旺岸垂布木架（Gawangan Draped Batik Cloth Frame）：柚木加旺岸画架两侧立柱与斜撑落地，竹横杆上垂挂米白棉布，布面有靛蓝与苏刚色蜡染条带和蜡点。静态模型，30 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "画架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1540.0,
+            "y": 661.9,
+            "z": 1496.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5836,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/gawangan-draped-batik-frame/gawangan-draped-batik-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 193792,
+            "fbx": 221676,
+            "obj": 403139,
+            "mtl": 2568
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/anglo-wajan-canting-station",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "anglo-wajan-canting-station",
+          "name": "安洛炭炉与铜蜡锅工位",
+          "nameEn": "Anglo Brazier and Wajan Wax Station",
+          "description": "安洛炭炉与铜蜡锅工位（Anglo Brazier and Wajan Wax Station）：木托盘上坐着陶土安洛炭炉，炉内炭块与余烬，铜蜡锅坐在炉口盛着熔蜡，右侧笔座插着三支黄铜 canting 蜡笔，旁有蜂蜡与达玛树脂块。静态模型，37 个部件、14 种 PBR 材质（含 1 种自发光）",
+          "category": "熔蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 290.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3428,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/anglo-wajan-canting-station/anglo-wajan-canting-station.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 158520,
+            "fbx": 182028,
+            "obj": 261175,
+            "mtl": 2572
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/tiered-bamboo-canting-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "tiered-bamboo-canting-rack",
+          "name": "三层竹制蜡笔架",
+          "nameEn": "Tiered Bamboo Canting Pen Rack",
+          "description": "三层竹制蜡笔架（Tiered Bamboo Canting Pen Rack）：竹木三层笔架立在木底座上，每层插孔坐着黄铜 canting 蜡染笔，竹柄朝上、铜嘴朝下。静态模型，72 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 520.0,
+            "y": 297.3,
+            "z": 695.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/tiered-bamboo-canting-rack/tiered-bamboo-canting-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 218380,
+            "fbx": 283148,
+            "obj": 354155,
+            "mtl": 1319
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/copper-cap-stamp-display-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "copper-cap-stamp-display-rack",
+          "name": "铜 cap 印模展示架",
+          "nameEn": "Copper Cap Batik Stamp Display Rack",
+          "description": "铜 cap 印模展示架（Copper Cap Batik Stamp Display Rack）：柚木三层展示架靠背落地，每层摆放三枚带木柄的紫铜 cap 印模，顶沿有黄铜铭牌。静态模型，81 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "展示架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1010.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/copper-cap-stamp-display-rack/copper-cap-stamp-display-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 197676,
+            "fbx": 264604,
+            "obj": 264896,
+            "mtl": 954
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/padded-cap-stamping-table",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "padded-cap-stamping-table",
+          "name": "软垫 cap 印花工作台",
+          "nameEn": "Padded Cap Batik Stamping Table",
+          "description": "软垫 cap 印花工作台（Padded Cap Batik Stamping Table）：柚木工作台铺深色软垫，台上有待印棉布、铜蜡盘与坐在蜡液中的 cap 印模，下层搁板收着备用布。静态模型，30 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1320.0,
+            "y": 760.0,
+            "z": 1020.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3448,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/padded-cap-stamping-table/padded-cap-stamping-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 127652,
+            "fbx": 142060,
+            "obj": 217082,
+            "mtl": 2024
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/indigo-soga-dye-vat-pair",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "indigo-soga-dye-vat-pair",
+          "name": "靛蓝与苏刚染缸对",
+          "nameEn": "Indigo and Soga Dye Vat Pair",
+          "description": "靛蓝与苏刚染缸对（Indigo and Soga Dye Vat Pair）：木平台上并排放着两口陶缸，左缸靛蓝染液、右缸苏刚染液，木桨斜靠缸沿浸入染液，前方搁着铜勺。静态模型，14 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 780.0,
+            "z": 917.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4244,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/indigo-soga-dye-vat-pair/indigo-soga-dye-vat-pair.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 132944,
+            "fbx": 140076,
+            "obj": 276792,
+            "mtl": 1850
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/kuali-wax-boil-hearth",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "kuali-wax-boil-hearth",
+          "name": "砖灶煮蜡脱蜡锅",
+          "nameEn": "Kuali Wax-Removal Boiling Hearth",
+          "description": "砖灶煮蜡脱蜡锅（Kuali Wax-Removal Boiling Hearth）：红砖灶膛内可见炭火，铁锅坐在灶口煮着热水，竹杆横在锅沿，苏刚色蜡染布搭在杆上准备脱蜡。静态模型，88 个部件、12 种 PBR 材质（含 1 种自发光）",
+          "category": "脱蜡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 818.0,
+            "z": 673.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3420,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/kuali-wax-boil-hearth/kuali-wax-boil-hearth.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209048,
+            "fbx": 295164,
+            "obj": 263136,
+            "mtl": 2208
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/beeswax-damar-storage-crate",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "beeswax-damar-storage-crate",
+          "name": "蜂蜡与达玛树脂木箱",
+          "nameEn": "Beeswax and Damar Resin Storage Crate",
+          "description": "蜂蜡与达玛树脂木箱（Beeswax and Damar Resin Storage Crate）：柚木箱开盖斜靠后沿，箱内码放琥珀色蜂蜡块与半透明达玛树脂块，竹铲搁在蜡块上，两侧有麻绳提手。静态模型，21 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 860.0,
+            "y": 699.0,
+            "z": 668.9,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/beeswax-damar-storage-crate/beeswax-damar-storage-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 109960,
+            "fbx": 116988,
+            "obj": 199571,
+            "mtl": 1663
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-rinse-drip-trough",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-rinse-drip-trough",
+          "name": "竹制漂洗滴水槽",
+          "nameEn": "Bamboo Cloth-Rinsing Drip Trough",
+          "description": "竹制漂洗滴水槽（Bamboo Cloth-Rinsing Drip Trough）：木支架上架着竹制水槽，槽内有清水，靛蓝蜡染布搭在槽沿向下滴水，地面接水木盘承接水洼。静态模型，17 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "漂洗",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 670.0,
+            "z": 730.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3468,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-rinse-drip-trough/bamboo-rinse-drip-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 107840,
+            "fbx": 115180,
+            "obj": 205588,
+            "mtl": 1857
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/bamboo-sarong-drying-rack",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "bamboo-sarong-drying-rack",
+          "name": "竹竿纱笼晾晒架",
+          "nameEn": "Bamboo Sarong Drying Pole Rack",
+          "description": "竹竿纱笼晾晒架（Bamboo Sarong Drying Pole Rack）：高竹晾架两侧立柱落地，三根横竿上分别搭着靛蓝、苏刚与米色花纹纱笼，布面垂落并贴住竹竿。静态模型，18 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1800.0,
+            "y": 762.2,
+            "z": 1750.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3756,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/bamboo-sarong-drying-rack/bamboo-sarong-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116196,
+            "fbx": 144268,
+            "obj": 248249,
+            "mtl": 1680
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/pattern-tracing-lightbox-desk",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "pattern-tracing-lightbox-desk",
+          "name": "描样玻璃灯箱书桌",
+          "nameEn": "Pattern-Tracing Glass Lightbox Desk",
+          "description": "描样玻璃灯箱书桌（Pattern-Tracing Glass Lightbox Desk）：柚木书桌嵌着发光玻璃灯箱，台上铺描图纸与墨线花样，旁有竹尺、铅笔与靛蓝墨碟，下层放描样本。静态模型，23 个部件、11 种 PBR 材质（含 1 种自发光）",
+          "category": "描样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1240.0,
+            "y": 740.0,
+            "z": 799.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3400,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/pattern-tracing-lightbox-desk/pattern-tracing-lightbox-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 112908,
+            "fbx": 123276,
+            "obj": 202211,
+            "mtl": 2025
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/javanese-stool-pandan-mat-set",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "javanese-stool-pandan-mat-set",
+          "name": "爪哇矮凳与露兜席组",
+          "nameEn": "Javanese Stool and Pandan Mat Set",
+          "description": "爪哇矮凳与露兜席组（Javanese Stool and Pandan Mat Set）：露兜编织席铺地，矮柚木凳坐在席上，席面放着铜蜡碟、折叠蜡染布与一支 canting 蜡笔。静态模型，37 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "工位",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 950.0,
+            "y": 700.0,
+            "z": 340.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/javanese-stool-pandan-mat-set/javanese-stool-pandan-mat-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 140012,
+            "fbx": 162668,
+            "obj": 224605,
+            "mtl": 2388
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/soga-turmeric-apothecary-shelf",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "soga-turmeric-apothecary-shelf",
+          "name": "苏刚姜黄染料药柜架",
+          "nameEn": "Soga Bark and Turmeric Dye Apothecary Shelf",
+          "description": "苏刚姜黄染料药柜架（Soga Bark and Turmeric Dye Apothecary Shelf）：四层柚木药柜架摆满陶罐，罐中可见苏刚树皮、姜黄、靛蓝等染料，每层前方有敞口树皮碗。静态模型，66 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 380.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3416,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/soga-turmeric-apothecary-shelf/soga-turmeric-apothecary-shelf.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 187900,
+            "fbx": 235548,
+            "obj": 264333,
+            "mtl": 2210
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/cloth-pressing-folding-bench",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "cloth-pressing-folding-bench",
+          "name": "压布折叠工作台",
+          "nameEn": "Cloth-Pressing and Folding Workbench",
+          "description": "压布折叠工作台（Cloth-Pressing and Folding Workbench）：厚柚木工作台上叠着折叠蜡染布，右侧木压板与铁螺杆压住布匹，下层搁着白坯布卷。静态模型，22 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "整理",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1440.0,
+            "y": 820.0,
+            "z": 1148.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/cloth-pressing-folding-bench/cloth-pressing-folding-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 113844,
+            "fbx": 121644,
+            "obj": 208401,
+            "mtl": 2027
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/batik-sarong-kain-display-stand",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "batik-sarong-kain-display-stand",
+          "name": "纱笼与长布展示架",
+          "nameEn": "Batik Sarong and Kain Panjang Display Stand",
+          "description": "纱笼与长布展示架（Batik Sarong and Kain Panjang Display Stand）：柚木展示架横杆前后分别垂挂靛蓝纱笼与苏刚长布，底座搁板上放着折叠成品布，前方有黄铜铭牌。静态模型，16 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 360.0,
+            "z": 1520.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3520,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/batik-sarong-kain-display-stand/batik-sarong-kain-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 116784,
+            "fbx": 127228,
+            "obj": 232228,
+            "mtl": 1851
+          }
+        },
+        {
+          "id": "indonesian-batik-wax-dyeing-workshop-pack/mori-cotton-bolt-cabinet",
+          "packId": "indonesian-batik-wax-dyeing-workshop-pack",
+          "packName": "印尼蜡染巴迪克工坊包",
+          "slug": "mori-cotton-bolt-cabinet",
+          "name": "白坯棉布卷储柜",
+          "nameEn": "Rolled Mori Cotton Bolt Storage Cabinet",
+          "description": "白坯棉布卷储柜（Rolled Mori Cotton Bolt Storage Cabinet）：柚木储柜双门打开，四层搁板上横放白坯 mori 棉布卷，布卷套在竹芯上并贴住搁板。静态模型，40 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "仓储",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；炉火与灯箱为自发光，达玛树脂、染液、玻璃与清水为半透明）",
+          "dimensions": {
+            "x": 1517.6,
+            "y": 797.3,
+            "z": 1320.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3456,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.png",
+          "formats": {
+            "glb": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.fbx",
+            "obj": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.obj",
+            "mtl": "../indonesian-batik-wax-dyeing-workshop-pack/models/mori-cotton-bolt-cabinet/mori-cotton-bolt-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 149020,
+            "fbx": 168236,
+            "obj": 239083,
+            "mtl": 1308
+          }
+        }
+      ]
+    },
+    {
+      "id": "egyptian-papyrus-making-scribe-workshop-pack",
+      "name": "埃及纸莎草造纸与书吏工坊包",
+      "nameEn": "Egyptian Papyrus Making and Scribe Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 04:24 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 74852,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-papyrus-reed-soaking-trough",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-papyrus-reed-soaking-trough",
+          "name": "尼罗河纸莎草芦苇浸泡石槽",
+          "nameEn": "Nile Papyrus Reed Soaking Trough",
+          "description": "尼罗河纸莎草芦苇浸泡石槽（Nile Papyrus Reed Soaking Trough）：砂岩浸泡石槽架在四只石脚上，槽内蓄水并横卧青绿纸莎草茎，槽沿搁着木桨，侧台另放一捆晒干芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "浸泡",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1510.0,
+            "y": 940.0,
+            "z": 617.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5648,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-papyrus-reed-soaking-trough/nile-papyrus-reed-soaking-trough.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 358340,
+            "fbx": 297340,
+            "obj": 541052,
+            "mtl": 2230
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-strip-weave-press-frame",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-strip-weave-press-frame",
+          "name": "纸莎草条交错编织压制木框",
+          "nameEn": "Papyrus Strip Weave Press Frame",
+          "description": "纸莎草条交错编织压制木框（Papyrus Strip Weave Press Frame）：雪松木框上交错铺着金黄与青绿纸莎草条，压板上压着两块砂岩重石，四角打入木楔。静态模型，35 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1120.0,
+            "y": 660.0,
+            "z": 816.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6580,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-strip-weave-press-frame/papyrus-strip-weave-press-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 462928,
+            "fbx": 241484,
+            "obj": 629339,
+            "mtl": 1702
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/twin-screw-stone-paper-press",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "twin-screw-stone-paper-press",
+          "name": "双螺杆重石压纸机",
+          "nameEn": "Twin-Screw Stone Paper Press",
+          "description": "双螺杆重石压纸机（Twin-Screw Stone Paper Press）：双螺杆木压机立在石座上，黄铜螺母与横柄压住上压板，板上叠放砂岩重石，底座旁另放备用纸页。静态模型，40 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "压制",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 720.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7200,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/twin-screw-stone-paper-press/twin-screw-stone-paper-press.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 340572,
+            "fbx": 276012,
+            "obj": 665110,
+            "mtl": 1514
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/river-pebble-ivory-burnish-table",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "river-pebble-ivory-burnish-table",
+          "name": "河卵石象牙抛光磨纸台",
+          "nameEn": "River Pebble and Ivory Burnishing Table",
+          "description": "河卵石象牙抛光磨纸台（River Pebble and Ivory Burnishing Table）：砂岩台面上铺着纸莎草纸，光滑河卵石与象牙磨棒压在纸面，下层搁板放备用卵石、亚麻垫与纸页。静态模型，24 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1280.0,
+            "y": 740.0,
+            "z": 843.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4212,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/river-pebble-ivory-burnish-table/river-pebble-ivory-burnish-table.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252980,
+            "fbx": 172876,
+            "obj": 392083,
+            "mtl": 1872
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-painted-writing-desk",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-painted-writing-desk",
+          "name": "书吏低矮彩绘木写字台",
+          "nameEn": "Scribe Painted Writing Desk",
+          "description": "书吏低矮彩绘木写字台（Scribe Painted Writing Desk）：低矮彩绘雪松写字台上有芦苇笔槽、纸莎草纸、黑红墨块与水盂，下层搁着卷轴与亚麻布。静态模型，34 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "书写",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 680.0,
+            "z": 425.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5016,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-painted-writing-desk/scribe-painted-writing-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 341812,
+            "fbx": 217372,
+            "obj": 474934,
+            "mtl": 2763
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/mineral-ink-grinding-slab-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "mineral-ink-grinding-slab-rack",
+          "name": "黑红矿物墨研石板与墨块架",
+          "nameEn": "Black and Red Mineral Ink Grinding Slab Rack",
+          "description": "黑红矿物墨研石板与墨块架（Black and Red Mineral Ink Grinding Slab Rack）：木座上嵌着研墨石板与研杵，旁侧双柱墨块架分层摆放黑墨与红赭墨块，底座上有水盂与亚麻擦布。静态模型，24 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "研墨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 920.0,
+            "y": 580.0,
+            "z": 491.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/mineral-ink-grinding-slab-rack/mineral-ink-grinding-slab-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 252824,
+            "fbx": 160492,
+            "obj": 344426,
+            "mtl": 2034
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/reed-pen-cutter-water-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "reed-pen-cutter-water-stand",
+          "name": "芦苇笔削切与水盂托架",
+          "nameEn": "Reed Pen Cutter and Water Pot Stand",
+          "description": "芦苇笔削切与水盂托架（Reed Pen Cutter and Water Pot Stand）：托架底座上放着削笔木板、黄铜小刀与陶水盂，立柱横杆用绳环挂着削好的芦苇笔。静态模型，38 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 430.0,
+            "z": 545.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/reed-pen-cutter-water-stand/reed-pen-cutter-water-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237064,
+            "fbx": 204540,
+            "obj": 350890,
+            "mtl": 2762
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-scroll-jar-storage-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-scroll-jar-storage-stand",
+          "name": "成品纸莎草卷轴存放瓮与立架",
+          "nameEn": "Papyrus Scroll Jar Storage Stand",
+          "description": "成品纸莎草卷轴存放瓮与立架（Papyrus Scroll Jar Storage Stand）：双层雪松立架上摆着五只泥陶存放瓮，瓮内竖放成品卷轴，彩绘瓮盖与黄铜钮一一对应。静态模型，49 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "存放",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1160.0,
+            "y": 460.0,
+            "z": 1140.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5792,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-scroll-jar-storage-stand/papyrus-scroll-jar-storage-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324792,
+            "fbx": 268812,
+            "obj": 551342,
+            "mtl": 2239
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/hieroglyph-pigment-shell-bowl-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "hieroglyph-pigment-shell-bowl-rack",
+          "name": "象形文字彩绘颜料贝壳陶钵阶梯架",
+          "nameEn": "Hieroglyph Pigment Shell and Bowl Step Rack",
+          "description": "象形文字彩绘颜料贝壳陶钵阶梯架（Hieroglyph Pigment Shell and Bowl Step Rack）：三层阶梯木架上交替摆放陶钵与贝壳，盛着青金石、孔雀石、红赭与黑墨，背板挂着象形文字色牌。静态模型，38 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "颜料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 420.0,
+            "z": 840.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4288,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/hieroglyph-pigment-shell-bowl-rack/hieroglyph-pigment-shell-bowl-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 237548,
+            "fbx": 210924,
+            "obj": 397055,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/horizontal-reed-mat-drying-rack",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "horizontal-reed-mat-drying-rack",
+          "name": "水平晾晒芦苇编帘架",
+          "nameEn": "Horizontal Reed Mat Drying Rack",
+          "description": "水平晾晒芦苇编帘架（Horizontal Reed Mat Drying Rack）：水平木架上绷着芦苇编帘，帘面摊着两张晾晒纸莎草纸并用河卵石压角，下横杆另搁一捆备用芦苇。静态模型，58 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 655.0,
+            "z": 886.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3692,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/horizontal-reed-mat-drying-rack/horizontal-reed-mat-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 268932,
+            "fbx": 256252,
+            "obj": 354955,
+            "mtl": 2231
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/nile-clay-water-jar-ladle",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "nile-clay-water-jar-ladle",
+          "name": "尼罗河泥陶水罐与木勺",
+          "nameEn": "Nile Clay Water Jar and Wooden Ladle",
+          "description": "尼罗河泥陶水罐与木勺（Nile Clay Water Jar and Wooden Ladle）：木托盘上立着彩绘泥陶水罐，木勺搁在罐口，旁边有小水杯与一团备用泥料。静态模型，26 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "用水",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 520.0,
+            "z": 603.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3672,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/nile-clay-water-jar-ladle/nile-clay-water-jar-ladle.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 169640,
+            "fbx": 170444,
+            "obj": 330927,
+            "mtl": 2043
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/papyrus-stem-bundle-standing-barrel",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "papyrus-stem-bundle-standing-barrel",
+          "name": "纸莎草原茎捆扎立桶",
+          "nameEn": "Papyrus Stem Bundle Standing Barrel",
+          "description": "纸莎草原茎捆扎立桶（Papyrus Stem Bundle Standing Barrel）：黄铜箍木桶里竖插成捆青绿纸莎草原茎，茎顶有伞状花序，麻绳上下捆扎，桶侧木座放着割茎刀。静态模型，146 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 771.0,
+            "y": 602.0,
+            "z": 1362.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6192,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/papyrus-stem-bundle-standing-barrel/papyrus-stem-bundle-standing-barrel.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 371220,
+            "fbx": 548844,
+            "obj": 612543,
+            "mtl": 1505
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/scribe-folding-stool-linen-cushion",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "scribe-folding-stool-linen-cushion",
+          "name": "书吏折叠木凳与亚麻坐垫",
+          "nameEn": "Scribe Folding Stool with Linen Cushion",
+          "description": "书吏折叠木凳与亚麻坐垫（Scribe Folding Stool with Linen Cushion）：交叉折叠雪松木凳以黄铜轴连接，座面铺亚麻坐垫与赭色彩带，垫上放着小布囊。静态模型，23 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 540.0,
+            "y": 348.5,
+            "z": 633.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3900,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/scribe-folding-stool-linen-cushion/scribe-folding-stool-linen-cushion.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 251420,
+            "fbx": 161612,
+            "obj": 360148,
+            "mtl": 1491
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/cylinder-seal-beeswax-box",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "cylinder-seal-beeswax-box",
+          "name": "滚筒印章与蜂蜡封缄盒",
+          "nameEn": "Cylinder Seal and Beeswax Sealing Box",
+          "description": "滚筒印章与蜂蜡封缄盒（Cylinder Seal and Beeswax Sealing Box）：雪松封缄盒内衬亚麻托盘，摆着三枚彩石滚筒印章、蜂蜡块与麻绳，盒侧陶碟盛着软蜡。静态模型，31 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "封缄",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 680.0,
+            "y": 390.0,
+            "z": 211.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4164,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/cylinder-seal-beeswax-box/cylinder-seal-beeswax-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270476,
+            "fbx": 192124,
+            "obj": 389333,
+            "mtl": 2577
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/painted-lotus-capital-lamp-stand",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "painted-lotus-capital-lamp-stand",
+          "name": "彩绘莲花柱头工坊灯台",
+          "nameEn": "Painted Lotus Capital Workshop Lamp Stand",
+          "description": "彩绘莲花柱头工坊灯台（Painted Lotus Capital Workshop Lamp Stand）：砂岩柱身绘有青金、红赭与孔雀石环带，莲花柱头上托着陶油灯与火苗，柱础旁放着备用油罐。静态模型，36 个部件、13 种 PBR 材质（含 1 种自发光）",
+          "category": "照明",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 420.0,
+            "y": 420.0,
+            "z": 1129.2,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/painted-lotus-capital-lamp-stand/painted-lotus-capital-lamp-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 165496,
+            "fbx": 200396,
+            "obj": 322439,
+            "mtl": 2405
+          }
+        },
+        {
+          "id": "egyptian-papyrus-making-scribe-workshop-pack/finished-scroll-display-ramp",
+          "packId": "egyptian-papyrus-making-scribe-workshop-pack",
+          "packName": "埃及纸莎草造纸与书吏工坊包",
+          "slug": "finished-scroll-display-ramp",
+          "name": "成品长卷展示斜坡台",
+          "nameEn": "Finished Scroll Display Ramp",
+          "description": "成品长卷展示斜坡台（Finished Scroll Display Ramp）：斜坡展台上展开成品纸莎草长卷，两端卷轴与河卵石压纸，台前有象形文字铭牌。静态模型，45 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1200.0,
+            "y": 620.0,
+            "z": 377.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3524,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.png",
+          "formats": {
+            "glb": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.fbx",
+            "obj": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.obj",
+            "mtl": "../egyptian-papyrus-making-scribe-workshop-pack/models/finished-scroll-display-ramp/finished-scroll-display-ramp.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 263400,
+            "fbx": 218572,
+            "obj": 338157,
+            "mtl": 2226
           }
         }
       ]
