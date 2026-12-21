@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T16:46:01.133Z",
+  "generatedAt": "2026-12-21T16:57:25.149Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 164,
-  "modelCount": 2396,
+  "packCount": 165,
+  "modelCount": 2412,
   "formatTotals": {
-    "glb": 2396,
+    "glb": 2412,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2114,
-    "obj": 2114
+    "fbx": 2130,
+    "obj": 2130
   },
   "packs": [
     {
@@ -93558,6 +93558,633 @@
             "fbx": 182396,
             "obj": 264657,
             "mtl": 2400
+          }
+        }
+      ]
+    },
+    {
+      "id": "peruvian-andean-weaving-workshop-pack",
+      "name": "秘鲁安第斯织布工坊 3D 资产包",
+      "nameEn": "Peruvian Andean Weaving Workshop 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 00:57 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 74552,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/backstrap-loom-frame",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "backstrap-loom-frame",
+          "name": "腰织机架",
+          "nameEn": "Backstrap Loom Frame",
+          "description": "腰织机架（Backstrap Loom Frame）：木架撑起安第斯腰织机，上下经轴之间绷着米色经线，下方已织出红底几何彩条，旁有综杆、分经棍、腰带来与毛线球。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "织机",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1360.0,
+            "y": 380.0,
+            "z": 855.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3224,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/backstrap-loom-frame/backstrap-loom-frame.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/backstrap-loom-frame/backstrap-loom-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/backstrap-loom-frame/backstrap-loom-frame.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/backstrap-loom-frame/backstrap-loom-frame.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/backstrap-loom-frame/backstrap-loom-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 231732,
+            "fbx": 112156,
+            "obj": 269156,
+            "mtl": 2234
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/hand-crank-spinning-frame",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "hand-crank-spinning-frame",
+          "name": "手摇纺纱架",
+          "nameEn": "Hand-crank Spinning Frame",
+          "description": "手摇纺纱架（Hand-crank Spinning Frame）：木制手摇纺纱架带辐条纺轮、摇柄、锭翼与米色纱管，底座旁放羊驼原毛与赭色毛线球。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "纺纱",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 722.0,
+            "y": 365.0,
+            "z": 810.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3068,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/hand-crank-spinning-frame/hand-crank-spinning-frame.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/hand-crank-spinning-frame/hand-crank-spinning-frame.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/hand-crank-spinning-frame/hand-crank-spinning-frame.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/hand-crank-spinning-frame/hand-crank-spinning-frame.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/hand-crank-spinning-frame/hand-crank-spinning-frame.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226088,
+            "fbx": 109724,
+            "obj": 255638,
+            "mtl": 1671
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/alpaca-raw-wool-basket",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "alpaca-raw-wool-basket",
+          "name": "羊驼毛原毛筐",
+          "nameEn": "Alpaca Raw Wool Basket",
+          "description": "羊驼毛原毛筐（Alpaca Raw Wool Basket）：圆口木筐用绳箍加固，筐内堆着乳白、棕褐与黑色羊驼原毛，上方有绳提手。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "原料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 690.0,
+            "y": 690.0,
+            "z": 814.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3052,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 220896,
+            "fbx": 94588,
+            "obj": 235893,
+            "mtl": 1490
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/natural-dye-clay-boiler",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "natural-dye-clay-boiler",
+          "name": "天然染色陶锅炉",
+          "nameEn": "Natural Dye Clay Boiler",
+          "description": "天然染色陶锅炉（Natural Dye Clay Boiler）：土坯灶上坐着陶锅，锅内是半透明胭脂红染液，灶口透出炉火，旁有木柴、搅棒与胭脂虫小碟。静态模型，7 个部件、12 种 PBR 材质（含 2 种自发光）",
+          "category": "染色",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1082.3,
+            "y": 661.2,
+            "z": 974.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3408,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/natural-dye-clay-boiler/natural-dye-clay-boiler.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/natural-dye-clay-boiler/natural-dye-clay-boiler.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/natural-dye-clay-boiler/natural-dye-clay-boiler.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/natural-dye-clay-boiler/natural-dye-clay-boiler.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/natural-dye-clay-boiler/natural-dye-clay-boiler.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 226752,
+            "fbx": 106732,
+            "obj": 290279,
+            "mtl": 2197
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/cochineal-plant-dye-jar-set",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "cochineal-plant-dye-jar-set",
+          "name": "胭脂虫与植物染料罐组",
+          "nameEn": "Cochineal and Plant Dye Jar Set",
+          "description": "胭脂虫与植物染料罐组（Cochineal and Plant Dye Jar Set）：木托盘上排列八只陶罐，分盛胭脂虫、靛蓝、植物黄、绿、橙、媒染剂与紫红染料，中央小碟放着胭脂虫。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "染料",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 867.6,
+            "y": 535.0,
+            "z": 228.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4708,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 331660,
+            "fbx": 131644,
+            "obj": 372685,
+            "mtl": 2228
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/colored-yarn-drying-rack",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "colored-yarn-drying-rack",
+          "name": "彩线晾晒架",
+          "nameEn": "Colored Yarn Drying Rack",
+          "description": "彩线晾晒架（Colored Yarn Drying Rack）：双柱木晾架上下两层横杆挂满红、橙、金、绿、靛、紫等染色毛线绞。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "晾晒",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1680.0,
+            "y": 280.0,
+            "z": 1560.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6516,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-drying-rack/colored-yarn-drying-rack.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-drying-rack/colored-yarn-drying-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-drying-rack/colored-yarn-drying-rack.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-drying-rack/colored-yarn-drying-rack.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-drying-rack/colored-yarn-drying-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 429212,
+            "fbx": 157772,
+            "obj": 508815,
+            "mtl": 2789
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/winding-shuttle-tool-box",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "winding-shuttle-tool-box",
+          "name": "绕线木梭与工具盒",
+          "nameEn": "Winding Shuttle and Tool Box",
+          "description": "绕线木梭与工具盒（Winding Shuttle and Tool Box）：打开的木工具盒内放绕线木梭、彩线纡管、骨挑、压线板、铁针与毛线球。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "工具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 620.0,
+            "y": 504.5,
+            "z": 315.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3752,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/winding-shuttle-tool-box/winding-shuttle-tool-box.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/winding-shuttle-tool-box/winding-shuttle-tool-box.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/winding-shuttle-tool-box/winding-shuttle-tool-box.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/winding-shuttle-tool-box/winding-shuttle-tool-box.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/winding-shuttle-tool-box/winding-shuttle-tool-box.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 250620,
+            "fbx": 112332,
+            "obj": 321757,
+            "mtl": 2591
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/colored-yarn-ball-rack",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "colored-yarn-ball-rack",
+          "name": "彩绒毛线球架",
+          "nameEn": "Colored Yarn Ball Rack",
+          "description": "彩绒毛线球架（Colored Yarn Ball Rack）：三层木架摆着十五只安第斯彩绒毛线球，覆盖红、橙、金、绿、靛、紫与原毛色。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "线架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 320.0,
+            "z": 1225.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 11484,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-ball-rack/colored-yarn-ball-rack.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-ball-rack/colored-yarn-ball-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-ball-rack/colored-yarn-ball-rack.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-ball-rack/colored-yarn-ball-rack.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-ball-rack/colored-yarn-ball-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 814584,
+            "fbx": 288124,
+            "obj": 886828,
+            "mtl": 2789
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/weaver-low-work-stool",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "weaver-low-work-stool",
+          "name": "织布低矮工作凳",
+          "nameEn": "Weaver Low Work Stool",
+          "description": "织布低矮工作凳（Weaver Low Work Stool）：四腿矮木凳铺着红底几何纹软垫，旁有线筐、毛线球与脚垫。静态模型，6 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "坐具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 812.0,
+            "y": 420.0,
+            "z": 423.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4668,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/weaver-low-work-stool/weaver-low-work-stool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 339940,
+            "fbx": 155916,
+            "obj": 381682,
+            "mtl": 2410
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/andean-geometric-tapestry-stand",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "andean-geometric-tapestry-stand",
+          "name": "安第斯几何纹挂毯架",
+          "nameEn": "Andean Geometric Tapestry Stand",
+          "description": "安第斯几何纹挂毯架（Andean Geometric Tapestry Stand）：立式木架悬挂米色挂毯，毯面是红、金、靛、绿等几何横条与菱形，下沿有流苏。静态模型，2 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1220.0,
+            "y": 275.0,
+            "z": 1575.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4512,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 317000,
+            "fbx": 131452,
+            "obj": 394550,
+            "mtl": 2968
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/handmade-poncho-display-stand",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "handmade-poncho-display-stand",
+          "name": "手工斗篷展示架",
+          "nameEn": "Handmade Poncho Display Stand",
+          "description": "手工斗篷展示架（Handmade Poncho Display Stand）：十字木展示架挂着红底彩条手工斗篷，领口开衩，下摆有金色流苏。静态模型，3 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "展示",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 800.0,
+            "y": 360.0,
+            "z": 1575.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3248,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/handmade-poncho-display-stand/handmade-poncho-display-stand.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/handmade-poncho-display-stand/handmade-poncho-display-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/handmade-poncho-display-stand/handmade-poncho-display-stand.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/handmade-poncho-display-stand/handmade-poncho-display-stand.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/handmade-poncho-display-stand/handmade-poncho-display-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234428,
+            "fbx": 109004,
+            "obj": 278283,
+            "mtl": 2785
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/colored-yarn-storage-cabinet",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "colored-yarn-storage-cabinet",
+          "name": "彩色毛线储物柜",
+          "nameEn": "Colored Yarn Storage Cabinet",
+          "description": "彩色毛线储物柜（Colored Yarn Storage Cabinet）：四层敞格木柜摆满彩色毛线球，柜顶放陶罐、线球与纸签。静态模型，4 个部件、17 种 PBR 材质（含 0 种自发光）",
+          "category": "柜架",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1100.0,
+            "y": 460.0,
+            "z": 1690.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6300,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 446352,
+            "fbx": 175244,
+            "obj": 491944,
+            "mtl": 3144
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/weaving-pattern-board-rack",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "weaving-pattern-board-rack",
+          "name": "织布纹样木板架",
+          "nameEn": "Weaving Pattern Board Rack",
+          "description": "织布纹样木板架（Weaving Pattern Board Rack）：木架立着三块纹样木板，板上用彩条与菱形表示安第斯几何织纹，底座放骨尺。静态模型，3 个部件、16 种 PBR 材质（含 0 种自发光）",
+          "category": "纹样",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1050.0,
+            "y": 350.0,
+            "z": 1370.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/weaving-pattern-board-rack/weaving-pattern-board-rack.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/weaving-pattern-board-rack/weaving-pattern-board-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/weaving-pattern-board-rack/weaving-pattern-board-rack.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/weaving-pattern-board-rack/weaving-pattern-board-rack.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/weaving-pattern-board-rack/weaving-pattern-board-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 248388,
+            "fbx": 107932,
+            "obj": 301398,
+            "mtl": 2962
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/workshop-wooden-worktable",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "workshop-wooden-worktable",
+          "name": "工坊木案台",
+          "nameEn": "Workshop Wooden Worktable",
+          "description": "工坊木案台（Workshop Wooden Worktable）：厚木案台面上放半成品织物、木梭、量尺与毛线球，下层搁板叠着布料。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "工作台",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1340.0,
+            "y": 700.0,
+            "z": 1015.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/workshop-wooden-worktable/workshop-wooden-worktable.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/workshop-wooden-worktable/workshop-wooden-worktable.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/workshop-wooden-worktable/workshop-wooden-worktable.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/workshop-wooden-worktable/workshop-wooden-worktable.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/workshop-wooden-worktable/workshop-wooden-worktable.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 327152,
+            "fbx": 151132,
+            "obj": 347633,
+            "mtl": 2589
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/textile-shop-counter",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "textile-shop-counter",
+          "name": "织物店铺柜台",
+          "nameEn": "Textile Shop Counter",
+          "description": "织物店铺柜台（Textile Shop Counter）：木柜台正面嵌红底彩条面板，台面陈列折叠织物、毛线球、账册与色块招牌。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+          "category": "店铺",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1640.0,
+            "y": 770.0,
+            "z": 1270.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4612,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/textile-shop-counter/textile-shop-counter.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/textile-shop-counter/textile-shop-counter.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/textile-shop-counter/textile-shop-counter.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/textile-shop-counter/textile-shop-counter.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/textile-shop-counter/textile-shop-counter.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 324368,
+            "fbx": 137836,
+            "obj": 387858,
+            "mtl": 2774
+          }
+        },
+        {
+          "id": "peruvian-andean-weaving-workshop-pack/finished-textile-packing-crate",
+          "packId": "peruvian-andean-weaving-workshop-pack",
+          "packName": "秘鲁安第斯织布工坊 3D 资产包",
+          "slug": "finished-textile-packing-crate",
+          "name": "成品包装木箱",
+          "nameEn": "Finished Textile Packing Crate",
+          "description": "成品包装木箱（Finished Textile Packing Crate）：木箱盖斜开，箱内垫纸并放入折叠彩织物，箱身绕麻绳并贴橙色标签。静态模型，6 个部件、14 种 PBR 材质（含 0 种自发光）",
+          "category": "包装",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 832.0,
+            "y": 899.5,
+            "z": 1012.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4116,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../peruvian-andean-weaving-workshop-pack/models/finished-textile-packing-crate/finished-textile-packing-crate.png",
+          "formats": {
+            "glb": "../peruvian-andean-weaving-workshop-pack/models/finished-textile-packing-crate/finished-textile-packing-crate.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../peruvian-andean-weaving-workshop-pack/models/finished-textile-packing-crate/finished-textile-packing-crate.fbx",
+            "obj": "../peruvian-andean-weaving-workshop-pack/models/finished-textile-packing-crate/finished-textile-packing-crate.obj",
+            "mtl": "../peruvian-andean-weaving-workshop-pack/models/finished-textile-packing-crate/finished-textile-packing-crate.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 290628,
+            "fbx": 121324,
+            "obj": 339552,
+            "mtl": 2590
           }
         }
       ]

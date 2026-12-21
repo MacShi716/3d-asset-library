@@ -1,0 +1,1576 @@
+{
+  "name": "peruvian-andean-weaving-workshop-pack",
+  "title_zh": "秘鲁安第斯织布工坊 3D 资产包",
+  "title_en": "Peruvian Andean Weaving Workshop 3D Asset Pack",
+  "version": "1.0",
+  "generated": "2026-12-22 00:57 CST",
+  "asset_type": "游戏/实时渲染静态 3D 资产（非 3D 打印件，无骨骼动画）",
+  "unit": "m",
+  "units": "m（1 单位 = 1 米）",
+  "up_axis": "glTF/OBJ 为 Y 向上；FBX 导出为 Y 向上、-Z 向前",
+  "generator": "Blender 4.5（bpy Python）程序化建模；每个模型 = 根空物体 + 多个部件网格",
+  "license_note": "全部模型和材质为本机程序化生成的原创内容，未下载外部模型或贴图。",
+  "engines": "Blender / Unity / Unreal / Three.js 均可直接导入（GLB 首选；FBX 给 Unity/Unreal；OBJ+MTL 通用）",
+  "count": 16,
+  "triangles_total": 74552,
+  "formats": [
+    "glb",
+    "fbx",
+    "obj"
+  ],
+  "all_pass": true,
+  "qa_summary": "每个模型 qa 字段：非空导出、FBX 二进制头、无 NaN、底面贴齐 y=0、无破面、材质齐全、有 UV、GLB/FBX/OBJ 三角面一致、单件 3,000–12,000 三角面、预览图非黑屏、Blender 回读一致",
+  "contact_sheet": "previews/contact_sheet.png",
+  "models": [
+    {
+      "slug": "backstrap-loom-frame",
+      "name_zh": "腰织机架",
+      "name_en": "Backstrap Loom Frame",
+      "category": "织机",
+      "description": "腰织机架（Backstrap Loom Frame）：木架撑起安第斯腰织机，上下经轴之间绷着米色经线，下方已织出红底几何彩条，旁有综杆、分经棍、腰带来与毛线球。静态模型，6 个部件、12 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木架撑起安第斯腰织机，上下经轴之间绷着米色经线，下方已织出红底几何彩条，旁有综杆、分经棍、腰带来与毛线球。",
+      "dimensions": {
+        "x": 1.36,
+        "y": 0.855,
+        "z": 0.38,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1360.0,
+        380.0,
+        855.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1704,
+      "triangles": 3224,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 12,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "bone",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_orange",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Cloth",
+        "Frame",
+        "Loom",
+        "Strap",
+        "Tools",
+        "Warp"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/backstrap-loom-frame/backstrap-loom-frame.glb",
+        "fbx": "models/backstrap-loom-frame/backstrap-loom-frame.fbx",
+        "obj": "models/backstrap-loom-frame/backstrap-loom-frame.obj",
+        "mtl": "models/backstrap-loom-frame/backstrap-loom-frame.mtl",
+        "png": "models/backstrap-loom-frame/backstrap-loom-frame.png"
+      },
+      "preview": "models/backstrap-loom-frame/backstrap-loom-frame.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3224,
+        "fbx_triangles": 3224,
+        "obj_triangles": 3224,
+        "obj_reimport_triangles": 3224,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7525,
+        "bbox_min": [
+          -0.68,
+          -0.19,
+          0.0
+        ],
+        "bbox_max": [
+          0.68,
+          0.19,
+          0.855
+        ]
+      }
+    },
+    {
+      "slug": "hand-crank-spinning-frame",
+      "name_zh": "手摇纺纱架",
+      "name_en": "Hand-crank Spinning Frame",
+      "category": "纺纱",
+      "description": "手摇纺纱架（Hand-crank Spinning Frame）：木制手摇纺纱架带辐条纺轮、摇柄、锭翼与米色纱管，底座旁放羊驼原毛与赭色毛线球。静态模型，6 个部件、9 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木制手摇纺纱架带辐条纺轮、摇柄、锭翼与米色纱管，底座旁放羊驼原毛与赭色毛线球。",
+      "dimensions": {
+        "x": 0.722,
+        "y": 0.81,
+        "z": 0.365,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        722.0,
+        365.0,
+        810.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1578,
+      "triangles": 3068,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 9,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "fleece",
+        "fleece_b",
+        "iron",
+        "rope",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_ochre"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Crank",
+        "Drive",
+        "Fiber",
+        "Flyer",
+        "Stand",
+        "Wheel"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.glb",
+        "fbx": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.fbx",
+        "obj": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.obj",
+        "mtl": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.mtl",
+        "png": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.png"
+      },
+      "preview": "models/hand-crank-spinning-frame/hand-crank-spinning-frame.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3068,
+        "fbx_triangles": 3068,
+        "obj_triangles": 3068,
+        "obj_reimport_triangles": 3068,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7424,
+        "bbox_min": [
+          -0.361,
+          -0.1825,
+          0.0
+        ],
+        "bbox_max": [
+          0.361,
+          0.1825,
+          0.81
+        ]
+      }
+    },
+    {
+      "slug": "alpaca-raw-wool-basket",
+      "name_zh": "羊驼毛原毛筐",
+      "name_en": "Alpaca Raw Wool Basket",
+      "category": "原料",
+      "description": "羊驼毛原毛筐（Alpaca Raw Wool Basket）：圆口木筐用绳箍加固，筐内堆着乳白、棕褐与黑色羊驼原毛，上方有绳提手。静态模型，3 个部件、8 种 PBR 材质（含 0 种自发光）",
+      "appearance": "圆口木筐用绳箍加固，筐内堆着乳白、棕褐与黑色羊驼原毛，上方有绳提手。",
+      "dimensions": {
+        "x": 0.69,
+        "y": 0.814,
+        "z": 0.69,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        690.0,
+        690.0,
+        814.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1548,
+      "triangles": 3052,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 8,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "fleece",
+        "fleece_b",
+        "fleece_k",
+        "rope",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Basket",
+        "Fleece",
+        "Handle"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.glb",
+        "fbx": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.fbx",
+        "obj": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.obj",
+        "mtl": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.mtl",
+        "png": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.png"
+      },
+      "preview": "models/alpaca-raw-wool-basket/alpaca-raw-wool-basket.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3052,
+        "fbx_triangles": 3052,
+        "obj_triangles": 3052,
+        "obj_reimport_triangles": 3052,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7503,
+        "bbox_min": [
+          -0.345,
+          -0.345,
+          0.0
+        ],
+        "bbox_max": [
+          0.345,
+          0.345,
+          0.814
+        ]
+      }
+    },
+    {
+      "slug": "natural-dye-clay-boiler",
+      "name_zh": "天然染色陶锅炉",
+      "name_en": "Natural Dye Clay Boiler",
+      "category": "染色",
+      "description": "天然染色陶锅炉（Natural Dye Clay Boiler）：土坯灶上坐着陶锅，锅内是半透明胭脂红染液，灶口透出炉火，旁有木柴、搅棒与胭脂虫小碟。静态模型，7 个部件、12 种 PBR 材质（含 2 种自发光）",
+      "appearance": "土坯灶上坐着陶锅，锅内是半透明胭脂红染液，灶口透出炉火，旁有木柴、搅棒与胭脂虫小碟。",
+      "dimensions": {
+        "x": 1.0823,
+        "y": 0.9747,
+        "z": 0.6612,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1082.3,
+        661.2,
+        974.7
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1848,
+      "triangles": 3408,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 12,
+      "emissive_materials": 2,
+      "transparent_materials": 1,
+      "material_names": [
+        "adobe",
+        "ash",
+        "clay",
+        "clay_d",
+        "cochineal",
+        "dye",
+        "ember",
+        "fire",
+        "stone",
+        "wood",
+        "wood_d",
+        "wood_h"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Chimney",
+        "Dye",
+        "Fire",
+        "Pot",
+        "Stove",
+        "Tools",
+        "Wood"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.glb",
+        "fbx": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.fbx",
+        "obj": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.obj",
+        "mtl": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.mtl",
+        "png": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.png"
+      },
+      "preview": "models/natural-dye-clay-boiler/natural-dye-clay-boiler.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3408,
+        "fbx_triangles": 3408,
+        "obj_triangles": 3408,
+        "obj_reimport_triangles": 3408,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7411,
+        "bbox_min": [
+          -0.5412,
+          -0.3306,
+          0.0
+        ],
+        "bbox_max": [
+          0.5412,
+          0.3306,
+          0.9747
+        ]
+      }
+    },
+    {
+      "slug": "cochineal-plant-dye-jar-set",
+      "name_zh": "胭脂虫与植物染料罐组",
+      "name_en": "Cochineal and Plant Dye Jar Set",
+      "category": "染料",
+      "description": "胭脂虫与植物染料罐组（Cochineal and Plant Dye Jar Set）：木托盘上排列八只陶罐，分盛胭脂虫、靛蓝、植物黄、绿、橙、媒染剂与紫红染料，中央小碟放着胭脂虫。静态模型，5 个部件、12 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木托盘上排列八只陶罐，分盛胭脂虫、靛蓝、植物黄、绿、橙、媒染剂与紫红染料，中央小碟放着胭脂虫。",
+      "dimensions": {
+        "x": 0.8676,
+        "y": 0.228,
+        "z": 0.535,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        867.6,
+        535.0,
+        228.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2430,
+      "triangles": 4708,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 12,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "clay",
+        "clay_d",
+        "cochineal",
+        "indigo",
+        "mordant",
+        "plant_g",
+        "plant_y",
+        "wood",
+        "wood_h",
+        "yarn_crimson",
+        "yarn_orange",
+        "yarn_purple"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Dish",
+        "Dye",
+        "Jars",
+        "Tools",
+        "Tray"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.glb",
+        "fbx": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.fbx",
+        "obj": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.obj",
+        "mtl": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.mtl",
+        "png": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.png"
+      },
+      "preview": "models/cochineal-plant-dye-jar-set/cochineal-plant-dye-jar-set.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4708,
+        "fbx_triangles": 4708,
+        "obj_triangles": 4708,
+        "obj_reimport_triangles": 4708,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7589,
+        "bbox_min": [
+          -0.4338,
+          -0.2675,
+          0.0
+        ],
+        "bbox_max": [
+          0.4338,
+          0.2675,
+          0.228
+        ]
+      }
+    },
+    {
+      "slug": "colored-yarn-drying-rack",
+      "name_zh": "彩线晾晒架",
+      "name_en": "Colored Yarn Drying Rack",
+      "category": "晾晒",
+      "description": "彩线晾晒架（Colored Yarn Drying Rack）：双柱木晾架上下两层横杆挂满红、橙、金、绿、靛、紫等染色毛线绞。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+      "appearance": "双柱木晾架上下两层横杆挂满红、橙、金、绿、靛、紫等染色毛线绞。",
+      "dimensions": {
+        "x": 1.68,
+        "y": 1.56,
+        "z": 0.28,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1680.0,
+        280.0,
+        1560.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 3336,
+      "triangles": 6516,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 15,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_black",
+        "yarn_brown",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Rack",
+        "Yarn"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.glb",
+        "fbx": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.fbx",
+        "obj": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.obj",
+        "mtl": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.mtl",
+        "png": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.png"
+      },
+      "preview": "models/colored-yarn-drying-rack/colored-yarn-drying-rack.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 6516,
+        "fbx_triangles": 6516,
+        "obj_triangles": 6516,
+        "obj_reimport_triangles": 6516,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7489,
+        "bbox_min": [
+          -0.84,
+          -0.14,
+          0.0
+        ],
+        "bbox_max": [
+          0.84,
+          0.14,
+          1.56
+        ]
+      }
+    },
+    {
+      "slug": "winding-shuttle-tool-box",
+      "name_zh": "绕线木梭与工具盒",
+      "name_en": "Winding Shuttle and Tool Box",
+      "category": "工具",
+      "description": "绕线木梭与工具盒（Winding Shuttle and Tool Box）：打开的木工具盒内放绕线木梭、彩线纡管、骨挑、压线板、铁针与毛线球。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+      "appearance": "打开的木工具盒内放绕线木梭、彩线纡管、骨挑、压线板、铁针与毛线球。",
+      "dimensions": {
+        "x": 0.62,
+        "y": 0.3154,
+        "z": 0.5045,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        620.0,
+        504.5,
+        315.4
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2036,
+      "triangles": 3752,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 14,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "bone",
+        "brass",
+        "iron",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Bobbins",
+        "Box",
+        "Lid",
+        "Shuttles",
+        "Tools"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.glb",
+        "fbx": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.fbx",
+        "obj": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.obj",
+        "mtl": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.mtl",
+        "png": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.png"
+      },
+      "preview": "models/winding-shuttle-tool-box/winding-shuttle-tool-box.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3752,
+        "fbx_triangles": 3752,
+        "obj_triangles": 3752,
+        "obj_reimport_triangles": 3752,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7403,
+        "bbox_min": [
+          -0.31,
+          -0.2523,
+          0.0
+        ],
+        "bbox_max": [
+          0.31,
+          0.2523,
+          0.3154
+        ]
+      }
+    },
+    {
+      "slug": "colored-yarn-ball-rack",
+      "name_zh": "彩绒毛线球架",
+      "name_en": "Colored Yarn Ball Rack",
+      "category": "线架",
+      "description": "彩绒毛线球架（Colored Yarn Ball Rack）：三层木架摆着十五只安第斯彩绒毛线球，覆盖红、橙、金、绿、靛、紫与原毛色。静态模型，2 个部件、15 种 PBR 材质（含 0 种自发光）",
+      "appearance": "三层木架摆着十五只安第斯彩绒毛线球，覆盖红、橙、金、绿、靛、紫与原毛色。",
+      "dimensions": {
+        "x": 1.1,
+        "y": 1.225,
+        "z": 0.32,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1100.0,
+        320.0,
+        1225.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 5788,
+      "triangles": 11484,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 15,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_black",
+        "yarn_brown",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Balls",
+        "Rack"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.glb",
+        "fbx": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.fbx",
+        "obj": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.obj",
+        "mtl": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.mtl",
+        "png": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.png"
+      },
+      "preview": "models/colored-yarn-ball-rack/colored-yarn-ball-rack.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 11484,
+        "fbx_triangles": 11484,
+        "obj_triangles": 11484,
+        "obj_reimport_triangles": 11484,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7377,
+        "bbox_min": [
+          -0.55,
+          -0.16,
+          0.0
+        ],
+        "bbox_max": [
+          0.55,
+          0.16,
+          1.225
+        ]
+      }
+    },
+    {
+      "slug": "weaver-low-work-stool",
+      "name_zh": "织布低矮工作凳",
+      "name_en": "Weaver Low Work Stool",
+      "category": "坐具",
+      "description": "织布低矮工作凳（Weaver Low Work Stool）：四腿矮木凳铺着红底几何纹软垫，旁有线筐、毛线球与脚垫。静态模型，6 个部件、13 种 PBR 材质（含 0 种自发光）",
+      "appearance": "四腿矮木凳铺着红底几何纹软垫，旁有线筐、毛线球与脚垫。",
+      "dimensions": {
+        "x": 0.812,
+        "y": 0.423,
+        "z": 0.42,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        812.0,
+        420.0,
+        423.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2376,
+      "triangles": 4668,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 13,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "cloth",
+        "rope",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Basket",
+        "Cushion",
+        "Foot",
+        "Legs",
+        "Seat",
+        "Tools"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/weaver-low-work-stool/weaver-low-work-stool.glb",
+        "fbx": "models/weaver-low-work-stool/weaver-low-work-stool.fbx",
+        "obj": "models/weaver-low-work-stool/weaver-low-work-stool.obj",
+        "mtl": "models/weaver-low-work-stool/weaver-low-work-stool.mtl",
+        "png": "models/weaver-low-work-stool/weaver-low-work-stool.png"
+      },
+      "preview": "models/weaver-low-work-stool/weaver-low-work-stool.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4668,
+        "fbx_triangles": 4668,
+        "obj_triangles": 4668,
+        "obj_reimport_triangles": 4668,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7584,
+        "bbox_min": [
+          -0.406,
+          -0.21,
+          0.0
+        ],
+        "bbox_max": [
+          0.406,
+          0.21,
+          0.423
+        ]
+      }
+    },
+    {
+      "slug": "andean-geometric-tapestry-stand",
+      "name_zh": "安第斯几何纹挂毯架",
+      "name_en": "Andean Geometric Tapestry Stand",
+      "category": "展示",
+      "description": "安第斯几何纹挂毯架（Andean Geometric Tapestry Stand）：立式木架悬挂米色挂毯，毯面是红、金、靛、绿等几何横条与菱形，下沿有流苏。静态模型，2 个部件、16 种 PBR 材质（含 0 种自发光）",
+      "appearance": "立式木架悬挂米色挂毯，毯面是红、金、靛、绿等几何横条与菱形，下沿有流苏。",
+      "dimensions": {
+        "x": 1.22,
+        "y": 1.575,
+        "z": 0.275,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1220.0,
+        275.0,
+        1575.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2520,
+      "triangles": 4512,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 16,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "brass",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_black",
+        "yarn_brown",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Stand",
+        "Tapestry"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.glb",
+        "fbx": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.fbx",
+        "obj": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.obj",
+        "mtl": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.mtl",
+        "png": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.png"
+      },
+      "preview": "models/andean-geometric-tapestry-stand/andean-geometric-tapestry-stand.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4512,
+        "fbx_triangles": 4512,
+        "obj_triangles": 4512,
+        "obj_reimport_triangles": 4512,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7456,
+        "bbox_min": [
+          -0.61,
+          -0.1375,
+          0.0
+        ],
+        "bbox_max": [
+          0.61,
+          0.1375,
+          1.575
+        ]
+      }
+    },
+    {
+      "slug": "handmade-poncho-display-stand",
+      "name_zh": "手工斗篷展示架",
+      "name_en": "Handmade Poncho Display Stand",
+      "category": "展示",
+      "description": "手工斗篷展示架（Handmade Poncho Display Stand）：十字木展示架挂着红底彩条手工斗篷，领口开衩，下摆有金色流苏。静态模型，3 个部件、15 种 PBR 材质（含 0 种自发光）",
+      "appearance": "十字木展示架挂着红底彩条手工斗篷，领口开衩，下摆有金色流苏。",
+      "dimensions": {
+        "x": 0.8,
+        "y": 1.575,
+        "z": 0.36,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        800.0,
+        360.0,
+        1575.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1762,
+      "triangles": 3248,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 15,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "brass",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_black",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Poncho",
+        "Props",
+        "Stand"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.glb",
+        "fbx": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.fbx",
+        "obj": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.obj",
+        "mtl": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.mtl",
+        "png": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.png"
+      },
+      "preview": "models/handmade-poncho-display-stand/handmade-poncho-display-stand.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3248,
+        "fbx_triangles": 3248,
+        "obj_triangles": 3248,
+        "obj_reimport_triangles": 3248,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7438,
+        "bbox_min": [
+          -0.4,
+          -0.18,
+          0.0
+        ],
+        "bbox_max": [
+          0.4,
+          0.18,
+          1.575
+        ]
+      }
+    },
+    {
+      "slug": "colored-yarn-storage-cabinet",
+      "name_zh": "彩色毛线储物柜",
+      "name_en": "Colored Yarn Storage Cabinet",
+      "category": "柜架",
+      "description": "彩色毛线储物柜（Colored Yarn Storage Cabinet）：四层敞格木柜摆满彩色毛线球，柜顶放陶罐、线球与纸签。静态模型，4 个部件、17 种 PBR 材质（含 0 种自发光）",
+      "appearance": "四层敞格木柜摆满彩色毛线球，柜顶放陶罐、线球与纸签。",
+      "dimensions": {
+        "x": 1.1,
+        "y": 1.69,
+        "z": 0.46,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1100.0,
+        460.0,
+        1690.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 3208,
+      "triangles": 6300,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 17,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "clay",
+        "paper",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_black",
+        "yarn_brown",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Cabinet",
+        "Shelves",
+        "Top",
+        "Yarn"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.glb",
+        "fbx": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.fbx",
+        "obj": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.obj",
+        "mtl": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.mtl",
+        "png": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.png"
+      },
+      "preview": "models/colored-yarn-storage-cabinet/colored-yarn-storage-cabinet.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 6300,
+        "fbx_triangles": 6300,
+        "obj_triangles": 6300,
+        "obj_reimport_triangles": 6300,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7255,
+        "bbox_min": [
+          -0.55,
+          -0.23,
+          0.0
+        ],
+        "bbox_max": [
+          0.55,
+          0.23,
+          1.69
+        ]
+      }
+    },
+    {
+      "slug": "weaving-pattern-board-rack",
+      "name_zh": "织布纹样木板架",
+      "name_en": "Weaving Pattern Board Rack",
+      "category": "纹样",
+      "description": "织布纹样木板架（Weaving Pattern Board Rack）：木架立着三块纹样木板，板上用彩条与菱形表示安第斯几何织纹，底座放骨尺。静态模型，3 个部件、16 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木架立着三块纹样木板，板上用彩条与菱形表示安第斯几何织纹，底座放骨尺。",
+      "dimensions": {
+        "x": 1.05,
+        "y": 1.37,
+        "z": 0.35,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1050.0,
+        350.0,
+        1370.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 1928,
+      "triangles": 3492,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 16,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "bone",
+        "cloth",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_brown",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Boards",
+        "Rack",
+        "Tools"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.glb",
+        "fbx": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.fbx",
+        "obj": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.obj",
+        "mtl": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.mtl",
+        "png": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.png"
+      },
+      "preview": "models/weaving-pattern-board-rack/weaving-pattern-board-rack.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 3492,
+        "fbx_triangles": 3492,
+        "obj_triangles": 3492,
+        "obj_reimport_triangles": 3492,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7454,
+        "bbox_min": [
+          -0.525,
+          -0.175,
+          0.0
+        ],
+        "bbox_max": [
+          0.525,
+          0.175,
+          1.37
+        ]
+      }
+    },
+    {
+      "slug": "workshop-wooden-worktable",
+      "name_zh": "工坊木案台",
+      "name_en": "Workshop Wooden Worktable",
+      "category": "工作台",
+      "description": "工坊木案台（Workshop Wooden Worktable）：厚木案台面上放半成品织物、木梭、量尺与毛线球，下层搁板叠着布料。静态模型，5 个部件、14 种 PBR 材质（含 0 种自发光）",
+      "appearance": "厚木案台面上放半成品织物、木梭、量尺与毛线球，下层搁板叠着布料。",
+      "dimensions": {
+        "x": 1.34,
+        "y": 1.015,
+        "z": 0.7,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1340.0,
+        700.0,
+        1015.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2240,
+      "triangles": 4392,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 14,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "bone",
+        "cloth",
+        "paper",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Cloth",
+        "Shelf",
+        "Table",
+        "Tools",
+        "Yarn"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/workshop-wooden-worktable/workshop-wooden-worktable.glb",
+        "fbx": "models/workshop-wooden-worktable/workshop-wooden-worktable.fbx",
+        "obj": "models/workshop-wooden-worktable/workshop-wooden-worktable.obj",
+        "mtl": "models/workshop-wooden-worktable/workshop-wooden-worktable.mtl",
+        "png": "models/workshop-wooden-worktable/workshop-wooden-worktable.png"
+      },
+      "preview": "models/workshop-wooden-worktable/workshop-wooden-worktable.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4392,
+        "fbx_triangles": 4392,
+        "obj_triangles": 4392,
+        "obj_reimport_triangles": 4392,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7482,
+        "bbox_min": [
+          -0.67,
+          -0.35,
+          0.0
+        ],
+        "bbox_max": [
+          0.67,
+          0.35,
+          1.015
+        ]
+      }
+    },
+    {
+      "slug": "textile-shop-counter",
+      "name_zh": "织物店铺柜台",
+      "name_en": "Textile Shop Counter",
+      "category": "店铺",
+      "description": "织物店铺柜台（Textile Shop Counter）：木柜台正面嵌红底彩条面板，台面陈列折叠织物、毛线球、账册与色块招牌。静态模型，4 个部件、15 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木柜台正面嵌红底彩条面板，台面陈列折叠织物、毛线球、账册与色块招牌。",
+      "dimensions": {
+        "x": 1.64,
+        "y": 1.27,
+        "z": 0.77,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        1640.0,
+        770.0,
+        1270.0
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2452,
+      "triangles": 4612,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 15,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "brass",
+        "clay",
+        "paper",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_orange",
+        "yarn_purple",
+        "yarn_red",
+        "yarn_teal"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Counter",
+        "Goods",
+        "Ledger",
+        "Sign"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/textile-shop-counter/textile-shop-counter.glb",
+        "fbx": "models/textile-shop-counter/textile-shop-counter.fbx",
+        "obj": "models/textile-shop-counter/textile-shop-counter.obj",
+        "mtl": "models/textile-shop-counter/textile-shop-counter.mtl",
+        "png": "models/textile-shop-counter/textile-shop-counter.png"
+      },
+      "preview": "models/textile-shop-counter/textile-shop-counter.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4612,
+        "fbx_triangles": 4612,
+        "obj_triangles": 4612,
+        "obj_reimport_triangles": 4612,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7324,
+        "bbox_min": [
+          -0.82,
+          -0.385,
+          0.0
+        ],
+        "bbox_max": [
+          0.82,
+          0.385,
+          1.27
+        ]
+      }
+    },
+    {
+      "slug": "finished-textile-packing-crate",
+      "name_zh": "成品包装木箱",
+      "name_en": "Finished Textile Packing Crate",
+      "category": "包装",
+      "description": "成品包装木箱（Finished Textile Packing Crate）：木箱盖斜开，箱内垫纸并放入折叠彩织物，箱身绕麻绳并贴橙色标签。静态模型，6 个部件、14 种 PBR 材质（含 0 种自发光）",
+      "appearance": "木箱盖斜开，箱内垫纸并放入折叠彩织物，箱身绕麻绳并贴橙色标签。",
+      "dimensions": {
+        "x": 0.832,
+        "y": 1.0125,
+        "z": 0.8995,
+        "unit": "m",
+        "axes": "glTF Y 向上：x 宽、y 高、z 深"
+      },
+      "dimensions_mm": [
+        832.0,
+        899.5,
+        1012.5
+      ],
+      "dimensions_mm_note": "X×Y×Z，Z 向上（宽、深、高），仅为与其它包尺寸口径一致；游戏中请用 dimensions（米）",
+      "vertices": 2184,
+      "triangles": 4116,
+      "triangle_budget": 12000,
+      "within_budget": true,
+      "materials": 14,
+      "emissive_materials": 0,
+      "transparent_materials": 0,
+      "material_names": [
+        "iron",
+        "paper",
+        "rope",
+        "wood",
+        "wood_d",
+        "wood_h",
+        "yarn_cream",
+        "yarn_crimson",
+        "yarn_gold",
+        "yarn_green",
+        "yarn_indigo",
+        "yarn_ochre",
+        "yarn_orange",
+        "yarn_red"
+      ],
+      "material": "PBR metallic-roughness（多材质槽，无贴图）",
+      "pivot": "原点在底面中心，底面贴齐 y=0；正面朝 glTF +Z",
+      "parts": [
+        "Crate",
+        "Goods",
+        "Label",
+        "Lid",
+        "Packing",
+        "Rope"
+      ],
+      "uv": "Smart UV Project 自动展开（可直接烘焙或贴图）",
+      "watertight": null,
+      "watertight_note": "游戏资产，不适用（每个图元为闭合网格，部件之间相互穿插，不做 3D 打印）",
+      "files": {
+        "glb": "models/finished-textile-packing-crate/finished-textile-packing-crate.glb",
+        "fbx": "models/finished-textile-packing-crate/finished-textile-packing-crate.fbx",
+        "obj": "models/finished-textile-packing-crate/finished-textile-packing-crate.obj",
+        "mtl": "models/finished-textile-packing-crate/finished-textile-packing-crate.mtl",
+        "png": "models/finished-textile-packing-crate/finished-textile-packing-crate.png"
+      },
+      "preview": "models/finished-textile-packing-crate/finished-textile-packing-crate.png",
+      "qa": {
+        "nonempty_exports": true,
+        "fbx_binary_header": true,
+        "no_nan": true,
+        "grounded_y0": true,
+        "no_broken_faces": true,
+        "no_floating_parts": true,
+        "materials_ok": true,
+        "uv_present": true,
+        "tris_match_obj": true,
+        "origin_bottom_center": true,
+        "tris_budget_3k_12k": true,
+        "real_scale": true,
+        "preview_not_black": true,
+        "reimport_glb_fbx_obj": true
+      },
+      "qa_detail": {
+        "glb_triangles": 4116,
+        "fbx_triangles": 4116,
+        "obj_triangles": 4116,
+        "obj_reimport_triangles": 4116,
+        "degenerate_faces": 0,
+        "preview_luma": 0.7267,
+        "bbox_min": [
+          -0.416,
+          -0.4497,
+          0.0
+        ],
+        "bbox_max": [
+          0.416,
+          0.4497,
+          1.0125
+        ]
+      }
+    }
+  ]
+}
