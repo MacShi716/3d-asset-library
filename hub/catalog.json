@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T21:34:05.710871Z",
+  "generatedAt": "2026-12-21T22:15:43.839555Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 183,
-  "modelCount": 2700,
+  "packCount": 184,
+  "modelCount": 2716,
   "formatTotals": {
-    "glb": 2700,
+    "glb": 2716,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 2418,
-    "obj": 2418
+    "fbx": 2434,
+    "obj": 2434
   },
   "packs": [
     {
@@ -105471,6 +105471,633 @@
             "fbx": 575804,
             "obj": 760496,
             "mtl": 1492
+          }
+        }
+      ]
+    },
+    {
+      "id": "bohemian-crystal-glass-engraving-workshop-pack",
+      "name": "捷克波西米亚水晶雕刻工坊包",
+      "nameEn": "Bohemian Crystal Glass Engraving Workshop Pack",
+      "version": "1.0",
+      "generated": "2026-12-22 06:15 CST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 87028,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/copper-wheel-crystal-engraving-lathe",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "copper-wheel-crystal-engraving-lathe",
+          "name": "铸铁与黄铜铜轮水晶雕刻车床台",
+          "nameEn": "Cast-Iron and Brass Copper-Wheel Crystal Engraving Lathe",
+          "description": "铸铁与黄铜铜轮水晶雕刻车床台（Cast-Iron and Brass Copper-Wheel Crystal Engraving Lathe）：深橡木工坊台上装着铸铁床身、黄铜主轴与紫铜雕刻轮，左侧带辐条飞轮、皮带和脚踏连杆，轮上滴着铜斗里的金刚砂浆，高脚杯抵在轮缘上。静态模型，61 个部件、13 种 PBR 材质（含 0 种自发光）",
+          "category": "雕刻车床",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1520.0,
+            "y": 700.0,
+            "z": 1200.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7800,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/copper-wheel-crystal-engraving-lathe/copper-wheel-crystal-engraving-lathe.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 369032,
+            "fbx": 360252,
+            "obj": 559892,
+            "mtl": 2387
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/diamond-wheel-glass-cutting-bench",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "diamond-wheel-glass-cutting-bench",
+          "name": "带滴水铜斗的金刚砂轮水晶切面工位台",
+          "nameEn": "Diamond-Wheel Glass Cutting Bench with Copper Drip Hopper",
+          "description": "带滴水铜斗的金刚砂轮水晶切面工位台（Diamond-Wheel Glass Cutting Bench with Copper Drip Hopper）：橡木工位台上立着铸铁护罩与金刚砂轮，上方铜斗用细管把水滴到轮缘，台前是接水木槽，水晶毛坯搁在靠模上顶着砂轮。静态模型，41 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "切面",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1400.0,
+            "y": 770.0,
+            "z": 1342.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3864,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/diamond-wheel-glass-cutting-bench/diamond-wheel-glass-cutting-bench.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 192544,
+            "fbx": 213884,
+            "obj": 271331,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/wooden-polishing-wheel-trough-stand",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "wooden-polishing-wheel-trough-stand",
+          "name": "毡轮与木轮抛光水槽工作架",
+          "nameEn": "Felt and Wood Polishing Wheel Trough Stand",
+          "description": "毡轮与木轮抛光水槽工作架（Felt and Wood Polishing Wheel Trough Stand）：落地橡木水槽里盛着水，两根立柱架着毡轮与木轮，侧面小架放着抛光膏和胭脂红陶罐。静态模型，19 个部件、9 种 PBR 材质（含 0 种自发光）",
+          "category": "抛光",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1000.0,
+            "y": 490.0,
+            "z": 960.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 1848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/wooden-polishing-wheel-trough-stand/wooden-polishing-wheel-trough-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 90316,
+            "fbx": 109324,
+            "obj": 120902,
+            "mtl": 1662
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/faceted-bohemian-crystal-decanter-set",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "faceted-bohemian-crystal-decanter-set",
+          "name": "切面波西米亚水晶醒酒器与高脚杯托盘",
+          "nameEn": "Faceted Bohemian Crystal Decanter and Goblet Tray",
+          "description": "切面波西米亚水晶醒酒器与高脚杯托盘（Faceted Bohemian Crystal Decanter and Goblet Tray）：深橡木托盘四角有脚，中央黄铜垫上立着带瓶塞的切面醒酒器，四只切面高脚杯围在四周。静态模型，16 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 720.0,
+            "y": 420.0,
+            "z": 570.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7724,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/faceted-bohemian-crystal-decanter-set/faceted-bohemian-crystal-decanter-set.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 345852,
+            "fbx": 267324,
+            "obj": 552807,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/ruby-and-cobalt-flashed-vase-rack",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "ruby-and-cobalt-flashed-vase-rack",
+          "name": "宝石红与钴蓝套色水晶花瓶阶梯展架",
+          "nameEn": "Ruby and Cobalt Flashed Crystal Vase Stepped Rack",
+          "description": "宝石红与钴蓝套色水晶花瓶阶梯展架（Ruby and Cobalt Flashed Crystal Vase Stepped Rack）：三级深橡木阶梯展架上交错摆着无色、宝石红套色与钴蓝套色的切面花瓶，瓶颈保留透明水晶。静态模型，14 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "陈列",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1150.0,
+            "y": 480.0,
+            "z": 657.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 6848,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/ruby-and-cobalt-flashed-vase-rack/ruby-and-cobalt-flashed-vase-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 284552,
+            "fbx": 238316,
+            "obj": 479720,
+            "mtl": 1128
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/crystal-chandelier-prism-assembly-stand",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "crystal-chandelier-prism-assembly-stand",
+          "name": "波西米亚水晶吊灯棱镜串珠组装立架",
+          "nameEn": "Bohemian Crystal Chandelier Prism Assembly Stand",
+          "description": "波西米亚水晶吊灯棱镜串珠组装立架（Bohemian Crystal Chandelier Prism Assembly Stand）：橡木立柱伸出黄铜横臂，臂下挂着串珠与尖棱镜，底座托盘上还摆着待装的棱镜、铜丝卷和钳子。静态模型，48 个部件、8 种 PBR 材质（含 0 种自发光）",
+          "category": "吊灯",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 460.0,
+            "z": 1170.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7972,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-chandelier-prism-assembly-stand/crystal-chandelier-prism-assembly-stand.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 368088,
+            "fbx": 332732,
+            "obj": 569994,
+            "mtl": 1487
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/engraving-copper-disc-spindle-cabinet",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "engraving-copper-disc-spindle-cabinet",
+          "name": "多规格紫铜雕刻轮与心轴木质收纳架",
+          "nameEn": "Copper Engraving Disc and Spindle Cabinet",
+          "description": "多规格紫铜雕刻轮与心轴木质收纳架（Copper Engraving Disc and Spindle Cabinet）：深橡木柜分层用黄铜心轴串起大小不同的紫铜雕刻轮，下层是带铜拉手的抽屉。静态模型，64 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "工具收纳",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 760.0,
+            "y": 460.0,
+            "z": 1405.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8392,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/engraving-copper-disc-spindle-cabinet/engraving-copper-disc-spindle-cabinet.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 402344,
+            "fbx": 368012,
+            "obj": 601121,
+            "mtl": 1311
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/emery-slurry-jar-and-oil-brush-tray",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "emery-slurry-jar-and-oil-brush-tray",
+          "name": "金刚砂研磨浆陶罐与油刷木托盘",
+          "nameEn": "Emery Slurry Jars and Oil Brush Tray",
+          "description": "金刚砂研磨浆陶罐与油刷木托盘（Emery Slurry Jars and Oil Brush Tray）：橡木分格托盘里放着盛金刚砂浆的陶罐、玻璃油瓶、一排油刷、研磨砣和毡布。静态模型，27 个部件、11 种 PBR 材质（含 0 种自发光）",
+          "category": "研磨",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 780.0,
+            "y": 420.0,
+            "z": 230.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3168,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/emery-slurry-jar-and-oil-brush-tray/emery-slurry-jar-and-oil-brush-tray.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 147520,
+            "fbx": 171484,
+            "obj": 218091,
+            "mtl": 2022
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/crystal-goblet-pattern-marking-turntable",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "crystal-goblet-pattern-marking-turntable",
+          "name": "水晶高脚杯分度划线转盘与铜卡规",
+          "nameEn": "Crystal Goblet Indexing Turntable and Brass Caliper",
+          "description": "水晶高脚杯分度划线转盘与铜卡规（Crystal Goblet Indexing Turntable and Brass Caliper）：橡木分度转盘外圈是黄铜刻度环，中央用铜指夹固定高脚杯，旁侧立柱上的铜卡规抵住杯腹。静态模型，38 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "划线",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 560.0,
+            "y": 400.0,
+            "z": 490.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5264,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/crystal-goblet-pattern-marking-turntable/crystal-goblet-pattern-marking-turntable.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 245980,
+            "fbx": 240428,
+            "obj": 367591,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/acid-polishing-ceramic-dipping-vat",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "acid-polishing-ceramic-dipping-vat",
+          "name": "耐酸陶瓷浸洗抛光缸与长柄夹篮",
+          "nameEn": "Acid-Polishing Ceramic Dipping Vat and Basket",
+          "description": "耐酸陶瓷浸洗抛光缸与长柄夹篮（Acid-Polishing Ceramic Dipping Vat and Basket）：铸铁三足架托着厚壁陶瓷缸，缸内是淡绿酸液，黄铜长柄夹篮浸在液面里，篮中有小件水晶。静态模型，23 个部件、10 种 PBR 材质（含 0 种自发光）",
+          "category": "酸抛",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 742.0,
+            "y": 514.7,
+            "z": 1222.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7564,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/acid-polishing-ceramic-dipping-vat/acid-polishing-ceramic-dipping-vat.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 364108,
+            "fbx": 281644,
+            "obj": 537338,
+            "mtl": 1847
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/annealing-crate-with-straw-packed-blanks",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "annealing-crate-with-straw-packed-blanks",
+          "name": "铺草垫的水晶玻璃毛坯退火木板箱",
+          "nameEn": "Straw-Packed Crystal Blank Annealing Crate",
+          "description": "铺草垫的水晶玻璃毛坯退火木板箱（Straw-Packed Crystal Blank Annealing Crate）：橡木板条箱底铺着交叉草垫，里面码着水晶圆柱与高脚杯毛坯，箱盖靠在后沿，两侧有绳提手。静态模型，33 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "退火",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 894.0,
+            "y": 480.0,
+            "z": 482.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4932,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/annealing-crate-with-straw-packed-blanks/annealing-crate-with-straw-packed-blanks.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 217788,
+            "fbx": 221660,
+            "obj": 346972,
+            "mtl": 1125
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/illuminated-crystal-inspection-lightbox",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "illuminated-crystal-inspection-lightbox",
+          "name": "带斜坡毛玻璃面板的水晶瑕疵检视灯箱",
+          "nameEn": "Sloped Frosted-Glass Crystal Inspection Lightbox",
+          "description": "带斜坡毛玻璃面板的水晶瑕疵检视灯箱（Sloped Frosted-Glass Crystal Inspection Lightbox）：橡木灯箱顶面是斜坡毛玻璃，内部灯板发暖光，坡口小台上放着待检高脚杯，侧边有开关和落地插头。静态模型，18 个部件、9 种 PBR 材质（含 1 种自发光）",
+          "category": "检视",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 917.5,
+            "y": 550.0,
+            "z": 780.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 2072,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/illuminated-crystal-inspection-lightbox/illuminated-crystal-inspection-lightbox.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 102616,
+            "fbx": 120396,
+            "obj": 138443,
+            "mtl": 1665
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/glassmakers-caliper-and-stencil-wall-board",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "glassmakers-caliper-and-stencil-wall-board",
+          "name": "水晶切割模板、游标卡尺与分规壁挂板",
+          "nameEn": "Crystal Stencil, Caliper and Divider Wall Board",
+          "description": "水晶切割模板、游标卡尺与分规壁挂板（Crystal Stencil, Caliper and Divider Wall Board）：落地支架撑着深橡木壁挂板，板上钉着高脚杯切面模板、钢游标卡尺和铜分规，下沿搁板放着小毛坯。静态模型，23 个部件、7 种 PBR 材质（含 0 种自发光）",
+          "category": "量具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 700.0,
+            "y": 380.0,
+            "z": 1465.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4344,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/glassmakers-caliper-and-stencil-wall-board/glassmakers-caliper-and-stencil-wall-board.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211312,
+            "fbx": 192060,
+            "obj": 304872,
+            "mtl": 1309
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/heavy-cut-crystal-fruit-bowl-pedestal",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "heavy-cut-crystal-fruit-bowl-pedestal",
+          "name": "重切面水晶果盘与天鹅绒衬垫木座",
+          "nameEn": "Heavy-Cut Crystal Fruit Bowl on a Velvet Pedestal",
+          "description": "重切面水晶果盘与天鹅绒衬垫木座（Heavy-Cut Crystal Fruit Bowl on a Velvet Pedestal）：车削橡木座顶上垫着酒红天鹅绒，一只重切面水晶果盘坐在上面，盘沿有一圈金线，盘中有几枚切面水晶果。静态模型，7 个部件、5 种 PBR 材质（含 0 种自发光）",
+          "category": "成品",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 399.0,
+            "y": 399.0,
+            "z": 770.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4572,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/heavy-cut-crystal-fruit-bowl-pedestal/heavy-cut-crystal-fruit-bowl-pedestal.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 209332,
+            "fbx": 152316,
+            "obj": 317507,
+            "mtl": 949
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/cobalt-enamel-gilding-brush-desk",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "cobalt-enamel-gilding-brush-desk",
+          "name": "描金彩绘釉料瓶与细笔木工作桌",
+          "nameEn": "Cobalt Enamel and Gilding Brush Desk",
+          "description": "描金彩绘釉料瓶与细笔木工作桌（Cobalt Enamel and Gilding Brush Desk）：深橡木工作桌的瓶架上立着钴蓝、金水和白釉瓶，细笔搁在瓷枕上，皮垫上的水晶盘口已经描上金边。静态模型，40 个部件、12 种 PBR 材质（含 0 种自发光）",
+          "category": "描金",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 1300.0,
+            "y": 640.0,
+            "z": 912.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5184,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/cobalt-enamel-gilding-brush-desk/cobalt-enamel-gilding-brush-desk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259732,
+            "fbx": 252908,
+            "obj": 371273,
+            "mtl": 2204
+          }
+        },
+        {
+          "id": "bohemian-crystal-glass-engraving-workshop-pack/artisan-wooden-stool-and-water-bucket",
+          "packId": "bohemian-crystal-glass-engraving-workshop-pack",
+          "packName": "捷克波西米亚水晶雕刻工坊包",
+          "slug": "artisan-wooden-stool-and-water-bucket",
+          "name": "工坊橡木圆凳与黄铜箍冷却水桶",
+          "nameEn": "Artisan Oak Stool and Brass-Hooped Water Bucket",
+          "description": "工坊橡木圆凳与黄铜箍冷却水桶（Artisan Oak Stool and Brass-Hooped Water Bucket）：橡木圆凳配着围撑，旁边是黄铜箍木桶，桶里有水，黄铜勺柄搭到凳面上，脚边有一块防滑木楔。静态模型，30 个部件、6 种 PBR 材质（含 0 种自发光）",
+          "category": "工坊家具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图）",
+          "dimensions": {
+            "x": 796.0,
+            "y": 380.0,
+            "z": 526.0,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5480,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.png",
+          "formats": {
+            "glb": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.fbx",
+            "obj": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.obj",
+            "mtl": "../bohemian-crystal-glass-engraving-workshop-pack/models/artisan-wooden-stool-and-water-bucket/artisan-wooden-stool-and-water-bucket.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 259272,
+            "fbx": 234876,
+            "obj": 384955,
+            "mtl": 1128
           }
         }
       ]
