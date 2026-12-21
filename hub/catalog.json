@@ -1,17 +1,17 @@
 {
   "schema": "3d-asset-hub/catalog@1",
-  "generatedAt": "2026-12-21T06:15:10.977Z",
+  "generatedAt": "2026-12-21T06:53:13.000Z",
   "root": ".",
   "pathsRelativeTo": "/hub/",
-  "packCount": 134,
-  "modelCount": 1916,
+  "packCount": 135,
+  "modelCount": 1932,
   "formatTotals": {
-    "glb": 1916,
+    "glb": 1932,
     "stl": 258,
     "step": 228,
     "3mf": 30,
-    "fbx": 1634,
-    "obj": 1634
+    "fbx": 1650,
+    "obj": 1650
   },
   "packs": [
     {
@@ -74748,6 +74748,633 @@
             "fbx": 162108,
             "obj": 534000,
             "mtl": 593
+          }
+        }
+      ]
+    },
+    {
+      "id": "bioluminescent-mushroom-cavern-pack",
+      "name": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+      "nameEn": "Bioluminescent Mushroom Cavern & Crystal Vein 3D Asset Pack",
+      "version": "1.0",
+      "generated": "2026-12-21 14:47 KST",
+      "unit": "m",
+      "manifestKey": "models",
+      "modelCount": 16,
+      "watertightCount": 0,
+      "triangleTotal": 80042,
+      "formatsAvailable": [
+        "glb",
+        "fbx",
+        "obj"
+      ],
+      "models": [
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/giant-glow-mushroom-cluster",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "giant-glow-mushroom-cluster",
+          "name": "巨型荧光伞菇群",
+          "nameEn": "Giant Glow Mushroom Cluster",
+          "description": "巨型荧光伞菇群（Giant Glow Mushroom Cluster）：不规则溶洞地面与岩石土丘，中央一株巨型青色荧光伞菇，周围紫色、粉色、蓝色中小型伞菇错落倾斜生长，菌柄乳白，伞盖下有发光菌褶，盖面散布黄绿色发光斑点，地面点缀荧光苔藓、碎石与小晶簇。静态模型，7 个部件、13 种 PBR 材质（含 9 种自发光）",
+          "category": "自然",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3845,
+            "y": 3185.3,
+            "z": 3996.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 8488,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/giant-glow-mushroom-cluster/giant-glow-mushroom-cluster.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/giant-glow-mushroom-cluster/giant-glow-mushroom-cluster.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/giant-glow-mushroom-cluster/giant-glow-mushroom-cluster.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/giant-glow-mushroom-cluster/giant-glow-mushroom-cluster.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/giant-glow-mushroom-cluster/giant-glow-mushroom-cluster.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 380500,
+            "fbx": 308956,
+            "obj": 681707,
+            "mtl": 2414
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/amethyst-crystal-cluster-pillar",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "amethyst-crystal-cluster-pillar",
+          "name": "紫水晶发光晶簇柱",
+          "nameEn": "Amethyst Crystal Cluster Pillar",
+          "description": "紫水晶发光晶簇柱（Amethyst Crystal Cluster Pillar）：深色岩座与环绕岩块，中央高大的六棱紫水晶主晶柱，四周簇生倾斜的紫色、青色、粉色发光晶柱，由高到低向外散开，底部散落碎石与荧光苔藓。静态模型，5 个部件、8 种 PBR 材质（含 5 种自发光）",
+          "category": "自然",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2549.6,
+            "y": 2382.7,
+            "z": 3548.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3342,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/amethyst-crystal-cluster-pillar/amethyst-crystal-cluster-pillar.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/amethyst-crystal-cluster-pillar/amethyst-crystal-cluster-pillar.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/amethyst-crystal-cluster-pillar/amethyst-crystal-cluster-pillar.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/amethyst-crystal-cluster-pillar/amethyst-crystal-cluster-pillar.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/amethyst-crystal-cluster-pillar/amethyst-crystal-cluster-pillar.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 156776,
+            "fbx": 167644,
+            "obj": 319407,
+            "mtl": 1506
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/stalactite-stalagmite-column",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "stalactite-stalagmite-column",
+          "name": "钟乳石与石笋岩柱",
+          "nameEn": "Stalactite & Stalagmite Column",
+          "description": "钟乳石与石笋岩柱（Stalactite & Stalagmite Column）：溶洞地面后侧为错缝堆叠岩块组成的岩壁，顶部岩顶板，中央石笋与钟乳石相接成石柱，两侧垂挂长短不一的钟乳石、地面立着石笋，顶板下有荧光苔点，地面有荧光苔藓与小晶簇。静态模型，8 个部件、9 种 PBR 材质（含 3 种自发光）",
+          "category": "地形",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3858.6,
+            "y": 2498.2,
+            "z": 4099.7,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4628,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/stalactite-stalagmite-column/stalactite-stalagmite-column.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/stalactite-stalagmite-column/stalactite-stalagmite-column.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/stalactite-stalagmite-column/stalactite-stalagmite-column.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/stalactite-stalagmite-column/stalactite-stalagmite-column.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/stalactite-stalagmite-column/stalactite-stalagmite-column.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 202448,
+            "fbx": 207196,
+            "obj": 425181,
+            "mtl": 1678
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/underground-river-rope-bridge",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "underground-river-rope-bridge",
+          "name": "地下河绳索木吊桥",
+          "nameEn": "Underground River Rope Bridge",
+          "description": "地下河绳索木吊桥（Underground River Rope Bridge）：两侧岩石河岸之间是发光的地下河水面，木板桥面中部下垂，两侧绳索扶手与吊索竖绳，四根木立柱与锚固拉绳，岸边有荧光苔藓、小伞菇与紫水晶。静态模型，7 个部件、14 种 PBR 材质（含 6 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 4990.8,
+            "y": 2267,
+            "z": 1990.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3674,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/underground-river-rope-bridge/underground-river-rope-bridge.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/underground-river-rope-bridge/underground-river-rope-bridge.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/underground-river-rope-bridge/underground-river-rope-bridge.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/underground-river-rope-bridge/underground-river-rope-bridge.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/underground-river-rope-bridge/underground-river-rope-bridge.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 185076,
+            "fbx": 155788,
+            "obj": 303598,
+            "mtl": 2571
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/glow-moss-stone-steps",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "glow-moss-stone-steps",
+          "name": "荧光苔藓石阶平台",
+          "nameEn": "Glow Moss Stone Steps",
+          "description": "荧光苔藓石阶平台（Glow Moss Stone Steps）：五级逐层收窄的石阶平台，每级前沿铺着荧光苔藓斑块，顶层平台上有青色、紫色小伞菇与青色、紫色晶簇，两侧岩石，底层台阶旁有粉色小伞菇。静态模型，5 个部件、11 种 PBR 材质（含 8 种自发光）",
+          "category": "地形",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3913.9,
+            "y": 2732.3,
+            "z": 2442,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4312,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/glow-moss-stone-steps/glow-moss-stone-steps.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/glow-moss-stone-steps/glow-moss-stone-steps.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/glow-moss-stone-steps/glow-moss-stone-steps.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/glow-moss-stone-steps/glow-moss-stone-steps.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/glow-moss-stone-steps/glow-moss-stone-steps.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 206296,
+            "fbx": 176332,
+            "obj": 372159,
+            "mtl": 2050
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/crystal-ore-cart-rails",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "crystal-ore-cart-rails",
+          "name": "晶石矿车与铁轨段",
+          "nameEn": "Crystal Ore Cart & Rails",
+          "description": "晶石矿车与铁轨段（Crystal Ore Cart & Rails）：碎石道砟上的枕木与两条钢轨，铁质矿车带四个车轮与铆钉，车斗内堆着矿石与青色、紫色、粉色、绿色发光晶石，轨旁散落矿石、晶石与荧光苔藓。静态模型，6 个部件、13 种 PBR 材质（含 6 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3831,
+            "y": 1924,
+            "z": 1650.8,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4444,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-cart-rails/crystal-ore-cart-rails.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-cart-rails/crystal-ore-cart-rails.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-cart-rails/crystal-ore-cart-rails.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-cart-rails/crystal-ore-cart-rails.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-cart-rails/crystal-ore-cart-rails.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 234344,
+            "fbx": 193004,
+            "obj": 417959,
+            "mtl": 2415
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/mine-timber-support-arch",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "mine-timber-support-arch",
+          "name": "矿洞木质支撑拱架",
+          "nameEn": "Mine Timber Support Arch",
+          "description": "矿洞木质支撑拱架（Mine Timber Support Arch）：两榀木支撑架：立柱、顶梁、斜撑与铁箍，顶部铺木背板与铁条，梁下铁链悬挂矿灯，两侧岩壁，地面碎石、紫水晶晶簇与荧光苔藓。静态模型，8 个部件、14 种 PBR 材质（含 4 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3821.1,
+            "y": 2153.4,
+            "z": 2901.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3560,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/mine-timber-support-arch/mine-timber-support-arch.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/mine-timber-support-arch/mine-timber-support-arch.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/mine-timber-support-arch/mine-timber-support-arch.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/mine-timber-support-arch/mine-timber-support-arch.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/mine-timber-support-arch/mine-timber-support-arch.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182768,
+            "fbx": 170300,
+            "obj": 330965,
+            "mtl": 2571
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/underground-waterfall-glow-pool",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "underground-waterfall-glow-pool",
+          "name": "地下瀑布发光水潭",
+          "nameEn": "Underground Waterfall Glow Pool",
+          "description": "地下瀑布发光水潭（Underground Waterfall Glow Pool）：岩石潭沿围成的圆形水潭，水面发光，后侧堆叠岩块崖壁与顶部岩檐，三道发光水帘从崖顶落入潭中激起水花，潭边有荧光伞菇、晶簇与苔藓。静态模型，8 个部件、13 种 PBR 材质（含 9 种自发光）",
+          "category": "地形",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 4027.7,
+            "y": 3945.8,
+            "z": 3360.4,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5872,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/underground-waterfall-glow-pool/underground-waterfall-glow-pool.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/underground-waterfall-glow-pool/underground-waterfall-glow-pool.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/underground-waterfall-glow-pool/underground-waterfall-glow-pool.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/underground-waterfall-glow-pool/underground-waterfall-glow-pool.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/underground-waterfall-glow-pool/underground-waterfall-glow-pool.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 270864,
+            "fbx": 250380,
+            "obj": 530367,
+            "mtl": 2409
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/spore-lantern-rack",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "spore-lantern-rack",
+          "name": "孢子灯笼挂架",
+          "nameEn": "Spore Lantern Rack",
+          "description": "孢子灯笼挂架（Spore Lantern Rack）：两根木立柱与石底座、斜撑，顶部横梁下用铁链悬挂四盏铜框孢子灯笼，灯笼内是青绿、蓝色、粉色发光孢子囊，下方垂小光珠，横梁间垂挂小孢子串，地面有小伞菇与苔藓。静态模型，7 个部件、16 种 PBR 材质（含 7 种自发光）",
+          "category": "灯具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2628.1,
+            "y": 1429,
+            "z": 2567.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3728,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/spore-lantern-rack/spore-lantern-rack.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/spore-lantern-rack/spore-lantern-rack.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/spore-lantern-rack/spore-lantern-rack.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/spore-lantern-rack/spore-lantern-rack.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/spore-lantern-rack/spore-lantern-rack.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 179280,
+            "fbx": 148732,
+            "obj": 275817,
+            "mtl": 2936
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/cavern-rock-archway",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "cavern-rock-archway",
+          "name": "溶洞岩壁拱门",
+          "nameEn": "Cavern Rock Archway",
+          "description": "溶洞岩壁拱门（Cavern Rock Archway）：两侧岩石柱墩与由岩块叠成的拱券组成的溶洞拱门，顶部岩石压顶，拱腹内侧嵌着青色与紫色发光晶点，拱顶下垂小钟乳石，两侧有晶簇、荧光苔藓与小伞菇。静态模型，8 个部件、13 种 PBR 材质（含 7 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 4418.3,
+            "y": 2021.1,
+            "z": 4168.5,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 4266,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/cavern-rock-archway/cavern-rock-archway.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/cavern-rock-archway/cavern-rock-archway.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/cavern-rock-archway/cavern-rock-archway.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/cavern-rock-archway/cavern-rock-archway.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/cavern-rock-archway/cavern-rock-archway.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 182500,
+            "fbx": 190476,
+            "obj": 368653,
+            "mtl": 2409
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/glowing-jellyfish-vines",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "glowing-jellyfish-vines",
+          "name": "发光水母状垂藤",
+          "nameEn": "Glowing Jellyfish Vines",
+          "description": "发光水母状垂藤（Glowing Jellyfish Vines）：后侧堆叠岩壁与顶部岩顶板，顶板下由细茎垂挂五只蓝色、粉色发光水母状垂藤，伞盖下垂多条波动触须，地面有荧光苔藓、小伞菇与紫水晶。静态模型，8 个部件、14 种 PBR 材质（含 8 种自发光）",
+          "category": "自然",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3582.5,
+            "y": 2137.2,
+            "z": 3473,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 7240,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/glowing-jellyfish-vines/glowing-jellyfish-vines.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/glowing-jellyfish-vines/glowing-jellyfish-vines.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/glowing-jellyfish-vines/glowing-jellyfish-vines.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/glowing-jellyfish-vines/glowing-jellyfish-vines.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/glowing-jellyfish-vines/glowing-jellyfish-vines.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 320792,
+            "fbx": 304508,
+            "obj": 643851,
+            "mtl": 2587
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/explorer-camp-crystal-furnace",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "explorer-camp-crystal-furnace",
+          "name": "探险者营地晶体炉",
+          "nameEn": "Explorer Camp Crystal Furnace",
+          "description": "探险者营地晶体炉（Explorer Camp Crystal Furnace）：石砌圆形炉膛内生长发光晶体，铁栅罩与铜环，旁边是帆布帐篷、红色睡袋与卷起的铺盖，叠放木箱、黄铜提灯、三脚锅架与铁锅，地面碎石、晶簇与小伞菇。静态模型，10 个部件、24 种 PBR 材质（含 8 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 4115.3,
+            "y": 2994.3,
+            "z": 1105,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3862,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/explorer-camp-crystal-furnace/explorer-camp-crystal-furnace.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/explorer-camp-crystal-furnace/explorer-camp-crystal-furnace.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/explorer-camp-crystal-furnace/explorer-camp-crystal-furnace.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/explorer-camp-crystal-furnace/explorer-camp-crystal-furnace.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/explorer-camp-crystal-furnace/explorer-camp-crystal-furnace.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 214304,
+            "fbx": 188300,
+            "obj": 332029,
+            "mtl": 4376
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/ancient-rune-obelisk",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "ancient-rune-obelisk",
+          "name": "石砌古代符文方尖碑",
+          "nameEn": "Ancient Rune Obelisk",
+          "description": "石砌古代符文方尖碑（Ancient Rune Obelisk）：三层石砌基座带砖缝，向上收分的方形碑身与金字塔尖顶，四面竖排青色与紫色发光符文，基座四角与边缘有紫、青、粉、绿晶簇，周围散落碎石与苔藓。静态模型，6 个部件、10 种 PBR 材质（含 7 种自发光）",
+          "category": "建筑",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2351.7,
+            "y": 2264.3,
+            "z": 3984.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 5870,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/ancient-rune-obelisk/ancient-rune-obelisk.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/ancient-rune-obelisk/ancient-rune-obelisk.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/ancient-rune-obelisk/ancient-rune-obelisk.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/ancient-rune-obelisk/ancient-rune-obelisk.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/ancient-rune-obelisk/ancient-rune-obelisk.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 303584,
+            "fbx": 240508,
+            "obj": 564226,
+            "mtl": 1877
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/glow-snail-shell-boulder",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "glow-snail-shell-boulder",
+          "name": "荧光蜗牛壳巨石",
+          "nameEn": "Glow Snail Shell Boulder",
+          "description": "荧光蜗牛壳巨石（Glow Snail Shell Boulder）：淡绿色巨型蜗牛，身体前伸，头部两对触角顶端为发光眼点，背上是由螺层球体外卷成的螺旋壳，壳面深浅相间，正面沿螺旋分布青色发光斑点，周围有小伞菇、苔藓与晶石。静态模型，7 个部件、12 种 PBR 材质（含 8 种自发光）",
+          "category": "生物",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3504.8,
+            "y": 2643.9,
+            "z": 2363.6,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 9574,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/glow-snail-shell-boulder/glow-snail-shell-boulder.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/glow-snail-shell-boulder/glow-snail-shell-boulder.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/glow-snail-shell-boulder/glow-snail-shell-boulder.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/glow-snail-shell-boulder/glow-snail-shell-boulder.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/glow-snail-shell-boulder/glow-snail-shell-boulder.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 348804,
+            "fbx": 286988,
+            "obj": 652194,
+            "mtl": 2235
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/crystal-mining-drill-rig",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "crystal-mining-drill-rig",
+          "name": "采矿结晶钻探台",
+          "nameEn": "Crystal Mining Drill Rig",
+          "description": "采矿结晶钻探台（Crystal Mining Drill Rig）：木板平台上的四腿铁钻塔与横撑斜撑，中央钢钻杆带分段接箍与锥形钻头，钻杆上装铜色电机与黄铜轮，旁有带发光屏幕和操纵杆的控制台、装晶石的木箱与提灯，平台中央是晶簇矿脉。静态模型，9 个部件、18 种 PBR 材质（含 5 种自发光）",
+          "category": "设备",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 3516.1,
+            "y": 2585.8,
+            "z": 3297.3,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3690,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/crystal-mining-drill-rig/crystal-mining-drill-rig.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/crystal-mining-drill-rig/crystal-mining-drill-rig.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/crystal-mining-drill-rig/crystal-mining-drill-rig.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/crystal-mining-drill-rig/crystal-mining-drill-rig.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/crystal-mining-drill-rig/crystal-mining-drill-rig.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 211080,
+            "fbx": 171484,
+            "obj": 327722,
+            "mtl": 3300
+          }
+        },
+        {
+          "id": "bioluminescent-mushroom-cavern-pack/crystal-ore-crate-lantern",
+          "packId": "bioluminescent-mushroom-cavern-pack",
+          "packName": "荧光蘑菇地下溶洞与晶簇矿脉 3D 资产包",
+          "slug": "crystal-ore-crate-lantern",
+          "name": "晶矿采集木箱与提灯",
+          "nameEn": "Crystal Ore Crate & Lantern",
+          "description": "晶矿采集木箱与提灯（Crystal Ore Crate & Lantern）：开口木板箱内堆着矿石与青色、紫色、粉色、绿色发光晶石，箱盖斜靠在箱后，木墩上放黄铜提灯，地面有铁镐、小木箱与晶石、两株小伞菇、碎石与苔藓。静态模型，9 个部件、22 种 PBR 材质（含 11 种自发光）",
+          "category": "道具",
+          "material": "PBR metallic-roughness（多材质槽，无贴图；荧光菌褶、孢子、晶体、符文与发光水体为自发光 KHR_materials_emissive_strength）",
+          "dimensions": {
+            "x": 2498.9,
+            "y": 1832.4,
+            "z": 1127,
+            "unit": "mm",
+            "source": "manifest:dimensions_mm"
+          },
+          "triangles": 3492,
+          "trianglesSource": "manifest",
+          "watertight": null,
+          "preview": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-crate-lantern/crystal-ore-crate-lantern.png",
+          "formats": {
+            "glb": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-crate-lantern/crystal-ore-crate-lantern.glb",
+            "stl": null,
+            "step": null,
+            "3mf": null,
+            "fbx": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-crate-lantern/crystal-ore-crate-lantern.fbx",
+            "obj": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-crate-lantern/crystal-ore-crate-lantern.obj",
+            "mtl": "../bioluminescent-mushroom-cavern-pack/models/crystal-ore-crate-lantern/crystal-ore-crate-lantern.mtl"
+          },
+          "formatCount": 3,
+          "bytes": {
+            "glb": 194380,
+            "fbx": 173500,
+            "obj": 303995,
+            "mtl": 4038
           }
         }
       ]
