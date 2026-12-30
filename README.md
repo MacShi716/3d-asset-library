@@ -11,7 +11,7 @@ Original 3D asset packs for games, scenes, and creative projects — **191 packs
 | 商品 / Item | 价格 / Price | 链接 / Link |
 | --- | --- | --- |
 | 赛博朋克街景 3D 模型体验包｜16 个模型｜GLB+FBX+OBJ<br>Cyberpunk street starter pack · 16 models | ¥1 | https://afdian.com/item/138b4e4001ba11f2929952540083324c |
-| 欧洲传统工坊精装合集｜6 套 96 个 3D 模型｜可商用<br>European artisan workshop bundle · 6 sets, 96 models, commercial use | ¥29 | https://afdian.com/item/21e1216801ba11f28a84525400c8052f |
+| 欧洲传统工坊精装合集｜6 套 96 个 3D 模型｜可商用<br>European artisan workshop bundle · 6 sets, 96 models, commercial use | ¥20 | https://afdian.com/item/21e1216801ba11f28a84525400c8052f |
 | 独立游戏主题场景合集｜6 大主题 96 个 3D 模型｜可商用<br>Indie game scene bundle · 6 themes, 96 models, commercial use | ¥39 | https://afdian.com/item/2e44b40601ba11f28a6b52540083324c |
 
 全部商品见爱发电主页 / All items: https://afdian.com/a/malcoam
