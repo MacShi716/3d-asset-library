@@ -17,10 +17,11 @@ button,input{font:inherit;color:inherit}
 .skip{position:absolute;left:-999px;top:0;background:var(--panel);color:var(--text);padding:8px 12px;z-index:50}
 .skip:focus{left:8px;top:8px}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);min-height:60px}
-.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
+.brand>div{min-width:0;overflow:hidden}
 .logo{width:34px;height:34px;flex:none;border-radius:9px;background:conic-gradient(from 210deg,#6cb2ff,#7ee0c3,#ffd166,#6cb2ff);box-shadow:inset 0 0 0 6px var(--panel)}
-h1{font-size:17px;margin:0;letter-spacing:.02em}
-.sub{margin:0;color:var(--muted);font-size:12.5px}
+h1{font-size:17px;margin:0;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sub{margin:0;color:var(--muted);font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* 昼夜单开关胶囊 */
 .theme-switch{position:relative;width:68px;height:34px;flex:none;border-radius:999px;border:1px solid #3a4150;background:#050608;cursor:pointer;padding:0;transition:background .3s,border-color .3s}
 .theme-switch .knob{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.05));border:1px solid rgba(160,200,255,.45);box-shadow:0 0 10px rgba(110,170,255,.45),inset 0 1px 2px rgba(255,255,255,.35);backdrop-filter:blur(4px);transition:left .3s cubic-bezier(.4,1.4,.6,1),background .3s}
@@ -85,6 +86,16 @@ h1{font-size:17px;margin:0;letter-spacing:.02em}
 .preview-wrap{position:relative;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
 .preview-wrap img{width:100%;height:100%;object-fit:contain}
 .preview-wrap .ph{color:#4a5363;font-size:13px}
+.preview-open{display:block;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.preview-open[hidden]{display:none}
+.overlay.preview-empty{flex-direction:column;text-align:center}
+.preview-modal{position:fixed;inset:0;left:0;top:0;transform:none;max-width:none;border-radius:0;background:rgba(8,10,16,.78);z-index:80;display:flex;align-items:center;justify-content:center;padding:72px 16px 24px}
+.preview-modal[hidden]{display:none}
+.preview-modal-card{width:min(920px,100%);max-height:calc(100dvh - 48px);background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.preview-modal-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.preview-modal-card img{width:100%;max-height:calc(100dvh - 140px);object-fit:contain;background:#fff}
+.stage:fullscreen,.stage.exit-kit-fs-fallback{background:var(--bg)}
+.stage:fullscreen .viewport,.stage.exit-kit-fs-fallback .viewport{flex:1}
 .pack-name{margin:12px 0 2px;font-size:12.5px;color:var(--muted)}
 .right h2{margin:0 0 6px;font-size:17px;line-height:1.35}
 .desc{margin:0 0 10px;color:var(--muted);font-size:12.5px}
@@ -116,7 +127,7 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:11px;
   .list-toggle{display:block;min-height:36px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);cursor:pointer}
   .model-list{max-height:52vh;overflow-y:auto}
   .model-list.collapsed{display:none}
-  .topbar{padding:8px 12px}
+  .topbar{padding:8px 100px 8px 12px;align-items:center}
   h1{font-size:15px}
   .preview-wrap{max-width:320px;margin:0 auto}
   #secRange{width:130px}

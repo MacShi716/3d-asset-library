@@ -10,6 +10,8 @@
 <script type="importmap">
 { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
 </script>
+<link rel="stylesheet" href="../shared/exit-kit.css">
+<script src="../shared/exit-kit.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#viewport">跳到 3D 画布</a>
@@ -53,6 +55,10 @@
         <strong>当前浏览器不支持 WebGL</strong>
         <span>3D 预览不可用，但仍可浏览列表、查看参数并下载全部格式。</span>
       </div>
+      <div class="overlay preview-empty" id="previewEmpty" hidden>
+        <strong>已退出模型预览</strong>
+        <span>从列表重新选择模型即可继续查看。</span>
+      </div>
       <div class="cap-title" id="capTitle" aria-hidden="true"></div>
     </div>
     <div class="toolbar" role="toolbar" aria-label="视图工具">
@@ -63,6 +69,7 @@
         <button type="button" role="radio" data-view="section" aria-checked="false">剖切视图</button>
       </div>
       <button type="button" class="btn" id="resetBtn" title="快捷键 R">自动居中 / 重置视角</button>
+      <button type="button" class="btn" id="fsBtn" title="全屏查看当前 3D 预览">全屏预览</button>
       <div class="section-ctl" id="sectionCtl" hidden>
         <div class="seg small" role="radiogroup" aria-label="剖切轴">
           <button type="button" role="radio" data-axis="y" aria-checked="true">Y 轴</button>
@@ -75,7 +82,7 @@
   </main>
 
   <aside class="panel right" aria-label="参数与下载">
-    <div class="preview-wrap"><img id="pPreview" alt="" hidden><div class="ph" id="pPh">未选择模型</div></div>
+    <div class="preview-wrap"><button type="button" class="preview-open" id="pPreviewOpen" hidden aria-label="放大预览图"><img id="pPreview" alt=""></button><div class="ph" id="pPh">未选择模型</div></div>
     <p class="pack-name" id="pPack">—</p>
     <h2 id="pName">请选择模型</h2>
     <p class="desc" id="pDesc"></p>
@@ -92,6 +99,15 @@
   </aside>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="overlay preview-modal" id="exitPreviewModal" hidden role="dialog" aria-modal="true" aria-labelledby="exitPreviewTitle">
+  <div class="preview-modal-card">
+    <div class="preview-modal-bar">
+      <strong id="exitPreviewTitle">预览图</strong>
+      <button type="button" class="btn" id="exitPreviewClose">退出</button>
+    </div>
+    <img id="exitPreviewImg" alt="">
+  </div>
+</div>
 <script type="module" src="./app.js"></script>
 </body>
 </html>
