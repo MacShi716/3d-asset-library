@@ -12,6 +12,7 @@ const state = {
   pack: 'all', query: '', filtered: [], current: null, loading: false, loadError: null,
   view: 'pbr', theme: 'dark', sectionAxis: 'y', sectionPct: 50, webgl: false, loadCount: 0,
   frames: 0, lastLoadedUrl: null, meshCount: 0, toasts: 0, lastToast: '',
+  previewModal: false, fullscreen: false,
 };
 
 // ---------- 只读调试钩子 ----------
@@ -21,6 +22,7 @@ const snapshot = () => ({
   pack: state.pack, query: state.query, currentModelId: state.current?.id ?? null, currentPackId: state.current?.packId ?? null,
   loading: state.loading, loadError: state.loadError, loadCount: state.loadCount, lastLoadedUrl: state.lastLoadedUrl, meshCount: state.meshCount,
   view: state.view, theme: state.theme, sectionAxis: state.sectionAxis, sectionPct: state.sectionPct,
+  previewModal: state.previewModal, fullscreen: state.fullscreen, previewActive: !!state.current,
   clippingActive: renderer ? renderer.localClippingEnabled && state.view === 'section' : false,
   tweening: !!tween, pendingRender: needsRender,
   webgl: state.webgl, lite: LITE, glRenderer: glRendererName, envReady: !!envTex, gpuMem: renderer ? { geometries: renderer.info.memory.geometries, textures: renderer.info.memory.textures, programs: renderer.info.programs?.length ?? 0 } : null, reducedMotion: reduced, frames: state.frames, toasts: state.toasts, lastToast: state.lastToast,
@@ -366,8 +368,10 @@ function select(m, opts = {}) {
   $('#pFmtCount').textContent = m.formatCount + ' 种';
   $('#capTitle').textContent = m.name + ' — ' + packLabel(m._pack);
   const img = $('#pPreview');
-  if (m.preview) { img.hidden = false; img.src = m.preview; img.alt = m.name + ' 预览图'; $('#pPh').hidden = true; img.onerror = () => { img.hidden = true; $('#pPh').hidden = false; $('#pPh').textContent = '预览图缺失'; }; }
-  else { img.hidden = true; img.removeAttribute('src'); $('#pPh').hidden = false; $('#pPh').textContent = '该模型暂无预览图'; }
+  $('#previewEmpty').hidden = true;
+  const openBtn = $('#pPreviewOpen');
+  if (m.preview) { openBtn.hidden = false; img.hidden = false; img.src = m.preview; img.alt = m.name + ' 预览图'; $('#pPh').hidden = true; img.onerror = () => { openBtn.hidden = true; img.hidden = true; $('#pPh').hidden = false; $('#pPh').textContent = '预览图缺失'; }; }
+  else { openBtn.hidden = true; img.hidden = true; img.removeAttribute('src'); $('#pPh').hidden = false; $('#pPh').textContent = '该模型暂无预览图'; }
   const dl = $('#downloads'); dl.innerHTML = '';
   for (const f of ['glb', 'stl', 'step', '3mf', 'fbx', 'obj']) {
     const href = m.formats[f]; if (!href) continue;
@@ -399,6 +403,67 @@ function setTheme(t, quiet) {
   if (!quiet) toast(t === 'light' ? '已切换：亮色工程展台' : '已切换：暗色专业工作台');
 }
 
+function closePreviewModal(quiet) {
+  const modal = $('#exitPreviewModal');
+  if (!modal || modal.hidden) return false;
+  modal.hidden = true; state.previewModal = false;
+  if (!quiet) toast('已关闭预览图');
+  return true;
+}
+
+function openPreviewModal() {
+  const m = state.current; const img = $('#pPreview');
+  if (!m || !m.preview || img.hidden) { toast('当前模型没有预览图'); return; }
+  $('#exitPreviewImg').src = img.src; $('#exitPreviewImg').alt = m.name + ' 预览图';
+  $('#exitPreviewTitle').textContent = m.name + ' 预览图';
+  $('#exitPreviewModal').hidden = false; state.previewModal = true;
+  $('#exitPreviewClose').focus();
+  toast('已打开预览图，点退出或按 Esc 关闭');
+}
+
+function clearSelection(quiet) {
+  loadToken++;
+  if (scene) disposeModel();
+  state.current = null; state.loading = false; state.loadError = null; state.meshCount = 0; state.lastLoadedUrl = null;
+  document.querySelectorAll('.item[aria-current]').forEach((x) => x.removeAttribute('aria-current'));
+  $('#pPack').textContent = '—'; $('#pName').textContent = '请选择模型'; $('#pDesc').textContent = '';
+  $('#pDims').textContent = '—'; $('#pTris').textContent = '—'; $('#pWt').textContent = '—'; $('#pCat').textContent = '—'; $('#pFmtCount').textContent = '—';
+  $('#capTitle').textContent = ''; $('#downloads').innerHTML = '';
+  $('#pPreviewOpen').hidden = true; $('#pPreview').hidden = true; $('#pPreview').removeAttribute('src');
+  $('#pPh').hidden = false; $('#pPh').textContent = '未选择模型';
+  $('#loading').hidden = true; $('#errorBox').hidden = true; $('#previewEmpty').hidden = false;
+  closePreviewModal(true);
+  history.replaceState(null, '', location.pathname + location.search);
+  if (renderer) { camera.position.copy(new THREE.Vector3(3, 2.2, 3.6)); controls.target.copy(new THREE.Vector3(0, 0.8, 0)); controls.update(); invalidate(); }
+  if (!quiet) toast('已退出模型预览');
+}
+
+function syncFullscreenState() {
+  const stage = $('.stage');
+  state.fullscreen = !!(document.fullscreenElement === stage || stage.classList.contains('exit-kit-fs-fallback'));
+  const btn = $('#fsBtn');
+  if (btn) { btn.textContent = state.fullscreen ? '退出全屏' : '全屏预览'; btn.setAttribute('aria-pressed', String(state.fullscreen)); }
+  if (renderer) resize();
+}
+
+function toggleFullscreen() {
+  const kit = window.__EXIT_KIT__;
+  if (state.fullscreen) {
+    if (kit) kit.exitFullscreen(); else if (document.exitFullscreen) document.exitFullscreen();
+    toast('已退出全屏');
+  } else {
+    if (kit) kit.enterFullscreen($('.stage')); else $('.stage').requestFullscreen?.();
+    toast('已进入全屏预览');
+  }
+  setTimeout(syncFullscreenState, 60);
+}
+
+function hubOnExit({ toast: kitToast }) {
+  if (closePreviewModal(true)) { kitToast('已关闭预览图'); return true; }
+  if (state.current) { clearSelection(true); kitToast('已退出模型预览'); return true; }
+  return false;
+}
+
 function bind() {
   $('#q').addEventListener('input', (e) => { state.query = e.target.value; applyFilter(); });
   $('#clearQ').addEventListener('click', () => { state.query = ''; $('#q').value = ''; applyFilter(); $('#q').focus(); toast('已清空搜索'); });
@@ -414,6 +479,11 @@ function bind() {
   }));
   $('#secRange').addEventListener('input', (e) => { state.sectionPct = +e.target.value; $('#secOut').textContent = state.sectionPct + '%'; updateClip(); });
   $('#resetBtn').addEventListener('click', () => { if (renderer) { frameModel(true); invalidate(); } toast('视角已重置并自动居中'); });
+  $('#fsBtn').addEventListener('click', toggleFullscreen);
+  $('#pPreviewOpen').addEventListener('click', openPreviewModal);
+  $('#exitPreviewClose').addEventListener('click', () => closePreviewModal());
+  $('#exitPreviewModal').addEventListener('click', (e) => { if (e.target.id === 'exitPreviewModal') closePreviewModal(); });
+  document.addEventListener('fullscreenchange', syncFullscreenState);
   $('#themeSwitch').addEventListener('click', () => setTheme(state.theme === 'dark' ? 'light' : 'dark'));
   $('#listToggle').addEventListener('click', (e) => {
     const ul = $('#modelList'); const col = ul.classList.toggle('collapsed'); e.currentTarget.setAttribute('aria-expanded', String(!col)); e.currentTarget.textContent = col ? '展开模型列表' : '收起模型列表';
@@ -428,6 +498,7 @@ async function main() {
   let saved = null; try { saved = localStorage.getItem('hub-theme'); } catch {}
   setTheme(saved === 'light' ? 'light' : 'dark', true);
   bind();
+  if (window.__EXIT_KIT__) window.__EXIT_KIT__.register({ onExit: hubOnExit });
   state.webgl = hasWebGL();
   let cat = null;
   try { const res = await fetch('./catalog.json', { cache: 'no-cache' }); if (!res.ok) throw new Error('HTTP ' + res.status); cat = await res.json(); } catch (e) { state.catalogError = String(e.message || e); }
